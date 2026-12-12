@@ -166,5 +166,14 @@
     <string name="whats_new">What’s new</string>
     <string name="whats_new_version">What’s new in {0}</string>
     <string name="help_voice_examples">“End this call.”&#10;“Take a photo now.”&#10;“Take a photo when my whole face is in the frame.”&#10;“Take a screenshot.”&#10;“Tell me when the screen lights up.”&#10;“Search the web for where I can buy something like this.”</string>
-    <string name="release_notes">Share conversations as plain text.&#10;Search the web by voice during a call.&#10;Help on the home screen lists tips and voice commands.&#10;Gemini watches silently when you ask to be notified about an event, then speaks once it happens.&#10;Help contains the voice command list. Screen readers can read Help and the change log.</string>
+    <string name="release_notes">Type messages during a call. Ctrl+Shift+A turns off the microphone and the active video source.&#10;Settings shows the installed version and the author’s email link below Save.</string>
+    <string name="call_message">Message to Gemini</string>
+    <string name="call_message_send">Send</string>
+    <string name="call_message_error">The message could not be sent.</string>
+    <string name="call_disable_media">Turn off microphone and video</string>
+    <string name="call_disable_media_global">Global shortcut to turn off microphone and video</string>
+    <string name="settings_version">You’re using version {0}.</string>
+    <string name="settings_author">Created by: {0}</string>
+    <string name="settings_email_label">Email:</string>
+    <string name="settings_email_error">Could not open an email app.</string>
 </resources>

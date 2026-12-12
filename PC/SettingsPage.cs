@@ -8,6 +8,7 @@ using System.Windows;
 using System.Windows.Automation;
 using System.Windows.Automation.Peers;
 using System.Windows.Controls;
+using System.Windows.Documents;
 using System.Windows.Input;
 using System.Windows.Threading;
 
@@ -102,14 +103,43 @@ internal sealed partial class MainWindow
         layout.RowDefinitions.Add(new RowDefinition());
         layout.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
         layout.Children.Add(Scroll(content));
-        var actions = new WrapPanel { Margin = new Thickness(0, 10, 0, 0) };
+        var actions = Column();
+        actions.Margin = new Thickness(0, 10, 0, 0);
         var save = Button("save", SaveAll);
         actions.Children.Add(save);
+        var version = new TextBlock
+        {
+            Text = strings.Format("settings_version", ReleaseUpdater.CurrentVersion), TextWrapping = TextWrapping.Wrap,
+            Focusable = true
+        };
+        KeyboardNavigation.SetIsTabStop(version, true);
+        AutomationProperties.SetName(version, version.Text);
+        actions.Children.Add(version);
+        const string authorEmail = "paulinagajoch@gmail.com";
+        var attribution = strings.Format("settings_author", "Paulina Gajoch");
+        var emailLabel = strings["settings_email_label"] + " ";
+        var emailLink = new Hyperlink(new Run(authorEmail))
+        {
+            NavigateUri = new Uri("mailto:" + authorEmail), Focusable = true
+        };
+        AutomationProperties.SetName(emailLink, $"{attribution}. {emailLabel}{authorEmail}");
+        emailLink.RequestNavigate += (_, args) =>
+        {
+            args.Handled = true;
+            OpenUrl(args.Uri.AbsoluteUri, "settings_email_error");
+        };
+        var credit = new TextBlock { TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 4, 0, 0) };
+        credit.Inlines.Add(new Run(attribution));
+        credit.Inlines.Add(new LineBreak());
+        credit.Inlines.Add(new Run(emailLabel));
+        credit.Inlines.Add(emailLink);
+        actions.Children.Add(credit);
         Grid.SetRow(actions, 1);
         layout.Children.Add(actions);
         layout.PreviewKeyDown += (_, args) =>
         {
-            if (args.Key != Key.Enter || prompt.IsKeyboardFocusWithin || ReferenceEquals(args.Source, prompt)) return;
+            if (args.Key != Key.Enter || prompt.IsKeyboardFocusWithin || ReferenceEquals(args.Source, prompt)
+                || emailLink.IsKeyboardFocused || ReferenceEquals(args.OriginalSource, emailLink)) return;
             if ((args.OriginalSource as Button ?? Keyboard.FocusedElement as Button) is { } button
                 && enterActions.Contains(button))
             {
@@ -314,9 +344,11 @@ internal sealed partial class MainWindow
         var hangUp = EditBinding("call_shortcut_hangup", "call_shortcut_hangup_global", shortcuts.HangUp);
         var screen = EditBinding("call_shortcut_screen", "call_shortcut_screen_global", shortcuts.ScreenBinding);
         var photo = EditBinding("call_photo", "call_shortcut_photo_global", shortcuts.PhotoBinding);
+        var disableMedia = EditBinding("call_disable_media", "call_disable_media_global", shortcuts.DisableMediaBinding);
         return () => new CallShortcuts
         {
-            Microphone = microphone(), Camera = camera(), HangUp = hangUp(), ScreenShare = screen(), Photo = photo()
+            Microphone = microphone(), Camera = camera(), HangUp = hangUp(), ScreenShare = screen(), Photo = photo(),
+            DisableMedia = disableMedia()
         };
 
         Func<CallShortcut> EditBinding(string actionName, string scopeName, CallShortcut initial)

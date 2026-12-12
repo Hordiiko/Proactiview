@@ -162,5 +162,14 @@
     <string name="whats_new">Neuigkeiten</string>
     <string name="whats_new_version">Neu in Version {0}</string>
     <string name="help_voice_examples">„Beende das Gespräch.“&#10;„Mach jetzt ein Foto.“&#10;„Mach ein Foto, sobald mein ganzes Gesicht im Bild ist.“&#10;„Mach einen Screenshot.“&#10;„Sag mir Bescheid, sobald der Bildschirm heller wird.“&#10;„Suche im Internet, wo ich so etwas kaufen kann.“</string>
-    <string name="release_notes">Gespräche als Text teilen.&#10;Während eines Gesprächs per Sprachbefehl im Internet suchen.&#10;Auf der Startseite gibt es Hilfe und Sprachbefehle.&#10;Wenn du um eine Benachrichtigung bittest, beobachtet Gemini das Bild still und meldet das Ereignis, sobald es eintritt.&#10;Die Hilfe enthält die Sprachbefehle. Screenreader können die Hilfe und die Änderungsliste lesen.</string>
+    <string name="release_notes">Du kannst während eines Gesprächs Nachrichten schreiben. Strg+Umschalt+A schaltet das Mikrofon und die aktive Videoquelle aus.&#10;Unter Speichern stehen die installierte Version und der E-Mail-Link der Autorin.</string>
+    <string name="call_message">Nachricht an Gemini</string>
+    <string name="call_message_send">Senden</string>
+    <string name="call_message_error">Die Nachricht konnte nicht gesendet werden.</string>
+    <string name="call_disable_media">Mikrofon und Video ausschalten</string>
+    <string name="call_disable_media_global">Globales Tastenkürzel zum Ausschalten von Mikrofon und Video</string>
+    <string name="settings_version">Du verwendest Version {0}.</string>
+    <string name="settings_author">Erstellt von: {0}</string>
+    <string name="settings_email_label">E-Mail:</string>
+    <string name="settings_email_error">Eine E-Mail-App konnte nicht geöffnet werden.</string>
 </resources>

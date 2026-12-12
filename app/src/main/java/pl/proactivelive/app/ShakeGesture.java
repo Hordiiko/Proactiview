@@ -8,12 +8,14 @@ import android.hardware.SensorManager;
 
 final class ShakeGesture implements SensorEventListener {
     enum Sensitivity {
-        LOW(9.0), STANDARD(6.5), HIGH(4.5);
+        LOW(12.5, 2), STANDARD(6.5, 1), HIGH(4.5, 1);
 
         final double threshold;
+        final int reversals;
 
-        Sensitivity(double threshold) {
+        Sensitivity(double threshold, int reversals) {
             this.threshold = threshold;
+            this.reversals = reversals;
         }
 
         static Sensitivity fromPreference(int index) {
@@ -37,6 +39,7 @@ final class ShakeGesture implements SensorEventListener {
     private boolean gravityKnown;
     private long firstPeak = -1;
     private double referenceMagnitude;
+    private int reversals;
     private long settlingSince = -1;
 
     ShakeGesture(Context context, Runnable detected) {
@@ -61,6 +64,7 @@ final class ShakeGesture implements SensorEventListener {
         listening = false;
         gravityKnown = false;
         firstPeak = -1;
+        reversals = 0;
         settlingSince = -1;
     }
 
@@ -93,20 +97,29 @@ final class ShakeGesture implements SensorEventListener {
 
         long gap = timestamp - firstPeak;
         if (firstPeak < 0 || gap > MAX_GAP_NS) {
-            System.arraycopy(motion, 0, reference, 0, motion.length);
-            firstPeak = timestamp;
-            referenceMagnitude = acceleration;
+            reversals = 0;
+            rememberPeak(acceleration, timestamp);
             return false;
         }
         double dot = 0;
         for (int axis = 0; axis < motion.length; axis++) dot += motion[axis] * reference[axis];
         // A reversal distinguishes a deliberate shake from a single bump or sustained movement.
         if (gap >= MIN_GAP_NS && dot <= OPPOSING_DOT * acceleration * referenceMagnitude) {
+            if (++reversals < sensitivity.reversals) {
+                rememberPeak(acceleration, timestamp);
+                return false;
+            }
             firstPeak = -1;
             settlingSince = timestamp;
             return true;
         }
         return false;
+    }
+
+    private void rememberPeak(double acceleration, long timestamp) {
+        System.arraycopy(motion, 0, reference, 0, motion.length);
+        firstPeak = timestamp;
+        referenceMagnitude = acceleration;
     }
 
     @Override

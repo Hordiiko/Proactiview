@@ -60,6 +60,7 @@ internal sealed class LiveCall
     public bool MicrophoneEnabled { get; private set; } = true;
     public bool CameraEnabled => videoSource == VideoSource.Camera;
     public bool SharingScreen => videoSource == VideoSource.Screen;
+    public bool CanSendText => ready && !ended;
     public bool CanTakePhoto => !ended && ready && CameraEnabled && videoFrames?.Latest is not null && !savingPhoto;
     public CameraDevice[] Cameras { get; private set; } = [];
     public CameraDevice? SelectedCamera { get; private set; }
@@ -156,6 +157,32 @@ internal sealed class LiveCall
         Changed?.Invoke();
     }
 
+    public void DisableMedia()
+    {
+        if (ended || (!MicrophoneEnabled && videoSource == VideoSource.Off)) return;
+        (microphoneToken, cameraToken) = live.PauseInputs();
+        MicrophoneEnabled = false;
+        videoSource = VideoSource.Off;
+        enableMicCue = false;
+        enableVideoCue = false;
+        HasMicrophoneError = false;
+        VideoError = null;
+        ReleaseMicrophone();
+        ReleaseVideo();
+        output.Play(Cue.Disable);
+        Changed?.Invoke();
+    }
+
+    public async Task<bool> SendTextAsync(string message)
+    {
+        if (!CanSendText || !await live.SendTextAsync(message) || ended) return false;
+        textParts[0].Clear();
+        positions[0] = -1;
+        Conversation.Transcript.Add(new TranscriptLine(false, message));
+        TranscriptUpdated();
+        return true;
+    }
+
     private void StartMicrophone()
     {
         var token = live.ReplaceMicrophone();
@@ -185,6 +212,11 @@ internal sealed class LiveCall
     private void StopMicrophone()
     {
         microphoneToken = live.ReplaceMicrophone();
+        ReleaseMicrophone();
+    }
+
+    private void ReleaseMicrophone()
+    {
         var device = input;
         input = null;
         if (device is not null) DisposeInput(device);
@@ -323,6 +355,11 @@ internal sealed class LiveCall
     private void StopVideo()
     {
         cameraToken = live.ReplaceCamera();
+        ReleaseVideo();
+    }
+
+    private void ReleaseVideo()
+    {
         videoFrames = null;
         videoCapture?.Cancel();
         videoCapture = null;
@@ -422,6 +459,11 @@ internal sealed class LiveCall
             Conversation.Transcript.Add(line);
         }
         else Conversation.Transcript[positions[speaker]] = line;
+        TranscriptUpdated();
+    }
+
+    private void TranscriptUpdated()
+    {
         dirty = true;
         if (!saveTimer.IsEnabled) saveTimer.Start();
         TranscriptChanged?.Invoke();

@@ -356,6 +356,7 @@ internal sealed partial class MainWindow : Window
         layout.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
         layout.RowDefinitions.Add(new RowDefinition());
         layout.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        layout.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
         var controls = Column();
         layout.Children.Add(controls);
         var actions = new WrapPanel();
@@ -389,8 +390,39 @@ internal sealed partial class MainWindow : Window
         };
         Grid.SetRow(expander, 1);
         layout.Children.Add(expander);
-        Grid.SetRow(end, 2);
+        var composer = Column();
+        composer.Margin = new Thickness(0, 10, 0, 0);
+        var message = new TextBox { MinHeight = 34, Padding = new Thickness(6), VerticalContentAlignment = VerticalAlignment.Center };
+        AutomationProperties.SetName(message, strings["call_message"]);
+        composer.Children.Add(FieldLabel(strings["call_message"], message));
+        composer.Children.Add(message);
+        var send = Button("call_message_send");
+        composer.Children.Add(send);
+        Grid.SetRow(composer, 2);
+        layout.Children.Add(composer);
+        Grid.SetRow(end, 3);
         layout.Children.Add(end);
+        var sending = false;
+        var sendFailed = false;
+        var saveFailed = false;
+        var returnHome = false;
+        var announceShortcutNotice = shortcutNotice.Length != 0;
+        send.Click += async (_, _) => await SendMessageAsync();
+        message.KeyDown += async (_, args) =>
+        {
+            if (args.Key != Key.Enter || args.KeyboardDevice.Modifiers != ModifierKeys.None) return;
+            args.Handled = true;
+            if (!args.IsRepeat) await SendMessageAsync();
+        };
+        message.TextChanged += (_, _) =>
+        {
+            if (sendFailed)
+            {
+                sendFailed = false;
+                UpdateControls();
+            }
+            else UpdateSendButton();
+        };
         var refresh = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(240) };
         refresh.Tick += (_, _) =>
         {
@@ -409,9 +441,6 @@ internal sealed partial class MainWindow : Window
             call.SelectCamera(device);
             SaveSettings(settings with { CameraId = device.Id });
         };
-        var saveFailed = false;
-        var returnHome = false;
-        var announceShortcutNotice = shortcutNotice.Length != 0;
         call.Changed += UpdateControls;
         call.PhotoNotice += Announce;
         call.TranscriptChanged += () =>
@@ -448,6 +477,7 @@ internal sealed partial class MainWindow : Window
             SetButtonText(camera, strings[call.CameraEnabled ? "camera_disable" : "camera_enable"]);
             SetButtonText(screen, strings[call.SharingScreen ? "screen_share_stop" : "screen_share_start"]);
             photo.IsEnabled = call.CanTakePhoto;
+            UpdateSendButton();
             if (!ReferenceEquals(devices.ItemsSource, call.Cameras)) devices.ItemsSource = call.Cameras;
             devices.IsEnabled = call.Cameras.Length > 0 && !call.SharingScreen;
             devices.SelectedItem = call.SelectedCamera;
@@ -460,7 +490,27 @@ internal sealed partial class MainWindow : Window
                 announceShortcutNotice = false;
             }
             if (saveFailed) messages.Add(strings["history_error"]);
+            if (sendFailed) messages.Add(strings["call_message_error"]);
             SetStatus(string.Join(" ", messages));
+        }
+
+        void UpdateSendButton() =>
+            send.IsEnabled = !sending && call.CanSendText && !string.IsNullOrWhiteSpace(message.Text);
+
+        async Task SendMessageAsync()
+        {
+            if (!send.IsEnabled) return;
+            sending = true;
+            message.IsReadOnly = true;
+            UpdateSendButton();
+            var sent = await call.SendTextAsync(message.Text.Trim());
+            if (activeCall != call) return;
+            sending = false;
+            message.IsReadOnly = false;
+            sendFailed = !sent;
+            if (sent) message.Clear();
+            UpdateControls();
+            if (composer.IsKeyboardFocusWithin) message.Focus();
         }
     }
 
@@ -490,6 +540,7 @@ internal sealed partial class MainWindow : Window
             case CallAction.HangUp: call.End(); break;
             case CallAction.ScreenShare: call.ToggleScreenShare(); break;
             case CallAction.TakePhoto: _ = call.TakePhotoAsync(); break;
+            case CallAction.DisableMedia: call.DisableMedia(); break;
         }
     }
 
@@ -595,10 +646,10 @@ internal sealed partial class MainWindow : Window
         }
     }
 
-    private void OpenUrl(string address)
+    private void OpenUrl(string address, string error = "no_browser")
     {
         try { Process.Start(new ProcessStartInfo(address) { UseShellExecute = true }); }
-        catch (Win32Exception) { Announce("no_browser"); }
+        catch (Win32Exception) { Announce(error); }
     }
 
     private void CreateShortcut()

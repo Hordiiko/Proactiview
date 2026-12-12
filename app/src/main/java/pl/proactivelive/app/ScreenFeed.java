@@ -82,7 +82,7 @@ final class ScreenFeed {
         return replacement;
     }
 
-    private void resize(int width, int height) {
+    private synchronized void resize(int width, int height) {
         ImageReader old = reader;
         ImageReader replacement = createReader(width, height);
         if (old.getWidth() == replacement.getWidth() && old.getHeight() == replacement.getHeight()) {
@@ -106,14 +106,22 @@ final class ScreenFeed {
         catch (RuntimeException error) { stopped.run(); }
     }
 
-    void setPaused(boolean value) {
+    synchronized void setPaused(boolean value) {
         if (closed || paused == value) {
             return;
         }
         paused = value;
         generation++;
         latest = null;
-        display.setSurface(value ? null : reader.getSurface());
+        if (value) {
+            display.setSurface(null);
+        } else {
+            ImageReader old = reader;
+            // A fresh surface prevents images queued before the pause from reappearing on resume.
+            reader = createReader(old.getWidth(), old.getHeight());
+            try { display.setSurface(reader.getSurface()); }
+            finally { worker.post(old::close); }
+        }
     }
 
     byte[] latest() {
@@ -146,10 +154,7 @@ final class ScreenFeed {
                 if (strideWidth != width) frame = Bitmap.createBitmap(padded, 0, 0, width, height);
                 ByteArrayOutputStream output = new ByteArrayOutputStream();
                 if (!frame.compress(Bitmap.CompressFormat.JPEG, 85, output)) return;
-                if (closed || paused || reader != source || generation != started) return;
-                byte[] jpeg = output.toByteArray();
-                latest = jpeg;
-                send.accept(jpeg);
+                publish(source, started, output.toByteArray());
             } finally {
                 if (frame != padded) frame.recycle();
                 padded.recycle();
@@ -159,7 +164,13 @@ final class ScreenFeed {
         }
     }
 
-    void close() {
+    private synchronized void publish(ImageReader source, int started, byte[] jpeg) {
+        if (closed || paused || reader != source || generation != started) return;
+        latest = jpeg;
+        send.accept(jpeg);
+    }
+
+    synchronized void close() {
         if (closed) return;
         closed = true;
         latest = null;

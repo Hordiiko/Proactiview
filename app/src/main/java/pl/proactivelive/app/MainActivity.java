@@ -33,6 +33,10 @@ import android.os.LocaleList;
 import android.os.SystemClock;
 import android.provider.DocumentsContract;
 import android.text.InputType;
+import android.text.SpannableString;
+import android.text.Spanned;
+import android.text.method.LinkMovementMethod;
+import android.text.style.URLSpan;
 import android.util.DisplayMetrics;
 import android.view.Gravity;
 import android.view.View;
@@ -79,6 +83,7 @@ import java.util.function.Supplier;
 import java.util.regex.Pattern;
 
 public final class MainActivity extends Activity implements ActiveCall.Listener {
+    private static final String AUTHOR_EMAIL = "paulinagajoch@gmail.com";
     private static final String SHORTCUT_EXTRA = "pl.proactivelive.app.shortcut";
     private static final String SHORTCUT_TOKEN = UUID.randomUUID().toString();
     private static final String VOICE_PREFERENCE = "voice";
@@ -153,6 +158,10 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private boolean releaseNotesPending;
     private boolean automaticReleaseNotes;
     private AlertDialog callControlsMenu;
+    private AlertDialog messageComposer;
+    private EditText messageField;
+    private String restoreMessageDraft;
+    private String restoreMessageSession;
     private final Map<Integer, Button> callMenuButtons = new LinkedHashMap<>();
     private final ServiceConnection callServiceConnection = new ServiceConnection() {
         @Override
@@ -163,7 +172,11 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             if (call != null) {
                 showCall();
                 if (restoreCallTranscript) toggleTranscript(false);
+                if (call.sessionId.equals(restoreMessageSession)) showMessageComposer(restoreMessageDraft);
+                else call.setComposingMessage(false);
             }
+            restoreMessageDraft = null;
+            restoreMessageSession = null;
             restoreCallTranscript = false;
             applyScreenConsent();
             processShortcut();
@@ -224,6 +237,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         history = app.history;
         storage = app.storage;
         restoreCallTranscript = state != null && state.getBoolean("callTranscriptExpanded");
+        restoreMessageDraft = state == null ? null : state.getString("callMessageDraft");
+        restoreMessageSession = state == null ? null : state.getString("callMessageSession");
         screenShareRequest = state == null ? null : state.getString("screenShareRequest");
         screenshotRequest = state != null && state.getBoolean("screenshotRequest");
         boundCallService = bindService(new Intent(this, CallService.class), callServiceConnection, BIND_AUTO_CREATE);
@@ -366,6 +381,10 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         state.putBoolean("screenshotRequest", screenshotRequest);
         if (screen == Screen.CALL) {
             state.putBoolean("callTranscriptExpanded", transcriptPanel.getVisibility() == View.VISIBLE);
+            if (messageField != null && call != null) {
+                state.putString("callMessageDraft", messageField.getText().toString());
+                state.putString("callMessageSession", call.sessionId);
+            }
         }
         if (screen == Screen.SETTINGS && capturePromptDraft != null) {
             state.putString("captureFolderDraft", captureFolderDraft);
@@ -394,6 +413,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         if (settingsConfirmation != null) settingsConfirmation.dismiss();
         if (voicePicker != null) voicePicker.dismiss();
         if (callControlsMenu != null) callControlsMenu.dismiss();
+        if (messageComposer != null) messageComposer.dismiss();
         if (callService != null) callService.detach(this);
         if (boundCallService) unbindService(callServiceConnection);
         main.removeCallbacksAndMessages(null);
@@ -706,6 +726,10 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         content.removeView(notice);
         add(actions, notice, 0);
         add(actions, save, 0);
+        TextView version = label(0, 15);
+        version.setText(getString(R.string.settings_version, installedVersion));
+        add(actions, version, 6);
+        add(actions, authorContact(), 4);
         pinActions(actions, false);
         Supplier<SettingsValues> edited = () -> new SettingsValues((String) voice.getTag(),
                 normalizePrompt(prompt.getText().toString(), defaultPrompt), echoProtection.isChecked(),
@@ -899,6 +923,27 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         option.setChecked(initial);
         add(content, option, top);
         return option;
+    }
+
+    private TextView authorContact() {
+        String credit = getString(R.string.settings_author, "Paulina Gajoch") + "\n"
+                + getString(R.string.settings_email_label) + " ";
+        SpannableString text = new SpannableString(credit + AUTHOR_EMAIL);
+        text.setSpan(new URLSpan("mailto:" + AUTHOR_EMAIL) {
+            @Override
+            public void onClick(View view) {
+                try {
+                    startActivity(new Intent(Intent.ACTION_SENDTO, Uri.parse(getURL())));
+                } catch (ActivityNotFoundException | SecurityException error) {
+                    setNotice(R.string.settings_email_error);
+                }
+            }
+        }, credit.length(), text.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+        TextView contact = label(0, 15);
+        contact.setText(text);
+        contact.setLinkTextColor(PRIMARY);
+        contact.setMovementMethod(LinkMovementMethod.getInstance());
+        return contact;
     }
 
     private void updateCaptureFolderPath() {
@@ -1355,7 +1400,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             @Override
             public boolean performAccessibilityAction(View host, int action, Bundle arguments) {
                 if (action == R.id.call_option_photo || action == R.id.call_option_flashlight
-                        || action == R.id.call_option_screen) {
+                        || action == R.id.call_option_screen || action == R.id.call_option_message) {
                     ActiveCall source = call;
                     host.post(() -> {
                         if (host.isAttachedToWindow()) runCallOption(source, action);
@@ -1386,7 +1431,9 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                         available, this::toggleFlashlight),
                 new CallOption(R.id.call_option_screen, R.string.screen_share_toggle,
                         call.isSharingScreen() ? R.string.screen_share_stop : R.string.screen_share_start,
-                        available && (call.isSharingScreen() || call.canShareScreen()), this::toggleScreenSharing));
+                        available && (call.isSharingScreen() || call.canShareScreen()), this::toggleScreenSharing),
+                new CallOption(R.id.call_option_message, R.string.call_message_open, R.string.call_message_open,
+                        true, () -> showMessageComposer(null)));
     }
 
     private void showCallOptions() {
@@ -1417,6 +1464,51 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             else setNotice(R.string.call_option_unavailable);
             return;
         }
+    }
+
+    private void showMessageComposer(String draft) {
+        ActiveCall source = call;
+        if (source == null || messageComposer != null || destroyed) return;
+        if (callControlsMenu != null) callControlsMenu.dismiss();
+        EditText field = new EditText(this);
+        field.setSingleLine(true);
+        field.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
+        field.setImeOptions(EditorInfo.IME_ACTION_SEND);
+        field.setHint(R.string.call_message);
+        if (draft != null) {
+            field.setText(draft);
+            field.setSelection(field.length());
+        }
+        AlertDialog editor = new AlertDialog.Builder(this).setTitle(R.string.call_message_open)
+                .setView(dialogField(field)).setPositiveButton(R.string.call_message_send, null)
+                .setNegativeButton(R.string.cancel, null).create();
+        messageComposer = editor;
+        messageField = field;
+        editor.setOnDismissListener(dialog -> {
+            messageComposer = null;
+            messageField = null;
+            if (call == source && !isChangingConfigurations()) source.setComposingMessage(false);
+            if (!destroyed && call == source && callOptions != null) callOptions.requestFocus();
+        });
+        source.setComposingMessage(true);
+        editor.show();
+        Window window = editor.getWindow();
+        if (window != null) window.setSoftInputMode(android.view.WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_VISIBLE
+                | android.view.WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE);
+        field.requestFocus();
+        field.post(() -> {
+            if (editor.isShowing()) getSystemService(InputMethodManager.class)
+                    .showSoftInput(field, InputMethodManager.SHOW_IMPLICIT);
+        });
+        Button send = editor.getButton(AlertDialog.BUTTON_POSITIVE);
+        send.setOnClickListener(view -> {
+            String message = field.getText().toString().trim();
+            if (message.isEmpty()) return;
+            if (call == source && source.sendText(message)) editor.dismiss();
+            else field.setError(getText(R.string.call_message_error));
+        });
+        field.setOnEditorActionListener((view, action, event) ->
+                action == EditorInfo.IME_ACTION_SEND && send.performClick());
     }
 
     @SuppressWarnings("deprecation")
@@ -1558,6 +1650,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         refreshScheduled = false;
         call = null;
         if (callControlsMenu != null) callControlsMenu.dismiss();
+        if (messageComposer != null) messageComposer.dismiss();
         screenShareRequest = null;
         pendingScreenConsent = null;
         screenshotRequest = false;

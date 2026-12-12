@@ -162,5 +162,14 @@
     <string name="whats_new">ما الجديد</string>
     <string name="whats_new_version">ما الجديد في الإصدار {0}</string>
     <string name="help_voice_examples">«أنهِ هذه المكالمة».&#10;«التقط صورة الآن».&#10;«التقط صورة عندما يظهر وجهي بالكامل».&#10;«التقط لقطة شاشة».&#10;«أخبرني عندما تضيء الشاشة».&#10;«ابحث في الإنترنت عن مكان شراء شيء كهذا».</string>
-    <string name="release_notes">مشاركة المحادثات كنص عادي.&#10;البحث في الإنترنت بأمر صوتي أثناء المكالمة.&#10;تتضمن الشاشة الرئيسية المساعدة والأوامر الصوتية.&#10;عندما تطلب إشعارًا بحدوث أمر معين، يراقب Gemini بصمت ويتحدث عند حدوثه.&#10;تتضمن المساعدة الأوامر الصوتية. يمكن لقارئ الشاشة قراءة المساعدة وسجل التغييرات.</string>
+    <string name="release_notes">يمكنك كتابة الرسائل أثناء المكالمة. يوقف Ctrl+Shift+A الميكروفون ومصدر الفيديو النشط.&#10;يظهر الإصدار المثبت ورابط البريد الإلكتروني للمطوّرة تحت زر الحفظ.</string>
+    <string name="call_message">رسالة إلى Gemini</string>
+    <string name="call_message_send">إرسال</string>
+    <string name="call_message_error">تعذر إرسال الرسالة.</string>
+    <string name="call_disable_media">إيقاف الميكروفون والفيديو</string>
+    <string name="call_disable_media_global">اختصار عام لإيقاف الميكروفون والفيديو</string>
+    <string name="settings_version">أنت تستخدم الإصدار {0}.</string>
+    <string name="settings_author">من تطوير: {0}</string>
+    <string name="settings_email_label">البريد الإلكتروني:</string>
+    <string name="settings_email_error">تعذّر فتح تطبيق البريد الإلكتروني.</string>
 </resources>

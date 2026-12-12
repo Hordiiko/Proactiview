@@ -13,6 +13,8 @@ Proactiview connects blind and low-vision users to Gemini 4 Live. With Proactive
 
 If a device is unavailable, check the permissions for desktop apps in Windows privacy settings. A call stays active when the window is minimized and ends when the window is closed.
 
+Enter a message in **Message to Gemini** during a call. Press Enter or select **Send**.
+
 With the camera on, select **Take photo** or press **Ctrl+Shift+P**. You can also say “Take a photo and name it letter,” “Take a photo when my whole face is in frame,” or “Take a screenshot.” A sound confirms the save. Photo filenames begin with `img`, and screenshot filenames begin with `screen`. Settings lets you control automatic descriptions and date and time separately. The default folder is **Pictures/Proactiview**. Open it or choose a different folder in Settings.
 
 Proactiview checks GitHub at startup and downloads verified updates. **Open update** opens the ZIP. Close the app before replacing the executable in the same folder as your `settings.json`.
@@ -20,7 +22,7 @@ Proactiview checks GitHub at startup and downloads verified updates. **Open upda
 ## Use the keyboard
 
 - **Tab** and **Shift+Tab** move between controls. **Alt+Left Arrow** returns to the previous view.
-- During a call, **Ctrl+Shift+M** toggles the microphone, **Ctrl+Shift+O** the camera, **Ctrl+Shift+P** takes a photo, **Ctrl+Shift+S** toggles screen sharing, and **Ctrl+Shift+H** ends the call.
+- During a call, **Ctrl+Shift+M** toggles the microphone, **Ctrl+Shift+O** the camera, **Ctrl+Shift+P** takes a photo, **Ctrl+Shift+S** toggles screen sharing, **Ctrl+Shift+A** turns off the microphone and the active video source, and **Ctrl+Shift+H** ends the call.
 - In history, **Enter** opens the selected conversation and **Delete** deletes it after confirmation. In Favorites, **Delete** removes it from Favorites. **Shift+F10** opens conversation actions. When selecting multiple entries, **Delete** acts on the checked entries.
 - In a transcript, **Up/Down** moves by line. **Ctrl+Up/Down** moves between messages and announces the message to a screen reader. **Ctrl+Left/Right** moves by word. **Ctrl+Home/End** goes to the start or end. In a saved conversation, **Tab** goes directly from the transcript to **Continue conversation**. Expand **Live transcript** to read the current call.
 - Select **Continue conversation** below a saved transcript to provide Gemini with the latest portion as context. New turns appear in the same history entry.

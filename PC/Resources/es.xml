@@ -162,5 +162,14 @@
     <string name="whats_new">Novedades</string>
     <string name="whats_new_version">Novedades de la versión {0}</string>
     <string name="help_voice_examples">«Termina esta llamada».&#10;«Haz una foto ahora».&#10;«Haz una foto cuando aparezca toda mi cara».&#10;«Haz una captura de pantalla».&#10;«Avísame cuando se ilumine la pantalla».&#10;«Busca en Internet dónde puedo comprar algo así».</string>
-    <string name="release_notes">Comparte conversaciones como texto.&#10;Busca en Internet por voz durante una llamada.&#10;La pantalla de inicio incluye ayuda y comandos de voz.&#10;Si pides un aviso, Gemini observa en silencio y habla cuando ocurre el evento.&#10;La ayuda contiene los comandos de voz. Los lectores de pantalla pueden leer la ayuda y las novedades.</string>
+    <string name="release_notes">Puedes escribir mensajes durante una llamada. Ctrl+Mayús+A apaga el micrófono y la fuente de vídeo activa.&#10;Debajo de Guardar aparecen la versión instalada y el enlace de correo de la autora.</string>
+    <string name="call_message">Mensaje para Gemini</string>
+    <string name="call_message_send">Enviar</string>
+    <string name="call_message_error">No se pudo enviar el mensaje.</string>
+    <string name="call_disable_media">Apagar el micrófono y el vídeo</string>
+    <string name="call_disable_media_global">Atajo global para apagar el micrófono y el vídeo</string>
+    <string name="settings_version">Estás usando la versión {0}.</string>
+    <string name="settings_author">Creado por: {0}</string>
+    <string name="settings_email_label">Correo electrónico:</string>
+    <string name="settings_email_error">No se pudo abrir una aplicación de correo.</string>
 </resources>

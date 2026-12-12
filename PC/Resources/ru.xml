@@ -162,5 +162,14 @@
     <string name="whats_new">Что нового</string>
     <string name="whats_new_version">Что нового в версии {0}</string>
     <string name="help_voice_examples">«Заверши разговор».&#10;«Сделай фото сейчас».&#10;«Сделай фото, когда всё моё лицо будет видно».&#10;«Сделай снимок экрана».&#10;«Сообщи, когда экран загорится».&#10;«Найди в интернете, где можно купить что-то похожее».</string>
-    <string name="release_notes">Можно делиться разговорами в виде текста.&#10;Поиск в интернете по голосовой команде во время звонка.&#10;На главном экране есть справка и голосовые команды.&#10;Если вы просите уведомить о событии, Gemini наблюдает молча и сообщает, когда оно происходит.&#10;В справке перечислены голосовые команды. Справку и список изменений можно читать с экранным диктором.</string>
+    <string name="release_notes">Во время звонка можно писать сообщения. Ctrl+Shift+A выключает микрофон и активный источник видео.&#10;Под кнопкой «Сохранить» указаны установленная версия и ссылка на почту автора.</string>
+    <string name="call_message">Сообщение для Gemini</string>
+    <string name="call_message_send">Отправить</string>
+    <string name="call_message_error">Не удалось отправить сообщение.</string>
+    <string name="call_disable_media">Выключить микрофон и видео</string>
+    <string name="call_disable_media_global">Глобальное сочетание для выключения микрофона и видео</string>
+    <string name="settings_version">Вы используете версию {0}.</string>
+    <string name="settings_author">Автор: {0}</string>
+    <string name="settings_email_label">Электронная почта:</string>
+    <string name="settings_email_error">Не удалось открыть почтовое приложение.</string>
 </resources>

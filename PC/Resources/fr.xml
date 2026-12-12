@@ -162,5 +162,14 @@
     <string name="whats_new">Nouveautés</string>
     <string name="whats_new_version">Nouveautés de la version {0}</string>
     <string name="help_voice_examples">« Termine cet appel. »&#10;« Prends une photo maintenant. »&#10;« Prends une photo quand tout mon visage est dans le cadre. »&#10;« Fais une capture d’écran. »&#10;« Préviens-moi quand l’écran s’allume. »&#10;« Cherche sur Internet où je peux acheter quelque chose comme ça. »</string>
-    <string name="release_notes">Partage des conversations en texte brut.&#10;Recherche Internet sur commande vocale pendant un appel.&#10;L’écran d’accueil donne accès à l’aide et aux commandes vocales.&#10;Si vous demandez une notification, Gemini observe en silence et parle quand l’événement se produit.&#10;L’aide contient les commandes vocales. Les lecteurs d’écran peuvent lire l’aide et les notes de version.</string>
+    <string name="release_notes">Vous pouvez écrire pendant un appel. Ctrl+Maj+A coupe le micro et la source vidéo active.&#10;Sous Enregistrer figurent la version installée et le lien e-mail de la créatrice.</string>
+    <string name="call_message">Message à Gemini</string>
+    <string name="call_message_send">Envoyer</string>
+    <string name="call_message_error">Impossible d’envoyer le message.</string>
+    <string name="call_disable_media">Couper le micro et la vidéo</string>
+    <string name="call_disable_media_global">Raccourci global pour couper le micro et la vidéo</string>
+    <string name="settings_version">Vous utilisez la version {0}.</string>
+    <string name="settings_author">Créé par : {0}</string>
+    <string name="settings_email_label">E-mail :</string>
+    <string name="settings_email_error">Impossible d’ouvrir une application de messagerie.</string>
 </resources>

@@ -50,6 +50,7 @@ internal sealed class GeminiLive(string apiKey, string instruction, string voice
     private readonly object gate = new();
     private readonly SemaphoreSlim sendingGate = new(1);
     private Channel<Media>? channel;
+    private (ClientWebSocket Socket, CancellationToken Token)? textConnection;
     private int microphone;
     private int camera;
     private int queued;
@@ -84,6 +85,29 @@ internal sealed class GeminiLive(string apiKey, string instruction, string voice
     public int ReplaceCamera()
     {
         lock (gate) return ++camera;
+    }
+
+    public (int Microphone, int Camera) PauseInputs()
+    {
+        lock (gate) return (ReplaceMicrophone(), ReplaceCamera());
+    }
+
+    public async Task<bool> SendTextAsync(string message)
+    {
+        (ClientWebSocket Socket, CancellationToken Token) connection;
+        lock (gate)
+        {
+            if (channel is null || textConnection is not { } current) return false;
+            connection = current;
+        }
+        try
+        {
+            return await SendAsync(connection.Socket, new { realtimeInput = new { text = message } }, connection.Token);
+        }
+        catch (Exception ex) when (ex is OperationCanceledException or WebSocketException or InvalidOperationException)
+        {
+            return false;
+        }
     }
 
     public void SendAudio(int device, ReadOnlySpan<byte> pcm) => Enqueue(Kind.Audio, device, pcm);
@@ -175,7 +199,11 @@ internal sealed class GeminiLive(string apiKey, string instruction, string voice
                     if (turns.Length > 0)
                         await SendAsync(socket, new { clientContent = new { turns, turnComplete = true } }, lifetime.Token);
                     lifetime.CancelAfter(Timeout.InfiniteTimeSpan);
-                    lock (gate) channel = pending;
+                    lock (gate)
+                    {
+                        channel = pending;
+                        textConnection = (socket, lifetime.Token);
+                    }
                     ready = true;
                     sending = SendMediaAsync(socket, pending.Reader, lifetime);
                     Ready?.Invoke();
@@ -233,6 +261,7 @@ internal sealed class GeminiLive(string apiKey, string instruction, string voice
             lock (gate)
             {
                 channel = null;
+                textConnection = null;
                 queued = 0;
                 sentAudio = false;
             }
@@ -275,16 +304,16 @@ internal sealed class GeminiLive(string apiKey, string instruction, string voice
                 var data = Convert.ToBase64String(item.Data);
                 if (item.Kind == Kind.Audio)
                 {
-                    await SendAsync(socket, new { realtimeInput = new { audio = new { mimeType = "audio/pcm;rate=16000", data } } },
-                        lifetime.Token);
+                    if (!await SendAsync(socket, new { realtimeInput = new { audio = new { mimeType = "audio/pcm;rate=16000", data } } },
+                        lifetime.Token, () => IsCurrent(item))) continue;
                     if (audioDevice == item.Device) continue;
                     audioDevice = item.Device;
                     FirstAudioSent?.Invoke(audioDevice);
                 }
                 else
                 {
-                    await SendAsync(socket, new { realtimeInput = new { video = new { mimeType = "image/jpeg", data } } },
-                        lifetime.Token);
+                    if (!await SendAsync(socket, new { realtimeInput = new { video = new { mimeType = "image/jpeg", data } } },
+                        lifetime.Token, () => IsCurrent(item))) continue;
                     if (videoDevice == item.Device) continue;
                     videoDevice = item.Device;
                     FirstVideoSent?.Invoke(videoDevice);
@@ -298,11 +327,21 @@ internal sealed class GeminiLive(string apiKey, string instruction, string voice
         }
     }
 
-    private async Task SendAsync(ClientWebSocket socket, object value, CancellationToken cancellation)
+    private bool IsCurrent(Media item)
+    {
+        lock (gate) return channel is not null && item.Device == (item.Kind == Kind.Audio ? microphone : camera);
+    }
+
+    private async Task<bool> SendAsync(ClientWebSocket socket, object value, CancellationToken cancellation, Func<bool>? sendIf = null)
     {
         var buffer = JsonSerializer.SerializeToUtf8Bytes(value);
         await sendingGate.WaitAsync(cancellation);
-        try { await socket.SendAsync(buffer.AsMemory(), WebSocketMessageType.Text, true, cancellation); }
+        try
+        {
+            if (sendIf?.Invoke() == false) return false;
+            await socket.SendAsync(buffer.AsMemory(), WebSocketMessageType.Text, true, cancellation);
+            return true;
+        }
         finally { sendingGate.Release(); }
     }
 

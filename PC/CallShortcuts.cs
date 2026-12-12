@@ -7,7 +7,7 @@ using System.Windows.Interop;
 
 namespace Proactiview;
 
-internal enum CallAction { Microphone, Camera, HangUp, ScreenShare, TakePhoto }
+internal enum CallAction { Microphone, Camera, HangUp, ScreenShare, TakePhoto, DisableMedia }
 
 internal readonly record struct CallShortcut(
     [property: JsonConverter(typeof(JsonStringEnumConverter<Key>))] Key Key,
@@ -87,6 +87,9 @@ internal sealed record CallShortcuts
     private static readonly CallShortcut[] PhotoDefaults =
         [new(Key.P, DefaultModifiers), new(Key.P, DefaultModifiers | ModifierKeys.Alt),
             new(Key.F10, DefaultModifiers), new(Key.F11, DefaultModifiers), new(Key.F12, DefaultModifiers)];
+    private static readonly CallShortcut[] DisableMediaDefaults =
+        [new(Key.A, DefaultModifiers), new(Key.A, DefaultModifiers | ModifierKeys.Alt),
+            new(Key.F5, DefaultModifiers), new(Key.F6, DefaultModifiers), new(Key.F7, DefaultModifiers), new(Key.F4, DefaultModifiers)];
     public static readonly CallShortcuts Defaults = new();
     public static readonly CallAction[] Actions = Enum.GetValues<CallAction>();
 
@@ -95,6 +98,7 @@ internal sealed record CallShortcuts
     public CallShortcut HangUp { get; init; } = new(Key.H, DefaultModifiers);
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public CallShortcut? ScreenShare { get; init; }
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public CallShortcut? Photo { get; init; }
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public CallShortcut? DisableMedia { get; init; }
 
     [JsonIgnore]
     public CallShortcut ScreenBinding => ScreenShare ?? ScreenDefaults.First(candidate =>
@@ -103,6 +107,11 @@ internal sealed record CallShortcuts
     [JsonIgnore]
     public CallShortcut PhotoBinding => Photo ?? PhotoDefaults.First(candidate => !SameChord(candidate, Microphone)
         && !SameChord(candidate, Camera) && !SameChord(candidate, HangUp) && !SameChord(candidate, ScreenBinding));
+
+    [JsonIgnore]
+    public CallShortcut DisableMediaBinding => DisableMedia ?? DisableMediaDefaults.First(candidate => !SameChord(candidate, Microphone)
+        && !SameChord(candidate, Camera) && !SameChord(candidate, HangUp) && !SameChord(candidate, ScreenBinding)
+        && !SameChord(candidate, PhotoBinding));
 
     private static bool SameChord(CallShortcut left, CallShortcut right) =>
         left.Key == right.Key && left.Modifiers == right.Modifiers;
@@ -114,6 +123,7 @@ internal sealed record CallShortcuts
         CallAction.HangUp => HangUp,
         CallAction.ScreenShare => ScreenBinding,
         CallAction.TakePhoto => PhotoBinding,
+        CallAction.DisableMedia => DisableMediaBinding,
         _ => throw new ArgumentOutOfRangeException(nameof(action))
     };
 

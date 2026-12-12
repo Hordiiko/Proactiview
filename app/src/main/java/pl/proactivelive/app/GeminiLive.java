@@ -247,9 +247,15 @@ final class GeminiLive {
         }
     }
 
+    boolean sendText(String text) {
+        synchronized (mediaLock) {
+            return ready && socket != null && socket.send(json("realtimeInput", json("text", text)).toString());
+        }
+    }
+
     boolean audio(int token, byte[] data, int length) {
         synchronized (mediaLock) {
-            if (ready && token == microphoneToken && socket.queueSize() < 128 * 1024) {
+            if (ready && length > 0 && token == microphoneToken && socket.queueSize() < 128 * 1024) {
                 boolean queued = sendMedia("audio", "audio/pcm;rate=16000", data, length);
                 sentAudio |= queued;
                 return queued;
@@ -260,7 +266,7 @@ final class GeminiLive {
 
     void video(int token, byte[] jpeg) {
         synchronized (mediaLock) {
-            if (ready && token == cameraToken && socket.queueSize() < 32 * 1024) {
+            if (ready && jpeg.length > 0 && token == cameraToken && socket.queueSize() < 32 * 1024) {
                 sendMedia("video", "image/jpeg", jpeg, jpeg.length);
             }
         }

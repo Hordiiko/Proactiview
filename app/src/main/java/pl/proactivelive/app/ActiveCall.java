@@ -88,6 +88,7 @@ final class ActiveCall implements GeminiLive.Listener {
     private volatile int screenToken;
     private String apiKey;
     private MediaBeforePause paused;
+    private boolean composingMessage;
     private boolean restoreFlashlight;
     private boolean startupLightAllowed = true;
     private boolean savingPhoto;
@@ -149,6 +150,34 @@ final class ActiveCall implements GeminiLive.Listener {
         return paused != null;
     }
 
+    void setComposingMessage(boolean composing) {
+        if (closed || composingMessage == composing) return;
+        composingMessage = composing;
+        if (composing) {
+            cancelScreenshot("The user is composing a message");
+            if (wantsCamera()) {
+                restoreFlashlight |= camera != null && camera.lightOn();
+                stopCamera();
+                cameraState = MediaState.STARTING;
+            }
+        } else if (connected && wantsCamera() && camera == null) {
+            restoreFlashlight |= flashlightOn();
+            startCamera();
+        }
+        updateScreenPause();
+        listener.onStateChanged();
+    }
+
+    boolean sendText(String message) {
+        if (closed || !connected || !gemini.sendText(message)) return false;
+        userText.setLength(0);
+        userPosition = -1;
+        onTranscript(false, message);
+        userText.setLength(0);
+        userPosition = -1;
+        return true;
+    }
+
     void toggleMediaPause() {
         if (closed) return;
         if (isMediaPaused()) {
@@ -158,13 +187,10 @@ final class ActiveCall implements GeminiLive.Listener {
         paused = new MediaBeforePause(wantsMicrophone(), wantsCamera(), flashlightOn() || restoreFlashlight);
         cancelScreenshot("The call inputs were paused");
         restoreFlashlight = false;
-        if (screenFeed != null) {
-            try { screenFeed.setPaused(true); }
-            catch (RuntimeException error) { stopScreenSharing(false); }
-        }
         GeminiLive.MediaTokens tokens = gemini.pauseInputs();
         microphoneToken = tokens.microphone();
         cameraToken = tokens.camera();
+        updateScreenPause();
         microphoneState = MediaState.OFF;
         cameraState = MediaState.OFF;
         microphoneEnableCue = false;
@@ -187,11 +213,7 @@ final class ActiveCall implements GeminiLive.Listener {
         listener.onMediaNotice(R.string.call_media_resumed);
         if (connected && wantsMicrophone()) startMicrophone();
         if (connected && wantsCamera()) startCamera();
-        if (screenFeed != null) {
-            screenToken = gemini.replaceCamera();
-            try { screenFeed.setPaused(false); }
-            catch (RuntimeException error) { stopScreenSharing(false); }
-        }
+        updateScreenPause();
         if (!wantsCamera()) restoreLight();
         listener.onStateChanged();
     }
@@ -246,8 +268,8 @@ final class ActiveCall implements GeminiLive.Listener {
 
     @Override
     public void onCaptureRequested(boolean screenshot, String name, boolean userNamed, Consumer<CallPhoto.Result> complete) {
-        if (!canEndByVoice()) {
-            complete.accept(CallPhoto.Result.failed("Live voice input is paused or unavailable"));
+        if (!canEndByVoice() || composingMessage) {
+            complete.accept(CallPhoto.Result.failed("Live capture is paused or unavailable"));
             return;
         }
         if (screenshot && screenFeed == null) {
@@ -268,7 +290,7 @@ final class ActiveCall implements GeminiLive.Listener {
     }
 
     boolean canTakePhoto() {
-        return !closed && connected && cameraState == MediaState.ON && !savingPhoto;
+        return !closed && connected && !composingMessage && cameraState == MediaState.ON && !savingPhoto;
     }
 
     void takePhoto() {
@@ -327,9 +349,9 @@ final class ActiveCall implements GeminiLive.Listener {
         });
     }
 
-    boolean canShareScreen() { return !closed && connected && !isMediaPaused() && pendingScreenshot == null; }
+    boolean canShareScreen() { return !closed && connected && !isMediaPaused() && !composingMessage && pendingScreenshot == null; }
 
-    boolean canCaptureScreenshot() { return canEndByVoice() && pendingScreenshot != null && !isMediaPaused(); }
+    boolean canCaptureScreenshot() { return canEndByVoice() && pendingScreenshot != null && !isMediaPaused() && !composingMessage; }
 
     boolean isSharingScreen() { return screenFeed != null; }
 
@@ -395,6 +417,14 @@ final class ActiveCall implements GeminiLive.Listener {
         sounds.play(CallSounds.Cue.ENABLE);
         listener.onStateChanged();
         return true;
+    }
+
+    private void updateScreenPause() {
+        if (screenFeed == null) return;
+        boolean suspend = isMediaPaused() || composingMessage;
+        if (!suspend) screenToken = gemini.replaceCamera();
+        try { screenFeed.setPaused(suspend); }
+        catch (RuntimeException error) { stopScreenSharing(false); }
     }
 
     void stopScreenSharing(boolean cue) {
@@ -464,6 +494,7 @@ final class ActiveCall implements GeminiLive.Listener {
     }
 
     private void startCamera() {
+        if (composingMessage) return;
         flashlight.releaseForCamera();
         int token = cameraToken = gemini.replaceCamera();
         Runnable unavailable = () -> {
