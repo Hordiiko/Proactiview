@@ -13,6 +13,7 @@
     <string name="voice_save">Guardar voz</string>
     <string name="echo_protection">Protección adicional contra el eco</string>
     <string name="echo_protection_info">Si Gemini se interrumpe a sí mismo, activa esta opción para la próxima llamada. La aplicación pausa el envío de audio del micrófono mientras habla Gemini y lo reanuda al terminar.</string>
+    <string name="allow_google_search">Permitir búsquedas en Google</string>
     <string name="api_settings">Clave de API</string>
     <string name="key_missing">Introduce una clave de API de Gemini para iniciar una conversación.</string>
     <string name="key_field">Clave de API de Gemini</string>
@@ -162,7 +163,7 @@
     <string name="whats_new">Novedades</string>
     <string name="whats_new_version">Novedades de la versión {0}</string>
     <string name="help_voice_examples">«Termina esta llamada».&#10;«Haz una foto ahora».&#10;«Haz una foto cuando aparezca toda mi cara».&#10;«Haz una captura de pantalla».&#10;«Avísame cuando se ilumine la pantalla».&#10;«Busca en Internet dónde puedo comprar algo así».</string>
-    <string name="release_notes">Puedes escribir mensajes durante una llamada. Ctrl+Mayús+A apaga el micrófono y la fuente de vídeo activa.&#10;Debajo de Guardar aparecen la versión instalada y el enlace de correo de la autora.</string>
+    <string name="release_notes">Los ajustes ahora permiten activar o desactivar las búsquedas en Google. Si desactivas esta opción, es posible que recibas respuestas más rápido en las conversaciones nuevas.</string>
     <string name="call_message">Mensaje para Gemini</string>
     <string name="call_message_send">Enviar</string>
     <string name="call_message_error">No se pudo enviar el mensaje.</string>

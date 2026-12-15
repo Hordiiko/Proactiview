@@ -11,7 +11,7 @@
     <string name="help_voice">Comandos de voz durante a chamada</string>
     <string name="help_voice_examples">«Encerre esta chamada.»\n«Tire uma foto agora.»\n«Tire uma foto quando todo o meu rosto estiver no quadro.»\n«Faça uma captura de tela.»\n«Avise quando a tela se iluminar.»\n«Pesquise na internet onde posso comprar algo assim.»</string>
     <string name="help_voice_light">«Ligue a lanterna.»\n«Desligue a lanterna.»</string>
-    <string name="release_notes">Escreva mensagens durante a chamada. O vídeo da câmera ou da tela fica em pausa enquanto o editor está aberto.\nA sensibilidade baixa exige agitar o telefone com mais força. O gesto também pausa e retoma o compartilhamento de tela.\nAbaixo de Salvar aparecem a versão instalada e o link de e-mail da autora.</string>
+    <string name="release_notes">As configurações agora permitem ativar ou desativar as pesquisas no Google. Ao desativar essa opção, você pode receber respostas mais rapidamente em novas conversas.</string>
     <string name="call_message_open">Escrever uma mensagem</string>
     <string name="call_message">Mensagem para Gemini</string>
     <string name="call_message_send">Enviar</string>

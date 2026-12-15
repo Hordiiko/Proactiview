@@ -77,7 +77,7 @@ internal sealed class LiveCall
         Conversation = previous is null ? Conversation.New() : previous with { Transcript = [.. previous.Transcript] };
         live = new GeminiLive(apiKey, instruction + "\n\nVideo may show the Windows desktop. When it does, "
             + "describe the relevant window or control by its label and location in the user's language.",
-            settings.Voice, Conversation.Transcript.ToArray());
+            settings.Voice, Conversation.Transcript.ToArray(), allowGoogleSearch: settings.AllowGoogleSearch);
         live.Ready += () => OnUi(Ready);
         live.Reconnecting += () => OnUi(Reconnecting);
         live.FirstAudioSent += token => OnUi(() => AudioSent(token));

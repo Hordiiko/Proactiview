@@ -11,7 +11,7 @@
     <string name="help_voice">Commandes vocales pendant un appel</string>
     <string name="help_voice_examples">« Termine cet appel. »\n« Prends une photo maintenant. »\n« Prends une photo quand tout mon visage est dans le cadre. »\n« Fais une capture d’écran. »\n« Préviens-moi quand l’écran s’allume. »\n« Cherche sur Internet où je peux acheter quelque chose comme ça. »</string>
     <string name="help_voice_light">« Allume la lampe. »\n« Éteins la lampe. »</string>
-    <string name="release_notes">Vous pouvez écrire pendant un appel. La caméra ou le partage d’écran est mis en pause pendant la saisie.\nUne sensibilité faible demande de secouer le téléphone plus fort. Le geste met aussi le partage d’écran en pause et permet de le reprendre.\nSous Enregistrer figurent la version installée et le lien e-mail de la créatrice.</string>
+    <string name="release_notes">Vous pouvez désormais autoriser la recherche Google dans les paramètres. Désactiver cette option peut réduire le délai de réponse dans les nouvelles conversations.</string>
     <string name="call_message_open">Écrire un message</string>
     <string name="call_message">Message à Gemini</string>
     <string name="call_message_send">Envoyer</string>

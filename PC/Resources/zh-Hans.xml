@@ -13,6 +13,7 @@
     <string name="voice_save">保存语音</string>
     <string name="echo_protection">额外的回声防护</string>
     <string name="echo_protection_info">如果 Gemini 反复打断自己的话，请在下次通话前开启此选项。Gemini 说话时，应用会暂停传输麦克风音频，等它说完后再恢复。</string>
+    <string name="allow_google_search">允许使用 Google 搜索</string>
     <string name="api_settings">API 密钥</string>
     <string name="key_missing">请输入 Gemini API 密钥才能开始对话。</string>
     <string name="key_field">Gemini API 密钥</string>
@@ -162,7 +163,7 @@
     <string name="whats_new">更新内容</string>
     <string name="whats_new_version">{0} 版更新内容</string>
     <string name="help_voice_examples">“结束这次通话。”&#10;“现在拍张照片。”&#10;“等我的整张脸都在画面里时拍照。”&#10;“截屏。”&#10;“屏幕亮起来时告诉我。”&#10;“在网上查一下哪里可以买到这样的东西。”</string>
-    <string name="release_notes">通话中可以撰写消息。Ctrl+Shift+A 可关闭麦克风和当前的视频源。&#10;设置的保存按钮下方显示已安装的版本和作者的电子邮件链接。</string>
+    <string name="release_notes">现在可在设置中允许或禁用 Google 搜索。关闭此选项后，您在新对话中可能会更快收到回复。</string>
     <string name="call_message">发给 Gemini 的消息</string>
     <string name="call_message_send">发送</string>
     <string name="call_message_error">无法发送消息。</string>

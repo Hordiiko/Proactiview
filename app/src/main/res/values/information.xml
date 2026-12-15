@@ -11,7 +11,7 @@
     <string name="help_voice">Voice commands during a call</string>
     <string name="help_voice_examples">“End this call.”\n“Take a photo now.”\n“Take a photo when my whole face is in the frame.”\n“Take a screenshot.”\n“Tell me when the screen lights up.”\n“Search the web for where I can buy something like this.”</string>
     <string name="help_voice_light">“Turn the flashlight on.”\n“Turn the flashlight off.”</string>
-    <string name="release_notes">Write messages during a call. Camera or screen video pauses while the editor is open.\nLow shake sensitivity requires a firmer shake. Screen sharing pauses and resumes with the gesture.\nSettings shows the installed version and the author’s email link below Save.</string>
+    <string name="release_notes">Settings now includes Allow Google Search. Turning off this option may help you receive replies faster in new conversations.</string>
     <string name="call_message_open">Write a message</string>
     <string name="call_message">Message to Gemini</string>
     <string name="call_message_send">Send</string>

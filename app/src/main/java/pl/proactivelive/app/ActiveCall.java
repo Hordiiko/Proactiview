@@ -94,7 +94,7 @@ final class ActiveCall implements GeminiLive.Listener {
     private boolean savingPhoto;
 
     ActiveCall(Context context, ExecutorService storage, String instruction, String voiceName,
-               boolean echoProtection, boolean microphoneAllowed,
+               boolean echoProtection, boolean allowGoogleSearch, boolean microphoneAllowed,
                boolean cameraAllowed, HistoryStore.Conversation conversation,
                List<HistoryStore.Entry> history, Listener listener) {
         this.context = context;
@@ -106,7 +106,7 @@ final class ActiveCall implements GeminiLive.Listener {
         transcript = new ArrayList<>(history);
         microphoneState = microphoneAllowed ? MediaState.STARTING : MediaState.OFF;
         cameraState = cameraAllowed ? MediaState.STARTING : MediaState.OFF;
-        gemini = new GeminiLive(instruction, voiceName, history, this);
+        gemini = new GeminiLive(instruction, voiceName, history, allowGoogleSearch, this);
         sounds = CallSounds.get(context);
         flashlight = new PhoneFlashlight(context, main, listener::onStateChanged);
     }

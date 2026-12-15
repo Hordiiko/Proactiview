@@ -10,6 +10,7 @@
     <string name="voice_preview_error">Nie udało się odtworzyć próbki głosu. Sprawdź połączenie z internetem.</string>
     <string name="echo_protection">Dodatkowa ochrona przed echem</string>
     <string name="echo_protection_info">Jeśli Gemini przerywa własne wypowiedzi, włącz tę opcję przed następną rozmową. Aplikacja wstrzyma przesyłanie dźwięku z mikrofonu, gdy Gemini mówi, i wznowi je po wypowiedzi.</string>
+    <string name="allow_google_search">Zezwalaj na wyszukiwanie w Google</string>
     <string name="api_settings">Klucz API</string>
     <string name="key_missing">Wprowadź klucz API Gemini, aby rozpocząć rozmowę.</string>
     <string name="key_field">Klucz API Gemini</string>

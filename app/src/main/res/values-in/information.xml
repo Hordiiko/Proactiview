@@ -11,7 +11,7 @@
     <string name="help_voice">Perintah suara saat panggilan</string>
     <string name="help_voice_examples">“Akhiri panggilan ini.”\n“Ambil foto sekarang.”\n“Ambil foto saat seluruh wajah saya terlihat.”\n“Ambil tangkapan layar.”\n“Beri tahu saya saat layar menyala.”\n“Cari di internet tempat membeli barang seperti ini.”</string>
     <string name="help_voice_light">“Nyalakan senter.”\n“Matikan senter.”</string>
-    <string name="release_notes">Tulis pesan saat panggilan. Video kamera atau layar dijeda selama editor terbuka.\nSensitivitas rendah memerlukan guncangan yang lebih kuat. Gestur ini juga menjeda dan melanjutkan berbagi layar.\nVersi terpasang dan tautan email pembuat tampil di bawah Simpan.</string>
+    <string name="release_notes">Setelan kini menyediakan opsi untuk mengizinkan penelusuran Google. Menonaktifkan opsi ini dapat membantu Anda menerima jawaban lebih cepat dalam percakapan baru.</string>
     <string name="call_message_open">Tulis pesan</string>
     <string name="call_message">Pesan untuk Gemini</string>
     <string name="call_message_send">Kirim</string>

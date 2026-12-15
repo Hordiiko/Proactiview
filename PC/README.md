@@ -33,6 +33,7 @@ Proactiview checks GitHub at startup and downloads verified updates. **Open upda
 - Edit the system instruction for the selected language. **Restore default** fills in the default instruction. **Save** applies the changes.
 - Open **Keyboard shortcuts during calls** to change the key combinations or make individual shortcuts global.
 - If Gemini repeatedly interrupts itself, enable **Extra echo protection** before the next call. The app pauses microphone transmission while Gemini speaks.
+- Clear **Allow Google Search** and save to turn off searching in new conversations. This may reduce the time it takes to receive a reply.
 - **Check credit balance in Google AI Studio** opens the billing page. [Gemini API billing](https://aistudio.google.com/docs/billing)
 - Use **Create Start menu call shortcut** to launch `Proactiview.exe --call` from Start. Create the shortcut again if you move the app.
 

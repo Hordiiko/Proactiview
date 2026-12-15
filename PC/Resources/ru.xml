@@ -13,6 +13,7 @@
     <string name="voice_save">Сохранить голос</string>
     <string name="echo_protection">Дополнительная защита от эха</string>
     <string name="echo_protection_info">Если Gemini прерывает собственную речь, включите эту настройку перед следующим разговором. Приложение приостановит передачу звука с микрофона, пока говорит Gemini, и возобновит её после ответа.</string>
+    <string name="allow_google_search">Разрешить поиск в Google</string>
     <string name="api_settings">Ключ API</string>
     <string name="key_missing">Чтобы начать разговор, введите ключ API Gemini.</string>
     <string name="key_field">Ключ API Gemini</string>
@@ -162,7 +163,7 @@
     <string name="whats_new">Что нового</string>
     <string name="whats_new_version">Что нового в версии {0}</string>
     <string name="help_voice_examples">«Заверши разговор».&#10;«Сделай фото сейчас».&#10;«Сделай фото, когда всё моё лицо будет видно».&#10;«Сделай снимок экрана».&#10;«Сообщи, когда экран загорится».&#10;«Найди в интернете, где можно купить что-то похожее».</string>
-    <string name="release_notes">Во время звонка можно писать сообщения. Ctrl+Shift+A выключает микрофон и активный источник видео.&#10;Под кнопкой «Сохранить» указаны установленная версия и ссылка на почту автора.</string>
+    <string name="release_notes">В настройках появилась возможность разрешать поиск в Google. Если отключить эту опцию, ответы в новых разговорах могут приходить быстрее.</string>
     <string name="call_message">Сообщение для Gemini</string>
     <string name="call_message_send">Отправить</string>
     <string name="call_message_error">Не удалось отправить сообщение.</string>

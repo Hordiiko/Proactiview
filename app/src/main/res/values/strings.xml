@@ -12,6 +12,7 @@
     <string name="voice_preview_error">Could not play the voice sample. Check your internet connection.</string>
     <string name="echo_protection">Extra echo protection</string>
     <string name="echo_protection_info">If Gemini keeps interrupting itself, enable this for the next call. The app pauses microphone transmission while Gemini speaks, then resumes it.</string>
+    <string name="allow_google_search">Allow Google Search</string>
     <string name="api_settings">API key</string>
     <string name="key_missing">Enter a Gemini API key to start a conversation.</string>
     <string name="key_field">Gemini API key</string>

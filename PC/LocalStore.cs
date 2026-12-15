@@ -16,6 +16,7 @@ internal sealed record Settings
     public bool FriendlyCaptureNames { get; init; } = true;
     public bool CaptureNameDateTime { get; init; } = true;
     [JsonRequired] public bool EchoProtection { get; init; }
+    public bool AllowGoogleSearch { get; init; } = true;
     public bool WelcomeCompleted { get; init; }
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? LastRunVersion { get; init; }
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public CallShortcuts? CallShortcuts { get; init; }
@@ -135,6 +136,8 @@ internal sealed class LocalStore
             {
                 ApiKey = importedSettings.TryGetProperty("apiKey", out _)
                     ? incoming.Settings.ApiKey : current.Settings.ApiKey,
+                AllowGoogleSearch = importedSettings.TryGetProperty("allowGoogleSearch", out _)
+                    ? incoming.Settings.AllowGoogleSearch : current.Settings.AllowGoogleSearch,
                 CallShortcuts = incoming.Settings.CallShortcuts ?? current.Settings.CallShortcuts,
                 CaptureFolder = current.Settings.CaptureFolder,
                 LastRunVersion = current.Settings.LastRunVersion,

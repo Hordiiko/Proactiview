@@ -11,7 +11,7 @@
     <string name="help_voice">Polecenia głosowe podczas rozmowy</string>
     <string name="help_voice_examples">„Zakończ rozmowę”.\n„Zrób zdjęcie teraz”.\n„Zrób zdjęcie, gdy cała moja twarz będzie w kadrze”.\n„Zrób zrzut ekranu”.\n„Daj znać, kiedy ekran się rozjaśni”.\n„Zobacz w internecie, gdzie mogę kupić coś takiego”.</string>
     <string name="help_voice_light">„Włącz latarkę”.\n„Wyłącz latarkę”.</string>
-    <string name="release_notes">Możesz pisać wiadomości podczas rozmowy. Obraz z kamery lub udostępnianego ekranu jest wstrzymany, gdy edytor jest otwarty.\nNiska czułość wymaga mocniejszego potrząśnięcia. Gest wstrzymuje i wznawia także udostępnianie ekranu.\nPod przyciskiem Zapisz znajdziesz numer zainstalowanej wersji i link do adresu e-mail autorki.</string>
+    <string name="release_notes">W ustawieniach jest teraz opcja „Zezwalaj na wyszukiwanie w Google”. Jej wyłączenie może przyspieszyć otrzymywanie odpowiedzi w nowych rozmowach.</string>
     <string name="call_message_open">Napisz wiadomość</string>
     <string name="call_message">Wiadomość do Gemini</string>
     <string name="call_message_send">Wyślij</string>

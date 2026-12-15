@@ -78,11 +78,12 @@ internal sealed partial class MainWindow
         {
             Text = strings["echo_protection_info"], TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 0, 0, 10)
         });
+        var googleSearch = SettingsCheckBox("allow_google_search", settings.AllowGoogleSearch);
         var enterActions = new HashSet<Button> { voiceButton };
         var callShortcuts = EditCallShortcuts(content, enterActions);
         var captureFolder = settings.CaptureFolder;
-        var friendlyNames = CaptureOption("capture_friendly_names", settings.FriendlyCaptureNames);
-        var dateInName = CaptureOption("capture_date_name", settings.CaptureNameDateTime);
+        var friendlyNames = SettingsCheckBox("capture_friendly_names", settings.FriendlyCaptureNames);
+        var dateInName = SettingsCheckBox("capture_date_name", settings.CaptureNameDateTime);
         var openFolder = Button("capture_open", OpenCaptures);
         var changeFolder = Button("capture_change", ChangeCaptures);
         var resetFolder = Button("capture_default", () =>
@@ -158,7 +159,7 @@ internal sealed partial class MainWindow
         Display(layout, focusKey ? key : goBack, Leave, Leave);
         confirmSettingsExit = ConfirmExit;
 
-        CheckBox CaptureOption(string keyName, bool initial)
+        CheckBox SettingsCheckBox(string keyName, bool initial)
         {
             var option = new CheckBox { Content = strings[keyName], IsChecked = initial, Margin = new Thickness(0, 4, 0, 4) };
             AutomationProperties.SetName(option, strings[keyName]);
@@ -219,6 +220,7 @@ internal sealed partial class MainWindow
             {
                 ApiKey = value, Voice = selectedVoice,
                 Language = (string)languagePicker.SelectedValue, EchoProtection = echo.IsChecked == true,
+                AllowGoogleSearch = googleSearch.IsChecked == true,
                 Prompts = new(prompts), CallShortcuts = callShortcuts(), CaptureFolder = captureFolder,
                 FriendlyCaptureNames = friendlyNames.IsChecked == true, CaptureNameDateTime = dateInName.IsChecked == true,
                 WelcomeCompleted = settings.WelcomeCompleted || settings.ApiKey.Length != 0 || value.Length != 0
@@ -230,6 +232,7 @@ internal sealed partial class MainWindow
             var oldShortcuts = saved.CallShortcuts ?? CallShortcuts.Defaults;
             return draft.ApiKey != saved.ApiKey || draft.Voice != saved.Voice || draft.Language != saved.Language
                 || draft.EchoProtection != saved.EchoProtection || draft.CaptureFolder != saved.CaptureFolder
+                || draft.AllowGoogleSearch != saved.AllowGoogleSearch
                 || draft.FriendlyCaptureNames != saved.FriendlyCaptureNames || draft.CaptureNameDateTime != saved.CaptureNameDateTime
                 || draft.Prompts.Count != saved.Prompts.Count
                 || draft.Prompts.Any(prompt => saved.Prompts.GetValueOrDefault(prompt.Key) != prompt.Value)

@@ -23,7 +23,7 @@ On Android and Windows, **Share conversation** sends the saved transcript as pla
 
 To type during a call, choose **Write a message** under **More conversation controls** on Android. You can also use its screen reader action. Android pauses camera or screen video while the message editor is open. On Windows, use **Message to Gemini** in the call screen and press Enter or **Send**.
 
-During an Android or Windows call, say “Search the web for where I can buy something like this.” Gemini can use a description of the item in the camera view to search for it. Help shows an example in your interface language.
+During an Android or Windows call, say “Search the web for where I can buy something like this.” Gemini can use a description of the item in the camera view to search for it. Help shows an example in your interface language. Clear **Allow Google Search** in Settings and save to turn off searching in new conversations. This may reduce the time it takes to receive a reply.
 
 To get a notification when something changes in the live view, say “Tell me when the screen lights up.” The system instruction asks Gemini to watch silently and speak once it sees the change.
 

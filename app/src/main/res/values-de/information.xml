@@ -11,7 +11,7 @@
     <string name="help_voice">Sprachbefehle während eines Gesprächs</string>
     <string name="help_voice_examples">„Beende das Gespräch.“\n„Mach jetzt ein Foto.“\n„Mach ein Foto, sobald mein ganzes Gesicht im Bild ist.“\n„Mach einen Screenshot.“\n„Sag mir Bescheid, sobald der Bildschirm heller wird.“\n„Suche im Internet, wo ich so etwas kaufen kann.“</string>
     <string name="help_voice_light">„Schalte die Taschenlampe ein.“\n„Schalte die Taschenlampe aus.“</string>
-    <string name="release_notes">Du kannst während eines Gesprächs Nachrichten schreiben. Das Kamera- oder Bildschirmbild pausiert, solange der Editor offen ist.\nBei niedriger Empfindlichkeit musst du kräftiger schütteln. Mit der Geste pausierst du auch die Bildschirmfreigabe und setzt sie fort.\nUnter Speichern stehen die installierte Version und der E-Mail-Link der Autorin.</string>
+    <string name="release_notes">In den Einstellungen lässt sich jetzt die Google-Suche erlauben. Wenn Sie diese Option deaktivieren, erhalten Sie in neuen Gesprächen möglicherweise schneller Antworten.</string>
     <string name="call_message_open">Nachricht schreiben</string>
     <string name="call_message">Nachricht an Gemini</string>
     <string name="call_message_send">Senden</string>

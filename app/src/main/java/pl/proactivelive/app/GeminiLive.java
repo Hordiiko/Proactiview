@@ -97,7 +97,7 @@ final class GeminiLive {
     private final String voiceName;
     private final JSONArray initialTurns;
     private final Listener listener;
-    private final WebSearch webSearch = new WebSearch();
+    private final WebSearch webSearch;
     private final Handler main = new Handler(Looper.getMainLooper());
     private final Runnable timeout = () -> end(R.string.call_timeout);
     private final Runnable rollover = this::resumeOrEnd;
@@ -115,10 +115,12 @@ final class GeminiLive {
     private int cameraToken;
     private boolean sentAudio;
 
-    GeminiLive(String instruction, String voiceName, List<HistoryStore.Entry> history, Listener listener) {
+    GeminiLive(String instruction, String voiceName, List<HistoryStore.Entry> history,
+               boolean allowGoogleSearch, Listener listener) {
         this.instruction = instruction;
         this.voiceName = voiceName;
         initialTurns = recentTurns(history);
+        webSearch = allowGoogleSearch ? new WebSearch() : null;
         this.listener = listener;
     }
 
@@ -138,7 +140,8 @@ final class GeminiLive {
         main.postDelayed(timeout, 25_000);
     }
 
-    static JSONObject setup(String instruction, String voiceName, String handle, boolean seedHistory) {
+    static JSONObject setup(String instruction, String voiceName, String handle, boolean seedHistory,
+                            boolean allowGoogleSearch) {
         JSONObject resumption = new JSONObject();
         if (handle != null) put(resumption, "handle", handle);
         JSONObject setup = json("model", "models/gemini-4-live");
@@ -150,17 +153,18 @@ final class GeminiLive {
         put(setup, "generationConfig", generation);
         put(setup, "systemInstruction", json("parts", new JSONArray()
                 .put(json("text", instruction + "\n\n" + LIGHT_INSTRUCTIONS + "\n" + END_CALL_INSTRUCTIONS
-                        + "\n" + PHOTO_INSTRUCTIONS + "\n" + WebSearch.INSTRUCTIONS + "\n" + OBSERVATION_INSTRUCTIONS
+                        + "\n" + PHOTO_INSTRUCTIONS + (allowGoogleSearch ? "\n" + WebSearch.INSTRUCTIONS : "")
+                        + "\n" + OBSERVATION_INSTRUCTIONS
                         + "\nVideo may show a shared Android screen. When it shows an app, "
                         + "describe the relevant control by its label and location in the user's language."))));
         JSONObject endCall = json("name", END_CALL);
         put(endCall, "description", "End the current live call at the user's explicit spoken request.");
         put(endCall, "behavior", "BLOCKING");
-        put(setup, "tools", new JSONArray().put(json("functionDeclarations",
-                new JSONArray().put(lightTool()).put(endCall)
-                        .put(captureTool(TAKE_PHOTO, "Save an image from the live camera"))
-                        .put(captureTool(TAKE_SCREENSHOT, "Save a screenshot, requesting Android consent when needed"))
-                        .put(WebSearch.tool()))));
+        JSONArray tools = new JSONArray().put(lightTool()).put(endCall)
+                .put(captureTool(TAKE_PHOTO, "Save an image from the live camera"))
+                .put(captureTool(TAKE_SCREENSHOT, "Save a screenshot, requesting Android consent when needed"));
+        if (allowGoogleSearch) tools.put(WebSearch.tool());
+        put(setup, "tools", new JSONArray().put(json("functionDeclarations", tools)));
         put(setup, "inputAudioTranscription", new JSONObject());
         put(setup, "outputAudioTranscription", new JSONObject());
         JSONObject proactivity = json("proactiveAudio", true);
@@ -291,7 +295,7 @@ final class GeminiLive {
         public void onOpen(WebSocket webSocket, Response response) {
             main.post(() -> {
                 if (current(webSocket)) {
-                    webSocket.send(setup(instruction, voiceName, handle, seedHistory).toString());
+                    webSocket.send(setup(instruction, voiceName, handle, seedHistory, webSearch != null).toString());
                 }
             });
         }
@@ -453,6 +457,10 @@ final class GeminiLive {
             if (call == null || !WebSearch.NAME.equals(call.optString("name"))) continue;
             String id = call.optString("id");
             if (id.isEmpty()) continue;
+            if (webSearch == null) {
+                responses.put(searchResponse(id, json("error", "Google Search is disabled in the app settings")));
+                continue;
+            }
             JSONObject args = call.optJSONObject("args");
             String query = args != null && args.opt("query") instanceof String text ? text.trim() : "";
             String spokenRequest = args != null && args.opt("spokenRequest") instanceof String text ? text.trim() : "";
@@ -573,7 +581,7 @@ final class GeminiLive {
         boolean interrupted = content.optBoolean("interrupted");
         if (interrupted) {
             cancelSearch();
-            webSearch.reset();
+            if (webSearch != null) webSearch.reset();
             listener.onInterrupted();
         }
         transcript(content.optJSONObject("inputTranscription"), false);
@@ -591,7 +599,7 @@ final class GeminiLive {
         }
         boolean turnComplete = content.optBoolean("turnComplete");
         if (turnComplete) {
-            if (pendingSearchId == null) webSearch.reset();
+            if (webSearch != null && pendingSearchId == null) webSearch.reset();
             listener.onTurnComplete();
         }
     }
@@ -600,7 +608,7 @@ final class GeminiLive {
         if (entry == null) return;
         String text = entry.optString("text");
         if (!text.isEmpty()) {
-            if (!gemini) webSearch.hear(text);
+            if (!gemini && webSearch != null) webSearch.hear(text);
             listener.onTranscript(gemini, text);
         }
     }
@@ -637,7 +645,7 @@ final class GeminiLive {
 
     private void disconnect() {
         cancelSearch();
-        webSearch.reset();
+        if (webSearch != null) webSearch.reset();
         pendingCaptureId = null;
         WebSocket old;
         synchronized (mediaLock) {

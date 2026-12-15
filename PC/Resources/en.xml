@@ -15,6 +15,7 @@
     <string name="voice_save">Save voice</string>
     <string name="echo_protection">Extra echo protection</string>
     <string name="echo_protection_info">If Gemini keeps interrupting itself, enable this for the next call. The app pauses microphone transmission while Gemini speaks, then resumes it.</string>
+    <string name="allow_google_search">Allow Google Search</string>
     <string name="api_settings">API key</string>
     <string name="key_missing">Enter a Gemini API key to start a conversation.</string>
     <string name="key_field">Gemini API key</string>
@@ -166,7 +167,7 @@
     <string name="whats_new">What’s new</string>
     <string name="whats_new_version">What’s new in {0}</string>
     <string name="help_voice_examples">“End this call.”&#10;“Take a photo now.”&#10;“Take a photo when my whole face is in the frame.”&#10;“Take a screenshot.”&#10;“Tell me when the screen lights up.”&#10;“Search the web for where I can buy something like this.”</string>
-    <string name="release_notes">Type messages during a call. Ctrl+Shift+A turns off the microphone and the active video source.&#10;Settings shows the installed version and the author’s email link below Save.</string>
+    <string name="release_notes">Settings now includes Allow Google Search. Turning off this option may help you receive replies faster in new conversations.</string>
     <string name="call_message">Message to Gemini</string>
     <string name="call_message_send">Send</string>
     <string name="call_message_error">The message could not be sent.</string>

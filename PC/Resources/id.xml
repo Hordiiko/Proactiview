@@ -13,6 +13,7 @@
     <string name="voice_save">Simpan suara</string>
     <string name="echo_protection">Perlindungan gema tambahan</string>
     <string name="echo_protection_info">Jika Gemini terus memotong ucapannya sendiri, aktifkan opsi ini untuk panggilan berikutnya. Aplikasi menjeda pengiriman audio mikrofon saat Gemini berbicara dan melanjutkannya setelah selesai.</string>
+    <string name="allow_google_search">Izinkan penelusuran Google</string>
     <string name="api_settings">Kunci API</string>
     <string name="key_missing">Masukkan kunci API Gemini untuk memulai percakapan.</string>
     <string name="key_field">Kunci API Gemini</string>
@@ -162,7 +163,7 @@
     <string name="whats_new">Yang baru</string>
     <string name="whats_new_version">Yang baru di versi {0}</string>
     <string name="help_voice_examples">“Akhiri panggilan ini.”&#10;“Ambil foto sekarang.”&#10;“Ambil foto saat seluruh wajah saya terlihat.”&#10;“Ambil tangkapan layar.”&#10;“Beri tahu saya saat layar menyala.”&#10;“Cari di internet tempat membeli barang seperti ini.”</string>
-    <string name="release_notes">Tulis pesan saat panggilan. Ctrl+Shift+A mematikan mikrofon dan sumber video yang aktif.&#10;Versi terpasang dan tautan email pembuat tampil di bawah Simpan.</string>
+    <string name="release_notes">Setelan kini menyediakan opsi untuk mengizinkan penelusuran Google. Menonaktifkan opsi ini dapat membantu Anda menerima jawaban lebih cepat dalam percakapan baru.</string>
     <string name="call_message">Pesan untuk Gemini</string>
     <string name="call_message_send">Kirim</string>
     <string name="call_message_error">Pesan tidak dapat dikirim.</string>

@@ -88,6 +88,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private static final String SHORTCUT_TOKEN = UUID.randomUUID().toString();
     private static final String VOICE_PREFERENCE = "voice";
     private static final String ECHO_PROTECTION_PREFERENCE = "echo_protection";
+    private static final String ALLOW_GOOGLE_SEARCH = "allow_google_search";
     private static final String SETTINGS_MIGRATED = "app_settings_migrated";
     private static final String WELCOME_COMPLETE = "welcome_complete";
     private static final String SHAKE_HINT_SHOWN = "shake_hint_shown";
@@ -118,7 +119,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private enum ButtonStyle { PRIMARY, SECONDARY, DANGER }
 
     private record SettingsValues(String voice, String instruction, boolean echoProtection,
-                                  boolean shakeEnabled, int sensitivity) {}
+                                  boolean allowGoogleSearch, boolean shakeEnabled, int sensitivity) {}
     private record HistoryAction(int id, int label, Runnable handler) {}
     private record CallOption(int id, int actionLabel, int menuLabel, boolean enabled, Runnable action) {}
 
@@ -620,6 +621,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         String storedPrompt = preferences.getString(promptPreference, defaultPrompt);
         SettingsValues previous = new SettingsValues(preferences.getString(VOICE_PREFERENCE, ""),
                 normalizePrompt(storedPrompt, defaultPrompt), preferences.getBoolean(ECHO_PROTECTION_PREFERENCE, false),
+                preferences.getBoolean(ALLOW_GOOGLE_SEARCH, true),
                 preferences.getBoolean(SHAKE_ENABLED, true), shakeSensitivity().ordinal());
         EditText prompt = new EditText(this);
         prompt.setId(View.generateViewId());
@@ -655,6 +657,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         echoProtection.setChecked(previous.echoProtection());
         add(content, echoProtection, 20);
         add(content, label(R.string.echo_protection_info, 15), 0);
+        CheckBox googleSearch = settingsCheckBox(R.string.allow_google_search, previous.allowGoogleSearch(), 12);
 
         Switch shakeEnabled = new Switch(this);
         shakeEnabled.setText(R.string.shake_enabled);
@@ -700,8 +703,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         add(content, button(R.string.shortcut_pin, ButtonStyle.SECONDARY, this::pinConversationShortcut), 8);
         boolean savedFriendlyNames = preferences.getBoolean(CallPhoto.FRIENDLY_PREFERENCE, true);
         boolean savedDateInName = preferences.getBoolean(CallPhoto.DATE_PREFERENCE, true);
-        CheckBox friendlyNames = captureOption(R.string.capture_friendly_names, savedFriendlyNames, 16);
-        CheckBox dateInName = captureOption(R.string.capture_date_name, savedDateInName, 4);
+        CheckBox friendlyNames = settingsCheckBox(R.string.capture_friendly_names, savedFriendlyNames, 16);
+        CheckBox dateInName = settingsCheckBox(R.string.capture_date_name, savedDateInName, 4);
         captureFolderPath = label(0, 15);
         add(content, captureFolderPath, 8);
         updateCaptureFolderPath();
@@ -733,7 +736,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         pinActions(actions, false);
         Supplier<SettingsValues> edited = () -> new SettingsValues((String) voice.getTag(),
                 normalizePrompt(prompt.getText().toString(), defaultPrompt), echoProtection.isChecked(),
-                shakeEnabled.isChecked(), sensitivity.indexOfChild(sensitivity.findViewById(sensitivity.getCheckedRadioButtonId())));
+                googleSearch.isChecked(), shakeEnabled.isChecked(),
+                sensitivity.indexOfChild(sensitivity.findViewById(sensitivity.getCheckedRadioButtonId())));
         settingsDirty = () -> {
             capturePromptDraft.run();
             return keyChanged(normalizeKey(key.getText()), (String) key.getTag(), Boolean.TRUE.equals(remove.getTag()))
@@ -764,6 +768,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 SharedPreferences.Editor editor = preferences.edit()
                         .putString(VOICE_PREFERENCE, next.voice())
                         .putBoolean(ECHO_PROTECTION_PREFERENCE, next.echoProtection())
+                        .putBoolean(ALLOW_GOOGLE_SEARCH, next.allowGoogleSearch())
                         .putBoolean(SHAKE_ENABLED, next.shakeEnabled())
                         .putInt(SHAKE_SENSITIVITY, next.sensitivity())
                         .putString(CallPhoto.FOLDER_PREFERENCE, nextCaptureFolder)
@@ -914,7 +919,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         } catch (SecurityException ignored) { }
     }
 
-    private CheckBox captureOption(int title, boolean initial, int top) {
+    private CheckBox settingsCheckBox(int title, boolean initial, int top) {
         CheckBox option = new CheckBox(this);
         option.setText(title);
         option.setTextColor(INK);
@@ -1081,7 +1086,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         return new PortableBackup(includeApiKey && key == null ? "" : key, preferences.getString(VOICE_PREFERENCE, ""),
                 preferences.getBoolean(ECHO_PROTECTION_PREFERENCE, false), language,
                 preferences.getString(WINDOWS_CAMERA, ""), prompts, conversations,
-                preferences.getBoolean(CallPhoto.FRIENDLY_PREFERENCE, true), preferences.getBoolean(CallPhoto.DATE_PREFERENCE, true));
+                preferences.getBoolean(CallPhoto.FRIENDLY_PREFERENCE, true), preferences.getBoolean(CallPhoto.DATE_PREFERENCE, true),
+                preferences.getBoolean(ALLOW_GOOGLE_SEARCH, true));
     }
 
     private void importBackup(PortableBackup backup) throws Exception {
@@ -1097,6 +1103,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             editor.putBoolean(CallPhoto.FRIENDLY_PREFERENCE, backup.friendlyCaptureNames());
         }
         if (backup.captureNameDateTime() != null) editor.putBoolean(CallPhoto.DATE_PREFERENCE, backup.captureNameDateTime());
+        if (backup.allowGoogleSearch() != null) editor.putBoolean(ALLOW_GOOGLE_SEARCH, backup.allowGoogleSearch());
         if (keys.hasKey() || (key != null && !key.isEmpty())) editor.putBoolean(WELCOME_COMPLETE, true);
         for (String name : preferences.getAll().keySet()) {
             if (name.startsWith(PROMPT_PREFERENCE_PREFIX)) editor.remove(name);
@@ -1307,8 +1314,10 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         pendingConversation = null;
         String voiceName = preferences.getString(VOICE_PREFERENCE, "");
         boolean echoProtection = preferences.getBoolean(ECHO_PROTECTION_PREFERENCE, false);
+        boolean allowGoogleSearch = preferences.getBoolean(ALLOW_GOOGLE_SEARCH, true);
         String instruction = preferences.getString(systemPromptKey(), getString(R.string.assistant_instruction));
-        call = callService == null ? null : callService.begin(key, instruction, voiceName, echoProtection, conversation, entries);
+        call = callService == null ? null
+                : callService.begin(key, instruction, voiceName, echoProtection, allowGoogleSearch, conversation, entries);
         if (call == null) {
             starting = false;
             setNotice(R.string.call_background_error);

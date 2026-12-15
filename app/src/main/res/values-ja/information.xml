@@ -11,7 +11,7 @@
     <string name="help_voice">通話中の音声コマンド</string>
     <string name="help_voice_examples">「この通話を終了して」\n「今すぐ写真を撮って」\n「私の顔全体が画面に入ったら写真を撮って」\n「スクリーンショットを撮って」\n「画面が明るくなったら教えて」\n「インターネットでこれと似たものが買える場所を調べて」</string>
     <string name="help_voice_light">「ライトをつけて」\n「ライトを消して」</string>
-    <string name="release_notes">通話中にメッセージを書けます。入力欄を開いている間はカメラまたは画面共有の映像が一時停止します。\n低感度では端末を強めに振る必要があります。この操作で画面共有も一時停止と再開ができます。\n設定の「保存」の下にインストール済みのバージョンと作成者のメールリンクが表示されます。</string>
+    <string name="release_notes">設定に Google 検索を許可する項目が追加されました。この項目をオフにすると、新しい会話で応答が早くなる場合があります。</string>
     <string name="call_message_open">メッセージを書く</string>
     <string name="call_message">Gemini へのメッセージ</string>
     <string name="call_message_send">送信</string>

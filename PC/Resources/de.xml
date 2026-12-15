@@ -13,6 +13,7 @@
     <string name="voice_save">Stimme speichern</string>
     <string name="echo_protection">Zusätzlicher Echoschutz</string>
     <string name="echo_protection_info">Wenn Gemini sich selbst unterbricht, aktiviere diese Option für den nächsten Anruf. Die App pausiert die Mikrofonübertragung, solange Gemini spricht, und setzt sie danach fort.</string>
+    <string name="allow_google_search">Google-Suche erlauben</string>
     <string name="api_settings">API-Schlüssel</string>
     <string name="key_missing">Gib einen Gemini-API-Schlüssel ein, um ein Gespräch zu starten.</string>
     <string name="key_field">Gemini-API-Schlüssel</string>
@@ -162,7 +163,7 @@
     <string name="whats_new">Neuigkeiten</string>
     <string name="whats_new_version">Neu in Version {0}</string>
     <string name="help_voice_examples">„Beende das Gespräch.“&#10;„Mach jetzt ein Foto.“&#10;„Mach ein Foto, sobald mein ganzes Gesicht im Bild ist.“&#10;„Mach einen Screenshot.“&#10;„Sag mir Bescheid, sobald der Bildschirm heller wird.“&#10;„Suche im Internet, wo ich so etwas kaufen kann.“</string>
-    <string name="release_notes">Du kannst während eines Gesprächs Nachrichten schreiben. Strg+Umschalt+A schaltet das Mikrofon und die aktive Videoquelle aus.&#10;Unter Speichern stehen die installierte Version und der E-Mail-Link der Autorin.</string>
+    <string name="release_notes">In den Einstellungen lässt sich jetzt die Google-Suche erlauben. Wenn Sie diese Option deaktivieren, erhalten Sie in neuen Gesprächen möglicherweise schneller Antworten.</string>
     <string name="call_message">Nachricht an Gemini</string>
     <string name="call_message_send">Senden</string>
     <string name="call_message_error">Die Nachricht konnte nicht gesendet werden.</string>

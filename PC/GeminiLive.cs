@@ -8,7 +8,7 @@ namespace Proactiview;
 
 internal sealed class GeminiLive(string apiKey, string instruction, string voice,
     IReadOnlyList<TranscriptLine> history, Uri? endpoint = null,
-    Func<string, string, CancellationToken, Task<object>>? searchWeb = null)
+    Func<string, string, CancellationToken, Task<object>>? searchWeb = null, bool allowGoogleSearch = true)
 {
     private static readonly Uri GoogleEndpoint = new(
         "wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContent");
@@ -160,7 +160,7 @@ internal sealed class GeminiLive(string apiKey, string instruction, string voice
         var sending = Task.CompletedTask;
         var ready = false;
         var rollingOver = false;
-        var webSearch = new WebSearch();
+        var webSearch = allowGoogleSearch ? new WebSearch() : null;
         Task searchTask = Task.CompletedTask;
         CancellationTokenSource? searchCancellation = null;
         string? searchId = null;
@@ -220,12 +220,12 @@ internal sealed class GeminiLive(string apiKey, string instruction, string voice
                     if (IsTrue(content, "interrupted"))
                     {
                         searchCancellation?.Cancel();
-                        webSearch.Reset();
+                        webSearch?.Reset();
                     }
                     if (content.TryGetProperty("inputTranscription", out var input) && GetString(input, "text") is { } speech)
-                        webSearch.Hear(speech);
+                        webSearch?.Hear(speech);
                     ReceiveContent(content);
-                    if (IsTrue(content, "turnComplete") && searchTask.IsCompleted) webSearch.Reset();
+                    if (IsTrue(content, "turnComplete") && searchTask.IsCompleted) webSearch?.Reset();
                 }
                 if (root.TryGetProperty("toolCallCancellation", out var cancelled)
                     && cancelled.TryGetProperty("ids", out var ids) && ids.ValueKind == JsonValueKind.Array
@@ -272,7 +272,7 @@ internal sealed class GeminiLive(string apiKey, string instruction, string voice
 
         bool StartSearch(string id, string query, string spokenRequest)
         {
-            if (!searchTask.IsCompleted) return false;
+            if (webSearch is null || !searchTask.IsCompleted) return false;
             searchCancellation?.Dispose();
             searchId = id;
             searchCancellation = CancellationTokenSource.CreateLinkedTokenSource(lifetime.Token);
@@ -389,7 +389,8 @@ internal sealed class GeminiLive(string apiKey, string instruction, string voice
             var hasArgs = call.TryGetProperty("args", out var args) && args.ValueKind == JsonValueKind.Object;
             var query = hasArgs ? GetString(args, "query")?.Trim() : null;
             var spokenRequest = hasArgs ? GetString(args, "spokenRequest")?.Trim() : null;
-            var error = shouldEnd ? "The call is ending"
+            var error = !allowGoogleSearch ? "Google Search is disabled in the app settings"
+                : shouldEnd ? "The call is ending"
                 : !WebSearch.ValidQuery(query) ? "A brief search query is required"
                 : spokenRequest is not { Length: > 0 and <= 2_000 } ? "Provide a verbatim quote of the current user's request"
                 : startSearch(id, query!, spokenRequest) ? null : "A web search is already in progress";
@@ -448,21 +449,29 @@ internal sealed class GeminiLive(string apiKey, string instruction, string voice
         var generationConfig = new Dictionary<string, object> { ["responseModalities"] = new[] { "AUDIO" } };
         if (voice.Length > 0)
             generationConfig["speechConfig"] = new { voiceConfig = new { prebuiltVoiceConfig = new { voiceName = voice } } };
+        var instructions = new List<string> { instruction, EndCallInstructions, PhotoInstructions };
+        var tools = new List<object>
+        {
+            new
+            {
+                name = EndCall, description = "End the current live call at the user's explicit spoken request.",
+                behavior = "BLOCKING"
+            },
+            CaptureTool(TakePhoto, "Save an image from the live camera"),
+            CaptureTool(TakeScreenshot, "Save a screenshot of the primary screen")
+        };
+        if (allowGoogleSearch)
+        {
+            instructions.Add(WebSearch.Instructions);
+            tools.Add(WebSearch.Tool);
+        }
+        instructions.Add(ObservationInstructions);
         var setup = new Dictionary<string, object>
         {
             ["model"] = "models/gemini-4-live",
             ["generationConfig"] = generationConfig,
-            ["systemInstruction"] = new { parts = new[]
-            {
-                new { text = string.Join("\n\n", instruction, EndCallInstructions, PhotoInstructions, WebSearch.Instructions,
-                    ObservationInstructions) }
-            } },
-            ["tools"] = new[] { new { functionDeclarations = new object[] { new
-            {
-                name = EndCall, description = "End the current live call at the user's explicit spoken request.",
-                behavior = "BLOCKING"
-            }, CaptureTool(TakePhoto, "Save an image from the live camera"),
-                CaptureTool(TakeScreenshot, "Save a screenshot of the primary screen"), WebSearch.Tool } } },
+            ["systemInstruction"] = new { parts = new[] { new { text = string.Join("\n\n", instructions) } } },
+            ["tools"] = new[] { new { functionDeclarations = tools } },
             ["inputAudioTranscription"] = new { },
             ["outputAudioTranscription"] = new { },
             ["proactivity"] = new { proactiveAudio = true, proactiveVideo = true },
