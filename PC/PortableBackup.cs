@@ -69,8 +69,8 @@ internal static class PortableBackup
             || !MainWindow.IsKeyFormat(backup.Settings.ApiKey)
             || backup.Settings.CallShortcuts is { IsValid: false }
             || backup.Settings.Voice is not { Length: <= 256 } voice || voice != voice.Trim() || voice.Any(char.IsControl)
-            || (backup.Settings.Language.Length != 0 && !Strings.Languages.Contains(backup.Settings.Language))
-            || backup.Settings.Prompts.Any(prompt => !Strings.Languages.Contains(prompt.Key) || prompt.Value is null))
+            || (backup.Settings.Language.Length != 0 && Strings.NormalizeLanguage(backup.Settings.Language) is null)
+            || backup.Settings.Prompts.Any(prompt => Strings.NormalizeLanguage(prompt.Key) is null || prompt.Value is null))
             throw new InvalidDataException();
         var conversations = new Dictionary<Guid, Conversation>(backup.Conversations.Count);
         foreach (var item in backup.Conversations)
@@ -82,6 +82,12 @@ internal static class PortableBackup
                 item.Name, item.Favorite, item.Transcript)))
                 throw new InvalidDataException();
         }
-        return new SavedData(backup.Settings, conversations);
+        var settings = backup.Settings with
+        {
+            Language = Strings.NormalizeLanguage(backup.Settings.Language) ?? "",
+            Prompts = backup.Settings.Prompts.GroupBy(prompt => Strings.NormalizeLanguage(prompt.Key)!)
+                .ToDictionary(group => group.Key, group => backup.Settings.Prompts.GetValueOrDefault(group.Key) ?? group.First().Value)
+        };
+        return new SavedData(settings, conversations);
     }
 }

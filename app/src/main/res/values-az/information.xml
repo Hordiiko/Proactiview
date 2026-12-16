@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Kömək edin</string>
+    <string name="share_conversation">Söhbəti paylaşın</string>
+    <string name="share_error">Söhbəti paylaşmaq mümkün olmadı.</string>
+    <string name="whats_new">Yeni nə var</string>
+    <string name="whats_new_version">%1$s-də yeniliklər</string>
+    <string name="help_mobile">Mobil məsləhətlər</string>
+    <string name="help_shake">Mikrofonu, kameranı və fənəri dayandırmaq üçün zəng zamanı silkələyin. Əvvəlki vəziyyəti bərpa etmək üçün yenidən silkələyin. Siz Parametrlərdə jesti söndürə və ya həssaslığını dəyişə bilərsiniz. Sarsıntı ekran paylaşımını da dayandırır.</string>
+    <string name="help_history_mobile">Tarixçə və ya Sevimlilər bölməsində söhbətdə ekran oxuyucusunun hərəkətlərindən istifadə edin və ya ona toxunub saxlayın. Siz davam edə, adını dəyişdirə, paylaşa, sevimlini əlavə edə və ya silə, bir neçə söhbəti silə və ya seçə bilərsiniz.</string>
+    <string name="help_controls_mobile">Daha çox söhbət nəzarəti sizə şəkil çəkdirməyə, fənəri dəyişməyə və ekran paylaşımını başlatmağa və ya dayandırmağa imkan verir. Həmin düymədəki ekran oxuyucusu hərəkətləri menyunu açmadan bu idarəetmələri birbaşa idarə edir. Siz həmçinin menyudan və ya onun ekran oxuyucusu hərəkətlərindən mesaj yaza bilərsiniz.</string>
+    <string name="help_voice">Zəng zamanı səsli əmrlər</string>
+    <string name="help_voice_examples">\"Bu zəngi bitir.\"\n\"İndi şəkil çəkdirin.\"\n“Üzümün hər yeri kadrda görünəndə şəkil çək.”\n\"Skrinşot çəkin.\"\n\"Ekran işıqlananda mənə deyin.\"\n\"Belə bir şey ala biləcəyim yer üçün internetdə axtarın.\"</string>
+    <string name="help_voice_light">\"Fənəri yandırın.\"\n\"Fənəri söndürün.\"</string>
+    <string name="release_notes">Parametrlərə indi Google Axtarışa icazə verin. Bu seçimi söndürmək yeni söhbətlərdə daha sürətli cavablar almağınıza kömək edə bilər.</string>
+    <string name="call_message_open">Mesaj yazın</string>
+    <string name="call_message">Gemini-ə mesaj</string>
+    <string name="call_message_send">Göndər</string>
+    <string name="call_message_error">Mesaj göndərilə bilmədi.</string>
+    <string name="settings_version">%1$s versiyasından istifadə edirsiniz.</string>
+    <string name="settings_author">Yaradıb: %1$s</string>
+    <string name="settings_email_label">E-poçt:</string>
+    <string name="settings_email_error">E-poçt tətbiqini açmaq mümkün olmadı.</string>
+</resources>

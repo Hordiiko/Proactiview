@@ -10,7 +10,6 @@ import java.io.InputStream;
 import java.io.OutputStream;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.HashSet;
 import java.util.Iterator;
 import java.util.LinkedHashMap;
@@ -24,8 +23,14 @@ record PortableBackup(String apiKey, String voice, boolean echoProtection, Strin
         Boolean friendlyCaptureNames, Boolean captureNameDateTime, Boolean allowGoogleSearch) {
     private static final String FORMAT = "Proactiview";
     private static final int MAX_BYTES = 32 * 1024 * 1024;
-    private static final Set<String> LANGUAGES = new HashSet<>(Arrays.asList(
-            "ar", "bn", "de", "en", "es", "fr", "hi", "id", "ja", "pl", "pt", "ru", "ur", "zh-Hans"));
+    private static final Set<String> LANGUAGES = Set.of(
+            "af", "ak", "am", "ar", "as", "az", "be", "bg", "bn", "bs", "ca", "ceb", "cs", "cy", "da", "de",
+            "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fo", "fr", "fy", "ga", "gl", "gu", "ha", "he",
+            "hi", "hr", "hu", "hy", "id", "is", "it", "ja", "ka", "kk", "km", "kn", "ko", "ku", "lt", "lv",
+            "mi", "mk", "ml", "mn", "mr", "ms", "mt", "my", "nb", "ne", "nl", "om", "or", "pa", "pl", "ps",
+            "pt", "pt-PT", "qu", "rm", "ro", "ru", "rw", "sd", "si", "sk", "sl", "so", "sq", "sr", "st",
+            "sv", "sw", "ta", "te", "tg", "th", "tk", "tn", "tr", "uk", "ur", "uz", "vi", "wo", "yo",
+            "zh-Hans", "zh-Hant");
 
     record SavedConversation(String id, long updatedAt, String name, boolean favorite,
             List<HistoryStore.Entry> transcript) {}
@@ -74,8 +79,11 @@ record PortableBackup(String apiKey, String voice, boolean echoProtection, Strin
         Map<String, String> prompts = new LinkedHashMap<>();
         for (Iterator<String> names = savedPrompts.keys(); names.hasNext();) {
             String name = names.next();
-            if (!LANGUAGES.contains(name)) throw new JSONException("Invalid prompt language");
-            prompts.put(name, string(savedPrompts, name));
+            String normalized = languageResource(name);
+            if (!LANGUAGES.contains(normalized)) throw new JSONException("Invalid prompt language");
+            String prompt = string(savedPrompts, name);
+            if (name.equals(normalized)) prompts.put(normalized, prompt);
+            else prompts.putIfAbsent(normalized, prompt);
         }
         Set<String> seen = new HashSet<>();
         List<SavedConversation> conversations = new ArrayList<>();
@@ -107,7 +115,18 @@ record PortableBackup(String apiKey, String voice, boolean echoProtection, Strin
     }
 
     static boolean supportsLanguage(String language) {
-        return language.isEmpty() || LANGUAGES.contains(language);
+        return language.isEmpty() || LANGUAGES.contains(languageResource(language));
+    }
+
+    private static String languageResource(String language) {
+        return switch (language) {
+            case "pt-BR" -> "pt";
+            case "no" -> "nb";
+            case "in" -> "id";
+            case "iw" -> "he";
+            case "en-US", "en-GB", "en-AU", "en-IN", "en-NG", "en-SG" -> "en";
+            default -> language;
+        };
     }
 
     private static String string(JSONObject object, String name) throws JSONException {

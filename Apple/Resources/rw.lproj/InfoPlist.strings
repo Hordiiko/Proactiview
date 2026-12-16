@@ -1,0 +1,4 @@
+"NSMicrophoneUsageDescription" = "Proactiview ikoresha mikoro muganira amajwi na Gemini.";
+"NSCameraUsageDescription" = "Proactiview ikoresha kamera kugirango Gemini ishobore gusobanura ibidukikije.";
+"NSPhotoLibraryAddUsageDescription" = "Proactiview ibika amafoto wafashe mugihe cyo kuganira na alubumu Proactiview.";
+"NSScreenCaptureUsageDescription" = "Proactiview isangira ecran yawe na Gemini kugirango igufashe gukoresha porogaramu no gusobanura ibiboneka.";

@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">עֶזרָה</string>
+    <string name="share_conversation">שתף שיחה</string>
+    <string name="share_error">לא ניתן היה לשתף את השיחה.</string>
+    <string name="whats_new">מה חדש</string>
+    <string name="whats_new_version">מה חדש ב-%1$s</string>
+    <string name="help_mobile">טיפים לנייד</string>
+    <string name="help_shake">נער במהלך שיחה כדי להשהות את המיקרופון, המצלמה והפנס. נער שוב כדי לשחזר את המצב הקודם. אתה יכול לכבות את המחווה או לשנות את הרגישות שלה בהגדרות. הרעד גם משהה את שיתוף המסך.</string>
+    <string name="help_history_mobile">בהיסטוריה או במועדפים, השתמש בפעולות קורא המסך בשיחה או גע בה והחזק אותה. אתה יכול להמשיך, לשנות שם, לשתף, להוסיף או להסיר מועדף, למחוק או לבחור מספר שיחות.</string>
+    <string name="help_controls_mobile">פקדי שיחה נוספים מאפשרים לך לצלם תמונה, להחליף את הפנס ולהתחיל או להפסיק את שיתוף המסך. פעולות קורא המסך בלחצן זה מפעילות את הפקדים הללו ישירות מבלי לפתוח את התפריט. אתה יכול גם לכתוב הודעה מהתפריט או מפעולות קורא המסך שלו.</string>
+    <string name="help_voice">פקודות קוליות במהלך שיחה</string>
+    <string name="help_voice_examples">“סיים את השיחה.”\n“צלם עכשיו.”\n“צלם כשכל הפנים שלי בתמונה.”\n“צלם את המסך.”\n“תגיד לי כשהמסך נדלק.”\n“חפש באינטרנט איפה אפשר לקנות משהו כזה.”</string>
+    <string name="help_voice_light">\"תדליק את הפנס.\"\n\"תכבה את הפנס.\"</string>
+    <string name="release_notes">ההגדרות כוללות כעת אפשר חיפוש Google. כיבוי אפשרות זו עשוי לעזור לך לקבל תשובות מהר יותר בשיחות חדשות.</string>
+    <string name="call_message_open">כתוב הודעה</string>
+    <string name="call_message">הודעה ל-Gemini</string>
+    <string name="call_message_send">לִשְׁלוֹחַ</string>
+    <string name="call_message_error">לא ניתן היה לשלוח את ההודעה.</string>
+    <string name="settings_version">אתה משתמש בגרסה %1$s.</string>
+    <string name="settings_author">נוצר על ידי: %1$s</string>
+    <string name="settings_email_label">דוא\"ל:</string>
+    <string name="settings_email_error">לא ניתן היה לפתוח אפליקציית אימייל.</string>
+</resources>

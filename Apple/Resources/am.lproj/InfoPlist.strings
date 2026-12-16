@@ -1,0 +1,4 @@
+"NSMicrophoneUsageDescription" = "Proactiview ከGemini ጋር ለድምጽ ንግግሮች ማይክሮፎኑን ይጠቀማል።";
+"NSCameraUsageDescription" = "Proactiview ካሜራውን ስለሚጠቀም Gemini አካባቢህን መግለጽ ይችላል።";
+"NSPhotoLibraryAddUsageDescription" = "Proactiview በውይይት ወቅት የሚያነሷቸውን ፎቶዎች ወደ Proactiview አልበም ያስቀምጣቸዋል።";
+"NSScreenCaptureUsageDescription" = "መተግበሪያዎችን እንድትጠቀም እና የሚታየውን ለመግለጽ Proactiview ስክሪንህን ከGemini ጋር ያጋራል።";

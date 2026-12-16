@@ -246,8 +246,8 @@ enum GeminiVoiceError: LocalizedError {
 
     var errorDescription: String? {
         switch self {
-        case .requestFailed: "Nie udało się pobrać głosów lub próbki z Gemini."
-        case .missingAudio: "Gemini nie zwróciło dźwięku próbki."
+        case .requestFailed: L("settings.voice_request_error")
+        case .missingAudio: L("settings.voice_sample_no_audio")
         }
     }
 }

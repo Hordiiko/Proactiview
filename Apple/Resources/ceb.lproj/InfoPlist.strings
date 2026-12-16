@@ -1,0 +1,4 @@
+"NSMicrophoneUsageDescription" = "Ang Proactiview naggamit sa mikropono alang sa tingog nga panag-istoryahanay sa Gemini.";
+"NSCameraUsageDescription" = "Gigamit sa Proactiview ang camera aron mahulagway sa Gemini ang imong palibot.";
+"NSPhotoLibraryAddUsageDescription" = "Gitipigan sa Proactiview ang mga litrato nga imong gikuha sa panahon sa panag-istoryahanay sa Proactiview album.";
+"NSScreenCaptureUsageDescription" = "Gipaambit sa Proactiview ang imong screen sa Gemini aron matabangan ka sa paggamit sa mga app ug paghulagway kung unsa ang makita.";

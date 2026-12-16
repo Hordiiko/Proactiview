@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Ubufasha</string>
+    <string name="share_conversation">Sangira ikiganiro</string>
+    <string name="share_error">Ntushobora gusangira ikiganiro.</string>
+    <string name="whats_new">Ni iki gishya</string>
+    <string name="whats_new_version">Niki gishya muri %1$s</string>
+    <string name="help_mobile">Inama zigendanwa</string>
+    <string name="help_shake">Shyira mugihe cyo guhamagara kugirango uhagarike mikoro, kamera n\'amatara. Ongera uhindure kugirango ugarure leta yabanjirije. Urashobora kuzimya ibimenyetso cyangwa guhindura ibyiyumvo byayo muri Igenamiterere. Kunyeganyega birahagarika gusangira ecran.</string>
+    <string name="help_history_mobile">Mu mateka cyangwa Ukunzwe, koresha ibikorwa byabasomyi ba ecran kubiganiro cyangwa gukoraho hanyuma ubifate. Urashobora gukomeza, guhindura izina, kugabana, kongeraho cyangwa gukuraho ibyo ukunda, gusiba, cyangwa guhitamo ibiganiro byinshi.</string>
+    <string name="help_controls_mobile">Igenzura ryinshi ryibiganiro bigufasha gufata ifoto, guhinduranya itara hanyuma ugatangira cyangwa guhagarika kugabana ecran. Mugaragaza abasoma ibikorwa kuri iyo buto koresha ubwo bugenzuzi utafunguye menu. Urashobora kandi kwandika ubutumwa buva kuri menu cyangwa ibikorwa byabasomyi ba ecran.</string>
+    <string name="help_voice">Amabwiriza yijwi mugihe cyo guhamagara</string>
+    <string name="help_voice_examples">“Kurangiza umuhamagaro.”\n“Fata ifoto ubu.”\n“Fata ifoto mugihe isura yanjye yose iri murwego.”\n“Fata ifoto y’ibiri kuri ecran.”\n“Mbwira igihe ecran yaka.”\n“Shakisha ku rubuga aho nshobora kugura ikintu nk\'iki.”</string>
+    <string name="help_voice_light">“Zimya itara.”\n“Zimya itara.”</string>
+    <string name="release_notes">Igenamiterere ririmo Emera Gushakisha Google. Kuzimya ubu buryo birashobora kugufasha kwakira ibisubizo byihuse mubiganiro bishya.</string>
+    <string name="call_message_open">Andika ubutumwa</string>
+    <string name="call_message">Ubutumwa kuri Gemini</string>
+    <string name="call_message_send">Ohereza</string>
+    <string name="call_message_error">Ubutumwa ntibushobora koherezwa.</string>
+    <string name="settings_version">Ukoresha verisiyo %1$s.</string>
+    <string name="settings_author">Byakozwe na: %1$s</string>
+    <string name="settings_email_label">Imeri:</string>
+    <string name="settings_email_error">Ntushobora gufungura porogaramu imeri.</string>
+</resources>

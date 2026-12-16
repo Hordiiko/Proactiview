@@ -417,12 +417,12 @@ enum LiveAudioError: LocalizedError, Equatable {
 
     var errorDescription: String? {
         switch self {
-        case .microphoneUnavailable: "Mikrofon jest niedostępny."
-        case .unsupportedFormat: "Urządzenie audio nie obsługuje wymaganego formatu rozmowy."
-        case .invalidAudioData: "Gemini przesłało nieprawidłowe dane dźwiękowe."
+        case .microphoneUnavailable: L("call.microphone_unavailable")
+        case .unsupportedFormat: L("call.audio_unsupported")
+        case .invalidAudioData: L("call.audio_invalid")
         case let .voiceProcessingUnavailable(message):
-            "Nie udało się włączyć redukcji echa: \(message)"
-        case let .cannotStart(message): "Nie udało się uruchomić dźwięku: \(message)"
+            String(format: L("call.echo_error"), message)
+        case let .cannotStart(message): String(format: L("call.audio_start_error"), message)
         }
     }
 }

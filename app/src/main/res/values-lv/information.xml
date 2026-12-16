@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Palīdzība</string>
+    <string name="share_conversation">Kopīgojiet sarunu</string>
+    <string name="share_error">Nevarēja kopīgot sarunu.</string>
+    <string name="whats_new">Kas jauns</string>
+    <string name="whats_new_version">Kas jauns %1$s</string>
+    <string name="help_mobile">Mobilie padomi</string>
+    <string name="help_shake">Sarunas laikā sakratiet, lai apturētu mikrofonu, kameru un lukturīti. Vēlreiz sakratiet, lai atjaunotu iepriekšējo stāvokli. Iestatījumos varat izslēgt žestu vai mainīt tā jutīgumu. Kratīšana aptur arī ekrāna kopīgošanu.</string>
+    <string name="help_history_mobile">Sadaļā Vēsture vai Izlase izmantojiet ekrāna lasītāja darbības sarunā vai pieskarieties tai un turiet. Varat turpināt, pārdēvēt, kopīgot, pievienot vai noņemt izlasi, dzēst vai atlasīt vairākas sarunas.</string>
+    <string name="help_controls_mobile">Vairāk sarunu vadīklu ļauj uzņemt fotoattēlu, pārslēgt lukturīti un sākt vai apturēt ekrāna kopīgošanu. Ekrāna lasītāja darbības ar šo pogu palaiž šīs vadīklas tieši, neatverot izvēlni. Varat arī rakstīt ziņojumu no izvēlnes vai tās ekrāna lasītāja darbībām.</string>
+    <string name="help_voice">Balss komandas sarunas laikā</string>
+    <string name="help_voice_examples">“Pabeidz zvanu.”\n“Nofotografē tagad.”\n“Nofotografē, kad visa mana seja būs kadrā.”\n“Uzņem ekrānuzņēmumu.”\n“Pasaki, kad ekrāns iedegsies.”\n“Sameklē internetā, kur es varu nopirkt kaut ko līdzīgu.”</string>
+    <string name="help_voice_light">“Ieslēdz lukturīti.”\n“Izslēdz lukturīti.”</string>
+    <string name="release_notes">Iestatījumos tagad ir iekļauta opcija Atļaut Google meklēšanu. Izslēdzot šo opciju, varat ātrāk saņemt atbildes jaunās sarunās.</string>
+    <string name="call_message_open">Uzrakstiet ziņu</string>
+    <string name="call_message">Ziņojums Gemini</string>
+    <string name="call_message_send">Sūtīt</string>
+    <string name="call_message_error">Ziņojumu nevarēja nosūtīt.</string>
+    <string name="settings_version">Jūs izmantojat versiju %1$s.</string>
+    <string name="settings_author">Izveidoja: %1$s</string>
+    <string name="settings_email_label">E-pasts:</string>
+    <string name="settings_email_error">Nevarēja atvērt e-pasta lietotni.</string>
+</resources>

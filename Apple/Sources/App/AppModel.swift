@@ -103,10 +103,9 @@ final class AppModel: ObservableObject {
             importedSettings.voiceName = archive.settings.voice ?? ""
             importedSettings.echoProtection = archive.settings.echoProtection ?? false
             let importedLanguage = archive.settings.language ?? AppSettings.defaultLanguageCode
-            importedSettings.languageCode = AppSettings.supportedLanguageCodes.contains(importedLanguage)
-                ? importedLanguage
-                : AppSettings.defaultLanguageCode
-            let importedInstruction = archive.settings.prompts?[importedSettings.languageCode] ?? ""
+            importedSettings.languageCode = AppSettings.localizedLanguageCode(importedLanguage) ?? AppSettings.defaultLanguageCode
+            let importedInstruction = archive.settings.prompts?[importedSettings.languageCode]
+                ?? archive.settings.prompts?[importedLanguage] ?? ""
             importedSettings.systemInstruction = importedInstruction.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
                 ? AppSettings.defaultSystemInstruction(for: importedSettings.languageCode)
                 : importedInstruction
@@ -414,7 +413,7 @@ final class AppModel: ObservableObject {
         }
         guard await LiveCameraController.requestPermission() else {
             isCameraRequestedEnabled = false
-            presentedError = "Proactiview potrzebuje dostępu do kamery, aby opisywać otoczenie."
+            presentedError = L("call.camera_permission")
             return
         }
         do {

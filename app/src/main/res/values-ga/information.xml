@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Cabhrú</string>
+    <string name="share_conversation">Roinn an comhrá</string>
+    <string name="share_error">Níorbh fhéidir an comhrá a roinnt.</string>
+    <string name="whats_new">Cad atá nua</string>
+    <string name="whats_new_version">Cad atá nua i %1$s</string>
+    <string name="help_mobile">Leideanna soghluaiste</string>
+    <string name="help_shake">Croith le linn glao chun an micreafón, an ceamara agus an splanc a chur ar sos. Croith arís chun an stát roimhe seo a athbhunú. Is féidir leat an gotha ​​a chasadh as nó a íogaireacht a athrú sna Socruithe. Cuireann croitheadh ​​sos freisin ar chomhroinnt scáileáin.</string>
+    <string name="help_history_mobile">I Stair nó Ceanáin, úsáid gníomhartha an léitheora scáileáin ar chomhrá nó ar theagmháil agus coinnigh é. Is féidir leat leanúint ar aghaidh, a athainmniú, a roinnt, a chur leis nó a bhaint, a scriosadh, nó roinnt comhrá a roghnú.</string>
+    <string name="help_controls_mobile">Ligeann tuilleadh rialuithe comhrá duit grianghraf a ghlacadh, an splanc a scoránaigh agus tús a chur le nó stop a chur le comhroinnt scáileáin. Ritheann gníomhartha an léitheora scáileáin ar an gcnaipe sin na rialuithe seo go díreach gan an roghchlár a oscailt. Is féidir leat freisin teachtaireacht a scríobh ón roghchlár nó a gníomhartha léitheoir scáileáin.</string>
+    <string name="help_voice">Orduithe gutha le linn glao</string>
+    <string name="help_voice_examples">“Cuir deireadh leis an nglao seo.”\n“Glac grianghraf anois.”\n\"Glac grianghraf nuair atá m\'aghaidh iomlán sa fhráma.\"\n“Tóg seat scáileáin.”\n\"Inis dom nuair a lasann an scáileán.\"\n“Cuardaigh an gréasán áit ar féidir liom rud éigin mar seo a cheannach.”</string>
+    <string name="help_voice_light">“Cuir an flashlight ar siúl.”\n“Múch an flashlight.”</string>
+    <string name="release_notes">Áiríonn socruithe anois Ceadaigh Cuardach Google. Má mhúchadh an rogha seo, seans go gcabhróidh sé seo leat freagraí a fháil níos tapúla i gcomhráite nua.</string>
+    <string name="call_message_open">Scríobh teachtaireacht</string>
+    <string name="call_message">Teachtaireacht chuig Gemini</string>
+    <string name="call_message_send">Seol</string>
+    <string name="call_message_error">Níorbh fhéidir an teachtaireacht a sheoladh.</string>
+    <string name="settings_version">Tá leagan %1$s á úsáid agat.</string>
+    <string name="settings_author">Cruthaithe ag: %1$s</string>
+    <string name="settings_email_label">Ríomhphost:</string>
+    <string name="settings_email_error">Níorbh fhéidir aip ríomhphoist a oscailt.</string>
+</resources>

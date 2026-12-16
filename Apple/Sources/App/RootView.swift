@@ -44,7 +44,7 @@ struct RootView: View {
                             systemImage: "waveform"
                         )
                     }
-                    .accessibilityHint("Otwiera ekran rozmowy i prosi o wymagane uprawnienia dopiero po rozpoczęciu połączenia.")
+                    .accessibilityHint(L("call.start_hint"))
 
                     NavigationLink {
                         HistoryView(favoritesOnly: false)
@@ -741,7 +741,8 @@ private struct SettingsView: View {
 
     private func languageName(_ code: String) -> String {
         let locale = Locale(identifier: AppLocalization.languageCode)
-        return locale.localizedString(forIdentifier: code)?.capitalized(with: locale) ?? code
+        let identifier = code == "pt" ? "pt-BR" : code
+        return locale.localizedString(forIdentifier: identifier)?.capitalized(with: locale) ?? identifier
     }
 
     private var apiKeyField: some View {
@@ -837,7 +838,8 @@ private struct LanguagePickerView: View {
 
     private func languageName(_ code: String) -> String {
         let locale = Locale(identifier: AppLocalization.languageCode)
-        return locale.localizedString(forIdentifier: code)?.capitalized(with: locale) ?? code
+        let identifier = code == "pt" ? "pt-BR" : code
+        return locale.localizedString(forIdentifier: identifier)?.capitalized(with: locale) ?? identifier
     }
 }
 

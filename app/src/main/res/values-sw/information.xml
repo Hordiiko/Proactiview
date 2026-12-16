@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Msaada</string>
+    <string name="share_conversation">Shiriki mazungumzo</string>
+    <string name="share_error">Haikuweza kushiriki mazungumzo.</string>
+    <string name="whats_new">Nini kipya</string>
+    <string name="whats_new_version">Nini kipya katika %1$s</string>
+    <string name="help_mobile">Vidokezo vya rununu</string>
+    <string name="help_shake">Tikisa wakati wa simu ili kusitisha maikrofoni, kamera na tochi. Tikisa tena ili kurejesha hali ya awali. Unaweza kuzima ishara au ubadilishe hisia zake katika Mipangilio. Kutikisa pia husitisha kushiriki skrini.</string>
+    <string name="help_history_mobile">Katika Historia au Vipendwa, tumia vitendo vya kisomaji skrini kwenye mazungumzo au gusa na ushikilie. Unaweza kuendelea, kubadilisha jina, kushiriki, kuongeza au kuondoa kipendwa, kufuta au kuchagua mazungumzo kadhaa.</string>
+    <string name="help_controls_mobile">Vidhibiti zaidi vya mazungumzo hukuwezesha kupiga picha, kugeuza tochi na kuanza au kuacha kushiriki skrini. Vitendo vya kisomaji skrini kwenye kitufe hicho huendesha vidhibiti hivi moja kwa moja bila kufungua menyu. Unaweza pia kuandika ujumbe kutoka kwa menyu au vitendo vyake vya kisomaji skrini.</string>
+    <string name="help_voice">Amri za sauti wakati wa simu</string>
+    <string name="help_voice_examples">“Katisha simu hii.”\n\"Piga picha sasa.\"\n\"Piga picha uso wangu wote ukiwa kwenye fremu.\"\n\"Piga picha ya skrini.\"\n\"Niambie wakati skrini inawaka.\"\n\"Tafuta kwenye wavuti mahali naweza kununua kitu kama hiki.\"</string>
+    <string name="help_voice_light">\"Washa tochi.\"\n\"Zima tochi.\"</string>
+    <string name="release_notes">Mipangilio sasa inajumuisha Ruhusu Utafutaji wa Google. Kuzima chaguo hili kunaweza kukusaidia kupokea majibu haraka katika mazungumzo mapya.</string>
+    <string name="call_message_open">Andika ujumbe</string>
+    <string name="call_message">Ujumbe kwa Gemini</string>
+    <string name="call_message_send">Tuma</string>
+    <string name="call_message_error">Ujumbe haukuweza kutumwa.</string>
+    <string name="settings_version">Unatumia toleo la %1$s.</string>
+    <string name="settings_author">Imeundwa na: %1$s</string>
+    <string name="settings_email_label">Barua pepe:</string>
+    <string name="settings_email_error">Haikuweza kufungua programu ya barua pepe.</string>
+</resources>

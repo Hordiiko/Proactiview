@@ -1,0 +1,4 @@
+"NSMicrophoneUsageDescription" = "Gemini-യുമായുള്ള ശബ്ദ സംഭാഷണങ്ങൾക്കായി Proactiview മൈക്രോഫോൺ ഉപയോഗിക്കുന്നു.";
+"NSCameraUsageDescription" = "Proactiview ക്യാമറ ഉപയോഗിക്കുന്നതിനാൽ Gemini-ന് നിങ്ങളുടെ ചുറ്റുപാടുകളെ വിവരിക്കാൻ കഴിയും.";
+"NSPhotoLibraryAddUsageDescription" = "Proactiview ഒരു സംഭാഷണത്തിനിടെ നിങ്ങൾ എടുക്കുന്ന ഫോട്ടോകൾ Proactiview ആൽബത്തിലേക്ക് സംരക്ഷിക്കുന്നു.";
+"NSScreenCaptureUsageDescription" = "Proactiview, ആപ്പുകൾ ഉപയോഗിക്കാനും ദൃശ്യമായത് വിവരിക്കാനും നിങ്ങളെ സഹായിക്കുന്നതിന് Gemini-മായി നിങ്ങളുടെ സ്‌ക്രീൻ പങ്കിടുന്നു.";

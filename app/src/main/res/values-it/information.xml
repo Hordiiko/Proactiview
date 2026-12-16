@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Aiuto</string>
+    <string name="share_conversation">Condividi conversazione</string>
+    <string name="share_error">Impossibile condividere la conversazione.</string>
+    <string name="whats_new">Cosa c\'è di nuovo</string>
+    <string name="whats_new_version">Novità in %1$s</string>
+    <string name="help_mobile">Suggerimenti per il cellulare</string>
+    <string name="help_shake">Agitare durante una chiamata per mettere in pausa il microfono, la fotocamera e la torcia. Agitare nuovamente per ripristinare lo stato precedente. Puoi disattivare il gesto o modificarne la sensibilità nelle Impostazioni. Lo scuotimento mette anche in pausa la condivisione dello schermo.</string>
+    <string name="help_history_mobile">In Cronologia o Preferiti, utilizza le azioni dello screen reader su una conversazione oppure toccala e tienila premuta. Puoi continuare, rinominare, condividere, aggiungere o rimuovere un preferito, eliminare o selezionare più conversazioni.</string>
+    <string name="help_controls_mobile">Ulteriori controlli di conversazione ti consentono di scattare una foto, attivare la torcia e avviare o interrompere la condivisione dello schermo. Le azioni dello screen reader su quel pulsante eseguono questi controlli direttamente senza aprire il menu. Puoi anche scrivere un messaggio dal menu o dalle azioni del lettore dello schermo.</string>
+    <string name="help_voice">Comandi vocali durante una chiamata</string>
+    <string name="help_voice_examples">«Termina la chiamata.»\n«Scatta una foto adesso.»\n«Scatta una foto quando il mio viso è interamente nell’inquadratura.»\n«Fai uno screenshot.»\n«Avvisami quando si accende lo schermo.»\n«Cerca su Internet dove posso comprare qualcosa del genere.»</string>
+    <string name="help_voice_light">\"Accendi la torcia.\"\n\"Spegni la torcia.\"</string>
+    <string name="release_notes">Le impostazioni ora includono Consenti ricerca Google. Disattivare questa opzione può aiutarti a ricevere risposte più velocemente nelle nuove conversazioni.</string>
+    <string name="call_message_open">Scrivi un messaggio</string>
+    <string name="call_message">Messaggio a Gemini</string>
+    <string name="call_message_send">Inviare</string>
+    <string name="call_message_error">Impossibile inviare il messaggio.</string>
+    <string name="settings_version">Stai utilizzando la versione %1$s.</string>
+    <string name="settings_author">Creato da: %1$s</string>
+    <string name="settings_email_label">E-mail:</string>
+    <string name="settings_email_error">Impossibile aprire un\'app di posta elettronica.</string>
+</resources>

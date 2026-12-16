@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Yordam</string>
+    <string name="share_conversation">Suhbatni baham ko\'ring</string>
+    <string name="share_error">Suhbatni baham ko‘rish imkonsiz.</string>
+    <string name="whats_new">Nima yangiliklar</string>
+    <string name="whats_new_version">%1$s-da nima yangiliklar</string>
+    <string name="help_mobile">Mobil maslahatlar</string>
+    <string name="help_shake">Mikrofon, kamera va chiroqni to\'xtatib turish uchun qo\'ng\'iroq paytida silkiting. Oldingi holatni tiklash uchun yana silkiting. Sozlamalar orqali imo-ishorani o‘chirib qo‘yishingiz yoki sezgirligini o‘zgartirishingiz mumkin. Chayqash ekranni almashishni ham to\'xtatadi.</string>
+    <string name="help_history_mobile">Tarix yoki Sevimlilar bo‘limida suhbatda ekranni o‘qish funksiyasidan foydalaning yoki uni bosib turing. Siz davom ettirishingiz, nomini oʻzgartirishingiz, baham koʻrishingiz, sevimlilarni qoʻshishingiz yoki olib tashlashingiz, oʻchirishingiz yoki bir nechta suhbatlarni tanlashingiz mumkin.</string>
+    <string name="help_controls_mobile">Ko‘proq suhbatni boshqarish funksiyalari suratga olish, chiroqni almashtirish va ekran almashishni boshlash yoki to‘xtatish imkonini beradi. Ushbu tugmadagi ekranni o\'quvchi harakatlari ushbu boshqaruv elementlarini to\'g\'ridan-to\'g\'ri menyuni ochmasdan boshqaradi. Shuningdek, siz menyudan yoki uning ekranni o\'quvchi harakatlaridan xabar yozishingiz mumkin.</string>
+    <string name="help_voice">Qo\'ng\'iroq paytida ovozli buyruqlar</string>
+    <string name="help_voice_examples">\"Ushbu qo\'ng\'iroqni tugating.\"\n\"Hozir suratga oling.\"\n\"Mening butun yuzim ramkada bo\'lganda suratga oling.\"\n\"Skrinshot oling.\"\n\"Ekran qachon yonadi, menga ayting.\"\n\"Shunday narsalarni qaerdan sotib olishim mumkinligini Internetda qidiring.\"</string>
+    <string name="help_voice_light">\"Chiroqni yoqing.\"\n\"Chiroqni o\'chiring.\"</string>
+    <string name="release_notes">Sozlamalar endi Google qidiruviga ruxsat berishni oʻz ichiga oladi. Ushbu parametrni oʻchirib qoʻysangiz, yangi suhbatlarda tezroq javob olishingiz mumkin.</string>
+    <string name="call_message_open">Xabar yozing</string>
+    <string name="call_message">Gemini ga xabar</string>
+    <string name="call_message_send">Yuborish</string>
+    <string name="call_message_error">Xabarni jo‘natib bo‘lmadi.</string>
+    <string name="settings_version">Siz %1$s versiyasidan foydalanyapsiz.</string>
+    <string name="settings_author">Muallif: %1$s</string>
+    <string name="settings_email_label">Email:</string>
+    <string name="settings_email_error">Elektron pochta ilovasini ochib bo‘lmadi.</string>
+</resources>

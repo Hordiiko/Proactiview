@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Awhina</string>
+    <string name="share_conversation">Tiria te kōrerorero</string>
+    <string name="share_error">Kaore i taea te tiri i te korerorero.</string>
+    <string name="whats_new">He aha te mea hou</string>
+    <string name="whats_new_version">He aha nga mea hou i roto i te %1$s</string>
+    <string name="help_mobile">Tohutohu pūkoro</string>
+    <string name="help_shake">Ruperupea i te wa e waea ana ki te okioki i te hopuoro, te kamera me te rama rama. Ruperupea ano hei whakahoki i te ahua o mua. Ka taea e koe te whakaweto i te tohu, te huri ranei i tona tairongo i roto i nga Tautuhinga. Ko te wiri ka whakataa te tiri mata.</string>
+    <string name="help_history_mobile">I roto i te Hitori, i nga Makau ranei, whakamahia nga mahi panui mata i runga i te korerorero, pa atu ranei ka pupuri. Ka taea e koe te haere tonu, te whakaingoa ano, te tiri, te taapiri, te tango ranei i tetahi tino pai, te muku, te kowhiri ranei i etahi korerorero.</string>
+    <string name="help_controls_mobile">Ko etahi atu mana whakahaere korero ka taea e koe te tango whakaahua, takahuri i te rama rama ka tiimata, ka mutu ranei te tiri mata. Ko nga mahi panui mata i runga i taua paatene ka whakahaere tika i enei mana me te kore e whakatuwhera i te tahua. Ka taea hoki e koe te tuhi karere mai i te tahua me ana mahi panui mata.</string>
+    <string name="help_voice">Nga tono reo i te wa e waea ana</string>
+    <string name="help_voice_examples">\"Whakamutua tenei waea.\"\n\"Tangohia he whakaahua inaianei.\"\n\"Tangohia he whakaahua ina ko toku mata katoa kei roto i te anga.\"\n“Hopukina he whakaahua o te mata.”\n\"Korero mai ki ahau ina whiti te mata.\"\n\"Rapuhia te paetukutuku mo te waahi ka taea e au te hoko i tetahi mea penei.\"</string>
+    <string name="help_voice_light">“Kia te rama rama.”\n\"Whakawetohia te rama rama.\"</string>
+    <string name="release_notes">Kei roto i nga Tautuhinga Whakaaetia a Google Rapu. Ma te whakaweto i tenei whiringa ka awhina koe ki te whiwhi whakautu tere ake i nga korerorero hou.</string>
+    <string name="call_message_open">Tuhia he karere</string>
+    <string name="call_message">Karere ki a Gemini</string>
+    <string name="call_message_send">Tukua</string>
+    <string name="call_message_error">Kāore i taea te tuku te karere.</string>
+    <string name="settings_version">Kei te whakamahi koe i te putanga %1$s.</string>
+    <string name="settings_author">Na: %1$s</string>
+    <string name="settings_email_label">Īmēra:</string>
+    <string name="settings_email_error">Kaore i taea te whakatuwhera i tetahi taupānga imeera.</string>
+</resources>

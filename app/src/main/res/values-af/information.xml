@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Help</string>
+    <string name="share_conversation">Deel gesprek</string>
+    <string name="share_error">Kon nie die gesprek deel nie.</string>
+    <string name="whats_new">Wat is nuut</string>
+    <string name="whats_new_version">Wat is nuut in %1$s</string>
+    <string name="help_mobile">Mobiele wenke</string>
+    <string name="help_shake">Skud tydens \'n oproep om die mikrofoon, kamera en flitslig te onderbreek. Skud weer om die vorige toestand te herstel. Jy kan die gebaar afskakel of die sensitiwiteit daarvan in Instellings verander. Skud onderbreek ook skermdeling.</string>
+    <string name="help_history_mobile">In Geskiedenis of Gunstelinge, gebruik die skermleser-handelinge op \'n gesprek of raak en hou dit. Jy kan voortgaan, \'n gunsteling hernoem, deel, byvoeg of verwyder, uitvee of verskeie gesprekke kies.</string>
+    <string name="help_controls_mobile">Met meer gesprekkontroles kan jy \'n foto neem, die flitslig skakel en skermdeling begin of stop. Die skermleseraksies op daardie knoppie laat hierdie kontroles direk hardloop sonder om die kieslys oop te maak. Jy kan ook \'n boodskap vanaf die spyskaart of sy skermleseraksies skryf.</string>
+    <string name="help_voice">Stemopdragte tydens \'n oproep</string>
+    <string name="help_voice_examples">\"Beëindig hierdie oproep.\"\n\"Neem nou \'n foto.\"\n\"Neem \'n foto wanneer my hele gesig in die raam is.\"\n\"Neem \'n skermskoot.\"\n\"Sê vir my wanneer die skerm lig.\"\n\"Soek op die web waar ek so iets kan koop.\"</string>
+    <string name="help_voice_light">“Skakel die flitslig aan.”\n“Skakel die flitslig af.”</string>
+    <string name="release_notes">Instellings sluit nou Laat Google Search toe. As jy hierdie opsie afskakel, kan dit jou help om vinniger antwoorde in nuwe gesprekke te ontvang.</string>
+    <string name="call_message_open">Skryf \'n boodskap</string>
+    <string name="call_message">Boodskap aan Gemini</string>
+    <string name="call_message_send">Stuur</string>
+    <string name="call_message_error">Die boodskap kon nie gestuur word nie.</string>
+    <string name="settings_version">Jy gebruik weergawe %1$s.</string>
+    <string name="settings_author">Geskep deur: %1$s</string>
+    <string name="settings_email_label">E-pos:</string>
+    <string name="settings_email_error">Kon nie \'n e-posprogram oopmaak nie.</string>
+</resources>

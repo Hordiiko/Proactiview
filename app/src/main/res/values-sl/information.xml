@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Pomoč</string>
+    <string name="share_conversation">Delite pogovor</string>
+    <string name="share_error">Pogovora ni bilo mogoče dati v skupno rabo.</string>
+    <string name="whats_new">Kaj je novega</string>
+    <string name="whats_new_version">Kaj je novega v %1$s</string>
+    <string name="help_mobile">Mobilni nasveti</string>
+    <string name="help_shake">Stresite med klicem, da zaustavite mikrofon, kamero in svetilko. Ponovno pretresite, da obnovite prejšnje stanje. Potezo lahko izklopite ali spremenite njeno občutljivost v nastavitvah. S stresanjem se tudi prekine deljenje zaslona.</string>
+    <string name="help_history_mobile">V Zgodovini ali Priljubljenih uporabite dejanja bralnika zaslona v pogovoru ali se ga dotaknite in ga pridržite. Lahko nadaljujete, preimenujete, delite, dodate ali odstranite priljubljene, izbrišete ali izberete več pogovorov.</string>
+    <string name="help_controls_mobile">Več kontrolnikov za pogovor vam omogoča, da posnamete fotografijo, preklopite svetilko in začnete ali ustavite skupno rabo zaslona. Dejanja bralnika zaslona na tem gumbu izvajajo te kontrole neposredno, ne da bi odprli meni. Sporočilo lahko napišete tudi iz menija ali njegovih dejanj bralnika zaslona.</string>
+    <string name="help_voice">Glasovni ukazi med klicem</string>
+    <string name="help_voice_examples">»Končaj klic.«\n»Zdaj posnemi fotografijo.«\n»Posnemi fotografijo, ko bo moj obraz v celoti v kadru.«\n»Zajemi posnetek zaslona.«\n»Povej mi, ko zaslon zasveti.«\n»Poišči na spletu, kje lahko kupim kaj podobnega.«</string>
+    <string name="help_voice_light">\"Vklopi svetilko.\"\n\"Izklopi svetilko.\"</string>
+    <string name="release_notes">Nastavitve zdaj vključujejo Dovoli iskanje Google. Če izklopite to možnost, boste morda hitreje prejemali odgovore v novih pogovorih.</string>
+    <string name="call_message_open">Napišite sporočilo</string>
+    <string name="call_message">Sporočilo za Gemini</string>
+    <string name="call_message_send">Pošlji</string>
+    <string name="call_message_error">Sporočila ni bilo mogoče poslati.</string>
+    <string name="settings_version">Uporabljate različico %1$s.</string>
+    <string name="settings_author">Ustvaril: %1$s</string>
+    <string name="settings_email_label">E-pošta:</string>
+    <string name="settings_email_error">E-poštne aplikacije ni bilo mogoče odpreti.</string>
+</resources>

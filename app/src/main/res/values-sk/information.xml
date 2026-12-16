@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Pomoc</string>
+    <string name="share_conversation">Zdieľať konverzáciu</string>
+    <string name="share_error">Konverzáciu sa nepodarilo zdieľať.</string>
+    <string name="whats_new">Čo je nové</string>
+    <string name="whats_new_version">Čo je nové v %1$s</string>
+    <string name="help_mobile">Mobilné tipy</string>
+    <string name="help_shake">Zatrasením počas hovoru pozastavíte mikrofón, fotoaparát a baterku. Opätovným potrasením obnovíte predchádzajúci stav. Gesto môžete vypnúť alebo zmeniť jeho citlivosť v Nastaveniach. Zatrasením sa pozastaví aj zdieľanie obrazovky.</string>
+    <string name="help_history_mobile">V časti História alebo Obľúbené použite akcie čítačky obrazovky v konverzácii alebo sa jej dotknite a podržte. Môžete pokračovať, premenovať, zdieľať, pridať alebo odstrániť obľúbené konverzácie, odstrániť alebo vybrať niekoľko konverzácií.</string>
+    <string name="help_controls_mobile">Viac ovládacích prvkov konverzácie vám umožní urobiť fotografiu, prepnúť baterku a spustiť alebo zastaviť zdieľanie obrazovky. Akcie čítačky obrazovky na toto tlačidlo spúšťajú tieto ovládacie prvky priamo bez otvárania ponuky. Môžete tiež napísať správu z ponuky alebo jej akcií čítačky obrazovky.</string>
+    <string name="help_voice">Hlasové príkazy počas hovoru</string>
+    <string name="help_voice_examples">„Ukonči hovor.“\n„Odfoť to teraz.“\n„Urob fotku, keď bude celá moja tvár v zábere.“\n„Urob snímku obrazovky.“\n„Daj mi vedieť, keď sa rozsvieti obrazovka.“\n„Nájdi na internete, kde sa dá kúpiť niečo podobné.“</string>
+    <string name="help_voice_light">\"Zapni baterku.\"\n\"Vypni baterku.\"</string>
+    <string name="release_notes">Nastavenia teraz zahŕňajú Povoliť vyhľadávanie Google. Vypnutie tejto možnosti vám môže pomôcť rýchlejšie dostávať odpovede v nových konverzáciách.</string>
+    <string name="call_message_open">Napíšte správu</string>
+    <string name="call_message">Správa pre Gemini</string>
+    <string name="call_message_send">Odoslať</string>
+    <string name="call_message_error">Správu nebolo možné odoslať.</string>
+    <string name="settings_version">Používate verziu %1$s.</string>
+    <string name="settings_author">Vytvoril: %1$s</string>
+    <string name="settings_email_label">Email:</string>
+    <string name="settings_email_error">Nepodarilo sa otvoriť e-mailovú aplikáciu.</string>
+</resources>

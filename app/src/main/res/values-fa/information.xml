@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">کمک کنید</string>
+    <string name="share_conversation">گفتگو را به اشتراک بگذارید</string>
+    <string name="share_error">امکان اشتراک گذاری مکالمه وجود ندارد.</string>
+    <string name="whats_new">چه چیزی جدید است</string>
+    <string name="whats_new_version">آنچه در %1$s جدید است</string>
+    <string name="help_mobile">نکات موبایل</string>
+    <string name="help_shake">هنگام مکالمه تکان دهید تا میکروفون، دوربین و چراغ قوه متوقف شود. دوباره تکان دهید تا حالت قبلی بازگردد. می‌توانید ژست را خاموش کنید یا حساسیت آن را در تنظیمات تغییر دهید. تکان دادن، اشتراک‌گذاری صفحه را نیز متوقف می‌کند.</string>
+    <string name="help_history_mobile">در تاریخچه یا موارد دلخواه، از عملکردهای صفحه خوان روی مکالمه استفاده کنید یا آن را لمس کنید و نگه دارید. می توانید ادامه دهید، نام آن را تغییر دهید، به اشتراک بگذارید، یک مورد دلخواه را اضافه یا حذف کنید، چندین مکالمه را حذف کنید یا انتخاب کنید.</string>
+    <string name="help_controls_mobile">کنترل‌های مکالمه بیشتر به شما امکان می‌دهد عکس بگیرید، چراغ قوه را تغییر دهید و اشتراک‌گذاری صفحه را شروع یا متوقف کنید. عملکردهای صفحه‌خوان روی آن دکمه، این کنترل‌ها را مستقیماً بدون باز کردن منو اجرا می‌کنند. همچنین می‌توانید از منو یا عملکردهای صفحه‌خوان آن پیام بنویسید.</string>
+    <string name="help_voice">دستورات صوتی در حین تماس</string>
+    <string name="help_voice_examples">«این تماس را تمام کن.»\n«الان عکس بگیر.»\n«وقتی تمام صورتم در کادر بود، عکس بگیر.»\n«از صفحه عکس بگیر.»\n«وقتی صفحه روشن شد، به من خبر بده.»\n«در اینترنت بگرد و ببین از کجا می‌توانم چیزی شبیه این بخرم.»</string>
+    <string name="help_voice_light">\"چراغ قوه را روشن کنید.\"\n\"چراغ قوه را خاموش کن.\"</string>
+    <string name="release_notes">تنظیمات اکنون شامل اجازه جستجوی Google است. خاموش کردن این گزینه ممکن است به شما کمک کند در مکالمات جدید پاسخ‌ها را سریع‌تر دریافت کنید.</string>
+    <string name="call_message_open">پیام بنویس</string>
+    <string name="call_message">به Gemini پیام دهید</string>
+    <string name="call_message_send">ارسال کنید</string>
+    <string name="call_message_error">پیام ارسال نشد.</string>
+    <string name="settings_version">شما از نسخه %1$s استفاده می کنید.</string>
+    <string name="settings_author">ایجاد شده توسط: %1$s</string>
+    <string name="settings_email_label">ایمیل:</string>
+    <string name="settings_email_error">برنامه ایمیل باز نشد.</string>
+</resources>

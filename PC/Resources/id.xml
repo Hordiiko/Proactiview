@@ -173,4 +173,8 @@
     <string name="settings_author">Dibuat oleh: {0}</string>
     <string name="settings_email_label">Email:</string>
     <string name="settings_email_error">Aplikasi email tidak dapat dibuka.</string>
+    <string name="app_name">Proactiview</string>
+    <string name="model_name">Gemini 4 Live</string>
+    <string name="speaker_gemini">Gemini</string>
+    <string name="call_shortcut_binding">{0} ({1})</string>
 </resources>

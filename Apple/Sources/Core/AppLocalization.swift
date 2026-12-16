@@ -5,17 +5,16 @@ enum AppLocalization {
 
     static var languageCode: String {
         let stored = UserDefaults.standard.string(forKey: preferenceKey)
-        return stored.flatMap { AppSettings.supportedLanguageCodes.contains($0) ? $0 : nil }
+        return stored.flatMap(AppSettings.localizedLanguageCode)
             ?? AppSettings.defaultLanguageCode
     }
 
     static func setLanguage(_ languageCode: String) {
-        guard AppSettings.supportedLanguageCodes.contains(languageCode) else { return }
-        UserDefaults.standard.set(languageCode, forKey: preferenceKey)
+        guard let code = AppSettings.localizedLanguageCode(languageCode) else { return }
+        UserDefaults.standard.set(code, forKey: preferenceKey)
     }
 
-    static func string(_ key: String) -> String {
-        let code = languageCode
+    static func string(_ key: String, languageCode code: String = AppLocalization.languageCode) -> String {
         let languageBundle = Bundle.main.path(forResource: code, ofType: "lproj")
             .flatMap(Bundle.init(path:))
         let englishBundle = Bundle.main.path(forResource: "en", ofType: "lproj")

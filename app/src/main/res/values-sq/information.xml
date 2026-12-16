@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Ndihmë</string>
+    <string name="share_conversation">Ndani bisedën</string>
+    <string name="share_error">Biseda nuk mund të ndahej.</string>
+    <string name="whats_new">Çfarë ka të re</string>
+    <string name="whats_new_version">Çfarë ka të re në %1$s</string>
+    <string name="help_mobile">Këshilla celulare</string>
+    <string name="help_shake">Shkundni gjatë një telefonate për të ndalur mikrofonin, kamerën dhe elektrik dore. Shkundni sërish për të rikthyer gjendjen e mëparshme. Mund ta çaktivizosh gjestin ose të ndryshosh ndjeshmërinë e tij te \"Cilësimet\". Shkundja gjithashtu ndalon ndarjen e ekranit.</string>
+    <string name="help_history_mobile">Te Historia ose Të preferuarat, përdorni veprimet e lexuesit të ekranit në një bisedë ose prekeni dhe mbajeni atë. Mund të vazhdoni, riemërtoni, ndani, shtoni ose hiqni një të preferuar, fshini ose zgjidhni disa biseda.</string>
+    <string name="help_controls_mobile">Më shumë kontrolle bisedash ju lejojnë të bëni një foto, të ndërroni elektrik dore dhe të filloni ose ndaloni ndarjen e ekranit. Veprimet e lexuesit të ekranit në atë buton i ekzekutojnë këto kontrolle drejtpërdrejt pa hapur menynë. Ju gjithashtu mund të shkruani një mesazh nga menyja ose veprimet e saj të lexuesit të ekranit.</string>
+    <string name="help_voice">Komandat zanore gjatë një telefonate</string>
+    <string name="help_voice_examples">\"Përfundoni këtë telefonatë.\"\n\"Bëni një foto tani.\"\n\"Bëni një foto kur e gjithë fytyra ime është në kornizë.\"\n\"Bëni një pamje nga ekrani.\"\n\"Më thuaj kur të ndizet ekrani.\"\n\"Kërko në ueb se ku mund të blej diçka të tillë.\"</string>
+    <string name="help_voice_light">\"Ndizni elektrik dore.\"\n\"Fike elektrik dore.\"</string>
+    <string name="release_notes">Cilësimet tani përfshijnë Lejo kërkimin në Google. Çaktivizimi i këtij opsioni mund t\'ju ndihmojë të merrni më shpejt përgjigje në bisedat e reja.</string>
+    <string name="call_message_open">Shkruani një mesazh</string>
+    <string name="call_message">Mesazh Gemini</string>
+    <string name="call_message_send">Dërgo</string>
+    <string name="call_message_error">Mesazhi nuk mund të dërgohej.</string>
+    <string name="settings_version">Po përdorni versionin %1$s.</string>
+    <string name="settings_author">Krijuar nga: %1$s</string>
+    <string name="settings_email_label">Email:</string>
+    <string name="settings_email_error">Një aplikacion emaili nuk mund të hapej.</string>
+</resources>

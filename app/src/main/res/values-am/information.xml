@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">እገዛ</string>
+    <string name="share_conversation">ውይይት አጋራ</string>
+    <string name="share_error">ውይይቱን ማጋራት አልተቻለም።</string>
+    <string name="whats_new">ምን አዲስ ነገር አለ</string>
+    <string name="whats_new_version">በ%1$s ውስጥ ምን አዲስ ነገር አለ?</string>
+    <string name="help_mobile">የሞባይል ምክሮች</string>
+    <string name="help_shake">ማይክሮፎኑን፣ ካሜራውን እና የእጅ ባትሪውን ባለበት ለማቆም በጥሪ ጊዜ ይንቀጠቀጡ። የቀደመውን ሁኔታ ለመመለስ እንደገና ይንቀጠቀጡ። የእጅ ምልክቱን በቅንብሮች ውስጥ ማጥፋት ወይም ስሜቱን መቀየር ይችላሉ። መንቀጥቀጥ ማያ ማጋራትን ባለበት ያቆማል።</string>
+    <string name="help_history_mobile">በታሪክ ወይም በተወዳጆች ውስጥ የስክሪን አንባቢ ድርጊቶችን በውይይት ላይ ተጠቀም ወይም ንካ እና ያዝ። መቀጠል፣ እንደገና መሰየም፣ ማጋራት፣ ተወዳጅ ማከል ወይም ማስወገድ፣ መሰረዝ ወይም ብዙ ንግግሮችን መምረጥ ትችላለህ።</string>
+    <string name="help_controls_mobile">ተጨማሪ የውይይት መቆጣጠሪያዎች ፎቶ እንዲያነሱ፣ የእጅ ባትሪውን እንዲቀይሩ እና ስክሪን ማጋራትን እንዲጀምሩ ወይም እንዲያቆሙ ያስችልዎታል። በዛ አዝራር ላይ ያለው የስክሪን አንባቢ እርምጃዎች ምናሌውን ሳይከፍቱ በቀጥታ እነዚህን መቆጣጠሪያዎች ያካሂዳሉ. እንዲሁም ከምናሌው ወይም ከማያ ገጹ አንባቢ ድርጊቶች መልእክት መፃፍ ይችላሉ።</string>
+    <string name="help_voice">በጥሪ ጊዜ የድምፅ ትዕዛዞች</string>
+    <string name="help_voice_examples">\"ይህን ጥሪ ጨርስ።\"\n\"አሁን ፎቶ አንሳ\"\n\"ፊቴ በሙሉ ፍሬም ውስጥ ሲሆን ፎቶ አንሳ።\"\n\"ቅጽበታዊ ገጽ እይታ ያንሱ።\"\n\"ስክሪኑ ሲበራ ንገረኝ\"\n\"እንዲህ ያለ ነገር የት እንደምገዛ ድሩን ፈልግ።\"</string>
+    <string name="help_voice_light">\"የባትሪ መብራቱን አብራ።\"\n\"የባትሪ መብራቱን ያጥፉ።\"</string>
+    <string name="release_notes">ቅንብሮች አሁን Google ፍለጋን ፍቀድን ያካትታል። ይህን አማራጭ ማጥፋት በአዲስ ንግግሮች በፍጥነት ምላሾችን እንዲቀበሉ ሊያግዝዎት ይችላል።</string>
+    <string name="call_message_open">መልእክት ጻፍ</string>
+    <string name="call_message">መልእክት ወደ Gemini</string>
+    <string name="call_message_send">ላክ</string>
+    <string name="call_message_error">መልእክቱ መላክ አልተቻለም።</string>
+    <string name="settings_version">ሥሪት %1$s እየተጠቀሙ ነው።</string>
+    <string name="settings_author">የተፈጠረው በ: %1$s</string>
+    <string name="settings_email_label">ኢሜይል፡-</string>
+    <string name="settings_email_error">የኢሜይል መተግበሪያ መክፈት አልተቻለም።</string>
+</resources>

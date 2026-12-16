@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Agid</string>
+    <string name="share_conversation">Cundivider la conversaziun</string>
+    <string name="share_error">Il discurs n’ha betg pudì vegnir dividì.</string>
+    <string name="whats_new">Tge è nov?</string>
+    <string name="whats_new_version">Tge è nov tar %1$s?</string>
+    <string name="help_mobile">Tips per viadis</string>
+    <string name="help_shake">Vus scurlattais l’apparat durant in telefon per deactivar il microfon, la camera e la glisch da giaglioffa. Nudai anc ina giada el per restabilir il stadi precedent. Vus pudais deactivar ils gests en ils parameters u midar sia sensibilitad. Cun scurlattar vegn er interrutta la liberaziun dal visur.</string>
+    <string name="help_history_mobile">En ils secturs «decurs» u «favorits» pudais Vus duvrar las funcziuns dal monitur per in divertiment u tscherner questas funcziuns cun tips e tegnar. Vus pudais alura cuntinuar, numnar il divertiment, cundivider, agiuntar sco favurit u allontanar, stizzar u tscherner plirs divertiment.</string>
+    <string name="help_controls_mobile">Cun ils elements fiscals supplementars per l’ediziun linguistica pudais Vus registrar ina fotografia, envidar u stizzar la glisch da giaglioffa ed instradar u terminar la liberaziun dal monitur. Las acziuns per l’ediziun linguistica ch’èn attribuidas a quest buttun interpreteschan directamain quests elements da taglia senza avrir il menu. Vus pudais era scriver in messadi davart il menu u sias acziuns per l’ediziun linguistica.</string>
+    <string name="help_voice">Cumonds linguistics durant in telefon</string>
+    <string name="help_voice_examples">«Terminescha quest discurs.»\n«Fa ussa ina fotografia.»\n«Fa ina fotografia cur che mia fatscha è dal tuttafatg visibla en il maletg.»\n«Fa in maletg dal visur.»\n«Di a mai cur ch’il visur s’envida.»\n«Tschertga en l’internet nua che jau poss cumprar insatge sumegliant.»</string>
+    <string name="help_voice_light">«Stizzar la lampa da giaglioffa.»\n«Stizzar la lampa da giaglioffa.»</string>
+    <string name="release_notes">En ils parameters chattais Vus ussa l’opziun «protecziun da google». Sche Vus deactivais questa opziun, survegnis Vus eventualmain pli svelt respostas en novs divertiments.</string>
+    <string name="call_message_open">Scriva in messadi.</string>
+    <string name="call_message">Messadi tar Gemini</string>
+    <string name="call_message_send">Emissiuns</string>
+    <string name="call_message_error">Il messadi n’è betg vegnì emess.</string>
+    <string name="settings_version">Vus duvrais la versiun %1$s.</string>
+    <string name="settings_author">Creà da: %1$s</string>
+    <string name="settings_email_label">E-mail:\nActivar il microfon.</string>
+    <string name="settings_email_error">L’applicaziun dad e-mail n’ha betg pudì vegnir averta.</string>
+</resources>

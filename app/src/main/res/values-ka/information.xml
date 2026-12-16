@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Დახმარება</string>
+    <string name="share_conversation">Გააზიარეთ საუბარი</string>
+    <string name="share_error">Საუბრის გაზიარება ვერ მოხერხდა.</string>
+    <string name="whats_new">Რა არის ახალი</string>
+    <string name="whats_new_version">Რა არის ახალი %1$s-ში</string>
+    <string name="help_mobile">Რჩევები მობილურისთვის</string>
+    <string name="help_shake">Შეანჯღრიეთ ზარის დროს მიკროფონის, კამერის და ფანრის დასაპაუზებლად. ისევ შეანჯღრიეთ წინა მდგომარეობის აღსადგენად. შეგიძლიათ გამორთოთ ჟესტი ან შეცვალოთ მისი მგრძნობელობა პარამეტრებიდან. შერყევა ასევე აჩერებს ეკრანის გაზიარებას.</string>
+    <string name="help_history_mobile">Ისტორიაში ან ფავორიტებში გამოიყენეთ ეკრანის წამკითხველის მოქმედებები საუბრისას, ან ხანგრძლივად შეეხეთ მას. შეგიძლიათ გააგრძელოთ, გადარქმევა, გააზიაროთ, დაამატოთ ან წაშალოთ ფავორიტი, წაშალოთ ან აირჩიოთ რამდენიმე საუბარი.</string>
+    <string name="help_controls_mobile">Საუბრის მეტი კონტროლი საშუალებას გაძლევთ გადაიღოთ ფოტო, გადართოთ ფანარი და დაიწყოთ ან შეაჩეროთ ეკრანის გაზიარება. ეკრანის წამკითხველის მოქმედებები ამ ღილაკზე აწარმოებს ამ კონტროლს პირდაპირ მენიუს გახსნის გარეშე. თქვენ ასევე შეგიძლიათ დაწეროთ შეტყობინება მენიუდან ან მისი ეკრანის წამკითხველის მოქმედებებიდან.</string>
+    <string name="help_voice">Ხმოვანი ბრძანებები ზარის დროს</string>
+    <string name="help_voice_examples">\"დაასრულეთ ეს ზარი.\"\n\"ახლავე გადაიღე ფოტო.\"\n\"გადაიღე ფოტო, როცა მთელი ჩემი სახე ჩარჩოშია.\"\n\"სკრინშოტის გადაღება.\"\n\"მითხარი, როცა ეკრანი ანათებს.\"\n\"მოძებნე ინტერნეტში, სადაც შემიძლია ვიყიდო მსგავსი რამ.\"</string>
+    <string name="help_voice_light">\"ჩართეთ ფანარი.\"\n\"გამორთეთ ფანარი.\"</string>
+    <string name="release_notes">Პარამეტრები ახლა მოიცავს Google Search-ის დაშვებას. ამ პარამეტრის გამორთვა დაგეხმარებათ უფრო სწრაფად მიიღოთ პასუხები ახალ საუბრებში.</string>
+    <string name="call_message_open">Დაწერეთ შეტყობინება</string>
+    <string name="call_message">Შეტყობინება Gemini-ს</string>
+    <string name="call_message_send">Გაგზავნა</string>
+    <string name="call_message_error">Შეტყობინების გაგზავნა ვერ მოხერხდა.</string>
+    <string name="settings_version">Თქვენ იყენებთ ვერსიას %1$s.</string>
+    <string name="settings_author">Შემქმნელი: %1$s</string>
+    <string name="settings_email_label">Ელფოსტა:</string>
+    <string name="settings_email_error">Ელფოსტის აპის გახსნა ვერ მოხერხდა.</string>
+</resources>

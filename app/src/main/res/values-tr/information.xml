@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Yardım</string>
+    <string name="share_conversation">Konuşmayı paylaş</string>
+    <string name="share_error">Görüşme paylaşılamadı.</string>
+    <string name="whats_new">Ne var ne yok</string>
+    <string name="whats_new_version">%1$s\'deki yenilikler</string>
+    <string name="help_mobile">Mobil ipuçları</string>
+    <string name="help_shake">Mikrofonu, kamerayı ve el fenerini duraklatmak için arama sırasında sallayın. Önceki duruma geri dönmek için tekrar sallayın. Ayarlar\'da hareketi kapatabilir veya hassasiyetini değiştirebilirsiniz. Sallamak aynı zamanda ekran paylaşımını da duraklatır.</string>
+    <string name="help_history_mobile">Geçmiş veya Favoriler\'de, bir görüşmede ekran okuyucu işlemlerini kullanın veya ona dokunup basılı tutun. Devam edebilir, yeniden adlandırabilir, paylaşabilir, favori ekleyebilir veya kaldırabilir, silebilir veya birden fazla konuşmayı seçebilirsiniz.</string>
+    <string name="help_controls_mobile">Daha fazla konuşma kontrolü, fotoğraf çekmenize, el fenerini değiştirmenize ve ekran paylaşımını başlatmanıza veya durdurmanıza olanak tanır. Bu düğmedeki ekran okuyucu eylemleri, bu kontrolleri menüyü açmadan doğrudan çalıştırır. Ayrıca menüden veya ekran okuyucu eylemlerinden de mesaj yazabilirsiniz.</string>
+    <string name="help_voice">Arama sırasında sesli komutlar</string>
+    <string name="help_voice_examples">“Bu görüşmeyi bitir.”\n“Şimdi bir fotoğraf çek.”\n“Yüzümün tamamı kadraja girince fotoğraf çek.”\n“Ekran görüntüsü al.”\n“Ekran aydınlanınca bana haber ver.”\n“Buna benzer bir şeyi nereden alabileceğimi internette ara.”</string>
+    <string name="help_voice_light">\"El fenerini aç.\"\n\"El fenerini kapat.\"</string>
+    <string name="release_notes">Ayarlar artık Google Aramaya İzin Ver seçeneğini içeriyor. Bu seçeneği kapatmak, yeni görüşmelerde daha hızlı yanıt almanıza yardımcı olabilir.</string>
+    <string name="call_message_open">Bir mesaj yaz</string>
+    <string name="call_message">Gemini\'ye mesaj</string>
+    <string name="call_message_send">Göndermek</string>
+    <string name="call_message_error">Mesaj gönderilemedi.</string>
+    <string name="settings_version">%1$s sürümünü kullanıyorsunuz.</string>
+    <string name="settings_author">Oluşturan: %1$s</string>
+    <string name="settings_email_label">E-posta:</string>
+    <string name="settings_email_error">Bir e-posta uygulaması açılamadı.</string>
+</resources>

@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Hjelp</string>
+    <string name="share_conversation">Del samtale</string>
+    <string name="share_error">Kunne ikke dele samtalen.</string>
+    <string name="whats_new">Hva er nytt</string>
+    <string name="whats_new_version">Hva er nytt i %1$s</string>
+    <string name="help_mobile">Mobiltips</string>
+    <string name="help_shake">Rist under en samtale for å sette mikrofonen, kameraet og lommelykten på pause. Rist igjen for å gjenopprette den forrige tilstanden. Du kan slå av bevegelsen eller endre følsomheten i Innstillinger. Risting setter også skjermdeling på pause.</string>
+    <string name="help_history_mobile">I Historikk eller Favoritter, bruk skjermleserhandlingene på en samtale eller trykk og hold den. Du kan fortsette, gi nytt navn, dele, legge til eller fjerne en favoritt, slette eller velge flere samtaler.</string>
+    <string name="help_controls_mobile">Flere samtalekontroller lar deg ta et bilde, slå på lommelykten og starte eller stoppe skjermdeling. Skjermleserhandlingene på den knappen kjører disse kontrollene direkte uten å åpne menyen. Du kan også skrive en melding fra menyen eller dens skjermleserhandlinger.</string>
+    <string name="help_voice">Talekommandoer under en samtale</string>
+    <string name="help_voice_examples">“Avslutt samtalen.”\n“Ta et bilde nå.”\n“Ta et bilde når hele ansiktet mitt er med i bildet.”\n“Ta et skjermbilde.”\n“Si fra når skjermen lyser opp.”\n“Søk på nettet etter hvor jeg kan kjøpe noe lignende.”</string>
+    <string name="help_voice_light">\"Slå på lommelykten.\"\n\"Slå av lommelykten.\"</string>
+    <string name="release_notes">Innstillinger inkluderer nå Tillat Google Søk. Hvis du slår av dette alternativet, kan det hjelpe deg å motta svar raskere i nye samtaler.</string>
+    <string name="call_message_open">Skriv en melding</string>
+    <string name="call_message">Melding til Gemini</string>
+    <string name="call_message_send">Sende</string>
+    <string name="call_message_error">Meldingen kunne ikke sendes.</string>
+    <string name="settings_version">Du bruker versjon %1$s.</string>
+    <string name="settings_author">Laget av: %1$s</string>
+    <string name="settings_email_label">E-post:</string>
+    <string name="settings_email_error">Kunne ikke åpne en e-postapp.</string>
+</resources>

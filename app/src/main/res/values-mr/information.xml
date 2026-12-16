@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">मदत करा</string>
+    <string name="share_conversation">संभाषण सामायिक करा</string>
+    <string name="share_error">संभाषण शेअर करू शकलो नाही.</string>
+    <string name="whats_new">नवीन काय आहे</string>
+    <string name="whats_new_version">%1$s मध्ये नवीन काय आहे</string>
+    <string name="help_mobile">मोबाइल टिप्स</string>
+    <string name="help_shake">मायक्रोफोन, कॅमेरा आणि फ्लॅशलाइटला विराम देण्यासाठी कॉल दरम्यान शेक करा. मागील स्थिती पुनर्संचयित करण्यासाठी पुन्हा हलवा. तुम्ही जेश्चर बंद करू शकता किंवा सेटिंग्जमध्ये त्याची संवेदनशीलता बदलू शकता. शेकिंगमुळे स्क्रीन शेअरिंगला देखील विराम मिळतो.</string>
+    <string name="help_history_mobile">इतिहास किंवा आवडीमध्ये, संभाषणावर स्क्रीन रीडर क्रिया वापरा किंवा त्यास स्पर्श करा आणि धरून ठेवा. तुम्ही सुरू ठेवू शकता, नाव बदलू शकता, शेअर करू शकता, आवडते जोडू किंवा काढू शकता, हटवू शकता किंवा अनेक संभाषणे निवडू शकता.</string>
+    <string name="help_controls_mobile">अधिक संभाषण नियंत्रणे तुम्हाला फोटो घेऊ देतात, फ्लॅशलाइट टॉगल करू शकतात आणि स्क्रीन शेअरिंग सुरू करू किंवा थांबवू देतात. त्या बटणावरील स्क्रीन रीडर क्रिया ही नियंत्रणे मेनू न उघडता थेट चालवतात. तुम्ही मेन्यू किंवा त्याच्या स्क्रीन रीडर क्रियांमधून संदेश देखील लिहू शकता.</string>
+    <string name="help_voice">कॉल दरम्यान व्हॉइस कमांड</string>
+    <string name="help_voice_examples">\"हा कॉल संपवा.\"\n\"आता एक फोटो काढा.\"\n\"जेव्हा माझा संपूर्ण चेहरा फ्रेममध्ये असेल तेव्हा एक फोटो घ्या.\"\n\"स्क्रीनशॉट घ्या.\"\n\"स्क्रीन उजळेल तेव्हा मला सांगा.\"\n\"मी असे काहीतरी कुठे खरेदी करू शकतो यासाठी वेबवर शोधा.\"</string>
+    <string name="help_voice_light">\"फ्लॅशलाइट चालू करा.\"\n\"फ्लॅशलाइट बंद करा.\"</string>
+    <string name="release_notes">सेटिंग्जमध्ये आता Google शोधला अनुमती देणे समाविष्ट आहे. हा पर्याय बंद केल्याने तुम्हाला नवीन संभाषणांमध्ये जलद प्रतिसाद मिळण्यास मदत होऊ शकते.</string>
+    <string name="call_message_open">एक संदेश लिहा</string>
+    <string name="call_message">Gemini ला संदेश</string>
+    <string name="call_message_send">पाठवा</string>
+    <string name="call_message_error">संदेश पाठवता आला नाही.</string>
+    <string name="settings_version">तुम्ही %1$s आवृत्ती वापरत आहात.</string>
+    <string name="settings_author">द्वारे निर्मित: %1$s</string>
+    <string name="settings_email_label">ईमेल:</string>
+    <string name="settings_email_error">ईमेल ॲप उघडू शकलो नाही.</string>
+</resources>

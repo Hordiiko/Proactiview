@@ -1,0 +1,4 @@
+"NSMicrophoneUsageDescription" = "Proactiview brúkar mikrofonina til røddarsamrøður við Gemini.";
+"NSCameraUsageDescription" = "Proactiview brúkar myndatólið so Gemini kann lýsa títt umhvørvi.";
+"NSPhotoLibraryAddUsageDescription" = "Proactiview goymir myndirnar, tú tekur undir samrøðu, til Proactiview fløguna.";
+"NSScreenCaptureUsageDescription" = "Proactiview deilir tín skerm við Gemini fyri at hjálpa tær at brúka appir og lýsa tað, sum er sjónligt.";

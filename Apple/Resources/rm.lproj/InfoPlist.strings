@@ -1,0 +1,4 @@
+"NSMicrophoneUsageDescription" = "Proactiview utilisescha il microfon per discurs linguistics cun Gemini.";
+"NSCameraUsageDescription" = "Proactiview dovra la camera, per che Gemini possia descriver ses conturn.";
+"NSPhotoLibraryAddUsageDescription" = "Proactiview arcunescha las fotografias che Vus registrais durant in discurs en l’album da Proactiview.";
+"NSScreenCaptureUsageDescription" = "Proactiview parta ses monitur cun Gemini per gidar tar l’utilisaziun dad apps e per declerar tge che vegn mussà.";

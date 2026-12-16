@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Tabang</string>
+    <string name="share_conversation">Ipaambit ang panag-istoryahanay</string>
+    <string name="share_error">Dili makapaambit sa panag-istoryahanay.</string>
+    <string name="whats_new">Unsa ang bag-o</string>
+    <string name="whats_new_version">Unsa ang bag-o sa %1$s</string>
+    <string name="help_mobile">Mga tip sa mobile</string>
+    <string name="help_shake">Pag-uyog sa panahon sa usa ka tawag aron ihunong ang mikropono, camera ug flashlight. Pag-uyog pag-usab aron mabalik ang miaging kahimtang. Mahimo nimong i-off ang lihok o usbon ang pagkasensitibo niini sa Mga Setting. Ang pag-uyog nagpahunong usab sa pagpakigbahin sa screen.</string>
+    <string name="help_history_mobile">Sa History o Mga Paborito, gamita ang mga aksyon sa screen reader sa usa ka panag-istoryahanay o hikap ug kupti kini. Mahimo nimong ipadayon, ilisan ang ngalan, ipaambit, idugang o tangtangon ang usa ka paborito, i-delete, o pilion ang daghang mga panag-istoryahanay.</string>
+    <string name="help_controls_mobile">Dugang nga mga kontrol sa panag-istoryahanay nagtugot kanimo sa pagkuha og litrato, pag-toggle sa flashlight ug pagsugod o paghunong sa pagpakigbahin sa screen. Ang mga aksyon sa screen reader sa kana nga buton nagpadagan niini nga mga kontrol direkta nga wala magbukas sa menu. Mahimo ka usab magsulat og mensahe gikan sa menu o sa mga aksyon sa screen reader niini.</string>
+    <string name="help_voice">Mga voice command atol sa tawag</string>
+    <string name="help_voice_examples">\"Tapusa kini nga tawag.\"\n“Pagkuha ug litrato karon.”\n\"Pagkuha og litrato kung ang akong tibuuk nga nawong naa sa frame.\"\n“Pagkuha ug screenshot.”\n“Sultihi ko kon mosiga na ang screen.”\n“Pangitaa sa web kon asa ko makapalit ug sama niini.”</string>
+    <string name="help_voice_light">“I-on ang flashlight.”\n“Palonga ang flashlight.”</string>
+    <string name="release_notes">Ang mga setting karon naglakip sa Allow Google Search. Ang pagpalong niini nga opsyon mahimong makatabang kanimo nga makadawat og mga tubag nga mas paspas sa bag-ong mga panag-istoryahanay.</string>
+    <string name="call_message_open">Pagsulat og mensahe</string>
+    <string name="call_message">Mensahe sa Gemini</string>
+    <string name="call_message_send">Ipadala</string>
+    <string name="call_message_error">Ang mensahe dili mapadala.</string>
+    <string name="settings_version">Gigamit nimo ang bersyon %1$s.</string>
+    <string name="settings_author">Gihimo ni: %1$s</string>
+    <string name="settings_email_label">Email:</string>
+    <string name="settings_email_error">Dili makaabli ug email app.</string>
+</resources>

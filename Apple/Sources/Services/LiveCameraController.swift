@@ -204,9 +204,9 @@ enum LiveCameraError: LocalizedError {
 
     var errorDescription: String? {
         switch self {
-        case .cameraUnavailable: "Kamera jest niedostępna."
-        case .cannotConfigure: "Nie udało się skonfigurować kamery."
-        case .torchUnavailable: "Latarka nie jest dostępna dla wybranego aparatu."
+        case .cameraUnavailable: L("call.camera_unavailable")
+        case .cannotConfigure: L("call.camera_config_error")
+        case .torchUnavailable: L("call.light_unavailable")
         }
     }
 }

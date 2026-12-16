@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">උදව්</string>
+    <string name="share_conversation">සංවාදය බෙදා ගන්න</string>
+    <string name="share_error">සංවාදය බෙදා ගැනීමට නොහැකි විය.</string>
+    <string name="whats_new">මොනවද අළුත්</string>
+    <string name="whats_new_version">%1$s හි අලුත් දේ</string>
+    <string name="help_mobile">ජංගම ඉඟි</string>
+    <string name="help_shake">මයික්‍රෆෝනය, කැමරාව සහ ෆ්ලෑෂ් ලයිට් විරාම කිරීමට ඇමතුමක් අතරතුර සොලවන්න. පෙර තත්ත්වය යථා තත්ත්වයට පත් කිරීමට නැවත සොලවන්න. ඔබට සැකසීම් තුළ අභිනය අක්‍රිය කිරීමට හෝ එහි සංවේදීතාව වෙනස් කිරීමට හැකිය. සෙලවීම තිර බෙදාගැනීම ද විරාම කරයි.</string>
+    <string name="help_history_mobile">ඉතිහාසය හෝ ප්‍රියතමයන් තුළ, සංවාදයකදී තිර කියවන ක්‍රියා භාවිතා කරන්න හෝ එය ස්පර්ශ කර අල්ලාගෙන සිටින්න. ඔබට ඉදිරියට යාමට, නැවත නම් කිරීමට, බෙදා ගැනීමට, ප්‍රියතම එකක් එකතු කිරීමට හෝ ඉවත් කිරීමට, මකා දැමීමට, හෝ සංවාද කිහිපයක් තෝරා ගැනීමට හැකිය.</string>
+    <string name="help_controls_mobile">තවත් සංවාද පාලන මඟින් ඔබට ඡායාරූපයක් ගැනීමට, ෆ්ලෑෂ් ලයිට් ටොගල් කිරීමට සහ තිර බෙදාගැනීම ආරම්භ කිරීමට හෝ නැවැත්වීමට ඉඩ සලසයි. එම බොත්තම මත ඇති තිර කියවනය ක්‍රියා මෙනුව විවෘත නොකර සෘජුවම මෙම පාලන ක්‍රියාත්මක කරයි. ඔබට මෙනුවෙන් හෝ එහි තිර කියවන ක්‍රියාවලින් පණිවිඩයක් ලිවිය හැක.</string>
+    <string name="help_voice">ඇමතුමක් අතරතුර හඬ විධාන</string>
+    <string name="help_voice_examples">\"මෙම ඇමතුම අවසන් කරන්න.\"\n\"දැන් ඡායාරූපයක් ගන්න.\"\n\"මගේ මුළු මුහුණම රාමුවේ ඇති විට ඡායාරූපයක් ගන්න.\"\n\"තිර රුවක් ගන්න.\"\n\"තිරය දැල්වෙන විට මට කියන්න.\"\n\"මට මෙවැනි දෙයක් මිලදී ගත හැක්කේ කොහිදැයි වෙබයේ සොයන්න.\"</string>
+    <string name="help_voice_light">\"ෆ්ලෑෂ් ලයිට් එක ඔන් කරන්න.\"\n\"ෆ්ලෑෂ් ලයිට් එක නිවා දමන්න.\"</string>
+    <string name="release_notes">සැකසීම්වලට දැන් Google සෙවීමට ඉඩ දෙන්න ඇතුළත් වේ. මෙම විකල්පය ක්‍රියාවිරහිත කිරීම ඔබට නව සංවාද වලදී පිළිතුරු ඉක්මනින් ලබා ගැනීමට උදවු විය හැක.</string>
+    <string name="call_message_open">පණිවිඩයක් ලියන්න</string>
+    <string name="call_message">Gemini වෙත පණිවිඩයක්</string>
+    <string name="call_message_send">යවන්න</string>
+    <string name="call_message_error">පණිවිඩය යැවීමට නොහැකි විය.</string>
+    <string name="settings_version">ඔබ %1$s අනුවාදය භාවිතා කරයි.</string>
+    <string name="settings_author">නිර්මාණය කළේ: %1$s</string>
+    <string name="settings_email_label">විද්‍යුත් තැපෑල:</string>
+    <string name="settings_email_error">ඊමේල් යෙදුමක් විවෘත කිරීමට නොහැකි විය.</string>
+</resources>

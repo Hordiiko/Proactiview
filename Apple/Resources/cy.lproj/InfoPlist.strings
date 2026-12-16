@@ -1,0 +1,4 @@
+"NSMicrophoneUsageDescription" = "Mae Proactiview yn defnyddio'r meicroffon ar gyfer sgyrsiau llais gyda Gemini.";
+"NSCameraUsageDescription" = "Mae Proactiview yn defnyddio'r camera fel y gall Gemini ddisgrifio'r hyn sydd o'ch cwmpas.";
+"NSPhotoLibraryAddUsageDescription" = "Mae Proactiview yn arbed y lluniau a gymerwch yn ystod sgwrs i albwm Proactiview.";
+"NSScreenCaptureUsageDescription" = "Mae Proactiview yn rhannu eich sgrin gyda Gemini i'ch helpu i ddefnyddio apiau a disgrifio'r hyn sy'n weladwy.";

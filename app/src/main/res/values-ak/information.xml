@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Boa</string>
+    <string name="share_conversation">Kyɛ nkɔmmɔ</string>
+    <string name="share_error">Antumi ankyɛ nkɔmmɔbɔ no.</string>
+    <string name="whats_new">Nea ɛyɛ foforo</string>
+    <string name="whats_new_version">Nea ɛyɛ foforo wɔ %1$s mu</string>
+    <string name="help_mobile">Mobile so afotu</string>
+    <string name="help_shake">Wosow bere a worefrɛ no na ama woagyae afiri a wɔde kasa, mfoninitwa afiri ne kanea a wɔde tow kanea no. Wosow bio na ama woasan de tebea a atwam no aba. Wubetumi adum nsaanodwuma no anaa wobɛsesa ne nkate wɔ Settings mu. Wosow nso ma screen sharing no gyina kakra.</string>
+    <string name="help_history_mobile">Wɔ History anaa Favorites mu no, fa screen reader nneyɛe di dwuma wɔ nkɔmmɔbɔ bi mu anaa ka na kura mu. Wubetumi akɔ so, asesa din, akyɛ, de nea w’ani gye ho aka ho anaa ayi afi hɔ, apopa, anaa apaw nkɔmmɔbɔ pii.</string>
+    <string name="help_controls_mobile">Nkɔmmɔbɔ sohwɛ pii ma wutumi twa mfonini, sesa kanea no na wufi ase anaa wugyae screen sharing. Screen reader nneyɛe a ɛwɔ saa button no so no yɛ saa controls yi tẽẽ a wunbue menu no. Wubetumi nso akyerɛw nkra afi menu anaa ne screen reader nneyɛe no mu.</string>
+    <string name="help_voice">Ɛnne ahyɛde bere a wɔrefrɛ no</string>
+    <string name="help_voice_examples">“Fa ɔfrɛ yi ba awiei.”\n“Twa mfonini mprempren.”\n“Twa mfonini bere a m’anim nyinaa wɔ frame no mu no.”\n“Twa mfonini a ɛwɔ screen so.”\n“Ka kyerɛ me bere a screen no hyerɛn.”\n“Hwehwɛ baabi a metumi atɔ biribi te sɛ eyi wɔ wɛbsaet no so.”</string>
+    <string name="help_voice_light">“Dan kanea a wɔde tow tow no.”\n“Dum kanea a wɔde tow tow no.”</string>
+    <string name="release_notes">Mprempren nhyehyɛe no bi ne Ma Google Search ho kwan. Sɛ wudum saa nhyehyɛe yi a, ebetumi aboa wo ma woanya mmuae ntɛmntɛm wɔ nkɔmmɔbɔ foforo mu.</string>
+    <string name="call_message_open">Kyerɛw nkrasɛm bi</string>
+    <string name="call_message">Nkrasɛm a wɔde kɔma Gemini</string>
+    <string name="call_message_send">Mane</string>
+    <string name="call_message_error">Wɔantumi amfa nkrasɛm no ankɔ.</string>
+    <string name="settings_version">Wo de version %1$s redi dwuma.</string>
+    <string name="settings_author">Ɔbɔɔ no: %1$s</string>
+    <string name="settings_email_label">Email:</string>
+    <string name="settings_email_error">Entumi mmue email app biara.</string>
+</resources>

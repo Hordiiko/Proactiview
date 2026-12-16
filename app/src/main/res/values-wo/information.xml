@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Ndimbal dimbali</string>
+    <string name="share_conversation">Séddoo waxtaan</string>
+    <string name="share_error">Mënu ma séddoo waxtaan wi.</string>
+    <string name="whats_new">Lu bees</string>
+    <string name="whats_new_version">Lu bees ci %1$s</string>
+    <string name="help_mobile">Tips mobile</string>
+    <string name="help_shake">Sooy woote, yëngal ko ngir dakkal mikro bi, kameraa bi ak làmp-tors bi. yëngalaat ngir delloosi nekkin bi njëkk. Mën nga fay gesture bi wala nga soppi sensitivite bi ci Jekkal yi. Yëngal itam dafay dakkal séddoo ekraŋ bi.</string>
+    <string name="help_history_mobile">Ci Jaar-jaar wala Taamu, jëfandikoo jëfi jàngat ekraŋ bi ci waxtaan wala nga laal ko ba noppi tëye ko. Mën nga wéyal, soppi tur, séddoo, yokk wala dindi li nga taamu, efaase, wala tànnee waxtaan yu bari.</string>
+    <string name="help_controls_mobile">Yeneen mbir yuñ mëna doxalee ci waxtaan dañu lay may nga jël nataal, nga wëlbati làmp-tors bi nga tàmbali wala dakkal séddoo ekraŋ bi. Jëfi jàngat ekraŋ bi ci butoŋu bi dafay doxal doxalal yii ci saasi te doo ubbi mënu bi. Mën nga itam bind mesaas ci mënu bi wala ci jëfi jàngat ekraŋ bi.</string>
+    <string name="help_voice">Komàndu baat ci biir woote</string>
+    <string name="help_voice_examples">\"Jeexal woote bii.\"\n\"Defal benn nataal leegi.\"\n\"Defal foto bi sama kanam yépp nekk ci kaadar bi.\"\n\"Jëlal ab nataalu ekraŋ.\"\n\"Wax ma kañ la ekraŋ bi leer.\"\n\"Seetal ci net bi fan laa mëna jëndee lu mel nii.\"</string>
+    <string name="help_voice_light">\"Taalal làmp-tors bi.\"\n\"Fay làmp-tors bi.\"</string>
+    <string name="release_notes">Leegi jekkal yi dañuy Nangu Seetug Google. Soo defee tànneef bii dinga mëna am tontu yu gëna gaaw ci waxtaan yu bees yi.</string>
+    <string name="call_message_open">Bindal ab mesaas</string>
+    <string name="call_message">Bataaxal bu jëm ci Gemini</string>
+    <string name="call_message_send">Yónnee</string>
+    <string name="call_message_error">Mënu ñu yónnee mesaas bi.</string>
+    <string name="settings_version">Yaa ngi jëfandikoo xeetu %1$s.</string>
+    <string name="settings_author">Ki ko defar mooy: %1$s</string>
+    <string name="settings_email_label">Imeel:</string>
+    <string name="settings_email_error">Mënu ma ubbi aplikaasioŋu imeel.</string>
+</resources>

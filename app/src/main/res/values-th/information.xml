@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">ช่วย</string>
+    <string name="share_conversation">แบ่งปันการสนทนา</string>
+    <string name="share_error">ไม่สามารถแชร์การสนทนาได้</string>
+    <string name="whats_new">มีอะไรใหม่</string>
+    <string name="whats_new_version">มีอะไรใหม่ใน %1$s</string>
+    <string name="help_mobile">เคล็ดลับมือถือ</string>
+    <string name="help_shake">เขย่าระหว่างการโทรเพื่อหยุดไมโครโฟน กล้อง และไฟฉายชั่วคราว เขย่าอีกครั้งเพื่อฟื้นฟูสถานะก่อนหน้า คุณสามารถปิดท่าทางหรือเปลี่ยนความไวได้ในการตั้งค่า การเขย่ายังหยุดการแชร์หน้าจอชั่วคราวอีกด้วย</string>
+    <string name="help_history_mobile">ในประวัติหรือรายการโปรด ให้ใช้การทำงานของโปรแกรมอ่านหน้าจอกับการสนทนาหรือแตะค้างไว้ คุณสามารถดำเนินการต่อ เปลี่ยนชื่อ แบ่งปัน เพิ่มหรือลบรายการโปรด ลบ หรือเลือกการสนทนาหลายรายการได้</string>
+    <string name="help_controls_mobile">การควบคุมการสนทนาเพิ่มเติมช่วยให้คุณถ่ายภาพ สลับไฟฉาย และเริ่มหรือหยุดการแชร์หน้าจอ การดำเนินการของโปรแกรมอ่านหน้าจอบนปุ่มนั้นจะเรียกใช้ตัวควบคุมเหล่านี้โดยตรงโดยไม่ต้องเปิดเมนู คุณยังสามารถเขียนข้อความจากเมนูหรือการทำงานของโปรแกรมอ่านหน้าจอได้</string>
+    <string name="help_voice">คำสั่งเสียงระหว่างการโทร</string>
+    <string name="help_voice_examples">“วางสายนี้”\n“ถ่ายรูปตอนนี้เลย”\n“ถ่ายภาพโดยที่ใบหน้าของฉันอยู่ในกรอบทั้งหมด”\n“จับภาพหน้าจอ”\n“บอกฉันเมื่อหน้าจอสว่างขึ้น”\n“ค้นหาเว็บว่าฉันสามารถซื้อของแบบนี้ได้ที่ไหน”</string>
+    <string name="help_voice_light">“เปิดไฟฉาย”\n“ปิดไฟฉาย”</string>
+    <string name="release_notes">ขณะนี้การตั้งค่ารวมอนุญาตการค้นหาโดย Google แล้ว การปิดตัวเลือกนี้อาจช่วยให้คุณได้รับการตอบกลับเร็วขึ้นในการสนทนาใหม่</string>
+    <string name="call_message_open">เขียนข้อความ</string>
+    <string name="call_message">ข้อความถึง Gemini</string>
+    <string name="call_message_send">ส่ง</string>
+    <string name="call_message_error">ไม่สามารถส่งข้อความได้</string>
+    <string name="settings_version">คุณกำลังใช้เวอร์ชัน %1$s</string>
+    <string name="settings_author">สร้างโดย: %1$s</string>
+    <string name="settings_email_label">อีเมล:</string>
+    <string name="settings_email_error">ไม่สามารถเปิดแอปอีเมลได้</string>
+</resources>

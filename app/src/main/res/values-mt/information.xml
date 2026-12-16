@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Għajnuna</string>
+    <string name="share_conversation">Aqsam il-konversazzjoni</string>
+    <string name="share_error">Ma setgħetx taqsam il-konversazzjoni.</string>
+    <string name="whats_new">X\'hemm ġdid</string>
+    <string name="whats_new_version">X\'hemm ġdid f\'%1$s</string>
+    <string name="help_mobile">Pariri mobbli</string>
+    <string name="help_shake">Ħawwad waqt sejħa biex twaqqaf il-mikrofonu, il-kamera u l-flashlight. Ħawwad mill-ġdid biex tirrestawra l-istat preċedenti. Tista\' titfi l-ġest jew tibdel is-sensittività tiegħu fis-Settings. It-tħawwid iwaqqaf ukoll il-qsim tal-iskrin.</string>
+    <string name="help_history_mobile">Fl-Istorja jew il-Favourites, uża l-azzjonijiet tal-qarrej tal-iskrin fuq konverżazzjoni jew tmissha u żommha. Tista\' tkompli, tibdel isem, taqsam, iżżid jew tneħħi favorit, tħassar, jew tagħżel diversi konversazzjonijiet.</string>
+    <string name="help_controls_mobile">Aktar kontrolli tal-konversazzjoni jippermettulek tieħu ritratt, taqleb il-flashlight u tibda jew twaqqaf il-qsim tal-iskrin. L-azzjonijiet tal-qarrej tal-iskrin fuq dik il-buttuna jmexxu dawn il-kontrolli direttament mingħajr ma tiftaħ il-menu. Tista \'wkoll tikteb messaġġ mill-menu jew mill-azzjonijiet tal-qarrej tal-iskrin tiegħu.</string>
+    <string name="help_voice">Kmandi bil-vuċi waqt sejħa</string>
+    <string name="help_voice_examples">\"Itemm din is-sejħa.\"\n\"Ħu ritratt issa.\"\n\"Ħu ritratt meta wiċċi kollu jkun fil-qafas.\"\n\"Ħu screenshot.\"\n\"Għidli meta l-iskrin jixgħel.\"\n\"Fittex fuq il-web fejn nista\' nixtri xi ħaġa bħal din.\"</string>
+    <string name="help_voice_light">\"Ixgħel il-flashlight.\"\n\"Itfi l-flashlight.\"</string>
+    <string name="release_notes">Is-settings issa jinkludu Ħalli Google Search. It-tifi ta\' din l-għażla tista\' tgħinek tirċievi tweġibiet aktar malajr f\'konversazzjonijiet ġodda.</string>
+    <string name="call_message_open">Ikteb messaġġ</string>
+    <string name="call_message">Messaġġ lil Gemini</string>
+    <string name="call_message_send">Ibgħat</string>
+    <string name="call_message_error">Il-messaġġ ma setax jintbagħat.</string>
+    <string name="settings_version">Qed tuża l-verżjoni %1$s.</string>
+    <string name="settings_author">Maħluq minn: %1$s</string>
+    <string name="settings_email_label">Email:</string>
+    <string name="settings_email_error">Ma setgħetx tiftaħ app tal-email.</string>
+</resources>

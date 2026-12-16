@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Ajuda</string>
+    <string name="share_conversation">Comparteix la conversa</string>
+    <string name="share_error">No s\'ha pogut compartir la conversa.</string>
+    <string name="whats_new">Què hi ha de nou</string>
+    <string name="whats_new_version">Novetats a %1$s</string>
+    <string name="help_mobile">Consells mòbils</string>
+    <string name="help_shake">Agiteu durant una trucada per posar en pausa el micròfon, la càmera i la llanterna. Agitar de nou per restaurar l\'estat anterior. Pots desactivar el gest o canviar-ne la sensibilitat a Configuració. Sacsejar també posa en pausa l\'ús compartit de la pantalla.</string>
+    <string name="help_history_mobile">A Historial o Preferits, feu servir les accions del lector de pantalla en una conversa o manteniu-la premuda. Podeu continuar, canviar el nom, compartir, afegir o eliminar un favorit, suprimir o seleccionar diverses converses.</string>
+    <string name="help_controls_mobile">Més controls de conversa us permeten fer una foto, activar la llanterna i iniciar o aturar la compartició de pantalla. Les accions del lector de pantalla en aquest botó executen aquests controls directament sense obrir el menú. També podeu escriure un missatge des del menú o des de les seves accions de lector de pantalla.</string>
+    <string name="help_voice">Ordres de veu durant una trucada</string>
+    <string name="help_voice_examples">«Acaba la trucada.»\n«Fes una foto ara.»\n«Fes una foto quan se’m vegi tota la cara a la imatge.»\n«Fes una captura de pantalla.»\n«Avisa’m quan s’encengui la pantalla.»\n«Busca a Internet on puc comprar una cosa semblant.»</string>
+    <string name="help_voice_light">\"Enceneu la llanterna\".\n\"Apaga la llanterna\".</string>
+    <string name="release_notes">La configuració ara inclou Permet la cerca de Google. Desactivar aquesta opció us pot ajudar a rebre respostes més ràpidament en converses noves.</string>
+    <string name="call_message_open">Escriu un missatge</string>
+    <string name="call_message">Missatge per a Gemini</string>
+    <string name="call_message_send">Enviar</string>
+    <string name="call_message_error">No s\'ha pogut enviar el missatge.</string>
+    <string name="settings_version">Esteu utilitzant la versió %1$s.</string>
+    <string name="settings_author">Creat per: %1$s</string>
+    <string name="settings_email_label">Correu electrònic:</string>
+    <string name="settings_email_error">No s\'ha pogut obrir una aplicació de correu electrònic.</string>
+</resources>

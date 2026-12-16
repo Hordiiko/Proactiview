@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Ajutor</string>
+    <string name="share_conversation">Partajați conversația</string>
+    <string name="share_error">Nu s-a putut partaja conversația.</string>
+    <string name="whats_new">Ce este nou</string>
+    <string name="whats_new_version">Ce este nou în %1$s</string>
+    <string name="help_mobile">Sfaturi pentru mobil</string>
+    <string name="help_shake">Agitați în timpul unui apel pentru a întrerupe microfonul, camera și lanterna. Agitați din nou pentru a restabili starea anterioară. Puteți dezactiva gestul sau îi puteți modifica sensibilitatea în Setări. Tremuratul întrerupe și partajarea ecranului.</string>
+    <string name="help_history_mobile">În Istoric sau Preferințe, utilizați acțiunile cititorului de ecran într-o conversație sau atingeți lung. Puteți continua, redenumi, partaja, adăuga sau elimina un favorit, șterge sau selecta mai multe conversații.</string>
+    <string name="help_controls_mobile">Mai multe comenzi de conversație vă permit să faceți o fotografie, să comutați lanterna și să începeți sau să opriți partajarea ecranului. Acțiunile cititorului de ecran de pe acel buton rulează aceste comenzi direct, fără a deschide meniul. De asemenea, puteți scrie un mesaj din meniu sau din acțiunile sale cititorului de ecran.</string>
+    <string name="help_voice">Comenzi vocale în timpul unui apel</string>
+    <string name="help_voice_examples">„Încheie apelul.”\n„Fă o fotografie acum.”\n„Fă o fotografie când toată fața mea este în cadru.”\n„Fă o captură de ecran.”\n„Spune-mi când se aprinde ecranul.”\n„Caută pe internet unde pot cumpăra ceva asemănător.”</string>
+    <string name="help_voice_light">„Aprindeți lanterna.”\n„Stinge lanterna.”</string>
+    <string name="release_notes">Setările includ acum Permiteți căutarea Google. Dezactivarea acestei opțiuni vă poate ajuta să primiți răspunsuri mai rapid în conversațiile noi.</string>
+    <string name="call_message_open">Scrie un mesaj</string>
+    <string name="call_message">Mesaj pentru Gemini</string>
+    <string name="call_message_send">Trimite</string>
+    <string name="call_message_error">Mesajul nu a putut fi trimis.</string>
+    <string name="settings_version">Utilizați versiunea %1$s.</string>
+    <string name="settings_author">Creat de: %1$s</string>
+    <string name="settings_email_label">E-mail:</string>
+    <string name="settings_email_error">Nu s-a putut deschide o aplicație de e-mail.</string>
+</resources>

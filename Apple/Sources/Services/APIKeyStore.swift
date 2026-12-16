@@ -66,8 +66,8 @@ enum KeyStoreError: LocalizedError {
 
     var errorDescription: String? {
         switch self {
-        case .emptyKey: "Klucz API nie może być pusty."
-        case let .status(status): "Nie udało się użyć Pęku kluczy. Kod błędu: \(status)."
+        case .emptyKey: L("settings.key_empty")
+        case let .status(status): String(format: L("settings.keychain_error"), String(status))
         }
     }
 }

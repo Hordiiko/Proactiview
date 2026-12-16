@@ -27,7 +27,18 @@ During an Android or Windows call, say “Search the web for where I can buy som
 
 To get a notification when something changes in the live view, say “Tell me when the screen lights up.” The system instruction asks Gemini to watch silently and speak once it sees the change.
 
-In Settings, **Choose voice** shows Gemini voices tagged for the app language. Selecting a voice plays a sample. Proactiview caches voice samples and the voice list on the device for up to seven days. Use **Save** to keep your choice. Each interface language has its own system instruction. Settings also lets you open Google AI Studio billing. The optional echo protection pauses microphone transmission while Gemini speaks. The interface is available in Arabic, Bengali, Chinese (Simplified), English, French, German, Hindi, Indonesian, Japanese, Polish, Portuguese, Russian, Spanish, and Urdu.
+In Settings, **Choose voice** shows Gemini voices tagged for the app language. Selecting a voice plays a sample. Proactiview caches voice samples and the voice list on the device for up to seven days. Use **Save** to keep your choice. Each interface language has its own system instruction. Settings also lets you open Google AI Studio billing. The optional echo protection pauses microphone transmission while Gemini speaks.
+
+The app interface covers all 96 language entries in the Gemini 4 Live language table, with a shared English translation for regional English variants. [Gemini 4 Live language support](https://aistudio.google.com/docs/live-api/capabilities#supported-languages)
+
+- Afrikaans, Akan, Albanian, Amharic, Arabic, Armenian, Assamese, Azerbaijani, Basque, Belarusian, Bengali, Bosnian
+- Brazilian Portuguese, Bulgarian, Burmese, Catalan, Cebuano, Croatian, Czech, Danish, Dutch, English, Estonian, European Portuguese
+- Faroese, Filipino, Finnish, French, Galician, Georgian, German, Greek, Gujarati, Hausa, Hebrew, Hindi
+- Hungarian, Icelandic, Indonesian, Irish, Italian, Japanese, Kannada, Kazakh, Khmer, Kinyarwanda, Korean, Kurdish
+- Latvian, Lithuanian, Macedonian, Malay, Malayalam, Maltese, Marathi, Mongolian, Māori, Nepali, Norwegian (Bokmål), Odia
+- Oromo, Pashto, Persian, Polish, Punjabi, Quechua, Romanian, Romansh, Russian, Serbian, Simplified Chinese, Sindhi
+- Sinhala, Slovak, Slovenian, Somali, Southern Sotho, Spanish, Swahili, Swedish, Tajik, Tamil, Telugu, Thai
+- Traditional Chinese, Tswana, Turkish, Turkmen, Ukrainian, Urdu, Uzbek, Vietnamese, Welsh, Western Frisian, Wolof, Yoruba
 
 During a call, select **Share screen** under **More conversation controls** on Android or **Share primary screen** on Windows. The shared screen replaces camera video. Android asks which screen or app to share. Select **Stop sharing screen** or **Turn on camera** to change the source again.
 

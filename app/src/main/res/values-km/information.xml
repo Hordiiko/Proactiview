@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">ជំនួយ</string>
+    <string name="share_conversation">ចែករំលែកការសន្ទនា</string>
+    <string name="share_error">មិនអាចចែករំលែកការសន្ទនាបានទេ។</string>
+    <string name="whats_new">តើមានអ្វីថ្មី។</string>
+    <string name="whats_new_version">តើមានអ្វីថ្មីនៅក្នុង %1$s</string>
+    <string name="help_mobile">គន្លឹះចល័ត</string>
+    <string name="help_shake">អ្រងួនអំឡុងពេលហៅទូរសព្ទ ដើម្បីផ្អាកមីក្រូហ្វូន កាមេរ៉ា និងពិល។ អ្រងួនម្តងទៀតដើម្បីស្តារស្ថានភាពមុន។ អ្នកអាចបិទកាយវិការ ឬផ្លាស់ប្តូរភាពប្រែប្រួលរបស់វានៅក្នុងការកំណត់។ ការញ័រក៏ផ្អាកការចែករំលែកអេក្រង់ផងដែរ។</string>
+    <string name="help_history_mobile">នៅក្នុងប្រវត្តិ ឬចំណូលចិត្ត សូមប្រើសកម្មភាពកម្មវិធីអានអេក្រង់ពេលសន្ទនា ឬប៉ះវាឱ្យជាប់។ អ្នកអាចបន្ត ប្តូរឈ្មោះ ចែករំលែក បន្ថែម ឬលុបការពេញចិត្ត លុប ឬជ្រើសរើសការសន្ទនាជាច្រើន។</string>
+    <string name="help_controls_mobile">ការគ្រប់គ្រងការសន្ទនាកាន់តែច្រើនអនុញ្ញាតឱ្យអ្នកថតរូប បិទបើកពិល និងចាប់ផ្តើម ឬបញ្ឈប់ការចែករំលែកអេក្រង់។ សកម្មភាពកម្មវិធីអានអេក្រង់នៅលើប៊ូតុងនោះដំណើរការការគ្រប់គ្រងទាំងនេះដោយផ្ទាល់ដោយមិនបើកម៉ឺនុយ។ អ្នកក៏អាចសរសេរសារពីម៉ឺនុយ ឬសកម្មភាពកម្មវិធីអានអេក្រង់របស់វាផងដែរ។</string>
+    <string name="help_voice">ការ​បញ្ជា​ជា​សំឡេង​ពេល​ហៅ​ទូរសព្ទ</string>
+    <string name="help_voice_examples">\"បញ្ចប់ការហៅទូរសព្ទនេះ។\"\n\"ថតរូបឥឡូវនេះ។\"\n\"ថតរូបពេលមុខរបស់ខ្ញុំទាំងមូលនៅក្នុងស៊ុម។\"\n\"ថតរូបអេក្រង់។\"\n\"ប្រាប់ខ្ញុំនៅពេលអេក្រង់ភ្លឺ។\"\n\"ស្វែងរកគេហទំព័រសម្រាប់កន្លែងដែលខ្ញុំអាចទិញរបស់បែបនេះ។\"</string>
+    <string name="help_voice_light">\"បើកពិល។\"\n\"បិទពិល។\"</string>
+    <string name="release_notes">ឥឡូវនេះការកំណត់រួមបញ្ចូល អនុញ្ញាតការស្វែងរកតាម Google ។ ការបិទជម្រើសនេះអាចជួយឱ្យអ្នកទទួលបានការឆ្លើយតបលឿនជាងមុននៅក្នុងការសន្ទនាថ្មី។</string>
+    <string name="call_message_open">សរសេរសារ</string>
+    <string name="call_message">សារទៅ Gemini</string>
+    <string name="call_message_send">ផ្ញើ</string>
+    <string name="call_message_error">សារមិនអាចផ្ញើបានទេ។</string>
+    <string name="settings_version">អ្នកកំពុងប្រើកំណែ %1$s ។</string>
+    <string name="settings_author">បង្កើតឡើងដោយ៖ %1$s</string>
+    <string name="settings_email_label">អ៊ីមែល៖</string>
+    <string name="settings_email_error">មិនអាចបើកកម្មវិធីអ៊ីមែលបានទេ។</string>
+</resources>

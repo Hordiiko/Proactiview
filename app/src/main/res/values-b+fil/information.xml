@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Tulong</string>
+    <string name="share_conversation">Ibahagi ang pag-uusap</string>
+    <string name="share_error">Hindi maibahagi ang pag-uusap.</string>
+    <string name="whats_new">Ano ang bago</string>
+    <string name="whats_new_version">Ano ang bago sa %1$s</string>
+    <string name="help_mobile">Mga tip sa mobile</string>
+    <string name="help_shake">Iling habang may tawag para i-pause ang mikropono, camera at flashlight. Iling muli upang maibalik ang dating estado. Maaari mong i-off ang galaw o baguhin ang sensitivity nito sa Mga Setting. Ang pag-alog ay naka-pause din sa pagbabahagi ng screen.</string>
+    <string name="help_history_mobile">Sa History o Mga Paborito, gamitin ang mga pagkilos ng screen reader sa isang pag-uusap o pindutin ito nang matagal. Maaari kang magpatuloy, palitan ang pangalan, ibahagi, magdagdag o mag-alis ng paborito, magtanggal, o pumili ng ilang pag-uusap.</string>
+    <string name="help_controls_mobile">Hinahayaan ka ng higit pang mga kontrol sa pag-uusap na kumuha ng larawan, i-toggle ang flashlight at simulan o ihinto ang pagbabahagi ng screen. Ang mga pagkilos ng screen reader sa button na iyon ay direktang nagpapatakbo ng mga kontrol na ito nang hindi binubuksan ang menu. Maaari ka ring magsulat ng mensahe mula sa menu o sa mga aksyon sa screen reader nito.</string>
+    <string name="help_voice">Mga voice command habang tumatawag</string>
+    <string name="help_voice_examples">\"Tapusin mo ang tawag na ito.\"\n\"Kumuha ng litrato ngayon.\"\n\"Kumuha ng larawan kapag ang buong mukha ko ay nasa frame.\"\n\"Kumuha ng screenshot.\"\n\"Sabihin mo sa akin kapag umilaw ang screen.\"\n\"Hanapin sa web kung saan ako makakabili ng ganito.\"</string>
+    <string name="help_voice_light">\"I-on ang flashlight.\"\n\"I-off ang flashlight.\"</string>
+    <string name="release_notes">Kasama na ngayon sa mga setting ang Payagan ang Google Search. Ang pag-off sa opsyong ito ay maaaring makatulong sa iyong makatanggap ng mga tugon nang mas mabilis sa mga bagong pag-uusap.</string>
+    <string name="call_message_open">Sumulat ng mensahe</string>
+    <string name="call_message">Mensahe sa Gemini</string>
+    <string name="call_message_send">Ipadala</string>
+    <string name="call_message_error">Hindi maipadala ang mensahe.</string>
+    <string name="settings_version">Gumagamit ka ng bersyon %1$s.</string>
+    <string name="settings_author">Nilikha ni: %1$s</string>
+    <string name="settings_email_label">Email:</string>
+    <string name="settings_email_error">Hindi makapagbukas ng email app.</string>
+</resources>

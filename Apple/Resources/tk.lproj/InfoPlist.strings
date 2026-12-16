@@ -1,0 +1,4 @@
+"NSMicrophoneUsageDescription" = "Proactiview Gemini bilen sesli söhbetdeşlik üçin mikrofony ulanýar.";
+"NSCameraUsageDescription" = "Proactiview kamerany ulanýar, şonuň üçin Gemini daş-töweregiňizi suratlandyryp biler.";
+"NSPhotoLibraryAddUsageDescription" = "Proactiview Proactiview albomy bilen söhbetdeşlik wagtynda düşüren suratlaryňyzy ýazdyrýar.";
+"NSScreenCaptureUsageDescription" = "Proactiview programmalary ulanmaga we görünýän zady suratlandyrmaga kömek etmek üçin ekrany Gemini bilen paýlaşýar.";

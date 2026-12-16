@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Auttaa</string>
+    <string name="share_conversation">Jaa keskustelu</string>
+    <string name="share_error">Keskustelua ei voitu jakaa.</string>
+    <string name="whats_new">Mitä uutta</string>
+    <string name="whats_new_version">Mitä uutta %1$s:ssä</string>
+    <string name="help_mobile">Mobiilivinkkejä</string>
+    <string name="help_shake">Ravista puhelun aikana pysäyttääksesi mikrofonin, kameran ja taskulampun. Ravista uudelleen palauttaaksesi edellisen tilan. Voit poistaa eleen käytöstä tai muuttaa sen herkkyyttä asetuksissa. Ravistaminen keskeyttää myös näytön jakamisen.</string>
+    <string name="help_history_mobile">Käytä historiassa tai suosikeissa näytönlukuohjelman toimintoja keskustelussa tai kosketa sitä pitkään. Voit jatkaa, nimetä uudelleen, jakaa, lisätä tai poistaa suosikin, poistaa tai valita useita keskusteluja.</string>
+    <string name="help_controls_mobile">Enemmän keskustelusäätimiä voit ottaa valokuvan, vaihtaa taskulamppua ja aloittaa tai lopettaa näytön jakamisen. Kyseisen painikkeen näytönlukijatoiminnot suorittavat nämä säätimet suoraan avaamatta valikkoa. Voit myös kirjoittaa viestin valikosta tai sen näytönlukijatoiminnoista.</string>
+    <string name="help_voice">Äänikomennot puhelun aikana</string>
+    <string name="help_voice_examples">”Lopeta puhelu.”\n”Ota kuva nyt.”\n”Ota kuva, kun koko kasvoni näkyvät kuvassa.”\n”Ota kuvakaappaus.”\n”Kerro, kun näyttö syttyy.”\n”Etsi netistä, mistä voisin ostaa jotain tällaista.”</string>
+    <string name="help_voice_light">\"Kytke taskulamppu päälle.\"\n\"Sammuta taskulamppu.\"</string>
+    <string name="release_notes">Asetukset sisältävät nyt Salli Google-haun. Tämän vaihtoehdon poistaminen käytöstä voi auttaa sinua saamaan vastauksia nopeammin uusissa keskusteluissa.</string>
+    <string name="call_message_open">Kirjoita viesti</string>
+    <string name="call_message">Viesti numeroon Gemini</string>
+    <string name="call_message_send">Lähetä</string>
+    <string name="call_message_error">Viestiä ei voitu lähettää.</string>
+    <string name="settings_version">Käytät versiota %1$s.</string>
+    <string name="settings_author">Luonut: %1$s</string>
+    <string name="settings_email_label">Sähköposti:</string>
+    <string name="settings_email_error">Sähköpostisovellusta ei voitu avata.</string>
+</resources>

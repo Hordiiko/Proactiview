@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Help</string>
+    <string name="share_conversation">Rhannu sgwrs</string>
+    <string name="share_error">Methu rhannu\'r sgwrs.</string>
+    <string name="whats_new">Beth sy\'n newydd</string>
+    <string name="whats_new_version">Beth sy\'n newydd yn %1$s</string>
+    <string name="help_mobile">Awgrymiadau symudol</string>
+    <string name="help_shake">Ysgwydwch yn ystod galwad i oedi\'r meicroffon, y camera a\'r golau fflach. Ysgwyd eto i adfer y cyflwr blaenorol. Gallwch ddiffodd yr ystum neu newid ei sensitifrwydd yn Gosodiadau. Mae ysgwyd hefyd yn oedi rhannu sgrin.</string>
+    <string name="help_history_mobile">Yn Hanes neu Ffefrynnau, defnyddiwch weithredoedd y darllenydd sgrin ar sgwrs neu gyffyrddiad a\'i ddal. Gallwch barhau, ailenwi, rhannu, ychwanegu neu ddileu ffefryn, dileu, neu ddewis sawl sgwrs.</string>
+    <string name="help_controls_mobile">Mae mwy o reolaethau sgwrsio yn gadael i chi dynnu llun, toglo\'r fflachlyd a dechrau neu stopio rhannu sgrin. Mae gweithredoedd y darllenydd sgrin ar y botwm hwnnw yn rhedeg y rheolyddion hyn yn uniongyrchol heb agor y ddewislen. Gallwch hefyd ysgrifennu neges o\'r ddewislen neu ei gweithredoedd darllenydd sgrin.</string>
+    <string name="help_voice">Gorchmynion llais yn ystod galwad</string>
+    <string name="help_voice_examples">“Dod â’r alwad hon i ben.”\n“Tynnwch lun nawr.”\n“Tynnwch lun pan fydd fy wyneb cyfan yn y ffrâm.”\n“Cymerwch sgrinlun.”\n“Dywedwch wrthyf pan fydd y sgrin yn goleuo.”\n“Chwiliwch ar y we am le alla i brynu rhywbeth fel hyn.”</string>
+    <string name="help_voice_light">“Trowch y flashlight ymlaen.”\n“Trowch y flashlight i ffwrdd.”</string>
+    <string name="release_notes">Mae gosodiadau bellach yn cynnwys Caniatáu Google Search. Gallai diffodd yr opsiwn hwn eich helpu i dderbyn atebion yn gyflymach mewn sgyrsiau newydd.</string>
+    <string name="call_message_open">Ysgrifennwch neges</string>
+    <string name="call_message">Neges i Gemini</string>
+    <string name="call_message_send">Anfon</string>
+    <string name="call_message_error">Nid oedd modd anfon y neges.</string>
+    <string name="settings_version">Rydych chi\'n defnyddio fersiwn %1$s.</string>
+    <string name="settings_author">Crëwyd gan: %1$s</string>
+    <string name="settings_email_label">Ebost:</string>
+    <string name="settings_email_error">Methu agor ap e-bost.</string>
+</resources>

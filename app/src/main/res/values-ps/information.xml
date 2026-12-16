@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">مرسته</string>
+    <string name="share_conversation">خبرې اترې شریکې کړئ</string>
+    <string name="share_error">خبرې اترې نشي شریکولی.</string>
+    <string name="whats_new">څه نوي دي</string>
+    <string name="whats_new_version">په %1$s کې څه نوي دي</string>
+    <string name="help_mobile">د موبایل لارښوونې</string>
+    <string name="help_shake">د مایکروفون ، کیمرې او فلش لائټ د بندولو لپاره د زنګ وهلو په جریان کې شیک کړئ. د پخواني حالت د بیرته راګرځولو لپاره یو ځل بیا وخورئ. تاسو کولی شئ اشاره بنده کړئ یا په ترتیباتو کې د هغې حساسیت بدل کړئ. ټک کول د سکرین شریکول هم ودروي.</string>
+    <string name="help_history_mobile">په تاریخ یا خوښې کې، په خبرو اترو کې د سکرین لوستونکي عملونه وکاروئ یا یې لمس او ونیسئ. تاسو کولی شئ دوام ورکړئ، نوم بدل کړئ، شریک کړئ، د خوښې وړ اضافه یا لرې کړئ، حذف کړئ، یا څو خبرې اترې غوره کړئ.</string>
+    <string name="help_controls_mobile">د خبرو اترو ډیر کنټرول تاسو ته اجازه درکوي عکس واخلئ ، فلش لائټ بدل کړئ او د سکرین شریکول پیل یا بند کړئ. په دې تڼۍ کې د سکرین ریډر عملونه دا کنټرولونه مستقیم د مینو خلاصولو پرته پرمخ وړي. تاسو کولی شئ د مینو یا د هغې د سکرین لوستونکي کړنو څخه یو پیغام هم ولیکئ.</string>
+    <string name="help_voice">د زنګ وهلو پرمهال غږیز حکمونه</string>
+    <string name="help_voice_examples">\"دا کال پای ته ورسوئ.\"\n\"اوس یو عکس واخلئ.\"\n\"کله چې زما ټول مخ په چوکاټ کې وي عکس واخلئ.\"\n\"یو سکرین شاټ واخلئ.\"\n\"ما ته ووایاست کله چې سکرین روښانه شي.\"\n\"د ویب پاڼې لټون وکړئ چیرې چې زه کولی شم داسې یو څه واخلم.\"</string>
+    <string name="help_voice_light">\"فلش لائټ چالان کړئ.\"\n\"فلش لائټ بند کړئ.\"</string>
+    <string name="release_notes">په ترتیباتو کې اوس د ګوګل لټون ته اجازه ورکول شامل دي. د دې اختیار بندول ممکن تاسو سره په نوي خبرو اترو کې ګړندي ځوابونو ترلاسه کولو کې مرسته وکړي.</string>
+    <string name="call_message_open">یو پیغام ولیکئ</string>
+    <string name="call_message">Gemini ته پیغام</string>
+    <string name="call_message_send">لیږل</string>
+    <string name="call_message_error">پیغام نشي لیږلی.</string>
+    <string name="settings_version">تاسو د %1$s نسخه کاروئ.</string>
+    <string name="settings_author">لخوا جوړ شوی: %1$s</string>
+    <string name="settings_email_label">بریښنالیک:</string>
+    <string name="settings_email_error">د بریښنالیک اپلیکیشن خلاص نشو.</string>
+</resources>

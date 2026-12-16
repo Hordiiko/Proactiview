@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">مدد</string>
+    <string name="share_conversation">گفتگو حصيداري ڪريو</string>
+    <string name="share_error">ڳالهه ٻولهه حصيداري نه ٿي سگهي.</string>
+    <string name="whats_new">نئون ڇا آهي</string>
+    <string name="whats_new_version">%1$s ۾ نئون ڇا آهي</string>
+    <string name="help_mobile">موبائل ٽوٽڪا</string>
+    <string name="help_shake">مائڪرو فون، ڪيمرا ۽ ٽارچ کي روڪڻ لاءِ ڪال دوران ڇڪيو. اڳئين حالت کي بحال ڪرڻ لاء ٻيهر ڇڪيو. توھان اشارو کي بند ڪري سگھو ٿا يا سيٽنگون ۾ ان جي حساسيت کي تبديل ڪري سگھو ٿا. ڇڪڻ پڻ اسڪرين شيئرنگ کي روڪي ٿو.</string>
+    <string name="help_history_mobile">تاريخ يا پسنديده ۾، گفتگو تي اسڪرين پڙهندڙ عملن کي استعمال ڪريو يا ان کي ڇڪيو ۽ رکو. توھان جاري رکي سگھو ٿا، نالو تبديل ڪري سگھو ٿا، حصيداري ڪري سگھو ٿا، شامل يا ختم ڪري سگھو ٿا پسنديده، حذف ڪريو، يا ڪيترائي گفتگو چونڊيو.</string>
+    <string name="help_controls_mobile">وڌيڪ گفتگو ڪنٽرول توهان کي فوٽو ڪڍڻ، ٽارچ کي ٽوگل ڪرڻ ۽ اسڪرين شيئرنگ شروع يا بند ڪرڻ جي اجازت ڏئي ٿي. ان بٽڻ تي اسڪرين ريڊر ڪارناما سڌو سنئون مينيو کولڻ کان سواءِ ڪنٽرول کي هلائيندا آهن. توھان پڻ لکي سگھو ٿا ھڪڙو پيغام مينيو مان يا ان جي اسڪرين ريڊر ڪارناما.</string>
+    <string name="help_voice">ڪال دوران وائس حڪم</string>
+    <string name="help_voice_examples">\"اها ڪال ختم ڪريو.\"\n\"هاڻي هڪ فوٽو وٺو.\"\n\"هڪ فوٽو وٺو جڏهن منهنجو سڄو منهن فريم ۾ هجي.\"\n\"هڪ اسڪرين شاٽ وٺو.\"\n\"مون کي ٻڌاءِ جڏهن اسڪرين روشن ٿئي.\"\n\"ويب ڳولھيو جتي مان ڪجھ خريد ڪري سگھان ٿو ھن جھڙو.\"</string>
+    <string name="help_voice_light">”ٽارچ لائٽ آن ڪر.\n\"ٽارچ بند ڪر.\"</string>
+    <string name="release_notes">سيٽنگون ھاڻي شامل آھن Google ڳولا جي اجازت ڏيو. ھن آپشن کي بند ڪرڻ سان توھان جي مدد ٿي سگھي ٿي توھان جي جوابن کي تيزيءَ سان نيون گفتگون ۾.</string>
+    <string name="call_message_open">نياپو لکو</string>
+    <string name="call_message">Gemini ڏانهن پيغام</string>
+    <string name="call_message_send">موڪليو</string>
+    <string name="call_message_error">پيغام موڪلي نه سگهيو.</string>
+    <string name="settings_version">توھان استعمال ڪري رھيا آھيو نسخو %1$s.</string>
+    <string name="settings_author">ٺاهيل: %1$s</string>
+    <string name="settings_email_label">اي ميل:</string>
+    <string name="settings_email_error">هڪ اي ميل ايپ کوليو نه سگهيو.</string>
+</resources>

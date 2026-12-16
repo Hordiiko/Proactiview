@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Caawin</string>
+    <string name="share_conversation">La wadaag wada sheekeysiga</string>
+    <string name="share_error">Waa la wadaagi kari waayay wada hadalka</string>
+    <string name="whats_new">Maxaa cusub</string>
+    <string name="whats_new_version">Maxaa ka cusub %1$s</string>
+    <string name="help_mobile">Talooyin mobilada</string>
+    <string name="help_shake">Rux inta lagu jiro wicitaanka si aad u hakiso makarafoonka, kamarada iyo tooshka Mar kale rux si aad u soo celiso xaaladdii hore. Waxaad damin kartaa tilmaanta ama waxaad ka beddeli kartaa dareenkeeda Settings. Ruxdu waxay sidoo kale hakisaa wadaagista shaashadda.</string>
+    <string name="help_history_mobile">Taariikhda ama Favorites, isticmaal ficilka akhristaha shaashadda wada hadalka ama taabo oo hay. Waad sii wadi kartaa, dib u magacaabi kartaa, wadaagi kartaa, ku dari kartaa ama ka saari kartaa kuwa aad jeceshahay, tirtiri kartaa, ama dooran kartaa wada sheekaysi badan.</string>
+    <string name="help_controls_mobile">Koontaroolo badan oo wada sheekeysi ayaa kuu ogolaanaya inaad sawir qaado, toosh shid oo bilaw ama joojiso wadaagista shaashadda. Ficilada akhristaha shaashadda ee badhankaas ayaa si toos ah u maamula kontarooladan iyada oo aan la furin liiska. Waxa kale oo aad farriin ka qori kartaa liiska ama ficillada akhristaha shaashadda.</string>
+    <string name="help_voice">Codka amarrada inta lagu jiro wicitaanka</string>
+    <string name="help_voice_examples">\"Dhamee wicitaankan.\"\n\"Hadda sawir qaad.\"\n\"Sawir ka qaad marka wejigayga oo dhan uu ku dhex jiro qaabka.\"\n“Ka qaad sawir shaashadda.”\n\"Ii sheeg marka ay shaashadu iftiimiso.\"\n\"Ka raadi shabakada meesha aan ka iibsan karo wax sidan oo kale ah.\"</string>
+    <string name="help_voice_light">\"Daar tooshashka.\"\n\"Dami tooshashka.\"</string>
+    <string name="release_notes">Dejinta hadda waxa ku jira Oggolow Raadinta Google. Deminta doorashadan ayaa laga yaabaa inay kaa caawiso inaad si dhakhso leh jawaabaha u hesho wada sheekaysiga cusub.</string>
+    <string name="call_message_open">Qor fariin</string>
+    <string name="call_message">Fariinta ku socota Gemini</string>
+    <string name="call_message_send">Dir</string>
+    <string name="call_message_error">Fariinta waa la diri waayay</string>
+    <string name="settings_version">Waxaad isticmaalaysaa nooca %1$s.</string>
+    <string name="settings_author">Waxaa sameeyay: %1$s</string>
+    <string name="settings_email_label">Iimayl:</string>
+    <string name="settings_email_error">Ma furi karo iimaylka abka</string>
+</resources>

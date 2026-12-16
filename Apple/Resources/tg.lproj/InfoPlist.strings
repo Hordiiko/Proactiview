@@ -1,0 +1,4 @@
+"NSMicrophoneUsageDescription" = "Proactiview микрофонро барои гуфтугӯи овозӣ бо Gemini истифода мебарад.";
+"NSCameraUsageDescription" = "Proactiview камераро истифода мебарад, то Gemini муҳити шуморо тасвир кунад.";
+"NSPhotoLibraryAddUsageDescription" = "Proactiview аксҳоеро, ки шумо ҳангоми сӯҳбат гирифтаед, дар албоми Proactiview захира мекунад.";
+"NSScreenCaptureUsageDescription" = "Proactiview экрани шуморо бо Gemini мубодила мекунад, то ба шумо дар истифодаи барномаҳо ва тавсифи чизҳои намоён кӯмак расонад.";

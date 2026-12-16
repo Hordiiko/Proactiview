@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Segítség</string>
+    <string name="share_conversation">Beszélgetés megosztása</string>
+    <string name="share_error">Nem sikerült megosztani a beszélgetést.</string>
+    <string name="whats_new">Újdonságok</string>
+    <string name="whats_new_version">A %1$s újdonságai</string>
+    <string name="help_mobile">Mobil tippek</string>
+    <string name="help_shake">Rázza meg hívás közben a mikrofon, a kamera és a zseblámpa szüneteltetéséhez. Rázza meg újra az előző állapot visszaállításához. Kikapcsolhatja a kézmozdulatot, vagy módosíthatja az érzékenységét a Beállításokban. A remegés a képernyőmegosztást is szünetelteti.</string>
+    <string name="help_history_mobile">Az Előzmények vagy a Kedvencek részben használja a képernyőolvasó műveleteit egy beszélgetés során, vagy érintse meg és tartsa lenyomva. Folytathatja, átnevezheti, megoszthatja, hozzáadhat vagy eltávolíthat egy kedvencet, törölhet vagy kiválaszthat több beszélgetést.</string>
+    <string name="help_controls_mobile">További beszélgetésvezérlők segítségével fényképet készíthet, átkapcsolhatja a zseblámpát, és elindíthatja vagy leállíthatja a képernyőmegosztást. Az adott gomb képernyőolvasói műveletei közvetlenül futtatják ezeket a vezérlőket a menü megnyitása nélkül. Üzenetet is írhat a menüből vagy annak képernyőolvasói műveleteiből.</string>
+    <string name="help_voice">Hangutasítások hívás közben</string>
+    <string name="help_voice_examples">„Fejezd be a hívást.”\n„Most készíts egy fotót.”\n„Készíts fotót, amikor az egész arcom látszik a képen.”\n„Készíts képernyőképet.”\n„Szólj, amikor felvillan a képernyő.”\n„Keresd meg az interneten, hol vehetek ilyesmit.”</string>
+    <string name="help_voice_light">– Kapcsolja be a zseblámpát.\n– Kapcsold le a zseblámpát.</string>
+    <string name="release_notes">A beállításokban mostantól szerepel a Google Keresés engedélyezése. Ennek a lehetőségnek a kikapcsolásával gyorsabban kaphat válaszokat az új beszélgetésekben.</string>
+    <string name="call_message_open">Írj üzenetet</string>
+    <string name="call_message">Üzenet a Gemini címre</string>
+    <string name="call_message_send">Elküld</string>
+    <string name="call_message_error">Az üzenetet nem sikerült elküldeni.</string>
+    <string name="settings_version">Ön a %1$s verziót használja.</string>
+    <string name="settings_author">Készítette: %1$s</string>
+    <string name="settings_email_label">Email:</string>
+    <string name="settings_email_error">Nem sikerült megnyitni az e-mail alkalmazást.</string>
+</resources>

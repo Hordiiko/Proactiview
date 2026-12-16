@@ -6,7 +6,15 @@ namespace Proactiview;
 internal sealed class Strings
 {
     public static readonly string[] Languages =
-        ["pl", "en", "ar", "bn", "zh-Hans", "fr", "hi", "es", "id", "ja", "de", "pt", "ru", "ur"];
+        [
+            "af", "ak", "am", "ar", "as", "az", "be", "bg", "bn", "bs", "ca", "ceb", "cs", "cy", "da", "de",
+            "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fo", "fr", "fy", "ga", "gl", "gu", "ha", "he",
+            "hi", "hr", "hu", "hy", "id", "is", "it", "ja", "ka", "kk", "km", "kn", "ko", "ku", "lt", "lv",
+            "mi", "mk", "ml", "mn", "mr", "ms", "mt", "my", "nb", "ne", "nl", "om", "or", "pa", "pl", "ps",
+            "pt", "pt-PT", "qu", "rm", "ro", "ru", "rw", "sd", "si", "sk", "sl", "so", "sq", "sr", "st",
+            "sv", "sw", "ta", "te", "tg", "th", "tk", "tn", "tr", "uk", "ur", "uz", "vi", "wo", "yo",
+            "zh-Hans", "zh-Hant"
+        ];
 
     private readonly Dictionary<string, string> english = Read("en");
     private readonly Dictionary<string, string> current;
@@ -16,11 +24,27 @@ internal sealed class Strings
     public Strings(string? language)
     {
         var culture = CultureInfo.CurrentUICulture;
-        var suggested = culture.TwoLetterISOLanguageName == "zh" ? "zh-Hans" : culture.TwoLetterISOLanguageName;
-        Language = Languages.Contains(language) ? language! : Languages.Contains(suggested) ? suggested : "en";
-        Culture = CultureInfo.GetCultureInfo(Language);
+        var suggested = culture.TwoLetterISOLanguageName == "zh"
+            ? culture.Name.StartsWith("zh-Hant", StringComparison.OrdinalIgnoreCase) || culture.Name is "zh-TW" or "zh-HK" or "zh-MO"
+                ? "zh-Hant" : "zh-Hans"
+            : NormalizeLanguage(culture.Name) ?? NormalizeLanguage(culture.TwoLetterISOLanguageName);
+        Language = NormalizeLanguage(language) ?? suggested ?? "en";
+        Culture = LanguageCulture(Language);
         current = Language == "en" ? english : Read(Language);
     }
+
+    public static string? NormalizeLanguage(string? language) => language switch
+    {
+        "pt-BR" => "pt",
+        "no" => "nb",
+        "in" => "id",
+        "iw" => "he",
+        "en-US" or "en-GB" or "en-AU" or "en-IN" or "en-NG" or "en-SG" => "en",
+        _ => Languages.Contains(language) ? language : null
+    };
+
+    public static CultureInfo LanguageCulture(string language) =>
+        CultureInfo.GetCultureInfo(language == "pt" ? "pt-BR" : language);
 
     public string this[string key] => current.GetValueOrDefault(key) ?? english.GetValueOrDefault(key) ?? key;
 

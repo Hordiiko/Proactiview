@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">મદદ</string>
+    <string name="share_conversation">વાતચીત શેર કરો</string>
+    <string name="share_error">વાતચીત શેર કરી શકાઈ નથી.</string>
+    <string name="whats_new">નવું શું છે</string>
+    <string name="whats_new_version">%1$s માં નવું શું છે</string>
+    <string name="help_mobile">મોબાઇલ ટીપ્સ</string>
+    <string name="help_shake">માઈક્રોફોન, કેમેરા અને ફ્લેશલાઈટ થોભાવવા માટે કોલ દરમિયાન હલાવો. પાછલી સ્થિતિને પુનઃસ્થાપિત કરવા માટે ફરીથી હલાવો. તમે સેટિંગમાં હાવભાવ બંધ કરી શકો છો અથવા તેની સંવેદનશીલતા બદલી શકો છો. ધ્રુજારી સ્ક્રીન શેરિંગને પણ થોભાવે છે.</string>
+    <string name="help_history_mobile">ઇતિહાસ અથવા મનપસંદમાં, વાર્તાલાપ પર સ્ક્રીન રીડર ક્રિયાઓનો ઉપયોગ કરો અથવા તેને ટચ કરો અને પકડી રાખો. તમે ચાલુ રાખી શકો છો, નામ બદલી શકો છો, શેર કરી શકો છો, મનપસંદ ઉમેરી શકો છો અથવા દૂર કરી શકો છો, કાઢી નાખી શકો છો અથવા અનેક વાર્તાલાપ પસંદ કરી શકો છો.</string>
+    <string name="help_controls_mobile">વધુ વાતચીત નિયંત્રણો તમને ફોટો લેવા, ફ્લેશલાઇટ ટૉગલ કરવા અને સ્ક્રીન શેરિંગ શરૂ અથવા બંધ કરવા દે છે. તે બટન પરની સ્ક્રીન રીડર ક્રિયાઓ આ નિયંત્રણોને મેનૂ ખોલ્યા વિના સીધા જ ચલાવે છે. તમે મેનુ અથવા તેની સ્ક્રીન રીડર ક્રિયાઓમાંથી સંદેશ પણ લખી શકો છો.</string>
+    <string name="help_voice">કૉલ દરમિયાન વૉઇસ આદેશો</string>
+    <string name="help_voice_examples">\"આ કૉલ સમાપ્ત કરો.\"\n\"હવે એક ફોટો લો.\"\n\"જ્યારે મારો આખો ચહેરો ફ્રેમમાં હોય ત્યારે ફોટો લો.\"\n\"સ્ક્રીનશોટ લો.\"\n\"જ્યારે સ્ક્રીન લાઇટ થાય ત્યારે મને કહો.\"\n\"હું આના જેવું કંઈક ક્યાંથી ખરીદી શકું તે માટે વેબ પર શોધો.\"</string>
+    <string name="help_voice_light">\"ફ્લેશલાઇટ ચાલુ કરો.\"\n\"ફ્લેશલાઇટ બંધ કરો.\"</string>
+    <string name="release_notes">સેટિંગ્સમાં હવે Google શોધને મંજૂરી આપો શામેલ છે. આ વિકલ્પને બંધ કરવાથી તમને નવી વાતચીતમાં ઝડપથી જવાબો પ્રાપ્ત કરવામાં મદદ મળી શકે છે.</string>
+    <string name="call_message_open">એક સંદેશ લખો</string>
+    <string name="call_message">Gemini ને સંદેશ</string>
+    <string name="call_message_send">મોકલો</string>
+    <string name="call_message_error">સંદેશ મોકલી શકાયો નથી.</string>
+    <string name="settings_version">તમે %1$s સંસ્કરણનો ઉપયોગ કરી રહ્યાં છો.</string>
+    <string name="settings_author">બનાવનાર: %1$s</string>
+    <string name="settings_email_label">ઈમેલ:</string>
+    <string name="settings_email_error">ઇમેઇલ એપ્લિકેશન ખોલી શકાઈ નથી.</string>
+</resources>

@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Giúp đỡ</string>
+    <string name="share_conversation">Chia sẻ cuộc trò chuyện</string>
+    <string name="share_error">Không thể chia sẻ cuộc trò chuyện.</string>
+    <string name="whats_new">Có gì mới</string>
+    <string name="whats_new_version">Có gì mới trong %1$s</string>
+    <string name="help_mobile">Mẹo di động</string>
+    <string name="help_shake">Lắc trong khi gọi để tạm dừng micrô, máy ảnh và đèn pin. Lắc lại để khôi phục trạng thái trước đó. Bạn có thể tắt cử chỉ hoặc thay đổi độ nhạy của cử chỉ trong Cài đặt. Lắc cũng tạm dừng chia sẻ màn hình.</string>
+    <string name="help_history_mobile">Trong Lịch sử hoặc Mục ưa thích, hãy sử dụng các tác vụ của trình đọc màn hình trên cuộc trò chuyện hoặc chạm và giữ cuộc trò chuyện đó. Bạn có thể tiếp tục, đổi tên, chia sẻ, thêm hoặc xóa mục yêu thích, xóa hoặc chọn một số cuộc hội thoại.</string>
+    <string name="help_controls_mobile">Nhiều điều khiển cuộc trò chuyện hơn cho phép bạn chụp ảnh, bật đèn pin và bắt đầu hoặc dừng chia sẻ màn hình. Các tác vụ của trình đọc màn hình trên nút đó sẽ chạy trực tiếp các điều khiển này mà không cần mở menu. Bạn cũng có thể viết tin nhắn từ menu hoặc các hành động của trình đọc màn hình.</string>
+    <string name="help_voice">Lệnh thoại trong khi gọi</string>
+    <string name="help_voice_examples">“Kết thúc cuộc gọi này.”\n“Chụp ảnh ngay bây giờ.”\n“Chụp ảnh khi cả khuôn mặt tôi nằm trong khung hình.”\n“Chụp ảnh màn hình.”\n“Báo cho tôi khi màn hình sáng lên.”\n“Tìm trên mạng xem tôi có thể mua đồ tương tự ở đâu.”</string>
+    <string name="help_voice_light">“Bật đèn pin lên.”\n“Tắt đèn pin đi.”</string>
+    <string name="release_notes">Cài đặt hiện bao gồm Cho phép Google Tìm kiếm. Tắt tùy chọn này có thể giúp bạn nhận được câu trả lời nhanh hơn trong các cuộc trò chuyện mới.</string>
+    <string name="call_message_open">Viết tin nhắn</string>
+    <string name="call_message">Tin nhắn tới Gemini</string>
+    <string name="call_message_send">Gửi</string>
+    <string name="call_message_error">Tin nhắn không thể được gửi đi.</string>
+    <string name="settings_version">Bạn đang sử dụng phiên bản %1$s.</string>
+    <string name="settings_author">Người tạo: %1$s</string>
+    <string name="settings_email_label">E-mail:</string>
+    <string name="settings_email_error">Không thể mở ứng dụng email.</string>
+</resources>

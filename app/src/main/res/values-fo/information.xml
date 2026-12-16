@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Hjálp</string>
+    <string name="share_conversation">Deil samrøðu</string>
+    <string name="share_error">Kundi ikki deila samrøðuna.</string>
+    <string name="whats_new">Hvat er nýtt</string>
+    <string name="whats_new_version">Hvat er nýtt í %1$s</string>
+    <string name="help_mobile">Fartelefonráð</string>
+    <string name="help_shake">Rist undir samrøðu fyri at steðga mikrofonini, myndatólinum og vasaljósinum. Rist aftur fyri at fáa fyrra standin aftur. Tú kanst sløkkja bendingina ella broyta viðkvæmið í Innstillingum. Risting steðgar eisini skermdeiling.</string>
+    <string name="help_history_mobile">Í Søgu ella Uppáhald skalt tú brúka skermlesarahandlingarnar á eini samrøðu ella nerta og halda henni. Tú kanst halda fram, umdoypa, deila, leggja til ella strika ein yndis, strika ella velja fleiri samrøður.</string>
+    <string name="help_controls_mobile">Fleiri samrøðustýringar loyva tær at taka eina mynd, skifta vasaljósið og byrja ella steðga skermdeiling. Skjálvtalesarahandlingarnir á tí knøttinum koyra hesar stýringar beinleiðis uttan at lata valmyndina upp. Tú kanst eisini skriva boð úr valmyndini ella skermlesarahandlingunum.</string>
+    <string name="help_voice">Talskipanir undir samrøðu</string>
+    <string name="help_voice_examples">„Enda hetta samrøðuna.“\n„Tak eina mynd nú.“\n“Tak eina mynd, tá alt andlitið hjá mær er í rammuni.”\n„Tak eina skermmynd.“\n„Sig mær, tá skermurin tendrar.“\n“Leita á netinum eftir, hvar eg kann keypa okkurt sovorðið.”</string>
+    <string name="help_voice_light">„Tendra vasaljósina.“\n„Sløkk vasaljósina.“</string>
+    <string name="release_notes">Innstillingarnar innihalda nú Loyva Google leitan. At sløkkja hendan møguleikan kann hjálpa tær at fáa svar skjótari í nýggjum samrøðum.</string>
+    <string name="call_message_open">Skriva eini boð</string>
+    <string name="call_message">Boð til Gemini</string>
+    <string name="call_message_send">Senda</string>
+    <string name="call_message_error">Boðini kundu ikki sendast.</string>
+    <string name="settings_version">Tú brúkar útgávuna %1$s.</string>
+    <string name="settings_author">Stovnað av: %1$s</string>
+    <string name="settings_email_label">Teldupostur:</string>
+    <string name="settings_email_error">Kundi ikki opna eina teldupost app.</string>
+</resources>

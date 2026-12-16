@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Abi</string>
+    <string name="share_conversation">Jaga vestlust</string>
+    <string name="share_error">Vestlust ei saanud jagada.</string>
+    <string name="whats_new">Mis on uut</string>
+    <string name="whats_new_version">Mis on %1$s uut?</string>
+    <string name="help_mobile">Mobiilinõuanded</string>
+    <string name="help_shake">Mikrofoni, kaamera ja taskulambi peatamiseks raputage kõne ajal. Eelmise oleku taastamiseks raputage uuesti. Saate liigutuse välja lülitada või muuta selle tundlikkust menüüs Seaded. Raputamine peatab ka ekraani jagamise.</string>
+    <string name="help_history_mobile">Kasutage jaotises Ajalugu või Lemmikud vestluse ajal ekraanilugeja toiminguid või puudutage seda ja hoidke seda all. Saate jätkata, ümber nimetada, jagada, lemmikut lisada või eemaldada, kustutada või valida mitu vestlust.</string>
+    <string name="help_controls_mobile">Rohkem vestluse juhtnuppe võimaldab teil pildistada, lülitada taskulampi ja alustada või peatada ekraani jagamist. Selle nupu ekraanilugeja toimingud käitavad neid juhtelemente otse ilma menüüd avamata. Sõnumi saate kirjutada ka menüüst või selle ekraanilugeja toimingutest.</string>
+    <string name="help_voice">Häälkäsklused kõne ajal</string>
+    <string name="help_voice_examples">„Lõpeta kõne.“\n„Tee kohe foto.“\n„Tee foto, kui kogu mu nägu on kaadris.“\n„Tee ekraanipilt.“\n„Anna teada, kui ekraan süttib.“\n„Otsi veebist, kust ma saaksin midagi sarnast osta.“</string>
+    <string name="help_voice_light">\"Turn the taskulamp sisse.\"\n\"Turn the taskulamp välja.\"</string>
+    <string name="release_notes">Seaded hõlmavad nüüd Google\'i otsingu lubamist. Selle valiku väljalülitamine võib aidata teil uutes vestlustes kiiremini vastuseid saada.</string>
+    <string name="call_message_open">Kirjutage sõnum</string>
+    <string name="call_message">Sõnum aadressile Gemini</string>
+    <string name="call_message_send">Saada</string>
+    <string name="call_message_error">Sõnumit ei saanud saata.</string>
+    <string name="settings_version">Kasutate versiooni %1$s.</string>
+    <string name="settings_author">Loodud: %1$s</string>
+    <string name="settings_email_label">E-post:</string>
+    <string name="settings_email_error">Meilirakendust ei saanud avada.</string>
+</resources>

@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Hulp</string>
+    <string name="share_conversation">Deel een gesprek</string>
+    <string name="share_error">Kan het gesprek niet delen.</string>
+    <string name="whats_new">Wat is er nieuw</string>
+    <string name="whats_new_version">Wat is er nieuw in de %1$s</string>
+    <string name="help_mobile">Mobiele tips</string>
+    <string name="help_shake">Schud tijdens een gesprek om de microfoon, camera en zaklamp te pauzeren. Schud opnieuw om de vorige staat te herstellen. Je kunt het gebaar uitschakelen of de gevoeligheid ervan wijzigen in Instellingen. Schudden pauzeert ook het delen van het scherm.</string>
+    <string name="help_history_mobile">Gebruik in Geschiedenis of Favorieten de acties van de schermlezer voor een gesprek of blijf het aanraken. U kunt een favoriet voortzetten, hernoemen, delen, toevoegen of verwijderen, meerdere gesprekken verwijderen of selecteren.</string>
+    <string name="help_controls_mobile">Met meer gespreksopties kunt u een foto maken, de zaklamp in- en uitschakelen en het delen van schermen starten of stoppen. De schermlezeracties op die knop voeren deze bedieningselementen rechtstreeks uit zonder het menu te openen. U kunt ook een bericht schrijven vanuit het menu of vanuit de schermlezeracties.</string>
+    <string name="help_voice">Spraakopdrachten tijdens een gesprek</string>
+    <string name="help_voice_examples">“Beëindig dit gesprek.”\n“Maak nu een foto.”\n“Maak een foto zodra mijn hele gezicht in beeld is.”\n“Maak een schermafbeelding.”\n“Laat het me weten als het scherm oplicht.”\n“Zoek op internet waar ik zoiets kan kopen.”</string>
+    <string name="help_voice_light">‘Doe de zaklamp aan.’\n‘Doe de zaklamp uit.’</string>
+    <string name="release_notes">Instellingen omvatten nu Google Zoeken toestaan. Als u deze optie uitschakelt, kunt u mogelijk sneller antwoorden ontvangen in nieuwe gesprekken.</string>
+    <string name="call_message_open">Schrijf een bericht</string>
+    <string name="call_message">Bericht aan Gemini</string>
+    <string name="call_message_send">Versturen</string>
+    <string name="call_message_error">Het bericht kon niet worden verzonden.</string>
+    <string name="settings_version">U gebruikt versie %1$s.</string>
+    <string name="settings_author">Aangemaakt door: %1$s</string>
+    <string name="settings_email_label">E-mail:</string>
+    <string name="settings_email_error">Kan een e-mailapp niet openen.</string>
+</resources>

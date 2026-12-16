@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Pagalba</string>
+    <string name="share_conversation">Bendrinkite pokalbį</string>
+    <string name="share_error">Nepavyko bendrinti pokalbio.</string>
+    <string name="whats_new">Kas naujo</string>
+    <string name="whats_new_version">Kas naujo %1$s</string>
+    <string name="help_mobile">Patarimai mobiliesiems</string>
+    <string name="help_shake">Pokalbio metu purtykite, kad pristabdytumėte mikrofoną, fotoaparatą ir žibintuvėlį. Dar kartą pakratykite, kad atkurtumėte ankstesnę būseną. Galite išjungti gestą arba pakeisti jo jautrumą nustatymuose. Sukratymas taip pat pristabdo ekrano bendrinimą.</string>
+    <string name="help_history_mobile">Skiltyje „Istorija“ arba „Mėgstamiausi“ pokalbyje naudokite ekrano skaitytuvo veiksmus arba palieskite ir palaikykite. Galite tęsti, pervardyti, bendrinti, pridėti ar pašalinti mėgstamiausią, ištrinti arba pasirinkti kelis pokalbius.</string>
+    <string name="help_controls_mobile">Daugiau pokalbio valdiklių leidžia fotografuoti, perjungti žibintuvėlį ir pradėti arba sustabdyti ekrano bendrinimą. Ekrano skaitytuvo veiksmai tuo mygtuku paleidžia šiuos valdiklius tiesiogiai, neatidarant meniu. Taip pat galite parašyti pranešimą iš meniu arba jo ekrano skaitytuvo veiksmų.</string>
+    <string name="help_voice">Balso komandos pokalbio metu</string>
+    <string name="help_voice_examples">„Baik skambutį.“\n„Nufotografuok dabar.“\n„Nufotografuok, kai kadre bus visas mano veidas.“\n„Padaryk ekrano nuotrauką.“\n„Pranešk, kai ekranas įsijungs.“\n„Paieškok internete, kur galėčiau nusipirkti ką nors panašaus.“</string>
+    <string name="help_voice_light">„Įjunk žibintuvėlį.“\n„Išjunk žibintuvėlį.“</string>
+    <string name="release_notes">Dabar nustatymuose yra „Leisti „Google“ paiešką. Išjungę šią parinktį galite greičiau gauti atsakymus naujuose pokalbiuose.</string>
+    <string name="call_message_open">Parašyk žinutę</string>
+    <string name="call_message">Pranešimas Gemini</string>
+    <string name="call_message_send">Siųsti</string>
+    <string name="call_message_error">Pranešimo išsiųsti nepavyko.</string>
+    <string name="settings_version">Naudojate %1$s versiją.</string>
+    <string name="settings_author">Sukūrė: %1$s</string>
+    <string name="settings_email_label">El. paštas:</string>
+    <string name="settings_email_error">Nepavyko atidaryti el. pašto programos.</string>
+</resources>

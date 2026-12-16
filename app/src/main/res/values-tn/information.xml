@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Thuso</string>
+    <string name="share_conversation">Abelana motlotlo</string>
+    <string name="share_error">Ga ke a kgona go abelana motlotlo.</string>
+    <string name="whats_new">Ke eng se sesha</string>
+    <string name="whats_new_version">Ke eng se sesha mo %1$s</string>
+    <string name="help_mobile">Dikeletso tsa selulafouno</string>
+    <string name="help_shake">Tlhamola ka nako ya mogala go emisa maekerofouno, khamera le lebone. Tlhatlhamolola gape go busetsa seemo sa pele. O ka tima boitshupo kgotsa wa fetola bosisi jwa jone mo Diseting. Go roroma gape go emisa go abelana sekerini.</string>
+    <string name="help_history_mobile">Mo Hisitoring kgotsa Ditlhopho, dirisa ditiro tsa sebadi sa sekerini mo motlotlong kgotsa o e kgome o bo o e tshware. O ka tswelela, wa fetola leina, wa abelana, wa tsenya kgotsa wa tlosa se o se ratang, wa phimola, kgotsa wa tlhopha metlotlo e le mmalwa.</string>
+    <string name="help_controls_mobile">Ditaolo tse dingwe tsa motlotlo di go letla go tsaya senepe, go fetola lebone le go simolola kgotsa go emisa go abelana sekerini. Ditiro tsa sebadi sa sekerini mo konopong eo di tsamaisa ditaolo tseno ka tlhamalalo kwantle ga go bula menyu. O ka boela wa ngola molaetsa ho tswa ho menyung kapa diketso tsa yona tsa ho bala skrine.</string>
+    <string name="help_voice">Ditaelo tsa lentswe ka nako ya mogala</string>
+    <string name="help_voice_examples">“Fedisa pitso ena.”\n“Tsaya senepe jaanong.”\n“Tsaya senepe fa sefatlhego sa me sotlhe se le mo foreimeng.”\n“Tsaya senepe sa sekerini.”\n“Mpolelele gore sekerini se bonesa leng.”\n“Batla mo webong gore nka reka kae sengwe se se tshwanang le seno.”</string>
+    <string name="help_voice_light">“Tobetsa lebone.”\n“Tima lebone.”</string>
+    <string name="release_notes">Diseting jaanong di akaretsa Letla Patlo ya Google. Go tima tlhopho eno go ka go thusa go amogela dikarabo ka bonako mo metlotlong e mesha.</string>
+    <string name="call_message_open">Kwala molaetsa</string>
+    <string name="call_message">Molaetsa go Gemini</string>
+    <string name="call_message_send">Romela</string>
+    <string name="call_message_error">Molaetsa ga o a kgona go romelwa.</string>
+    <string name="settings_version">O dirisa mofuta wa %1$s.</string>
+    <string name="settings_author">E tlhamilwe ke: %1$s</string>
+    <string name="settings_email_label">Imeile:</string>
+    <string name="settings_email_error">Ga e kgone go bula tiriswa ya imeile.</string>
+</resources>

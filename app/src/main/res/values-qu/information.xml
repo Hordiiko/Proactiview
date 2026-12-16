@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Yanapay</string>
+    <string name="share_conversation">Rimanakuyta rakinakuy</string>
+    <string name="share_error">Mana rimayta rakinakuyta atirqanchu.</string>
+    <string name="whats_new">Imataq musuq</string>
+    <string name="whats_new_version">Imataq musuq kachkan %1$s nisqapi</string>
+    <string name="help_mobile">Consejes móviles nisqa</string>
+    <string name="help_shake">Llamada kachkaptin kuyuchiy micrófono, cámara hinaspa linterna sayachinaykipaq. Ñawpaq kayninta kutichipunapaq yapamanta chhaphchiy. Chay gestota wañuchiyta atikunki utaq sensibilidadninta tikrayta atikunki Ajustes kaqpi. Kuyurichiyqa pantalla rakinakuytapas samarichinmi.</string>
+    <string name="help_history_mobile">Historia utaq Favoritos kaqpi, pantalla ñawiriq ruwaykunata rimanakuypi llamk\'achiy utaq llamiy chaymanta hap\'iy. Munasqaykita yapayta utaq hurquyta atikunki, qulluyta utaq achka rimanakuykunata akllayta atikunki.</string>
+    <string name="help_controls_mobile">Aswan rimanakuy kamachiqkuna huk fotota hurquyta, linterna tikrayta chaymanta pantalla rakiyta qallariy utaq sayachiyta saqin. Chay botón kaqpi pantalla ñawiriq ruwaykuna kay kamachiykunata chiqamanta purichin mana menú kichaspa. Hinallataq huk willayta qillqayta atikunki menú kaqmanta utaq pantalla ñawiriq ruwayninkunamanta.</string>
+    <string name="help_voice">Llamada kachkaptin kunkawan kamachiykuna</string>
+    <string name="help_voice_examples">“Kay waqyakuyta tukuchiy”.\n“Kunanqa fotota horqoy”, nispa.\n“Lliw uyay marcopi kachkaptin fotota hurquy”.\n“Pantallapa fotonta hurquy.”\n“Pantalla k’anchariqtin willaway”, nispa.\n“Web nisqapi maskhay maymantachus kay hinata rantiyman chayta”.</string>
+    <string name="help_voice_light">“Linternata llank’achiy”.\n“Linternata wañuchiy”, nispa.</string>
+    <string name="release_notes">Kunan churanakuna Google maskanata saqiy. Kay akllanata wañuchiyqa yanapasunkimanmi musuq rimanakuykunapi kutichiykunata aswan utqaylla chaskinaykipaq.</string>
+    <string name="call_message_open">Huk willakuyta qillqay</string>
+    <string name="call_message">Gemini nisqaman willakuy</string>
+    <string name="call_message_send">Apachiy</string>
+    <string name="call_message_error">Chay willakuytaqa manam apachiyta atirqakuchu.</string>
+    <string name="settings_version">%1$s nisqa laya llamk’achkanki.</string>
+    <string name="settings_author">Paqarisqa: %1$s</string>
+    <string name="settings_email_label">Correo electrónico:</string>
+    <string name="settings_email_error">Mana huk correo electrónico app kichayta atirqanchu.</string>
+</resources>

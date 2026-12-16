@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Помоћ</string>
+    <string name="share_conversation">Делите конверзацију</string>
+    <string name="share_error">Није могуће поделити конверзацију.</string>
+    <string name="whats_new">Шта је ново</string>
+    <string name="whats_new_version">Шта је ново у %1$s</string>
+    <string name="help_mobile">Мобилни савети</string>
+    <string name="help_shake">Протресите током позива да бисте паузирали микрофон, камеру и батеријску лампу. Поново протресите да бисте вратили претходно стање. Можете да искључите покрет или промените његову осетљивост у подешавањима. Протресање такође паузира дељење екрана.</string>
+    <string name="help_history_mobile">У Историји или Фаворитима, користите радње читача екрана за разговор или га додирните и држите. Можете наставити, преименовати, делити, додати или уклонити омиљене, избрисати или изабрати неколико разговора.</string>
+    <string name="help_controls_mobile">Више контрола разговора вам омогућава да снимите фотографију, укључите батеријску лампу и покренете или зауставите дељење екрана. Радње читача екрана на том дугмету покрећу ове контроле директно без отварања менија. Такође можете написати поруку из менија или из његових радњи читача екрана.</string>
+    <string name="help_voice">Гласовне команде током позива</string>
+    <string name="help_voice_examples">„Заврши позив.“\n„Сликај сада.“\n„Сликај кад ми цело лице буде у кадру.“\n„Направи снимак екрана.“\n„Јави ми кад се екран упали.“\n„Потражи на интернету где могу да купим нешто слично.“</string>
+    <string name="help_voice_light">„Укључите батеријску лампу.“\n„Искључи батеријску лампу.“</string>
+    <string name="release_notes">Подешавања сада укључују Дозволи Гоогле претрагу. Искључивање ове опције може вам помоћи да брже примате одговоре у новим разговорима.</string>
+    <string name="call_message_open">Напишите поруку</string>
+    <string name="call_message">Порука за Gemini</string>
+    <string name="call_message_send">Пошаљи</string>
+    <string name="call_message_error">Порука није могла бити послата.</string>
+    <string name="settings_version">Користите верзију %1$s.</string>
+    <string name="settings_author">Направио: %1$s</string>
+    <string name="settings_email_label">Емаил:</string>
+    <string name="settings_email_error">Није могуће отворити апликацију за е-пошту.</string>
+</resources>

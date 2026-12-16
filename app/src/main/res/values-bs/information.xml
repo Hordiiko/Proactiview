@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Upomoć</string>
+    <string name="share_conversation">Podijelite razgovor</string>
+    <string name="share_error">Nije moguće podijeliti razgovor.</string>
+    <string name="whats_new">Šta ima novo</string>
+    <string name="whats_new_version">Šta je novo u %1$s</string>
+    <string name="help_mobile">Mobilni savjeti</string>
+    <string name="help_shake">Protresite tokom poziva da pauzirate mikrofon, kameru i baterijsku lampu. Ponovo protresite da vratite prethodno stanje. Možete isključiti pokret ili promijeniti njegovu osjetljivost u Postavkama. Protresanje također pauzira dijeljenje ekrana.</string>
+    <string name="help_history_mobile">U Istoriji ili Favoritima, koristite radnje čitača ekrana za razgovor ili ga dodirnite i držite. Možete nastaviti, preimenovati, dijeliti, dodati ili ukloniti omiljeni, izbrisati ili odabrati nekoliko razgovora.</string>
+    <string name="help_controls_mobile">Više kontrola razgovora omogućava vam da snimite fotografiju, uključite svjetiljku i pokrenete ili zaustavite dijeljenje ekrana. Radnje čitača ekrana na tom dugmetu pokreću ove kontrole direktno bez otvaranja menija. Takođe možete napisati poruku iz menija ili iz njegovih radnji čitača ekrana.</string>
+    <string name="help_voice">Glasovne komande tokom poziva</string>
+    <string name="help_voice_examples">\"Završi ovaj poziv.\"\n“Uslikaj sada.”\n“Fotografiraj kada mi je cijelo lice u kadru.”\n\"Napravi snimak ekrana.\"\n\"Reci mi kada se ekran upali.\"\n“Potražite na webu gdje mogu kupiti ovako nešto.”</string>
+    <string name="help_voice_light">\"Upali baterijsku lampu.\"\n\"Ugasi baterijsku lampu.\"</string>
+    <string name="release_notes">Postavke sada uključuju Dozvoli Google pretraživanje. Isključivanje ove opcije može vam pomoći da brže primate odgovore u novim razgovorima.</string>
+    <string name="call_message_open">Napišite poruku</string>
+    <string name="call_message">Poruka za Gemini</string>
+    <string name="call_message_send">Pošalji</string>
+    <string name="call_message_error">Poruka nije mogla biti poslana.</string>
+    <string name="settings_version">Koristite verziju %1$s.</string>
+    <string name="settings_author">Kreirao: %1$s</string>
+    <string name="settings_email_label">Email:</string>
+    <string name="settings_email_error">Nije moguće otvoriti aplikaciju za e-poštu.</string>
+</resources>

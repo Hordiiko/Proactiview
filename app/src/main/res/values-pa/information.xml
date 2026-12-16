@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">ਮਦਦ ਕਰੋ</string>
+    <string name="share_conversation">ਗੱਲਬਾਤ ਸਾਂਝੀ ਕਰੋ</string>
+    <string name="share_error">ਗੱਲਬਾਤ ਸਾਂਝੀ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ।</string>
+    <string name="whats_new">ਨਵਾਂ ਕੀ ਹੈ</string>
+    <string name="whats_new_version">%1$s ਵਿੱਚ ਨਵਾਂ ਕੀ ਹੈ</string>
+    <string name="help_mobile">ਮੋਬਾਈਲ ਸੁਝਾਅ</string>
+    <string name="help_shake">ਮਾਈਕ੍ਰੋਫੋਨ, ਕੈਮਰਾ ਅਤੇ ਫਲੈਸ਼ਲਾਈਟ ਨੂੰ ਰੋਕਣ ਲਈ ਕਾਲ ਦੌਰਾਨ ਹਿਲਾਓ। ਪਿਛਲੀ ਸਥਿਤੀ ਨੂੰ ਬਹਾਲ ਕਰਨ ਲਈ ਦੁਬਾਰਾ ਹਿਲਾਓ। ਤੁਸੀਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਸੰਕੇਤ ਨੂੰ ਬੰਦ ਕਰ ਸਕਦੇ ਹੋ ਜਾਂ ਇਸਦੀ ਸੰਵੇਦਨਸ਼ੀਲਤਾ ਨੂੰ ਬਦਲ ਸਕਦੇ ਹੋ। ਹਿੱਲਣਾ ਵੀ ਸਕ੍ਰੀਨ ਸ਼ੇਅਰਿੰਗ ਨੂੰ ਰੋਕਦਾ ਹੈ।</string>
+    <string name="help_history_mobile">ਇਤਿਹਾਸ ਜਾਂ ਮਨਪਸੰਦ ਵਿੱਚ, ਕਿਸੇ ਗੱਲਬਾਤ \'ਤੇ ਸਕ੍ਰੀਨ ਰੀਡਰ ਐਕਸ਼ਨ ਦੀ ਵਰਤੋਂ ਕਰੋ ਜਾਂ ਇਸਨੂੰ ਛੋਹਵੋ ਅਤੇ ਹੋਲਡ ਕਰੋ। ਤੁਸੀਂ ਜਾਰੀ ਰੱਖ ਸਕਦੇ ਹੋ, ਨਾਮ ਬਦਲ ਸਕਦੇ ਹੋ, ਸਾਂਝਾ ਕਰ ਸਕਦੇ ਹੋ, ਕਿਸੇ ਮਨਪਸੰਦ ਨੂੰ ਜੋੜ ਸਕਦੇ ਹੋ ਜਾਂ ਹਟਾ ਸਕਦੇ ਹੋ, ਮਿਟਾ ਸਕਦੇ ਹੋ ਜਾਂ ਕਈ ਵਾਰਤਾਲਾਪ ਚੁਣ ਸਕਦੇ ਹੋ।</string>
+    <string name="help_controls_mobile">ਵਧੇਰੇ ਗੱਲਬਾਤ ਨਿਯੰਤਰਣ ਤੁਹਾਨੂੰ ਇੱਕ ਫੋਟੋ ਲੈਣ, ਫਲੈਸ਼ਲਾਈਟ ਨੂੰ ਟੌਗਲ ਕਰਨ ਅਤੇ ਸਕ੍ਰੀਨ ਸ਼ੇਅਰਿੰਗ ਸ਼ੁਰੂ ਜਾਂ ਬੰਦ ਕਰਨ ਦਿੰਦੇ ਹਨ। ਉਸ ਬਟਨ \'ਤੇ ਸਕ੍ਰੀਨ ਰੀਡਰ ਐਕਸ਼ਨ ਇਹਨਾਂ ਨਿਯੰਤਰਣਾਂ ਨੂੰ ਬਿਨਾਂ ਮੀਨੂ ਖੋਲ੍ਹੇ ਸਿੱਧੇ ਚਲਾਉਂਦੇ ਹਨ। ਤੁਸੀਂ ਮੀਨੂ ਜਾਂ ਇਸ ਦੀਆਂ ਸਕ੍ਰੀਨ ਰੀਡਰ ਕਾਰਵਾਈਆਂ ਤੋਂ ਸੁਨੇਹਾ ਵੀ ਲਿਖ ਸਕਦੇ ਹੋ।</string>
+    <string name="help_voice">ਕਾਲ ਦੌਰਾਨ ਵੌਇਸ ਕਮਾਂਡਾਂ</string>
+    <string name="help_voice_examples">\"ਇਸ ਕਾਲ ਨੂੰ ਖਤਮ ਕਰੋ।\"\n\"ਹੁਣ ਇੱਕ ਫੋਟੋ ਖਿੱਚੋ।\"\n\"ਜਦੋਂ ਮੇਰਾ ਪੂਰਾ ਚਿਹਰਾ ਫਰੇਮ ਵਿੱਚ ਹੋਵੇ ਤਾਂ ਇੱਕ ਫੋਟੋ ਖਿੱਚੋ।\"\n\"ਸਕਰੀਨਸ਼ਾਟ ਲਓ।\"\n\"ਮੈਨੂੰ ਦੱਸੋ ਜਦੋਂ ਸਕ੍ਰੀਨ ਲਾਈਟ ਹੁੰਦੀ ਹੈ।\"\n\"ਵੈੱਬ \'ਤੇ ਖੋਜ ਕਰੋ ਜਿੱਥੇ ਮੈਂ ਇਸ ਤਰ੍ਹਾਂ ਦੀ ਕੋਈ ਚੀਜ਼ ਖਰੀਦ ਸਕਦਾ ਹਾਂ।\"</string>
+    <string name="help_voice_light">\"ਫਲੈਸ਼ਲਾਈਟ ਚਾਲੂ ਕਰੋ।\"\n\"ਫਲੈਸ਼ਲਾਈਟ ਬੰਦ ਕਰੋ।\"</string>
+    <string name="release_notes">ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਹੁਣ Google ਖੋਜ ਦੀ ਇਜਾਜ਼ਤ ਦੇਣਾ ਸ਼ਾਮਲ ਹੈ। ਇਸ ਵਿਕਲਪ ਨੂੰ ਬੰਦ ਕਰਨ ਨਾਲ ਤੁਹਾਨੂੰ ਨਵੀਂ ਗੱਲਬਾਤ ਵਿੱਚ ਤੇਜ਼ੀ ਨਾਲ ਜਵਾਬ ਪ੍ਰਾਪਤ ਕਰਨ ਵਿੱਚ ਮਦਦ ਮਿਲ ਸਕਦੀ ਹੈ।</string>
+    <string name="call_message_open">ਇੱਕ ਸੁਨੇਹਾ ਲਿਖੋ</string>
+    <string name="call_message">Gemini ਨੂੰ ਸੁਨੇਹਾ</string>
+    <string name="call_message_send">ਭੇਜੋ</string>
+    <string name="call_message_error">ਸੁਨੇਹਾ ਭੇਜਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।</string>
+    <string name="settings_version">ਤੁਸੀਂ %1$s ਵਰਜਨ ਵਰਤ ਰਹੇ ਹੋ।</string>
+    <string name="settings_author">ਦੁਆਰਾ ਬਣਾਇਆ ਗਿਆ: %1$s</string>
+    <string name="settings_email_label">ਈਮੇਲ:</string>
+    <string name="settings_email_error">ਇੱਕ ਈਮੇਲ ਐਪ ਖੋਲ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।</string>
+</resources>

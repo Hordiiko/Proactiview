@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Hjælp</string>
+    <string name="share_conversation">Del samtale</string>
+    <string name="share_error">Samtalen kunne ikke deles.</string>
+    <string name="whats_new">Hvad er nyt</string>
+    <string name="whats_new_version">Hvad er nyt i %1$s</string>
+    <string name="help_mobile">Mobil tips</string>
+    <string name="help_shake">Ryst under et opkald for at sætte mikrofonen, kameraet og lommelygten på pause. Ryst igen for at gendanne den tidligere tilstand. Du kan slå bevægelsen fra eller ændre dens følsomhed i Indstillinger. Rystning sætter også skærmdeling på pause.</string>
+    <string name="help_history_mobile">I Historik eller Favoritter kan du bruge skærmlæserens handlinger på en samtale eller trykke og holde på den. Du kan fortsætte, omdøbe, dele, tilføje eller fjerne en favorit, slette eller vælge flere samtaler.</string>
+    <string name="help_controls_mobile">Flere samtalekontroller giver dig mulighed for at tage et billede, skifte lommelygten og starte eller stoppe skærmdeling. Skærmlæserens handlinger på den knap kører disse kontroller direkte uden at åbne menuen. Du kan også skrive en besked fra menuen eller dens skærmlæserhandlinger.</string>
+    <string name="help_voice">Stemmekommandoer under et opkald</string>
+    <string name="help_voice_examples">“Afslut opkaldet.”\n“Tag et billede nu.”\n“Tag et billede, når hele mit ansigt er med på billedet.”\n“Tag et skærmbillede.”\n“Sig til, når skærmen lyser op.”\n“Find ud af på nettet, hvor jeg kan købe noget lignende.”</string>
+    <string name="help_voice_light">\"Tænd lommelygten.\"\n\"Sluk lommelygten.\"</string>
+    <string name="release_notes">Indstillinger inkluderer nu Tillad Google-søgning. Hvis du slår denne indstilling fra, kan det hjælpe dig med at modtage svar hurtigere i nye samtaler.</string>
+    <string name="call_message_open">Skriv en besked</string>
+    <string name="call_message">Besked til Gemini</string>
+    <string name="call_message_send">Sende</string>
+    <string name="call_message_error">Meddelelsen kunne ikke sendes.</string>
+    <string name="settings_version">Du bruger version %1$s.</string>
+    <string name="settings_author">Skabt af: %1$s</string>
+    <string name="settings_email_label">E-mail:</string>
+    <string name="settings_email_error">Kunne ikke åbne en e-mail-app.</string>
+</resources>

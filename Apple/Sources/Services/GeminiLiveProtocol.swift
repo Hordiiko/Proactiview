@@ -269,10 +269,10 @@ enum GeminiLiveError: LocalizedError, Sendable, Equatable {
     var errorDescription: String? {
         switch self {
         case .missingAPIKey: "Brakuje klucza API Gemini."
-        case .invalidResponse: "Gemini zwróciło nieprawidłową odpowiedź."
-        case .disconnected: "Połączenie z Gemini zostało zakończone."
+        case .invalidResponse: L("call.invalid_response")
+        case .disconnected: L("call.disconnected")
         case let .service(code, status, message):
-            "Błąd Gemini \(code): \([status, message].filter { !$0.isEmpty }.joined(separator: ": "))"
+            String(format: L("call.gemini_error"), String(code), [status, message].filter { !$0.isEmpty }.joined(separator: ": "))
         }
     }
 }

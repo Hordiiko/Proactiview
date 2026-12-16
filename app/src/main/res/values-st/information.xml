@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Thusa</string>
+    <string name="share_conversation">Arolelana puisano</string>
+    <string name="share_error">Ha re khone ho arolelana puisano.</string>
+    <string name="whats_new">Tse ncha ke life</string>
+    <string name="whats_new_version">Ke eng e ncha ho %1$s</string>
+    <string name="help_mobile">Malebela a mobile</string>
+    <string name="help_shake">Tšoaea nakong ea mohala ho emisa maekrofono, khamera le toche. Hlakola hape ho khutlisetsa boemo bo fetileng. O ka tima boitšisinyo kapa oa fetola kutloisiso ea eona ho Litlhophiso. Ho thothomela ho boetse ho emisa ho arolelana skrini.</string>
+    <string name="help_history_mobile">Ho Nalane kapa tseo u li ratang, sebelisa liketso tsa sebali sa skrine moqoqong kapa u tobetse \'me u e tšoare. U ka tsoela pele, ua reha bocha, ua arolelana, ua eketsa kapa ua tlosa seo u se ratang, ua hlakola kapa ua khetha lipuisano tse \'maloa.</string>
+    <string name="help_controls_mobile">Litaolo tse ling tsa moqoqo li u thusa ho nka foto, ho fetola lebone le ho qala kapa ho emisa ho arolelana skrini. Liketso tsa sebali sa skrine konopong eo se tsamaisa li-control tsena ka kotloloho ntle le ho bula menyetla. U ka boela ua ngola molaetsa ho tsoa ho menu kapa liketso tsa eona tsa ho bala skrine.</string>
+    <string name="help_voice">Litaelo tsa lentsoe nakong ea mohala</string>
+    <string name="help_voice_examples">\"Khaola mohala ona.\"\n\"Nka senepe hona joale.\"\n\"Nka senepe ha sefahleho sa ka kaofela se le foreiming.\"\n\"Nka skrini.\"\n\"Mpolelle ha skrine e khantša.\"\n“Batla tepong moo nka rekang ntho e kang ena.”</string>
+    <string name="help_voice_light">“Laeta toche.”\n“Tima toche.”</string>
+    <string name="release_notes">Litlhophiso hona joale li kenyelletsa Lumella Lipatlisiso tsa Google. Ho tima khetho ena ho ka u thusa ho fumana likarabo kapele lipuisanong tse ncha.</string>
+    <string name="call_message_open">Ngola molaetsa</string>
+    <string name="call_message">Molaetsa ho Gemini</string>
+    <string name="call_message_send">Romela</string>
+    <string name="call_message_error">Molaetsa ha oa khona ho romelloa.</string>
+    <string name="settings_version">U sebelisa mofuta oa %1$s.</string>
+    <string name="settings_author">E entsoe ke: %1$s</string>
+    <string name="settings_email_label">Lengolo-tsoibila:</string>
+    <string name="settings_email_error">Ha e khone ho bula sesebelisoa sa lengolo-tsoibila.</string>
+</resources>

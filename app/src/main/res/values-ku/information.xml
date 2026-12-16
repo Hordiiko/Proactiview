@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Alîkarî</string>
+    <string name="share_conversation">Axaftinê parve bikin</string>
+    <string name="share_error">Nekarî danûstandinê parve bike.</string>
+    <string name="whats_new">Çi nû ye</string>
+    <string name="whats_new_version">Di %1$s de çi nû ye</string>
+    <string name="help_mobile">Serişteyên mobîl</string>
+    <string name="help_shake">Di dema bangekê de bihejînin da ku mîkrofon, kamera û ronahiyê bidin sekinandin. Dîsa bihejînin da ku rewşa berê vegerînin. Hûn dikarin di Mîhengan de îşaretê biguherînin an jî hesasiyeta wê biguherînin. Dihejîn di heman demê de parvekirina ekranê jî rawestîne.</string>
+    <string name="help_history_mobile">Di Dîrok an Vebijarkan de, çalakiyên xwendevana ekranê li ser danûstendinê bikar bînin an jî pê bikin û bigirin. Hûn dikarin bidomînin, navê xwe biguherînin, parve bikin, bijareyekê lê zêde bikin an jêbikin, jêbikin, an çend danûstandinan hilbijêrin.</string>
+    <string name="help_controls_mobile">Zêdetir kontrolên danûstendinê dihêle hûn wêneyek bikişînin, ronahiyê biguhezînin û parvekirina ekranê dest pê bikin an rawestînin. Kiryarên xwendevana ekranê li ser wê bişkojkê van kontrolan rasterast bêyî vekirina menuyê dimeşînin. Her weha hûn dikarin ji pêşek an jî çalakiyên xwendevana ekrana wê peyamek binivîsin.</string>
+    <string name="help_voice">Di dema bangekê de fermanên deng</string>
+    <string name="help_voice_examples">\"Dawî li vê bangê bînin.\"\n\"Niha wêneyek bikişînin.\"\n\"Gava ku tevahiya rûyê min di çarçoveyê de ye wêneyek bigire.\"\n\"Screenshotek bikişîne.\"\n\"Kengî ekran ronî bibe ji min re bêje.\"\n\"Ji bo ku ez dikarim tiştek bi vî rengî bikirim li tevnê bigerim.\"</string>
+    <string name="help_voice_light">\"Fronê veke.\"\n\"Fronê veke.\"</string>
+    <string name="release_notes">Mîhengan naha Destûrê bide Lêgerîna Google. Rakirina vê vebijarkê dibe ku ji we re bibe alîkar ku hûn di danûstendinên nû de zûtir bersivan bistînin.</string>
+    <string name="call_message_open">Peyamek binivîse</string>
+    <string name="call_message">Ji Gemini re peyam</string>
+    <string name="call_message_send">Şandin</string>
+    <string name="call_message_error">Peyam nehat şandin.</string>
+    <string name="settings_version">Hûn guhertoya %1$s bikar tînin.</string>
+    <string name="settings_author">Ji hêla: %1$s ve hatî afirandin</string>
+    <string name="settings_email_label">Email:</string>
+    <string name="settings_email_error">Nekarî sepanek e-nameyê veke.</string>
+</resources>

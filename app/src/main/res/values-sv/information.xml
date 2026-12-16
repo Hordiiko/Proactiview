@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Hjälp</string>
+    <string name="share_conversation">Dela konversation</string>
+    <string name="share_error">Det gick inte att dela konversationen.</string>
+    <string name="whats_new">Vad är nytt</string>
+    <string name="whats_new_version">Vad är nytt i %1$s</string>
+    <string name="help_mobile">Mobiltips</string>
+    <string name="help_shake">Skaka under ett samtal för att pausa mikrofonen, kameran och ficklampan. Skaka igen för att återställa det tidigare tillståndet. Du kan stänga av gesten eller ändra dess känslighet i Inställningar. Skakning pausar också skärmdelning.</string>
+    <string name="help_history_mobile">I Historik eller Favoriter använder du skärmläsarens åtgärder på en konversation eller trycker länge på den. Du kan fortsätta, byta namn, dela, lägga till eller ta bort en favorit, ta bort eller välja flera konversationer.</string>
+    <string name="help_controls_mobile">Fler konversationskontroller låter dig ta ett foto, växla mellan ficklampan och starta eller stoppa skärmdelning. Skärmläsaråtgärderna på den knappen kör dessa kontroller direkt utan att öppna menyn. Du kan också skriva ett meddelande från menyn eller dess skärmläsaråtgärder.</string>
+    <string name="help_voice">Röstkommandon under ett samtal</string>
+    <string name="help_voice_examples">”Avsluta samtalet.”\n”Ta ett foto nu.”\n”Ta ett foto när hela mitt ansikte är med i bilden.”\n”Ta en skärmdump.”\n”Säg till när skärmen tänds.”\n”Sök på nätet efter var jag kan köpa något liknande.”</string>
+    <string name="help_voice_light">\"Tänd ficklampan.\"\n\"Stäng av ficklampan.\"</string>
+    <string name="release_notes">Inställningarna inkluderar nu Tillåt Google Sök. Om du stänger av det här alternativet kan du få svar snabbare i nya konversationer.</string>
+    <string name="call_message_open">Skriv ett meddelande</string>
+    <string name="call_message">Meddelande till Gemini</string>
+    <string name="call_message_send">Skicka</string>
+    <string name="call_message_error">Meddelandet kunde inte skickas.</string>
+    <string name="settings_version">Du använder version %1$s.</string>
+    <string name="settings_author">Skapad av: %1$s</string>
+    <string name="settings_email_label">E-post:</string>
+    <string name="settings_email_error">Det gick inte att öppna en e-postapp.</string>
+</resources>

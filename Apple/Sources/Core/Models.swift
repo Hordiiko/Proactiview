@@ -87,9 +87,9 @@ enum ArchiveError: LocalizedError, Equatable {
     var errorDescription: String? {
         switch self {
         case .unsupportedFormat:
-            return "Wybrany plik nie jest archiwum Proactiview."
+            return L("archive.unsupported_format")
         case let .unsupportedVersion(version):
-            return "Wersja archiwum Proactiview \(version) nie jest obsługiwana."
+            return String(format: L("archive.unsupported_version"), String(version))
         }
     }
 }

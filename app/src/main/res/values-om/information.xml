@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Gargaaruu</string>
+    <string name="share_conversation">Haasaa waliif qoodaa</string>
+    <string name="share_error">Haasaa sana qooduu hin dandeenye.</string>
+    <string name="whats_new">Maaltu haaraa</string>
+    <string name="whats_new_version">%1$s keessatti maaltu haaraa ta’e</string>
+    <string name="help_mobile">Gorsa moobaayilaa</string>
+    <string name="help_shake">Yeroo bilbilaa maaykiroofoonii, kaameraa fi ibsaa harkaa dhaabuuf raasaa. Haala duraan ture deebisuuf ammas raasaa. Sochii qaamaa cufuu ykn Sajoo keessatti miira isaa jijjiiruu dandeessa. Raasuun iskiriinii qooduunis ni dhaabsisa.</string>
+    <string name="help_history_mobile">Seenaa ykn Jaallatamtoota keessatti, gochoota dubbisaa iskiriinii haasawa irratti fayyadami ykn tuqiitii qabadhu. Itti fufuu, maqaa jijjiiruu, qooduu, jaallatamtuu dabaluu ykn haquu, haquu ykn haasawa hedduu filachuu dandeessa.</string>
+    <string name="help_controls_mobile">To\'annoo haasawa dabalataa suuraa ka\'uu, ibsaa harkaa jijjiiruu fi qoodinsa iskiriinii jalqabuu ykn dhaabuu si dandeessisa. Gochoonni dubbisaa iskiriinii qaree sana irratti argaman too\'annoowwan kana kallattiin osoo menu hin banin hojjetu. Akkasumas ergaa menu irraa ykn gochoota dubbisaa iskiriinii isaa irraa barreessuu dandeessa.</string>
+    <string name="help_voice">Ajaja sagalee yeroo bilbilaa</string>
+    <string name="help_voice_examples">“Waamicha kana xumuraa.”\n“Amma suuraa kaasi.”\n“Fuulli koo guutuun suuraa keessatti yoo mul’ate, suuraa kaasi.”\n“Suuraa iskiriinii fudhadhu.”\n“Yommuu iskiriiniin ibsu natti himi.”\n“Eessaa akkan waan akkanaa bitachuu danda’u weebsaayitii irratti barbaadaa.”</string>
+    <string name="help_voice_light">“Ibsaa harkaa qabsiisi.”\n“Ibsaa harkaa dhaamsi.”</string>
+    <string name="release_notes">Sajoo amma Barbaacha Google Hayyami of keessaa qaba. Filannoo kana cufuun haasawa haaraa keessatti deebii saffisaan akka argattu si gargaaruu danda’a.</string>
+    <string name="call_message_open">Ergaa barreessi</string>
+    <string name="call_message">Ergaa gara Gemini</string>
+    <string name="call_message_send">Erguu</string>
+    <string name="call_message_error">Ergaan ergamuu hin dandeenye.</string>
+    <string name="settings_version">Version %1$s fayyadamaa jirta.</string>
+    <string name="settings_author">Kan uume: %1$s</string>
+    <string name="settings_email_label">Imeelii:</string>
+    <string name="settings_email_error">Appii email banachuu hin dandeenye.</string>
+</resources>

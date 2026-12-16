@@ -1,0 +1,4 @@
+"NSMicrophoneUsageDescription" = "Proactiview izmanto mikrofonu balss sarunām ar Gemini.";
+"NSCameraUsageDescription" = "Proactiview izmanto kameru, lai Gemini varētu aprakstīt jūsu apkārtni.";
+"NSPhotoLibraryAddUsageDescription" = "Proactiview saglabā sarunas laikā uzņemtos fotoattēlus albumā Proactiview.";
+"NSScreenCaptureUsageDescription" = "Proactiview kopīgo jūsu ekrānu ar Gemini, lai palīdzētu jums izmantot lietotnes un aprakstīt redzamo.";

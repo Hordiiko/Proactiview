@@ -41,7 +41,8 @@ internal sealed partial class MainWindow
         SetButtonText(voiceButton, strings.Format("voice_button", VoiceLabel(selectedVoice)));
         content.Children.Add(voiceButton);
         var languages = new[] { new Choice("", strings["system_language"]) }.Concat(Strings.Languages.Select(language =>
-            new Choice(language, CultureInfo.GetCultureInfo(language).NativeName)));
+            new Choice(language, Strings.LanguageCulture(language).NativeName))
+            .OrderBy(choice => choice.Label, StringComparer.Create(strings.Culture, ignoreCase: true)));
         var languagePicker = Picker("language", languages, settings.Language);
         content.Children.Add(FieldLabel(strings["language"], languagePicker));
         content.Children.Add(languagePicker);

@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Taimako</string>
+    <string name="share_conversation">Raba tattaunawa</string>
+    <string name="share_error">An kasa raba tattaunawar.</string>
+    <string name="whats_new">Me ke faruwa</string>
+    <string name="whats_new_version">Menene sabo a cikin %1$s</string>
+    <string name="help_mobile">Hanyoyi na wayar hannu</string>
+    <string name="help_shake">Girgiza yayin kira don tsayar da makirufo, kamara da hasken tocila. Girgiza kai don maido da halin da ya gabata. Kuna iya kashe karimcin ko canza azancin sa a cikin Saituna. Girgizawa kuma yana dakatar da raba allo.</string>
+    <string name="help_history_mobile">A cikin Tarihi ko Favorites, yi amfani da ayyukan mai karanta allo akan tattaunawa ko taɓa kuma ka riƙe shi. Kuna iya ci gaba, sake suna, raba, ƙara ko cire abin da aka fi so, share, ko zaɓi tattaunawa da yawa.</string>
+    <string name="help_controls_mobile">Ƙarin sarrafa tattaunawa yana ba ku damar ɗaukar hoto, kunna walƙiya kuma fara ko dakatar da raba allo. Ayyukan mai karanta allo akan wannan maɓallin yana gudanar da waɗannan sarrafawa kai tsaye ba tare da buɗe menu ba. Hakanan zaka iya rubuta saƙo daga menu ko ayyukan mai karanta allo.</string>
+    <string name="help_voice">Umarnin murya yayin kira</string>
+    <string name="help_voice_examples">\"Karshen wannan kiran.\"\n\"Dauki hoto yanzu.\"\n\"Ɗauki hoto lokacin da gaba ɗaya fuskata ke cikin firam.\"\n\"Dauki screenshot.\"\n\"Fada min lokacin da allon ya haskaka.\"\n\"Bincika gidan yanar gizon inda zan iya siyan wani abu kamar wannan.\"</string>
+    <string name="help_voice_light">\"Kuna walƙiya.\"\n\"A kashe tocila.\"</string>
+    <string name="release_notes">Saituna yanzu sun haɗa da Bada izinin Bincike na Google. Kashe wannan zaɓi na iya taimaka muku karɓar amsoshi cikin sauri a cikin sabbin tattaunawa.</string>
+    <string name="call_message_open">Rubuta sako</string>
+    <string name="call_message">Sako zuwa Gemini</string>
+    <string name="call_message_send">Aika</string>
+    <string name="call_message_error">Ba a iya aika saƙon ba.</string>
+    <string name="settings_version">Kuna amfani da sigar %1$s.</string>
+    <string name="settings_author">Wanda ya kirkira: %1$s</string>
+    <string name="settings_email_label">Imel:</string>
+    <string name="settings_email_error">An kasa buɗe app ɗin imel.</string>
+</resources>

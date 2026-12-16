@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">मद्दत गर्नुहोस्</string>
+    <string name="share_conversation">कुराकानी साझा गर्नुहोस्</string>
+    <string name="share_error">कुराकानी साझा गर्न सकिएन।</string>
+    <string name="whats_new">नयाँ के छ</string>
+    <string name="whats_new_version">%1$s मा नयाँ के छ</string>
+    <string name="help_mobile">मोबाइल सुझावहरू</string>
+    <string name="help_shake">माइक्रोफोन, क्यामेरा र फ्ल्यासलाइट पज गर्न कल गर्दा हल्लाउनुहोस्। अघिल्लो स्थिति पुनर्स्थापित गर्न फेरि हल्लाउनुहोस्। तपाईं इसारा बन्द गर्न वा सेटिङहरूमा यसको संवेदनशीलता परिवर्तन गर्न सक्नुहुन्छ। हल्लाउँदा स्क्रिन सेयरिङ पनि रोकिन्छ।</string>
+    <string name="help_history_mobile">इतिहास वा मनपर्नेमा, कुराकानीमा स्क्रिन रिडर कार्यहरू प्रयोग गर्नुहोस् वा यसलाई छोएर होल्ड गर्नुहोस्। तपाईं जारी राख्न, पुन: नामाकरण गर्न, साझेदारी गर्न, थप्न वा मनपर्ने हटाउन, मेटाउन, वा धेरै कुराकानीहरू चयन गर्न सक्नुहुन्छ।</string>
+    <string name="help_controls_mobile">थप कुराकानी नियन्त्रणहरूले तपाईंलाई फोटो खिच्न, फ्ल्यासलाइट टगल गर्न र स्क्रिन साझेदारी सुरु गर्न वा रोक्न दिन्छ। त्यो बटनमा भएका स्क्रिन रिडर कार्यहरूले मेनु नखोली नै यी नियन्त्रणहरू सिधै चलाउँछन्। तपाईं मेनु वा यसको स्क्रिन रिडर कार्यहरूबाट सन्देश पनि लेख्न सक्नुहुन्छ।</string>
+    <string name="help_voice">कलको समयमा आवाज आदेशहरू</string>
+    <string name="help_voice_examples">\"यो कल अन्त्य गर्नुहोस्।\"\n\"अहिले फोटो खिच्नुहोस्।\"\n\"मेरो पूरै अनुहार फ्रेममा हुँदा फोटो खिच्नुहोस्।\"\n\"स्क्रिनसट लिनुहोस्।\"\n\"स्क्रिन उज्यालो हुँदा मलाई भन्नुहोस्।\"\n\"वेबमा खोज्नुहोस् जहाँ म यस्तो चीज किन्न सक्छु।\"</string>
+    <string name="help_voice_light">\"फ्ल्यासलाइट अन गर्नुहोस्।\"\n\"फ्ल्यासलाइट बन्द गर्नुहोस्।\"</string>
+    <string name="release_notes">सेटिङहरूमा अब Google खोजलाई अनुमति दिने समावेश छ। यो विकल्प बन्द गर्नाले तपाईंलाई नयाँ कुराकानीहरूमा छिटो जवाफहरू प्राप्त गर्न मद्दत गर्न सक्छ।</string>
+    <string name="call_message_open">सन्देश लेख्नुहोस्</string>
+    <string name="call_message">Gemini लाई सन्देश</string>
+    <string name="call_message_send">पठाउनुहोस्</string>
+    <string name="call_message_error">सन्देश पठाउन सकिएन।</string>
+    <string name="settings_version">तपाइँ संस्करण %1$s प्रयोग गर्दै हुनुहुन्छ।</string>
+    <string name="settings_author">द्वारा सिर्जना गरिएको: %1$s</string>
+    <string name="settings_email_label">इमेल:</string>
+    <string name="settings_email_error">इमेल एप खोल्न सकिएन।</string>
+</resources>

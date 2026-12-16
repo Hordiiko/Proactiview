@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Axuda</string>
+    <string name="share_conversation">Compartir conversa</string>
+    <string name="share_error">Non se puido compartir a conversa.</string>
+    <string name="whats_new">O que hai de novo</string>
+    <string name="whats_new_version">Novidades en %1$s</string>
+    <string name="help_mobile">Consellos móbiles</string>
+    <string name="help_shake">Axita durante unha chamada para poñer en pausa o micrófono, a cámara e a lanterna. Axita de novo para restaurar o estado anterior. Podes desactivar o xesto ou cambiar a súa sensibilidade en Configuración. O axitación tamén detén o uso compartido da pantalla.</string>
+    <string name="help_history_mobile">En Historial ou Favoritos, utiliza as accións do lector de pantalla nunha conversa ou tócala e manteña premida. Podes continuar, renomear, compartir, engadir ou eliminar un favorito, eliminar ou seleccionar varias conversas.</string>
+    <string name="help_controls_mobile">Máis controis de conversa permítenche facer unha foto, activar a lanterna e iniciar ou deter o uso compartido da pantalla. As accións do lector de pantalla nese botón executan estes controis directamente sen abrir o menú. Tamén pode escribir unha mensaxe desde o menú ou as súas accións de lector de pantalla.</string>
+    <string name="help_voice">Comandos de voz durante unha chamada</string>
+    <string name="help_voice_examples">\"Finalizar esta chamada\".\n\"Saca unha foto agora\".\n\"Sacar unha foto cando todo o meu rostro estea no marco\".\n\"Fai unha captura de pantalla\".\n\"Dime cando se ilumine a pantalla\".\n\"Busca na web onde podo mercar algo así\".</string>
+    <string name="help_voice_light">\"Acende a lanterna\".\n\"Apaga a lanterna\".</string>
+    <string name="release_notes">Agora a configuración inclúe Permitir a busca de Google. Desactivar esta opción pode axudarche a recibir respostas máis rápido nas novas conversas.</string>
+    <string name="call_message_open">Escribe unha mensaxe</string>
+    <string name="call_message">Mensaxe para Gemini</string>
+    <string name="call_message_send">Enviar</string>
+    <string name="call_message_error">Non se puido enviar a mensaxe.</string>
+    <string name="settings_version">Estás a usar a versión %1$s.</string>
+    <string name="settings_author">Creado por: %1$s</string>
+    <string name="settings_email_label">Correo electrónico:</string>
+    <string name="settings_email_error">Non se puido abrir unha aplicación de correo electrónico.</string>
+</resources>

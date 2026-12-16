@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">সহায়</string>
+    <string name="share_conversation">কথা-বতৰা শ্বেয়াৰ কৰক</string>
+    <string name="share_error">কথা-বতৰা শ্বেয়াৰ কৰিব পৰা নাছিল।</string>
+    <string name="whats_new">নতুন কি আছে৷</string>
+    <string name="whats_new_version">%1$s ত নতুন কি আছে</string>
+    <string name="help_mobile">মোবাইলৰ টিপছ</string>
+    <string name="help_shake">মাইক্ৰ’ফোন, কেমেৰা আৰু টৰ্চ থ’বলৈ কলৰ সময়ত জোকাৰি দিয়ক। পূৰ্বৰ অৱস্থা পুনৰ ঘূৰাই আনিবলৈ আকৌ জোকাৰি দিয়ক। আপুনি ইংগিতটো বন্ধ কৰিব পাৰে বা সংহতিসমূহত ইয়াৰ সংবেদনশীলতা সলনি কৰিব পাৰে। শ্বেকিঙে স্ক্ৰীণ শ্বেয়াৰিংকো স্থগিত ৰাখে।</string>
+    <string name="help_history_mobile">ইতিহাস বা প্ৰিয়সমূহত, এটা কথোপকথনত পৰ্দা পাঠকৰ কাৰ্য্যসমূহ ব্যৱহাৰ কৰক বা ইয়াক স্পৰ্শ কৰক আৰু ধৰি ৰাখক। আপুনি আগবাঢ়ি যাব পাৰে, নাম সলনি কৰিব পাৰে, অংশীদাৰী কৰিব পাৰে, এটা প্ৰিয় যোগ কৰিব পাৰে বা আঁতৰাব পাৰে, মচি পেলাব পাৰে, বা কেইবাটাও কথোপকথন নিৰ্ব্বাচন কৰিব পাৰে।</string>
+    <string name="help_controls_mobile">অধিক কথোপকথন নিয়ন্ত্ৰণে আপোনাক ফটো তুলিবলৈ, টৰ্চ টগল কৰিবলৈ আৰু পৰ্দা অংশীদাৰী আৰম্ভ বা বন্ধ কৰিবলৈ দিয়ে। সেই বুটামত স্ক্ৰীণ ৰিডাৰ কাৰ্য্যসমূহে মেনু খোলা নোহোৱাকৈ এই নিয়ন্ত্ৰণসমূহ পোনপটীয়াকৈ চলায়। আপুনি মেনু বা ইয়াৰ পৰ্দা পাঠকৰ কাৰ্য্যসমূহৰ পৰাও এটা বাৰ্তা লিখিব পাৰে।</string>
+    <string name="help_voice">কলৰ সময়ত ভইচ কমাণ্ড</string>
+    <string name="help_voice_examples">“এই ফোনটো শেষ কৰক।”\n“এতিয়া ফটো এখন তুলি লোৱা।”\n“মোৰ গোটেই মুখখন ফ্ৰেমত থাকিলে ফটো এখন তুলি লোৱা।”\n“স্ক্ৰীণশ্বট এটা লওক।”\n“স্ক্ৰীণখন কেতিয়া পোহৰ হ’ব কোৱা।”\n“মই এনেকুৱা কিবা এটা ক’ৰ পৰা কিনিব পাৰো সেই বিষয়ে ৱেবত সন্ধান কৰক।”</string>
+    <string name="help_voice_light">“টৰ্চটো জ্বলাই দিয়া।”\n“টৰ্চটো বন্ধ কৰি দিয়া।”</string>
+    <string name="release_notes">ছেটিংছত এতিয়া গুগল সন্ধানৰ অনুমতি দিয়ক। এই বিকল্প বন্ধ কৰিলে নতুন কথোপকথনত উত্তৰ দ্ৰুতভাৱে লাভ কৰাত সহায় কৰিব পাৰে।</string>
+    <string name="call_message_open">এটা বাৰ্তা লিখক</string>
+    <string name="call_message">Gemini লৈ বাৰ্তা</string>
+    <string name="call_message_send">পঠোৱা</string>
+    <string name="call_message_error">বাৰ্তাটো প্ৰেৰণ কৰিব পৰা নগ’ল।</string>
+    <string name="settings_version">আপুনি সংস্কৰণ %1$s ব্যৱহাৰ কৰিছে৷</string>
+    <string name="settings_author">সৃষ্টি কৰিছে: %1$s</string>
+    <string name="settings_email_label">ইমেইল:</string>
+    <string name="settings_email_error">ইমেইল এপ খোলিব পৰা নগ\'ল।</string>
+</resources>

@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Ajuda</string>
+    <string name="share_conversation">Partilhar conversa</string>
+    <string name="share_error">Não foi possível partilhar a conversa.</string>
+    <string name="whats_new">O que há de novo</string>
+    <string name="whats_new_version">O que há de novo em %1$s</string>
+    <string name="help_mobile">Dicas para telemóvel</string>
+    <string name="help_shake">Agite durante uma chamada para pausar o microfone, a câmara e a lanterna. Agite novamente para restaurar o estado anterior. Pode desativar o gesto ou alterar a sua sensibilidade nas Definições. Agitar também pausa a partilha de ecrã.</string>
+    <string name="help_history_mobile">No Histórico ou Favoritos, utilize as ações do leitor de ecrã numa conversa ou toque e mantenha pressionado. Pode continuar, renomear, partilhar, adicionar ou remover um favorito, eliminar ou selecionar diversas conversas.</string>
+    <string name="help_controls_mobile">Mais controlos de conversação permitem tirar uma fotografia, alternar a lanterna e iniciar ou parar a partilha de ecrã. As ações do leitor de ecrã nesse botão executam esses controlos diretamente, sem abrir o menu. Também pode escrever uma mensagem no menu ou nas ações do leitor de ecrã.</string>
+    <string name="help_voice">Comandos de voz durante uma chamada</string>
+    <string name="help_voice_examples">“Termina a chamada.”\n“Tira uma fotografia agora.”\n“Tira uma fotografia quando o meu rosto estiver todo no enquadramento.”\n“Faz uma captura de ecrã.”\n“Avisa-me quando o ecrã se acender.”\n“Procura na Internet onde posso comprar algo parecido.”</string>
+    <string name="help_voice_light">“Ligue a lanterna.”\n“Desligue a lanterna.”</string>
+    <string name="release_notes">As definições incluem agora Permitir Pesquisa Google. Desativar esta opção pode ajudá-lo a receber respostas mais rapidamente em novas conversas.</string>
+    <string name="call_message_open">Escrever uma mensagem</string>
+    <string name="call_message">Mensagem para Gemini</string>
+    <string name="call_message_send">Enviar</string>
+    <string name="call_message_error">A mensagem não pôde ser enviada.</string>
+    <string name="settings_version">Está a usar a versão %1$s.</string>
+    <string name="settings_author">Criado por: %1$s</string>
+    <string name="settings_email_label">E-mail:</string>
+    <string name="settings_email_error">Não foi possível abrir uma aplicação de e-mail.</string>
+</resources>

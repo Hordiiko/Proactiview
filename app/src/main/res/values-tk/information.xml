@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Kömek</string>
+    <string name="share_conversation">Gepleşigi paýlaş</string>
+    <string name="share_error">Gepleşigi paýlaşyp bilmedim</string>
+    <string name="whats_new">Täzelik</string>
+    <string name="whats_new_version">%1$s-de täzelik</string>
+    <string name="help_mobile">Jübi maslahatlary</string>
+    <string name="help_shake">Mikrofony, kamerany we elçyrany duruzmak üçin jaň wagtynda sarsyň. Öňki ýagdaýy dikeltmek üçin ýene sarsyň. Jesti öçürip ýa-da Sazlamalarda duýgurlygyny üýtgedip bilersiňiz. Titremek ekrany paýlaşmagy hem duruzýar.</string>
+    <string name="help_history_mobile">Taryhda ýa-da Halanýanlarda, ekranda okyjynyň hereketlerini söhbetdeşlikde ulanyň ýa-da degiň we saklaň. Dowam edip, adyny üýtgedip, paýlaşyp, halanýanlary goşup ýa-da aýyryp, birnäçe söhbetdeşligi pozup ýa-da saýlap bilersiňiz.</string>
+    <string name="help_controls_mobile">Has köp gepleşik dolandyryşlary surata düşmäge, elçyrany üýtgetmäge we ekrany paýlaşmagy başlamaga ýa-da duruzmaga mümkinçilik berýär. Ekranyň okyjysynyň şol düwmedäki hereketleri menýu açmazdan gönüden-göni bu dolandyryşlary işledýär. Şeýle hem menýudan ýa-da ekrany okaýjylaryň hereketlerinden habar ýazyp bilersiňiz.</string>
+    <string name="help_voice">Çagyryş wagtynda ses buýruklary</string>
+    <string name="help_voice_examples">\"Bu jaňy bes ediň.\"\n\"Indi surata düşüň\"\n\"Faceüzüm çarçuwada bolanda surata düşüň.\"\n\"Skrinshot alyň.\"\n\"Ekranyň ýakylanda aýdyň.\"\n\"Şuňa meňzeş zady satyn alyp boljak ýerimi internetden gözläň.\"</string>
+    <string name="help_voice_light">Elçyrany ýakyň. \"\nElçyrany öçüriň. \"</string>
+    <string name="release_notes">Sazlamalar indi Google Gözlegine rugsat beriň. Bu opsiýany öçürmek, täze gepleşiklerde has çalt jogap almaga kömek edip biler.</string>
+    <string name="call_message_open">Habar ýazyň</string>
+    <string name="call_message">Gemini-e habar</string>
+    <string name="call_message_send">Iber</string>
+    <string name="call_message_error">Habar iberilip bilinmedi</string>
+    <string name="settings_version">%1$s wersiýasyny ulanýarsyňyz.</string>
+    <string name="settings_author">Döreden: %1$s</string>
+    <string name="settings_email_label">E-poçta:</string>
+    <string name="settings_email_error">E-poçta programmasyny açyp bolmady.</string>
+</resources>

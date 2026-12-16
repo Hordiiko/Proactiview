@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Help</string>
+    <string name="share_conversation">Diel petear</string>
+    <string name="share_error">Koe it petear net diele.</string>
+    <string name="whats_new">Wat is nij</string>
+    <string name="whats_new_version">Wat is nij yn %1$s</string>
+    <string name="help_mobile">Mobile tips</string>
+    <string name="help_shake">Shake tidens in oprop om de mikrofoan, kamera en zaklamp te ûnderbrekken. Shake nochris om de foarige steat te herstellen. Jo kinne it stjoer útsette of de gefoelichheid feroarje yn Ynstellings. Shaking pauzet ek it dielen fan it skerm.</string>
+    <string name="help_history_mobile">Brûk yn Skiednis of Favorites de aksjes fan it skermlêzer op in konversaasje of tikje en hâld it oan. Jo kinne trochgean, omneame, diele, tafoegje of fuortsmite in favoryt, wiskje, of selektearje ferskate konversaasjes.</string>
+    <string name="help_controls_mobile">Mei mear konversaasjekontrôles kinne jo in foto nimme, de zaklamp ynskeakelje en it dielen fan skerm begjinne of stopje. De aksjes fan \'e skermlêzer op dy knop rinne dizze kontrôles direkt sûnder it menu te iepenjen. Jo kinne ek in berjocht skriuwe út it menu of syn skermlêzer aksjes.</string>
+    <string name="help_voice">Stim kommando\'s tidens in oprop</string>
+    <string name="help_voice_examples">\"Beëinigje dizze oprop.\"\n\"Nim in foto no.\"\n\"Nim in foto as myn hiele gesicht yn it frame is.\"\n\"Nim in skermôfbylding.\"\n\"Fertel my as it skerm opljochtet.\"\n\"Sykje op it web wêr\'t ik sa\'n ding kin keapje.\"</string>
+    <string name="help_voice_light">\"Doch de zaklamp oan.\"\n\"Set de zaklamp út.\"</string>
+    <string name="release_notes">Ynstellings omfetsje no Google Search tastean. It útskeakeljen fan dizze opsje kin jo helpe om antwurden rapper te ûntfangen yn nije petearen.</string>
+    <string name="call_message_open">Skriuw in berjocht</string>
+    <string name="call_message">Berjocht oan Gemini</string>
+    <string name="call_message_send">Stjoere</string>
+    <string name="call_message_error">It berjocht koe net ferstjoerd wurde.</string>
+    <string name="settings_version">Jo brûke ferzje %1$s.</string>
+    <string name="settings_author">Makke troch: %1$s</string>
+    <string name="settings_email_label">E-post:</string>
+    <string name="settings_email_error">Koe gjin e-postapp iepenje.</string>
+</resources>

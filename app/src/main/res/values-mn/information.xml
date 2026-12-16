@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Туслаач</string>
+    <string name="share_conversation">Харилцаа хуваалцах</string>
+    <string name="share_error">Харилцааг хуваалцаж чадсангүй.</string>
+    <string name="whats_new">Шинэ юу байна</string>
+    <string name="whats_new_version">%1$s-д шинэ зүйл юу байна</string>
+    <string name="help_mobile">Гар утасны зөвлөмж</string>
+    <string name="help_shake">Дуудлагын үеэр сэгсэрч микрофон, камер, гар чийдэнг түр зогсоо. Өмнөх төлөвийг сэргээхийн тулд дахин сэгсэрнэ үү. Та \"Тохиргоо\" хэсэгт дохиог унтрааж эсвэл мэдрэгчийг нь өөрчлөх боломжтой. Мөн сэгсрэх нь дэлгэц хуваалцахыг түр зогсооно.</string>
+    <string name="help_history_mobile">Түүх эсвэл Дуртай хэсэгт харилцан яриан дээр дэлгэц уншигчийн үйлдлүүдийг ашиглах эсвэл дараад барина уу. Та хэд хэдэн харилцан яриаг үргэлжлүүлэх, нэрийг өөрчлөх, хуваалцах, дуртай зүйлээ нэмэх, хасах, устгах эсвэл сонгох боломжтой.</string>
+    <string name="help_controls_mobile">Илүү олон харилцан ярианы удирдлага нь танд зураг авах, гар чийдэнг асаах, дэлгэц хуваалцахыг эхлүүлэх эсвэл зогсоох боломжийг олгоно. Тэр товчлуур дээрх дэлгэц уншигчийн үйлдэл нь цэсийг нээхгүйгээр эдгээр удирдлагыг шууд ажиллуулдаг. Та мөн цэс эсвэл дэлгэц уншигчийн үйлдлээс мессеж бичиж болно.</string>
+    <string name="help_voice">Дуудлага хийх үед дуут тушаалууд</string>
+    <string name="help_voice_examples">\"Энэ дуудлагыг дуусга.\"\n\"Одоо зураг ав.\"\n\"Миний нүүр бүхэлдээ хүрээн дотор байх үед зураг ав.\"\n\"Дэлгэцийн зураг авах.\"\n\"Дэлгэц асах үед надад хэлээч.\"\n\"Иймэрхүү зүйлийг хаанаас худалдаж авахыг вэбээс хай.\"</string>
+    <string name="help_voice_light">\"Гар чийдэнг асаана уу.\"\n\"Гар чийдэнг унтраа.\"</string>
+    <string name="release_notes">Тохиргоонд одоо Google хайлтыг зөвшөөрөх. Энэ сонголтыг унтрааснаар танд шинэ харилцан ярианд илүү хурдан хариу хүлээж авах боломжтой.</string>
+    <string name="call_message_open">Мессеж бичнэ үү</string>
+    <string name="call_message">Gemini руу мессеж илгээх</string>
+    <string name="call_message_send">Илгээх</string>
+    <string name="call_message_error">Зурвас илгээх боломжгүй.</string>
+    <string name="settings_version">Та %1$s хувилбарыг ашиглаж байна.</string>
+    <string name="settings_author">Зохиогч: %1$s</string>
+    <string name="settings_email_label">Имэйл:</string>
+    <string name="settings_email_error">Имэйл програмыг нээж чадсангүй.</string>
+</resources>

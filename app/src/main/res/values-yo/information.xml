@@ -1,0 +1,23 @@
+<resources>
+    <string name="help">Egba Mi O</string>
+    <string name="share_conversation">Pin ibaraẹnisọrọ</string>
+    <string name="share_error">Ko le pin ibaraẹnisọrọ naa.</string>
+    <string name="whats_new">Kini tuntun</string>
+    <string name="whats_new_version">Kini tuntun ni %1$s</string>
+    <string name="help_mobile">Mobile awọn italolobo</string>
+    <string name="help_shake">Gbọn lakoko ipe lati da gbohungbohun duro, kamẹra ati filaṣi. Gbọn lẹẹkansi lati mu pada ipo iṣaaju. O le pa afarajuwe naa tabi yi ifamọ rẹ pada ninu Eto. Gbigbọn tun daduro pinpin iboju.</string>
+    <string name="help_history_mobile">Ninu Itan tabi Awọn ayanfẹ, lo awọn iṣe oluka iboju lori ibaraẹnisọrọ tabi fi ọwọ kan ati mu u duro. O le tẹsiwaju, fun lorukọ mii, pin, ṣafikun tabi yọ ayanfẹ kuro, paarẹ, tabi yan awọn ibaraẹnisọrọ pupọ.</string>
+    <string name="help_controls_mobile">Awọn iṣakoso ibaraẹnisọrọ diẹ sii jẹ ki o ya fọto kan, yi ina filaṣi ki o bẹrẹ tabi da pinpin iboju duro. Awọn iṣe oluka iboju lori bọtini yẹn ṣiṣe awọn idari wọnyi taara laisi ṣiṣi akojọ aṣayan. O tun le kọ ifiranṣẹ kan lati inu akojọ aṣayan tabi awọn iṣe oluka iboju rẹ.</string>
+    <string name="help_voice">Awọn pipaṣẹ ohun nigba ipe kan</string>
+    <string name="help_voice_examples">\"Pari ipe yii.\"\n\"Ya fọto ni bayi.\"\n“Ya fọ́tò nígbà tí gbogbo ojú mi bá hàn nínú àwòrán.”\n\"Ya sikirinifoto.\"\n\"Sọ fun mi nigbati iboju ba tan.\"\n\"Ṣawari aaye ayelujara fun ibiti mo ti le ra nkan bii eyi.\"</string>
+    <string name="help_voice_light">\"Tan flashlight.\"\n\"Pa ina filaṣi naa.\"</string>
+    <string name="release_notes">Eto ni bayi pẹlu Gba Google Wa laaye. Pipa aṣayan yii le ṣe iranlọwọ fun ọ lati gba awọn idahun yiyara ni awọn ibaraẹnisọrọ tuntun.</string>
+    <string name="call_message_open">Kọ ifiranṣẹ kan</string>
+    <string name="call_message">Ifiranṣẹ si Gemini</string>
+    <string name="call_message_send">Firanṣẹ</string>
+    <string name="call_message_error">A ko le fi ifiranṣẹ ranṣẹ.</string>
+    <string name="settings_version">O nlo ẹya %1$s.</string>
+    <string name="settings_author">Ti a ṣẹda nipasẹ: %1$s</string>
+    <string name="settings_email_label">Imeeli:</string>
+    <string name="settings_email_error">Ko le ṣii ohun elo imeeli kan.</string>
+</resources>
