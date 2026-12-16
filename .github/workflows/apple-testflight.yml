@@ -25,13 +25,13 @@ jobs:
     environment: app-store-testflight
     steps:
       - name: Check out source
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
 
       - name: Install XcodeGen
         run: brew install xcodegen
 
       - name: Import Apple distribution certificate
-        uses: Apple-Actions/import-codesign-certs@63fff01cd422d4b7b855d40ca1e9d34d2de9427d
+        uses: Apple-Actions/import-codesign-certs@d5eb0a74eba413a19c8ee15d93a538d1657da86d
         with:
           p12-file-base64: ${{ secrets.APPLE_DISTRIBUTION_CERTIFICATE_BASE64 }}
           p12-password: ${{ secrets.APPLE_DISTRIBUTION_CERTIFICATE_PASSWORD }}
