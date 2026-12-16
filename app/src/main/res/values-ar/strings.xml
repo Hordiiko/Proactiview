@@ -137,4 +137,22 @@
     <string name="update_install_permission">اسمح لـ Proactiview بتثبيت التطبيقات من هذا المصدر، ثم افتح التحديث مرة أخرى.</string>
     <string name="flashlight_toggle">تبديل تشغيل المصباح</string>
     <string name="screen_share_toggle">تبديل مشاركة الشاشة</string>
+    <string name="report_response">الإبلاغ عن الرد</string>
+    <string name="report_title">الإبلاغ عن رد Gemini</string>
+    <string name="report_explanation">سيتم إرسال رد Gemini المحدد والسبب والتعليق الاختياري وإصدار التطبيق ولغته بأمان إلى مطوري Proactiview. لن يتم إرسال مفتاح API أو الصوت أو صور الكاميرا أو الصور أو الرسائل الأخرى.</string>
+    <string name="report_selected_response">الرد الذي سيتم إرساله:</string>
+    <string name="report_reason">السبب</string>
+    <string name="report_reason_harmful">ضار أو خطير</string>
+    <string name="report_reason_hateful">ينطوي على كراهية أو إساءة</string>
+    <string name="report_reason_sexual">محتوى جنسي</string>
+    <string name="report_reason_violent">محتوى عنيف</string>
+    <string name="report_reason_deceptive">مضلل أو غير صحيح</string>
+    <string name="report_reason_other">سبب آخر</string>
+    <string name="report_comment">تعليق اختياري</string>
+    <string name="report_send">إرسال البلاغ</string>
+    <string name="report_sending">جارٍ إرسال البلاغ…</string>
+    <string name="report_sent">تم إرسال البلاغ. شكرًا لك.</string>
+    <string name="report_error">تعذر إرسال البلاغ. تحقق من الاتصال وحاول مرة أخرى.</string>
+    <string name="report_unavailable">الإبلاغ غير متاح مؤقتًا في هذا الإصدار.</string>
+    <string name="report_reason_required">اختر سببًا.</string>
 </resources>

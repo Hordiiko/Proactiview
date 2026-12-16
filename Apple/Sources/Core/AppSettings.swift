@@ -36,11 +36,13 @@ struct AppSettings: Codable, Equatable, Sendable {
     var systemInstruction: String
     var voiceName = ""
     var echoProtection = false
+    var allowGoogleSearch = true
     var shakeEnabled = true
     var shakeSensitivity = 1
     var globalMicrophoneShortcut = false
     var globalCameraShortcut = false
     var globalScreenShortcut = false
+    var globalDisableMediaShortcut = false
     var globalHangUpShortcut = false
     var globalPhotoShortcut = false
 
@@ -49,8 +51,9 @@ struct AppSettings: Codable, Equatable, Sendable {
     ]
 
     private enum CodingKeys: String, CodingKey {
-        case languageCode, systemInstruction, voiceName, echoProtection, shakeEnabled, shakeSensitivity
-        case globalMicrophoneShortcut, globalCameraShortcut, globalScreenShortcut, globalHangUpShortcut
+        case languageCode, systemInstruction, voiceName, echoProtection, allowGoogleSearch, shakeEnabled, shakeSensitivity
+        case globalMicrophoneShortcut, globalCameraShortcut, globalScreenShortcut, globalDisableMediaShortcut
+        case globalHangUpShortcut
         case globalPhotoShortcut
     }
 
@@ -71,11 +74,13 @@ struct AppSettings: Codable, Equatable, Sendable {
             : decodedInstruction
         voiceName = try values.decodeIfPresent(String.self, forKey: .voiceName) ?? ""
         echoProtection = try values.decodeIfPresent(Bool.self, forKey: .echoProtection) ?? false
+        allowGoogleSearch = try values.decodeIfPresent(Bool.self, forKey: .allowGoogleSearch) ?? true
         shakeEnabled = try values.decodeIfPresent(Bool.self, forKey: .shakeEnabled) ?? true
         shakeSensitivity = try values.decodeIfPresent(Int.self, forKey: .shakeSensitivity) ?? 1
         globalMicrophoneShortcut = try values.decodeIfPresent(Bool.self, forKey: .globalMicrophoneShortcut) ?? false
         globalCameraShortcut = try values.decodeIfPresent(Bool.self, forKey: .globalCameraShortcut) ?? false
         globalScreenShortcut = try values.decodeIfPresent(Bool.self, forKey: .globalScreenShortcut) ?? false
+        globalDisableMediaShortcut = try values.decodeIfPresent(Bool.self, forKey: .globalDisableMediaShortcut) ?? false
         globalHangUpShortcut = try values.decodeIfPresent(Bool.self, forKey: .globalHangUpShortcut) ?? false
         globalPhotoShortcut = try values.decodeIfPresent(Bool.self, forKey: .globalPhotoShortcut) ?? false
     }

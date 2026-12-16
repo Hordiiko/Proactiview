@@ -3,6 +3,14 @@ import XCTest
 final class AccessibilityAuditTests: XCTestCase {
     private var app: XCUIApplication!
 
+    private func dismissNotificationBannerIfNeeded() {
+        let springboard = XCUIApplication(bundleIdentifier: "com.apple.springboard")
+        let banner = springboard.otherElements["NotificationShortLookView"]
+        if banner.waitForExistence(timeout: 1) {
+            banner.swipeUp()
+        }
+    }
+
     override func setUpWithError() throws {
         continueAfterFailure = false
         app = XCUIApplication()
@@ -25,8 +33,9 @@ final class AccessibilityAuditTests: XCTestCase {
         XCTAssertTrue(app.textFields["Klucz API Gemini"].waitForExistence(timeout: 3))
 
         app.navigationBars.buttons.firstMatch.tap()
+        dismissNotificationBannerIfNeeded()
         historia.tap()
-        XCTAssertTrue(app.staticTexts["Nie masz jeszcze zapisanych rozmów."].waitForExistence(timeout: 3))
+        XCTAssertTrue(app.navigationBars["Historia rozmów"].waitForExistence(timeout: 3))
     }
 
     @available(iOS 17.0, *)

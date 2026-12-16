@@ -122,6 +122,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                                   boolean allowGoogleSearch, boolean shakeEnabled, int sensitivity) {}
     private record HistoryAction(int id, int label, Runnable handler) {}
     private record CallOption(int id, int actionLabel, int menuLabel, boolean enabled, Runnable action) {}
+    private record TranscriptView(View root, TextView text) {}
 
     private final Handler main = new Handler(Looper.getMainLooper());
     private ExecutorService storage;
@@ -130,9 +131,10 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         refreshScheduled = false;
         renderLiveTranscript();
     };
-    private final List<TextView> liveRows = new ArrayList<>();
+    private final List<TranscriptView> liveRows = new ArrayList<>();
     private VoiceCache voiceCache;
     private VoicePreview voicePreview;
+    private ContentReportClient contentReports;
     private final Set<String> selectedConversations = new LinkedHashSet<>();
 
     private ApiKeyStore keys;
@@ -231,6 +233,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         keys = new ApiKeyStore(this);
         voiceCache = new VoiceCache(new File(getCacheDir(), "voices"));
         voicePreview = new VoicePreview(voiceCache, voiceRequests);
+        contentReports = new ContentReportClient(main);
         preferences = keys.preferences();
         migrateSettings();
         readInstalledVersion();
@@ -337,6 +340,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     }
 
     private void checkForUpdate() {
+        if (BuildConfig.PLAY_DISTRIBUTION) return;
         long now = SystemClock.elapsedRealtime();
         if (checkedForUpdateAt >= 0 && now - checkedForUpdateAt < 15 * 60_000) return;
         checkedForUpdateAt = now;
@@ -560,6 +564,10 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     }
 
     private void addUpdateButton() {
+        if (BuildConfig.PLAY_DISTRIBUTION) {
+            updateButton = null;
+            return;
+        }
         updateButton = button(0, ButtonStyle.PRIMARY, this::openDownloadedUpdate);
         updateButton.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
         add(content, updateButton, 12);
@@ -1637,13 +1645,16 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         for (int index = 0; index < lines.size(); index++) {
             HistoryStore.Entry line = lines.get(index);
             if (index == liveRows.size()) {
-                TextView row = transcriptRow(line);
+                TranscriptView row = transcriptRow(line);
                 liveRows.add(row);
-                add(transcriptPanel, row, 12);
+                add(transcriptPanel, row.root(), 12);
             } else {
-                TextView row = liveRows.get(index);
+                TextView row = liveRows.get(index).text();
                 String formatted = formatEntry(line);
-                if (!formatted.contentEquals(row.getText())) row.setText(formatted);
+                if (!formatted.contentEquals(row.getText())) {
+                    row.setText(formatted);
+                    liveRows.get(index).root().setTag(R.id.report_response, line.text());
+                }
             }
         }
     }
@@ -1894,7 +1905,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             share.setEnabled(!entries.isEmpty());
             share.setOnClickListener(view -> shareConversation(conversation, entries));
             for (HistoryStore.Entry entry : entries) {
-                add(content, transcriptRow(entry), 12);
+                add(content, transcriptRow(entry).root(), 12);
             }
         }, () -> setNotice(R.string.history_error));
     }
@@ -1920,12 +1931,116 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 + android.text.format.DateFormat.getTimeFormat(this).format(time);
     }
 
-    private TextView transcriptRow(HistoryStore.Entry entry) {
+    private TranscriptView transcriptRow(HistoryStore.Entry entry) {
+        LinearLayout block = column();
         TextView row = label(0, 17);
         row.setText(formatEntry(entry));
         row.setPadding(dp(12), dp(10), dp(12), dp(10));
         row.setBackgroundColor(entry.gemini() ? SUBTLE : Color.WHITE);
-        return row;
+        add(block, row, 0);
+        if (entry.gemini()) {
+            block.setTag(R.id.report_response, entry.text());
+            Runnable report = () -> showContentReport((String) block.getTag(R.id.report_response));
+            Button reportButton = button(R.string.report_response, ButtonStyle.SECONDARY, report);
+            add(block, reportButton, 6);
+            row.setAccessibilityDelegate(new View.AccessibilityDelegate() {
+                @Override
+                public void onInitializeAccessibilityNodeInfo(View host, AccessibilityNodeInfo info) {
+                    super.onInitializeAccessibilityNodeInfo(host, info);
+                    info.addAction(new AccessibilityNodeInfo.AccessibilityAction(
+                            R.id.report_response, getText(R.string.report_response)));
+                }
+
+                @Override
+                public boolean performAccessibilityAction(View host, int id, Bundle arguments) {
+                    if (id == R.id.report_response && host.isAttachedToWindow()) {
+                        report.run();
+                        return true;
+                    }
+                    return super.performAccessibilityAction(host, id, arguments);
+                }
+            });
+        }
+        return new TranscriptView(block, row);
+    }
+
+    private void showContentReport(String responseText) {
+        if (!contentReports.available()) {
+            Toast.makeText(this, R.string.report_unavailable, Toast.LENGTH_LONG).show();
+            return;
+        }
+        LinearLayout fields = column();
+        add(fields, label(R.string.report_explanation, 16), 0);
+        add(fields, heading(R.string.report_selected_response, 16), 14);
+        TextView response = label(0, 16);
+        response.setText(responseText);
+        response.setTextIsSelectable(true);
+        response.setPadding(dp(12), dp(10), dp(12), dp(10));
+        response.setBackgroundColor(SUBTLE);
+        add(fields, response, 6);
+        add(fields, heading(R.string.report_reason, 16), 14);
+
+        RadioGroup reasons = new RadioGroup(this);
+        int[] labels = {
+                R.string.report_reason_harmful, R.string.report_reason_hateful,
+                R.string.report_reason_sexual, R.string.report_reason_violent,
+                R.string.report_reason_deceptive, R.string.report_reason_other
+        };
+        ContentReportClient.Reason[] values = ContentReportClient.Reason.values();
+        for (int index = 0; index < labels.length; index++) {
+            RadioButton option = new RadioButton(this);
+            option.setId(View.generateViewId());
+            option.setTag(values[index]);
+            option.setText(labels[index]);
+            option.setTextSize(16);
+            option.setMinHeight(dp(48));
+            reasons.addView(option);
+        }
+        add(fields, reasons, 4);
+
+        EditText comment = new EditText(this);
+        comment.setHint(R.string.report_comment);
+        comment.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES
+                | InputType.TYPE_TEXT_FLAG_MULTI_LINE);
+        comment.setMinLines(3);
+        comment.setMaxLines(6);
+        add(fields, comment, 12);
+
+        ScrollView scroller = new ScrollView(this);
+        scroller.addView(fields);
+        AlertDialog dialog = new AlertDialog.Builder(this)
+                .setTitle(R.string.report_title)
+                .setView(scroller)
+                .setNegativeButton(R.string.cancel, null)
+                .setPositiveButton(R.string.report_send, null)
+                .create();
+        dialog.setOnShowListener(ignored -> dialog.getButton(AlertDialog.BUTTON_POSITIVE)
+                .setOnClickListener(view -> {
+                    int selectedId = reasons.getCheckedRadioButtonId();
+                    RadioButton selected = selectedId == -1 ? null : reasons.findViewById(selectedId);
+                    if (selected == null) {
+                        Toast.makeText(this, R.string.report_reason_required, Toast.LENGTH_LONG).show();
+                        reasons.requestFocus();
+                        return;
+                    }
+                    ContentReportClient.Reason reason = (ContentReportClient.Reason) selected.getTag();
+                    Button send = dialog.getButton(AlertDialog.BUTTON_POSITIVE);
+                    send.setEnabled(false);
+                    send.setText(R.string.report_sending);
+                    contentReports.send(responseText, reason, comment.getText().toString(), result -> {
+                        if (!dialog.isShowing()) return;
+                        if (result.accepted()) {
+                            dialog.dismiss();
+                            Toast.makeText(this, R.string.report_sent, Toast.LENGTH_LONG).show();
+                        } else {
+                            send.setEnabled(true);
+                            send.setText(R.string.report_send);
+                            Toast.makeText(this, R.string.report_error, Toast.LENGTH_LONG).show();
+                            send.announceForAccessibility(getText(R.string.report_error));
+                        }
+                    });
+                }));
+        dialog.show();
     }
 
     private String formatEntry(HistoryStore.Entry entry) {

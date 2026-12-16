@@ -137,4 +137,22 @@
     <string name="update_install_permission">Zezwól Proactiview na instalowanie z tego źródła, a potem ponownie otwórz aktualizację.</string>
     <string name="flashlight_toggle">Przełącz latarkę</string>
     <string name="screen_share_toggle">Przełącz udostępnianie ekranu</string>
+    <string name="report_response">Zgłoś odpowiedź</string>
+    <string name="report_title">Zgłoś odpowiedź Gemini</string>
+    <string name="report_explanation">Wybrana odpowiedź Gemini, powód, opcjonalny komentarz, wersja i język aplikacji zostaną bezpiecznie wysłane twórcom Proactiview. Klucz API, dźwięk, obraz z kamery, zdjęcia ani inne wiadomości nie zostaną wysłane.</string>
+    <string name="report_selected_response">Odpowiedź, która zostanie wysłana:</string>
+    <string name="report_reason">Powód</string>
+    <string name="report_reason_harmful">Szkodliwa lub niebezpieczna</string>
+    <string name="report_reason_hateful">Pełna nienawiści lub obraźliwa</string>
+    <string name="report_reason_sexual">Treść seksualna</string>
+    <string name="report_reason_violent">Treść przedstawiająca przemoc</string>
+    <string name="report_reason_deceptive">Wprowadzająca w błąd lub nieprawdziwa</string>
+    <string name="report_reason_other">Inny</string>
+    <string name="report_comment">Opcjonalny komentarz</string>
+    <string name="report_send">Wyślij zgłoszenie</string>
+    <string name="report_sending">Wysyłanie zgłoszenia…</string>
+    <string name="report_sent">Zgłoszenie zostało wysłane. Dziękujemy.</string>
+    <string name="report_error">Nie udało się wysłać zgłoszenia. Sprawdź połączenie i spróbuj ponownie.</string>
+    <string name="report_unavailable">Zgłaszanie jest tymczasowo niedostępne w tej wersji.</string>
+    <string name="report_reason_required">Wybierz powód.</string>
 </resources>

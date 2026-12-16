@@ -137,4 +137,22 @@
     <string name="update_install_permission">Permita que o Proactiview instale apps desta fonte e abra a atualização novamente.</string>
     <string name="flashlight_toggle">Ativar ou desativar a lanterna</string>
     <string name="screen_share_toggle">Ativar ou desativar o compartilhamento de tela</string>
+    <string name="report_response">Denunciar resposta</string>
+    <string name="report_title">Denunciar resposta do Gemini</string>
+    <string name="report_explanation">A resposta selecionada do Gemini, o motivo, um comentário opcional, a versão e o idioma da aplicação serão enviados com segurança aos programadores do Proactiview. A chave da API, áudio, imagens da câmara, fotografias e outras mensagens não serão enviados.</string>
+    <string name="report_selected_response">Resposta a enviar:</string>
+    <string name="report_reason">Motivo</string>
+    <string name="report_reason_harmful">Prejudicial ou perigosa</string>
+    <string name="report_reason_hateful">Odiosa ou abusiva</string>
+    <string name="report_reason_sexual">Conteúdo sexual</string>
+    <string name="report_reason_violent">Conteúdo violento</string>
+    <string name="report_reason_deceptive">Enganadora ou incorreta</string>
+    <string name="report_reason_other">Outro</string>
+    <string name="report_comment">Comentário opcional</string>
+    <string name="report_send">Enviar denúncia</string>
+    <string name="report_sending">A enviar denúncia…</string>
+    <string name="report_sent">Denúncia enviada. Obrigado.</string>
+    <string name="report_error">Não foi possível enviar a denúncia. Verifique a ligação e tente novamente.</string>
+    <string name="report_unavailable">As denúncias estão temporariamente indisponíveis nesta versão.</string>
+    <string name="report_reason_required">Escolha um motivo.</string>
 </resources>

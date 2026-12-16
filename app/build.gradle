@@ -2,20 +2,57 @@ plugins {
     id 'com.android.application'
 }
 
+def uploadStoreFile = System.getenv('PROACTIVIEW_UPLOAD_STORE_FILE')
+def uploadStorePassword = System.getenv('PROACTIVIEW_UPLOAD_STORE_PASSWORD')
+def uploadKeyAlias = System.getenv('PROACTIVIEW_UPLOAD_KEY_ALIAS')
+def uploadKeyPassword = System.getenv('PROACTIVIEW_UPLOAD_KEY_PASSWORD')
+def hasUploadSigning = uploadStoreFile && uploadStorePassword && uploadKeyAlias && uploadKeyPassword
+def contentReportEndpoint = System.getenv('PROACTIVIEW_REPORT_ENDPOINT') ?: ''
+def playDistribution = (System.getenv('PROACTIVIEW_PLAY_DISTRIBUTION') ?: 'false').toBoolean()
+
 android {
     namespace 'pl.proactivelive.app'
-    compileSdk 35
+    compileSdk 36
+
+    buildFeatures {
+        buildConfig true
+    }
 
     defaultConfig {
         applicationId 'pl.proactivelive.app'
         minSdk 26
-        targetSdk 35
+        targetSdk 36
         versionCode 27
         versionName '4.3'
+        buildConfigField 'String', 'CONTENT_REPORT_ENDPOINT', '"' + contentReportEndpoint.replace('\\', '\\\\').replace('"', '\\"') + '"'
+        buildConfigField 'boolean', 'PLAY_DISTRIBUTION', playDistribution.toString()
     }
 
     sourceSets {
         main.assets.srcDir rootProject.file('sounds')
+    }
+
+    signingConfigs {
+        if (hasUploadSigning) {
+            release {
+                storeFile file(uploadStoreFile)
+                storePassword uploadStorePassword
+                keyAlias uploadKeyAlias
+                keyPassword uploadKeyPassword
+            }
+        }
+    }
+
+    buildTypes {
+        debug {
+            applicationIdSuffix '.debug'
+            versionNameSuffix '-debug'
+        }
+        release {
+            if (hasUploadSigning) {
+                signingConfig signingConfigs.release
+            }
+        }
     }
 
     compileOptions {

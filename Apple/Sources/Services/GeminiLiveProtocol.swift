@@ -11,6 +11,7 @@ struct GeminiLiveConfiguration: Sendable {
     var lightControlEnabled: Bool = false
     var screenSharingAvailable: Bool = false
     var photoCaptureAvailable: Bool = false
+    var allowGoogleSearch: Bool = false
 
     func setupMessage(resumptionHandle: String? = nil) throws -> Data {
         var generation: [String: Any] = ["responseModalities": ["AUDIO"]]
@@ -27,6 +28,7 @@ struct GeminiLiveConfiguration: Sendable {
         }
         if screenSharingAvailable { systemInstruction += "\n\n" + Self.screenInstruction }
         if photoCaptureAvailable { systemInstruction += "\n\n" + Self.photoInstruction }
+        if allowGoogleSearch { systemInstruction += "\n\n" + WebSearchService.instructions }
         systemInstruction += "\n\n" + Self.endCallInstruction
 
         var setup: [String: Any] = [
@@ -47,6 +49,7 @@ struct GeminiLiveConfiguration: Sendable {
         var toolDeclarations: [[String: Any]] = [Self.endCallTool]
         if videoEnabled && lightControlEnabled { toolDeclarations.insert(Self.lightTool, at: 0) }
         if photoCaptureAvailable { toolDeclarations.append(Self.photoTool) }
+        if allowGoogleSearch { toolDeclarations.append(WebSearchService.toolDeclaration) }
         setup["tools"] = [["functionDeclarations": toolDeclarations]]
         if resumptionHandle == nil, !turns.isEmpty {
             setup["historyConfig"] = ["initialHistoryInClientContent": true]
@@ -186,6 +189,8 @@ struct GeminiServerMessage: Sendable {
         var name: String
         var target: String?
         var enabled: Bool?
+        var query: String?
+        var spokenRequest: String?
     }
 
     var setupComplete = false
@@ -246,7 +251,9 @@ struct GeminiServerMessage: Sendable {
                     id: id,
                     name: name,
                     target: arguments?["target"] as? String,
-                    enabled: arguments?["enabled"] as? Bool
+                    enabled: arguments?["enabled"] as? Bool,
+                    query: arguments?["query"] as? String,
+                    spokenRequest: arguments?["spokenRequest"] as? String
                 )
             }
         }

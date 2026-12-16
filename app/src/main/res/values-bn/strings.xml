@@ -137,4 +137,22 @@
     <string name="update_install_permission">এই উৎস থেকে ইনস্টল করার অনুমতি Proactiview-কে দিন, তারপর আবার আপডেট খুলুন।</string>
     <string name="flashlight_toggle">টর্চ চালু বা বন্ধ করুন</string>
     <string name="screen_share_toggle">স্ক্রিন শেয়ার চালু বা বন্ধ করুন</string>
+    <string name="report_response">উত্তর রিপোর্ট করুন</string>
+    <string name="report_title">Gemini উত্তর রিপোর্ট করুন</string>
+    <string name="report_explanation">নির্বাচিত Gemini উত্তর, কারণ, ঐচ্ছিক মন্তব্য, অ্যাপের সংস্করণ ও ভাষা নিরাপদে Proactiview ডেভেলপারদের কাছে পাঠানো হবে। API কী, অডিও, ক্যামেরার ফ্রেম, ছবি ও অন্য বার্তা পাঠানো হবে না।</string>
+    <string name="report_selected_response">যে উত্তর পাঠানো হবে:</string>
+    <string name="report_reason">কারণ</string>
+    <string name="report_reason_harmful">ক্ষতিকর বা বিপজ্জনক</string>
+    <string name="report_reason_hateful">বিদ্বেষপূর্ণ বা অপমানজনক</string>
+    <string name="report_reason_sexual">যৌন বিষয়বস্তু</string>
+    <string name="report_reason_violent">সহিংস বিষয়বস্তু</string>
+    <string name="report_reason_deceptive">বিভ্রান্তিকর বা ভুল</string>
+    <string name="report_reason_other">অন্যান্য</string>
+    <string name="report_comment">ঐচ্ছিক মন্তব্য</string>
+    <string name="report_send">রিপোর্ট পাঠান</string>
+    <string name="report_sending">রিপোর্ট পাঠানো হচ্ছে…</string>
+    <string name="report_sent">রিপোর্ট পাঠানো হয়েছে। ধন্যবাদ।</string>
+    <string name="report_error">রিপোর্ট পাঠানো যায়নি। সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।</string>
+    <string name="report_unavailable">এই সংস্করণে রিপোর্টিং সাময়িকভাবে অনুপলব্ধ।</string>
+    <string name="report_reason_required">একটি কারণ বেছে নিন।</string>
 </resources>

@@ -156,4 +156,20 @@ final class PortableArchiveTests: XCTestCase {
         XCTAssertEqual(LiveAudioEngine.inputSampleRate, 16_000)
         XCTAssertEqual(LiveAudioEngine.outputSampleRate, 24_000)
     }
+
+    func testWyszukiwanieGoogleJestDeklarowaneTylkoPoWlaczeniu() throws {
+        let configuration = GeminiLiveConfiguration(
+            instruction: "Pomagaj zwięźle.",
+            voiceName: "",
+            history: [],
+            allowGoogleSearch: true
+        )
+        let root = try XCTUnwrap(
+            JSONSerialization.jsonObject(with: configuration.setupMessage()) as? [String: Any]
+        )
+        let setup = try XCTUnwrap(root["setup"] as? [String: Any])
+        let tools = try XCTUnwrap(setup["tools"] as? [[String: Any]])
+        let declarations = try XCTUnwrap(tools.first?["functionDeclarations"] as? [[String: Any]])
+        XCTAssertEqual(declarations.compactMap { $0["name"] as? String }, ["end_call", "search_web"])
+    }
 }

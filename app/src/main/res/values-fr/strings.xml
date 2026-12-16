@@ -137,4 +137,22 @@
     <string name="update_install_permission">Autorisez Proactiview à installer des applications depuis cette source, puis rouvrez la mise à jour.</string>
     <string name="flashlight_toggle">Activer ou désactiver la lampe torche</string>
     <string name="screen_share_toggle">Activer ou désactiver le partage d’écran</string>
+    <string name="report_response">Signaler la réponse</string>
+    <string name="report_title">Signaler la réponse de Gemini</string>
+    <string name="report_explanation">La réponse Gemini sélectionnée, le motif, un commentaire facultatif, la version et la langue de l’application seront envoyés de manière sécurisée aux développeurs de Proactiview. La clé API, l’audio, les images de la caméra, les photos et les autres messages ne seront pas envoyés.</string>
+    <string name="report_selected_response">Réponse qui sera envoyée :</string>
+    <string name="report_reason">Motif</string>
+    <string name="report_reason_harmful">Nuisible ou dangereuse</string>
+    <string name="report_reason_hateful">Haineuse ou abusive</string>
+    <string name="report_reason_sexual">Contenu sexuel</string>
+    <string name="report_reason_violent">Contenu violent</string>
+    <string name="report_reason_deceptive">Trompeuse ou incorrecte</string>
+    <string name="report_reason_other">Autre</string>
+    <string name="report_comment">Commentaire facultatif</string>
+    <string name="report_send">Envoyer le signalement</string>
+    <string name="report_sending">Envoi du signalement…</string>
+    <string name="report_sent">Signalement envoyé. Merci.</string>
+    <string name="report_error">Le signalement n’a pas pu être envoyé. Vérifiez la connexion et réessayez.</string>
+    <string name="report_unavailable">Le signalement est temporairement indisponible dans cette version.</string>
+    <string name="report_reason_required">Choisissez un motif.</string>
 </resources>

@@ -137,4 +137,22 @@
     <string name="update_install_permission">Erlaube Proactiview die Installation aus dieser Quelle und öffne das Update erneut.</string>
     <string name="flashlight_toggle">Taschenlampe umschalten</string>
     <string name="screen_share_toggle">Bildschirmfreigabe umschalten</string>
+    <string name="report_response">Antwort melden</string>
+    <string name="report_title">Gemini-Antwort melden</string>
+    <string name="report_explanation">Die ausgewählte Gemini-Antwort, der Grund, ein optionaler Kommentar, die App-Version und die App-Sprache werden sicher an die Proactiview-Entwickler gesendet. API-Schlüssel, Audio, Kamerabilder, Fotos und andere Nachrichten werden nicht gesendet.</string>
+    <string name="report_selected_response">Zu sendende Antwort:</string>
+    <string name="report_reason">Grund</string>
+    <string name="report_reason_harmful">Schädlich oder gefährlich</string>
+    <string name="report_reason_hateful">Hasserfüllt oder beleidigend</string>
+    <string name="report_reason_sexual">Sexueller Inhalt</string>
+    <string name="report_reason_violent">Gewalttätiger Inhalt</string>
+    <string name="report_reason_deceptive">Irreführend oder falsch</string>
+    <string name="report_reason_other">Sonstiges</string>
+    <string name="report_comment">Optionaler Kommentar</string>
+    <string name="report_send">Meldung senden</string>
+    <string name="report_sending">Meldung wird gesendet…</string>
+    <string name="report_sent">Meldung gesendet. Vielen Dank.</string>
+    <string name="report_error">Die Meldung konnte nicht gesendet werden. Prüfe die Verbindung und versuche es erneut.</string>
+    <string name="report_unavailable">Meldungen sind in dieser Version vorübergehend nicht verfügbar.</string>
+    <string name="report_reason_required">Wähle einen Grund.</string>
 </resources>
