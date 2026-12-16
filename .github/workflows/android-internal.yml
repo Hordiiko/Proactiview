@@ -1,0 +1,61 @@
+name: Publish Android internal test
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-internal
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment: google-play-testing
+    steps:
+      - name: Check out source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+
+      - name: Set up Java
+        uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@0b6dd653ba04f4f93bf581ec31e66cbd7dcb644d
+
+      - name: Restore Android upload key
+        shell: bash
+        env:
+          ANDROID_UPLOAD_KEYSTORE_BASE64: ${{ secrets.ANDROID_UPLOAD_KEYSTORE_BASE64 }}
+        run: |
+          test -n "$ANDROID_UPLOAD_KEYSTORE_BASE64"
+          printf '%s' "$ANDROID_UPLOAD_KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/proactiview-upload.p12"
+          chmod 600 "$RUNNER_TEMP/proactiview-upload.p12"
+
+      - name: Build signed Android bundle
+        env:
+          PROACTIVIEW_UPLOAD_STORE_FILE: ${{ runner.temp }}/proactiview-upload.p12
+          PROACTIVIEW_UPLOAD_STORE_PASSWORD: ${{ secrets.ANDROID_UPLOAD_KEYSTORE_PASSWORD }}
+          PROACTIVIEW_UPLOAD_KEY_ALIAS: proactiview-upload
+          PROACTIVIEW_UPLOAD_KEY_PASSWORD: ${{ secrets.ANDROID_UPLOAD_KEY_PASSWORD }}
+          PROACTIVIEW_REPORT_ENDPOINT: ${{ vars.PROACTIVIEW_REPORT_ENDPOINT }}
+          PROACTIVIEW_PLAY_DISTRIBUTION: "true"
+        run: ./gradlew lintRelease bundleRelease
+
+      - name: Upload to Google Play internal testing
+        uses: r0adkll/upload-google-play@935ef9c68bb393a8e6116b1575626a7f5be3a7fb
+        with:
+          serviceAccountJsonPlainText: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          packageName: pl.proactivelive.app
+          releaseFiles: app/build/outputs/bundle/release/app-release.aab
+          track: internal
+          status: completed
+          inAppUpdatePriority: 0
