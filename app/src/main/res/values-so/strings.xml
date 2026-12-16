@@ -137,4 +137,22 @@
     <string name="update_install_permission">Oggolow Proactiview inuu ku rakibo abka ishan, ka dibna dib u fur cusboonaysiinta.</string>
     <string name="flashlight_toggle">Dabool toosh</string>
     <string name="screen_share_toggle">Beddel wadaagista shaashadda</string>
+    <string name="report_response">Ka warbixi jawaabta</string>
+    <string name="report_title">Ka warbixi jawaabta Gemini</string>
+    <string name="report_explanation">Jawaabta Gemini ee la doortay, sababta, faallooyinka ikhtiyaarka ah, nooca abka, iyo luqadda abka waxa si ammaan ah loogu diri doonaa horumariyeyaasha Proactiview. Furaha API kaaga, maqalka, sawirada kamarada, sawirada iyo fariimaha kale lama diri doono.</string>
+    <string name="report_selected_response">Jawaabta loo dirayo:</string>
+    <string name="report_reason">Sababta</string>
+    <string name="report_reason_harmful">Waxyeelo ama khatar ah</string>
+    <string name="report_reason_hateful">Nacayb ama aflagaado</string>
+    <string name="report_reason_sexual">Waxyaabaha galmada</string>
+    <string name="report_reason_violent">Waxyaabaha rabshadaha wata</string>
+    <string name="report_reason_deceptive">Khiyaano ama khalad</string>
+    <string name="report_reason_other">Mid kale</string>
+    <string name="report_comment">Faallo ikhtiyaari ah</string>
+    <string name="report_send">Soo dir warbixin</string>
+    <string name="report_sending">Diraya warbixin…</string>
+    <string name="report_sent">Warbixin loo diray. Mahadsanid</string>
+    <string name="report_error">Warbixinta waa la diri waayay Hubi xidhiidhkaaga oo isku day mar kale.</string>
+    <string name="report_unavailable">Ka warbixinta si ku meel gaar ah ayaan looga heli karin dhismahan.</string>
+    <string name="report_reason_required">Dooro sabab.</string>
 </resources>

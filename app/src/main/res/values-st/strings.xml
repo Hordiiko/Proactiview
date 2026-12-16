@@ -137,4 +137,22 @@
     <string name="update_install_permission">Lumella Proactiview ho kenya lisebelisoa ho tsoa mohloling ona, ebe o bula ntjhafatso hape.</string>
     <string name="flashlight_toggle">Fetola toche</string>
     <string name="screen_share_toggle">Fetolela ho arolelana skrini</string>
+    <string name="report_response">Tlaleha karabo</string>
+    <string name="report_title">Tlaleha karabo ea Gemini</string>
+    <string name="report_explanation">Karabo e khethiloeng ea Gemini, lebaka, maikutlo a boikhethelo, mofuta oa app, le puo ea app li tla romelloa ka mokhoa o sireletsehileng ho baetsi ba Proactiview. Senotlolo sa hau sa API, molumo, liforeimi tsa khamera, linepe, le melaetsa e meng e ke ke ea romelloa.</string>
+    <string name="report_selected_response">Karabo e tla romelloa:</string>
+    <string name="report_reason">Lebaka</string>
+    <string name="report_reason_harmful">E kotsi kapa e kotsi</string>
+    <string name="report_reason_hateful">Ea lehloyo kapa ya hlekefetsang</string>
+    <string name="report_reason_sexual">Litaba tsa thobalano</string>
+    <string name="report_reason_violent">Litaba tse mabifi</string>
+    <string name="report_reason_deceptive">E thetsang kapa e fosahetse</string>
+    <string name="report_reason_other">Tse ding</string>
+    <string name="report_comment">Maikutlo a boikhethelo</string>
+    <string name="report_send">Romela tlaleho</string>
+    <string name="report_sending">E romela tlaleho...</string>
+    <string name="report_sent">Tlaleho e rometsoe. Kea leboha.</string>
+    <string name="report_error">Tlaleho ha e ea khona ho romelloa. Sheba khokahano ea hau \'me u leke hape.</string>
+    <string name="report_unavailable">Tlaleho ha e fumanehe hajoale mohahong ona.</string>
+    <string name="report_reason_required">Khetha lebaka.</string>
 </resources>

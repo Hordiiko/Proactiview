@@ -137,4 +137,22 @@
     <string name="update_install_permission">Destûrê bide Proactiview ku ji vê çavkaniyê sepanan saz bike, dûv re nûvekirinê dîsa veke.</string>
     <string name="flashlight_toggle">Ronayê biguherîne</string>
     <string name="screen_share_toggle">Veguheztina parvekirina ekranê</string>
+    <string name="report_response">Bersivê rapor bikin</string>
+    <string name="report_title">Bersiva Gemini rapor bikin</string>
+    <string name="report_explanation">Bersiva Gemini ya hilbijartî, sedem, şîroveya vebijarkî, guhertoya serîlêdanê, û zimanê sepanê dê bi ewlehî ji pêşdebirên Proactiview re were şandin. Mifteya API-ya we, deng, çarçoveyên kamerayê, wêne û peyamên din nayên şandin.</string>
+    <string name="report_selected_response">Bersiva ku were şandin:</string>
+    <string name="report_reason">Reason</string>
+    <string name="report_reason_harmful">Zirar an xeternak</string>
+    <string name="report_reason_hateful">Nefret an xerabkar</string>
+    <string name="report_reason_sexual">Naveroka cinsî</string>
+    <string name="report_reason_violent">Naveroka tundûtûjî</string>
+    <string name="report_reason_deceptive">Xapandin an jî nerast</string>
+    <string name="report_reason_other">Other</string>
+    <string name="report_comment">Şîrovekirina Bijarî</string>
+    <string name="report_send">Raporê bişînin</string>
+    <string name="report_sending">Rapor şandin…</string>
+    <string name="report_sent">Rapor şandin. Sipas ji were.</string>
+    <string name="report_error">Rapor nehat şandin. Têkiliya xwe kontrol bikin û dîsa biceribînin.</string>
+    <string name="report_unavailable">Di vê çêkirinê de rapor bi demkî ne berdest e.</string>
+    <string name="report_reason_required">Sedemek hilbijêrin.</string>
 </resources>

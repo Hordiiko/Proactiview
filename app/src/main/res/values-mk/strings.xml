@@ -137,4 +137,22 @@
     <string name="update_install_permission">Дозволете Proactiview да инсталира апликации од овој извор, а потоа повторно отворете го ажурирањето.</string>
     <string name="flashlight_toggle">Вклучи фенерче</string>
     <string name="screen_share_toggle">Вклучете го споделувањето на екранот</string>
+    <string name="report_response">Пријавете одговор</string>
+    <string name="report_title">Пријавете го одговорот на Близнаците</string>
+    <string name="report_explanation">Избраниот одговор на Gemini, причината, изборниот коментар, верзијата на апликацијата и јазикот на апликацијата ќе бидат безбедно испратени до програмерите на Proactiview. Вашиот API клуч, аудио, рамки на камерата, фотографии и други пораки нема да се испраќаат.</string>
+    <string name="report_selected_response">Одговорот што треба да се испрати:</string>
+    <string name="report_reason">Причина</string>
+    <string name="report_reason_harmful">Штетно или опасно</string>
+    <string name="report_reason_hateful">Омраза или навредлив</string>
+    <string name="report_reason_sexual">Сексуална содржина</string>
+    <string name="report_reason_violent">Насилна содржина</string>
+    <string name="report_reason_deceptive">Измамнички или неточни</string>
+    <string name="report_reason_other">Друго</string>
+    <string name="report_comment">Изборен коментар</string>
+    <string name="report_send">Испрати извештај</string>
+    <string name="report_sending">Се испраќа извештај…</string>
+    <string name="report_sent">Извештајот е испратен. Ви благодарам.</string>
+    <string name="report_error">Извештајот не можеше да се испрати. Проверете ја врската и обидете се повторно.</string>
+    <string name="report_unavailable">Известувањето е привремено недостапно во оваа верзија.</string>
+    <string name="report_reason_required">Изберете причина.</string>
 </resources>

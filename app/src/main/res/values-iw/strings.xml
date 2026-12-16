@@ -137,4 +137,22 @@
     <string name="update_install_permission">אפשר ל-Proactiview להתקין אפליקציות ממקור זה, ואז פתח את העדכון שוב.</string>
     <string name="flashlight_toggle">החלף פנס</string>
     <string name="screen_share_toggle">החלף את שיתוף המסך</string>
+    <string name="report_response">דווח על תגובה</string>
+    <string name="report_title">דווח על תגובת תאומים</string>
+    <string name="report_explanation">התגובה, הסיבה, ההערה האופציונלית, גרסת האפליקציה ושפת האפליקציה שנבחרו יישלחו בצורה מאובטחת למפתחי Proactiview. מפתח ה-API, האודיו, מסגרות המצלמה, התמונות והודעות אחרות שלך לא יישלחו.</string>
+    <string name="report_selected_response">תגובה שתישלח:</string>
+    <string name="report_reason">סיבה</string>
+    <string name="report_reason_harmful">מזיק או מסוכן</string>
+    <string name="report_reason_hateful">שונא או מתעלל</string>
+    <string name="report_reason_sexual">תוכן מיני</string>
+    <string name="report_reason_violent">תוכן אלים</string>
+    <string name="report_reason_deceptive">מטעה או שגוי</string>
+    <string name="report_reason_other">אחר</string>
+    <string name="report_comment">הערה אופציונלית</string>
+    <string name="report_send">שלח דוח</string>
+    <string name="report_sending">שולח דוח...</string>
+    <string name="report_sent">הדוח נשלח. תודה לך.</string>
+    <string name="report_error">לא ניתן היה לשלוח את הדוח. בדוק את החיבור שלך ונסה שוב.</string>
+    <string name="report_unavailable">דיווח אינו זמין באופן זמני בגירסה זו.</string>
+    <string name="report_reason_required">בחר סיבה.</string>
 </resources>

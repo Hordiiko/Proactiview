@@ -137,4 +137,22 @@
     <string name="update_install_permission">May Proactiview mu samp app ci balluwaay bii, ba noppi ubbiwaat yeesal bi.</string>
     <string name="flashlight_toggle">Bayi làmp-tors</string>
     <string name="screen_share_toggle">Bayi séddoo ekraŋ</string>
+    <string name="report_response">Rapport tontu</string>
+    <string name="report_title">Xalaatal tontu Gemini</string>
+    <string name="report_explanation">Tontu Gemini biñ tànn, sabab bi, àdd biñ tànn, xeetu app bi, ak làkku app bi, dina ñu ko yónnee ci anam wu wóor defarkatu Proactiview yi. Duñu yónnee sa caabi API, audio, kadre kamera, say nataal ak yeneen mesaas.</string>
+    <string name="report_selected_response">Tontu biñ wara yónnee:</string>
+    <string name="report_reason">Lu tax</string>
+    <string name="report_reason_harmful">Am loraange wala am loraange</string>
+    <string name="report_reason_hateful">mbañeel wala saaga</string>
+    <string name="report_reason_sexual">ëmbiitu awra</string>
+    <string name="report_reason_violent">ëmbiit bu am fitna</string>
+    <string name="report_reason_deceptive">Njuuj njaaj wala juum</string>
+    <string name="report_reason_other">Beneen</string>
+    <string name="report_comment">Xalaat buñu mëna tànn</string>
+    <string name="report_send">Yonnee rapoor</string>
+    <string name="report_sending">Yonnee rapoor...</string>
+    <string name="report_sent">Yonnee nañu rapoor bi. Jërëjëf.</string>
+    <string name="report_error">Mënu ñu yónnee rapoor bi. Saytu sa lëkkaloo te jéemaat.</string>
+    <string name="report_unavailable">Raporting bi amul ci tabax bii ci diir bu gàtt.</string>
+    <string name="report_reason_required">Tannal sabab.</string>
 </resources>

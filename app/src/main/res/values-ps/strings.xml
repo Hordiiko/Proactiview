@@ -137,4 +137,22 @@
     <string name="update_install_permission">Proactiview ته اجازه ورکړئ چې له دې سرچینې څخه ایپسونه نصب کړي، بیا تازه کول خلاص کړئ.</string>
     <string name="flashlight_toggle">فلش لائټ بدل کړئ</string>
     <string name="screen_share_toggle">د سکرین شریکول بدل کړئ</string>
+    <string name="report_response">راپور ځواب</string>
+    <string name="report_title">د Gemini ځواب راپور کړئ</string>
+    <string name="report_explanation">ټاکل شوی جیمني ځواب، دلیل، اختیاري تبصره، د اپلیکیشن نسخه، او د اپلیکیشن ژبه به په خوندي ډول د Proactiview پراختیا کونکو ته واستول شي. ستاسو د API کیلي، آډیو، کیمرې چوکاټونه، عکسونه، او نور پیغامونه به نه لیږل کیږي.</string>
+    <string name="report_selected_response">ځواب باید واستول شي:</string>
+    <string name="report_reason">دلیل</string>
+    <string name="report_reason_harmful">زیانمنونکي او خطرناک</string>
+    <string name="report_reason_hateful">کرکه لرونکی او ناوړه</string>
+    <string name="report_reason_sexual">جنسي مواد</string>
+    <string name="report_reason_violent">تاوتریخوالی منځپانګه</string>
+    <string name="report_reason_deceptive">درواغجن یا غلط</string>
+    <string name="report_reason_other">نور</string>
+    <string name="report_comment">اختیاري تبصره</string>
+    <string name="report_send">راپور ولېږئ</string>
+    <string name="report_sending">راپور لیږل…</string>
+    <string name="report_sent">راپور لیږلی. له تاسو مننه.</string>
+    <string name="report_error">راپور نشي لیږلی. خپل پیوستون وګورئ او بیا هڅه وکړئ.</string>
+    <string name="report_unavailable">راپور ورکول په لنډمهاله توګه په دې جوړښت کې شتون نلري.</string>
+    <string name="report_reason_required">یو دلیل وټاکئ.</string>
 </resources>

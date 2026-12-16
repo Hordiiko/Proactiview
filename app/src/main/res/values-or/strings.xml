@@ -137,4 +137,22 @@
     <string name="update_install_permission">Proactiview କୁ ଏହି ଉତ୍ସରୁ ଆପ୍ ସଂସ୍ଥାପନ କରିବାକୁ ଅନୁମତି ଦିଅନ୍ତୁ, ତାପରେ ପୁନର୍ବାର ଅଦ୍ୟତନ ଖୋଲନ୍ତୁ |</string>
     <string name="flashlight_toggle">ଫ୍ଲାସ୍ ଲାଇଟ୍ ଟୋଗଲ୍ କରନ୍ତୁ |</string>
     <string name="screen_share_toggle">ସ୍କ୍ରିନ୍ ସେୟାର୍ ଟୋଗଲ୍ କରନ୍ତୁ |</string>
+    <string name="report_response">ପ୍ରତିକ୍ରିୟା ରିପୋର୍ଟ କରନ୍ତୁ |</string>
+    <string name="report_title">ମିଥୁନ ପ୍ରତିକ୍ରିୟା ରିପୋର୍ଟ କରନ୍ତୁ |</string>
+    <string name="report_explanation">ମନୋନୀତ ମିଥୁନ ପ୍ରତିକ୍ରିୟା, କାରଣ, ବ al କଳ୍ପିକ ମନ୍ତବ୍ୟ, ଆପ୍ ସଂସ୍କରଣ, ଏବଂ ଆପ୍ ଭାଷା ସୁରକ୍ଷିତ ଭାବରେ ପ୍ରାକ୍ଟିଭ୍ୟୁ ଡେଭଲପର୍ମାନଙ୍କୁ ପଠାଯିବ | ଆପଣଙ୍କର API କି, ଅଡିଓ, କ୍ୟାମେରା ଫ୍ରେମ୍, ଫଟୋ ଏବଂ ଅନ୍ୟାନ୍ୟ ବାର୍ତ୍ତା ପଠାଯିବ ନାହିଁ |</string>
+    <string name="report_selected_response">ପଠାଯିବାକୁ ଥିବା ପ୍ରତିକ୍ରିୟା:</string>
+    <string name="report_reason">କାରଣ</string>
+    <string name="report_reason_harmful">କ୍ଷତିକାରକ କିମ୍ବା ବିପଜ୍ଜନକ |</string>
+    <string name="report_reason_hateful">ଘୃଣ୍ୟ କିମ୍ବା ଅପମାନଜନକ |</string>
+    <string name="report_reason_sexual">ଯ Sex ନ ବିଷୟବସ୍ତୁ |</string>
+    <string name="report_reason_violent">ହିଂସାତ୍ମକ ବିଷୟବସ୍ତୁ |</string>
+    <string name="report_reason_deceptive">ପ୍ରତାରଣା କିମ୍ବା ଭୁଲ</string>
+    <string name="report_reason_other">ଅନ୍ୟମାନେ |</string>
+    <string name="report_comment">ବ tion କଳ୍ପିକ ମନ୍ତବ୍ୟ</string>
+    <string name="report_send">ରିପୋର୍ଟ ପଠାନ୍ତୁ |</string>
+    <string name="report_sending">ରିପୋର୍ଟ ପଠାଉଛି…</string>
+    <string name="report_sent">ରିପୋର୍ଟ ପଠାଯାଇଛି | ଧନ୍ୟବାଦ</string>
+    <string name="report_error">ରିପୋର୍ଟ ପଠାଯାଇ ପାରିଲା ନାହିଁ | ଆପଣଙ୍କର ସଂଯୋଗ ଯାଞ୍ଚ କରନ୍ତୁ ଏବଂ ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ |</string>
+    <string name="report_unavailable">ଏହି ବିଲ୍ଡରେ ରିପୋର୍ଟ କରିବା ସାମୟିକ ଭାବରେ ଉପଲବ୍ଧ ନାହିଁ |</string>
+    <string name="report_reason_required">ଏକ କାରଣ ବାଛନ୍ତୁ |</string>
 </resources>

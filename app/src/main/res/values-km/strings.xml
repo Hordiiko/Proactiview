@@ -137,4 +137,22 @@
     <string name="update_install_permission">អនុញ្ញាតឱ្យ Proactiview ដំឡើងកម្មវិធីពីប្រភពនេះ បន្ទាប់មកបើកការអាប់ដេតម្តងទៀត។</string>
     <string name="flashlight_toggle">បិទបើកពិល</string>
     <string name="screen_share_toggle">បិទ/បើកការចែករំលែកអេក្រង់</string>
+    <string name="report_response">រាយការណ៍ការឆ្លើយតប</string>
+    <string name="report_title">រាយការណ៍ពីការឆ្លើយតបរបស់ Gemini</string>
+    <string name="report_explanation">ការឆ្លើយតប Gemini ដែលបានជ្រើសរើស ហេតុផល មតិជាជម្រើស កំណែកម្មវិធី និងភាសាកម្មវិធីនឹងត្រូវបានផ្ញើដោយសុវត្ថិភាពទៅកាន់អ្នកអភិវឌ្ឍន៍ Proactiview ។ សោ API អូឌីយ៉ូ ស៊ុមកាមេរ៉ា រូបថត និងសារផ្សេងទៀតរបស់អ្នកនឹងមិនត្រូវបានផ្ញើទេ។</string>
+    <string name="report_selected_response">ការឆ្លើយតបដែលត្រូវផ្ញើ៖</string>
+    <string name="report_reason">ហេតុផល</string>
+    <string name="report_reason_harmful">គ្រោះថ្នាក់ឬគ្រោះថ្នាក់</string>
+    <string name="report_reason_hateful">ស្អប់​ឬ​បំពាន</string>
+    <string name="report_reason_sexual">ខ្លឹមសារផ្លូវភេទ</string>
+    <string name="report_reason_violent">ខ្លឹមសារហឹង្សា</string>
+    <string name="report_reason_deceptive">បញ្ឆោតឬមិនត្រឹមត្រូវ</string>
+    <string name="report_reason_other">ផ្សេងៗ</string>
+    <string name="report_comment">មតិជាជម្រើស</string>
+    <string name="report_send">ផ្ញើរបាយការណ៍</string>
+    <string name="report_sending">កំពុងផ្ញើរបាយការណ៍...</string>
+    <string name="report_sent">បានផ្ញើរបាយការណ៍។ សូមអរគុណ។</string>
+    <string name="report_error">របាយការណ៍នេះមិនអាចផ្ញើបានទេ។ ពិនិត្យការតភ្ជាប់របស់អ្នក ហើយព្យាយាមម្តងទៀត។</string>
+    <string name="report_unavailable">ការរាយការណ៍គឺមិនមានជាបណ្ដោះអាសន្ននៅក្នុងការបង្កើតនេះ។</string>
+    <string name="report_reason_required">ជ្រើសរើសហេតុផល។</string>
 </resources>

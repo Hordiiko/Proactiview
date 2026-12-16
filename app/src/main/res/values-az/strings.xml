@@ -137,4 +137,22 @@
     <string name="update_install_permission">Proactiview-yə bu mənbədən proqramlar quraşdırmaq icazəsi verin, sonra yeniləməni yenidən açın.</string>
     <string name="flashlight_toggle">Fənəri dəyişin</string>
     <string name="screen_share_toggle">Ekran paylaşımını dəyişin</string>
+    <string name="report_response">Cavab bildirin</string>
+    <string name="report_title">Əkizlərin cavabını bildirin</string>
+    <string name="report_explanation">Seçilmiş Əkizlər cavabı, səbəb, əlavə şərh, proqram versiyası və proqram dili Proactiview tərtibatçılarına təhlükəsiz şəkildə göndəriləcək. API açarınız, audio, kamera çərçivələri, fotoşəkillər və digər mesajlarınız göndərilməyəcək.</string>
+    <string name="report_selected_response">Göndəriləcək cavab:</string>
+    <string name="report_reason">Səbəb</string>
+    <string name="report_reason_harmful">Zərərli və ya təhlükəli</string>
+    <string name="report_reason_hateful">Nifrət və ya təhqiramiz</string>
+    <string name="report_reason_sexual">Cinsi məzmun</string>
+    <string name="report_reason_violent">Zorakı məzmun</string>
+    <string name="report_reason_deceptive">Aldadıcı və ya yanlış</string>
+    <string name="report_reason_other">Digər</string>
+    <string name="report_comment">Könüllü şərh</string>
+    <string name="report_send">Hesabat göndərin</string>
+    <string name="report_sending">Hesabat göndərilir...</string>
+    <string name="report_sent">Hesabat göndərildi. təşəkkür edirəm.</string>
+    <string name="report_error">Hesabatı göndərmək mümkün olmadı. Bağlantınızı yoxlayın və yenidən cəhd edin.</string>
+    <string name="report_unavailable">Hesabat bu quruluşda müvəqqəti olaraq əlçatan deyil.</string>
+    <string name="report_reason_required">Səbəb seçin.</string>
 </resources>

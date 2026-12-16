@@ -137,4 +137,22 @@
     <string name="update_install_permission">Proactiview-ге осы көзден қолданбаларды орнатуға рұқсат беріңіз, содан кейін жаңартуды қайта ашыңыз.</string>
     <string name="flashlight_toggle">Шамды қосу/өшіру</string>
     <string name="screen_share_toggle">Экранды бөлісуді қосу/өшіру</string>
+    <string name="report_response">Жауапты хабарлау</string>
+    <string name="report_title">Егіздердің жауабын хабарлаңыз</string>
+    <string name="report_explanation">Таңдалған Gemini жауабы, себебі, қосымша түсініктемесі, қолданба нұсқасы және қолданба тілі Proactiview әзірлеушілеріне қауіпсіз түрде жіберіледі. API кілті, аудио, камера жақтаулары, фотосуреттер және басқа хабарлар жіберілмейді.</string>
+    <string name="report_selected_response">Жіберілетін жауап:</string>
+    <string name="report_reason">Себеп</string>
+    <string name="report_reason_harmful">Зиянды немесе қауіпті</string>
+    <string name="report_reason_hateful">Жек көретін немесе қорлайтын</string>
+    <string name="report_reason_sexual">Сексуалдық мазмұн</string>
+    <string name="report_reason_violent">Зорлық-зомбылық мазмұн</string>
+    <string name="report_reason_deceptive">Алдамшы немесе дұрыс емес</string>
+    <string name="report_reason_other">Басқа</string>
+    <string name="report_comment">Қосымша түсініктеме</string>
+    <string name="report_send">Есеп жіберу</string>
+    <string name="report_sending">Есеп жіберілуде…</string>
+    <string name="report_sent">Есеп жіберілді. Рақмет сізге.</string>
+    <string name="report_error">Есепті жіберу мүмкін болмады. Байланысты тексеріп, әрекетті қайталаңыз.</string>
+    <string name="report_unavailable">Бұл құрастыруда есеп беру уақытша қолжетімсіз.</string>
+    <string name="report_reason_required">Себебін таңдаңыз.</string>
 </resources>

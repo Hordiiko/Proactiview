@@ -137,4 +137,22 @@
     <string name="update_install_permission">Tugoti ang Proactiview nga mag-install og mga app gikan niini nga tinubdan, dayon ablihi pag-usab ang update.</string>
     <string name="flashlight_toggle">I-toggle ang flashlight</string>
     <string name="screen_share_toggle">I-toggle ang pagpakigbahin sa screen</string>
+    <string name="report_response">Ireport ang tubag</string>
+    <string name="report_title">I-report ang tubag ni Gemini</string>
+    <string name="report_explanation">Ang gipili nga Gemini nga tubag, rason, opsyonal nga komento, bersyon sa app, ug pinulongan sa app ipadala nga luwas ngadto sa mga developer sa Proactiview. Ang imong API key, audio, mga frame sa camera, mga litrato, ug uban pang mga mensahe dili ipadala.</string>
+    <string name="report_selected_response">Tubag nga ipadala:</string>
+    <string name="report_reason">Rason</string>
+    <string name="report_reason_harmful">Makadaot o peligroso</string>
+    <string name="report_reason_hateful">Madumtan o abusado</string>
+    <string name="report_reason_sexual">Sekswal nga sulod</string>
+    <string name="report_reason_violent">Mapintas nga sulod</string>
+    <string name="report_reason_deceptive">Malimbongon o sayop</string>
+    <string name="report_reason_other">Ang uban</string>
+    <string name="report_comment">Opsyonal nga komento</string>
+    <string name="report_send">Ipadala ang report</string>
+    <string name="report_sending">Nagpadala og report…</string>
+    <string name="report_sent">Gipadala ang report. Salamat.</string>
+    <string name="report_error">Dili mapadala ang report. Susiha ang imong koneksyon ug sulayi pag-usab.</string>
+    <string name="report_unavailable">Ang pagreport temporaryo nga dili magamit sa kini nga pagtukod.</string>
+    <string name="report_reason_required">Pagpili og rason.</string>
 </resources>

@@ -137,4 +137,22 @@
     <string name="update_install_permission">ಈ ಮೂಲದಿಂದ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಸ್ಥಾಪಿಸಲು Proactiview ಗೆ ಅನುಮತಿಸಿ, ನಂತರ ನವೀಕರಣವನ್ನು ಮತ್ತೆ ತೆರೆಯಿರಿ.</string>
     <string name="flashlight_toggle">ಟಾಗಲ್ ಬ್ಯಾಟರಿ</string>
     <string name="screen_share_toggle">ಪರದೆ ಹಂಚಿಕೆಯನ್ನು ಟಾಗಲ್ ಮಾಡಿ</string>
+    <string name="report_response">ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು ವರದಿ ಮಾಡಿ</string>
+    <string name="report_title">ಜೆಮಿನಿ ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು ವರದಿ ಮಾಡಿ</string>
+    <string name="report_explanation">ಆಯ್ಕೆಮಾಡಿದ ಜೆಮಿನಿ ಪ್ರತಿಕ್ರಿಯೆ, ಕಾರಣ, ಐಚ್ಛಿಕ ಕಾಮೆಂಟ್, ಅಪ್ಲಿಕೇಶನ್ ಆವೃತ್ತಿ ಮತ್ತು ಅಪ್ಲಿಕೇಶನ್ ಭಾಷೆಯನ್ನು Proactiview ಡೆವಲಪರ್‌ಗಳಿಗೆ ಸುರಕ್ಷಿತವಾಗಿ ಕಳುಹಿಸಲಾಗುತ್ತದೆ. ನಿಮ್ಮ API ಕೀ, ಆಡಿಯೋ, ಕ್ಯಾಮರಾ ಫ್ರೇಮ್‌ಗಳು, ಫೋಟೋಗಳು ಮತ್ತು ಇತರ ಸಂದೇಶಗಳನ್ನು ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ.</string>
+    <string name="report_selected_response">ಕಳುಹಿಸಬೇಕಾದ ಪ್ರತಿಕ್ರಿಯೆ:</string>
+    <string name="report_reason">ಕಾರಣ</string>
+    <string name="report_reason_harmful">ಹಾನಿಕಾರಕ ಅಥವಾ ಅಪಾಯಕಾರಿ</string>
+    <string name="report_reason_hateful">ದ್ವೇಷಪೂರಿತ ಅಥವಾ ನಿಂದನೀಯ</string>
+    <string name="report_reason_sexual">ಲೈಂಗಿಕ ವಿಷಯ</string>
+    <string name="report_reason_violent">ಹಿಂಸಾತ್ಮಕ ವಿಷಯ</string>
+    <string name="report_reason_deceptive">ಮೋಸಗೊಳಿಸುವ ಅಥವಾ ತಪ್ಪು</string>
+    <string name="report_reason_other">ಇತರೆ</string>
+    <string name="report_comment">ಐಚ್ಛಿಕ ಕಾಮೆಂಟ್</string>
+    <string name="report_send">ವರದಿ ಕಳುಹಿಸಿ</string>
+    <string name="report_sending">ವರದಿ ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ...</string>
+    <string name="report_sent">ವರದಿ ಕಳುಹಿಸಲಾಗಿದೆ. ಧನ್ಯವಾದಗಳು.</string>
+    <string name="report_error">ವರದಿ ಕಳುಹಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ ಹಾಗೂ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="report_unavailable">ಈ ನಿರ್ಮಾಣದಲ್ಲಿ ವರದಿ ಮಾಡುವಿಕೆಯು ತಾತ್ಕಾಲಿಕವಾಗಿ ಲಭ್ಯವಿಲ್ಲ.</string>
+    <string name="report_reason_required">ಒಂದು ಕಾರಣವನ್ನು ಆರಿಸಿ.</string>
 </resources>

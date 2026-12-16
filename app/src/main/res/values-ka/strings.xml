@@ -137,4 +137,22 @@
     <string name="update_install_permission">Ნება მიეცით Proactiview-ს დააინსტალიროს აპები ამ წყაროდან, შემდეგ კვლავ გახსენით განახლება.</string>
     <string name="flashlight_toggle">Ფანრის გადართვა</string>
     <string name="screen_share_toggle">Ეკრანის გაზიარების გადართვა</string>
+    <string name="report_response">შეატყობინეთ პასუხს</string>
+    <string name="report_title">შეატყობინეთ ტყუპების პასუხს</string>
+    <string name="report_explanation">არჩეული ტყუპების პასუხი, მიზეზი, სურვილისამებრ კომენტარი, აპის ვერსია და აპის ენა უსაფრთხოდ გაეგზავნება Proactiview დეველოპერებს. თქვენი API გასაღები, აუდიო, კამერის ჩარჩოები, ფოტოები და სხვა შეტყობინებები არ გაიგზავნება.</string>
+    <string name="report_selected_response">პასუხი გასაგზავნად:</string>
+    <string name="report_reason">მიზეზი</string>
+    <string name="report_reason_harmful">მავნე ან საშიში</string>
+    <string name="report_reason_hateful">საძულველი ან შეურაცხმყოფელი</string>
+    <string name="report_reason_sexual">სექსუალური შინაარსი</string>
+    <string name="report_reason_violent">ძალადობრივი შინაარსი</string>
+    <string name="report_reason_deceptive">მატყუარა ან არასწორი</string>
+    <string name="report_reason_other">სხვა</string>
+    <string name="report_comment">სურვილისამებრ კომენტარი</string>
+    <string name="report_send">ანგარიშის გაგზავნა</string>
+    <string name="report_sending">ანგარიშის გაგზავნა…</string>
+    <string name="report_sent">ანგარიში გაგზავნილია. გმადლობთ.</string>
+    <string name="report_error">ანგარიშის გაგზავნა ვერ მოხერხდა. შეამოწმეთ თქვენი კავშირი და სცადეთ ხელახლა.</string>
+    <string name="report_unavailable">მოხსენება დროებით მიუწვდომელია ამ build-ში.</string>
+    <string name="report_reason_required">აირჩიეთ მიზეზი.</string>
 </resources>

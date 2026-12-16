@@ -137,4 +137,22 @@
     <string name="update_install_permission">Lejo Proactiview të instalojë aplikacione nga ky burim, më pas hape përditësimin përsëri.</string>
     <string name="flashlight_toggle">Ndrysho elektrik dore</string>
     <string name="screen_share_toggle">Ndrysho ndarjen e ekranit</string>
+    <string name="report_response">Raportoni përgjigjen</string>
+    <string name="report_title">Raportoni përgjigjen e Binjakëve</string>
+    <string name="report_explanation">Përgjigja e zgjedhur e Binjakëve, arsyeja, komenti opsional, versioni i aplikacionit dhe gjuha e aplikacionit do të dërgohen në mënyrë të sigurt te zhvilluesit e Proactiview. Çelësi juaj API, audio, kornizat e kamerës, fotot dhe mesazhet e tjera nuk do të dërgohen.</string>
+    <string name="report_selected_response">Përgjigja që do të dërgohet:</string>
+    <string name="report_reason">Arsyeja</string>
+    <string name="report_reason_harmful">Të dëmshme ose të rrezikshme</string>
+    <string name="report_reason_hateful">Të urryer ose abuziv</string>
+    <string name="report_reason_sexual">Përmbajtje seksuale</string>
+    <string name="report_reason_violent">Përmbajtje të dhunshme</string>
+    <string name="report_reason_deceptive">Mashtruese ose e pasaktë</string>
+    <string name="report_reason_other">Të tjera</string>
+    <string name="report_comment">Koment opsional</string>
+    <string name="report_send">Dërgo raport</string>
+    <string name="report_sending">Po dërgon raportin…</string>
+    <string name="report_sent">Raporti u dërgua. faleminderit.</string>
+    <string name="report_error">Raporti nuk mund të dërgohej. Kontrollo lidhjen tënde dhe provo sërish.</string>
+    <string name="report_unavailable">Raportimi është përkohësisht i padisponueshëm në këtë version.</string>
+    <string name="report_reason_required">Zgjidhni një arsye.</string>
 </resources>

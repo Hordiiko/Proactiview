@@ -137,4 +137,22 @@
     <string name="update_install_permission">به Proactiview اجازه دهید برنامه‌ها را از این منبع نصب کند، سپس به‌روزرسانی را دوباره باز کنید.</string>
     <string name="flashlight_toggle">روشن یا خاموش کردن چراغ‌قوه</string>
     <string name="screen_share_toggle">اشتراک‌گذاری صفحه را تغییر دهید</string>
+    <string name="report_response">پاسخ را گزارش دهید</string>
+    <string name="report_title">پاسخ Gemini را گزارش دهید</string>
+    <string name="report_explanation">پاسخ Gemini انتخاب شده، دلیل، نظر اختیاری، نسخه برنامه و زبان برنامه به طور ایمن برای توسعه دهندگان Proactiview ارسال می شود. کلید API، صدا، قاب‌های دوربین، عکس‌ها و پیام‌های دیگر ارسال نمی‌شود.</string>
+    <string name="report_selected_response">پاسخ ارسالی:</string>
+    <string name="report_reason">دلیل</string>
+    <string name="report_reason_harmful">مضر یا خطرناک</string>
+    <string name="report_reason_hateful">نفرت انگیز یا توهین آمیز</string>
+    <string name="report_reason_sexual">محتوای جنسی</string>
+    <string name="report_reason_violent">محتوای خشونت آمیز</string>
+    <string name="report_reason_deceptive">فریبنده یا نادرست</string>
+    <string name="report_reason_other">دیگر</string>
+    <string name="report_comment">نظر اختیاری</string>
+    <string name="report_send">ارسال گزارش</string>
+    <string name="report_sending">ارسال گزارش…</string>
+    <string name="report_sent">گزارش ارسال شد. متشکرم.</string>
+    <string name="report_error">گزارش ارسال نشد. اتصال خود را بررسی کنید و دوباره امتحان کنید.</string>
+    <string name="report_unavailable">گزارش به طور موقت در این ساخت در دسترس نیست.</string>
+    <string name="report_reason_required">دلیلی انتخاب کنید</string>
 </resources>

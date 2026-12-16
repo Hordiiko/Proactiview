@@ -137,4 +137,22 @@
     <string name="update_install_permission">Permiteți lui Proactiview să instaleze aplicații din această sursă, apoi deschideți din nou actualizarea.</string>
     <string name="flashlight_toggle">Comutați lanterna</string>
     <string name="screen_share_toggle">Comutați partajarea ecranului</string>
+    <string name="report_response">Raportați răspunsul</string>
+    <string name="report_title">Raportați răspunsul Gemeni</string>
+    <string name="report_explanation">Răspunsul Gemini selectat, motivul, comentariul opțional, versiunea aplicației și limba aplicației vor fi trimise în siguranță dezvoltatorilor Proactiview. Cheia API, sunetul, cadrele camerei, fotografiile și alte mesaje nu vor fi trimise.</string>
+    <string name="report_selected_response">Răspunsul de trimis:</string>
+    <string name="report_reason">Motivul</string>
+    <string name="report_reason_harmful">Dăunător sau periculos</string>
+    <string name="report_reason_hateful">Odios sau abuziv</string>
+    <string name="report_reason_sexual">Conținut sexual</string>
+    <string name="report_reason_violent">Conținut violent</string>
+    <string name="report_reason_deceptive">Înșelător sau incorect</string>
+    <string name="report_reason_other">Altele</string>
+    <string name="report_comment">Comentariu optional</string>
+    <string name="report_send">Trimite raport</string>
+    <string name="report_sending">Se trimite raportul...</string>
+    <string name="report_sent">Raport trimis. Multumesc.</string>
+    <string name="report_error">Raportul nu a putut fi trimis. Verificați conexiunea și încercați din nou.</string>
+    <string name="report_unavailable">Raportarea este temporar indisponibilă în această versiune.</string>
+    <string name="report_reason_required">Alege un motiv.</string>
 </resources>

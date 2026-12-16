@@ -137,4 +137,22 @@
     <string name="update_install_permission">Tastean Proactiview apps te ynstallearjen fan dizze boarne, iepenje dan de fernijing opnij.</string>
     <string name="flashlight_toggle">Skeakelje zaklamp</string>
     <string name="screen_share_toggle">Skeakelje skerm dielen</string>
+    <string name="report_response">Ferslach antwurd</string>
+    <string name="report_title">Ferslach Gemini antwurd</string>
+    <string name="report_explanation">De selekteare Gemini-antwurd, reden, opsjonele opmerking, appferzje en app-taal sille feilich stjoerd wurde nei de Proactiview-ûntwikkelders. Jo API-kaai, audio, kameraframes, foto\'s en oare berjochten wurde net ferstjoerd.</string>
+    <string name="report_selected_response">Te ferstjoeren antwurd:</string>
+    <string name="report_reason">Reden</string>
+    <string name="report_reason_harmful">Skealik of gefaarlik</string>
+    <string name="report_reason_hateful">Hateful of misbrûk</string>
+    <string name="report_reason_sexual">Seksuele ynhâld</string>
+    <string name="report_reason_violent">Gewelddadige ynhâld</string>
+    <string name="report_reason_deceptive">Misleidend of ferkeard</string>
+    <string name="report_reason_other">Oare</string>
+    <string name="report_comment">Opsjoneel kommentaar</string>
+    <string name="report_send">Ferslach ferstjoere</string>
+    <string name="report_sending">Rapport ferstjoere...</string>
+    <string name="report_sent">Ferslach ferstjoerd. Dankewol.</string>
+    <string name="report_error">It rapport koe net ferstjoerd wurde. Kontrolearje jo ferbining en besykje it nochris.</string>
+    <string name="report_unavailable">Rapportaazje is tydlik net beskikber yn dizze build.</string>
+    <string name="report_reason_required">Kies in reden.</string>
 </resources>

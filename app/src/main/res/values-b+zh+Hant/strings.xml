@@ -137,4 +137,22 @@
     <string name="update_install_permission">允許 Proactiview 安裝來自此來源的應用程序，然後再次開啟更新。</string>
     <string name="flashlight_toggle">切換手電筒</string>
     <string name="screen_share_toggle">切換螢幕分享</string>
+    <string name="report_response">報告回應</string>
+    <string name="report_title">報告雙子座的反應</string>
+    <string name="report_explanation">所選的 Gemini 回應、原因、可選評論、應用程式版本和應用程式語言將安全地發送給 Proactiview 開發人員。您的 API 金鑰、音訊、相機幀、照片和其他訊息將不會被發送。</string>
+    <string name="report_selected_response">待發送回覆：</string>
+    <string name="report_reason">原因</string>
+    <string name="report_reason_harmful">有害或危險</string>
+    <string name="report_reason_hateful">充滿仇恨或辱罵</string>
+    <string name="report_reason_sexual">色情內容</string>
+    <string name="report_reason_violent">暴力內容</string>
+    <string name="report_reason_deceptive">欺騙性或不正確的</string>
+    <string name="report_reason_other">其他</string>
+    <string name="report_comment">可選評論</string>
+    <string name="report_send">發送報告</string>
+    <string name="report_sending">正在發送報告...</string>
+    <string name="report_sent">報告已發送。謝謝。</string>
+    <string name="report_error">無法發送報告。檢查您的連線並重試。</string>
+    <string name="report_unavailable">報告在此版本中暫時無法使用。</string>
+    <string name="report_reason_required">選擇一個理由。</string>
 </resources>

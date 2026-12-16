@@ -137,4 +137,22 @@
     <string name="update_install_permission">Proactiview ला या स्रोतावरून ॲप्स इंस्टॉल करण्याची अनुमती द्या, नंतर अपडेट पुन्हा उघडा.</string>
     <string name="flashlight_toggle">टॉगल टॉगल करा</string>
     <string name="screen_share_toggle">स्क्रीन शेअरिंग टॉगल करा</string>
+    <string name="report_response">प्रतिसाद कळवा</string>
+    <string name="report_title">मिथुन प्रतिसाद कळवा</string>
+    <string name="report_explanation">निवडलेला मिथुन प्रतिसाद, कारण, पर्यायी टिप्पणी, ॲप आवृत्ती आणि ॲप भाषा प्रोएक्टिव्ह डेव्हलपरना सुरक्षितपणे पाठवली जाईल. तुमची API की, ऑडिओ, कॅमेरा फ्रेम, फोटो आणि इतर संदेश पाठवले जाणार नाहीत.</string>
+    <string name="report_selected_response">पाठवायचा प्रतिसाद:</string>
+    <string name="report_reason">कारण</string>
+    <string name="report_reason_harmful">हानिकारक किंवा धोकादायक</string>
+    <string name="report_reason_hateful">द्वेषपूर्ण किंवा अपमानास्पद</string>
+    <string name="report_reason_sexual">लैंगिक सामग्री</string>
+    <string name="report_reason_violent">हिंसक सामग्री</string>
+    <string name="report_reason_deceptive">भ्रामक किंवा चुकीचे</string>
+    <string name="report_reason_other">इतर</string>
+    <string name="report_comment">पर्यायी टिप्पणी</string>
+    <string name="report_send">अहवाल पाठवा</string>
+    <string name="report_sending">अहवाल पाठवत आहे...</string>
+    <string name="report_sent">अहवाल पाठवला. धन्यवाद.</string>
+    <string name="report_error">अहवाल पाठवता आला नाही. तुमचे कनेक्शन तपासा आणि पुन्हा प्रयत्न करा.</string>
+    <string name="report_unavailable">या बिल्डमध्ये अहवाल देणे तात्पुरते अनुपलब्ध आहे.</string>
+    <string name="report_reason_required">एक कारण निवडा.</string>
 </resources>

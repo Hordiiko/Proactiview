@@ -137,4 +137,22 @@
     <string name="update_install_permission">Ceadaigh Proactiview apps a shuiteáil ón bhfoinse seo, ansin oscail an nuashonrú arís.</string>
     <string name="flashlight_toggle">Scoránaigh flashlight</string>
     <string name="screen_share_toggle">Scoránaigh comhroinnt scáileáin</string>
+    <string name="report_response">Tuairiscigh freagra</string>
+    <string name="report_title">Tuairiscigh freagra Gemini</string>
+    <string name="report_explanation">Seolfar an freagra roghnaithe Gemini, an chúis, an trácht roghnach, an leagan aipe agus an teanga aipe go slán chuig na forbróirí Proactiview. Ní sheolfar d\'eochair API, d\'fhuaim, do fhrámaí ceamara, do ghrianghraif ná do theachtaireachtaí eile.</string>
+    <string name="report_selected_response">Freagra le seoladh:</string>
+    <string name="report_reason">Cúis</string>
+    <string name="report_reason_harmful">Díobhálach nó contúirteach</string>
+    <string name="report_reason_hateful">Fuathach nó maslach</string>
+    <string name="report_reason_sexual">Ábhar gnéasach</string>
+    <string name="report_reason_violent">Ábhar foréigneach</string>
+    <string name="report_reason_deceptive">Deceptive nó mícheart</string>
+    <string name="report_reason_other">Eile</string>
+    <string name="report_comment">Trácht roghnach</string>
+    <string name="report_send">Seol tuairisc</string>
+    <string name="report_sending">Tuairisc á seoladh…</string>
+    <string name="report_sent">Tuairisc seolta. Go raibh maith agat.</string>
+    <string name="report_error">Níorbh fhéidir an tuairisc a sheoladh. Seiceáil do cheangal agus bain triail eile as.</string>
+    <string name="report_unavailable">Níl fáil ar thuairisciú go sealadach sa leagan seo.</string>
+    <string name="report_reason_required">Roghnaigh cúis.</string>
 </resources>

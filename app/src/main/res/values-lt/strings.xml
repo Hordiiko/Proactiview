@@ -137,4 +137,22 @@
     <string name="update_install_permission">Leiskite Proactiview įdiegti programas iš šio šaltinio, tada vėl atidarykite naujinimą.</string>
     <string name="flashlight_toggle">Perjungti žibintuvėlį</string>
     <string name="screen_share_toggle">Perjungti ekrano bendrinimą</string>
+    <string name="report_response">Pranešti apie atsakymą</string>
+    <string name="report_title">Praneškite apie Dvynių atsakymą</string>
+    <string name="report_explanation">Pasirinktas „Gemini“ atsakymas, priežastis, neprivalomas komentaras, programos versija ir programos kalba bus saugiai išsiųsti „Proactiview“ kūrėjams. Jūsų API raktas, garsas, fotoaparato rėmeliai, nuotraukos ir kiti pranešimai nebus siunčiami.</string>
+    <string name="report_selected_response">Atsakymas turi būti išsiųstas:</string>
+    <string name="report_reason">Priežastis</string>
+    <string name="report_reason_harmful">Kenksminga arba pavojinga</string>
+    <string name="report_reason_hateful">Kuriantis neapykantą arba įžeidžiantis</string>
+    <string name="report_reason_sexual">Seksualinis turinys</string>
+    <string name="report_reason_violent">Smurtinis turinys</string>
+    <string name="report_reason_deceptive">Apgaulinga arba neteisinga</string>
+    <string name="report_reason_other">Kita</string>
+    <string name="report_comment">Neprivalomas komentaras</string>
+    <string name="report_send">Siųsti ataskaitą</string>
+    <string name="report_sending">Siunčiama ataskaita…</string>
+    <string name="report_sent">Pranešimas išsiųstas. ačiū.</string>
+    <string name="report_error">Ataskaitos išsiųsti nepavyko. Patikrinkite ryšį ir bandykite dar kartą.</string>
+    <string name="report_unavailable">Šioje versijoje ataskaitų teikimas laikinai nepasiekiamas.</string>
+    <string name="report_reason_required">Pasirinkite priežastį.</string>
 </resources>

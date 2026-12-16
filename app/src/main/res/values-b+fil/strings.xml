@@ -137,4 +137,22 @@
     <string name="update_install_permission">Payagan ang Proactiview na mag-install ng mga app mula sa pinagmulang ito, pagkatapos ay buksan muli ang update.</string>
     <string name="flashlight_toggle">I-toggle ang flashlight</string>
     <string name="screen_share_toggle">I-toggle ang pagbabahagi ng screen</string>
+    <string name="report_response">Iulat ang tugon</string>
+    <string name="report_title">Iulat ang tugon ni Gemini</string>
+    <string name="report_explanation">Ang napiling tugon ng Gemini, dahilan, opsyonal na komento, bersyon ng app, at wika ng app ay ligtas na ipapadala sa mga developer ng Proactiview. Ang iyong API key, audio, mga frame ng camera, mga larawan, at iba pang mga mensahe ay hindi ipapadala.</string>
+    <string name="report_selected_response">Ipapadala ang tugon:</string>
+    <string name="report_reason">Dahilan</string>
+    <string name="report_reason_harmful">Mapanganib o mapanganib</string>
+    <string name="report_reason_hateful">Mapoot o mapang-abuso</string>
+    <string name="report_reason_sexual">Sekswal na nilalaman</string>
+    <string name="report_reason_violent">Marahas na nilalaman</string>
+    <string name="report_reason_deceptive">Mapanlinlang o hindi tama</string>
+    <string name="report_reason_other">Iba pa</string>
+    <string name="report_comment">Opsyonal na komento</string>
+    <string name="report_send">Magpadala ng ulat</string>
+    <string name="report_sending">Nagpapadala ng ulat...</string>
+    <string name="report_sent">Ipinadala ang ulat. salamat po.</string>
+    <string name="report_error">Hindi maipadala ang ulat. Suriin ang iyong koneksyon at subukang muli.</string>
+    <string name="report_unavailable">Pansamantalang hindi available ang pag-uulat sa build na ito.</string>
+    <string name="report_reason_required">Pumili ng dahilan.</string>
 </resources>

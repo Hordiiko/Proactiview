@@ -137,4 +137,22 @@
     <string name="update_install_permission">Povoľte Proactiview inštalovať aplikácie z tohto zdroja a potom znova otvorte aktualizáciu.</string>
     <string name="flashlight_toggle">Prepnúť baterku</string>
     <string name="screen_share_toggle">Prepnúť zdieľanie obrazovky</string>
+    <string name="report_response">Nahlásiť odpoveď</string>
+    <string name="report_title">Nahlásiť odpoveď Gemini</string>
+    <string name="report_explanation">Vybraná odpoveď Gemini, dôvod, voliteľný komentár, verzia aplikácie a jazyk aplikácie budú bezpečne odoslané vývojárom Proactiview. Váš kľúč API, zvuk, rámy fotoaparátu, fotografie a iné správy sa neodošlú.</string>
+    <string name="report_selected_response">Odpoveď na odoslanie:</string>
+    <string name="report_reason">Dôvod</string>
+    <string name="report_reason_harmful">Škodlivé alebo nebezpečné</string>
+    <string name="report_reason_hateful">Nenávistné alebo urážlivé</string>
+    <string name="report_reason_sexual">Sexuálny obsah</string>
+    <string name="report_reason_violent">Násilný obsah</string>
+    <string name="report_reason_deceptive">Klamlivé alebo nesprávne</string>
+    <string name="report_reason_other">Iné</string>
+    <string name="report_comment">Nepovinný komentár</string>
+    <string name="report_send">Odoslať správu</string>
+    <string name="report_sending">Odosiela sa správa…</string>
+    <string name="report_sent">Hlásenie bolo odoslané. dakujem.</string>
+    <string name="report_error">Hlásenie sa nepodarilo odoslať. Skontrolujte pripojenie a skúste to znova.</string>
+    <string name="report_unavailable">Prehľady sú v tejto zostave dočasne nedostupné.</string>
+    <string name="report_reason_required">Vyberte dôvod.</string>
 </resources>

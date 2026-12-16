@@ -137,4 +137,22 @@
     <string name="update_install_permission">Дозволите Proactiview да инсталира апликације из овог извора, а затим поново отворите ажурирање.</string>
     <string name="flashlight_toggle">Укључи или искључи батеријску лампу</string>
     <string name="screen_share_toggle">Укључите дељење екрана</string>
+    <string name="report_response">Пријави одговор</string>
+    <string name="report_title">Пријавите одговор Близанаца</string>
+    <string name="report_explanation">Изабрани Гемини одговор, разлог, опциони коментар, верзија апликације и језик апликације биће безбедно послати Проацтивиев програмерима. Ваш АПИ кључ, звук, оквири камере, фотографије и друге поруке неће бити послате.</string>
+    <string name="report_selected_response">Одговор треба послати:</string>
+    <string name="report_reason">Разлог</string>
+    <string name="report_reason_harmful">Штетно или опасно</string>
+    <string name="report_reason_hateful">Мрзи или увредљиво</string>
+    <string name="report_reason_sexual">Сексуални садржај</string>
+    <string name="report_reason_violent">Насилни садржај</string>
+    <string name="report_reason_deceptive">Варљиво или нетачно</string>
+    <string name="report_reason_other">Остало</string>
+    <string name="report_comment">Опциони коментар</string>
+    <string name="report_send">Пошаљи извештај</string>
+    <string name="report_sending">Слање извештаја…</string>
+    <string name="report_sent">Извештај послат. Хвала.</string>
+    <string name="report_error">Извештај није могао да се пошаље. Проверите везу и покушајте поново.</string>
+    <string name="report_unavailable">Извештавање је привремено недоступно у овој верзији.</string>
+    <string name="report_reason_required">Изаберите разлог.</string>
 </resources>

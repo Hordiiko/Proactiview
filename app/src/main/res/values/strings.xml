@@ -1,4 +1,4 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
+<resources>
     <string name="app_name" translatable="false">Proactiview</string>
     <string name="model_name" translatable="false">Gemini 4 Live</string>
     <string name="home_description">Talk to Gemini and let it describe useful changes in the camera view.</string>
@@ -140,23 +140,22 @@
     <string name="update_install_permission">Allow Proactiview to install apps from this source, then open the update again.</string>
     <string name="flashlight_toggle">Toggle flashlight</string>
     <string name="screen_share_toggle">Toggle screen sharing</string>
-    <!-- Nowe lokalizacje 4.3 korzystają z angielskiego tekstu zastępczego, dopóki te komunikaty bezpieczeństwa nie zostaną zweryfikowane przez tłumacza. -->
-    <string name="report_response" tools:ignore="MissingTranslation">Report response</string>
-    <string name="report_title" tools:ignore="MissingTranslation">Report Gemini response</string>
-    <string name="report_explanation" tools:ignore="MissingTranslation">The selected Gemini response, reason, optional comment, app version, and app language will be sent securely to the Proactiview developers. Your API key, audio, camera frames, photos, and other messages will not be sent.</string>
-    <string name="report_selected_response" tools:ignore="MissingTranslation">Response to be sent:</string>
-    <string name="report_reason" tools:ignore="MissingTranslation">Reason</string>
-    <string name="report_reason_harmful" tools:ignore="MissingTranslation">Harmful or dangerous</string>
-    <string name="report_reason_hateful" tools:ignore="MissingTranslation">Hateful or abusive</string>
-    <string name="report_reason_sexual" tools:ignore="MissingTranslation">Sexual content</string>
-    <string name="report_reason_violent" tools:ignore="MissingTranslation">Violent content</string>
-    <string name="report_reason_deceptive" tools:ignore="MissingTranslation">Deceptive or incorrect</string>
-    <string name="report_reason_other" tools:ignore="MissingTranslation">Other</string>
-    <string name="report_comment" tools:ignore="MissingTranslation">Optional comment</string>
-    <string name="report_send" tools:ignore="MissingTranslation">Send report</string>
-    <string name="report_sending" tools:ignore="MissingTranslation">Sending report…</string>
-    <string name="report_sent" tools:ignore="MissingTranslation">Report sent. Thank you.</string>
-    <string name="report_error" tools:ignore="MissingTranslation">The report could not be sent. Check your connection and try again.</string>
-    <string name="report_unavailable" tools:ignore="MissingTranslation">Reporting is temporarily unavailable in this build.</string>
-    <string name="report_reason_required" tools:ignore="MissingTranslation">Choose a reason.</string>
+    <string name="report_response">Report response</string>
+    <string name="report_title">Report Gemini response</string>
+    <string name="report_explanation">The selected Gemini response, reason, optional comment, app version, and app language will be sent securely to the Proactiview developers. Your API key, audio, camera frames, photos, and other messages will not be sent.</string>
+    <string name="report_selected_response">Response to be sent:</string>
+    <string name="report_reason">Reason</string>
+    <string name="report_reason_harmful">Harmful or dangerous</string>
+    <string name="report_reason_hateful">Hateful or abusive</string>
+    <string name="report_reason_sexual">Sexual content</string>
+    <string name="report_reason_violent">Violent content</string>
+    <string name="report_reason_deceptive">Deceptive or incorrect</string>
+    <string name="report_reason_other">Other</string>
+    <string name="report_comment">Optional comment</string>
+    <string name="report_send">Send report</string>
+    <string name="report_sending">Sending report…</string>
+    <string name="report_sent">Report sent. Thank you.</string>
+    <string name="report_error">The report could not be sent. Check your connection and try again.</string>
+    <string name="report_unavailable">Reporting is temporarily unavailable in this build.</string>
+    <string name="report_reason_required">Choose a reason.</string>
 </resources>

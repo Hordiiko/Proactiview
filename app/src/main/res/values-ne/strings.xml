@@ -137,4 +137,22 @@
     <string name="update_install_permission">Proactiview लाई यस स्रोतबाट एपहरू स्थापना गर्न अनुमति दिनुहोस्, त्यसपछि फेरि अद्यावधिक खोल्नुहोस्।</string>
     <string name="flashlight_toggle">टर्चलाइट टगल गर्नुहोस्</string>
     <string name="screen_share_toggle">स्क्रिन साझेदारी टगल गर्नुहोस्</string>
+    <string name="report_response">प्रतिक्रिया रिपोर्ट गर्नुहोस्</string>
+    <string name="report_title">मिथुन प्रतिक्रिया रिपोर्ट गर्नुहोस्</string>
+    <string name="report_explanation">चयन गरिएको मिथुन प्रतिक्रिया, कारण, वैकल्पिक टिप्पणी, एप संस्करण, र एप भाषा सुरक्षित रूपमा Proactivew विकासकर्ताहरूलाई पठाइनेछ। तपाईंको API कुञ्जी, अडियो, क्यामेरा फ्रेम, फोटो र अन्य सन्देशहरू पठाइने छैन।</string>
+    <string name="report_selected_response">पठाउनु पर्ने जवाफ:</string>
+    <string name="report_reason">कारण</string>
+    <string name="report_reason_harmful">हानिकारक वा खतरनाक</string>
+    <string name="report_reason_hateful">घृणित वा अपमानजनक</string>
+    <string name="report_reason_sexual">यौन सामग्री</string>
+    <string name="report_reason_violent">हिंसात्मक सामग्री</string>
+    <string name="report_reason_deceptive">भ्रामक वा गलत</string>
+    <string name="report_reason_other">अन्य</string>
+    <string name="report_comment">वैकल्पिक टिप्पणी</string>
+    <string name="report_send">रिपोर्ट पठाउनुहोस्</string>
+    <string name="report_sending">रिपोर्ट पठाउँदै...</string>
+    <string name="report_sent">रिपोर्ट पठाइयो। धन्यवाद।</string>
+    <string name="report_error">प्रतिवेदन पठाउन सकिएन। आफ्नो जडान जाँच गर्नुहोस् र फेरि प्रयास गर्नुहोस्।</string>
+    <string name="report_unavailable">यस निर्माणमा रिपोर्टिङ अस्थायी रूपमा अनुपलब्ध छ।</string>
+    <string name="report_reason_required">कारण छान्नुहोस्।</string>
 </resources>

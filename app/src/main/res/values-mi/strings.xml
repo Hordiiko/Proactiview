@@ -137,4 +137,22 @@
     <string name="update_install_permission">Tukua a Proactiview ki te whakauru i nga taupānga mai i tenei puna, ka whakatuwhera ano i te whakahou.</string>
     <string name="flashlight_toggle">Takahurihia te rama rama</string>
     <string name="screen_share_toggle">Takahuri tiritiri mata</string>
+    <string name="report_response">Pūrongo whakautu</string>
+    <string name="report_title">Korerohia te whakautu a Gemini</string>
+    <string name="report_explanation">Ko te whakautu a Gemini kua tohua, te take, te korero whiriwhiri, te putanga taupānga, me te reo tono ka tukuna marie ki nga kaihanga Proactiview. E kore e tukuna to taviri API, ororongo, papa kamera, whakaahua, me etahi atu karere.</string>
+    <string name="report_selected_response">Whakautu kia tukuna:</string>
+    <string name="report_reason">Te take</string>
+    <string name="report_reason_harmful">He kino, he kino ranei</string>
+    <string name="report_reason_hateful">He mauahara, he whakakino ranei</string>
+    <string name="report_reason_sexual">Ihirangi moepuku</string>
+    <string name="report_reason_violent">Ihirangi tutu</string>
+    <string name="report_reason_deceptive">He tinihanga, he he ranei</string>
+    <string name="report_reason_other">Ētahi atu</string>
+    <string name="report_comment">Kōrero kōwhiringa</string>
+    <string name="report_send">Tukuna te ripoata</string>
+    <string name="report_sending">Kei te tuku purongo…</string>
+    <string name="report_sent">I tukuna te ripoata. Mauruuru koe.</string>
+    <string name="report_error">Kāore i taea te tuku te pūrongo. Tirohia to hononga ka ngana ano.</string>
+    <string name="report_unavailable">Karekau i te watea te purongo i tenei hangahanga.</string>
+    <string name="report_reason_required">Kōwhiria he take.</string>
 </resources>

@@ -137,4 +137,22 @@
     <string name="update_install_permission">Ба Proactiview иҷозат диҳед, ки барномаҳоро аз ин манбаъ насб кунад ва баъд навсозиро дубора кушоед.</string>
     <string name="flashlight_toggle">Дурахшро иваз кунед</string>
     <string name="screen_share_toggle">Гузаронидани мубодилаи экран</string>
+    <string name="report_response">Ҷавобро гузориш диҳед</string>
+    <string name="report_title">Ҷавоби Gemini гузориш диҳед</string>
+    <string name="report_explanation">Ҷавоби интихобшудаи Gemini, сабаб, шарҳи ихтиёрӣ, версияи барнома ва забони барнома ба таври бехатар ба таҳиягарони Proactiview фиристода мешавад. Калиди API-и шумо, аудио, фоторамкахо, аксҳо ва паёмҳои дигар фиристода намешаванд.</string>
+    <string name="report_selected_response">Ҷавоб фиристода мешавад:</string>
+    <string name="report_reason">Сабаб</string>
+    <string name="report_reason_harmful">Зараровар ё хатарнок</string>
+    <string name="report_reason_hateful">Нафратовар ё таҳқиромез</string>
+    <string name="report_reason_sexual">Мундариҷаи ҷинсӣ</string>
+    <string name="report_reason_violent">Мазмуни зӯроварӣ</string>
+    <string name="report_reason_deceptive">Фиребкунанда ё нодуруст</string>
+    <string name="report_reason_other">Дигар</string>
+    <string name="report_comment">Шарҳи ихтиёрӣ</string>
+    <string name="report_send">Ҳисобот фиристед</string>
+    <string name="report_sending">Ирсоли гузориш…</string>
+    <string name="report_sent">Ҳисобот фиристода шуд. Сипос.</string>
+    <string name="report_error">Ҳисобот фиристода нашуд. Пайвасти худро санҷед ва бори дигар кӯшиш кунед.</string>
+    <string name="report_unavailable">Ҳисобот дар ин сохтмон муваққатан дастнорас аст.</string>
+    <string name="report_reason_required">Сабаберо интихоб кунед.</string>
 </resources>

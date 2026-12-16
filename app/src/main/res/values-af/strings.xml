@@ -137,4 +137,22 @@
     <string name="update_install_permission">Laat Proactiview toe om programme vanaf hierdie bron te installeer, maak dan die opdatering weer oop.</string>
     <string name="flashlight_toggle">Wissel flitslig</string>
     <string name="screen_share_toggle">Wissel skermdeling</string>
+    <string name="report_response">Rapporteer reaksie</string>
+    <string name="report_title">Rapporteer Gemini-reaksie</string>
+    <string name="report_explanation">Die gekose Tweeling-reaksie, rede, opsionele opmerking, toepassingweergawe en toepassingstaal sal veilig aan die Proactiview-ontwikkelaars gestuur word. Jou API-sleutel, oudio, kamerarame, foto\'s en ander boodskappe sal nie gestuur word nie.</string>
+    <string name="report_selected_response">Antwoord wat gestuur moet word:</string>
+    <string name="report_reason">Rede</string>
+    <string name="report_reason_harmful">Skadelik of gevaarlik</string>
+    <string name="report_reason_hateful">Haatlik of beledigend</string>
+    <string name="report_reason_sexual">Seksuele inhoud</string>
+    <string name="report_reason_violent">Gewelddadige inhoud</string>
+    <string name="report_reason_deceptive">Misleidend of verkeerd</string>
+    <string name="report_reason_other">Ander</string>
+    <string name="report_comment">Opsionele opmerking</string>
+    <string name="report_send">Stuur verslag</string>
+    <string name="report_sending">Stuur tans verslag …</string>
+    <string name="report_sent">Verslag gestuur. Dankie.</string>
+    <string name="report_error">Die verslag kon nie gestuur word nie. Gaan jou verbinding na en probeer weer.</string>
+    <string name="report_unavailable">Verslaggewing is tydelik onbeskikbaar in hierdie gebou.</string>
+    <string name="report_reason_required">Kies \'n rede.</string>
 </resources>

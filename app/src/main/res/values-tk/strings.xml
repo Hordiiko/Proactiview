@@ -137,4 +137,22 @@
     <string name="update_install_permission">Proactiview-den bu çeşmeden programmalary gurmaga rugsat beriň, täzelenmäni täzeden açyň.</string>
     <string name="flashlight_toggle">Elçyrany çalşyň</string>
     <string name="screen_share_toggle">Ekrany paýlaşmagy üýtgediň</string>
+    <string name="report_response">Jogap beriň</string>
+    <string name="report_title">Gemini jogap beriň</string>
+    <string name="report_explanation">Saýlanan Gemini jogaby, sebäp, goşmaça düşündiriş, programma wersiýasy we programma dili Proactiview döredijilerine ygtybarly iberiler. API açaryňyz, ses, kamera çarçuwalary, suratlar we beýleki habarlar iberilmez.</string>
+    <string name="report_selected_response">Iberilmeli jogap:</string>
+    <string name="report_reason">Sebäp</string>
+    <string name="report_reason_harmful">Zyýanly ýa-da howply</string>
+    <string name="report_reason_hateful">Ateigrenji ýa-da kemsidiji</string>
+    <string name="report_reason_sexual">Jynsy mazmun</string>
+    <string name="report_reason_violent">Zorlukly mazmun</string>
+    <string name="report_reason_deceptive">Aldawçy ýa-da nädogry</string>
+    <string name="report_reason_other">Beýlekiler</string>
+    <string name="report_comment">Meýletin düşündiriş</string>
+    <string name="report_send">Hasabat iber</string>
+    <string name="report_sending">Hasabat ibermek…</string>
+    <string name="report_sent">Hasabat iberildi Sag boluň.</string>
+    <string name="report_error">Hasabat iberilip bilinmedi. Baglanyşygyňyzy barlaň we gaýtadan synanyşyň.</string>
+    <string name="report_unavailable">Bu binada hasabat bermek wagtlaýynça elýeterli däl.</string>
+    <string name="report_reason_required">Sebäbini saýlaň.</string>
 </resources>

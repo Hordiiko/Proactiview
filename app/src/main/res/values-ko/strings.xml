@@ -137,4 +137,22 @@
     <string name="update_install_permission">Proactiview가 이 소스에서 앱을 설치하도록 허용한 다음 업데이트를 다시 엽니다.</string>
     <string name="flashlight_toggle">손전등 전환</string>
     <string name="screen_share_toggle">화면 공유 전환</string>
+    <string name="report_response">응답 보고</string>
+    <string name="report_title">Gemini 응답 보고</string>
+    <string name="report_explanation">선택한 Gemini 응답, 이유, 선택적 댓글, 앱 버전, 앱 언어가 Proactiview 개발자에게 안전하게 전송됩니다. API 키, 오디오, 카메라 프레임, 사진 및 기타 메시지는 전송되지 않습니다.</string>
+    <string name="report_selected_response">보낼 응답:</string>
+    <string name="report_reason">이유</string>
+    <string name="report_reason_harmful">유해하거나 위험함</string>
+    <string name="report_reason_hateful">증오심 또는 모욕적 내용</string>
+    <string name="report_reason_sexual">성적인 콘텐츠</string>
+    <string name="report_reason_violent">폭력적인 콘텐츠</string>
+    <string name="report_reason_deceptive">기만적이거나 부정확함</string>
+    <string name="report_reason_other">기타</string>
+    <string name="report_comment">선택적 코멘트</string>
+    <string name="report_send">보고서 보내기</string>
+    <string name="report_sending">보고서를 보내는 중…</string>
+    <string name="report_sent">보고서가 전송되었습니다. 감사합니다.</string>
+    <string name="report_error">보고서를 보낼 수 없습니다. 연결을 확인하고 다시 시도하세요.</string>
+    <string name="report_unavailable">이 빌드에서는 보고를 일시적으로 사용할 수 없습니다.</string>
+    <string name="report_reason_required">이유를 선택하세요.</string>
 </resources>

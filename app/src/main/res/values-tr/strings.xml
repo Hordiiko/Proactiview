@@ -137,4 +137,22 @@
     <string name="update_install_permission">Proactiview\'nin bu kaynaktan uygulama yüklemesine izin verin, ardından güncellemeyi tekrar açın.</string>
     <string name="flashlight_toggle">El fenerini aç/kapat</string>
     <string name="screen_share_toggle">Ekran paylaşımını değiştir</string>
+    <string name="report_response">Yanıtı bildir</string>
+    <string name="report_title">Gemini yanıtını bildirin</string>
+    <string name="report_explanation">Seçilen Gemini yanıtı, nedeni, isteğe bağlı yorumu, uygulama sürümü ve uygulama dili, Proactiview geliştiricilerine güvenli bir şekilde gönderilecektir. API anahtarınız, sesiniz, kamera çerçeveleriniz, fotoğraflarınız ve diğer mesajlarınız gönderilmeyecektir.</string>
+    <string name="report_selected_response">Gönderilecek yanıt:</string>
+    <string name="report_reason">Sebep</string>
+    <string name="report_reason_harmful">Zararlı veya tehlikeli</string>
+    <string name="report_reason_hateful">Nefret dolu veya taciz edici</string>
+    <string name="report_reason_sexual">Cinsel içerik</string>
+    <string name="report_reason_violent">Şiddet içeren içerik</string>
+    <string name="report_reason_deceptive">Aldatıcı veya yanlış</string>
+    <string name="report_reason_other">Diğer</string>
+    <string name="report_comment">İsteğe bağlı yorum</string>
+    <string name="report_send">Raporu gönder</string>
+    <string name="report_sending">Rapor gönderiliyor…</string>
+    <string name="report_sent">Rapor gönderildi. Teşekkür ederim.</string>
+    <string name="report_error">Rapor gönderilemedi. Bağlantınızı kontrol edip tekrar deneyin.</string>
+    <string name="report_unavailable">Bu yapıda raporlama geçici olarak kullanılamıyor.</string>
+    <string name="report_reason_required">Bir neden seçin.</string>
 </resources>

@@ -137,4 +137,22 @@
     <string name="update_install_permission">Թույլ տվեք Proactiview-ին տեղադրել հավելվածներ այս աղբյուրից, ապա նորից բացեք թարմացումը:</string>
     <string name="flashlight_toggle">Միացնել լապտերը</string>
     <string name="screen_share_toggle">Միացնել էկրանի համօգտագործումը</string>
+    <string name="report_response">Հաղորդել պատասխանի մասին</string>
+    <string name="report_title">Հաղորդեք Երկվորյակի պատասխանին</string>
+    <string name="report_explanation">Երկվորյակների ընտրված պատասխանը, պատճառը, կամընտիր մեկնաբանությունը, հավելվածի տարբերակը և հավելվածի լեզուն ապահով կերպով կուղարկվեն Proactiview մշակողներին: Ձեր API ստեղնը, ձայնը, տեսախցիկի շրջանակները, լուսանկարները և այլ հաղորդագրությունները չեն ուղարկվի:</string>
+    <string name="report_selected_response">Պատասխան, որը պետք է ուղարկվի.</string>
+    <string name="report_reason">Պատճառը</string>
+    <string name="report_reason_harmful">Վնասակար կամ վտանգավոր</string>
+    <string name="report_reason_hateful">Ատելություն կամ վիրավորական</string>
+    <string name="report_reason_sexual">Սեռական բովանդակություն</string>
+    <string name="report_reason_violent">Բռնության բովանդակություն</string>
+    <string name="report_reason_deceptive">Խաբուսիկ կամ սխալ</string>
+    <string name="report_reason_other">Այլ</string>
+    <string name="report_comment">Ընտրովի մեկնաբանություն</string>
+    <string name="report_send">Ուղարկել հաշվետվություն</string>
+    <string name="report_sending">Զեկույցի ուղարկում…</string>
+    <string name="report_sent">Զեկույցն ուղարկված է: Շնորհակալություն։</string>
+    <string name="report_error">Զեկույցը չհաջողվեց ուղարկել: Ստուգեք ձեր կապը և նորից փորձեք:</string>
+    <string name="report_unavailable">Այս նախագծում հաշվետվությունը ժամանակավորապես անհասանելի է:</string>
+    <string name="report_reason_required">Պատճառ ընտրեք։</string>
 </resources>

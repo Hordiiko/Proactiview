@@ -137,4 +137,22 @@
     <string name="update_install_permission">Dovolite Proactiview, da namesti aplikacije iz tega vira, nato znova odprite posodobitev.</string>
     <string name="flashlight_toggle">Preklop svetilke</string>
     <string name="screen_share_toggle">Preklopi skupno rabo zaslona</string>
+    <string name="report_response">Prijavi odgovor</string>
+    <string name="report_title">Prijavi odgovor Gemini</string>
+    <string name="report_explanation">Izbrani odgovor Gemini, razlog, izbirni komentar, različica aplikacije in jezik aplikacije bodo varno poslani razvijalcem Proactiview. Vaš ključ API, zvok, okvirji fotoaparata, fotografije in druga sporočila ne bodo poslani.</string>
+    <string name="report_selected_response">Odgovor, ki ga je treba poslati:</string>
+    <string name="report_reason">Razlog</string>
+    <string name="report_reason_harmful">Škodljivo ali nevarno</string>
+    <string name="report_reason_hateful">Sovražno ali žaljivo</string>
+    <string name="report_reason_sexual">Spolna vsebina</string>
+    <string name="report_reason_violent">Nasilna vsebina</string>
+    <string name="report_reason_deceptive">Zavajajoče ali napačno</string>
+    <string name="report_reason_other">drugo</string>
+    <string name="report_comment">Neobvezen komentar</string>
+    <string name="report_send">Pošlji poročilo</string>
+    <string name="report_sending">Pošiljanje poročila …</string>
+    <string name="report_sent">Poročilo poslano. Hvala.</string>
+    <string name="report_error">Poročila ni bilo mogoče poslati. Preverite povezavo in poskusite znova.</string>
+    <string name="report_unavailable">Poročanje v tej zgradbi začasno ni na voljo.</string>
+    <string name="report_reason_required">Izberite razlog.</string>
 </resources>

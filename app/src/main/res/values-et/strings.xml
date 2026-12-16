@@ -137,4 +137,22 @@
     <string name="update_install_permission">Lubage Proactiview-l sellest allikast rakendusi installida, seejärel avage värskendus uuesti.</string>
     <string name="flashlight_toggle">Taskulambi sisse- ja väljalülitamine</string>
     <string name="screen_share_toggle">Ekraani jagamise sisse- ja väljalülitamine</string>
+    <string name="report_response">Teata vastusest</string>
+    <string name="report_title">Teatage Kaksikute vastusest</string>
+    <string name="report_explanation">Valitud Gemini vastus, põhjus, valikuline kommentaar, rakenduse versioon ja rakenduse keel saadetakse turvaliselt Proactiviewi arendajatele. Teie API-võtit, heli, kaameraraame, fotosid ja muid sõnumeid ei saadeta.</string>
+    <string name="report_selected_response">Vastus saata:</string>
+    <string name="report_reason">Põhjus</string>
+    <string name="report_reason_harmful">Kahjulik või ohtlik</string>
+    <string name="report_reason_hateful">Vihakas või solvav</string>
+    <string name="report_reason_sexual">Seksuaalne sisu</string>
+    <string name="report_reason_violent">Vägivaldne sisu</string>
+    <string name="report_reason_deceptive">Petlik või vale</string>
+    <string name="report_reason_other">muud</string>
+    <string name="report_comment">Valikuline kommentaar</string>
+    <string name="report_send">Saada aruanne</string>
+    <string name="report_sending">Aruande saatmine…</string>
+    <string name="report_sent">Aruanne saadetud. Aitäh.</string>
+    <string name="report_error">Aruannet ei saanud saata. Kontrollige ühendust ja proovige uuesti.</string>
+    <string name="report_unavailable">Aruandlus pole selles järgus ajutiselt saadaval.</string>
+    <string name="report_reason_required">Valige põhjus.</string>
 </resources>

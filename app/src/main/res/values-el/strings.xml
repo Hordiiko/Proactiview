@@ -137,4 +137,22 @@
     <string name="update_install_permission">Επιτρέψτε στο Proactiview να εγκαταστήσει εφαρμογές από αυτήν την πηγή και, στη συνέχεια, ανοίξτε ξανά την ενημέρωση.</string>
     <string name="flashlight_toggle">Εναλλαγή φακού</string>
     <string name="screen_share_toggle">Εναλλαγή κοινής χρήσης οθόνης</string>
+    <string name="report_response">Αναφορά απάντησης</string>
+    <string name="report_title">Αναφέρετε την απάντηση του Διδύμου</string>
+    <string name="report_explanation">Η επιλεγμένη απάντηση Gemini, ο λόγος, το προαιρετικό σχόλιο, η έκδοση της εφαρμογής και η γλώσσα της εφαρμογής θα σταλούν με ασφάλεια στους προγραμματιστές Proactiview. Το κλειδί API, ο ήχος, τα πλαίσια κάμερας, οι φωτογραφίες και άλλα μηνύματά σας δεν θα σταλούν.</string>
+    <string name="report_selected_response">Απάντηση προς αποστολή:</string>
+    <string name="report_reason">Λόγος</string>
+    <string name="report_reason_harmful">Επιβλαβές ή επικίνδυνο</string>
+    <string name="report_reason_hateful">Μίσος ή καταχρηστικό</string>
+    <string name="report_reason_sexual">Σεξουαλικό περιεχόμενο</string>
+    <string name="report_reason_violent">Βίαιο περιεχόμενο</string>
+    <string name="report_reason_deceptive">Παραπλανητικό ή λάθος</string>
+    <string name="report_reason_other">Άλλο</string>
+    <string name="report_comment">Προαιρετικό σχόλιο</string>
+    <string name="report_send">Αποστολή αναφοράς</string>
+    <string name="report_sending">Αποστολή αναφοράς…</string>
+    <string name="report_sent">Η αναφορά στάλθηκε. Σας ευχαριστώ.</string>
+    <string name="report_error">Δεν ήταν δυνατή η αποστολή της αναφοράς. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά.</string>
+    <string name="report_unavailable">Η αναφορά δεν είναι προσωρινά διαθέσιμη σε αυτήν την έκδοση.</string>
+    <string name="report_reason_required">Επιλέξτε έναν λόγο.</string>
 </resources>

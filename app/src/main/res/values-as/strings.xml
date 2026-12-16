@@ -137,4 +137,22 @@
     <string name="update_install_permission">Proactiview ক এই উৎসৰ পৰা এপসমূহ ইনষ্টল কৰিবলৈ অনুমতি দিয়ক, তাৰ পিছত আপডেট পুনৰ খোলক।</string>
     <string name="flashlight_toggle">টৰ্চলাইট টগল কৰক</string>
     <string name="screen_share_toggle">পৰ্দা অংশীদাৰী টগল কৰক</string>
+    <string name="report_response">ৰিপৰ্টৰ সঁহাৰি</string>
+    <string name="report_title">মিথুন ৰাশিৰ সঁহাৰি প্ৰতিবেদন কৰক</string>
+    <string name="report_explanation">নিৰ্বাচিত মিথুন ৰাশিৰ সঁহাৰি, কাৰণ, বৈকল্পিক মন্তব্য, এপ সংস্কৰণ, আৰু এপ ভাষা Proactiview ডেভেলপাৰসকললৈ সুৰক্ষিতভাৱে প্ৰেৰণ কৰা হ\'ব। আপোনাৰ API কি, অডিঅ\', কেমেৰা ফ্ৰেম, ফটো, আৰু অন্য বাৰ্তা প্ৰেৰণ কৰা নহ\'ব।</string>
+    <string name="report_selected_response">প্ৰেৰণ কৰিবলগীয়া উত্তৰ:</string>
+    <string name="report_reason">কাৰণ</string>
+    <string name="report_reason_harmful">ক্ষতিকাৰক বা বিপজ্জনক</string>
+    <string name="report_reason_hateful">ঘৃণনীয় বা গালি-গালাজ কৰা</string>
+    <string name="report_reason_sexual">যৌন বিষয়বস্তু</string>
+    <string name="report_reason_violent">হিংসাত্মক বিষয়বস্তু</string>
+    <string name="report_reason_deceptive">প্ৰতাৰণামূলক বা ভুল</string>
+    <string name="report_reason_other">অন্যান্য</string>
+    <string name="report_comment">ঐচ্ছিক মন্তব্য</string>
+    <string name="report_send">প্ৰতিবেদন প্ৰেৰণ কৰক</string>
+    <string name="report_sending">ৰিপৰ্ট প্ৰেৰণ কৰা হৈছে...</string>
+    <string name="report_sent">ৰিপৰ্ট প্ৰেৰণ কৰা হৈছে। ধন্যবাদ।</string>
+    <string name="report_error">প্রতিবেদন প্রেৰণ কৰিব পৰা নগ’ল৷ আপোনাৰ সংযোগ পৰীক্ষা কৰক আৰু পুনৰ চেষ্টা কৰক।</string>
+    <string name="report_unavailable">এই বিল্ডত প্ৰতিবেদন সাময়িকভাৱে উপলব্ধ নহয়।</string>
+    <string name="report_reason_required">এটা কাৰণ বাছি লওক।</string>
 </resources>

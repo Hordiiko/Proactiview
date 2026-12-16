@@ -137,4 +137,22 @@
     <string name="update_install_permission">ఈ మూలం నుండి అనువర్తనాలను ఇన్‌స్టాల్ చేయడానికి Proactiviewని అనుమతించండి, ఆపై నవీకరణను మళ్లీ తెరవండి.</string>
     <string name="flashlight_toggle">ఫ్లాష్‌లైట్‌ని టోగుల్ చేయండి</string>
     <string name="screen_share_toggle">స్క్రీన్ షేరింగ్‌ని టోగుల్ చేయండి</string>
+    <string name="report_response">ప్రతిస్పందనను నివేదించండి</string>
+    <string name="report_title">జెమిని ప్రతిస్పందనను నివేదించండి</string>
+    <string name="report_explanation">ఎంచుకున్న జెమిని ప్రతిస్పందన, కారణం, ఐచ్ఛిక వ్యాఖ్య, యాప్ వెర్షన్ మరియు యాప్ భాష ప్రోయాక్టివ్యూ డెవలపర్‌లకు సురక్షితంగా పంపబడతాయి. మీ API కీ, ఆడియో, కెమెరా ఫ్రేమ్‌లు, ఫోటోలు మరియు ఇతర సందేశాలు పంపబడవు.</string>
+    <string name="report_selected_response">పంపవలసిన ప్రతిస్పందన:</string>
+    <string name="report_reason">కారణం</string>
+    <string name="report_reason_harmful">హానికరం లేదా ప్రమాదకరమైనది</string>
+    <string name="report_reason_hateful">ద్వేషపూరిత లేదా దుర్వినియోగం</string>
+    <string name="report_reason_sexual">లైంగిక కంటెంట్</string>
+    <string name="report_reason_violent">హింసాత్మక కంటెంట్</string>
+    <string name="report_reason_deceptive">మోసపూరితం లేదా తప్పు</string>
+    <string name="report_reason_other">ఇతర</string>
+    <string name="report_comment">ఐచ్ఛిక వ్యాఖ్య</string>
+    <string name="report_send">నివేదిక పంపండి</string>
+    <string name="report_sending">నివేదికను పంపుతోంది…</string>
+    <string name="report_sent">నివేదిక పంపబడింది. ధన్యవాదాలు.</string>
+    <string name="report_error">నివేదిక పంపడం సాధ్యం కాలేదు. మీ కనెక్షన్‌ని తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి.</string>
+    <string name="report_unavailable">ఈ బిల్డ్‌లో రిపోర్టింగ్ తాత్కాలికంగా అందుబాటులో లేదు.</string>
+    <string name="report_reason_required">ఒక కారణాన్ని ఎంచుకోండి.</string>
 </resources>

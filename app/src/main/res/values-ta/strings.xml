@@ -137,4 +137,22 @@
     <string name="update_install_permission">இந்த மூலத்திலிருந்து பயன்பாடுகளை நிறுவ Proactiview ஐ அனுமதியுங்கள், பின்னர் புதுப்பிப்பை மீண்டும் திறக்கவும்.</string>
     <string name="flashlight_toggle">ஒளிரும் விளக்கை நிலைமாற்று</string>
     <string name="screen_share_toggle">திரைப் பகிர்வை நிலைமாற்று</string>
+    <string name="report_response">பதிலைப் புகாரளிக்கவும்</string>
+    <string name="report_title">ஜெமினி பதிலைப் புகாரளிக்கவும்</string>
+    <string name="report_explanation">தேர்ந்தெடுக்கப்பட்ட ஜெமினி பதில், காரணம், விருப்ப கருத்து, ஆப்ஸ் பதிப்பு மற்றும் பயன்பாட்டு மொழி ஆகியவை Proactiview டெவலப்பர்களுக்கு பாதுகாப்பாக அனுப்பப்படும். உங்கள் API விசை, ஆடியோ, கேமரா பிரேம்கள், புகைப்படங்கள் மற்றும் பிற செய்திகள் அனுப்பப்படாது.</string>
+    <string name="report_selected_response">அனுப்ப வேண்டிய பதில்:</string>
+    <string name="report_reason">காரணம்</string>
+    <string name="report_reason_harmful">தீங்கு விளைவிக்கும் அல்லது ஆபத்தானது</string>
+    <string name="report_reason_hateful">வெறுக்கத்தக்க அல்லது தவறான</string>
+    <string name="report_reason_sexual">பாலியல் உள்ளடக்கம்</string>
+    <string name="report_reason_violent">வன்முறை உள்ளடக்கம்</string>
+    <string name="report_reason_deceptive">ஏமாற்றும் அல்லது தவறானது</string>
+    <string name="report_reason_other">மற்றவை</string>
+    <string name="report_comment">விருப்ப கருத்து</string>
+    <string name="report_send">அறிக்கை அனுப்பவும்</string>
+    <string name="report_sending">அறிக்கையை அனுப்புகிறது…</string>
+    <string name="report_sent">அறிக்கை அனுப்பப்பட்டது. நன்றி.</string>
+    <string name="report_error">அறிக்கையை அனுப்ப முடியவில்லை. உங்கள் இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.</string>
+    <string name="report_unavailable">இந்த கட்டமைப்பில் அறிக்கையிடல் தற்காலிகமாக கிடைக்கவில்லை.</string>
+    <string name="report_reason_required">ஒரு காரணத்தைத் தேர்ந்தெடுங்கள்.</string>
 </resources>

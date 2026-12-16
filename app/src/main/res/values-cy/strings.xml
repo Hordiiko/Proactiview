@@ -137,4 +137,22 @@
     <string name="update_install_permission">Caniatáu i Proactiview osod apps o\'r ffynhonnell hon, yna agorwch y diweddariad eto.</string>
     <string name="flashlight_toggle">Toggle flashlight</string>
     <string name="screen_share_toggle">Toglo rhannu sgrin</string>
+    <string name="report_response">Adroddiad ymateb</string>
+    <string name="report_title">Adrodd am ymateb Gemini</string>
+    <string name="report_explanation">Bydd yr ymateb Gemini a ddewiswyd, y rheswm, y sylw dewisol, y fersiwn app, ac iaith yr ap yn cael eu hanfon yn ddiogel at ddatblygwyr Proactiview. Ni fydd eich allwedd API, sain, fframiau camera, lluniau a negeseuon eraill yn cael eu hanfon.</string>
+    <string name="report_selected_response">Ymateb i\'w anfon:</string>
+    <string name="report_reason">Rheswm</string>
+    <string name="report_reason_harmful">Niweidiol neu beryglus</string>
+    <string name="report_reason_hateful">Casineb neu sarhaus</string>
+    <string name="report_reason_sexual">Cynnwys rhywiol</string>
+    <string name="report_reason_violent">Cynnwys treisgar</string>
+    <string name="report_reason_deceptive">Twyllodrus neu anghywir</string>
+    <string name="report_reason_other">Arall</string>
+    <string name="report_comment">Sylw dewisol</string>
+    <string name="report_send">Anfon adroddiad</string>
+    <string name="report_sending">Wrthi\'n anfon adroddiad…</string>
+    <string name="report_sent">Anfonwyd yr adroddiad. Diolch yn fawr.</string>
+    <string name="report_error">Nid oedd modd anfon yr adroddiad. Gwiriwch eich cysylltiad a rhowch gynnig arall arni.</string>
+    <string name="report_unavailable">Nid yw adrodd ar gael dros dro yn yr adeilad hwn.</string>
+    <string name="report_reason_required">Dewiswch reswm.</string>
 </resources>

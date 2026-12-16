@@ -137,4 +137,22 @@
     <string name="update_install_permission">Emerera Proactiview gushiraho porogaramu ziva muriyi soko, hanyuma wongere ufungure ivugurura.</string>
     <string name="flashlight_toggle">Koresha amatara</string>
     <string name="screen_share_toggle">Hindura kugabana ecran</string>
+    <string name="report_response">Raporo igisubizo</string>
+    <string name="report_title">Tanga igisubizo cya Gemini</string>
+    <string name="report_explanation">Igisubizo cyatoranijwe cya Gemini, impamvu, ibisobanuro bidahwitse, verisiyo ya porogaramu, nururimi rwa porogaramu bizoherezwa neza kubateza imbere Proactiview. Urufunguzo rwa API, amajwi, amafoto ya kamera, amafoto, nubundi butumwa ntibizoherezwa.</string>
+    <string name="report_selected_response">Igisubizo cyoherejwe:</string>
+    <string name="report_reason">Impamvu</string>
+    <string name="report_reason_harmful">Byangiza cyangwa biteje akaga</string>
+    <string name="report_reason_hateful">Kwanga cyangwa gutukana</string>
+    <string name="report_reason_sexual">Ibitsina</string>
+    <string name="report_reason_violent">Ibirimo urugomo</string>
+    <string name="report_reason_deceptive">Ibihendo cyangwa sibyo</string>
+    <string name="report_reason_other">Ibindi</string>
+    <string name="report_comment">Igitekerezo</string>
+    <string name="report_send">Kohereza raporo</string>
+    <string name="report_sending">Kohereza raporo…</string>
+    <string name="report_sent">Raporo yoherejwe. Murakoze.</string>
+    <string name="report_error">Raporo ntishobora koherezwa. Reba aho uhurira hanyuma ugerageze.</string>
+    <string name="report_unavailable">Raporo ntishobora kuboneka byigihe gito muriyi nyubako.</string>
+    <string name="report_reason_required">Hitamo impamvu.</string>
 </resources>

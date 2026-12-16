@@ -137,4 +137,22 @@
     <string name="update_install_permission">Proactiview-д энэ эх сурвалжаас програм суулгахыг зөвшөөрч, шинэчлэлтийг дахин нээнэ үү.</string>
     <string name="flashlight_toggle">Гар чийдэнг асаах/унтраах</string>
     <string name="screen_share_toggle">Дэлгэц хуваалцахыг асаах/унтраах</string>
+    <string name="report_response">Хариултыг мэдээлэх</string>
+    <string name="report_title">Ихрийн ордны хариуг мэдээл</string>
+    <string name="report_explanation">Сонгосон Gemini-ийн хариулт, шалтгаан, нэмэлт тайлбар, програмын хувилбар, програмын хэлийг Proactiview хөгжүүлэгчид рүү аюулгүйгээр илгээх болно. Таны API түлхүүр, аудио, камерын хүрээ, зураг болон бусад мессежийг илгээхгүй.</string>
+    <string name="report_selected_response">Илгээх хариу:</string>
+    <string name="report_reason">Шалтгаан</string>
+    <string name="report_reason_harmful">Хортой эсвэл аюултай</string>
+    <string name="report_reason_hateful">Үзэн ядсан эсвэл доромжилсон</string>
+    <string name="report_reason_sexual">Бэлгийн агуулга</string>
+    <string name="report_reason_violent">Хүчирхийллийн агуулга</string>
+    <string name="report_reason_deceptive">Хуурамч эсвэл буруу</string>
+    <string name="report_reason_other">Бусад</string>
+    <string name="report_comment">Нэмэлт сэтгэгдэл</string>
+    <string name="report_send">Тайлан илгээх</string>
+    <string name="report_sending">Тайлан илгээж байна...</string>
+    <string name="report_sent">Тайлан илгээсэн. Баярлалаа.</string>
+    <string name="report_error">Тайланг илгээх боломжгүй байна. Холболтоо шалгаад дахин оролдоно уу.</string>
+    <string name="report_unavailable">Энэ бүтээцэд тайлагнах нь түр хугацаанд боломжгүй байна.</string>
+    <string name="report_reason_required">Шалтгааныг сонгоно уу.</string>
 </resources>

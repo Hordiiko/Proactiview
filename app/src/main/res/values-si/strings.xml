@@ -137,4 +137,22 @@
     <string name="update_install_permission">Proactiview හට මෙම මූලාශ්‍රයෙන් යෙදුම් ස්ථාපනය කිරීමට ඉඩ දෙන්න, ඉන්පසු යාවත්කාලීනය නැවත විවෘත කරන්න.</string>
     <string name="flashlight_toggle">ෆ්ලෑෂ් ලයිට් ටොගල් කරන්න</string>
     <string name="screen_share_toggle">තිර බෙදාගැනීම ටොගල් කරන්න</string>
+    <string name="report_response">ප්රතිචාරය වාර්තා කරන්න</string>
+    <string name="report_title">Gemini ප්‍රතිචාරය වාර්තා කරන්න</string>
+    <string name="report_explanation">තෝරාගත් Gemini ප්‍රතිචාරය, හේතුව, විකල්ප අදහස් දැක්වීම, යෙදුම් අනුවාදය සහ යෙදුම් භාෂාව Proactiview සංවර්ධකයින් වෙත ආරක්ෂිතව යවනු ලැබේ. ඔබගේ API යතුර, ශ්‍රව්‍ය, කැමරා රාමු, ඡායාරූප, සහ වෙනත් පණිවිඩ යවනු නොලැබේ.</string>
+    <string name="report_selected_response">යැවිය යුතු ප්‍රතිචාරය:</string>
+    <string name="report_reason">හේතුව</string>
+    <string name="report_reason_harmful">හානිකර හෝ භයානකයි</string>
+    <string name="report_reason_hateful">ද්වේෂ සහගත හෝ අපවාදාත්මක</string>
+    <string name="report_reason_sexual">ලිංගික අන්තර්ගතය</string>
+    <string name="report_reason_violent">ප්‍රචණ්ඩ අන්තර්ගතය</string>
+    <string name="report_reason_deceptive">රැවටිලිකාර හෝ වැරදියි</string>
+    <string name="report_reason_other">වෙනත්</string>
+    <string name="report_comment">විකල්ප අදහස් දැක්වීම</string>
+    <string name="report_send">වාර්තාව යවන්න</string>
+    <string name="report_sending">වාර්තාව යවමින්...</string>
+    <string name="report_sent">වාර්තාව යවා ඇත. ඔයාට ස්තූතියි.</string>
+    <string name="report_error">වාර්තාව යැවීමට නොහැකි විය. ඔබගේ සම්බන්ධතාවය පරීක්ෂා කර නැවත උත්සාහ කරන්න.</string>
+    <string name="report_unavailable">මෙම ගොඩනැගීමේ වාර්තා කිරීම තාවකාලිකව නොමැත.</string>
+    <string name="report_reason_required">හේතුවක් තෝරන්න.</string>
 </resources>

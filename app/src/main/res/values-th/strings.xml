@@ -137,4 +137,22 @@
     <string name="update_install_permission">อนุญาตให้ Proactiview ติดตั้งแอปจากแหล่งนี้ จากนั้นเปิดการอัปเดตอีกครั้ง</string>
     <string name="flashlight_toggle">สลับไฟฉาย</string>
     <string name="screen_share_toggle">สลับการแชร์หน้าจอ</string>
+    <string name="report_response">รายงานการตอบสนอง</string>
+    <string name="report_title">รายงานการตอบสนองของชาวราศีเมถุน</string>
+    <string name="report_explanation">คำตอบ เหตุผล ความคิดเห็นเสริม เวอร์ชันแอป และภาษาของแอปที่เลือกจะถูกส่งไปยังนักพัฒนา Proactiview อย่างปลอดภัย คีย์ API เสียง เฟรมกล้อง รูปภาพ และข้อความอื่นๆ ของคุณจะไม่ได้รับการส่ง</string>
+    <string name="report_selected_response">คำตอบที่จะส่ง:</string>
+    <string name="report_reason">เหตุผล</string>
+    <string name="report_reason_harmful">เป็นอันตรายหรือเป็นอันตราย</string>
+    <string name="report_reason_hateful">แสดงความเกลียดชังหรือไม่เหมาะสม</string>
+    <string name="report_reason_sexual">เนื้อหาเกี่ยวกับเรื่องเพศ</string>
+    <string name="report_reason_violent">เนื้อหาที่มีความรุนแรง</string>
+    <string name="report_reason_deceptive">หลอกลวงหรือไม่ถูกต้อง</string>
+    <string name="report_reason_other">อื่นๆ</string>
+    <string name="report_comment">ความคิดเห็นเพิ่มเติม</string>
+    <string name="report_send">ส่งรายงาน</string>
+    <string name="report_sending">กำลังส่งรายงาน...</string>
+    <string name="report_sent">ส่งรายงานแล้ว ขอบคุณ</string>
+    <string name="report_error">ไม่สามารถส่งรายงานได้ ตรวจสอบการเชื่อมต่อของคุณแล้วลองอีกครั้ง</string>
+    <string name="report_unavailable">การรายงานไม่พร้อมใช้งานชั่วคราวในรุ่นนี้</string>
+    <string name="report_reason_required">เลือกเหตุผล</string>
 </resources>

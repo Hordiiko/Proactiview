@@ -137,4 +137,22 @@
     <string name="update_install_permission">Saqiy Proactiview kay pukyuta ruwanakuna churayta, chaymanta musuqchayta wakmanta kichay.</string>
     <string name="flashlight_toggle">Linterna cambiay</string>
     <string name="screen_share_toggle">Pantalla rakinakuyta tikray</string>
+    <string name="report_response">Willakuy kutichiy</string>
+    <string name="report_title">Willakuy Gemini kutichiyta</string>
+    <string name="report_explanation">Akllasqa Gemini kutichiy, razon, munasqa rimay, ruwana laya, chaymanta ruwana simi Proactiview ruwaqkunaman waqaychasqa kachasqa kanqa. API llaveyki, uyarina, cámara marcokuna, fotokuna chaymanta wak willakuyniyki mana apachisqachu kanqa.</string>
+    <string name="report_selected_response">Kutichiy apachinapaq:</string>
+    <string name="report_reason">Imarayku</string>
+    <string name="report_reason_harmful">Mana allin ruwaq otaq peligroso</string>
+    <string name="report_reason_hateful">Chiqnikuq otaq abusaq</string>
+    <string name="report_reason_sexual">Contenido sexual nisqa</string>
+    <string name="report_reason_violent">Contenido violento nisqa</string>
+    <string name="report_reason_deceptive">Engañaq otaq mana allin</string>
+    <string name="report_reason_other">Huk</string>
+    <string name="report_comment">Comentario opcional</string>
+    <string name="report_send">Willakuyta apachiy</string>
+    <string name="report_sending">Willakuyta apachispa...</string>
+    <string name="report_sent">Willakuy apachisqa. Riqsikuyki.</string>
+    <string name="report_error">Chay willakuytaqa manam apachiyta atirqakuchu. T\'inkisqaykita qhaway hinaspa wakmanta kallpachakuy.</string>
+    <string name="report_unavailable">Willakuyqa huk pachapaq mana kay ruwaypi kanchu.</string>
+    <string name="report_reason_required">Huk razonta akllay.</string>
 </resources>

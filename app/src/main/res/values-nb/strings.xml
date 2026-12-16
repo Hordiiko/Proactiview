@@ -137,4 +137,22 @@
     <string name="update_install_permission">Tillat Proactiview å installere apper fra denne kilden, og åpne deretter oppdateringen igjen.</string>
     <string name="flashlight_toggle">Slå lommelykten av eller på</string>
     <string name="screen_share_toggle">Bytt skjermdeling</string>
+    <string name="report_response">Rapporter svar</string>
+    <string name="report_title">Rapporter Gemini-svar</string>
+    <string name="report_explanation">Det valgte Gemini-svaret, årsaken, valgfri kommentar, appversjonen og appspråket sendes sikkert til Proactiview-utviklerne. Din API-nøkkel, lyd, kamerarammer, bilder og andre meldinger vil ikke bli sendt.</string>
+    <string name="report_selected_response">Svar som skal sendes:</string>
+    <string name="report_reason">Grunn</string>
+    <string name="report_reason_harmful">Skadelig eller farlig</string>
+    <string name="report_reason_hateful">Hatefull eller fornærmende</string>
+    <string name="report_reason_sexual">Seksuelt innhold</string>
+    <string name="report_reason_violent">Voldelig innhold</string>
+    <string name="report_reason_deceptive">Villedende eller feil</string>
+    <string name="report_reason_other">Annet</string>
+    <string name="report_comment">Valgfri kommentar</string>
+    <string name="report_send">Send rapport</string>
+    <string name="report_sending">Sender rapport …</string>
+    <string name="report_sent">Rapport sendt. Takk.</string>
+    <string name="report_error">Rapporten kunne ikke sendes. Sjekk tilkoblingen og prøv igjen.</string>
+    <string name="report_unavailable">Rapportering er midlertidig utilgjengelig i denne versjonen.</string>
+    <string name="report_reason_required">Velg en grunn.</string>
 </resources>

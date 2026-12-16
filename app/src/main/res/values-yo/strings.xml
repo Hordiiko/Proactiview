@@ -137,4 +137,22 @@
     <string name="update_install_permission">Gba Proactiview laaye lati fi sori ẹrọ awọn ohun elo lati orisun yii, lẹhinna ṣii imudojuiwọn lẹẹkansii.</string>
     <string name="flashlight_toggle">Yipada flashlight</string>
     <string name="screen_share_toggle">Yipada pinpin iboju</string>
+    <string name="report_response">Idahun Iroyin</string>
+    <string name="report_title">Iroyin Gemini esi</string>
+    <string name="report_explanation">Idahun Gemini ti o yan, idi, asọye iyan, ẹya app, ati ede app ni yoo firanṣẹ ni aabo si awọn olupilẹṣẹ Proactiview. Bọtini API rẹ, ohun ohun, awọn fireemu kamẹra, awọn fọto, ati awọn ifiranṣẹ miiran kii yoo firanṣẹ.</string>
+    <string name="report_selected_response">Idahun lati firanṣẹ:</string>
+    <string name="report_reason">Idi</string>
+    <string name="report_reason_harmful">Ipalara tabi lewu</string>
+    <string name="report_reason_hateful">Ikorira tabi ilokulo</string>
+    <string name="report_reason_sexual">Ibalopo akoonu</string>
+    <string name="report_reason_violent">Akoonu iwa-ipa</string>
+    <string name="report_reason_deceptive">Etan tabi ti ko tọ</string>
+    <string name="report_reason_other">Omiiran</string>
+    <string name="report_comment">iyan ọrọìwòye</string>
+    <string name="report_send">Fi iroyin ranṣẹ</string>
+    <string name="report_sending">Fifiranṣẹ ijabọ…</string>
+    <string name="report_sent">Iroyin rán. E dupe.</string>
+    <string name="report_error">A ko le fi ijabọ naa ranṣẹ. Ṣayẹwo asopọ rẹ ki o tun gbiyanju lẹẹkansi.</string>
+    <string name="report_unavailable">Ijabọ ko si fun igba diẹ ninu kikọ yii.</string>
+    <string name="report_reason_required">Yan idi kan.</string>
 </resources>

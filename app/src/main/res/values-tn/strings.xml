@@ -137,4 +137,22 @@
     <string name="update_install_permission">Letla Proactiview go tsenya ditiriso go tswa mo motsweding ono, o bo o bula ntšhwafatso gape.</string>
     <string name="flashlight_toggle">Fetola lebone</string>
     <string name="screen_share_toggle">Fetola go abelana sekerini</string>
+    <string name="report_response">Bega tsibogo</string>
+    <string name="report_title">Bega tsibogo ya Gemini</string>
+    <string name="report_explanation">Karabo ya Gemini e e tlhophilweng, lebaka, tshwaelo ya boikgethelo, mofuta wa tiriswa, le puo ya tiriswa di tla romelwa kwa batlhaboloding ba Proactiview ka pabalesego. Senotlolo sa gago sa API, modumo, diforeime tsa khamera, dinepe, le melaetsa e mengwe ga di kitla di romelwa.</string>
+    <string name="report_selected_response">Karabo e e tla romelwa:</string>
+    <string name="report_reason">Lebaka</string>
+    <string name="report_reason_harmful">E kotsi kgotsa e kotsi</string>
+    <string name="report_reason_hateful">Go tlhoiwa kgotsa go sotla</string>
+    <string name="report_reason_sexual">Diteng tsa thobalano</string>
+    <string name="report_reason_violent">Diteng tsa tirisodikgoka</string>
+    <string name="report_reason_deceptive">E a tsietsa kgotsa ga e a nepagala</string>
+    <string name="report_reason_other">Nngwe</string>
+    <string name="report_comment">Tshwaelo ya boikgethelo</string>
+    <string name="report_send">Romela pegelo</string>
+    <string name="report_sending">Go romela pegelo...</string>
+    <string name="report_sent">Pegelo e rometswe. Ke a leboga.</string>
+    <string name="report_error">Pegelo ga e a kgona go romelwa. Tlhola kgolagano ya gago o bo o leka gape.</string>
+    <string name="report_unavailable">Go bega ga go yo ka nakwana mo kagong eno.</string>
+    <string name="report_reason_required">Tlhopha lebaka.</string>
 </resources>

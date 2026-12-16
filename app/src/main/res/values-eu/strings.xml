@@ -137,4 +137,22 @@
     <string name="update_install_permission">Baimendu Proactiview-i iturri honetatik aplikazioak instalatzea, eta ireki berriro eguneratzea.</string>
     <string name="flashlight_toggle">Aldatu linterna</string>
     <string name="screen_share_toggle">Aldatu pantaila partekatzea</string>
+    <string name="report_response">Erantzunaren berri eman</string>
+    <string name="report_title">Salatu Gemini erantzuna</string>
+    <string name="report_explanation">Hautatutako Gemini erantzuna, arrazoia, aukerako iruzkina, aplikazioaren bertsioa eta aplikazioaren hizkuntza modu seguruan bidaliko dira Proactiview garatzaileei. Zure API gakoa, audioa, kameraren fotogramak, argazkiak eta bestelako mezuak ez dira bidaliko.</string>
+    <string name="report_selected_response">Bidali beharreko erantzuna:</string>
+    <string name="report_reason">Arrazoia</string>
+    <string name="report_reason_harmful">Kaltegarria edo arriskutsua</string>
+    <string name="report_reason_hateful">Gorrotagarria edo iraingarria</string>
+    <string name="report_reason_sexual">Sexu edukia</string>
+    <string name="report_reason_violent">Eduki bortitza</string>
+    <string name="report_reason_deceptive">Engainagarria edo okerra</string>
+    <string name="report_reason_other">Bestela</string>
+    <string name="report_comment">Aukerako iruzkina</string>
+    <string name="report_send">Bidali txostena</string>
+    <string name="report_sending">Txostena bidaltzen…</string>
+    <string name="report_sent">Txostena bidali da. Eskerrik asko.</string>
+    <string name="report_error">Ezin izan da txostena bidali. Egiaztatu konexioa eta saiatu berriro.</string>
+    <string name="report_unavailable">Txostenak ez daude erabilgarri aldi baterako konpilazio honetan.</string>
+    <string name="report_reason_required">Aukeratu arrazoi bat.</string>
 </resources>

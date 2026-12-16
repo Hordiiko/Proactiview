@@ -137,4 +137,22 @@
     <string name="update_install_permission">Ruhusu Proactiview kusakinisha programu kutoka chanzo hiki, kisha ufungue sasisho tena.</string>
     <string name="flashlight_toggle">Geuza tochi</string>
     <string name="screen_share_toggle">Geuza kushiriki skrini</string>
+    <string name="report_response">Ripoti majibu</string>
+    <string name="report_title">Ripoti majibu ya Gemini</string>
+    <string name="report_explanation">Jibu lililochaguliwa la Gemini, sababu, maoni ya hiari, toleo la programu na lugha ya programu vitatumwa kwa usalama kwa wasanidi wa Proactiview. Ufunguo wako wa API, sauti, fremu za kamera, picha na ujumbe wako mwingine hautatumwa.</string>
+    <string name="report_selected_response">Jibu la kutumwa:</string>
+    <string name="report_reason">Sababu</string>
+    <string name="report_reason_harmful">Madhara au hatari</string>
+    <string name="report_reason_hateful">Mwenye chuki au matusi</string>
+    <string name="report_reason_sexual">Maudhui ya ngono</string>
+    <string name="report_reason_violent">Maudhui ya vurugu</string>
+    <string name="report_reason_deceptive">Inadanganya au si sahihi</string>
+    <string name="report_reason_other">Nyingine</string>
+    <string name="report_comment">Maoni ya hiari</string>
+    <string name="report_send">Tuma ripoti</string>
+    <string name="report_sending">Inatuma ripoti...</string>
+    <string name="report_sent">Ripoti imetumwa. Asante.</string>
+    <string name="report_error">Ripoti haikuweza kutumwa. Angalia muunganisho wako na ujaribu tena.</string>
+    <string name="report_unavailable">Kuripoti hakupatikani kwa muda katika muundo huu.</string>
+    <string name="report_reason_required">Chagua sababu.</string>
 </resources>

@@ -137,4 +137,22 @@
     <string name="update_install_permission">Proactiview ਨੂੰ ਇਸ ਸਰੋਤ ਤੋਂ ਐਪਸ ਸਥਾਪਤ ਕਰਨ ਦਿਓ, ਫਿਰ ਅੱਪਡੇਟ ਨੂੰ ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ।</string>
     <string name="flashlight_toggle">ਫਲੈਸ਼ਲਾਈਟ ਨੂੰ ਟੌਗਲ ਕਰੋ</string>
     <string name="screen_share_toggle">ਸਕ੍ਰੀਨ ਸ਼ੇਅਰਿੰਗ ਨੂੰ ਟੌਗਲ ਕਰੋ</string>
+    <string name="report_response">ਜਵਾਬ ਦੀ ਰਿਪੋਰਟ ਕਰੋ</string>
+    <string name="report_title">Gemini ਜਵਾਬ ਦੀ ਰਿਪੋਰਟ ਕਰੋ</string>
+    <string name="report_explanation">ਚੁਣਿਆ ਗਿਆ ਮਿਥੁਨ ਜਵਾਬ, ਕਾਰਨ, ਵਿਕਲਪਿਕ ਟਿੱਪਣੀ, ਐਪ ਸੰਸਕਰਣ, ਅਤੇ ਐਪ ਭਾਸ਼ਾ ਪ੍ਰੋਐਕਟੀਵਿਊ ਡਿਵੈਲਪਰਾਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਭੇਜੀ ਜਾਵੇਗੀ। ਤੁਹਾਡੀ API ਕੁੰਜੀ, ਆਡੀਓ, ਕੈਮਰਾ ਫਰੇਮ, ਫੋਟੋਆਂ ਅਤੇ ਹੋਰ ਸੁਨੇਹੇ ਨਹੀਂ ਭੇਜੇ ਜਾਣਗੇ।</string>
+    <string name="report_selected_response">ਭੇਜੇ ਜਾਣ ਵਾਲੇ ਜਵਾਬ:</string>
+    <string name="report_reason">ਕਾਰਨ</string>
+    <string name="report_reason_harmful">ਨੁਕਸਾਨਦੇਹ ਜਾਂ ਖਤਰਨਾਕ</string>
+    <string name="report_reason_hateful">ਨਫ਼ਰਤ ਭਰਿਆ ਜਾਂ ਅਪਮਾਨਜਨਕ</string>
+    <string name="report_reason_sexual">ਜਿਨਸੀ ਸਮੱਗਰੀ</string>
+    <string name="report_reason_violent">ਹਿੰਸਕ ਸਮੱਗਰੀ</string>
+    <string name="report_reason_deceptive">ਧੋਖੇਬਾਜ਼ ਜਾਂ ਗਲਤ</string>
+    <string name="report_reason_other">ਹੋਰ</string>
+    <string name="report_comment">ਵਿਕਲਪਿਕ ਟਿੱਪਣੀ</string>
+    <string name="report_send">ਰਿਪੋਰਟ ਭੇਜੋ</string>
+    <string name="report_sending">ਰਿਪੋਰਟ ਭੇਜੀ ਜਾ ਰਹੀ ਹੈ...</string>
+    <string name="report_sent">ਰਿਪੋਰਟ ਭੇਜ ਦਿੱਤੀ ਹੈ। ਤੁਹਾਡਾ ਧੰਨਵਾਦ.</string>
+    <string name="report_error">ਰਿਪੋਰਟ ਨਹੀਂ ਭੇਜੀ ਜਾ ਸਕੀ। ਆਪਣੇ ਕਨੈਕਸ਼ਨ ਦੀ ਜਾਂਚ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="report_unavailable">ਇਸ ਬਿਲਡ ਵਿੱਚ ਰਿਪੋਰਟਿੰਗ ਅਸਥਾਈ ਤੌਰ \'ਤੇ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।</string>
+    <string name="report_reason_required">ਕੋਈ ਕਾਰਨ ਚੁਣੋ।</string>
 </resources>

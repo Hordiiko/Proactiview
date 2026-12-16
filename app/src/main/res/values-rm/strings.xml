@@ -137,4 +137,22 @@
     <string name="update_install_permission">Permettai a Proactiview d’installar apps da questa funtauna ed avri lura puspè l’actualisaziun.</string>
     <string name="flashlight_toggle">Stizzar la lampa da giaglioffa.\nActivar/deactivar il maletg liber.</string>
     <string name="screen_share_toggle">Activar/deactivar la liberaziun dal monitur</string>
+    <string name="report_response">Annunziar la resposta</string>
+    <string name="report_title">Annunziar la resposta da Gemini</string>
+    <string name="report_explanation">La resposta tschernida da Gemini, il motiv, in commentari facultativ, la versiun da l\'app e la lingua da l\'app vegnan tramess en moda segira als sviluppaders da Proactiview. Vossa clav API, registraziuns audio, maletgs da la camera, fotografias ed auters messadis na vegnan betg tramess.</string>
+    <string name="report_selected_response">Resposta che vegn tramessa:</string>
+    <string name="report_reason">Motiv</string>
+    <string name="report_reason_harmful">Nuschaivel u privlus</string>
+    <string name="report_reason_hateful">Odius u offensiv</string>
+    <string name="report_reason_sexual">Cuntegn sexual</string>
+    <string name="report_reason_violent">Cuntegn violent</string>
+    <string name="report_reason_deceptive">Engianaivel u incorrect</string>
+    <string name="report_reason_other">Auter</string>
+    <string name="report_comment">Commentari facultativ</string>
+    <string name="report_send">Trametter l\'annunzia</string>
+    <string name="report_sending">L\'annunzia vegn tramessa…</string>
+    <string name="report_sent">Annunzia tramessa. Grazia.</string>
+    <string name="report_error">L\'annunzia n\'ha betg pudì vegnir tramessa. Controllai Vossa connexiun ed empruvai anc ina giada.</string>
+    <string name="report_unavailable">La funcziun d\'annunzia n\'è temporarmain betg disponibla en questa versiun.</string>
+    <string name="report_reason_required">Tscherner in motiv.</string>
 </resources>

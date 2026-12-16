@@ -137,4 +137,22 @@
     <string name="update_install_permission">Bada Proactiview don shigar da apps daga wannan tushen, sannan buɗe sabuntawa kuma.</string>
     <string name="flashlight_toggle">Juya hasken walƙiya</string>
     <string name="screen_share_toggle">Juya raba allo</string>
+    <string name="report_response">Bayar da amsa</string>
+    <string name="report_title">Rahoton Gemini martani</string>
+    <string name="report_explanation">Amsar Gemini da aka zaɓa, dalili, sharhin zaɓi, sigar ƙa\'ida, da yaren ƙa\'ida za a aika amintacce ga masu haɓaka Proactiview. Maɓallin API ɗinku, sauti, firam ɗin kamara, hotuna, da sauran saƙonnin ba za a aika ba.</string>
+    <string name="report_selected_response">Jawabin da za a aika:</string>
+    <string name="report_reason">Dalili</string>
+    <string name="report_reason_harmful">Mai cutarwa ko haɗari</string>
+    <string name="report_reason_hateful">Mai ƙiyayya ko zagi</string>
+    <string name="report_reason_sexual">Abubuwan jima\'i</string>
+    <string name="report_reason_violent">Abun tashin hankali</string>
+    <string name="report_reason_deceptive">Mai yaudara ko kuskure</string>
+    <string name="report_reason_other">Sauran</string>
+    <string name="report_comment">Sharhi na zaɓi</string>
+    <string name="report_send">Aika rahoto</string>
+    <string name="report_sending">Ana aika rahoto…</string>
+    <string name="report_sent">An aika rahoton. Na gode.</string>
+    <string name="report_error">Ba a iya aika rahoton ba. Duba haɗin ku kuma sake gwadawa.</string>
+    <string name="report_unavailable">Babu rahoto na ɗan lokaci a cikin wannan ginin.</string>
+    <string name="report_reason_required">Zabi dalili.</string>
 </resources>

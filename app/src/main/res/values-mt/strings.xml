@@ -137,4 +137,22 @@
     <string name="update_install_permission">Ħalli Proactiview jinstalla apps minn dan is-sors, imbagħad iftaħ l-aġġornament mill-ġdid.</string>
     <string name="flashlight_toggle">Toggle flashlight</string>
     <string name="screen_share_toggle">Ixgħel jew itfi l-qsim tal-iskrin</string>
+    <string name="report_response">Ir-rispons tar-rapport</string>
+    <string name="report_title">Irrapporta rispons Gemini</string>
+    <string name="report_explanation">Ir-rispons Gemini magħżul, ir-raġuni, il-kumment fakultattiv, il-verżjoni tal-app, u l-lingwa tal-app se jintbagħtu b\'mod sigur lill-iżviluppaturi tal-Proactiview. Iċ-ċavetta API, l-awdjo, il-frejms tal-kameras, ir-ritratti u messaġġi oħra tiegħek mhux se jintbagħtu.</string>
+    <string name="report_selected_response">Risposta li għandha tintbagħat:</string>
+    <string name="report_reason">Raġuni</string>
+    <string name="report_reason_harmful">Ta\' ħsara jew perikolużi</string>
+    <string name="report_reason_hateful">Mibegħda jew abbużiv</string>
+    <string name="report_reason_sexual">Kontenut sesswali</string>
+    <string name="report_reason_violent">Kontenut vjolenti</string>
+    <string name="report_reason_deceptive">Qerrieq jew żbaljat</string>
+    <string name="report_reason_other">Oħrajn</string>
+    <string name="report_comment">Kumment fakultattiv</string>
+    <string name="report_send">Ibgħat rapport</string>
+    <string name="report_sending">Nibgħat ir-rapport...</string>
+    <string name="report_sent">Rapport mibgħut. Grazzi.</string>
+    <string name="report_error">Ir-rapport ma setax jintbagħat. Iċċekkja l-konnessjoni tiegħek u erġa\' pprova.</string>
+    <string name="report_unavailable">Ir-rappurtar huwa temporanjament mhux disponibbli f\'din il-bini.</string>
+    <string name="report_reason_required">Agħżel raġuni.</string>
 </resources>

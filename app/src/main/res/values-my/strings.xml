@@ -137,4 +137,22 @@
     <string name="update_install_permission">Proactiview အား ဤရင်းမြစ်မှ အက်ပ်များကို ထည့်သွင်းခွင့်ပြုပါ၊ ထို့နောက် အပ်ဒိတ်ကို ထပ်မံဖွင့်ပါ။</string>
     <string name="flashlight_toggle">ဓာတ်မီးခလုတ်</string>
     <string name="screen_share_toggle">မျက်နှာပြင်မျှဝေခြင်းကို ပြောင်းရန်</string>
+    <string name="report_response">တုံ့ပြန်မှုကို သတင်းပို့ပါ။</string>
+    <string name="report_title">Gemini တုံ့ပြန်မှုကို သတင်းပို့ပါ။</string>
+    <string name="report_explanation">ရွေးချယ်ထားသော Gemini တုံ့ပြန်မှု၊ အကြောင်းပြချက်၊ ရွေးချယ်ခွင့်မှတ်ချက်၊ အက်ပ်ဗားရှင်းနှင့် အက်ပ်ဘာသာစကားကို Proactiview developer များထံ လုံခြုံစွာ ပေးပို့မည်ဖြစ်သည်။ သင်၏ API သော့၊ အသံ၊ ကင်မရာဘောင်များ၊ ဓာတ်ပုံများနှင့် အခြားမက်ဆေ့ဂျ်များကို ပို့မည်မဟုတ်ပါ။</string>
+    <string name="report_selected_response">ပေးပို့ရမည့် တုံ့ပြန်ချက်-</string>
+    <string name="report_reason">အကြောင်းပြချက်</string>
+    <string name="report_reason_harmful">အန္တရာယ်ဖြစ်စေ သို့မဟုတ် အန္တရာယ်ရှိသည်။</string>
+    <string name="report_reason_hateful">မုန်းစရာကောင်းသော သို့မဟုတ် ရိုင်းစိုင်းသော</string>
+    <string name="report_reason_sexual">လိင်ပိုင်းဆိုင်ရာအကြောင်းအရာ</string>
+    <string name="report_reason_violent">ကြမ်းတမ်းသောအကြောင်းအရာ</string>
+    <string name="report_reason_deceptive">လှည့်စားသည် သို့မဟုတ် မမှန်ပါ။</string>
+    <string name="report_reason_other">တခြား</string>
+    <string name="report_comment">ရွေးချယ်နိုင်သော မှတ်ချက်</string>
+    <string name="report_send">အစီရင်ခံစာပေးပို့ပါ။</string>
+    <string name="report_sending">အစီရင်ခံစာပို့နေသည်...</string>
+    <string name="report_sent">ပေးပို့တိုင်ကြားထားသည်။ ကျေးဇူးတင်ပါသည်။</string>
+    <string name="report_error">အစီရင်ခံစာ မပို့နိုင်ခဲ့ပါ။ သင့်ချိတ်ဆက်မှုကို စစ်ဆေးပြီး ထပ်စမ်းကြည့်ပါ။</string>
+    <string name="report_unavailable">အစီရင်ခံခြင်းအား ဤတည်ဆောက်မှုတွင် ခေတ္တမရနိုင်ပါ။</string>
+    <string name="report_reason_required">အကြောင်းပြချက်ကို ရွေးပါ။</string>
 </resources>

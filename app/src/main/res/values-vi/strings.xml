@@ -137,4 +137,22 @@
     <string name="update_install_permission">Cho phép Proactiview cài đặt ứng dụng từ nguồn này, sau đó mở lại bản cập nhật.</string>
     <string name="flashlight_toggle">Bật tắt đèn pin</string>
     <string name="screen_share_toggle">Chuyển đổi chia sẻ màn hình</string>
+    <string name="report_response">Báo cáo phản hồi</string>
+    <string name="report_title">Báo cáo phản hồi của Song Tử</string>
+    <string name="report_explanation">Phản hồi, lý do, nhận xét tùy chọn, phiên bản ứng dụng và ngôn ngữ ứng dụng đã chọn của Gemini sẽ được gửi một cách an toàn đến các nhà phát triển Proactivview. Khóa API, âm thanh, khung camera, ảnh và các tin nhắn khác của bạn sẽ không được gửi.</string>
+    <string name="report_selected_response">Phản hồi sẽ được gửi:</string>
+    <string name="report_reason">Lý do</string>
+    <string name="report_reason_harmful">Có hại hoặc nguy hiểm</string>
+    <string name="report_reason_hateful">Thù hận hoặc lạm dụng</string>
+    <string name="report_reason_sexual">Nội dung khiêu dâm</string>
+    <string name="report_reason_violent">Nội dung bạo lực</string>
+    <string name="report_reason_deceptive">Lừa đảo hoặc không chính xác</string>
+    <string name="report_reason_other">Khác</string>
+    <string name="report_comment">Bình luận tùy chọn</string>
+    <string name="report_send">Gửi báo cáo</string>
+    <string name="report_sending">Đang gửi báo cáo…</string>
+    <string name="report_sent">Đã gửi báo cáo. Cảm ơn.</string>
+    <string name="report_error">Không thể gửi báo cáo. Hãy kiểm tra kết nối của bạn và thử lại.</string>
+    <string name="report_unavailable">Báo cáo tạm thời không có sẵn trong bản dựng này.</string>
+    <string name="report_reason_required">Chọn một lý do.</string>
 </resources>

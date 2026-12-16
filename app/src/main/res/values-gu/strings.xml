@@ -137,4 +137,22 @@
     <string name="update_install_permission">Proactiview ને આ સ્રોતમાંથી એપ્લિકેશન્સ ઇન્સ્ટોલ કરવાની મંજૂરી આપો, પછી અપડેટ ફરીથી ખોલો.</string>
     <string name="flashlight_toggle">ફ્લેશલાઇટ ટૉગલ કરો</string>
     <string name="screen_share_toggle">સ્ક્રીન શેરિંગને ટૉગલ કરો</string>
+    <string name="report_response">પ્રતિભાવની જાણ કરો</string>
+    <string name="report_title">મિથુન પ્રતિભાવની જાણ કરો</string>
+    <string name="report_explanation">પસંદ કરેલ જેમિની પ્રતિસાદ, કારણ, વૈકલ્પિક ટિપ્પણી, એપ્લિકેશન સંસ્કરણ અને એપ્લિકેશન ભાષા પ્રોએક્ટિવ્યુ ડેવલપરને સુરક્ષિત રીતે મોકલવામાં આવશે. તમારી API કી, ઓડિયો, કેમેરા ફ્રેમ્સ, ફોટા અને અન્ય સંદેશાઓ મોકલવામાં આવશે નહીં.</string>
+    <string name="report_selected_response">જવાબ મોકલવાનો છે:</string>
+    <string name="report_reason">કારણ</string>
+    <string name="report_reason_harmful">હાનિકારક અથવા ખતરનાક</string>
+    <string name="report_reason_hateful">દ્વેષપૂર્ણ અથવા અપમાનજનક</string>
+    <string name="report_reason_sexual">જાતીય સામગ્રી</string>
+    <string name="report_reason_violent">હિંસક સામગ્રી</string>
+    <string name="report_reason_deceptive">ભ્રામક અથવા અયોગ્ય</string>
+    <string name="report_reason_other">અન્ય</string>
+    <string name="report_comment">વૈકલ્પિક ટિપ્પણી</string>
+    <string name="report_send">રિપોર્ટ મોકલો</string>
+    <string name="report_sending">રિપોર્ટ મોકલી રહ્યું છે...</string>
+    <string name="report_sent">રિપોર્ટ મોકલ્યો. આભાર.</string>
+    <string name="report_error">રિપોર્ટ મોકલી શકાયો નથી. તમારું કનેક્શન તપાસો અને ફરી પ્રયાસ કરો.</string>
+    <string name="report_unavailable">આ બિલ્ડમાં રિપોર્ટિંગ અસ્થાયી રૂપે અનુપલબ્ધ છે.</string>
+    <string name="report_reason_required">એક કારણ પસંદ કરો.</string>
 </resources>

@@ -137,4 +137,22 @@
     <string name="update_install_permission">Ļaujiet Proactiview instalēt lietotnes no šī avota, pēc tam vēlreiz atveriet atjauninājumu.</string>
     <string name="flashlight_toggle">Pārslēgt lukturīti</string>
     <string name="screen_share_toggle">Pārslēgt ekrāna kopīgošanu</string>
+    <string name="report_response">Ziņot par atbildi</string>
+    <string name="report_title">Ziņojiet par Dvīņu atbildi</string>
+    <string name="report_explanation">Atlasītā Gemini atbilde, iemesls, izvēles komentārs, lietotnes versija un lietotnes valoda tiks droši nosūtīta Proactiview izstrādātājiem. Jūsu API atslēga, audio, kameras kadri, fotoattēli un citi ziņojumi netiks nosūtīti.</string>
+    <string name="report_selected_response">Atbilde jānosūta:</string>
+    <string name="report_reason">Iemesls</string>
+    <string name="report_reason_harmful">Kaitīgs vai bīstams</string>
+    <string name="report_reason_hateful">Naidīgs vai aizskarošs</string>
+    <string name="report_reason_sexual">Seksuāls saturs</string>
+    <string name="report_reason_violent">Vardarbīgs saturs</string>
+    <string name="report_reason_deceptive">Maldinoši vai nepareizi</string>
+    <string name="report_reason_other">Cits</string>
+    <string name="report_comment">Komentārs pēc izvēles</string>
+    <string name="report_send">Nosūtīt atskaiti</string>
+    <string name="report_sending">Notiek atskaites sūtīšana…</string>
+    <string name="report_sent">Pārskats nosūtīts. Paldies.</string>
+    <string name="report_error">Pārskatu nevarēja nosūtīt. Pārbaudiet savienojumu un mēģiniet vēlreiz.</string>
+    <string name="report_unavailable">Šajā būvniecībā pārskatu sniegšana īslaicīgi nav pieejama.</string>
+    <string name="report_reason_required">Izvēlieties iemeslu.</string>
 </resources>

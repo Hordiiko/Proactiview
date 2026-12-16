@@ -137,4 +137,22 @@
     <string name="update_install_permission">Permita que Proactiview instale aplicações a partir desta fonte e abra a atualização novamente.</string>
     <string name="flashlight_toggle">Alternar lanterna</string>
     <string name="screen_share_toggle">Alternar partilha de ecrã</string>
+    <string name="report_response">Relatar resposta</string>
+    <string name="report_title">Denunciar resposta do Gêmeos</string>
+    <string name="report_explanation">A resposta selecionada do Gemini, o motivo, o comentário opcional, a versão do aplicativo e o idioma do aplicativo serão enviados com segurança aos desenvolvedores do Proactivview. Sua chave API, áudio, molduras de câmera, fotos e outras mensagens não serão enviadas.</string>
+    <string name="report_selected_response">Resposta a ser enviada:</string>
+    <string name="report_reason">Razão</string>
+    <string name="report_reason_harmful">Nocivo ou perigoso</string>
+    <string name="report_reason_hateful">Odioso ou abusivo</string>
+    <string name="report_reason_sexual">Conteúdo sexual</string>
+    <string name="report_reason_violent">Conteúdo violento</string>
+    <string name="report_reason_deceptive">Enganoso ou incorreto</string>
+    <string name="report_reason_other">Outro</string>
+    <string name="report_comment">Comentário opcional</string>
+    <string name="report_send">Enviar relatório</string>
+    <string name="report_sending">Enviando relatório…</string>
+    <string name="report_sent">Relatório enviado. Obrigado.</string>
+    <string name="report_error">Não foi possível enviar o relatório. Verifique sua conexão e tente novamente.</string>
+    <string name="report_unavailable">Os relatórios estão temporariamente indisponíveis nesta versão.</string>
+    <string name="report_reason_required">Escolha um motivo.</string>
 </resources>

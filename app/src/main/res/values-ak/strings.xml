@@ -137,4 +137,22 @@
     <string name="update_install_permission">Ma Proactiview kwan ma ɔmfa apps mfi saa fibea yi nhyɛ mu, afei bue update no bio.</string>
     <string name="flashlight_toggle">Toggle kanea a wɔde tow kanea</string>
     <string name="screen_share_toggle">Toggle screen kyɛfa a wɔde kyɛ</string>
+    <string name="report_response">Bɔ mmuae ho amanneɛ</string>
+    <string name="report_title">Bɔ Gemini mmuae ho amanneɛ</string>
+    <string name="report_explanation">Wɔde Gemini mmuaeɛ a wɔapaw, nteaseɛ, nsɛm a wopɛ, app version, ne app kasa bɛmena Proactiview developers no dwoodwoo. Wɔrensoma wo API safoa, ɔdio, mfoninitwa afiri, mfonini, ne nkrasɛm afoforo.</string>
+    <string name="report_selected_response">Mmuae a wɔde bɛmena:</string>
+    <string name="report_reason">Sɛnti</string>
+    <string name="report_reason_harmful">Epira anaasɛ asiane wom</string>
+    <string name="report_reason_hateful">Ɔtan anaa ayayade</string>
+    <string name="report_reason_sexual">Ɔbarima ne ɔbea nna ho nsɛm</string>
+    <string name="report_reason_violent">Nsɛm a basabasayɛ wom</string>
+    <string name="report_reason_deceptive">Ndaadaa anaa nea ɛnteɛ</string>
+    <string name="report_reason_other">Foforɔ</string>
+    <string name="report_comment">Nsɛm a wopɛ sɛ woka</string>
+    <string name="report_send">Fa amanneɛbɔ mena</string>
+    <string name="report_sending">Amanneɛbɔ a wɔde remena...</string>
+    <string name="report_sent">Amanneɛbɔ a wɔde kɔmaa. Meda wo ase.</string>
+    <string name="report_error">Wɔantumi ankɔma amanneɛbɔ no. Hwɛ wo nkitahodi no na sɔ hwɛ bio.</string>
+    <string name="report_unavailable">Amanneɛbɔ nni hɔ bere tiaa bi wɔ saa ɔdansi yi mu.</string>
+    <string name="report_reason_required">Paw nea enti a ɛte saa.</string>
 </resources>

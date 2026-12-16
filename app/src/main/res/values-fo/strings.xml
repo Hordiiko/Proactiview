@@ -137,4 +137,22 @@
     <string name="update_install_permission">Loyv Proactiview at seta upp appir frá hesi keldu, og opna síðani dagføringina aftur.</string>
     <string name="flashlight_toggle">Skift vasaljós</string>
     <string name="screen_share_toggle">Skift skermdeiling</string>
+    <string name="report_response">Melda svar</string>
+    <string name="report_title">Melda Gemini svar</string>
+    <string name="report_explanation">Valda Gemini svarið, orsøkin, valfría viðmerkingin, app útgávan og app málið verða send trygt til Proactiview mennararnar. Tín API lykil, ljóð, myndatólrammur, myndir og onnur boð verða ikki send.</string>
+    <string name="report_selected_response">Svar skal sendast:</string>
+    <string name="report_reason">Orsøk</string>
+    <string name="report_reason_harmful">Skaðiligt ella hættisligt</string>
+    <string name="report_reason_hateful">Hatur ella misnýtsla</string>
+    <string name="report_reason_sexual">Kynsligt innihald</string>
+    <string name="report_reason_violent">Harðskapsligt innihald</string>
+    <string name="report_reason_deceptive">Villleiðandi ella skeivt</string>
+    <string name="report_reason_other">Onnur</string>
+    <string name="report_comment">Valfrí viðmerking</string>
+    <string name="report_send">Send frágreiðing</string>
+    <string name="report_sending">Sendi frágreiðing...</string>
+    <string name="report_sent">Frágreiðing send. Takk fyri.</string>
+    <string name="report_error">Frágreiðingin kundi ikki sendast. Kanna títt samband og royn aftur.</string>
+    <string name="report_unavailable">Fráboðan er fyribils ikki tøk í hesi byggingini.</string>
+    <string name="report_reason_required">Vel eina orsøk.</string>
 </resources>

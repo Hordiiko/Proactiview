@@ -137,4 +137,22 @@
     <string name="update_install_permission">Anna Proactiview:n asentaa sovelluksia tästä lähteestä ja avaa sitten päivitys uudelleen.</string>
     <string name="flashlight_toggle">Taskulamppu päälle/pois</string>
     <string name="screen_share_toggle">Näytön jakaminen päälle/pois</string>
+    <string name="report_response">Raportoi vastaus</string>
+    <string name="report_title">Ilmoita Geminin vastaus</string>
+    <string name="report_explanation">Valittu Gemini-vastaus, syy, valinnainen kommentti, sovellusversio ja sovelluksen kieli lähetetään suojatusti Proactiview-kehittäjille. API-avainta, ääntä, kameran kehyksiä, valokuvia ja muita viestejä ei lähetetä.</string>
+    <string name="report_selected_response">Vastaus lähetettäväksi:</string>
+    <string name="report_reason">Syy</string>
+    <string name="report_reason_harmful">Haitallista tai vaarallista</string>
+    <string name="report_reason_hateful">Vihamielinen tai loukkaava</string>
+    <string name="report_reason_sexual">Seksuaalinen sisältö</string>
+    <string name="report_reason_violent">Väkivaltainen sisältö</string>
+    <string name="report_reason_deceptive">Harhaanjohtava tai väärä</string>
+    <string name="report_reason_other">muu</string>
+    <string name="report_comment">Valinnainen kommentti</string>
+    <string name="report_send">Lähetä raportti</string>
+    <string name="report_sending">Lähetetään raporttia…</string>
+    <string name="report_sent">Raportti lähetetty. Kiitos.</string>
+    <string name="report_error">Raporttia ei voitu lähettää. Tarkista yhteys ja yritä uudelleen.</string>
+    <string name="report_unavailable">Raportointi ei ole tilapäisesti käytettävissä tässä koontiversiossa.</string>
+    <string name="report_reason_required">Valitse syy.</string>
 </resources>

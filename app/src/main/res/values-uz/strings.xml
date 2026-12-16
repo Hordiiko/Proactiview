@@ -137,4 +137,22 @@
     <string name="update_install_permission">Proactiviewga ushbu manbadan ilovalarni oʻrnatishga ruxsat bering, soʻngra yangilanishni qayta oching.</string>
     <string name="flashlight_toggle">Chiroqni yoqish yoki o‘chirish</string>
     <string name="screen_share_toggle">Ekranni almashishni yoqish/o‘chirish</string>
+    <string name="report_response">Javob haqida xabar bering</string>
+    <string name="report_title">Egizaklar javobi haqida xabar bering</string>
+    <string name="report_explanation">Tanlangan Gemini javobi, sababi, ixtiyoriy izoh, ilova versiyasi va ilova tili Proactiview ishlab chiquvchilariga xavfsiz tarzda yuboriladi. API kalitingiz, audio, kamera ramkalaringiz, rasmlaringiz va boshqa xabarlaringiz yuborilmaydi.</string>
+    <string name="report_selected_response">Javob yuborilishi kerak:</string>
+    <string name="report_reason">Sabab</string>
+    <string name="report_reason_harmful">Zararli yoki xavfli</string>
+    <string name="report_reason_hateful">Nafratli yoki haqoratli</string>
+    <string name="report_reason_sexual">Jinsiy tarkib</string>
+    <string name="report_reason_violent">Zo\'ravonlik mazmuni</string>
+    <string name="report_reason_deceptive">Aldamchi yoki noto\'g\'ri</string>
+    <string name="report_reason_other">Boshqa</string>
+    <string name="report_comment">Ixtiyoriy izoh</string>
+    <string name="report_send">Hisobot yuborish</string>
+    <string name="report_sending">Hisobot yuborilmoqda…</string>
+    <string name="report_sent">Hisobot yuborildi. Rahmat.</string>
+    <string name="report_error">Hisobot yuborilmadi. Ulanishingizni tekshiring va qaytadan urining.</string>
+    <string name="report_unavailable">Ushbu tuzilmada hisobot berish vaqtincha ishlamaydi.</string>
+    <string name="report_reason_required">Sababni tanlang.</string>
 </resources>

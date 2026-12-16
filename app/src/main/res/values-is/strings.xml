@@ -137,4 +137,22 @@
     <string name="update_install_permission">Leyfðu Proactiview að setja upp forrit frá þessum uppruna, opnaðu síðan uppfærsluna aftur.</string>
     <string name="flashlight_toggle">Skiptu um vasaljós</string>
     <string name="screen_share_toggle">Skiptu um skjádeilingu</string>
+    <string name="report_response">Tilkynna svar</string>
+    <string name="report_title">Tilkynna svar Gemini</string>
+    <string name="report_explanation">Valið Gemini svar, ástæða, valfrjáls athugasemd, app útgáfa og app tungumál verða send á öruggan hátt til Proactiview þróunaraðila. API lykillinn þinn, hljóð, myndavélarrammar, myndir og önnur skilaboð verða ekki send.</string>
+    <string name="report_selected_response">Svar sem á að senda:</string>
+    <string name="report_reason">Ástæða</string>
+    <string name="report_reason_harmful">Skaðlegt eða hættulegt</string>
+    <string name="report_reason_hateful">Hatrandi eða móðgandi</string>
+    <string name="report_reason_sexual">Kynferðislegt efni</string>
+    <string name="report_reason_violent">Ofbeldisefni</string>
+    <string name="report_reason_deceptive">Villandi eða rangt</string>
+    <string name="report_reason_other">Annað</string>
+    <string name="report_comment">Valfrjáls athugasemd</string>
+    <string name="report_send">Senda skýrslu</string>
+    <string name="report_sending">Sendir skýrslu...</string>
+    <string name="report_sent">Skýrsla send. Þakka þér fyrir.</string>
+    <string name="report_error">Ekki tókst að senda skýrsluna. Athugaðu tenginguna þína og reyndu aftur.</string>
+    <string name="report_unavailable">Skýrslugerð er tímabundið ekki tiltæk í þessari byggingu.</string>
+    <string name="report_reason_required">Veldu ástæðu.</string>
 </resources>

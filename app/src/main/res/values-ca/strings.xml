@@ -137,4 +137,22 @@
     <string name="update_install_permission">Permet que Proactiview instal·li aplicacions des d\'aquesta font i, a continuació, torni a obrir l\'actualització.</string>
     <string name="flashlight_toggle">Commuta la llanterna</string>
     <string name="screen_share_toggle">Commuta la compartició de pantalla</string>
+    <string name="report_response">Informe de resposta</string>
+    <string name="report_title">Informeu la resposta de Gemini</string>
+    <string name="report_explanation">La resposta Gemini seleccionada, el motiu, el comentari opcional, la versió de l\'aplicació i l\'idioma de l\'aplicació s\'enviaran de manera segura als desenvolupadors de Proactiview. La clau de l\'API, l\'àudio, els marcs de la càmera, les fotos i altres missatges no s\'enviaran.</string>
+    <string name="report_selected_response">Resposta a enviar:</string>
+    <string name="report_reason">Raó</string>
+    <string name="report_reason_harmful">Nociu o perillós</string>
+    <string name="report_reason_hateful">Odiós o abusiu</string>
+    <string name="report_reason_sexual">Contingut sexual</string>
+    <string name="report_reason_violent">Contingut violent</string>
+    <string name="report_reason_deceptive">Enganyós o incorrecte</string>
+    <string name="report_reason_other">Altres</string>
+    <string name="report_comment">Comentari opcional</string>
+    <string name="report_send">Enviar informe</string>
+    <string name="report_sending">S\'està enviant l\'informe...</string>
+    <string name="report_sent">Informe enviat. Gràcies.</string>
+    <string name="report_error">No s\'ha pogut enviar l\'informe. Comprova la teva connexió i torna-ho a provar.</string>
+    <string name="report_unavailable">Els informes no estan disponibles temporalment en aquesta compilació.</string>
+    <string name="report_reason_required">Trieu un motiu.</string>
 </resources>

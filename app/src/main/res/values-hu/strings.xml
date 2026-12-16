@@ -137,4 +137,22 @@
     <string name="update_install_permission">Engedélyezze a Proactiview számára, hogy alkalmazásokat telepítsen ebből a forrásból, majd nyissa meg újra a frissítést.</string>
     <string name="flashlight_toggle">Zseblámpa váltása</string>
     <string name="screen_share_toggle">Képernyőmegosztás váltása</string>
+    <string name="report_response">Jelentés válasz</string>
+    <string name="report_title">Jelentse az Ikrek válaszát</string>
+    <string name="report_explanation">The selected Gemini response, reason, optional comment, app version, and app language will be sent securely to the Proactiview developers. Your API key, audio, camera frames, photos, and other messages will not be sent.</string>
+    <string name="report_selected_response">Válasz küldendő:</string>
+    <string name="report_reason">Ok</string>
+    <string name="report_reason_harmful">Káros vagy veszélyes</string>
+    <string name="report_reason_hateful">Gyűlöletkeltő vagy sértő</string>
+    <string name="report_reason_sexual">Szexuális tartalom</string>
+    <string name="report_reason_violent">Erőszakos tartalom</string>
+    <string name="report_reason_deceptive">Megtévesztő vagy helytelen</string>
+    <string name="report_reason_other">Egyéb</string>
+    <string name="report_comment">Választható megjegyzés</string>
+    <string name="report_send">Jelentés küldése</string>
+    <string name="report_sending">Jelentés küldése…</string>
+    <string name="report_sent">Jelentés elküldve. Köszönöm.</string>
+    <string name="report_error">A jelentést nem sikerült elküldeni. Ellenőrizze a kapcsolatot, és próbálja újra.</string>
+    <string name="report_unavailable">Reporting is temporarily unavailable in this build.</string>
+    <string name="report_reason_required">Válassz egy okot.</string>
 </resources>

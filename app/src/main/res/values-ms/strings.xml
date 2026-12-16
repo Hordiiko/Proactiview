@@ -137,4 +137,22 @@
     <string name="update_install_permission">Benarkan Proactiview memasang apl daripada sumber ini, kemudian buka kemas kini semula.</string>
     <string name="flashlight_toggle">Togol lampu suluh</string>
     <string name="screen_share_toggle">Togol perkongsian skrin</string>
+    <string name="report_response">Laporkan respons</string>
+    <string name="report_title">Laporkan respons Gemini</string>
+    <string name="report_explanation">Respons Gemini yang dipilih, sebab, ulasan pilihan, versi apl dan bahasa apl akan dihantar dengan selamat kepada pembangun Proactiview. Kunci API anda, audio, bingkai kamera, foto dan mesej lain tidak akan dihantar.</string>
+    <string name="report_selected_response">Jawapan untuk dihantar:</string>
+    <string name="report_reason">Sebab</string>
+    <string name="report_reason_harmful">Memudaratkan atau berbahaya</string>
+    <string name="report_reason_hateful">Membenci atau menghina</string>
+    <string name="report_reason_sexual">Kandungan seksual</string>
+    <string name="report_reason_violent">Kandungan ganas</string>
+    <string name="report_reason_deceptive">Menipu atau tidak betul</string>
+    <string name="report_reason_other">Lain-lain</string>
+    <string name="report_comment">Komen pilihan</string>
+    <string name="report_send">Hantar laporan</string>
+    <string name="report_sending">Menghantar laporan…</string>
+    <string name="report_sent">Laporan dihantar. terima kasih.</string>
+    <string name="report_error">Laporan tidak dapat dihantar. Semak sambungan anda dan cuba lagi.</string>
+    <string name="report_unavailable">Pelaporan tidak tersedia buat sementara waktu dalam binaan ini.</string>
+    <string name="report_reason_required">Pilih sebab.</string>
 </resources>

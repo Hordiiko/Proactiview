@@ -137,4 +137,22 @@
     <string name="update_install_permission">Consenti a Proactiview di installare app da questa fonte, quindi apri nuovamente l\'aggiornamento.</string>
     <string name="flashlight_toggle">Attiva/disattiva la torcia</string>
     <string name="screen_share_toggle">Attiva/disattiva la condivisione dello schermo</string>
+    <string name="report_response">Segnala la risposta</string>
+    <string name="report_title">Segnala la risposta dei Gemelli</string>
+    <string name="report_explanation">La risposta Gemini selezionata, il motivo, il commento facoltativo, la versione dell\'app e la lingua dell\'app verranno inviati in modo sicuro agli sviluppatori Proactiview. La chiave API, l\'audio, i fotogrammi della fotocamera, le foto e altri messaggi non verranno inviati.</string>
+    <string name="report_selected_response">Risposta da inviare:</string>
+    <string name="report_reason">Motivo</string>
+    <string name="report_reason_harmful">Nocivo o pericoloso</string>
+    <string name="report_reason_hateful">D\'odio o offensivo</string>
+    <string name="report_reason_sexual">Contenuti sessuali</string>
+    <string name="report_reason_violent">Contenuti violenti</string>
+    <string name="report_reason_deceptive">Fuorviante o errato</string>
+    <string name="report_reason_other">Altro</string>
+    <string name="report_comment">Commento facoltativo</string>
+    <string name="report_send">Invia rapporto</string>
+    <string name="report_sending">Invio rapporto...</string>
+    <string name="report_sent">Rapporto inviato. Grazie.</string>
+    <string name="report_error">Impossibile inviare il rapporto. Controlla la connessione e riprova.</string>
+    <string name="report_unavailable">I rapporti non sono temporaneamente disponibili in questa build.</string>
+    <string name="report_reason_required">Scegli un motivo.</string>
 </resources>

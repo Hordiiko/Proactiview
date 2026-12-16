@@ -137,4 +137,22 @@
     <string name="update_install_permission">Proactiview کي اجازت ڏيو ته هن ماخذ کان ايپس انسٽال ڪريو، پوءِ وري اپڊيٽ کوليو.</string>
     <string name="flashlight_toggle">ٽارچ کي ٽوگل ڪريو</string>
     <string name="screen_share_toggle">اسڪرين شيئرنگ کي ٽوگل ڪريو</string>
+    <string name="report_response">رپورٽ جو جواب</string>
+    <string name="report_title">Gemini جواب جي رپورٽ ڪريو</string>
+    <string name="report_explanation">منتخب ٿيل Gemini جواب، سبب، اختياري تبصرو، ايپ ورزن، ۽ ايپ جي ٻولي محفوظ طور تي موڪليا ويندا Proactiview ڊولپرز ڏانهن. توهان جي API ڪي، آڊيو، ڪئميرا فريم، فوٽو، ۽ ٻيا پيغام نه موڪليا ويندا.</string>
+    <string name="report_selected_response">جواب موڪليو وڃي:</string>
+    <string name="report_reason">دليل</string>
+    <string name="report_reason_harmful">نقصانڪار يا خطرناڪ</string>
+    <string name="report_reason_hateful">نفرت آميز يا بدسلوڪي</string>
+    <string name="report_reason_sexual">جنسي مواد</string>
+    <string name="report_reason_violent">تشدد وارو مواد</string>
+    <string name="report_reason_deceptive">گمراهه ڪندڙ يا غلط</string>
+    <string name="report_reason_other">ٻيو</string>
+    <string name="report_comment">اختياري تبصرو</string>
+    <string name="report_send">رپورٽ موڪليو</string>
+    <string name="report_sending">رپورٽ موڪلي رهي آهي…</string>
+    <string name="report_sent">رپورٽ موڪلي وئي. تنهنجي مهرباني.</string>
+    <string name="report_error">رپورٽ نه اچي سگهي آهي. پنهنجو ڪنيڪشن چيڪ ڪريو ۽ ٻيهر ڪوشش ڪريو.</string>
+    <string name="report_unavailable">رپورٽنگ هن تعمير ۾ عارضي طور تي دستياب ناهي.</string>
+    <string name="report_reason_required">ھڪڙو سبب چونڊيو.</string>
 </resources>

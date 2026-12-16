@@ -137,4 +137,22 @@
     <string name="update_install_permission">Дазвольце Proactiview усталёўваць прыкладанні з гэтай крыніцы, затым зноў адкрыйце абнаўленне.</string>
     <string name="flashlight_toggle">Пераключыць ліхтарык</string>
     <string name="screen_share_toggle">Пераключыць агульны доступ да экрана</string>
+    <string name="report_response">Паведаміць пра адказ</string>
+    <string name="report_title">Паведаміць пра адказ Gemini</string>
+    <string name="report_explanation">Абраны адказ Gemini, прычына, неабавязковы каментарый, версія праграмы і мова праграмы будуць бяспечна адпраўлены распрацоўшчыкам Proactiview. Ваш ключ API, аўдыё, кадры камеры, фатаграфіі і іншыя паведамленні не будуць адпраўлены.</string>
+    <string name="report_selected_response">Адказ будзе адпраўлены:</string>
+    <string name="report_reason">Прычына</string>
+    <string name="report_reason_harmful">Шкодны або небяспечны</string>
+    <string name="report_reason_hateful">Выказвае нянавісць або абразу</string>
+    <string name="report_reason_sexual">Сэксуальны кантэнт</string>
+    <string name="report_reason_violent">Гвалтоўны кантэнт</string>
+    <string name="report_reason_deceptive">Падманлівае або няправільнае</string>
+    <string name="report_reason_other">Іншае</string>
+    <string name="report_comment">Неабавязковы каментар</string>
+    <string name="report_send">Адправіць справаздачу</string>
+    <string name="report_sending">Адпраўка справаздачы…</string>
+    <string name="report_sent">Справаздача адпраўлена. Дзякуй.</string>
+    <string name="report_error">Не атрымалася адправіць справаздачу. Праверце падключэнне і паўтарыце спробу.</string>
+    <string name="report_unavailable">Справаздачнасць часова недаступная ў гэтай зборцы.</string>
+    <string name="report_reason_required">Выберыце прычыну.</string>
 </resources>

@@ -137,4 +137,22 @@
     <string name="update_install_permission">Proactiview madda kana irraa apps akka install godhu hayyami, sana booda update sana irra deebi\'ii bana.</string>
     <string name="flashlight_toggle">Ifa harkaa jijjiiruu</string>
     <string name="screen_share_toggle">Qoodinsa iskiriinii jijjiiruu</string>
+    <string name="report_response">Deebii gabaasaa</string>
+    <string name="report_title">Deebii Gemini gabaasaa</string>
+    <string name="report_explanation">Deebiin Gemini filatame, sababni, yaadni filannoo, gosa appii, fi afaan appii haala nageenya qabuun gara developers Proactiview ni ergama. Furtuu API kee, sagalee, furmaata kaameraa, suuraa fi ergaawwan biroo hin ergamu.</string>
+    <string name="report_selected_response">Deebii ergamuu qabu:</string>
+    <string name="report_reason">Sababa</string>
+    <string name="report_reason_harmful">Miidhaa ykn balaa kan qabu</string>
+    <string name="report_reason_hateful">Jibbaa ykn arrabsoo</string>
+    <string name="report_reason_sexual">Qabiyyee saalaa</string>
+    <string name="report_reason_violent">Qabiyyee jeequmsaa</string>
+    <string name="report_reason_deceptive">Gowwoomsaa ykn sirrii hin taane</string>
+    <string name="report_reason_other">Kan biraa</string>
+    <string name="report_comment">Yaada filannoo</string>
+    <string name="report_send">Gabaasa ergaa</string>
+    <string name="report_sending">Gabaasa erguu...</string>
+    <string name="report_sent">Gabaasa ergame. Galatoomaa.</string>
+    <string name="report_error">Gabaasni ergamuu hin dandeenye. Walitti hidhamiinsa kee ilaalii irra deebi\'ii yaali.</string>
+    <string name="report_unavailable">Ijaarsa kana keessatti yeroodhaaf gabaasni hin argamu.</string>
+    <string name="report_reason_required">Sababa filadhu.</string>
 </resources>

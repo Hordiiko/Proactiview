@@ -137,4 +137,22 @@
     <string name="update_install_permission">Дозвольте Proactiview установлювати програми з цього джерела, а потім знову відкрийте оновлення.</string>
     <string name="flashlight_toggle">Увімкнути ліхтарик</string>
     <string name="screen_share_toggle">Увімкнути спільний доступ до екрана</string>
+    <string name="report_response">Повідомити про відповідь</string>
+    <string name="report_title">Повідомити про відповідь Gemini</string>
+    <string name="report_explanation">Вибрану відповідь Gemini, причину, необов’язковий коментар, версію програми та мову програми буде безпечно надіслано розробникам Proactiview. Ваш ключ API, аудіо, кадри камери, фотографії та інші повідомлення не будуть надіслані.</string>
+    <string name="report_selected_response">Відповідь буде надіслано:</string>
+    <string name="report_reason">Причина</string>
+    <string name="report_reason_harmful">Шкідливий або небезпечний</string>
+    <string name="report_reason_hateful">Ненависть або образа</string>
+    <string name="report_reason_sexual">Сексуальний контент</string>
+    <string name="report_reason_violent">Жорстокий вміст</string>
+    <string name="report_reason_deceptive">Оманливе або неправильне</string>
+    <string name="report_reason_other">інше</string>
+    <string name="report_comment">Необов\'язковий коментар</string>
+    <string name="report_send">Відправити звіт</string>
+    <string name="report_sending">Надсилання звіту…</string>
+    <string name="report_sent">Звіт надіслано. дякую</string>
+    <string name="report_error">Не вдалося надіслати звіт. Перевірте підключення та повторіть спробу.</string>
+    <string name="report_unavailable">Звітування тимчасово недоступне в цій збірці.</string>
+    <string name="report_reason_required">Виберіть причину.</string>
 </resources>

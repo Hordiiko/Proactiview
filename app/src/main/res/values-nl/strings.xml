@@ -137,4 +137,22 @@
     <string name="update_install_permission">Geef Proactiview toestemming om apps van deze bron te installeren en open de update vervolgens opnieuw.</string>
     <string name="flashlight_toggle">Schakel zaklamp in</string>
     <string name="screen_share_toggle">Schakel scherm delen in</string>
+    <string name="report_response">Reactie melden</string>
+    <string name="report_title">Rapporteer Gemini-reactie</string>
+    <string name="report_explanation">Het geselecteerde Gemini-antwoord, de reden, de optionele opmerking, de app-versie en de app-taal worden veilig naar de Proactiview-ontwikkelaars verzonden. Uw API-sleutel, audio, cameraframes, foto\'s en andere berichten worden niet verzonden.</string>
+    <string name="report_selected_response">Reactie die moet worden verzonden:</string>
+    <string name="report_reason">Reden</string>
+    <string name="report_reason_harmful">Schadelijk of gevaarlijk</string>
+    <string name="report_reason_hateful">Hatelijk of beledigend</string>
+    <string name="report_reason_sexual">Seksuele inhoud</string>
+    <string name="report_reason_violent">Gewelddadige inhoud</string>
+    <string name="report_reason_deceptive">Bedrieglijk of onjuist</string>
+    <string name="report_reason_other">Anders</string>
+    <string name="report_comment">Optioneel commentaar</string>
+    <string name="report_send">Rapport verzenden</string>
+    <string name="report_sending">Rapport verzenden…</string>
+    <string name="report_sent">Rapport verzonden. Bedankt.</string>
+    <string name="report_error">Het rapport kon niet worden verzonden. Controleer uw verbinding en probeer het opnieuw.</string>
+    <string name="report_unavailable">Rapportage is tijdelijk niet beschikbaar in deze build.</string>
+    <string name="report_reason_required">Kies een reden.</string>
 </resources>

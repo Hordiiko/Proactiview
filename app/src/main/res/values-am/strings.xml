@@ -137,4 +137,22 @@
     <string name="update_install_permission">Proactiview መተግበሪያዎችን ከዚህ ምንጭ እንዲጭን ይፍቀዱ እና ዝመናውን እንደገና ይክፈቱት።</string>
     <string name="flashlight_toggle">የባትሪ ብርሃን ቀያይር</string>
     <string name="screen_share_toggle">ማያ ገጽ ማጋራትን ቀያይር</string>
+    <string name="report_response">ምላሽ ሪፖርት አድርግ</string>
+    <string name="report_title">የጌሚኒ ምላሽ ሪፖርት አድርግ</string>
+    <string name="report_explanation">የተመረጠው የጌሚኒ ምላሽ፣ ምክንያት፣ አማራጭ አስተያየት፣ የመተግበሪያ ሥሪት እና የመተግበሪያ ቋንቋ ደህንነቱ በተጠበቀ ሁኔታ ወደ Proactiview ገንቢዎች ይላካል። የእርስዎ ኤፒአይ ቁልፍ፣ ኦዲዮ፣ የካሜራ ፍሬሞች፣ ፎቶዎች እና ሌሎች መልዕክቶች አይላኩም።</string>
+    <string name="report_selected_response">የሚላከው ምላሽ፡-</string>
+    <string name="report_reason">ምክንያት</string>
+    <string name="report_reason_harmful">ጎጂ ወይም አደገኛ</string>
+    <string name="report_reason_hateful">የጥላቻ ወይም ተሳዳቢ</string>
+    <string name="report_reason_sexual">ወሲባዊ ይዘት</string>
+    <string name="report_reason_violent">የጥቃት ይዘት</string>
+    <string name="report_reason_deceptive">አታላይ ወይም የተሳሳተ</string>
+    <string name="report_reason_other">ሌላ</string>
+    <string name="report_comment">አማራጭ አስተያየት</string>
+    <string name="report_send">ሪፖርት ላክ</string>
+    <string name="report_sending">ሪፖርት በመላክ ላይ…</string>
+    <string name="report_sent">ሪፖርት ተልኳል። አመሰግናለሁ።</string>
+    <string name="report_error">ሪፖርቱ መላክ አልተቻለም። ግንኙነትዎን ይፈትሹ እና እንደገና ይሞክሩ።</string>
+    <string name="report_unavailable">በዚህ ግንባታ ውስጥ ሪፖርት ማድረግ ለጊዜው አይገኝም።</string>
+    <string name="report_reason_required">ምክንያት ምረጥ።</string>
 </resources>
