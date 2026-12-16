@@ -137,4 +137,22 @@
     <string name="update_install_permission">Izinkan Proactiview memasang aplikasi dari sumber ini, lalu buka pembaruan lagi.</string>
     <string name="flashlight_toggle">Aktifkan atau nonaktifkan senter</string>
     <string name="screen_share_toggle">Aktifkan atau nonaktifkan berbagi layar</string>
+    <string name="report_response">Laporkan respons</string>
+    <string name="report_title">Laporkan respons Gemini</string>
+    <string name="report_explanation">Respons Gemini yang dipilih, alasan, komentar opsional, versi dan bahasa aplikasi akan dikirim dengan aman kepada pengembang Proactiview. Kunci API, audio, gambar kamera, foto, dan pesan lain tidak akan dikirim.</string>
+    <string name="report_selected_response">Respons yang akan dikirim:</string>
+    <string name="report_reason">Alasan</string>
+    <string name="report_reason_harmful">Berbahaya</string>
+    <string name="report_reason_hateful">Penuh kebencian atau kasar</string>
+    <string name="report_reason_sexual">Konten seksual</string>
+    <string name="report_reason_violent">Konten kekerasan</string>
+    <string name="report_reason_deceptive">Menyesatkan atau salah</string>
+    <string name="report_reason_other">Lainnya</string>
+    <string name="report_comment">Komentar opsional</string>
+    <string name="report_send">Kirim laporan</string>
+    <string name="report_sending">Mengirim laporan…</string>
+    <string name="report_sent">Laporan terkirim. Terima kasih.</string>
+    <string name="report_error">Laporan tidak dapat dikirim. Periksa koneksi dan coba lagi.</string>
+    <string name="report_unavailable">Pelaporan sementara tidak tersedia dalam versi ini.</string>
+    <string name="report_reason_required">Pilih alasan.</string>
 </resources>

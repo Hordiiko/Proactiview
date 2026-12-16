@@ -65,6 +65,18 @@ struct RootView: View {
                     }
 
                     NavigationLink {
+                        HelpView()
+                    } label: {
+                        HomeNavigationLabel(title: L("home.help"), systemImage: "questionmark.circle")
+                    }
+
+                    NavigationLink {
+                        WhatsNewView()
+                    } label: {
+                        HomeNavigationLabel(title: L("home.whats_new"), systemImage: "sparkles")
+                    }
+
+                    NavigationLink {
                         SettingsView()
                     } label: {
                         HomeNavigationLabel(
@@ -87,6 +99,35 @@ struct RootView: View {
     }
 }
 
+private struct HelpView: View {
+    var body: some View {
+        List {
+            Section(L("help.voice_commands")) {
+                Text(L("help.voice_examples"))
+            }
+            Section(L("help.accessibility")) {
+                Text(L("help.accessibility_text"))
+            }
+            Section(L("help.privacy")) {
+                Text(L("help.search_privacy"))
+            }
+        }
+        .navigationTitle(L("home.help"))
+    }
+}
+
+private struct WhatsNewView: View {
+    var body: some View {
+        List {
+            Text(L("whats_new.share"))
+            Text(L("whats_new.message"))
+            Text(L("whats_new.search"))
+            Text(L("whats_new.accessibility"))
+        }
+        .navigationTitle(L("home.whats_new"))
+    }
+}
+
 private struct HomeNavigationLabel: View {
     let title: String
     let systemImage: String
@@ -106,6 +147,7 @@ private struct CallView: View {
     let startsAutomatically: Bool
     let conversationToContinue: Conversation?
     @State private var didAttemptAutomaticStart = false
+    @State private var showsMessageComposer = false
 #if os(iOS)
     @State private var shakeDetector = ShakeDetector()
 #elseif os(macOS)
@@ -175,6 +217,10 @@ private struct CallView: View {
                 break
             }
         }
+        .sheet(isPresented: $showsMessageComposer) {
+            MessageComposerView()
+                .environmentObject(model)
+        }
 #if os(iOS)
         .onAppear { configureShakeDetector() }
         .onDisappear { shakeDetector.stop() }
@@ -209,6 +255,7 @@ private struct CallView: View {
             case .camera: model.toggleCamera()
             case .photo: Task { await model.takePhoto() }
             case .screen: Task { await model.toggleScreenSharing() }
+            case .disableMedia: Task { await model.disableActiveMedia() }
             case .hangUp: Task { await model.endConversation() }
             }
         }
@@ -320,8 +367,57 @@ private struct CallView: View {
                 )
                 .frame(maxWidth: .infinity, minHeight: 44)
             }
+
+            Button {
+                showsMessageComposer = true
+            } label: {
+                Label(L("call.message_open"), systemImage: "keyboard")
+                    .frame(maxWidth: .infinity, minHeight: 44)
+            }
         }
         .buttonStyle(.bordered)
+    }
+}
+
+private struct MessageComposerView: View {
+    @EnvironmentObject private var model: AppModel
+    @Environment(\.dismiss) private var dismiss
+    @State private var message = ""
+    @State private var isSending = false
+    @FocusState private var isFocused: Bool
+
+    var body: some View {
+        NavigationStack {
+            Form {
+                TextEditor(text: $message)
+                    .frame(minHeight: 160)
+                    .focused($isFocused)
+                    .accessibilityLabel(L("call.message"))
+            }
+            .navigationTitle(L("call.message_open"))
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) {
+                    Button(L("common.cancel")) { dismiss() }
+                }
+                ToolbarItem(placement: .confirmationAction) {
+                    Button(L("call.message_send")) {
+                        isSending = true
+                        Task {
+                            if await model.sendTextMessage(message) { dismiss() }
+                            isSending = false
+                        }
+                    }
+                    .disabled(isSending || message.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+                }
+            }
+        }
+        .task {
+            await model.setTextEntryActive(true)
+            isFocused = true
+        }
+        .onDisappear {
+            Task { await model.setTextEntryActive(false) }
+        }
     }
 }
 
@@ -488,6 +584,16 @@ private struct TranscriptView: View {
             .accessibilityValue(entry.text)
         }
         .navigationTitle(conversation.name)
+        .toolbar {
+            ToolbarItem(placement: .primaryAction) {
+                ShareLink(
+                    item: conversationShareText(conversation),
+                    subject: Text(conversation.name)
+                ) {
+                    Label(L("history.share"), systemImage: "square.and.arrow.up")
+                }
+            }
+        }
         .safeAreaInset(edge: .bottom) {
             HStack {
                 Spacer()
@@ -503,6 +609,12 @@ private struct TranscriptView: View {
             .padding(.vertical, 8)
         }
     }
+}
+
+private func conversationShareText(_ conversation: Conversation) -> String {
+    conversation.transcript.map { entry in
+        "\(entry.gemini ? L("speaker.gemini") : L("speaker.user")): \(entry.text)"
+    }.joined(separator: "\n\n")
 }
 
 private struct SettingsView: View {
@@ -592,6 +704,9 @@ private struct SettingsView: View {
                 Toggle(L("settings.echo_protection"), isOn: $draft.echoProtection)
                 Text(L("settings.echo_protection_info"))
                     .font(.footnote)
+                Toggle(L("settings.allow_google_search"), isOn: $draft.allowGoogleSearch)
+                Text(L("settings.allow_google_search_info"))
+                    .font(.footnote)
             }
 
             Section(L("settings.gestures_section")) {
@@ -610,6 +725,7 @@ private struct SettingsView: View {
                 Toggle("\(L("settings.shortcut_camera_global")), Control+Shift+O", isOn: $draft.globalCameraShortcut)
                 Toggle("\(L("settings.shortcut_photo_global")), Control+Shift+P", isOn: $draft.globalPhotoShortcut)
                 Toggle("\(L("settings.shortcut_screen_global")), Control+Shift+S", isOn: $draft.globalScreenShortcut)
+                Toggle("\(L("settings.shortcut_disable_media_global")), Control+Shift+A", isOn: $draft.globalDisableMediaShortcut)
                 Toggle("\(L("settings.shortcut_hangup_global")), Control+Shift+H", isOn: $draft.globalHangUpShortcut)
 #endif
             }

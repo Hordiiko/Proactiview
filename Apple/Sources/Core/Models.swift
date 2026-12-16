@@ -49,6 +49,7 @@ struct PortableSettings: Codable, Equatable, Sendable {
     var language: String?
     var windowsCameraId: String?
     var echoProtection: Bool?
+    var allowGoogleSearch: Bool?
     var prompts: [String: String]?
 
     init(
@@ -57,6 +58,7 @@ struct PortableSettings: Codable, Equatable, Sendable {
         language: String? = nil,
         windowsCameraId: String? = nil,
         echoProtection: Bool? = nil,
+        allowGoogleSearch: Bool? = nil,
         prompts: [String: String]? = nil
     ) {
         self.apiKey = apiKey
@@ -64,6 +66,7 @@ struct PortableSettings: Codable, Equatable, Sendable {
         self.language = language
         self.windowsCameraId = windowsCameraId
         self.echoProtection = echoProtection
+        self.allowGoogleSearch = allowGoogleSearch
         self.prompts = prompts
     }
 }

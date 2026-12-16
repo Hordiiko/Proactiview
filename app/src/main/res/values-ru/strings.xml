@@ -137,4 +137,22 @@
     <string name="update_install_permission">Разрешите Proactiview установку приложений из этого источника и снова откройте обновление.</string>
     <string name="flashlight_toggle">Переключить фонарик</string>
     <string name="screen_share_toggle">Переключить показ экрана</string>
+    <string name="report_response">Пожаловаться на ответ</string>
+    <string name="report_title">Пожаловаться на ответ Gemini</string>
+    <string name="report_explanation">Выбранный ответ Gemini, причина, необязательный комментарий, версия и язык приложения будут безопасно отправлены разработчикам Proactiview. Ключ API, аудио, кадры камеры, фотографии и другие сообщения не отправляются.</string>
+    <string name="report_selected_response">Отправляемый ответ:</string>
+    <string name="report_reason">Причина</string>
+    <string name="report_reason_harmful">Вредный или опасный</string>
+    <string name="report_reason_hateful">Разжигающий ненависть или оскорбительный</string>
+    <string name="report_reason_sexual">Сексуальный контент</string>
+    <string name="report_reason_violent">Жестокий контент</string>
+    <string name="report_reason_deceptive">Вводящий в заблуждение или неверный</string>
+    <string name="report_reason_other">Другое</string>
+    <string name="report_comment">Необязательный комментарий</string>
+    <string name="report_send">Отправить жалобу</string>
+    <string name="report_sending">Отправка жалобы…</string>
+    <string name="report_sent">Жалоба отправлена. Спасибо.</string>
+    <string name="report_error">Не удалось отправить жалобу. Проверьте подключение и повторите попытку.</string>
+    <string name="report_unavailable">В этой версии отправка жалоб временно недоступна.</string>
+    <string name="report_reason_required">Выберите причину.</string>
 </resources>

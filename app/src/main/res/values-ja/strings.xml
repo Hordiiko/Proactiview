@@ -137,4 +137,22 @@
     <string name="update_install_permission">Proactiview にこの提供元からのインストールを許可し、もう一度更新を開いてください。</string>
     <string name="flashlight_toggle">懐中電灯のオンとオフを切り替える</string>
     <string name="screen_share_toggle">画面共有のオンとオフを切り替える</string>
+    <string name="report_response">回答を報告</string>
+    <string name="report_title">Gemini の回答を報告</string>
+    <string name="report_explanation">選択した Gemini の回答、理由、任意のコメント、アプリのバージョンと言語が Proactiview の開発者へ安全に送信されます。API キー、音声、カメラ画像、写真、その他のメッセージは送信されません。</string>
+    <string name="report_selected_response">送信する回答:</string>
+    <string name="report_reason">理由</string>
+    <string name="report_reason_harmful">有害または危険</string>
+    <string name="report_reason_hateful">差別的または侮辱的</string>
+    <string name="report_reason_sexual">性的な内容</string>
+    <string name="report_reason_violent">暴力的な内容</string>
+    <string name="report_reason_deceptive">誤解を招く、または不正確</string>
+    <string name="report_reason_other">その他</string>
+    <string name="report_comment">任意のコメント</string>
+    <string name="report_send">報告を送信</string>
+    <string name="report_sending">報告を送信中…</string>
+    <string name="report_sent">報告を送信しました。ありがとうございます。</string>
+    <string name="report_error">報告を送信できませんでした。接続を確認して再試行してください。</string>
+    <string name="report_unavailable">このバージョンでは報告機能を一時的に利用できません。</string>
+    <string name="report_reason_required">理由を選択してください。</string>
 </resources>

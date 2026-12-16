@@ -140,4 +140,22 @@
     <string name="update_install_permission">Allow Proactiview to install apps from this source, then open the update again.</string>
     <string name="flashlight_toggle">Toggle flashlight</string>
     <string name="screen_share_toggle">Toggle screen sharing</string>
+    <string name="report_response">Report response</string>
+    <string name="report_title">Report Gemini response</string>
+    <string name="report_explanation">The selected Gemini response, reason, optional comment, app version, and app language will be sent securely to the Proactiview developers. Your API key, audio, camera frames, photos, and other messages will not be sent.</string>
+    <string name="report_selected_response">Response to be sent:</string>
+    <string name="report_reason">Reason</string>
+    <string name="report_reason_harmful">Harmful or dangerous</string>
+    <string name="report_reason_hateful">Hateful or abusive</string>
+    <string name="report_reason_sexual">Sexual content</string>
+    <string name="report_reason_violent">Violent content</string>
+    <string name="report_reason_deceptive">Deceptive or incorrect</string>
+    <string name="report_reason_other">Other</string>
+    <string name="report_comment">Optional comment</string>
+    <string name="report_send">Send report</string>
+    <string name="report_sending">Sending report…</string>
+    <string name="report_sent">Report sent. Thank you.</string>
+    <string name="report_error">The report could not be sent. Check your connection and try again.</string>
+    <string name="report_unavailable">Reporting is temporarily unavailable in this build.</string>
+    <string name="report_reason_required">Choose a reason.</string>
 </resources>

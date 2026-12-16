@@ -31,6 +31,7 @@ final class AppModel: ObservableObject {
     private let transport = GeminiLiveTransport()
     private let audio = LiveAudioEngine()
     private let callSounds = CallSoundPlayer()
+    private let webSearch = WebSearchService()
     private lazy var camera = LiveCameraController()
     #if os(macOS)
     private let screenCapture = MacScreenCaptureController()
@@ -44,7 +45,8 @@ final class AppModel: ObservableObject {
     private var connectionCuePlayed = false
     private var voicePreviewPlayer: AVAudioPlayer?
     private var voicePreviewGeneration = UUID()
-    private var shakeRestoreState: (microphone: Bool, camera: Bool, light: Bool)?
+    private var shakeRestoreState: (microphone: Bool, camera: Bool, screen: Bool, light: Bool)?
+    private var textEntryVideoRestoreState: (camera: Bool, screen: Bool)?
 
     init(
         store: ConversationStore = ConversationStore(),
@@ -86,6 +88,7 @@ final class AppModel: ObservableObject {
                 voice: settings.voiceName,
                 language: settings.languageCode,
                 echoProtection: settings.echoProtection,
+                allowGoogleSearch: settings.allowGoogleSearch,
                 prompts: [settings.languageCode: settings.systemInstruction]
             ),
             conversations: conversations
@@ -102,6 +105,7 @@ final class AppModel: ObservableObject {
             var importedSettings = settings
             importedSettings.voiceName = archive.settings.voice ?? ""
             importedSettings.echoProtection = archive.settings.echoProtection ?? false
+            importedSettings.allowGoogleSearch = archive.settings.allowGoogleSearch ?? true
             let importedLanguage = archive.settings.language ?? AppSettings.defaultLanguageCode
             importedSettings.languageCode = AppSettings.supportedLanguageCodes.contains(importedLanguage)
                 ? importedLanguage
@@ -295,7 +299,8 @@ final class AppModel: ObservableObject {
                 videoEnabled: shouldStartCameraForSession || Self.screenSharingIsAvailable,
                 lightControlEnabled: shouldStartCameraForSession && camera.hasTorch,
                 screenSharingAvailable: Self.screenSharingIsAvailable,
-                photoCaptureAvailable: shouldStartCameraForSession
+                photoCaptureAvailable: shouldStartCameraForSession,
+                allowGoogleSearch: settings.allowGoogleSearch
             )
             try await transport.connect(apiKey: key, configuration: configuration)
         } catch {
@@ -334,19 +339,64 @@ final class AppModel: ObservableObject {
         callSounds.play(isMicrophoneEnabled ? .enable : .disable)
     }
 
+    func setTextEntryActive(_ active: Bool) async {
+        if active {
+            guard textEntryVideoRestoreState == nil else { return }
+            textEntryVideoRestoreState = (isCameraEnabled, isScreenSharing)
+            if isCameraEnabled {
+                camera.stop()
+                isCameraEnabled = false
+                isCameraRequestedEnabled = false
+                isLightEnabled = false
+            }
+            #if os(macOS)
+            if isScreenSharing { await screenCapture.stop() }
+            #endif
+            isScreenSharing = false
+            return
+        }
+
+        guard let restore = textEntryVideoRestoreState else { return }
+        textEntryVideoRestoreState = nil
+        #if os(macOS)
+        if restore.screen {
+            await toggleScreenSharing()
+            return
+        }
+        #endif
+        if restore.camera { await applyCameraState(enabled: true) }
+    }
+
+    func sendTextMessage(_ text: String) async -> Bool {
+        let normalized = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !normalized.isEmpty,
+              callState == .connected || callState == .reconnecting else { return false }
+        do {
+            try await transport.sendText(normalized)
+            appendTranscript(gemini: false, text: normalized)
+            return true
+        } catch {
+            presentedError = L("call.message_error")
+            return false
+        }
+    }
+
     func handleShakeGesture() async {
         guard callState == .connecting || callState == .connected || callState == .reconnecting else { return }
         if let restore = shakeRestoreState {
             shakeRestoreState = nil
             if restore.microphone != isMicrophoneEnabled { toggleMicrophone() }
             if restore.camera, !isCameraEnabled { toggleCamera() }
+            #if os(macOS)
+            if restore.screen, !isScreenSharing { await toggleScreenSharing() }
+            #endif
             if restore.light, isCameraEnabled { try? await setLight(enabled: true) }
             AccessibilityAnnouncer.announce(L("call.media_resumed"))
             callSounds.play(.shakeon)
             return
         }
 
-        shakeRestoreState = (isMicrophoneEnabled, isCameraEnabled, isLightEnabled)
+        shakeRestoreState = (isMicrophoneEnabled, isCameraEnabled, isScreenSharing, isLightEnabled)
         if isMicrophoneEnabled { toggleMicrophone() }
         if isCameraEnabled {
             camera.stop()
@@ -354,8 +404,34 @@ final class AppModel: ObservableObject {
             isCameraRequestedEnabled = false
             isLightEnabled = false
         }
+        #if os(macOS)
+        if isScreenSharing {
+            await screenCapture.stop()
+            isScreenSharing = false
+        }
+        #endif
         AccessibilityAnnouncer.announce(L("call.media_paused"))
         callSounds.play(.shakeoff)
+    }
+
+    func disableActiveMedia() async {
+        guard isMicrophoneEnabled || isCameraEnabled || isScreenSharing else { return }
+        if isMicrophoneEnabled {
+            isMicrophoneEnabled = false
+            audio.setCaptureEnabled(false)
+        }
+        if isCameraEnabled {
+            camera.stop()
+            isCameraEnabled = false
+            isCameraRequestedEnabled = false
+            isLightEnabled = false
+        }
+        #if os(macOS)
+        if isScreenSharing { await screenCapture.stop() }
+        #endif
+        isScreenSharing = false
+        callSounds.play(.disable)
+        AccessibilityAnnouncer.announce(L("call.media_disabled"))
     }
 
     func toggleCamera() {
@@ -499,6 +575,7 @@ final class AppModel: ObservableObject {
             callState = .reconnecting
         case let .inputTranscript(text):
             diagnostic("transkrypcja wejścia znaki=\(text.count)")
+            webSearch.hear(text)
             appendTranscript(gemini: false, text: text)
         case let .outputTranscript(text):
             diagnostic("transkrypcja wyjścia znaki=\(text.count)")
@@ -540,6 +617,25 @@ final class AppModel: ObservableObject {
         case let .mediaMetrics(message):
             diagnostic(message)
         case let .toolRequested(call):
+            if call.name == WebSearchService.toolName {
+                guard settings.allowGoogleSearch,
+                      isMicrophoneEnabled,
+                      let query = call.query,
+                      let spokenRequest = call.spokenRequest,
+                      webSearch.authorize(spokenRequest: spokenRequest),
+                      let key = try? keyStore.read(),
+                      !key.isEmpty else {
+                    try? await transport.sendToolResponse(
+                        id: call.id,
+                        name: call.name,
+                        response: ["error": WebSearchService.permissionError]
+                    )
+                    return
+                }
+                let response = await webSearch.search(apiKey: key, query: query)
+                try? await transport.sendToolResponse(id: call.id, name: call.name, response: response)
+                return
+            }
             if call.name == "end_call" {
                 let canEndByVoice = isMicrophoneEnabled
                     && connectionCuePlayed

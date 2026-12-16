@@ -137,4 +137,22 @@
     <string name="update_install_permission">Proactiview کو اس ذریعے سے ایپس انسٹال کرنے کی اجازت دیں اور اپ ڈیٹ پھر کھولیں۔</string>
     <string name="flashlight_toggle">ٹارچ آن یا آف کریں</string>
     <string name="screen_share_toggle">اسکرین شیئرنگ آن یا آف کریں</string>
+    <string name="report_response">جواب کی رپورٹ کریں</string>
+    <string name="report_title">Gemini کے جواب کی رپورٹ کریں</string>
+    <string name="report_explanation">منتخب Gemini جواب، وجہ، اختیاری تبصرہ، ایپ ورژن اور زبان محفوظ طریقے سے Proactiview کے ڈویلپرز کو بھیجے جائیں گے۔ API کلید، آڈیو، کیمرہ فریم، تصاویر اور دیگر پیغامات نہیں بھیجے جائیں گے۔</string>
+    <string name="report_selected_response">بھیجا جانے والا جواب:</string>
+    <string name="report_reason">وجہ</string>
+    <string name="report_reason_harmful">نقصان دہ یا خطرناک</string>
+    <string name="report_reason_hateful">نفرت انگیز یا توہین آمیز</string>
+    <string name="report_reason_sexual">جنسی مواد</string>
+    <string name="report_reason_violent">پرتشدد مواد</string>
+    <string name="report_reason_deceptive">گمراہ کن یا غلط</string>
+    <string name="report_reason_other">دیگر</string>
+    <string name="report_comment">اختیاری تبصرہ</string>
+    <string name="report_send">رپورٹ بھیجیں</string>
+    <string name="report_sending">رپورٹ بھیجی جا رہی ہے…</string>
+    <string name="report_sent">رپورٹ بھیج دی گئی۔ شکریہ۔</string>
+    <string name="report_error">رپورٹ نہیں بھیجی جا سکی۔ کنکشن چیک کر کے دوبارہ کوشش کریں۔</string>
+    <string name="report_unavailable">اس ورژن میں رپورٹنگ عارضی طور پر دستیاب نہیں ہے۔</string>
+    <string name="report_reason_required">ایک وجہ منتخب کریں۔</string>
 </resources>
