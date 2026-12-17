@@ -14,6 +14,12 @@ final class AccessibilityAuditTests: XCTestCase {
     override func setUpWithError() throws {
         continueAfterFailure = false
         app = XCUIApplication()
+        app.launchArguments += [
+            "-AppleLanguages",
+            "(pl)",
+            "-AppleLocale",
+            "pl_PL"
+        ]
         app.launch()
     }
 
