@@ -37,14 +37,16 @@ struct RootView: View {
                     }
 
                     NavigationLink {
-                        CallView(startsAutomatically: true)
+                        CallView(startsAutomatically: !isCallActive)
                     } label: {
                         HomeNavigationLabel(
-                            title: L("home.start"),
+                            title: isCallActive ? L("call.title") : L("home.start"),
                             systemImage: "waveform"
                         )
                     }
-                    .accessibilityHint(L("call.start_hint"))
+                    .accessibilityHint(isCallActive
+                        ? model.callState.accessibilityDescription
+                        : L("call.start_hint"))
 
                     NavigationLink {
                         HistoryView(favoritesOnly: false)
@@ -96,6 +98,12 @@ struct RootView: View {
                 Text(model.presentedError ?? "")
             }
         }
+    }
+
+    private var isCallActive: Bool {
+        model.callState == .connecting
+            || model.callState == .connected
+            || model.callState == .reconnecting
     }
 }
 
@@ -204,6 +212,7 @@ private struct CallView: View {
         }
         .padding()
         .navigationTitle(L("call.title"))
+        .navigationBarBackButtonHidden(isActive)
         .task {
             guard startsAutomatically, !didAttemptAutomaticStart else { return }
             didAttemptAutomaticStart = true
@@ -620,6 +629,7 @@ private func conversationShareText(_ conversation: Conversation) -> String {
 private struct SettingsView: View {
     @EnvironmentObject private var model: AppModel
     @State private var apiKey = ""
+    @State private var hasStoredAPIKey = false
     @State private var confirmation = ""
     @State private var showsDeleteConfirmation = false
     @State private var draft = AppSettings()
@@ -630,6 +640,7 @@ private struct SettingsView: View {
     @State private var settingsSaveTask: Task<Void, Never>?
     @State private var showsVoicePicker = false
     @State private var showsLanguagePicker = false
+    @State private var showsShakeSensitivityPicker = false
     @State private var localizationRevision = 0
     @FocusState private var isAPIKeyFocused: Bool
 
@@ -645,25 +656,28 @@ private struct SettingsView: View {
 
                 Link(L("settings.get_key"), destination: URL(string: "https://aistudio.google.com/apikey")!)
 
-                Button(L("settings.delete_key"), role: .destructive) {
-                    showsDeleteConfirmation = true
-                }
-                .frame(minHeight: 44)
-                .confirmationDialog(
-                    L("settings.delete_key_question"),
-                    isPresented: $showsDeleteConfirmation,
-                    titleVisibility: .visible
-                ) {
-                    Button(L("settings.delete_key_confirm"), role: .destructive) {
-                        do {
-                            try model.keyStore.delete()
-                            apiKey = ""
-                            confirmation = L("settings.key_deleted")
-                        } catch {
-                            model.presentedError = error.localizedDescription
-                        }
+                if hasStoredAPIKey {
+                    Button(L("settings.delete_key"), role: .destructive) {
+                        showsDeleteConfirmation = true
                     }
-                    Button(L("common.cancel"), role: .cancel) {}
+                    .frame(minHeight: 44)
+                    .confirmationDialog(
+                        L("settings.delete_key_question"),
+                        isPresented: $showsDeleteConfirmation,
+                        titleVisibility: .visible
+                    ) {
+                        Button(L("settings.delete_key_confirm"), role: .destructive) {
+                            do {
+                                try model.keyStore.delete()
+                                apiKey = ""
+                                hasStoredAPIKey = false
+                                confirmation = L("settings.key_deleted")
+                            } catch {
+                                model.presentedError = error.localizedDescription
+                            }
+                        }
+                        Button(L("common.cancel"), role: .cancel) {}
+                    }
                 }
 
                 if !confirmation.isEmpty {
@@ -712,10 +726,10 @@ private struct SettingsView: View {
             Section(L("settings.gestures_section")) {
 #if os(iOS)
                 Toggle(L("settings.shake_enabled"), isOn: $draft.shakeEnabled)
-                Picker(L("settings.shake_sensitivity"), selection: $draft.shakeSensitivity) {
-                    Text(L("settings.sensitivity_low")).tag(0)
-                    Text(L("settings.sensitivity_standard")).tag(1)
-                    Text(L("settings.sensitivity_high")).tag(2)
+                Button {
+                    showsShakeSensitivityPicker = true
+                } label: {
+                    Text("\(L("settings.shake_sensitivity")): \(shakeSensitivityName)")
                 }
                 .disabled(!draft.shakeEnabled)
 #else
@@ -783,7 +797,9 @@ private struct SettingsView: View {
         }
         .task {
             draft = model.settings
-            apiKey = (try? model.keyStore.read()) ?? ""
+            let storedAPIKey = (try? model.keyStore.read()) ?? ""
+            apiKey = storedAPIKey
+            hasStoredAPIKey = !storedAPIKey.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
             await model.loadAssistantVoices(languageCode: draft.languageCode)
         }
         .onChange(of: draft) { _, newValue in
@@ -821,7 +837,9 @@ private struct SettingsView: View {
                 Task {
                     await model.importArchive(data)
                     draft = model.settings
-                    apiKey = (try? model.keyStore.read()) ?? ""
+                    let storedAPIKey = (try? model.keyStore.read()) ?? ""
+                    apiKey = storedAPIKey
+                    hasStoredAPIKey = !storedAPIKey.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
                     confirmation = L("settings.imported")
                 }
             } catch {
@@ -848,11 +866,22 @@ private struct SettingsView: View {
         .sheet(isPresented: $showsLanguagePicker) {
             LanguagePickerView(selection: $draft.languageCode)
         }
+        .sheet(isPresented: $showsShakeSensitivityPicker) {
+            ShakeSensitivityPickerView(selection: $draft.shakeSensitivity)
+        }
     }
 
     private var selectedVoiceName: String {
         guard !draft.voiceName.isEmpty else { return L("settings.voice_auto") }
         return model.assistantVoices.first(where: { $0.id == draft.voiceName })?.name ?? draft.voiceName
+    }
+
+    private var shakeSensitivityName: String {
+        switch draft.shakeSensitivity {
+        case 0: L("settings.sensitivity_low")
+        case 2: L("settings.sensitivity_high")
+        default: L("settings.sensitivity_standard")
+        }
     }
 
     private func languageName(_ code: String) -> String {
@@ -897,6 +926,7 @@ private struct SettingsView: View {
         do {
             try model.keyStore.save(normalizedKey)
             apiKey = normalizedKey
+            hasStoredAPIKey = true
             confirmation = L("settings.key_saved")
         } catch {
             model.presentedError = error.localizedDescription
@@ -956,6 +986,50 @@ private struct LanguagePickerView: View {
         let locale = Locale(identifier: AppLocalization.languageCode)
         let identifier = code == "pt" ? "pt-BR" : code
         return locale.localizedString(forIdentifier: identifier)?.capitalized(with: locale) ?? identifier
+    }
+}
+
+private struct ShakeSensitivityPickerView: View {
+    @Environment(\.dismiss) private var dismiss
+    @Binding var selection: Int
+
+    var body: some View {
+        NavigationStack {
+            List {
+                ForEach(0..<3, id: \.self) { value in
+                    Button {
+                        selection = value
+                        dismiss()
+                    } label: {
+                        HStack {
+                            Text(sensitivityName(value))
+                            Spacer()
+                            if selection == value {
+                                Image(systemName: "checkmark")
+                                    .accessibilityHidden(true)
+                            }
+                        }
+                    }
+                    .accessibilityValue(selection == value
+                        ? L("settings.voice_selected")
+                        : "")
+                }
+            }
+            .navigationTitle(L("settings.shake_sensitivity"))
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) {
+                    Button(L("common.back")) { dismiss() }
+                }
+            }
+        }
+    }
+
+    private func sensitivityName(_ value: Int) -> String {
+        switch value {
+        case 0: L("settings.sensitivity_low")
+        case 2: L("settings.sensitivity_high")
+        default: L("settings.sensitivity_standard")
+        }
     }
 }
 
@@ -1020,6 +1094,24 @@ private struct VoicePickerView: View {
 private struct BackButtonTitleConfigurator: UIViewControllerRepresentable {
     let title: String
 
+    final class Coordinator {
+        weak var previousController: UIViewController?
+        var originalTitle: String?
+        var originalDisplayMode: UINavigationItem.BackButtonDisplayMode = .default
+        var appliedTitle: String?
+
+        func restore() {
+            guard let previousController,
+                  previousController.navigationItem.backButtonTitle == appliedTitle else { return }
+            previousController.navigationItem.backButtonTitle = originalTitle
+            previousController.navigationItem.backButtonDisplayMode = originalDisplayMode
+        }
+    }
+
+    func makeCoordinator() -> Coordinator {
+        Coordinator()
+    }
+
     func makeUIViewController(context: Context) -> UIViewController {
         UIViewController()
     }
@@ -1031,9 +1123,20 @@ private struct BackButtonTitleConfigurator: UIViewControllerRepresentable {
             let previousController = navigationController.viewControllers[
                 navigationController.viewControllers.count - 2
             ]
+            if context.coordinator.previousController !== previousController {
+                context.coordinator.restore()
+                context.coordinator.previousController = previousController
+                context.coordinator.originalTitle = previousController.navigationItem.backButtonTitle
+                context.coordinator.originalDisplayMode = previousController.navigationItem.backButtonDisplayMode
+            }
+            context.coordinator.appliedTitle = title
             previousController.navigationItem.backButtonTitle = title
             previousController.navigationItem.backButtonDisplayMode = .default
         }
+    }
+
+    static func dismantleUIViewController(_ controller: UIViewController, coordinator: Coordinator) {
+        coordinator.restore()
     }
 }
 #endif
