@@ -79,7 +79,7 @@ if release_notes_path && File.file?(release_notes_path)
     valid_builds.each do |build|
       build_id = build.fetch("id")
       localizations = JSON.parse(request(:get, "/v1/builds/#{build_id}/betaBuildLocalizations?limit=200").body).fetch("data")
-      localization = localizations.find { |item| item.dig("attributes", "locale") == "pl-PL" }
+      localization = localizations.find { |item| item.dig("attributes", "locale") == "pl" }
 
       if localization
         localization_id = localization.fetch("id")
@@ -94,7 +94,7 @@ if release_notes_path && File.file?(release_notes_path)
         request(:post, "/v1/betaBuildLocalizations", {
           data: {
             type: "betaBuildLocalizations",
-            attributes: { locale: "pl-PL", whatsNew: release_notes },
+            attributes: { locale: "pl", whatsNew: release_notes },
             relationships: { build: { data: { type: "builds", id: build_id } } }
           }
         })
