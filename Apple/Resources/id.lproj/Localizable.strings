@@ -178,3 +178,6 @@
 "whats_new.message" = "Tulis pesan";
 "whats_new.search" = "Setelan kini menyediakan opsi untuk mengizinkan penelusuran Google. Menonaktifkan opsi ini dapat membantu Anda menerima jawaban lebih cepat dalam percakapan baru.";
 "whats_new.accessibility" = "Di riwayat atau favorit, gunakan tindakan pembaca layar atau sentuh lama percakapan. Anda dapat melanjutkan, mengganti nama, membagikan, mengatur favorit, menghapus, atau memilih beberapa percakapan.";
+"home.capture_open" = "Buka gambar yang disimpan";
+"capture.open_error" = "Folder tidak dapat dibuka atau diubah.";
+"capture.empty" = "Belum ada gambar yang diambil.";

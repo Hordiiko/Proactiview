@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Ang camera dili magamit.";
 "call.camera_config_error" = "Dili ma-set up ang camera.";
 "call.light_unavailable" = "Ang flashlight dili magamit alang sa pinili nga camera.";
+"home.capture_open" = "Ablihi ang nakuha nga mga hulagway";
+"capture.open_error" = "Dili maabli o mausab ang capture folder.";
+"capture.empty" = "Walay nakuhang mga hulagway.";

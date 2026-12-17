@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Kaamera pole saadaval.";
 "call.camera_config_error" = "Kaamerat ei saanud seadistada.";
 "call.light_unavailable" = "Taskulamp pole valitud kaamera jaoks saadaval.";
+"home.capture_open" = "Avage jäädvustatud pildid";
+"capture.open_error" = "Jäädvustamiskausta ei saanud avada ega muuta.";
+"capture.empty" = "Jäädvustatud pilte pole.";

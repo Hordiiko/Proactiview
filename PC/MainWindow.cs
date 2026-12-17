@@ -254,6 +254,7 @@ internal sealed partial class MainWindow : Window
         content.Children.Add(Button("history", () => ShowHistory(false)));
         content.Children.Add(Button("favorites", () => ShowHistory(true)));
         content.Children.Add(settingsButton);
+        content.Children.Add(Button("capture_open", OpenCaptures));
         content.Children.Add(Button("help", ShowHelp));
         Display(Scroll(content), settings.ApiKey.Length != 0 ? start : settingsButton, null);
         escape = null;

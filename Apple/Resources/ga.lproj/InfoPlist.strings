@@ -2,3 +2,4 @@
 "NSCameraUsageDescription" = "Úsáideann Proactiview an ceamara ionas gur féidir le Gemini cur síos a dhéanamh ar do thimpeallacht.";
 "NSPhotoLibraryAddUsageDescription" = "Sábhálann Proactiview na grianghraif a ghlacann tú le linn comhrá ar an albam Proactiview.";
 "NSScreenCaptureUsageDescription" = "Roinneann Proactiview do scáileán le Gemini chun cabhrú leat aipeanna a úsáid agus cur síos a dhéanamh ar a bhfuil le feiceáil.";
+"NSPhotoLibraryUsageDescription" = "Oscail íomhánna gafa";

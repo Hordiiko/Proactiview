@@ -178,3 +178,6 @@
 "whats_new.message" = "Nachricht schreiben";
 "whats_new.search" = "In den Einstellungen lässt sich jetzt die Google-Suche erlauben. Wenn Sie diese Option deaktivieren, erhalten Sie in neuen Gesprächen möglicherweise schneller Antworten.";
 "whats_new.accessibility" = "Nutze im Verlauf oder in den Favoriten die Screenreader-Aktionen oder halte ein Gespräch gedrückt. Du kannst es fortsetzen, umbenennen, teilen, als Favorit markieren, löschen oder mehrere auswählen.";
+"home.capture_open" = "Gespeicherte Bilder öffnen";
+"capture.open_error" = "Der Ordner konnte nicht geöffnet oder geändert werden.";
+"capture.empty" = "Keine aufgenommenen Bilder.";

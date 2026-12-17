@@ -31,6 +31,7 @@ final class AccessibilityAuditTests: XCTestCase {
         XCTAssertTrue(start.waitForExistence(timeout: 5))
         XCTAssertTrue(historia.exists)
         XCTAssertTrue(ustawienia.exists)
+        XCTAssertTrue(app.buttons["Otwórz zapisane zdjęcia i zrzuty"].exists)
         XCTAssertTrue(start.isHittable)
         XCTAssertTrue(historia.isHittable)
         XCTAssertTrue(ustawienia.isHittable)

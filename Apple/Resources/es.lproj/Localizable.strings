@@ -178,3 +178,6 @@
 "whats_new.message" = "Escribir un mensaje";
 "whats_new.search" = "Los ajustes ahora permiten activar o desactivar las búsquedas en Google. Si desactivas esta opción, es posible que recibas respuestas más rápido en las conversaciones nuevas.";
 "whats_new.accessibility" = "En Historial o Favoritos, usa las acciones del lector de pantalla o mantén pulsada una conversación. Puedes continuarla, cambiarle el nombre, compartirla, gestionar favoritos, borrarla o seleccionar varias.";
+"home.capture_open" = "Abrir fotos y capturas";
+"capture.open_error" = "No se pudo abrir o cambiar la carpeta.";
+"capture.empty" = "No hay imágenes capturadas.";

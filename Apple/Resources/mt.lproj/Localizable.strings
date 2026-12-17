@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Il-kamera mhix disponibbli.";
 "call.camera_config_error" = "Ma setgħetx twaqqaf il-kamera.";
 "call.light_unavailable" = "Il-flashlight mhix disponibbli għall-kamera magħżula.";
+"home.capture_open" = "Iftaħ immaġini maqbuda";
+"capture.open_error" = "Ma setgħetx tiftaħ jew tibdel il-folder tal-qbid.";
+"capture.empty" = "Ma hemmx immaġnijiet maqbuda.";

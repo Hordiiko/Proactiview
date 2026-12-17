@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Kamera tidak tersedia.";
 "call.camera_config_error" = "Tidak dapat menyediakan kamera.";
 "call.light_unavailable" = "Lampu suluh tidak tersedia untuk kamera yang dipilih.";
+"home.capture_open" = "Buka imej yang ditangkap";
+"capture.open_error" = "Tidak dapat membuka atau menukar folder tangkapan.";
+"capture.empty" = "Tiada imej yang dirakam.";

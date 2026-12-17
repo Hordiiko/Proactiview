@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "دوربین در دسترس نیست.";
 "call.camera_config_error" = "دوربین راه اندازی نشد.";
 "call.light_unavailable" = "چراغ قوه برای دوربین انتخابی در دسترس نیست.";
+"home.capture_open" = "باز کردن تصاویر گرفته شده";
+"capture.open_error" = "باز کردن یا تغییر پوشه ضبط ممکن نیست.";
+"capture.empty" = "هیچ تصویری گرفته نشده است.";

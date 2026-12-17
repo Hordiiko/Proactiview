@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "相機不可用。";
 "call.camera_config_error" = "無法設定相機。";
 "call.light_unavailable" = "所選相機無法使用手電筒。";
+"home.capture_open" = "打開捕捉的影像";
+"capture.open_error" = "無法開啟或變更捕獲資料夾。";
+"capture.empty" = "沒有拍攝的影像。";

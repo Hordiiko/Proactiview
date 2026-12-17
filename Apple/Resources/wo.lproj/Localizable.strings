@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Kameraa bi amul.";
 "call.camera_config_error" = "Mënu ñu defar kameraa bi.";
 "call.light_unavailable" = "Lamp-tors bi amul ci kamera biñ tànn.";
+"home.capture_open" = "Ubbi nataal yiñ jàpp";
+"capture.open_error" = "Mënu ñu ubbi wala soppi dosiye biñ jàpp.";
+"capture.empty" = "Amul nataal bu ñu jël.";

@@ -15,7 +15,7 @@ If a device is unavailable, check the permissions for desktop apps in Windows pr
 
 Enter a message in **Message to Gemini** during a call. Press Enter or select **Send**.
 
-With the camera on, select **Take photo** or press **Ctrl+Shift+P**. You can also say “Take a photo and name it letter,” “Take a photo when my whole face is in frame,” or “Take a screenshot.” A sound confirms the save. Photo filenames begin with `img`, and screenshot filenames begin with `screen`. Settings lets you control automatic descriptions and date and time separately. The default folder is **Pictures/Proactiview**. Open it or choose a different folder in Settings.
+With the camera on, select **Take photo** or press **Ctrl+Shift+P**. You can also say “Take a photo and name it letter,” “Take a photo when my whole face is in frame,” or “Take a screenshot.” A sound confirms the save. Photo filenames begin with `img`, and screenshot filenames begin with `screen`. Settings lets you control automatic descriptions and date and time separately. The default folder is **Pictures/Proactiview**. Select **Open captured images** on the home screen to open it. Use Settings to choose a different folder.
 
 Proactiview checks GitHub at startup and downloads verified updates. **Open update** opens the ZIP. Close the app before replacing the executable in the same folder as your `settings.json`.
 

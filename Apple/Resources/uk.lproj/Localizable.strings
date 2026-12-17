@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Камера недоступна.";
 "call.camera_config_error" = "Не вдалося налаштувати камеру.";
 "call.light_unavailable" = "Ліхтарик недоступний для вибраної камери.";
+"home.capture_open" = "Відкрийте зроблені зображення";
+"capture.open_error" = "Не вдалося відкрити або змінити папку запису.";
+"capture.empty" = "Немає збережених знімків.";

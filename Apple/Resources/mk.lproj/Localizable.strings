@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Камерата е недостапна.";
 "call.camera_config_error" = "Не може да се постави камерата.";
 "call.light_unavailable" = "Батериската ламба е недостапна за избраната камера.";
+"home.capture_open" = "Отворете ги снимените слики";
+"capture.open_error" = "Не може да се отвори или промени папката за снимање.";
+"capture.empty" = "Нема снимени слики.";

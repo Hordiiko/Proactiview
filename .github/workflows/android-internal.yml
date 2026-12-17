@@ -49,7 +49,6 @@ jobs:
           PROACTIVIEW_UPLOAD_KEY_ALIAS: proactiview-upload
           PROACTIVIEW_UPLOAD_KEY_PASSWORD: ${{ secrets.ANDROID_UPLOAD_KEY_PASSWORD }}
           PROACTIVIEW_REPORT_ENDPOINT: ${{ vars.PROACTIVIEW_REPORT_ENDPOINT }}
-          PROACTIVIEW_PLAY_DISTRIBUTION: "true"
         shell: bash
         run: |
           version_args=()

@@ -2,3 +2,4 @@
 "NSCameraUsageDescription" = "Proactiview ले क्यामेरा प्रयोग गर्दछ त्यसैले Gemini ले तपाईंको परिवेशको वर्णन गर्न सक्छ।";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview ले Proactiview एल्बममा कुराकानीको क्रममा खिच्ने तस्बिरहरू बचत गर्छ।";
 "NSScreenCaptureUsageDescription" = "Proactiview ले तपाइँलाई एपहरू प्रयोग गर्न र देखिने कुराहरू वर्णन गर्न मद्दत गर्न Gemini सँग तपाइँको स्क्रिन साझा गर्दछ।";
+"NSPhotoLibraryUsageDescription" = "खिचिएका तस्बिरहरू खोल्नुहोस्";

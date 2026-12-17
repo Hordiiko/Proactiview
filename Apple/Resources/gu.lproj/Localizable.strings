@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "કૅમેરો અનુપલબ્ધ છે.";
 "call.camera_config_error" = "કૅમેરા સેટ કરી શકાયો નથી.";
 "call.light_unavailable" = "પસંદ કરેલ કેમેરા માટે ફ્લેશલાઇટ અનુપલબ્ધ છે.";
+"home.capture_open" = "કેપ્ચર કરેલી છબીઓ ખોલો";
+"capture.open_error" = "કેપ્ચર ફોલ્ડર ખોલી અથવા બદલી શકાયું નથી.";
+"capture.empty" = "કોઈ છબી લેવામાં આવી નથી.";

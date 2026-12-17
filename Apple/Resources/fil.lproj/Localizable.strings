@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Hindi available ang camera.";
 "call.camera_config_error" = "Hindi ma-set up ang camera.";
 "call.light_unavailable" = "Hindi available ang flashlight para sa napiling camera.";
+"home.capture_open" = "Buksan ang mga nakunan na larawan";
+"capture.open_error" = "Hindi mabuksan o mapalitan ang capture folder.";
+"capture.empty" = "Walang nakuhang larawan.";

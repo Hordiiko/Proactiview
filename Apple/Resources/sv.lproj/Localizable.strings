@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Kameran är inte tillgänglig.";
 "call.camera_config_error" = "Det gick inte att ställa in kameran.";
 "call.light_unavailable" = "Ficklampan är inte tillgänglig för den valda kameran.";
+"home.capture_open" = "Öppna tagna bilder";
+"capture.open_error" = "Det gick inte att öppna eller ändra inspelningsmappen.";
+"capture.empty" = "Inga bilder har tagits.";

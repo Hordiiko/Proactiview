@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Kamera ne berdest e.";
 "call.camera_config_error" = "Nikare kamerayê saz bike.";
 "call.light_unavailable" = "Ronahî ji bo kameraya hilbijartî ne berdest e.";
+"home.capture_open" = "Wêneyên hatine girtin vekin";
+"capture.open_error" = "Nekarî peldanka girtinê veke an biguherîne.";
+"capture.empty" = "Wêneyên girtî tune ne.";

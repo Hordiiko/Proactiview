@@ -180,3 +180,6 @@
 "whats_new.message" = "Write a message to Gemini during a call.";
 "whats_new.search" = "Search Google by voice and control searching in Settings.";
 "whats_new.accessibility" = "Improved screen-reader actions and quieter status announcements.";
+"home.capture_open" = "Open captured images";
+"capture.open_error" = "Could not open or change the capture folder.";
+"capture.empty" = "No captured images.";

@@ -178,3 +178,6 @@
 "whats_new.message" = "撰写消息";
 "whats_new.search" = "现在可在设置中允许或禁用 Google 搜索。关闭此选项后，您在新对话中可能会更快收到回复。";
 "whats_new.accessibility" = "在历史或收藏中，使用屏幕阅读器的操作菜单或长按一段对话。可以继续、重命名、分享、管理收藏、删除或多选。";
+"home.capture_open" = "打开已保存的图片";
+"capture.open_error" = "无法打开或更改图片文件夹。";
+"capture.empty" = "没有拍摄的图像。";

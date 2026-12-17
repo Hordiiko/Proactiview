@@ -9,7 +9,7 @@ Proactiview is an Android, Windows, iPhone, iPad, and Mac app for live voice con
 
 Install the APK on Android 8.0 or later. On Windows, extract the ZIP to a writable folder and run `Proactiview.exe`. The Windows package includes .NET.
 
-The Android and Windows GitHub builds check for updates at startup. They download a newer release in the background and verify the file against the SHA-256 digest published by GitHub. Open the downloaded update from the app. On Android, the system installer asks for confirmation. On Windows, close Proactiview and extract the ZIP into the existing app folder to keep your `settings.json` there.
+The Windows GitHub build checks for updates at startup. It downloads a newer release in the background and verifies the file against the SHA-256 digest published by GitHub. Open the downloaded update from the app, close Proactiview, and extract the ZIP into the existing app folder to keep your `settings.json` there.
 
 ## Start a conversation
 
@@ -23,11 +23,11 @@ On Android and Windows, **Share conversation** sends the saved transcript as pla
 
 To type during a call, choose **Write a message** under **More conversation controls** on Android. You can also use its screen reader action. Android pauses camera or screen video while the message editor is open. On Windows, use **Message to Gemini** in the call screen and press Enter or **Send**.
 
-During an Android or Windows call, say “Search the web for where I can buy something like this.” Gemini can use a description of the item in the camera view to search for it. Help shows an example in your interface language. Clear **Allow Google Search** in Settings and save to turn off searching in new conversations. This may reduce the time it takes to receive a reply.
+During an Android or Windows call, say “Search the web for where I can buy something like this.” Gemini can use a description of the item in the camera view to search for it. Help shows an example in your interface language. Clear **Allow Google Search** in Settings to turn off searching in new conversations. On Windows, select **Save** to apply the change. This may reduce the time it takes to receive a reply.
 
 To get a notification when something changes in the live view, say “Tell me when the screen lights up.” The system instruction asks Gemini to watch silently and speak once it sees the change.
 
-In Settings, **Choose voice** shows Gemini voices tagged for the app language. Selecting a voice plays a sample. Proactiview caches voice samples and the voice list on the device for up to seven days. Use **Save** to keep your choice. Each interface language has its own system instruction. Settings also lets you open Google AI Studio billing. The optional echo protection pauses microphone transmission while Gemini speaks.
+In Settings, **Choose voice** shows Gemini voices tagged for the app language. Selecting a voice plays a sample. Proactiview caches voice samples and the voice list on the device for up to seven days. Android saves Settings changes automatically. On Windows, select **Save** to keep your choice. Each interface language has its own system instruction. Settings also lets you open Google AI Studio billing. The optional echo protection pauses microphone transmission while Gemini speaks.
 
 The app interface covers all 96 language entries in the Gemini 4 Live language table, with a shared English translation for regional English variants. [Gemini 4 Live language support](https://aistudio.google.com/docs/live-api/capabilities#supported-languages)
 
@@ -48,7 +48,7 @@ You can switch to another app during a call. On Android, the Proactiview notific
 
 With the camera on, select **Take photo** during a call. On Android it is under **More conversation controls** and in the TalkBack actions for that button. The app’s menu keeps the selected control in place after a toggle. With the microphone on, try “Take a photo and name it letter,” “Take a photo when my whole face is in frame,” or “Take a screenshot.” Android asks for permission if the screen is not already shared. A name you say is kept when automatic naming is off.
 
-A sound confirms that the image was saved. On Android and Windows, photo filenames begin with `img`, and screenshot filenames begin with `screen`. Settings has separate switches for automatic descriptions and the date and time in names. Both are on by default. Settings also lets you open the folder in the system file manager or choose a different folder. The default is **Pictures/Proactiview**. On Android, Settings displays the shared storage path, typically `/storage/emulated/0/Pictures/Proactiview`. On Android 8 and 9, allow storage access to save to the default folder. Photos use the camera feed, which is around 640 × 480 on Android and has a longest side of up to 640 pixels on Windows. Screenshots are saved as JPEGs with a longest side of up to 1280 pixels. iPhone and iPad save photos to the photo library. Mac saves them in **Pictures/Proactiview**.
+A sound confirms that the image was saved. On Android and Windows, photo filenames begin with `img`, and screenshot filenames begin with `screen`. Settings has separate switches for automatic descriptions and the date and time in names. Both are on by default. Select **Open captured images** on the home screen to open the folder. You can choose a different folder in Settings on Android and Windows. The default is **Pictures/Proactiview**. On Android, Settings displays the shared storage path, typically `/storage/emulated/0/Pictures/Proactiview`. On Android 8 and 9, allow storage access to save to the default folder. Photos use the camera feed, which is around 640 × 480 on Android and has a longest side of up to 640 pixels on Windows. Screenshots are saved as JPEGs with a longest side of up to 1280 pixels. On iPhone and iPad, **Open captured images** shows Proactiview captures from the Photos library when access is allowed. On Mac, it opens **Pictures/Proactiview** in Finder.
 
 ## Shortcuts and keyboard controls
 

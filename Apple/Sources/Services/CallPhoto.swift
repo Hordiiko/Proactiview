@@ -11,13 +11,31 @@ enum CallPhoto {
         #if os(iOS)
         return try await saveToPhotoLibrary(jpeg, fileName: name)
         #else
-        let pictures = FileManager.default.urls(for: .picturesDirectory, in: .userDomainMask)[0]
-        let directory = pictures.appendingPathComponent("Proactiview", isDirectory: true)
-        try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
+        let directory = try captureDirectory()
         try jpeg.write(to: directory.appendingPathComponent(name), options: [.atomic])
         return Result(fileName: name, location: "Pictures/Proactiview")
         #endif
     }
+
+    #if os(macOS)
+    static func captureDirectory() throws -> URL {
+        let pictures = try FileManager.default.url(
+            for: .picturesDirectory, in: .userDomainMask, appropriateFor: nil, create: true
+        )
+        let directory = pictures.appendingPathComponent("Proactiview", isDirectory: true)
+        try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
+        return directory
+    }
+    #endif
+
+    #if os(iOS)
+    static func isCapture(_ fileName: String) -> Bool {
+        fileName.range(
+            of: #"^Proactiview-[0-9]{8}-[0-9]{6}-[A-Fa-f0-9]{8}\.jpg$"#,
+            options: .regularExpression
+        ) != nil
+    }
+    #endif
 
     private static func fileTimestamp() -> String {
         let formatter = DateFormatter()

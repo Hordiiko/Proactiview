@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "کیمره شتون نلري.";
 "call.camera_config_error" = "کیمره جوړه نشوه.";
 "call.light_unavailable" = "د ټاکل شوي کیمرې لپاره فلش لائټ شتون نلري.";
+"home.capture_open" = "نیول شوي عکسونه خلاص کړئ";
+"capture.open_error" = "د کیپچر فولډر خلاص یا بدل نشو.";
+"capture.empty" = "هېڅ انځور نه دی اخیستل شوی.";

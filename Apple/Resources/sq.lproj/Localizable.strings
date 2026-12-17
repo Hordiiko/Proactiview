@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Kamera është e padisponueshme.";
 "call.camera_config_error" = "Kamera nuk mund të konfigurohej.";
 "call.light_unavailable" = "Elektrik dore nuk disponohet për kamerën e zgjedhur.";
+"home.capture_open" = "Hapni imazhet e kapura";
+"capture.open_error" = "Dosja e fotografimit nuk mund të hapej ose ndryshohej.";
+"capture.empty" = "Nuk ka imazhe të kapura.";

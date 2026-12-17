@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "कॅमेरा अनुपलब्ध आहे.";
 "call.camera_config_error" = "कॅमेरा सेट करू शकलो नाही.";
 "call.light_unavailable" = "निवडलेल्या कॅमेऱ्यासाठी फ्लॅशलाइट अनुपलब्ध आहे.";
+"home.capture_open" = "कॅप्चर केलेल्या प्रतिमा उघडा";
+"capture.open_error" = "कॅप्चर फोल्डर उघडणे किंवा बदलणे शक्य नाही.";
+"capture.empty" = "कोणतीही प्रतिमा घेतलेली नाही.";

@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Kaamirada lama heli karo";
 "call.camera_config_error" = "Waa la dejin kari waayay kamarada";
 "call.light_unavailable" = "Tooshku uma heli karo kamarada la doortay.";
+"home.capture_open" = "Fur sawirada la qabtay";
+"capture.open_error" = "Ma furi karo ama ma beddeli karo galka qabashada";
+"capture.empty" = "Ma jiraan sawirro la qaaday.";

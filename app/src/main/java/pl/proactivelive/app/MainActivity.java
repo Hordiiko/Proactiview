@@ -30,11 +30,12 @@ import android.os.Handler;
 import android.os.IBinder;
 import android.os.Looper;
 import android.os.LocaleList;
-import android.os.SystemClock;
 import android.provider.DocumentsContract;
+import android.text.Editable;
 import android.text.InputType;
 import android.text.SpannableString;
 import android.text.Spanned;
+import android.text.TextWatcher;
 import android.text.method.LinkMovementMethod;
 import android.text.style.URLSpan;
 import android.util.DisplayMetrics;
@@ -77,9 +78,7 @@ import java.util.UUID;
 import java.util.concurrent.Callable;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
-import java.util.function.BooleanSupplier;
 import java.util.function.Consumer;
-import java.util.function.Supplier;
 import java.util.regex.Pattern;
 
 public final class MainActivity extends Activity implements ActiveCall.Listener {
@@ -118,8 +117,6 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private enum Screen { HOME, WELCOME, SETTINGS, CALL, HISTORY, CONVERSATION, HELP, WHATS_NEW }
     private enum ButtonStyle { PRIMARY, SECONDARY, DANGER }
 
-    private record SettingsValues(String voice, String instruction, boolean echoProtection,
-                                  boolean allowGoogleSearch, boolean shakeEnabled, int sensitivity) {}
     private record HistoryAction(int id, int label, Runnable handler) {}
     private record CallOption(int id, int actionLabel, int menuLabel, boolean enabled, Runnable action) {}
     private record TranscriptView(View root, TextView text) {}
@@ -152,11 +149,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private String screenShareRequest;
     private boolean screenshotRequest;
     private Intent pendingScreenConsent;
-    private String captureFolderDraft;
     private TextView captureFolderPath;
-    private ReleaseUpdater.Download downloadedUpdate;
-    private long checkedForUpdateAt = -1;
-    private Button updateButton;
     private String installedVersion = "";
     private boolean releaseNotesPending;
     private boolean automaticReleaseNotes;
@@ -197,12 +190,10 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private boolean selectingHistory;
     private boolean historyBusy;
     private boolean backupBusy;
-    private boolean settingsSaving;
-    private BooleanSupplier settingsDirty;
-    private final Map<String, String> promptDrafts = new LinkedHashMap<>();
-    private Runnable capturePromptDraft;
-    private Consumer<Boolean> saveSettings;
-    private AlertDialog settingsConfirmation;
+    private Runnable flushSettingsKey;
+    private Runnable delayedKeySave;
+    private boolean leavingSettings;
+    private boolean settingsKeySaveFailed;
     private Dialog voicePicker;
     private boolean visible;
     private boolean destroyed;
@@ -260,16 +251,6 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 return;
             }
             if (Screen.SETTINGS.name().equals(savedScreen)) {
-                captureFolderDraft = state.getString("captureFolderDraft");
-                Bundle drafts = state.getBundle("promptDrafts");
-                if (drafts != null) {
-                    for (String language : drafts.keySet()) {
-                        String draft = drafts.getString(language);
-                        if (draft != null && !language.isEmpty() && PortableBackup.supportsLanguage(language)) {
-                            promptDrafts.put(language, draft);
-                        }
-                    }
-                }
                 String conversationId = state.getString("pendingConversationId");
                 if (conversationId != null) {
                     pendingConversation = new HistoryStore.Conversation(
@@ -333,22 +314,9 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     @Override
     protected void onPostResume() {
         super.onPostResume();
-        checkForUpdate();
         applyScreenConsent();
         if (callPermissionsReady) connect();
         processShortcut();
-    }
-
-    private void checkForUpdate() {
-        if (BuildConfig.PLAY_DISTRIBUTION) return;
-        long now = SystemClock.elapsedRealtime();
-        if (checkedForUpdateAt >= 0 && now - checkedForUpdateAt < 15 * 60_000) return;
-        checkedForUpdateAt = now;
-        ReleaseUpdater.check(this, update -> {
-            if (destroyed) return;
-            downloadedUpdate = update;
-            updateUpdateButton();
-        });
     }
 
     @Override
@@ -367,8 +335,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     }
 
     private void processShortcut() {
-        if (visible && callService != null && pendingShortcut && !settingsSaving && !backupBusy
-                && settingsConfirmation == null) {
+        if (visible && callService != null && pendingShortcut && !leavingSettings && !backupBusy) {
             pendingShortcut = false;
             if (screen == Screen.SETTINGS) leaveSettings(true);
             else requestCall();
@@ -391,13 +358,6 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 state.putString("callMessageSession", call.sessionId);
             }
         }
-        if (screen == Screen.SETTINGS && capturePromptDraft != null) {
-            state.putString("captureFolderDraft", captureFolderDraft);
-            capturePromptDraft.run();
-            Bundle drafts = new Bundle();
-            promptDrafts.forEach(drafts::putString);
-            state.putBundle("promptDrafts", drafts);
-        }
         if (screen == Screen.SETTINGS && startAfterKey && pendingConversation != null) {
             state.putString("pendingConversationId", pendingConversation.id());
             state.putLong("pendingConversationDate", pendingConversation.startedAt());
@@ -407,6 +367,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     @Override
     protected void onStop() {
         visible = false;
+        if (flushSettingsKey != null) flushSettingsKey.run();
         if (!awaitingCallPermissions && !callPermissionsReady) starting = false;
         voicePreview.stop();
         super.onStop();
@@ -415,7 +376,6 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     @Override
     protected void onDestroy() {
         destroyed = true;
-        if (settingsConfirmation != null) settingsConfirmation.dismiss();
         if (voicePicker != null) voicePicker.dismiss();
         if (callControlsMenu != null) callControlsMenu.dismiss();
         if (messageComposer != null) messageComposer.dismiss();
@@ -449,28 +409,24 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         }
     }
 
-    private void leaveSettings(boolean startFromShortcut) {
-        if (backupBusy || settingsSaving || settingsConfirmation != null) return;
+    private void leaveSettings(boolean beginCall) {
+        if (backupBusy || leavingSettings) return;
         if (voicePicker != null) voicePicker.dismiss();
-        Runnable leave = () -> {
-            showHome(0);
-            if (startFromShortcut) requestCall();
-        };
-        if (!settingsDirty.getAsBoolean()) {
-            leave.run();
-            return;
+        if (flushSettingsKey != null) flushSettingsKey.run();
+        leavingSettings = true;
+        View focused = getCurrentFocus();
+        if (focused != null) {
+            getSystemService(InputMethodManager.class).hideSoftInputFromWindow(focused.getWindowToken(), 0);
         }
-        AlertDialog confirm = new AlertDialog.Builder(this)
-                .setTitle(R.string.settings_unsaved)
-                .setPositiveButton(R.string.save, (dialog, which) -> saveSettings.accept(startFromShortcut))
-                .setNegativeButton(R.string.settings_discard, (dialog, which) -> leave.run())
-                .setNeutralButton(R.string.cancel, null)
-                .create();
-        settingsConfirmation = confirm;
-        confirm.setOnDismissListener(dialog -> {
-            if (settingsConfirmation == confirm) settingsConfirmation = null;
-        });
-        confirm.show();
+        HistoryStore.Conversation selected = startAfterKey ? pendingConversation : null;
+        // Read after any queued credential write so Home and the shortcut see the saved key.
+        load(keys::hasKey, hasKey -> {
+            boolean failed = settingsKeySaveFailed;
+            int message = failed ? R.string.settings_save_error : beginCall && !hasKey ? R.string.key_missing : 0;
+            showHome(message);
+            if (beginCall && hasKey && !failed) requestCall(selected);
+            processShortcut();
+        }, () -> showHome(R.string.key_error));
     }
 
     private boolean needsWelcome() {
@@ -519,7 +475,6 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 action == EditorInfo.IME_ACTION_DONE && save.isEnabled() && save.performClick());
         add(content, save, 8);
         add(content, button(R.string.backup_import, ButtonStyle.SECONDARY, () -> pickBackup(IMPORT_BACKUP)), 8);
-        addUpdateButton();
     }
 
     private void showHelp() {
@@ -556,54 +511,15 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         screen(Screen.HOME, R.string.app_name, false);
         if (message != 0) setNotice(message);
         if (keys.hasKey()) add(content, button(R.string.start_call, ButtonStyle.PRIMARY, this::requestCall), 22);
-        add(content, button(R.string.settings, ButtonStyle.SECONDARY, () -> showSettings(false, 0)), 10);
         add(content, button(R.string.history, ButtonStyle.SECONDARY, () -> showHistory(false, 0)), 10);
         add(content, button(R.string.favorites, ButtonStyle.SECONDARY, () -> showHistory(true, 0)), 10);
-        addUpdateButton();
+        add(content, button(R.string.settings, ButtonStyle.SECONDARY, () -> showSettings(false, 0)), 10);
+        add(content, button(R.string.capture_open, ButtonStyle.SECONDARY, this::openCaptures), 10);
         add(content, button(R.string.help, ButtonStyle.SECONDARY, this::showHelp), 10);
         if (!pendingShortcut && releaseNotesPending) showWhatsNew(true);
     }
 
-    private void addUpdateButton() {
-        if (BuildConfig.PLAY_DISTRIBUTION) {
-            updateButton = null;
-            return;
-        }
-        updateButton = button(0, ButtonStyle.PRIMARY, this::openDownloadedUpdate);
-        updateButton.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
-        add(content, updateButton, 12);
-        updateUpdateButton();
-    }
-
-    private void updateUpdateButton() {
-        if (updateButton == null) return;
-        updateButton.setVisibility(downloadedUpdate == null ? View.GONE : View.VISIBLE);
-        if (downloadedUpdate != null) updateButton.setText(getString(R.string.update_ready, downloadedUpdate.version()));
-    }
-
-    private void openDownloadedUpdate() {
-        if (downloadedUpdate == null) return;
-        if (!ReleaseUpdater.updateFile(this).isFile()) {
-            downloadedUpdate = null;
-            updateUpdateButton();
-            setNotice(R.string.update_open_error);
-            return;
-        }
-        try {
-            if (!getPackageManager().canRequestPackageInstalls()) {
-                setNotice(R.string.update_install_permission);
-                startActivity(new Intent(android.provider.Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
-                        Uri.fromParts("package", getPackageName(), null)));
-            } else {
-                startActivity(new Intent(Intent.ACTION_VIEW).setDataAndType(ReleaseUpdater.updateUri(this), ReleaseUpdater.APK_MIME)
-                        .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION));
-            }
-        } catch (ActivityNotFoundException | SecurityException error) { setNotice(R.string.update_open_error); }
-    }
-
     private void showSettings(boolean continueToCall, int message) {
-        String savedCaptureFolder = preferences.getString(CallPhoto.FOLDER_PREFERENCE, "");
-        if (captureFolderDraft == null) captureFolderDraft = savedCaptureFolder;
         if (!continueToCall) pendingConversation = null;
         startAfterKey = continueToCall;
         screen(Screen.SETTINGS, R.string.settings, true);
@@ -615,23 +531,14 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         Button paste = button(R.string.key_paste, ButtonStyle.SECONDARY, () -> pasteKey(key));
         addKeyActions(paste);
         Button remove = button(R.string.key_remove, ButtonStyle.SECONDARY, null);
-        remove.setOnClickListener(view -> {
-            remove.setTag(true);
-            key.setText("");
-            key.setError(null);
-            key.requestFocus();
-        });
         add(content, remove, 4);
         remove.setVisibility(keys.hasKey() ? View.VISIBLE : View.GONE);
+        if (continueToCall) {
+            add(content, button(R.string.start_call, ButtonStyle.PRIMARY, () -> leaveSettings(true)), 8);
+        }
 
-        String promptLanguage = getString(R.string.prompt_language);
         String promptPreference = systemPromptKey();
         String defaultPrompt = getString(R.string.assistant_instruction);
-        String storedPrompt = preferences.getString(promptPreference, defaultPrompt);
-        SettingsValues previous = new SettingsValues(preferences.getString(VOICE_PREFERENCE, ""),
-                normalizePrompt(storedPrompt, defaultPrompt), preferences.getBoolean(ECHO_PROTECTION_PREFERENCE, false),
-                preferences.getBoolean(ALLOW_GOOGLE_SEARCH, true),
-                preferences.getBoolean(SHAKE_ENABLED, true), shakeSensitivity().ordinal());
         EditText prompt = new EditText(this);
         prompt.setId(View.generateViewId());
         prompt.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_MULTI_LINE
@@ -642,9 +549,14 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         prompt.setTextColor(INK);
         prompt.setHintTextColor(SECONDARY_INK);
         prompt.setHint(R.string.system_prompt);
-        prompt.setText(promptForEditor(promptDrafts, promptLanguage, storedPrompt, defaultPrompt));
-        capturePromptDraft = () -> retainPromptDraft(promptDrafts, promptLanguage, previous.instruction(),
-                prompt.getText().toString(), defaultPrompt);
+        prompt.setText(preferences.getString(promptPreference, defaultPrompt));
+        watchText(prompt, () -> {
+            String instruction = normalizePrompt(prompt.getText().toString(), defaultPrompt);
+            SharedPreferences.Editor editor = preferences.edit();
+            if (instruction.isEmpty()) editor.remove(promptPreference);
+            else editor.putString(promptPreference, instruction);
+            editor.apply();
+        });
         TextView promptHeading = heading(R.string.system_prompt, 20);
         promptHeading.setLabelFor(prompt.getId());
         add(content, promptHeading, 20);
@@ -654,7 +566,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
         add(content, heading(R.string.voice_heading, 20), 20);
         Button voice = button(0, ButtonStyle.SECONDARY, null);
-        setVoiceChoice(voice, previous.voice());
+        setVoiceChoice(voice, preferences.getString(VOICE_PREFERENCE, ""));
         voice.setOnClickListener(view -> chooseVoice(voice, normalizeKey(key.getText())));
         add(content, voice, 4);
 
@@ -663,17 +575,19 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         echoProtection.setTextColor(INK);
         echoProtection.setTextSize(17);
         echoProtection.setMinHeight(dp(48));
-        echoProtection.setChecked(previous.echoProtection());
+        echoProtection.setChecked(preferences.getBoolean(ECHO_PROTECTION_PREFERENCE, false));
+        echoProtection.setOnCheckedChangeListener((view, enabled) ->
+                preferences.edit().putBoolean(ECHO_PROTECTION_PREFERENCE, enabled).apply());
         add(content, echoProtection, 20);
         add(content, label(R.string.echo_protection_info, 15), 0);
-        CheckBox googleSearch = settingsCheckBox(R.string.allow_google_search, previous.allowGoogleSearch(), 12);
+        settingsCheckBox(R.string.allow_google_search, ALLOW_GOOGLE_SEARCH, true, 12);
 
         Switch shakeEnabled = new Switch(this);
         shakeEnabled.setText(R.string.shake_enabled);
         shakeEnabled.setTextSize(17);
         shakeEnabled.setTextColor(INK);
         shakeEnabled.setMinHeight(dp(48));
-        shakeEnabled.setChecked(previous.shakeEnabled());
+        shakeEnabled.setChecked(preferences.getBoolean(SHAKE_ENABLED, true));
         shakeEnabled.setContentDescription(getString(R.string.shake_enabled) + ". " + getString(R.string.call_shake_hint));
         add(content, shakeEnabled, 20);
         TextView shakeHelp = label(R.string.call_shake_hint, 15);
@@ -685,12 +599,16 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 lens(R.string.shake_sensitivity_standard), lens(R.string.shake_sensitivity_high));
         for (RadioButton level : levels) {
             sensitivity.addView(level, new RadioGroup.LayoutParams(-1, -2));
-            level.setEnabled(previous.shakeEnabled());
+            level.setEnabled(shakeEnabled.isChecked());
         }
-        sensitivity.check(levels.get(previous.sensitivity()).getId());
+        sensitivity.check(levels.get(shakeSensitivity().ordinal()).getId());
+        sensitivity.setOnCheckedChangeListener((group, checked) -> {
+            int level = group.indexOfChild(group.findViewById(checked));
+            if (level >= 0) preferences.edit().putInt(SHAKE_SENSITIVITY, level).apply();
+        });
         sensitivity.setVisibility(View.GONE);
         Button sensitivityButton = button(R.string.shake_sensitivity, ButtonStyle.SECONDARY, null);
-        sensitivityButton.setEnabled(previous.shakeEnabled());
+        sensitivityButton.setEnabled(shakeEnabled.isChecked());
         sensitivityButton.setOnClickListener(view -> {
             boolean expanded = sensitivity.getVisibility() == View.VISIBLE;
             sensitivity.setVisibility(expanded ? View.GONE : View.VISIBLE);
@@ -699,6 +617,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         add(content, sensitivityButton, 4);
         add(content, sensitivity, 0);
         shakeEnabled.setOnCheckedChangeListener((view, enabled) -> {
+            preferences.edit().putBoolean(SHAKE_ENABLED, enabled).apply();
             sensitivityButton.setEnabled(enabled);
             levels.forEach(level -> level.setEnabled(enabled));
             if (!enabled) {
@@ -710,16 +629,13 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         add(content, button(R.string.open_billing, ButtonStyle.SECONDARY,
                 () -> openInBrowser("https://aistudio.google.com/billing")), 20);
         add(content, button(R.string.shortcut_pin, ButtonStyle.SECONDARY, this::pinConversationShortcut), 8);
-        boolean savedFriendlyNames = preferences.getBoolean(CallPhoto.FRIENDLY_PREFERENCE, true);
-        boolean savedDateInName = preferences.getBoolean(CallPhoto.DATE_PREFERENCE, true);
-        CheckBox friendlyNames = settingsCheckBox(R.string.capture_friendly_names, savedFriendlyNames, 16);
-        CheckBox dateInName = settingsCheckBox(R.string.capture_date_name, savedDateInName, 4);
+        settingsCheckBox(R.string.capture_friendly_names, CallPhoto.FRIENDLY_PREFERENCE, true, 16);
+        settingsCheckBox(R.string.capture_date_name, CallPhoto.DATE_PREFERENCE, true, 4);
         captureFolderPath = label(0, 15);
         add(content, captureFolderPath, 8);
         updateCaptureFolderPath();
-        add(content, button(R.string.capture_open, ButtonStyle.SECONDARY, this::openCaptures), 16);
         add(content, button(R.string.capture_change, ButtonStyle.SECONDARY, this::chooseCaptureFolder), 4);
-        add(content, button(R.string.capture_default, ButtonStyle.SECONDARY, () -> setCaptureFolderDraft("")), 4);
+        add(content, button(R.string.capture_default, ButtonStyle.SECONDARY, () -> setCaptureFolder("")), 4);
         add(content, heading(R.string.backup_heading, 20), 20);
         add(content, label(R.string.backup_notice, 15), 0);
         add(content, button(R.string.backup_import, ButtonStyle.SECONDARY, () -> pickBackup(IMPORT_BACKUP)), 8);
@@ -733,126 +649,111 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         add(content, button(R.string.backup_export, ButtonStyle.SECONDARY,
                 () -> pickBackup(includeKey.isChecked() ? EXPORT_BACKUP_WITH_KEY : EXPORT_BACKUP)), 0);
 
-        Button save = button(R.string.save, ButtonStyle.PRIMARY, null);
-        LinearLayout actions = column();
-        content.removeView(notice);
-        add(actions, notice, 0);
-        add(actions, save, 0);
         TextView version = label(0, 15);
         version.setText(getString(R.string.settings_version, installedVersion));
-        add(actions, version, 6);
-        add(actions, authorContact(), 4);
-        pinActions(actions, false);
-        Supplier<SettingsValues> edited = () -> new SettingsValues((String) voice.getTag(),
-                normalizePrompt(prompt.getText().toString(), defaultPrompt), echoProtection.isChecked(),
-                googleSearch.isChecked(), shakeEnabled.isChecked(),
-                sensitivity.indexOfChild(sensitivity.findViewById(sensitivity.getCheckedRadioButtonId())));
-        settingsDirty = () -> {
-            capturePromptDraft.run();
-            return keyChanged(normalizeKey(key.getText()), (String) key.getTag(), Boolean.TRUE.equals(remove.getTag()))
-                    || !previous.equals(edited.get()) || !promptDrafts.isEmpty() || !savedCaptureFolder.equals(captureFolderDraft)
-                    || friendlyNames.isChecked() != savedFriendlyNames || dateInName.isChecked() != savedDateInName;
-        };
-        saveSettings = startFromShortcut -> {
-            if (backupBusy || settingsSaving) return;
+        add(content, version, 20);
+        add(content, authorContact(), 4);
+        bindSettingsKey(key, paste, remove, voice);
+    }
+
+    private void bindSettingsKey(EditText key, Button paste, Button remove, Button voice) {
+        Consumer<Boolean> save = forceRemove -> {
+            if (delayedKeySave != null) main.removeCallbacks(delayedKeySave);
+            delayedKeySave = null;
+            if (!key.isEnabled()) return;
             String value = normalizeKey(key.getText());
             if (!value.isEmpty() && !KEY_FORMAT.matcher(value).matches()) {
                 key.setError(getText(R.string.key_invalid));
-                key.requestFocus();
                 return;
             }
-            boolean updateKey = keyChanged(value, (String) key.getTag(), Boolean.TRUE.equals(remove.getTag()));
-            SettingsValues next = edited.get();
-            String nextCaptureFolder = captureFolderDraft;
-            boolean nextFriendlyNames = friendlyNames.isChecked();
-            boolean nextDateInName = dateInName.isChecked();
-            capturePromptDraft.run();
-            Map<String, String> prompts = new LinkedHashMap<>(promptDrafts);
-            boolean beginCall = continueToCall || startFromShortcut;
-            settingsSaving = true;
-            voicePreview.stop();
-            save.setEnabled(false);
-            remove.setEnabled(false);
+            String previous = (String) key.getTag();
+            if (!forceRemove && (value.equals(previous) || (value.isEmpty() && previous == null))) return;
+            key.setTag(value);
             load(() -> {
-                SharedPreferences.Editor editor = preferences.edit()
-                        .putString(VOICE_PREFERENCE, next.voice())
-                        .putBoolean(ECHO_PROTECTION_PREFERENCE, next.echoProtection())
-                        .putBoolean(ALLOW_GOOGLE_SEARCH, next.allowGoogleSearch())
-                        .putBoolean(SHAKE_ENABLED, next.shakeEnabled())
-                        .putInt(SHAKE_SENSITIVITY, next.sensitivity())
-                        .putString(CallPhoto.FOLDER_PREFERENCE, nextCaptureFolder)
-                        .putBoolean(CallPhoto.FRIENDLY_PREFERENCE, nextFriendlyNames)
-                        .putBoolean(CallPhoto.DATE_PREFERENCE, nextDateInName);
-                if (!value.isEmpty() || keys.hasKey()) editor.putBoolean(WELCOME_COMPLETE, true);
-                prompts.forEach((language, instruction) -> {
-                    String preference = PROMPT_PREFERENCE_PREFIX + language;
-                    if (instruction.isEmpty()) editor.remove(preference);
-                    else editor.putString(preference, instruction);
-                });
-                if (updateKey) keys.update(editor, value);
-                if (!editor.commit()) throw new IOException("Could not save settings");
+                SharedPreferences.Editor editor = preferences.edit();
+                if (!value.isEmpty()) editor.putBoolean(WELCOME_COMPLETE, true);
+                keys.update(editor, value);
+                if (!editor.commit()) throw new IOException("Could not save credentials");
                 return null;
             }, ignored -> {
-                if (!savedCaptureFolder.equals(nextCaptureFolder)) releaseCaptureFolder(savedCaptureFolder);
-                getSystemService(InputMethodManager.class).hideSoftInputFromWindow(key.getWindowToken(), 0);
-                HistoryStore.Conversation selected = pendingConversation;
-                showHome(beginCall && !keys.hasKey() ? R.string.key_missing : R.string.settings_saved);
-                if (beginCall && visible && keys.hasKey()) requestCall(selected);
-                else processShortcut();
+                settingsKeySaveFailed = false;
+                remove.setVisibility(keys.hasKey() ? View.VISIBLE : View.GONE);
             }, () -> {
-                settingsSaving = false;
+                settingsKeySaveFailed = true;
+                if (value.equals(key.getTag())) key.setTag(previous);
                 setNotice(R.string.settings_save_error);
-                save.setEnabled(true);
-                remove.setEnabled(true);
             });
         };
-        save.setOnClickListener(view -> saveSettings.accept(false));
-        key.setOnEditorActionListener((view, action, event) ->
-                action == EditorInfo.IME_ACTION_DONE && save.isEnabled() && save.performClick());
+        Runnable queueSave = () -> save.accept(false);
+        flushSettingsKey = queueSave;
+        remove.setOnClickListener(view -> {
+            key.setText("");
+            key.setError(null);
+            save.accept(true);
+            key.requestFocus();
+        });
+        watchText(key, () -> {
+            if (!key.isEnabled()) return;
+            key.setError(null);
+            if (delayedKeySave != null) main.removeCallbacks(delayedKeySave);
+            delayedKeySave = null;
+            String value = normalizeKey(key.getText());
+            if (!value.isEmpty() && !KEY_FORMAT.matcher(value).matches()) {
+                key.setError(getText(R.string.key_invalid));
+            } else if (!value.isEmpty()) {
+                delayedKeySave = queueSave;
+                main.postDelayed(delayedKeySave, 400);
+            }
+        });
+        key.setOnFocusChangeListener((view, focused) -> {
+            if (!focused) queueSave.run();
+        });
+        key.setOnEditorActionListener((view, action, event) -> {
+            if (action != EditorInfo.IME_ACTION_DONE) return false;
+            queueSave.run();
+            getSystemService(InputMethodManager.class).hideSoftInputFromWindow(key.getWindowToken(), 0);
+            return true;
+        });
 
-        if (keys.hasKey()) {
-            key.setEnabled(false);
-            paste.setEnabled(false);
-            voice.setEnabled(false);
-            remove.setEnabled(false);
-            Runnable enableKeyControls = () -> {
-                key.setEnabled(true);
-                paste.setEnabled(true);
-                voice.setEnabled(true);
-                remove.setEnabled(!settingsSaving);
-            };
-            load(keys::read, value -> {
-                key.setTag(value);
-                key.setText(value);
-                key.setSelection(key.length());
-                enableKeyControls.run();
-            }, () -> {
-                setNotice(R.string.key_error);
-                enableKeyControls.run();
-            });
-        }
+        key.setEnabled(false);
+        paste.setEnabled(false);
+        voice.setEnabled(false);
+        remove.setEnabled(false);
+        Runnable enableKeyControls = () -> {
+            key.setEnabled(true);
+            paste.setEnabled(true);
+            voice.setEnabled(true);
+            remove.setEnabled(true);
+        };
+        load(keys::read, value -> {
+            key.setTag(value);
+            key.setText(value);
+            key.setSelection(key.length());
+            remove.setVisibility(keys.hasKey() ? View.VISIBLE : View.GONE);
+            enableKeyControls.run();
+        }, () -> {
+            remove.setVisibility(keys.hasKey() ? View.VISIBLE : View.GONE);
+            setNotice(R.string.key_error);
+            enableKeyControls.run();
+        });
     }
 
-    private static boolean keyChanged(String entered, String stored, boolean removed) {
-        return stored == null ? !entered.isEmpty() || removed : !entered.equals(stored);
+    private static void watchText(EditText field, Runnable changed) {
+        field.addTextChangedListener(new TextWatcher() {
+            @Override
+            public void beforeTextChanged(CharSequence text, int start, int count, int after) {}
+
+            @Override
+            public void onTextChanged(CharSequence text, int start, int before, int count) {}
+
+            @Override
+            public void afterTextChanged(Editable text) { changed.run(); }
+        });
     }
 
     private static String normalizePrompt(String instruction, String defaultPrompt) {
         String normalized = instruction.trim();
         return normalized.equals(defaultPrompt.trim()) ? "" : normalized;
-    }
-
-    static String promptForEditor(Map<String, String> drafts, String language, String stored, String localizedDefault) {
-        String draft = drafts.get(language);
-        if (draft == null) return stored;
-        return draft.isEmpty() ? localizedDefault : draft;
-    }
-
-    static void retainPromptDraft(Map<String, String> drafts, String language, String previous,
-                                  String text, String localizedDefault) {
-        String edited = normalizePrompt(text, localizedDefault);
-        if (previous.equals(edited)) drafts.remove(language);
-        else drafts.put(language, edited);
     }
 
     private ShakeGesture.Sensitivity shakeSensitivity() {
@@ -906,18 +807,18 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         catch (ActivityNotFoundException error) { setNotice(R.string.capture_folder_error); }
     }
 
-    private void setCaptureFolderDraft(String value) {
-        discardCaptureFolderDraft();
-        captureFolderDraft = value;
+    private void setCaptureFolder(String folder) {
+        String previous = captureFolder();
+        if (!previous.equals(folder)) {
+            preferences.edit().putString(CallPhoto.FOLDER_PREFERENCE, folder).apply();
+            releaseCaptureFolder(previous);
+        }
         updateCaptureFolderPath();
-        setNotice(R.string.capture_folder_selected);
+        setNotice(R.string.settings_saved);
     }
 
-    private void discardCaptureFolderDraft() {
-        if (captureFolderDraft != null && !captureFolderDraft.equals(preferences.getString(CallPhoto.FOLDER_PREFERENCE, ""))) {
-            releaseCaptureFolder(captureFolderDraft);
-        }
-        captureFolderDraft = null;
+    private String captureFolder() {
+        return preferences.getString(CallPhoto.FOLDER_PREFERENCE, "");
     }
 
     private void releaseCaptureFolder(String folder) {
@@ -928,15 +829,16 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         } catch (SecurityException ignored) { }
     }
 
-    private CheckBox settingsCheckBox(int title, boolean initial, int top) {
+    private void settingsCheckBox(int title, String preference, boolean fallback, int top) {
         CheckBox option = new CheckBox(this);
         option.setText(title);
         option.setTextColor(INK);
         option.setTextSize(17);
         option.setMinHeight(dp(48));
-        option.setChecked(initial);
+        option.setChecked(preferences.getBoolean(preference, fallback));
+        option.setOnCheckedChangeListener((view, checked) ->
+                preferences.edit().putBoolean(preference, checked).apply());
         add(content, option, top);
-        return option;
     }
 
     private TextView authorContact() {
@@ -961,21 +863,22 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     }
 
     private void updateCaptureFolderPath() {
-        String folder = captureFolderDraft;
+        String folder = captureFolder();
         if (folder.isEmpty()) {
             captureFolderPath.setText(getString(R.string.capture_path, CallPhoto.folderLabel(this, folder)));
         } else {
             load(() -> CallPhoto.folderLabel(this, folder), path -> {
-                if (folder.equals(captureFolderDraft)) captureFolderPath.setText(getString(R.string.capture_path, path));
+                if (folder.equals(captureFolder())) captureFolderPath.setText(getString(R.string.capture_path, path));
             }, () -> setNotice(R.string.capture_folder_error));
         }
     }
 
     private void openCaptures() {
+        String folder = captureFolder();
         try {
-            Intent view = new Intent(Intent.ACTION_VIEW).setDataAndType(CallPhoto.folderUri(captureFolderDraft),
+            Intent view = new Intent(Intent.ACTION_VIEW).setDataAndType(CallPhoto.folderUri(folder),
                     DocumentsContract.Document.MIME_TYPE_DIR);
-            if (!captureFolderDraft.isEmpty()) view.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION
+            if (!folder.isEmpty()) view.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION
                     | Intent.FLAG_GRANT_WRITE_URI_PERMISSION | Intent.FLAG_GRANT_PREFIX_URI_PERMISSION);
             startActivity(view);
             return;
@@ -987,7 +890,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
     @SuppressWarnings("deprecation")
     private void pickBackup(int request) {
-        if (backupBusy || settingsSaving) return;
+        if (backupBusy || leavingSettings) return;
+        if (flushSettingsKey != null) flushSettingsKey.run();
         boolean export = request != IMPORT_BACKUP;
         Intent intent = new Intent(export ? Intent.ACTION_CREATE_DOCUMENT : Intent.ACTION_OPEN_DOCUMENT);
         intent.addCategory(Intent.CATEGORY_OPENABLE);
@@ -1024,7 +928,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             try {
                 getContentResolver().takePersistableUriPermission(file,
                         Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_GRANT_WRITE_URI_PERMISSION);
-                if (!file.toString().equals(captureFolderDraft)) setCaptureFolderDraft(file.toString());
+                setCaptureFolder(file.toString());
             } catch (SecurityException error) { setNotice(R.string.capture_folder_error); }
             return;
         }
@@ -1056,7 +960,6 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 return backup.language();
             }, language -> {
                 backupBusy = false;
-                promptDrafts.clear();
                 if (screen == Screen.WELCOME) showInitialPage(R.string.backup_imported);
                 else showSettings(startAfterKey, R.string.backup_imported);
                 if (Build.VERSION.SDK_INT >= 33) {
@@ -1154,13 +1057,13 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         Locale locale = Locale.forLanguageTag(getString(R.string.prompt_language));
         load(voiceRequests, () -> GeminiVoices.list(apiKey, locale, voiceCache), voices -> {
             button.setEnabled(true);
-            if (visible && !backupBusy && !settingsSaving && settingsConfirmation == null) {
+            if (visible && !backupBusy && !leavingSettings) {
                 setNotice(!apiKey.isEmpty() && voices.isEmpty() ? R.string.voice_catalog_empty : 0);
                 showVoicePicker(button, apiKey, voices);
             } else if (notice.getText().equals(getText(R.string.voice_catalog_loading))) setNotice(0);
         }, () -> {
             button.setEnabled(true);
-            if (visible && !backupBusy && !settingsSaving && settingsConfirmation == null) {
+            if (visible && !backupBusy && !leavingSettings) {
                 setNotice(R.string.voice_catalog_error);
                 showVoicePicker(button, apiKey, Collections.emptyList());
             } else if (notice.getText().equals(getText(R.string.voice_catalog_loading))) setNotice(0);
@@ -1201,6 +1104,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         list.setOnItemClickListener((parent, row, index, itemId) -> {
             String id = ids.get(index);
             setVoiceChoice(button, id, choices.get(index));
+            preferences.edit().putString(VOICE_PREFERENCE, id).apply();
             voicePreview.stop();
             boolean useDemo = id.isEmpty() || (voices.isEmpty() && VOICE_DEMOS.contains(id));
             stop.setEnabled(true);
@@ -2071,19 +1975,14 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
     private void screen(Screen destination, int title, boolean back) {
         if (voicePicker != null) voicePicker.dismiss();
-        if (settingsConfirmation != null) settingsConfirmation.dismiss();
-        settingsSaving = false;
-        settingsDirty = null;
-        capturePromptDraft = null;
-        if (destination != Screen.SETTINGS) {
-            promptDrafts.clear();
-            discardCaptureFolderDraft();
-        }
-        saveSettings = null;
+        if (delayedKeySave != null) main.removeCallbacks(delayedKeySave);
+        delayedKeySave = null;
+        flushSettingsKey = null;
+        leavingSettings = false;
+        settingsKeySaveFailed = false;
         starting = false;
         historyBusy = false;
         screen = destination;
-        updateButton = null;
         screenGeneration++;
         page = column();
         if (Build.VERSION.SDK_INT >= 28) page.setAccessibilityPaneTitle(getText(title));

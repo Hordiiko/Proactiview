@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "กล้องใช้งานไม่ได้";
 "call.camera_config_error" = "ไม่สามารถตั้งค่ากล้องได้";
 "call.light_unavailable" = "ไฟฉายไม่พร้อมใช้งานสำหรับกล้องที่เลือก";
+"home.capture_open" = "เปิดภาพที่ถ่ายไว้";
+"capture.open_error" = "ไม่สามารถเปิดหรือเปลี่ยนโฟลเดอร์จับภาพได้";
+"capture.empty" = "ไม่มีภาพที่บันทึกไว้";

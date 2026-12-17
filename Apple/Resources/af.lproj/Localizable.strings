@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Die kamera is nie beskikbaar nie.";
 "call.camera_config_error" = "Kon nie die kamera opstel nie.";
 "call.light_unavailable" = "Die flitslig is nie vir die geselekteerde kamera beskikbaar nie.";
+"home.capture_open" = "Maak gevange beelde oop";
+"capture.open_error" = "Kon nie die opname-vouer oopmaak of verander nie.";
+"capture.empty" = "Geen opnames nie.";

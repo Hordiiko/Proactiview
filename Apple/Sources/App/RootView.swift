@@ -67,6 +67,36 @@ struct RootView: View {
                     }
 
                     NavigationLink {
+                        SettingsView()
+                    } label: {
+                        HomeNavigationLabel(
+                            title: L("home.settings"),
+                            systemImage: "gear"
+                        )
+                    }
+
+                    #if os(iOS)
+                    NavigationLink {
+                        CapturedImagesView()
+                    } label: {
+                        HomeNavigationLabel(title: L("home.capture_open"), systemImage: "photo.on.rectangle")
+                    }
+                    #elseif os(macOS)
+                    Button {
+                        do {
+                            let folder = try CallPhoto.captureDirectory()
+                            if !NSWorkspace.shared.open(folder) {
+                                model.presentedError = L("capture.open_error")
+                            }
+                        } catch {
+                            model.presentedError = L("capture.open_error")
+                        }
+                    } label: {
+                        HomeNavigationLabel(title: L("home.capture_open"), systemImage: "photo.on.rectangle")
+                    }
+                    #endif
+
+                    NavigationLink {
                         HelpView()
                     } label: {
                         HomeNavigationLabel(title: L("home.help"), systemImage: "questionmark.circle")
@@ -76,15 +106,6 @@ struct RootView: View {
                         WhatsNewView()
                     } label: {
                         HomeNavigationLabel(title: L("home.whats_new"), systemImage: "sparkles")
-                    }
-
-                    NavigationLink {
-                        SettingsView()
-                    } label: {
-                        HomeNavigationLabel(
-                            title: L("home.settings"),
-                            systemImage: "gear"
-                        )
                     }
                 }
             }

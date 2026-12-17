@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Kameraet er utilgjengelig.";
 "call.camera_config_error" = "Kunne ikke sette opp kameraet.";
 "call.light_unavailable" = "Lommelykten er ikke tilgjengelig for det valgte kameraet.";
+"home.capture_open" = "Åpne tatt bilder";
+"capture.open_error" = "Kunne ikke åpne eller endre opptaksmappen.";
+"capture.empty" = "Ingen bilder er tatt.";

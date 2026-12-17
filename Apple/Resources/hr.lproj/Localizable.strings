@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Kamera je nedostupna.";
 "call.camera_config_error" = "Nije moguće postaviti kameru.";
 "call.light_unavailable" = "Svjetiljka nije dostupna za odabranu kameru.";
+"home.capture_open" = "Otvorite snimljene slike";
+"capture.open_error" = "Nije moguće otvoriti ili promijeniti mapu snimanja.";
+"capture.empty" = "Nema snimljenih slika.";

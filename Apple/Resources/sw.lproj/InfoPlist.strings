@@ -2,3 +2,4 @@
 "NSCameraUsageDescription" = "Proactiview hutumia kamera ili Gemini iweze kuelezea mazingira yako.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview huhifadhi picha unazopiga wakati wa mazungumzo kwenye albamu ya Proactiview.";
 "NSScreenCaptureUsageDescription" = "Proactiview hushiriki skrini yako na Gemini ili kukusaidia kutumia programu na kueleza kinachoonekana.";
+"NSPhotoLibraryUsageDescription" = "Fungua picha zilizopigwa";

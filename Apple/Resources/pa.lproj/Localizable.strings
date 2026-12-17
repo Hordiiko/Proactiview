@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "ਕੈਮਰਾ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।";
 "call.camera_config_error" = "ਕੈਮਰਾ ਸੈੱਟਅੱਪ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ।";
 "call.light_unavailable" = "ਫਲੈਸ਼ਲਾਈਟ ਚੁਣੇ ਗਏ ਕੈਮਰੇ ਲਈ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।";
+"home.capture_open" = "ਕੈਪਚਰ ਕੀਤੀਆਂ ਤਸਵੀਰਾਂ ਖੋਲ੍ਹੋ";
+"capture.open_error" = "ਕੈਪਚਰ ਫੋਲਡਰ ਨੂੰ ਖੋਲ੍ਹਿਆ ਜਾਂ ਬਦਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।";
+"capture.empty" = "ਕੋਈ ਤਸਵੀਰ ਨਹੀਂ ਖਿੱਚੀ ਗਈ।";
