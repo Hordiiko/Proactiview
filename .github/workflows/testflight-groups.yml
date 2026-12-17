@@ -1,0 +1,45 @@
+name: Assign existing TestFlight build
+
+on:
+  workflow_dispatch:
+    inputs:
+      build_number:
+        description: Existing App Store Connect build number
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: testflight-groups
+  cancel-in-progress: false
+
+jobs:
+  assign:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    environment: app-store-testflight
+    steps:
+      - name: Check out source
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+
+      - name: Restore App Store Connect API key
+        shell: bash
+        env:
+          APP_STORE_CONNECT_API_KEY_BASE64: ${{ secrets.APP_STORE_CONNECT_API_KEY_BASE64 }}
+          APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+        run: |
+          test -n "$APP_STORE_CONNECT_API_KEY_BASE64"
+          mkdir -p "$RUNNER_TEMP/appstoreconnect/private_keys"
+          printf '%s' "$APP_STORE_CONNECT_API_KEY_BASE64" | base64 --decode > "$RUNNER_TEMP/appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8"
+          chmod 600 "$RUNNER_TEMP/appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8"
+
+      - name: Assign build to TestFlight groups
+        env:
+          BUILD_NUMBER: ${{ inputs.build_number }}
+          APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          APP_STORE_CONNECT_KEY_PATH: ${{ runner.temp }}/appstoreconnect/private_keys/AuthKey_${{ secrets.APP_STORE_CONNECT_KEY_ID }}.p8
+          APP_STORE_CONNECT_APP_ID: "6844072956"
+          TESTFLIGHT_GROUP_NAMES: "wewnetrzni,Testerzy zewnętrzni"
+        run: ruby .github/scripts/assign_testflight_builds.rb

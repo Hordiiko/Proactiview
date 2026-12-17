@@ -78,7 +78,11 @@ raise "Missing TestFlight groups: #{missing_groups.join(", ")}" unless missing_g
 
 relationship = { data: valid_builds.map { |build| { type: "builds", id: build.fetch("id") } } }
 selected_groups.each do |group|
-  request(:post, "/v1/betaGroups/#{group.fetch("id")}/relationships/builds", relationship)
+  group_id = group.fetch("id")
+  existing = JSON.parse(request(:get, "/v1/betaGroups/#{group_id}/builds?limit=200").body)
+  existing_ids = existing.fetch("data").map { |build| build.fetch("id") }
+  missing = relationship.fetch(:data).reject { |build| existing_ids.include?(build.fetch(:id)) }
+  request(:post, "/v1/betaGroups/#{group_id}/relationships/builds", { data: missing }) unless missing.empty?
 end
 
 platforms = builds.map(&:last).compact.sort.join(", ")
