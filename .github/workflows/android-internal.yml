@@ -21,6 +21,8 @@ jobs:
     steps:
       - name: Check out source
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
 
       - name: Set up Java
         uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880
@@ -48,21 +50,30 @@ jobs:
           PROACTIVIEW_UPLOAD_KEY_PASSWORD: ${{ secrets.ANDROID_UPLOAD_KEY_PASSWORD }}
           PROACTIVIEW_REPORT_ENDPOINT: ${{ vars.PROACTIVIEW_REPORT_ENDPOINT }}
           PROACTIVIEW_PLAY_DISTRIBUTION: "true"
-        run: >-
-          ./gradlew lintRelease bundleRelease
-          -PproactiviewVersionCode=$((GITHUB_RUN_NUMBER + 1000))
+        shell: bash
+        run: |
+          version_args=()
+          if [[ "$GITHUB_REF_TYPE" == "tag" ]]; then
+            release_version="${GITHUB_REF_NAME#v}"
+            [[ "$release_version" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]]
+            version_args+=("-PproactiviewVersionName=$release_version")
+          fi
+          ./gradlew lintRelease bundleRelease \
+            "-PproactiviewVersionCode=$((GITHUB_RUN_NUMBER + 1000))" \
+            "${version_args[@]}"
 
       - name: Prepare release notes
         shell: bash
         run: |
           mkdir -p "$RUNNER_TEMP/whatsnew"
-          git log -10 --pretty='- %s' | python3 -c 'import sys; print(sys.stdin.read()[:480], end="")' > "$RUNNER_TEMP/whatsnew/whatsnew-pl-PL"
+          python3 .github/scripts/release_notes.py --max-chars 480 > "$RUNNER_TEMP/whatsnew/whatsnew-pl-PL"
           {
             echo "## Google Play internal test"
             echo
             echo "Build code: $((GITHUB_RUN_NUMBER + 1000))"
+            if [[ "$GITHUB_REF_TYPE" == "tag" ]]; then echo "Version: ${GITHUB_REF_NAME#v}"; fi
             echo
-            git log -10 --pretty='- %s'
+            cat "$RUNNER_TEMP/whatsnew/whatsnew-pl-PL"
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload to Google Play internal testing

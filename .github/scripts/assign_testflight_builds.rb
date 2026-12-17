@@ -27,6 +27,7 @@ def request(method, path, body = nil)
   http_request = case method
                  when :get then Net::HTTP::Get.new(uri)
                  when :post then Net::HTTP::Post.new(uri)
+                 when :patch then Net::HTTP::Patch.new(uri)
                  else raise "Unsupported HTTP method"
                  end
   http_request["Authorization"] = "Bearer #{api_token}"
@@ -70,6 +71,37 @@ end
 
 valid_builds = builds.select { |build, _| build.dig("attributes", "processingState") == "VALID" }.map(&:first)
 raise "Timed out waiting for iOS and macOS build processing" unless valid_builds.length >= 2
+
+release_notes_path = ENV["RELEASE_NOTES_PATH"]
+if release_notes_path && File.file?(release_notes_path)
+  release_notes = File.read(release_notes_path, encoding: "UTF-8").strip[0, 4000]
+  unless release_notes.empty?
+    valid_builds.each do |build|
+      build_id = build.fetch("id")
+      localizations = JSON.parse(request(:get, "/v1/builds/#{build_id}/betaBuildLocalizations?limit=200").body).fetch("data")
+      localization = localizations.find { |item| item.dig("attributes", "locale") == "pl-PL" }
+
+      if localization
+        localization_id = localization.fetch("id")
+        request(:patch, "/v1/betaBuildLocalizations/#{localization_id}", {
+          data: {
+            type: "betaBuildLocalizations",
+            id: localization_id,
+            attributes: { whatsNew: release_notes }
+          }
+        })
+      else
+        request(:post, "/v1/betaBuildLocalizations", {
+          data: {
+            type: "betaBuildLocalizations",
+            attributes: { locale: "pl-PL", whatsNew: release_notes },
+            relationships: { build: { data: { type: "builds", id: build_id } } }
+          }
+        })
+      end
+    end
+  end
+end
 
 groups = JSON.parse(request(:get, "/v1/apps/#{app_id}/betaGroups?limit=200").body).fetch("data")
 selected_groups = groups.select { |group| group_names.include?(group.dig("attributes", "name")) }

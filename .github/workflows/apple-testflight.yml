@@ -26,6 +26,8 @@ jobs:
     steps:
       - name: Check out source
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
 
       - name: Install XcodeGen
         run: brew install xcodegen
@@ -72,11 +74,18 @@ jobs:
           INPUT_MARKETING_VERSION: ${{ inputs.marketing_version }}
         run: |
           echo "BUILD_NUMBER=$((GITHUB_RUN_NUMBER + 1000))" >> "$GITHUB_ENV"
-          if [[ -n "$INPUT_MARKETING_VERSION" ]]; then
+          if [[ "$GITHUB_REF_TYPE" == "tag" ]]; then
+            release_version="${GITHUB_REF_NAME#v}"
+            [[ "$release_version" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]]
+            echo "MARKETING_VERSION=$release_version" >> "$GITHUB_ENV"
+          elif [[ -n "$INPUT_MARKETING_VERSION" ]]; then
             echo "MARKETING_VERSION=$INPUT_MARKETING_VERSION" >> "$GITHUB_ENV"
           else
             echo "MARKETING_VERSION=1.0.0" >> "$GITHUB_ENV"
           fi
+
+      - name: Prepare shared release notes
+        run: python3 .github/scripts/release_notes.py --max-chars 4000 > "$RUNNER_TEMP/release-notes.txt"
 
       - name: Archive and upload iOS
         working-directory: Apple
@@ -141,6 +150,7 @@ jobs:
           APP_STORE_CONNECT_KEY_PATH: ${{ runner.temp }}/appstoreconnect/private_keys/AuthKey_${{ secrets.APP_STORE_CONNECT_KEY_ID }}.p8
           APP_STORE_CONNECT_APP_ID: "6844072956"
           TESTFLIGHT_GROUP_NAMES: "wewnetrzni,Testerzy zewnętrzni"
+          RELEASE_NOTES_PATH: ${{ runner.temp }}/release-notes.txt
         run: ruby .github/scripts/assign_testflight_builds.rb
 
       - name: Summarize TestFlight delivery
@@ -154,5 +164,5 @@ jobs:
             echo "Platforms: iOS and macOS"
             echo "Groups: wewnetrzni, Testerzy zewnętrzni"
             echo
-            git log -10 --pretty='- %s'
+            cat "$RUNNER_TEMP/release-notes.txt"
           } >> "$GITHUB_STEP_SUMMARY"
