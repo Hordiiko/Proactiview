@@ -132,6 +132,10 @@ selected_groups.each do |group|
 
       skipped << "#{group_name}:#{platform}"
       warn "Apple did not expose build #{build_number} (#{platform}) to group #{group_name}; skipping this incompatible relationship"
+      diagnostic_attributes = build.fetch("attributes", {}).slice(
+        "expired", "processingState", "uploadedDate", "usesNonExemptEncryption", "version"
+      )
+      warn "Build diagnostics: #{JSON.generate(diagnostic_attributes)}; internal group: #{group.dig("attributes", "isInternalGroup")}"
     end
   end
 end
