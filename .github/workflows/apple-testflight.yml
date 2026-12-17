@@ -11,6 +11,10 @@ on:
         description: Existing build number to assign without uploading again
         required: false
         default: ""
+      new_build_number:
+        description: Explicit build number for a new upload
+        required: false
+        default: ""
   push:
     tags:
       - "v*"
@@ -80,10 +84,14 @@ jobs:
         env:
           INPUT_MARKETING_VERSION: ${{ inputs.marketing_version }}
           EXISTING_BUILD_NUMBER: ${{ inputs.existing_build_number }}
+          NEW_BUILD_NUMBER: ${{ inputs.new_build_number }}
         run: |
           if [[ -n "$EXISTING_BUILD_NUMBER" ]]; then
             [[ "$EXISTING_BUILD_NUMBER" =~ ^[0-9]+$ ]]
             echo "BUILD_NUMBER=$EXISTING_BUILD_NUMBER" >> "$GITHUB_ENV"
+          elif [[ -n "$NEW_BUILD_NUMBER" ]]; then
+            [[ "$NEW_BUILD_NUMBER" =~ ^[0-9]+$ ]]
+            echo "BUILD_NUMBER=$NEW_BUILD_NUMBER" >> "$GITHUB_ENV"
           else
             echo "BUILD_NUMBER=$((GITHUB_RUN_NUMBER + 1000))" >> "$GITHUB_ENV"
           fi
