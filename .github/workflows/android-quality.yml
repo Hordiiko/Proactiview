@@ -12,6 +12,8 @@ on:
       - "gradle/**"
       - "gradlew"
       - "gradlew.bat"
+      - ".github/localization-baseline.json"
+      - ".github/scripts/check_localizations.py"
       - ".github/workflows/android-*.yml"
   push:
     branches: [main]
@@ -24,6 +26,8 @@ on:
       - "gradle/**"
       - "gradlew"
       - "gradlew.bat"
+      - ".github/localization-baseline.json"
+      - ".github/scripts/check_localizations.py"
       - ".github/workflows/android-*.yml"
 
 permissions:
@@ -35,6 +39,7 @@ concurrency:
 
 jobs:
   verify:
+    name: Android quality
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:

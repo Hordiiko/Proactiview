@@ -6,12 +6,16 @@ on:
     paths:
       - "Apple/**"
       - "sounds/**"
+      - ".github/localization-baseline.json"
+      - ".github/scripts/check_localizations.py"
       - ".github/workflows/apple-*.yml"
   push:
     branches: [main]
     paths:
       - "Apple/**"
       - "sounds/**"
+      - ".github/localization-baseline.json"
+      - ".github/scripts/check_localizations.py"
       - ".github/workflows/apple-*.yml"
 
 permissions:
@@ -23,6 +27,7 @@ concurrency:
 
 jobs:
   verify:
+    name: Apple quality
     runs-on: macos-latest
     timeout-minutes: 30
     steps:
