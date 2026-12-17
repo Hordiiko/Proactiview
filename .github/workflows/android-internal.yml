@@ -48,7 +48,9 @@ jobs:
           PROACTIVIEW_UPLOAD_KEY_PASSWORD: ${{ secrets.ANDROID_UPLOAD_KEY_PASSWORD }}
           PROACTIVIEW_REPORT_ENDPOINT: ${{ vars.PROACTIVIEW_REPORT_ENDPOINT }}
           PROACTIVIEW_PLAY_DISTRIBUTION: "true"
-        run: ./gradlew lintRelease bundleRelease
+        run: >-
+          ./gradlew lintRelease bundleRelease
+          -PproactiviewVersionCode=$((GITHUB_RUN_NUMBER + 1000))
 
       - name: Upload to Google Play internal testing
         uses: r0adkll/upload-google-play@e738b9dd8f2476ea806d921b64aacd24f34515a5
