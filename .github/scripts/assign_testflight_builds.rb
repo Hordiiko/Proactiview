@@ -69,7 +69,9 @@ builds = []
   sleep 20
 end
 
-valid_builds = builds.select { |build, _| build.dig("attributes", "processingState") == "VALID" }.map(&:first)
+valid_build_pairs = builds.select { |build, _| build.dig("attributes", "processingState") == "VALID" }
+valid_builds = valid_build_pairs.map(&:first)
+platform_by_build_id = valid_build_pairs.to_h { |build, platform| [build.fetch("id"), platform] }
 raise "Timed out waiting for iOS and macOS build processing" unless valid_builds.length >= 2
 
 release_notes_path = ENV["RELEASE_NOTES_PATH"]
@@ -108,14 +110,33 @@ selected_groups = groups.select { |group| group_names.include?(group.dig("attrib
 missing_groups = group_names - selected_groups.map { |group| group.dig("attributes", "name") }
 raise "Missing TestFlight groups: #{missing_groups.join(", ")}" unless missing_groups.empty?
 
-relationship = { data: valid_builds.map { |build| { type: "builds", id: build.fetch("id") } } }
+assigned = []
+skipped = []
 selected_groups.each do |group|
   group_id = group.fetch("id")
+  group_name = group.dig("attributes", "name")
   existing = JSON.parse(request(:get, "/v1/betaGroups/#{group_id}/builds?limit=200").body)
   existing_ids = existing.fetch("data").map { |build| build.fetch("id") }
-  missing = relationship.fetch(:data).reject { |build| existing_ids.include?(build.fetch(:id)) }
-  request(:post, "/v1/betaGroups/#{group_id}/relationships/builds", { data: missing }) unless missing.empty?
+  valid_builds.each do |build|
+    build_id = build.fetch("id")
+    platform = platform_by_build_id.fetch(build_id, "UNKNOWN")
+    next if existing_ids.include?(build_id)
+
+    begin
+      request(:post, "/v1/betaGroups/#{group_id}/relationships/builds", {
+        data: [{ type: "builds", id: build_id }]
+      })
+      assigned << "#{group_name}:#{platform}"
+    rescue RuntimeError => error
+      raise unless error.message.include?("App Store Connect API 404")
+
+      skipped << "#{group_name}:#{platform}"
+      warn "Apple did not expose build #{build_number} (#{platform}) to group #{group_name}; skipping this incompatible relationship"
+    end
+  end
 end
 
 platforms = builds.map(&:last).compact.sort.join(", ")
 puts "Assigned build #{build_number} (#{platforms}) to: #{group_names.join(", ")}"
+puts "New relationships: #{assigned.join(", ")}" unless assigned.empty?
+puts "Skipped unavailable relationships: #{skipped.join(", ")}" unless skipped.empty?
