@@ -1,4 +1,5 @@
 require "base64"
+require "digest"
 require "json"
 require "net/http"
 require "openssl"
@@ -161,6 +162,17 @@ if release_notes_path && File.file?(release_notes_path)
           }
         })
       end
+
+      verified_localizations = JSON.parse(
+        request(:get, "/v1/builds/#{build_id}/betaBuildLocalizations?limit=200").body
+      ).fetch("data")
+      verified = verified_localizations.find { |item| item.dig("attributes", "locale") == "pl" }
+      actual_notes = verified&.dig("attributes", "whatsNew")
+      raise "Apple did not persist TestFlight notes for build #{build_number} (#{platform_by_build_id.fetch(build_id, "UNKNOWN")})" unless actual_notes == release_notes
+
+      platform = platform_by_build_id.fetch(build_id, "UNKNOWN")
+      digest = Digest::SHA256.hexdigest(actual_notes)
+      puts "Verified TestFlight notes for #{platform}: locale=pl, chars=#{actual_notes.length}, sha256=#{digest}"
     end
   end
 end
