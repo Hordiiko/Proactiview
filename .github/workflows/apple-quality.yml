@@ -8,6 +8,7 @@ on:
       - "sounds/**"
       - ".github/localization-baseline.json"
       - ".github/scripts/check_localizations.py"
+      - ".github/scripts/assign_testflight_builds.rb"
       - ".github/workflows/apple-*.yml"
   push:
     branches: [main]
@@ -16,6 +17,7 @@ on:
       - "sounds/**"
       - ".github/localization-baseline.json"
       - ".github/scripts/check_localizations.py"
+      - ".github/scripts/assign_testflight_builds.rb"
       - ".github/workflows/apple-*.yml"
 
 permissions:
@@ -36,6 +38,9 @@ jobs:
 
       - name: Validate localizations
         run: python3 .github/scripts/check_localizations.py
+
+      - name: Validate TestFlight automation syntax
+        run: ruby -c .github/scripts/assign_testflight_builds.rb
 
       - name: Install XcodeGen
         run: brew install xcodegen
