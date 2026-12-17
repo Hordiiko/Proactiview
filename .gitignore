@@ -8,3 +8,4 @@ local.properties
 /release-announcement.txt
 /Apple/_tymczasowe/
 /_tymczasowe/
+**/__pycache__/
