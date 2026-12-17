@@ -1,0 +1,123 @@
+name: Backup store configuration
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "43 5 * * 0"
+
+permissions:
+  contents: read
+
+jobs:
+  google-play:
+    name: Back up Google Play configuration
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: google-play-testing
+    steps:
+      - name: Export Google Play configuration
+        env:
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+        shell: bash
+        run: |
+          backup_dir="$RUNNER_TEMP/google-play-backup"
+          mkdir -p "$backup_dir"
+          key_path="$RUNNER_TEMP/google-play-private-key.pem"
+          printf '%s' "$GOOGLE_PLAY_SERVICE_ACCOUNT_JSON" | jq -er '.private_key' > "$key_path"
+          chmod 600 "$key_path"
+          client_email="$(printf '%s' "$GOOGLE_PLAY_SERVICE_ACCOUNT_JSON" | jq -er '.client_email')"
+          now="$(date +%s)"
+          header="$(printf '%s' '{"alg":"RS256","typ":"JWT"}' | openssl base64 -A | tr '+/' '-_' | tr -d '=')"
+          payload="$(jq -nc --arg iss "$client_email" --argjson iat "$now" --argjson exp "$((now + 600))" \
+            '{iss:$iss,scope:"https://www.googleapis.com/auth/androidpublisher",aud:"https://oauth2.googleapis.com/token",iat:$iat,exp:$exp}' \
+            | openssl base64 -A | tr '+/' '-_' | tr -d '=')"
+          unsigned="$header.$payload"
+          signature="$(printf '%s' "$unsigned" | openssl dgst -sha256 -sign "$key_path" -binary \
+            | openssl base64 -A | tr '+/' '-_' | tr -d '=')"
+          access_token="$(curl --silent --show-error --fail-with-body \
+            --data-urlencode 'grant_type=urn:ietf:params:oauth:grant-type:jwt-bearer' \
+            --data-urlencode "assertion=$unsigned.$signature" \
+            'https://oauth2.googleapis.com/token' | jq -er '.access_token')"
+          api='https://androidpublisher.googleapis.com/androidpublisher/v3/applications/pl.proactivelive.app'
+          edit_id="$(curl --silent --show-error --fail-with-body --request POST \
+            --header "Authorization: Bearer $access_token" --header 'Content-Type: application/json' \
+            --data '{}' "$api/edits" | jq -er '.id')"
+          cleanup() {
+            curl --silent --show-error --request DELETE --header "Authorization: Bearer $access_token" \
+              "$api/edits/$edit_id" >/dev/null || true
+          }
+          trap cleanup EXIT
+          curl --silent --show-error --fail-with-body --header "Authorization: Bearer $access_token" \
+            "$api/edits/$edit_id/tracks" > "$backup_dir/tracks.json"
+          jq -r '.tracks[].track' "$backup_dir/tracks.json" | while IFS= read -r track; do
+            safe_track="$(printf '%s' "$track" | tr -c 'A-Za-z0-9._-' '_')"
+            encoded_track="$(printf '%s' "$track" | jq -sRr @uri)"
+            status="$(curl --silent --show-error --output "$backup_dir/testers-$safe_track.json" --write-out '%{http_code}' \
+              --header "Authorization: Bearer $access_token" "$api/edits/$edit_id/testers/$encoded_track")"
+            if [[ "$status" != "200" && "$status" != "404" ]]; then
+              echo "Google Play testers export failed for $track with HTTP $status." >&2
+              exit 1
+            fi
+          done
+          jq -n --arg generated_at "$(date --utc +%FT%TZ)" --arg package_name 'pl.proactivelive.app' \
+            '{generated_at:$generated_at,package_name:$package_name}' > "$backup_dir/metadata.json"
+
+      - name: Encrypt Google Play backup
+        env:
+          STORE_BACKUP_PASSWORD: ${{ secrets.STORE_BACKUP_PASSWORD }}
+        shell: bash
+        run: |
+          test -n "$STORE_BACKUP_PASSWORD"
+          tar -C "$RUNNER_TEMP/google-play-backup" -czf - . | openssl enc -aes-256-cbc -salt -pbkdf2 -iter 200000 \
+            -pass env:STORE_BACKUP_PASSWORD -out "$RUNNER_TEMP/Proactiview-Google-Play-backup.tar.gz.enc"
+
+      - name: Upload encrypted Google Play backup
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: proactiview-google-play-backup
+          path: ${{ runner.temp }}/Proactiview-Google-Play-backup.tar.gz.enc
+          retention-days: 30
+
+  app-store-connect:
+    name: Back up App Store Connect configuration
+    runs-on: macos-latest
+    timeout-minutes: 15
+    environment: app-store-testflight
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
+      - name: Restore App Store Connect API key
+        env:
+          APP_STORE_CONNECT_API_KEY_BASE64: ${{ secrets.APP_STORE_CONNECT_API_KEY_BASE64 }}
+          APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/appstoreconnect/private_keys"
+          printf '%s' "$APP_STORE_CONNECT_API_KEY_BASE64" | base64 --decode > "$RUNNER_TEMP/appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8"
+          chmod 600 "$RUNNER_TEMP/appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8"
+
+      - name: Export App Store Connect configuration
+        env:
+          APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          APP_STORE_CONNECT_KEY_PATH: ${{ runner.temp }}/appstoreconnect/private_keys/AuthKey_${{ secrets.APP_STORE_CONNECT_KEY_ID }}.p8
+          APP_STORE_CONNECT_APP_ID: "6844072956"
+          BACKUP_OUTPUT_PATH: ${{ runner.temp }}/app-store-connect.json
+        run: ruby .github/scripts/export_apple_store_config.rb
+
+      - name: Encrypt App Store Connect backup
+        env:
+          STORE_BACKUP_PASSWORD: ${{ secrets.STORE_BACKUP_PASSWORD }}
+        shell: bash
+        run: |
+          test -n "$STORE_BACKUP_PASSWORD"
+          tar -C "$RUNNER_TEMP" -czf - app-store-connect.json | openssl enc -aes-256-cbc -salt -pbkdf2 -iter 200000 \
+            -pass env:STORE_BACKUP_PASSWORD -out "$RUNNER_TEMP/Proactiview-App-Store-Connect-backup.tar.gz.enc"
+
+      - name: Upload encrypted App Store Connect backup
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: proactiview-app-store-connect-backup
+          path: ${{ runner.temp }}/Proactiview-App-Store-Connect-backup.tar.gz.enc
+          retention-days: 30

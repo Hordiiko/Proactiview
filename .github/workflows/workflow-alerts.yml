@@ -1,0 +1,67 @@
+name: Workflow failure alerts
+
+on:
+  workflow_run:
+    workflows:
+      - Android quality
+      - Apple quality
+      - Windows quality
+      - Publish Android internal test
+      - Publish Apple TestFlight
+      - Store credential health
+      - Create GitHub release
+      - Backup store configuration
+    types: [completed]
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  notify:
+    name: Maintain workflow alert issue
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create or close alert
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          WORKFLOW_NAME: ${{ github.event.workflow_run.name }}
+          RUN_CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+          RUN_URL: ${{ github.event.workflow_run.html_url }}
+          RUN_BRANCH: ${{ github.event.workflow_run.head_branch }}
+          RUN_SHA: ${{ github.event.workflow_run.head_sha }}
+        shell: bash
+        run: |
+          title="[Automation] ${WORKFLOW_NAME} failed"
+          issue_number="$(gh issue list --repo "$GH_REPO" --state open --limit 100 --json number,title \
+            --jq ".[] | select(.title == \"$title\") | .number" | head -n 1)"
+
+          if [[ "$RUN_CONCLUSION" == "success" ]]; then
+            if [[ -n "$issue_number" ]]; then
+              gh issue close "$issue_number" --repo "$GH_REPO" --comment "A later run completed successfully: $RUN_URL"
+            fi
+            exit 0
+          fi
+
+          case "$RUN_CONCLUSION" in
+            failure|timed_out|action_required|stale) ;;
+            *) exit 0 ;;
+          esac
+
+          body=$(cat <<EOF
+          The **${WORKFLOW_NAME}** workflow ended with **${RUN_CONCLUSION}**.
+
+          - Branch or tag: ${RUN_BRANCH}
+          - Commit: ${RUN_SHA}
+          - Run: ${RUN_URL}
+
+          This issue will close automatically after a successful run.
+          EOF
+          )
+
+          if [[ -n "$issue_number" ]]; then
+            gh issue comment "$issue_number" --repo "$GH_REPO" --body "$body"
+          else
+            gh issue create --repo "$GH_REPO" --title "$title" --body "$body"
+          fi

@@ -49,12 +49,13 @@ The App Store Connect key should be a team key with access to Proactiview builds
 
 ## Release flow
 
-1. Update and verify the user-facing version name when required. Test delivery assigns unique build numbers automatically.
-2. Push the completed code to `main` and wait for both quality workflows.
-3. Create a version tag such as `v4.4`.
-4. GitHub Actions uploads Android to internal testing and Apple builds to TestFlight.
-5. Apple delivery waits for processing and assigns both platform builds to `wewnetrzni` and `Testerzy zewnętrzni`.
-6. Verify test results before any manual production release.
+The complete operator checklist is in [RELEASING.md](RELEASING.md).
+
+1. Push the completed code to `main` and wait for all platform quality workflows.
+2. Create a version tag such as `v4.4`.
+3. GitHub Actions uploads Android to internal testing, uploads Apple builds to TestFlight, creates a GitHub Release, and attaches the Windows installer.
+4. Apple delivery waits for processing and assigns both platform builds to `wewnetrzni` and `Testerzy zewnętrzni`.
+5. Verify test results before any separate manual production promotion.
 
 Both publishing workflows can also be started manually from the Actions page.
 
@@ -62,6 +63,9 @@ Both publishing workflows can also be started manually from the Actions page.
 
 - `Assign existing TestFlight build` can safely reassign an existing build number to the configured test groups. Repeated runs are idempotent.
 - Failed Android lint and Apple test reports are retained for seven days.
-- Localization validation blocks newly missing keys while allowing the existing translation backlog to be reduced gradually.
+- Localization validation blocks newly missing or empty values, broken format placeholders, and new untranslated English text in major locales while allowing the recorded backlog to be reduced gradually.
+- Android and Windows quality workflows enforce source-level accessibility contracts in addition to their platform builds.
 - Dependabot proposes grouped non-major Android and GitHub Actions updates every Monday. Merge only after all quality checks pass.
-- GitHub's built-in Actions notifications report workflow failures without an external paid service.
+- Workflow failures create a deduplicated GitHub issue and close it after recovery.
+- Store credentials are checked weekly. Apple certificate warnings are raised at 90, 60, and 30 days. The Google service-account key and App Store Connect API key do not expose fixed expiration dates; their live access is tested instead.
+- Encrypted store configuration and tester backups are retained as Actions artifacts for 30 days.

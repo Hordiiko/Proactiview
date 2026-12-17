@@ -40,6 +40,8 @@ raise "No Apple Distribution certificate is available" if distribution.empty?
 
 expiration = distribution.map { |item| Time.parse(item.dig("attributes", "expirationDate")) }.max
 days = ((expiration - Time.now) / 86_400).floor
-raise "Apple Distribution certificate expires in #{days} days" if days < 45
+if ENV["GITHUB_OUTPUT"]
+  File.open(ENV.fetch("GITHUB_OUTPUT"), "a") { |file| file.puts("certificate_days=#{days}") }
+end
 
 puts "App Store Connect access is valid. Apple Distribution certificate expires in #{days} days."
