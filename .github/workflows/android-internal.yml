@@ -52,12 +52,26 @@ jobs:
           ./gradlew lintRelease bundleRelease
           -PproactiviewVersionCode=$((GITHUB_RUN_NUMBER + 1000))
 
+      - name: Prepare release notes
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/whatsnew"
+          git log -10 --pretty='- %s' | python3 -c 'import sys; print(sys.stdin.read()[:480], end="")' > "$RUNNER_TEMP/whatsnew/whatsnew-pl-PL"
+          {
+            echo "## Google Play internal test"
+            echo
+            echo "Build code: $((GITHUB_RUN_NUMBER + 1000))"
+            echo
+            git log -10 --pretty='- %s'
+          } >> "$GITHUB_STEP_SUMMARY"
+
       - name: Upload to Google Play internal testing
         uses: r0adkll/upload-google-play@e738b9dd8f2476ea806d921b64aacd24f34515a5
         with:
           serviceAccountJsonPlainText: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
           packageName: pl.proactivelive.app
           releaseFiles: app/build/outputs/bundle/release/app-release.aab
-          track: internal
+          tracks: internal
           status: completed
           inAppUpdatePriority: 0
+          whatsNewDirectory: ${{ runner.temp }}/whatsnew

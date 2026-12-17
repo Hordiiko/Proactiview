@@ -133,3 +133,26 @@ jobs:
             -authenticationKeyPath "$KEY_PATH" \
             -authenticationKeyID "$APP_STORE_CONNECT_KEY_ID" \
             -authenticationKeyIssuerID "$APP_STORE_CONNECT_ISSUER_ID"
+
+      - name: Assign builds to TestFlight groups
+        env:
+          APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          APP_STORE_CONNECT_KEY_PATH: ${{ runner.temp }}/appstoreconnect/private_keys/AuthKey_${{ secrets.APP_STORE_CONNECT_KEY_ID }}.p8
+          APP_STORE_CONNECT_APP_ID: "6844072956"
+          TESTFLIGHT_GROUP_NAMES: "wewnetrzni,Testerzy zewnętrzni"
+        run: ruby .github/scripts/assign_testflight_builds.rb
+
+      - name: Summarize TestFlight delivery
+        shell: bash
+        run: |
+          {
+            echo "## Apple TestFlight"
+            echo
+            echo "Marketing version: $MARKETING_VERSION"
+            echo "Build number: $BUILD_NUMBER"
+            echo "Platforms: iOS and macOS"
+            echo "Groups: wewnetrzni, Testerzy zewnętrzni"
+            echo
+            git log -10 --pretty='- %s'
+          } >> "$GITHUB_STEP_SUMMARY"

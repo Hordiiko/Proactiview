@@ -29,6 +29,9 @@ jobs:
       - name: Check out source
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
 
+      - name: Validate localizations
+        run: python3 .github/scripts/check_localizations.py
+
       - name: Install XcodeGen
         run: brew install xcodegen
 
@@ -63,4 +66,13 @@ jobs:
           xcodebuild -project Proactiview.xcodeproj \
             -scheme Proactiview-iOS \
             -destination "platform=iOS Simulator,id=${simulator_id}" \
+            -resultBundlePath "$RUNNER_TEMP/AppleTests.xcresult" \
             test
+
+      - name: Upload Apple test report after a failure
+        if: failure()
+        uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4
+        with:
+          name: apple-test-results
+          path: ${{ runner.temp }}/AppleTests.xcresult
+          retention-days: 7

@@ -1,0 +1,85 @@
+require "base64"
+require "json"
+require "net/http"
+require "openssl"
+require "uri"
+
+def encoded(value)
+  Base64.urlsafe_encode64(value, padding: false)
+end
+
+def api_token
+  key_id = ENV.fetch("APP_STORE_CONNECT_KEY_ID")
+  issuer_id = ENV.fetch("APP_STORE_CONNECT_ISSUER_ID")
+  key = OpenSSL::PKey::EC.new(File.read(ENV.fetch("APP_STORE_CONNECT_KEY_PATH")))
+  now = Time.now.to_i
+  header = encoded(JSON.generate({ alg: "ES256", kid: key_id, typ: "JWT" }))
+  payload = encoded(JSON.generate({ iss: issuer_id, iat: now, exp: now + 600, aud: "appstoreconnect-v1" }))
+  unsigned = "#{header}.#{payload}"
+  digest = OpenSSL::Digest::SHA256.digest(unsigned)
+  sequence = OpenSSL::ASN1.decode(key.dsa_sign_asn1(digest)).value
+  signature = sequence.map { |integer| integer.value.to_s(16).rjust(64, "0") }.join
+  "#{unsigned}.#{encoded([signature].pack("H*"))}"
+end
+
+def request(method, path, body = nil)
+  uri = URI("https://api.appstoreconnect.apple.com#{path}")
+  http_request = case method
+                 when :get then Net::HTTP::Get.new(uri)
+                 when :post then Net::HTTP::Post.new(uri)
+                 else raise "Unsupported HTTP method"
+                 end
+  http_request["Authorization"] = "Bearer #{api_token}"
+  if body
+    http_request["Content-Type"] = "application/json"
+    http_request.body = JSON.generate(body)
+  end
+  response = Net::HTTP.start(uri.hostname, uri.port, use_ssl: true) { |http| http.request(http_request) }
+  return response if response.code.to_i.between?(200, 299)
+
+  raise "App Store Connect API #{response.code}: #{response.body}"
+end
+
+app_id = ENV.fetch("APP_STORE_CONNECT_APP_ID")
+build_number = ENV.fetch("BUILD_NUMBER")
+group_names = ENV.fetch("TESTFLIGHT_GROUP_NAMES").split(",").map(&:strip)
+builds = []
+
+75.times do
+  query = URI.encode_www_form(
+    "filter[app]" => app_id,
+    "filter[version]" => build_number,
+    "include" => "preReleaseVersion",
+    "limit" => "20"
+  )
+  document = JSON.parse(request(:get, "/v1/builds?#{query}").body)
+  included = document.fetch("included", []).to_h { |item| [item.fetch("id"), item] }
+  builds = document.fetch("data", []).map do |build|
+    prerelease_id = build.dig("relationships", "preReleaseVersion", "data", "id")
+    platform = included.dig(prerelease_id, "attributes", "platform")
+    [build, platform]
+  end
+  failed = builds.select { |build, _| build.dig("attributes", "processingState") == "FAILED" }
+  raise "Apple rejected build processing" unless failed.empty?
+
+  valid_platforms = builds.select { |build, _| build.dig("attributes", "processingState") == "VALID" }.map(&:last)
+  break if ["IOS", "MAC_OS"].all? { |platform| valid_platforms.include?(platform) }
+
+  sleep 20
+end
+
+valid_builds = builds.select { |build, _| build.dig("attributes", "processingState") == "VALID" }.map(&:first)
+raise "Timed out waiting for iOS and macOS build processing" unless valid_builds.length >= 2
+
+groups = JSON.parse(request(:get, "/v1/apps/#{app_id}/betaGroups?limit=200").body).fetch("data")
+selected_groups = groups.select { |group| group_names.include?(group.dig("attributes", "name")) }
+missing_groups = group_names - selected_groups.map { |group| group.dig("attributes", "name") }
+raise "Missing TestFlight groups: #{missing_groups.join(", ")}" unless missing_groups.empty?
+
+relationship = { data: valid_builds.map { |build| { type: "builds", id: build.fetch("id") } } }
+selected_groups.each do |group|
+  request(:post, "/v1/betaGroups/#{group.fetch("id")}/relationships/builds", relationship)
+end
+
+platforms = builds.map(&:last).compact.sort.join(", ")
+puts "Assigned build #{build_number} (#{platforms}) to: #{group_names.join(", ")}"
