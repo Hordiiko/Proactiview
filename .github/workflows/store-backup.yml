@@ -51,6 +51,10 @@ jobs:
             "$api/edits/$edit_id/tracks" > "$backup_dir/tracks.json"
           jq -r '.tracks[].track' "$backup_dir/tracks.json" | while IFS= read -r track; do
             safe_track="$(printf '%s' "$track" | tr -c 'A-Za-z0-9._-' '_')"
+            if [[ "$track" == "production" ]]; then
+              jq -n --arg track "$track" '{track:$track,googleGroups:[]}' > "$backup_dir/testers-$safe_track.json"
+              continue
+            fi
             encoded_track="$(printf '%s' "$track" | jq -sRr @uri)"
             status="$(curl --silent --show-error --output "$backup_dir/testers-$safe_track.json" --write-out '%{http_code}' \
               --header "Authorization: Bearer $access_token" "$api/edits/$edit_id/testers/$encoded_track")"
