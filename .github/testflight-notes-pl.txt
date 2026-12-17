@@ -1,0 +1,7 @@
+Prosimy sprawdzić:
+
+- poprawność etykiet i czynności VoiceOver w ustawieniach;
+- ukrywanie przycisku „Usuń klucz API”, gdy klucz nie jest zapisany;
+- prawidłowy powrót do trwającej rozmowy;
+- stabilność rozmów głosowych z Gemini;
+- na macOS: udostępnianie ekranu i globalne skróty klawiaturowe.
