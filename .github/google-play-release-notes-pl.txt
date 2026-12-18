@@ -1,0 +1,4 @@
+- Ustawienia na Androidzie zapisują się automatycznie.
+- Android pokazuje listę zmian po aktualizacji. Aplikacja nie sprawdza już aktualizacji na GitHubie.
+- Na wszystkich platformach przycisk zapisanych zdjęć i zrzutów jest na ekranie głównym między Ustawieniami a Pomocą.
+- Na iPhonie i iPadzie skrót pokazuje ujęcia Proactiview z biblioteki Zdjęć po udzieleniu dostępu. Na Macu otwiera folder w Finderze.

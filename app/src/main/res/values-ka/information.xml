@@ -11,7 +11,7 @@
     <string name="help_voice">Ხმოვანი ბრძანებები ზარის დროს</string>
     <string name="help_voice_examples">\"დაასრულეთ ეს ზარი.\"\n\"ახლავე გადაიღე ფოტო.\"\n\"გადაიღე ფოტო, როცა მთელი ჩემი სახე ჩარჩოშია.\"\n\"სკრინშოტის გადაღება.\"\n\"მითხარი, როცა ეკრანი ანათებს.\"\n\"მოძებნე ინტერნეტში, სადაც შემიძლია ვიყიდო მსგავსი რამ.\"</string>
     <string name="help_voice_light">\"ჩართეთ ფანარი.\"\n\"გამორთეთ ფანარი.\"</string>
-    <string name="release_notes">Პარამეტრები ახლა მოიცავს Google Search-ის დაშვებას. ამ პარამეტრის გამორთვა დაგეხმარებათ უფრო სწრაფად მიიღოთ პასუხები ახალ საუბრებში.</string>
+    <string name="release_notes">პარამეტრები ავტომატურად ინახება. გადაღებული სურათები მთავარი ეკრანიდან გახსენით.</string>
     <string name="call_message_open">Დაწერეთ შეტყობინება</string>
     <string name="call_message">Შეტყობინება Gemini-ს</string>
     <string name="call_message_send">Გაგზავნა</string>

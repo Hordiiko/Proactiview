@@ -13,8 +13,42 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  android:
+    name: Build Android APK for sideloading
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
+      - name: Set up Java
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@0723195856401067f7a2779048b490ace7a47d7c
+
+      - name: Build unsigned Android APK
+        shell: bash
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          [[ "$version" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]]
+          ./gradlew assembleRelease "-PproactiviewVersionName=$version"
+
+      - name: Upload APK for signing
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: Proactiview-Android-unsigned
+          path: app/build/outputs/apk/release/app-release-unsigned.apk
+          if-no-files-found: error
+          retention-days: 7
+
   release:
-    name: Create GitHub release and Windows installer
+    name: Prepare Windows downloads and GitHub release
     runs-on: windows-latest
     timeout-minutes: 30
     steps:
@@ -47,19 +81,24 @@ jobs:
           $iscc = (Get-Command ISCC.exe -ErrorAction Stop).Source
           & $iscc "/DMyAppVersion=$env:RELEASE_VERSION" "/DPublishDir=$((Resolve-Path 'PC/bin/Release/net10.0-windows10.0.19041.0/win-x64/publish').Path)" "/DOutputDir=$((Resolve-Path 'artifacts').Path)" PC/Installer.iss
 
-      - name: Prepare release notes
+      - name: Build portable Windows ZIP
         shell: pwsh
-        run: python .github/scripts/release_notes.py --max-chars 4000 | Out-File -FilePath "$env:RUNNER_TEMP/release-notes.txt" -Encoding utf8
+        run: |
+          dotnet publish PC/Proactiview.csproj --configuration Release --runtime win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -p:DebugType=None "/p:Version=$env:RELEASE_VERSION" --output "$env:RUNNER_TEMP/Proactiview-Windows"
+          Compress-Archive -LiteralPath "$env:RUNNER_TEMP/Proactiview-Windows/Proactiview.exe" -DestinationPath "artifacts/Proactiview-Windows-x64.zip"
 
-      - name: Create or update GitHub release
+      - name: Create or update GitHub release draft
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           $installer = (Get-ChildItem artifacts\Proactiview-Windows-*-Setup.exe -File).FullName
+          $portable = (Resolve-Path artifacts/Proactiview-Windows-x64.zip).Path
+          $notes = ".github/github-release-notes.md"
+          if (!(Test-Path $notes)) { throw "GitHub release notes are missing." }
           if (gh release view "${{ github.ref_name }}" --repo "${{ github.repository }}" 2>$null) {
-            gh release edit "${{ github.ref_name }}" --repo "${{ github.repository }}" --title "Proactiview $env:RELEASE_VERSION" --notes-file "$env:RUNNER_TEMP/release-notes.txt"
-            gh release upload "${{ github.ref_name }}" $installer --repo "${{ github.repository }}" --clobber
+            gh release edit "${{ github.ref_name }}" --repo "${{ github.repository }}" --title "Proactiview $env:RELEASE_VERSION" --notes-file $notes
+            gh release upload "${{ github.ref_name }}" $installer $portable --repo "${{ github.repository }}" --clobber
           } else {
-            gh release create "${{ github.ref_name }}" $installer --repo "${{ github.repository }}" --title "Proactiview $env:RELEASE_VERSION" --notes-file "$env:RUNNER_TEMP/release-notes.txt"
+            gh release create "${{ github.ref_name }}" $installer $portable --draft --verify-tag --repo "${{ github.repository }}" --title "Proactiview $env:RELEASE_VERSION" --notes-file $notes
           }

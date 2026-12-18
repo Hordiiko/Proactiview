@@ -11,7 +11,7 @@
     <string name="help_voice">कॉल दरम्यान व्हॉइस कमांड</string>
     <string name="help_voice_examples">\"हा कॉल संपवा.\"\n\"आता एक फोटो काढा.\"\n\"जेव्हा माझा संपूर्ण चेहरा फ्रेममध्ये असेल तेव्हा एक फोटो घ्या.\"\n\"स्क्रीनशॉट घ्या.\"\n\"स्क्रीन उजळेल तेव्हा मला सांगा.\"\n\"मी असे काहीतरी कुठे खरेदी करू शकतो यासाठी वेबवर शोधा.\"</string>
     <string name="help_voice_light">\"फ्लॅशलाइट चालू करा.\"\n\"फ्लॅशलाइट बंद करा.\"</string>
-    <string name="release_notes">सेटिंग्जमध्ये आता Google शोधला अनुमती देणे समाविष्ट आहे. हा पर्याय बंद केल्याने तुम्हाला नवीन संभाषणांमध्ये जलद प्रतिसाद मिळण्यास मदत होऊ शकते.</string>
+    <string name="release_notes">सेटिंग्ज आपोआप जतन होतात. घेतलेल्या प्रतिमा होम स्क्रीनवरून उघडा.</string>
     <string name="call_message_open">एक संदेश लिहा</string>
     <string name="call_message">Gemini ला संदेश</string>
     <string name="call_message_send">पाठवा</string>

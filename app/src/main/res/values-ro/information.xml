@@ -11,7 +11,7 @@
     <string name="help_voice">Comenzi vocale în timpul unui apel</string>
     <string name="help_voice_examples">„Încheie apelul.”\n„Fă o fotografie acum.”\n„Fă o fotografie când toată fața mea este în cadru.”\n„Fă o captură de ecran.”\n„Spune-mi când se aprinde ecranul.”\n„Caută pe internet unde pot cumpăra ceva asemănător.”</string>
     <string name="help_voice_light">„Aprindeți lanterna.”\n„Stinge lanterna.”</string>
-    <string name="release_notes">Setările includ acum Permiteți căutarea Google. Dezactivarea acestei opțiuni vă poate ajuta să primiți răspunsuri mai rapid în conversațiile noi.</string>
+    <string name="release_notes">Setările se salvează automat. Deschide imaginile capturate din ecranul principal.</string>
     <string name="call_message_open">Scrie un mesaj</string>
     <string name="call_message">Mesaj pentru Gemini</string>
     <string name="call_message_send">Trimite</string>

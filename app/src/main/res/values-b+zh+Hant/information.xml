@@ -11,7 +11,7 @@
     <string name="help_voice">通話期間語音指令</string>
     <string name="help_voice_examples">「結束通話。」\n「現在拍一張照片。」\n「等我的整張臉都入鏡時再拍照。」\n「擷取螢幕畫面。」\n「螢幕亮起時告訴我。」\n「上網查一下哪裡能買到類似的東西。」</string>
     <string name="help_voice_light">“打開手電筒。”\n“把手電筒關掉。”</string>
-    <string name="release_notes">設定現在包括允許 Google 搜尋。關閉此選項可能會幫助您在新對話中更快收到回應。</string>
+    <string name="release_notes">設定會自動儲存。可從主畫面開啟已拍攝的影像。</string>
     <string name="call_message_open">寫留言</string>
     <string name="call_message">給Gemini留言</string>
     <string name="call_message_send">傳送</string>

@@ -11,7 +11,7 @@
     <string name="help_voice">Mga voice command atol sa tawag</string>
     <string name="help_voice_examples">\"Tapusa kini nga tawag.\"\n“Pagkuha ug litrato karon.”\n\"Pagkuha og litrato kung ang akong tibuuk nga nawong naa sa frame.\"\n“Pagkuha ug screenshot.”\n“Sultihi ko kon mosiga na ang screen.”\n“Pangitaa sa web kon asa ko makapalit ug sama niini.”</string>
     <string name="help_voice_light">“I-on ang flashlight.”\n“Palonga ang flashlight.”</string>
-    <string name="release_notes">Ang mga setting karon naglakip sa Allow Google Search. Ang pagpalong niini nga opsyon mahimong makatabang kanimo nga makadawat og mga tubag nga mas paspas sa bag-ong mga panag-istoryahanay.</string>
+    <string name="release_notes">Awtomatikong ma-save ang mga setting. Ablihi ang nakuhang mga hulagway gikan sa home screen.</string>
     <string name="call_message_open">Pagsulat og mensahe</string>
     <string name="call_message">Mensahe sa Gemini</string>
     <string name="call_message_send">Ipadala</string>

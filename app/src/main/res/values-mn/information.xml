@@ -11,7 +11,7 @@
     <string name="help_voice">Дуудлага хийх үед дуут тушаалууд</string>
     <string name="help_voice_examples">\"Энэ дуудлагыг дуусга.\"\n\"Одоо зураг ав.\"\n\"Миний нүүр бүхэлдээ хүрээн дотор байх үед зураг ав.\"\n\"Дэлгэцийн зураг авах.\"\n\"Дэлгэц асах үед надад хэлээч.\"\n\"Иймэрхүү зүйлийг хаанаас худалдаж авахыг вэбээс хай.\"</string>
     <string name="help_voice_light">\"Гар чийдэнг асаана уу.\"\n\"Гар чийдэнг унтраа.\"</string>
-    <string name="release_notes">Тохиргоонд одоо Google хайлтыг зөвшөөрөх. Энэ сонголтыг унтрааснаар танд шинэ харилцан ярианд илүү хурдан хариу хүлээж авах боломжтой.</string>
+    <string name="release_notes">Тохиргоог автоматаар хадгална. Авсан зургуудаа үндсэн дэлгэцээс нээнэ үү.</string>
     <string name="call_message_open">Мессеж бичнэ үү</string>
     <string name="call_message">Gemini руу мессеж илгээх</string>
     <string name="call_message_send">Илгээх</string>

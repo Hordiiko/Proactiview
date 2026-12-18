@@ -11,7 +11,7 @@
     <string name="help_voice">Ordres de veu durant una trucada</string>
     <string name="help_voice_examples">«Acaba la trucada.»\n«Fes una foto ara.»\n«Fes una foto quan se’m vegi tota la cara a la imatge.»\n«Fes una captura de pantalla.»\n«Avisa’m quan s’encengui la pantalla.»\n«Busca a Internet on puc comprar una cosa semblant.»</string>
     <string name="help_voice_light">\"Enceneu la llanterna\".\n\"Apaga la llanterna\".</string>
-    <string name="release_notes">La configuració ara inclou Permet la cerca de Google. Desactivar aquesta opció us pot ajudar a rebre respostes més ràpidament en converses noves.</string>
+    <string name="release_notes">La configuració es desa automàticament. Obre les imatges capturades des de la pantalla d’inici.</string>
     <string name="call_message_open">Escriu un missatge</string>
     <string name="call_message">Missatge per a Gemini</string>
     <string name="call_message_send">Enviar</string>

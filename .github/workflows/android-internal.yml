@@ -65,7 +65,7 @@ jobs:
         shell: bash
         run: |
           mkdir -p "$RUNNER_TEMP/whatsnew"
-          python3 .github/scripts/release_notes.py --max-chars 480 > "$RUNNER_TEMP/whatsnew/whatsnew-pl-PL"
+          python3 .github/scripts/release_notes.py --max-chars 480 --notes-file .github/google-play-release-notes-pl.txt > "$RUNNER_TEMP/whatsnew/whatsnew-pl-PL"
           {
             echo "## Google Play internal test"
             echo
