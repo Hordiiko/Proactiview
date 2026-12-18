@@ -48,6 +48,13 @@ android {
             applicationIdSuffix '.debug'
             versionNameSuffix '-debug'
         }
+        github {
+            initWith release
+            applicationIdSuffix '.github'
+            versionNameSuffix '-github'
+            resValue 'string', 'app_name', 'Proactiview – wersja testowa'
+            matchingFallbacks = ['release']
+        }
         release {
             if (hasUploadSigning) {
                 signingConfig signingConfigs.release
