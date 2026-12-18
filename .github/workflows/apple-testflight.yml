@@ -28,7 +28,7 @@ concurrency:
 
 jobs:
   publish:
-    runs-on: ${{ inputs.existing_build_number == '' && 'macos-latest' || 'ubuntu-latest' }}
+    runs-on: ${{ inputs.existing_build_number == '' && 'xcode-27' || 'ubuntu-latest' }}
     timeout-minutes: 60
     environment: app-store-testflight
     steps:
