@@ -21,6 +21,19 @@ internal sealed partial class MainWindow
         public override string ToString() => Label;
     }
 
+    private void OpenCaptures()
+    {
+        try
+        {
+            var folder = Directory.CreateDirectory(CallPhoto.Folder(settings.CaptureFolder)).FullName;
+            System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(folder) { UseShellExecute = true });
+        }
+        catch (Exception ex) when (LocalStore.IsStorageError(ex) || ex is System.ComponentModel.Win32Exception)
+        {
+            Announce("capture_folder_error");
+        }
+    }
+
     private void ShowSettings(bool focusKey = false)
     {
         var content = Column();
@@ -85,14 +98,13 @@ internal sealed partial class MainWindow
         var captureFolder = settings.CaptureFolder;
         var friendlyNames = SettingsCheckBox("capture_friendly_names", settings.FriendlyCaptureNames);
         var dateInName = SettingsCheckBox("capture_date_name", settings.CaptureNameDateTime);
-        var openFolder = Button("capture_open", OpenCaptures);
         var changeFolder = Button("capture_change", ChangeCaptures);
         var resetFolder = Button("capture_default", () =>
         {
             captureFolder = null;
             Announce("capture_folder_selected");
         });
-        foreach (var button in new[] { openFolder, changeFolder, resetFolder })
+        foreach (var button in new[] { changeFolder, resetFolder })
         {
             content.Children.Add(button);
             enterActions.Add(button);
@@ -166,19 +178,6 @@ internal sealed partial class MainWindow
             AutomationProperties.SetName(option, strings[keyName]);
             content.Children.Add(option);
             return option;
-        }
-
-        void OpenCaptures()
-        {
-            try
-            {
-                var folder = Directory.CreateDirectory(CallPhoto.Folder(captureFolder)).FullName;
-                System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(folder) { UseShellExecute = true });
-            }
-            catch (Exception ex) when (LocalStore.IsStorageError(ex) || ex is System.ComponentModel.Win32Exception)
-            {
-                Announce("capture_folder_error");
-            }
         }
 
         void ChangeCaptures()

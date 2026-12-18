@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Kamera əlçatan deyil.";
 "call.camera_config_error" = "Kameranı qurmaq mümkün olmadı.";
 "call.light_unavailable" = "Fənər seçilmiş kamera üçün əlçatan deyil.";
+"home.capture_open" = "Çəkilmiş şəkilləri açın";
+"capture.open_error" = "Çəkmə qovluğunu açmaq və ya dəyişdirmək mümkün olmadı.";
+"capture.empty" = "Çəkilmiş şəkil yoxdur.";

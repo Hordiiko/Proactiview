@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Camera nu este disponibilă.";
 "call.camera_config_error" = "Camera nu a putut fi configurată.";
 "call.light_unavailable" = "Lanterna este indisponibilă pentru camera selectată.";
+"home.capture_open" = "Deschideți imaginile capturate";
+"capture.open_error" = "Nu s-a putut deschide sau modifica folderul de captură.";
+"capture.empty" = "Nu există imagini capturate.";

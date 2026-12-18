@@ -11,7 +11,7 @@
     <string name="help_voice">ඇමතුමක් අතරතුර හඬ විධාන</string>
     <string name="help_voice_examples">\"මෙම ඇමතුම අවසන් කරන්න.\"\n\"දැන් ඡායාරූපයක් ගන්න.\"\n\"මගේ මුළු මුහුණම රාමුවේ ඇති විට ඡායාරූපයක් ගන්න.\"\n\"තිර රුවක් ගන්න.\"\n\"තිරය දැල්වෙන විට මට කියන්න.\"\n\"මට මෙවැනි දෙයක් මිලදී ගත හැක්කේ කොහිදැයි වෙබයේ සොයන්න.\"</string>
     <string name="help_voice_light">\"ෆ්ලෑෂ් ලයිට් එක ඔන් කරන්න.\"\n\"ෆ්ලෑෂ් ලයිට් එක නිවා දමන්න.\"</string>
-    <string name="release_notes">සැකසීම්වලට දැන් Google සෙවීමට ඉඩ දෙන්න ඇතුළත් වේ. මෙම විකල්පය ක්‍රියාවිරහිත කිරීම ඔබට නව සංවාද වලදී පිළිතුරු ඉක්මනින් ලබා ගැනීමට උදවු විය හැක.</string>
+    <string name="release_notes">සැකසුම් ස්වයංක්‍රීයව සුරැකේ. ගත් රූප මුල් තිරයෙන් විවෘත කරන්න.</string>
     <string name="call_message_open">පණිවිඩයක් ලියන්න</string>
     <string name="call_message">Gemini වෙත පණිවිඩයක්</string>
     <string name="call_message_send">යවන්න</string>

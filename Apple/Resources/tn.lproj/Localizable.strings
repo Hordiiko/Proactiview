@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Khamera ga e yo.";
 "call.camera_config_error" = "Ga e kgone go seta khamera.";
 "call.light_unavailable" = "Lebone ga le yo mo khamera e e tlhophilweng.";
+"home.capture_open" = "Bula ditshwantsho tse di tserweng";
+"capture.open_error" = "Ga e kgone go bula kgotsa go fetola foltara ya go tshwara.";
+"capture.empty" = "Ga go na ditshwantsho tse di tserweng.";

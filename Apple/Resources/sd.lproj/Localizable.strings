@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "ڪئميرا دستياب ناهي.";
 "call.camera_config_error" = "ڪئميرا سيٽ نه ٿي سگهيو.";
 "call.light_unavailable" = "منتخب ٿيل ڪئميرا لاءِ ٽارچ لائيٽ دستياب ناهي.";
+"home.capture_open" = "قبضو ڪيل تصويرون کوليو";
+"capture.open_error" = "ڪيپچر فولڊر کوليو يا تبديل نه ٿي سگھيو.";
+"capture.empty" = "ڪا به تصوير نه ورتي وئي آهي.";

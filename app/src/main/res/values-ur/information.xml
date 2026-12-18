@@ -11,7 +11,7 @@
     <string name="help_voice">کال کے دوران صوتی احکامات</string>
     <string name="help_voice_examples">”یہ کال ختم کرو۔“\n”ابھی تصویر کھینچو۔“\n”جب میرا پورا چہرہ فریم میں ہو تو تصویر کھینچو۔“\n”اسکرین شاٹ لو۔“\n”اسکرین روشن ہو جائے تو مجھے بتاؤ۔“\n”انٹرنیٹ پر تلاش کرو کہ ایسی چیز کہاں خرید سکتا ہوں۔“</string>
     <string name="help_voice_light">”ٹارچ آن کرو۔“\n”ٹارچ آف کرو۔“</string>
-    <string name="release_notes">اب ترتیبات میں Google پر تلاش کی اجازت دینے کا اختیار ہے۔ اسے بند کرنے سے نئی گفتگو میں جواب جلد مل سکتے ہیں۔</string>
+    <string name="release_notes">ترتیبات خود بخود محفوظ ہوتی ہیں۔ لی گئی تصاویر ہوم اسکرین سے کھولیں۔</string>
     <string name="call_message_open">پیغام لکھیں</string>
     <string name="call_message">Gemini کے لیے پیغام</string>
     <string name="call_message_send">بھیجیں</string>

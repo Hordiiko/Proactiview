@@ -11,7 +11,7 @@
     <string name="help_voice">Litaelo tsa lentsoe nakong ea mohala</string>
     <string name="help_voice_examples">\"Khaola mohala ona.\"\n\"Nka senepe hona joale.\"\n\"Nka senepe ha sefahleho sa ka kaofela se le foreiming.\"\n\"Nka skrini.\"\n\"Mpolelle ha skrine e khantša.\"\n“Batla tepong moo nka rekang ntho e kang ena.”</string>
     <string name="help_voice_light">“Laeta toche.”\n“Tima toche.”</string>
-    <string name="release_notes">Litlhophiso hona joale li kenyelletsa Lumella Lipatlisiso tsa Google. Ho tima khetho ena ho ka u thusa ho fumana likarabo kapele lipuisanong tse ncha.</string>
+    <string name="release_notes">Litlhophiso li bolokoa ka boiketsetso. Bula litšoantšo tse nkuoeng skrineng sa lapeng.</string>
     <string name="call_message_open">Ngola molaetsa</string>
     <string name="call_message">Molaetsa ho Gemini</string>
     <string name="call_message_send">Romela</string>

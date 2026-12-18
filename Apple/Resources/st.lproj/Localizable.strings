@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Khamera ha e teng.";
 "call.camera_config_error" = "Ha e khone ho theha khamera.";
 "call.light_unavailable" = "Toche ha e fumanehe bakeng sa khamera e khethiloeng.";
+"home.capture_open" = "Bula litšoantšo tse hapiloeng";
+"capture.open_error" = "Ha e khone ho bula kapa ho fetola sephutheli sa ho nka.";
+"capture.empty" = "Ha ho litšoantšo tse nkuoeng.";

@@ -15,7 +15,7 @@ final class AppModel: ObservableObject {
     @Published private(set) var isLightEnabled = false
     @Published private(set) var isScreenSharing = false
     @Published private(set) var isSavingPhoto = false
-    @Published var isTranscriptVisible = true
+    @Published var isTranscriptVisible = false
     @Published private(set) var settings = AppSettings()
     @Published private(set) var assistantVoices: [GeminiVoiceOption] = AppSettings.availableVoices.map {
         GeminiVoiceOption(id: $0, name: $0, usesDemo: false)
@@ -244,6 +244,7 @@ final class AppModel: ObservableObject {
     func startConversation(continuing conversation: Conversation? = nil) async {
         guard callState == .idle || callState == .ended else { return }
         homeNotice = nil
+        isTranscriptVisible = false
         resetDiagnostics()
         connectionCuePlayed = false
         preConnectionResponseAudio.removeAll(keepingCapacity: true)

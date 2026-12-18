@@ -180,3 +180,6 @@
 "whats_new.message" = "Pisz wiadomości do Gemini podczas rozmowy.";
 "whats_new.search" = "Wyszukuj głosem w Google i steruj tą funkcją w Ustawieniach.";
 "whats_new.accessibility" = "Ulepszone czynności czytnika ekranu i mniej zbędnych komunikatów stanu.";
+"home.capture_open" = "Otwórz zapisane zdjęcia i zrzuty";
+"capture.open_error" = "Nie udało się otworzyć lub zmienić folderu.";
+"capture.empty" = "Brak zapisanych zdjęć i zrzutów.";

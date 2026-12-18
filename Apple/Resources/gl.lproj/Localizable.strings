@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "A cámara non está dispoñible.";
 "call.camera_config_error" = "Non se puido configurar a cámara.";
 "call.light_unavailable" = "A lanterna non está dispoñible para a cámara seleccionada.";
+"home.capture_open" = "Abrir imaxes capturadas";
+"capture.open_error" = "Non se puido abrir nin cambiar o cartafol de captura.";
+"capture.empty" = "Non hai imaxes capturadas.";

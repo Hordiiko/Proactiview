@@ -11,7 +11,7 @@
     <string name="help_voice">Голосові команди під час розмови</string>
     <string name="help_voice_examples">«Заверши розмову.»\n«Зроби фото зараз.»\n«Зроби фото, коли все моє обличчя буде в кадрі.»\n«Зроби знімок екрана.»\n«Дай знати, коли екран засвітиться.»\n«Знайди в інтернеті, де можна купити щось подібне.»</string>
     <string name="help_voice_light">«Увімкни ліхтарик».\n«Вимкни ліхтарик».</string>
-    <string name="release_notes">Тепер у налаштуваннях є параметр «Дозволити пошук Google». Якщо його вимкнути, відповіді в нових розмовах можуть надходити швидше.</string>
+    <string name="release_notes">Налаштування зберігаються автоматично. Збережені фото й знімки екрана можна відкрити з головного екрана.</string>
     <string name="call_message_open">Написати повідомлення</string>
     <string name="call_message">Повідомлення для Gemini</string>
     <string name="call_message_send">Надіслати</string>

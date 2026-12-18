@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Камер боломжгүй байна.";
 "call.camera_config_error" = "Камерыг тохируулж чадсангүй.";
 "call.light_unavailable" = "Сонгосон камерт гар чийдэн ажиллах боломжгүй.";
+"home.capture_open" = "Авсан зургуудыг нээх";
+"capture.open_error" = "Зурах фолдерыг нээж эсвэл өөрчилж чадсангүй.";
+"capture.empty" = "Авсан зураг алга.";

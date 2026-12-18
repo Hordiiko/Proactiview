@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "কেমেৰাটো উপলব্ধ নহয়।";
 "call.camera_config_error" = "কেমেৰা ছেট আপ কৰিব পৰা নগ'ল।";
 "call.light_unavailable" = "নিৰ্বাচিত কেমেৰাৰ বাবে টৰ্চটো উপলব্ধ নহয়।";
+"home.capture_open" = "ধৰা পৰা ছবিসমূহ খোলক";
+"capture.open_error" = "কেপচাৰ ফোল্ডাৰ খোলিব বা সলনি কৰিব পৰা নগ'ল।";
+"capture.empty" = "কোনো ছবি তোলা হোৱা নাই।";

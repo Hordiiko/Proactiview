@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Kamera mavjud emas.";
 "call.camera_config_error" = "Kamerani sozlab bo‘lmadi.";
 "call.light_unavailable" = "Chiroq tanlangan kamera uchun ishlamaydi.";
+"home.capture_open" = "Olingan rasmlarni oching";
+"capture.open_error" = "Suratga olish papkasini ochib bo‘lmadi yoki o‘zgartirib bo‘lmadi.";
+"capture.empty" = "Olingan rasmlar yoʻq.";

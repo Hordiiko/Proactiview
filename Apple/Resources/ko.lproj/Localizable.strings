@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "카메라를 사용할 수 없습니다.";
 "call.camera_config_error" = "카메라를 설정할 수 없습니다.";
 "call.light_unavailable" = "선택한 카메라에서는 손전등을 사용할 수 없습니다.";
+"home.capture_open" = "캡처한 이미지 열기";
+"capture.open_error" = "캡처 폴더를 열거나 변경할 수 없습니다.";
+"capture.empty" = "촬영한 이미지가 없습니다.";

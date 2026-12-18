@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "La fotocamera non è disponibile.";
 "call.camera_config_error" = "Impossibile configurare la fotocamera.";
 "call.light_unavailable" = "La torcia non è disponibile per la fotocamera selezionata.";
+"home.capture_open" = "Apri le immagini catturate";
+"capture.open_error" = "Impossibile aprire o modificare la cartella di acquisizione.";
+"capture.empty" = "Nessuna immagine acquisita.";

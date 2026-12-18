@@ -178,3 +178,6 @@
 "whats_new.message" = "Écrire un message";
 "whats_new.search" = "Vous pouvez désormais autoriser la recherche Google dans les paramètres. Désactiver cette option peut réduire le délai de réponse dans les nouvelles conversations.";
 "whats_new.accessibility" = "Dans l’historique ou les favoris, utilisez les actions du lecteur d’écran ou appuyez longuement sur une conversation. Vous pouvez la reprendre, la renommer, la partager, gérer les favoris, la supprimer ou faire une sélection multiple.";
+"home.capture_open" = "Ouvrir les images enregistrées";
+"capture.open_error" = "Impossible d’ouvrir ou de changer le dossier.";
+"capture.empty" = "Aucune image capturée.";

@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Máy ảnh không có sẵn.";
 "call.camera_config_error" = "Không thể thiết lập máy ảnh.";
 "call.light_unavailable" = "Đèn pin không khả dụng cho máy ảnh đã chọn.";
+"home.capture_open" = "Mở hình ảnh đã chụp";
+"capture.open_error" = "Không thể mở hoặc thay đổi thư mục chụp.";
+"capture.empty" = "Chưa có ảnh nào được chụp.";

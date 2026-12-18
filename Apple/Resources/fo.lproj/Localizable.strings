@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Myndatólið er ikki tøkt.";
 "call.camera_config_error" = "Kundi ikki seta myndatólið upp.";
 "call.light_unavailable" = "Vasaljósið er ikki tøk til valda myndatólið.";
+"home.capture_open" = "Opna fangaðar myndir";
+"capture.open_error" = "Kundi ikki opna ella broyta fangamappuna.";
+"capture.empty" = "Ongar tiknar myndir.";

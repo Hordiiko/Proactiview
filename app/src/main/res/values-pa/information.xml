@@ -11,7 +11,7 @@
     <string name="help_voice">ਕਾਲ ਦੌਰਾਨ ਵੌਇਸ ਕਮਾਂਡਾਂ</string>
     <string name="help_voice_examples">\"ਇਸ ਕਾਲ ਨੂੰ ਖਤਮ ਕਰੋ।\"\n\"ਹੁਣ ਇੱਕ ਫੋਟੋ ਖਿੱਚੋ।\"\n\"ਜਦੋਂ ਮੇਰਾ ਪੂਰਾ ਚਿਹਰਾ ਫਰੇਮ ਵਿੱਚ ਹੋਵੇ ਤਾਂ ਇੱਕ ਫੋਟੋ ਖਿੱਚੋ।\"\n\"ਸਕਰੀਨਸ਼ਾਟ ਲਓ।\"\n\"ਮੈਨੂੰ ਦੱਸੋ ਜਦੋਂ ਸਕ੍ਰੀਨ ਲਾਈਟ ਹੁੰਦੀ ਹੈ।\"\n\"ਵੈੱਬ \'ਤੇ ਖੋਜ ਕਰੋ ਜਿੱਥੇ ਮੈਂ ਇਸ ਤਰ੍ਹਾਂ ਦੀ ਕੋਈ ਚੀਜ਼ ਖਰੀਦ ਸਕਦਾ ਹਾਂ।\"</string>
     <string name="help_voice_light">\"ਫਲੈਸ਼ਲਾਈਟ ਚਾਲੂ ਕਰੋ।\"\n\"ਫਲੈਸ਼ਲਾਈਟ ਬੰਦ ਕਰੋ।\"</string>
-    <string name="release_notes">ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਹੁਣ Google ਖੋਜ ਦੀ ਇਜਾਜ਼ਤ ਦੇਣਾ ਸ਼ਾਮਲ ਹੈ। ਇਸ ਵਿਕਲਪ ਨੂੰ ਬੰਦ ਕਰਨ ਨਾਲ ਤੁਹਾਨੂੰ ਨਵੀਂ ਗੱਲਬਾਤ ਵਿੱਚ ਤੇਜ਼ੀ ਨਾਲ ਜਵਾਬ ਪ੍ਰਾਪਤ ਕਰਨ ਵਿੱਚ ਮਦਦ ਮਿਲ ਸਕਦੀ ਹੈ।</string>
+    <string name="release_notes">ਸੈਟਿੰਗਾਂ ਆਪਣੇ ਆਪ ਸੁਰੱਖਿਅਤ ਹੁੰਦੀਆਂ ਹਨ। ਖਿੱਚੀਆਂ ਤਸਵੀਰਾਂ ਹੋਮ ਸਕ੍ਰੀਨ ਤੋਂ ਖੋਲ੍ਹੋ।</string>
     <string name="call_message_open">ਇੱਕ ਸੁਨੇਹਾ ਲਿਖੋ</string>
     <string name="call_message">Gemini ਨੂੰ ਸੁਨੇਹਾ</string>
     <string name="call_message_send">ਭੇਜੋ</string>

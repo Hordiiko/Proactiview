@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "De kamera is net beskikber.";
 "call.camera_config_error" = "Koe de kamera net ynstelle.";
 "call.light_unavailable" = "De zaklamp is net beskikber foar de selektearre kamera.";
+"home.capture_open" = "Iepenje opnommen ôfbyldings";
+"capture.open_error" = "Koe de opnamemap net iepenje of feroarje.";
+"capture.empty" = "Gjin opnommen ôfbyldingen.";

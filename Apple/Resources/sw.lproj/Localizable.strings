@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Kamera haipatikani.";
 "call.camera_config_error" = "Haikuweza kusanidi kamera.";
 "call.light_unavailable" = "Tochi haipatikani kwa kamera iliyochaguliwa.";
+"home.capture_open" = "Fungua picha zilizopigwa";
+"capture.open_error" = "Haikuweza kufungua au kubadilisha folda ya kunasa.";
+"capture.empty" = "Hakuna picha zilizopigwa.";

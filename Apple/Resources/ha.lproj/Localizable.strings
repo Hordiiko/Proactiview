@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Babu kamara.";
 "call.camera_config_error" = "An kasa saita kyamarar.";
 "call.light_unavailable" = "Babu hasken walƙiya don kyamarar da aka zaɓa.";
+"home.capture_open" = "Buɗe hotunan da aka ɗauka";
+"capture.open_error" = "An kasa buɗe ko canza babban fayil ɗin kama.";
+"capture.empty" = "Babu hotunan da aka ɗauka.";

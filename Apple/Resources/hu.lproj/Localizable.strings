@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "A kamera nem elérhető.";
 "call.camera_config_error" = "Nem sikerült beállítani a kamerát.";
 "call.light_unavailable" = "A kiválasztott kamerához a zseblámpa nem érhető el.";
+"home.capture_open" = "Nyissa meg a rögzített képeket";
+"capture.open_error" = "Nem sikerült megnyitni vagy módosítani a rögzítési mappát.";
+"capture.empty" = "Nincsenek rögzített képek.";

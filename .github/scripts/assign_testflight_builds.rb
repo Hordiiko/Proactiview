@@ -1,4 +1,5 @@
 require "base64"
+require "digest"
 require "json"
 require "net/http"
 require "openssl"
@@ -41,6 +42,66 @@ def request(method, path, body = nil)
   raise "App Store Connect API #{response.code}: #{response.body}"
 end
 
+def request_with_404_retry(method, path, body = nil, attempts: 30, delay: 20)
+  attempts.times do |attempt|
+    begin
+      return request(method, path, body)
+    rescue RuntimeError => error
+      raise unless error.message.include?("App Store Connect API 404")
+      raise if attempt == attempts - 1
+
+      warn "Apple has not propagated the TestFlight resource yet; retry #{attempt + 1}/#{attempts - 1} in #{delay} seconds"
+      sleep delay
+    end
+  end
+end
+
+def beta_review_submission(build_id)
+  response = request(:get, "/v1/builds/#{build_id}/betaAppReviewSubmission")
+  JSON.parse(response.body)["data"]
+rescue RuntimeError => error
+  raise unless error.message.include?("App Store Connect API 404")
+
+  nil
+end
+
+def enable_automatic_notifications(build_id)
+  response = request_with_404_retry(:get, "/v1/builds/#{build_id}/buildBetaDetail")
+  detail = JSON.parse(response.body).fetch("data")
+  return if detail.dig("attributes", "autoNotifyEnabled") == true
+
+  request(:patch, "/v1/buildBetaDetails/#{detail.fetch("id")}", {
+    data: {
+      type: "buildBetaDetails",
+      id: detail.fetch("id"),
+      attributes: { autoNotifyEnabled: true }
+    }
+  })
+end
+
+def submit_for_beta_review(build_id, build_number, platform)
+  submission = beta_review_submission(build_id)
+  state = submission&.dig("attributes", "betaReviewState")
+  return if ["WAITING_FOR_REVIEW", "IN_REVIEW", "APPROVED"].include?(state)
+  raise "Beta App Review rejected build #{build_number} (#{platform})" if state == "REJECTED"
+
+  body = {
+    data: {
+      type: "betaAppReviewSubmissions",
+      relationships: { build: { data: { type: "builds", id: build_id } } }
+    }
+  }
+  request_with_404_retry(:post, "/v1/betaAppReviewSubmissions", body)
+  puts "Submitted build #{build_number} (#{platform}) for Beta App Review"
+rescue RuntimeError => error
+  raise unless error.message.include?("App Store Connect API 409")
+
+  submission = beta_review_submission(build_id)
+  raise unless submission
+
+  puts "Beta App Review submission already exists for build #{build_number} (#{platform})"
+end
+
 app_id = ENV.fetch("APP_STORE_CONNECT_APP_ID")
 build_number = ENV.fetch("BUILD_NUMBER")
 group_names = ENV.fetch("TESTFLIGHT_GROUP_NAMES").split(",").map(&:strip)
@@ -69,7 +130,9 @@ builds = []
   sleep 20
 end
 
-valid_builds = builds.select { |build, _| build.dig("attributes", "processingState") == "VALID" }.map(&:first)
+valid_build_pairs = builds.select { |build, _| build.dig("attributes", "processingState") == "VALID" }
+valid_builds = valid_build_pairs.map(&:first)
+platform_by_build_id = valid_build_pairs.to_h { |build, platform| [build.fetch("id"), platform] }
 raise "Timed out waiting for iOS and macOS build processing" unless valid_builds.length >= 2
 
 release_notes_path = ENV["RELEASE_NOTES_PATH"]
@@ -79,7 +142,7 @@ if release_notes_path && File.file?(release_notes_path)
     valid_builds.each do |build|
       build_id = build.fetch("id")
       localizations = JSON.parse(request(:get, "/v1/builds/#{build_id}/betaBuildLocalizations?limit=200").body).fetch("data")
-      localization = localizations.find { |item| item.dig("attributes", "locale") == "pl-PL" }
+      localization = localizations.find { |item| item.dig("attributes", "locale") == "pl" }
 
       if localization
         localization_id = localization.fetch("id")
@@ -94,11 +157,22 @@ if release_notes_path && File.file?(release_notes_path)
         request(:post, "/v1/betaBuildLocalizations", {
           data: {
             type: "betaBuildLocalizations",
-            attributes: { locale: "pl-PL", whatsNew: release_notes },
+            attributes: { locale: "pl", whatsNew: release_notes },
             relationships: { build: { data: { type: "builds", id: build_id } } }
           }
         })
       end
+
+      verified_localizations = JSON.parse(
+        request(:get, "/v1/builds/#{build_id}/betaBuildLocalizations?limit=200").body
+      ).fetch("data")
+      verified = verified_localizations.find { |item| item.dig("attributes", "locale") == "pl" }
+      actual_notes = verified&.dig("attributes", "whatsNew")
+      raise "Apple did not persist TestFlight notes for build #{build_number} (#{platform_by_build_id.fetch(build_id, "UNKNOWN")})" unless actual_notes == release_notes
+
+      platform = platform_by_build_id.fetch(build_id, "UNKNOWN")
+      digest = Digest::SHA256.hexdigest(actual_notes)
+      puts "Verified TestFlight notes for #{platform}: locale=pl, chars=#{actual_notes.length}, sha256=#{digest}"
     end
   end
 end
@@ -108,14 +182,45 @@ selected_groups = groups.select { |group| group_names.include?(group.dig("attrib
 missing_groups = group_names - selected_groups.map { |group| group.dig("attributes", "name") }
 raise "Missing TestFlight groups: #{missing_groups.join(", ")}" unless missing_groups.empty?
 
-relationship = { data: valid_builds.map { |build| { type: "builds", id: build.fetch("id") } } }
+assigned = []
 selected_groups.each do |group|
   group_id = group.fetch("id")
+  group_name = group.dig("attributes", "name")
   existing = JSON.parse(request(:get, "/v1/betaGroups/#{group_id}/builds?limit=200").body)
   existing_ids = existing.fetch("data").map { |build| build.fetch("id") }
-  missing = relationship.fetch(:data).reject { |build| existing_ids.include?(build.fetch(:id)) }
-  request(:post, "/v1/betaGroups/#{group_id}/relationships/builds", { data: missing }) unless missing.empty?
+  valid_builds.each do |build|
+    build_id = build.fetch("id")
+    platform = platform_by_build_id.fetch(build_id, "UNKNOWN")
+    next if existing_ids.include?(build_id)
+
+    request_with_404_retry(:post, "/v1/betaGroups/#{group_id}/relationships/builds", {
+      data: [{ type: "builds", id: build_id }]
+    })
+    assigned << "#{group_name}:#{platform}"
+  end
+end
+
+selected_groups.each do |group|
+  group_id = group.fetch("id")
+  group_name = group.dig("attributes", "name")
+  existing = JSON.parse(request(:get, "/v1/betaGroups/#{group_id}/builds?limit=200").body)
+  existing_ids = existing.fetch("data").map { |build| build.fetch("id") }
+  missing = valid_builds.reject { |build| existing_ids.include?(build.fetch("id")) }
+  next if missing.empty?
+
+  missing_platforms = missing.map { |build| platform_by_build_id.fetch(build.fetch("id"), "UNKNOWN") }
+  raise "TestFlight group #{group_name} is missing build #{build_number}: #{missing_platforms.join(", ")}"
+end
+
+if selected_groups.any? { |group| group.dig("attributes", "isInternalGroup") == false }
+  valid_builds.each do |build|
+    build_id = build.fetch("id")
+    platform = platform_by_build_id.fetch(build_id, "UNKNOWN")
+    enable_automatic_notifications(build_id)
+    submit_for_beta_review(build_id, build_number, platform)
+  end
 end
 
 platforms = builds.map(&:last).compact.sort.join(", ")
 puts "Assigned build #{build_number} (#{platforms}) to: #{group_names.join(", ")}"
+puts "New relationships: #{assigned.join(", ")}" unless assigned.empty?

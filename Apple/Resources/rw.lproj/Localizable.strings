@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Kamera ntishobora kuboneka.";
 "call.camera_config_error" = "Ntushobora gushyiraho kamera.";
 "call.light_unavailable" = "Itara ntirishobora kuboneka kuri kamera yatoranijwe.";
+"home.capture_open" = "Fungura amashusho yafashwe";
+"capture.open_error" = "Ntushobora gufungura cyangwa guhindura ububiko bwo gufata.";
+"capture.empty" = "Nta mashusho yafashwe.";

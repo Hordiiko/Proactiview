@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Камера қолжетімсіз.";
 "call.camera_config_error" = "Камераны орнату мүмкін болмады.";
 "call.light_unavailable" = "Таңдалған камера үшін фонарь қолжетімсіз.";
+"home.capture_open" = "Түсірілген суреттерді ашыңыз";
+"capture.open_error" = "Түсіру қалтасын ашу немесе өзгерту мүмкін болмады.";
+"capture.empty" = "Түсірілген суреттер жоқ.";

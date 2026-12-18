@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "La camera n’è betg disponibla.\nL’onn 1329. La camera n’ha betg pudì vegnir endrizzada.";
 "call.camera_config_error" = "La camera n’ha betg pudì vegnir installada.";
 "call.light_unavailable" = "La glisch da giaglioffa na stat betg a disposiziun per la camera tschernida.";
+"home.capture_open" = "Mussar maletgs averts.";
+"capture.open_error" = "L’ordinatur d’admissiun n’ha betg pudì vegnir avert u midà.";
+"capture.empty" = "Nagins maletgs registrads.";

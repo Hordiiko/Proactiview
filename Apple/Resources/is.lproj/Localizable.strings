@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Myndavélin er ekki tiltæk.";
 "call.camera_config_error" = "Ekki tókst að setja upp myndavélina.";
 "call.light_unavailable" = "Vasaljósið er ekki tiltækt fyrir valda myndavél.";
+"home.capture_open" = "Opnaðu teknar myndir";
+"capture.open_error" = "Gat ekki opnað eða breytt myndatökumöppunni.";
+"capture.empty" = "Engar myndir hafa verið teknar.";

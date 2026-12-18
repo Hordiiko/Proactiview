@@ -11,7 +11,7 @@
     <string name="help_voice">Glasovne komande tokom poziva</string>
     <string name="help_voice_examples">\"Završi ovaj poziv.\"\n“Uslikaj sada.”\n“Fotografiraj kada mi je cijelo lice u kadru.”\n\"Napravi snimak ekrana.\"\n\"Reci mi kada se ekran upali.\"\n“Potražite na webu gdje mogu kupiti ovako nešto.”</string>
     <string name="help_voice_light">\"Upali baterijsku lampu.\"\n\"Ugasi baterijsku lampu.\"</string>
-    <string name="release_notes">Postavke sada uključuju Dozvoli Google pretraživanje. Isključivanje ove opcije može vam pomoći da brže primate odgovore u novim razgovorima.</string>
+    <string name="release_notes">Postavke se automatski čuvaju. Otvorite snimljene slike s početnog ekrana.</string>
     <string name="call_message_open">Napišite poruku</string>
     <string name="call_message">Poruka za Gemini</string>
     <string name="call_message_send">Pošalji</string>

@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Mfoninitwa afiri no nni hɔ.";
 "call.camera_config_error" = "Entumi nsiesie mfoninitwa afiri no.";
 "call.light_unavailable" = "Flashlight no nni hɔ mma mfoninitwa afiri a wɔapaw no.";
+"home.capture_open" = "Bue mfonini ahorow a wɔakyere no";
+"capture.open_error" = "Entumi mmue anaasɛ ɛnsesa capture folda no.";
+"capture.empty" = "Mfonini biara nni hɔ.";

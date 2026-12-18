@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Kaore i te waatea te kamera.";
 "call.camera_config_error" = "Kaore i taea te whakarite te kamera.";
 "call.light_unavailable" = "Karekau te rama rama mo te kamera kua tohua.";
+"home.capture_open" = "Whakatuwherahia nga whakaahua kua mau";
+"capture.open_error" = "Kaore i taea te whakatuwhera, te huri ranei i te kōpaki hopu.";
+"capture.empty" = "Kāore he atahanga i hopukina.";

@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Kamera ni na voljo.";
 "call.camera_config_error" = "Kamere ni bilo mogoče nastaviti.";
 "call.light_unavailable" = "Svetilka ni na voljo za izbrano kamero.";
+"home.capture_open" = "Odprite zajete slike";
+"capture.open_error" = "Mape za zajemanje ni bilo mogoče odpreti ali spremeniti.";
+"capture.empty" = "Ni zajetih slik.";

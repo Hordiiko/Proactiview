@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Kamera nav pieejama.";
 "call.camera_config_error" = "Nevarēja iestatīt kameru.";
 "call.light_unavailable" = "Lukturis atlasītajai kamerai nav pieejams.";
+"home.capture_open" = "Atveriet uzņemtos attēlus";
+"capture.open_error" = "Nevarēja atvērt vai mainīt uzņemšanas mapi.";
+"capture.empty" = "Nav uzņemtu attēlu.";

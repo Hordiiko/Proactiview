@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Kamera kullanılamıyor.";
 "call.camera_config_error" = "Kamera ayarlanamadı.";
 "call.light_unavailable" = "Seçilen kamera için el feneri kullanılamıyor.";
+"home.capture_open" = "Yakalanan görüntüleri aç";
+"capture.open_error" = "Yakalama klasörü açılamadı veya değiştirilemedi.";
+"capture.empty" = "Çekilmiş görüntü yok.";

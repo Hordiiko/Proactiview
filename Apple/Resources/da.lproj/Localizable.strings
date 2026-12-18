@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Kameraet er ikke tilgængeligt.";
 "call.camera_config_error" = "Kunne ikke konfigurere kameraet.";
 "call.light_unavailable" = "Lommelygten er ikke tilgængelig for det valgte kamera.";
+"home.capture_open" = "Åbn optagne billeder";
+"capture.open_error" = "Kunne ikke åbne eller ændre optagelsesmappen.";
+"capture.empty" = "Ingen optagede billeder.";

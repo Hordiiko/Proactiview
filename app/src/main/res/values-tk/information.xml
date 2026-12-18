@@ -11,7 +11,7 @@
     <string name="help_voice">Çagyryş wagtynda ses buýruklary</string>
     <string name="help_voice_examples">\"Bu jaňy bes ediň.\"\n\"Indi surata düşüň\"\n\"Faceüzüm çarçuwada bolanda surata düşüň.\"\n\"Skrinshot alyň.\"\n\"Ekranyň ýakylanda aýdyň.\"\n\"Şuňa meňzeş zady satyn alyp boljak ýerimi internetden gözläň.\"</string>
     <string name="help_voice_light">Elçyrany ýakyň. \"\nElçyrany öçüriň. \"</string>
-    <string name="release_notes">Sazlamalar indi Google Gözlegine rugsat beriň. Bu opsiýany öçürmek, täze gepleşiklerde has çalt jogap almaga kömek edip biler.</string>
+    <string name="release_notes">Sazlamalar awtomatik saklanýar. Surata düşürilen şekilleri baş ekrandan açyň.</string>
     <string name="call_message_open">Habar ýazyň</string>
     <string name="call_message">Gemini-e habar</string>
     <string name="call_message_send">Iber</string>

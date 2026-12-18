@@ -11,7 +11,7 @@
     <string name="help_voice">कॉल के दौरान बोलकर दिए जाने वाले निर्देश</string>
     <string name="help_voice_examples">“यह कॉल खत्म करो।”\n“अभी फ़ोटो लो।”\n“जब मेरा पूरा चेहरा फ़्रेम में हो, तब फ़ोटो लो।”\n“स्क्रीनशॉट लो।”\n“स्क्रीन रोशन हो जाए तो मुझे बताओ।”\n“इंटरनेट पर खोजो कि ऐसी चीज़ कहाँ खरीद सकते हैं।”</string>
     <string name="help_voice_light">“टॉर्च चालू करो।”\n“टॉर्च बंद करो।”</string>
-    <string name="release_notes">सेटिंग में अब Google पर खोजने की अनुमति देने का विकल्प है। इसे बंद करने से नई बातचीत में जवाब जल्दी मिल सकते हैं।</string>
+    <string name="release_notes">सेटिंग अपने आप सेव होती हैं। होम स्क्रीन से ली गई तस्वीरें खोलें।</string>
     <string name="call_message_open">संदेश लिखें</string>
     <string name="call_message">Gemini के लिए संदेश</string>
     <string name="call_message_send">भेजें</string>

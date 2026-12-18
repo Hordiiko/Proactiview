@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "ካሜራው የለም።";
 "call.camera_config_error" = "ካሜራውን ማዋቀር አልተቻለም።";
 "call.light_unavailable" = "የእጅ ባትሪው ለተመረጠው ካሜራ አይገኝም።";
+"home.capture_open" = "የተቀረጹ ምስሎችን ይክፈቱ";
+"capture.open_error" = "የተቀረጸውን አቃፊ መክፈት ወይም መቀየር አልተቻለም።";
+"capture.empty" = "ምንም የተቀረጸ ምስል የለም።";

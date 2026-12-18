@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "කැමරාව නොමැත.";
 "call.camera_config_error" = "කැමරාව පිහිටුවීමට නොහැකි විය.";
 "call.light_unavailable" = "තෝරාගත් කැමරාව සඳහා ෆ්ලෑෂ් ලයිට් නොමැත.";
+"home.capture_open" = "අල්ලා ගත් පින්තූර විවෘත කරන්න";
+"capture.open_error" = "ග්‍රහණ ෆෝල්ඩරය විවෘත කිරීමට හෝ වෙනස් කිරීමට නොහැකි විය.";
+"capture.empty" = "ගත් රූප කිසිවක් නැත.";

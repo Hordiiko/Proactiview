@@ -1,6 +1,6 @@
 # Releasing Proactiview
 
-Production store releases remain manual. A version tag distributes test builds, creates a GitHub Release, and attaches a Windows installer built in GitHub Actions.
+Production store releases remain manual. A version tag distributes test builds, prepares a GitHub Release draft, and builds the Android APK and Windows downloads in GitHub Actions.
 
 ## Release checklist
 
@@ -14,15 +14,19 @@ Production store releases remain manual. A version tag distributes test builds, 
    ```
 
 4. Monitor `Publish Android internal test`, `Publish Apple TestFlight`, `Create GitHub release`, and the platform quality workflows.
-5. Test the delivered Android, iOS, macOS, and Windows builds.
-6. Promote builds to production only after a separate manual approval in each store.
+5. Download the unsigned `Proactiview-Android-GitHub-unsigned` artifact from the release workflow and sign it with the existing GitHub APK signing key. Verify that its package is `pl.proactivelive.app.github`, that its version code is newer than the previous GitHub APK, and that its signing certificate matches the previous GitHub testing release. Attach it as `Proactiview-Android-GitHub.apk`.
+6. Verify that the draft contains the signed APK, the portable Windows ZIP, and the Windows installer. Publish the release and mark it as latest.
+7. Test the delivered Android, iOS, macOS, and Windows builds.
+8. Promote builds to production only after a separate manual approval in each store.
 
 The tag supplies the shared public version and release notes. Build numbers remain unique per workflow run.
+
+The GitHub APK is a separate testing application named `Proactiview – wersja testowa`. It can be installed alongside the Google Play application and must never use the Google Play package name or replace a store installation.
 
 ## Recovery
 
 - Re-running a tagged workflow keeps the same public version and creates a new store build number.
-- The GitHub Release workflow updates an existing release and replaces its Windows installer instead of creating duplicates.
+- The GitHub Release workflow updates an existing release and replaces its Windows downloads. To rebuild Windows packaging from an existing tag using the current workflow, run it manually with that tag and select Windows only.
 - Failed workflows create one deduplicated GitHub issue. A later successful run closes it automatically.
 - Do not delete and recreate a public version tag after customers or testers have received it. Create a patch version instead.
 

@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Kaameeraan hin jiru.";
 "call.camera_config_error" = "Kaameeraa saaguu hin dandeenye.";
 "call.light_unavailable" = "Ifa harkaa kaameraa filatameef hin argamu.";
+"home.capture_open" = "Fakkiiwwan qabaman banaa";
+"capture.open_error" = "Galfata qabachuu banuu ykn jijjiiruu hin dandeenye.";
+"capture.empty" = "Suuraan kaafame hin jiru.";

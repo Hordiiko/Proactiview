@@ -2,3 +2,4 @@
 "NSCameraUsageDescription" = "Proactiview menggunakan kamera sehingga Gemini dapat menggambarkan lingkungan sekitar Anda.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview menyimpan foto yang Anda ambil selama percakapan ke album Proactiview.";
 "NSScreenCaptureUsageDescription" = "Proactiview berbagi layar Anda dengan Gemini untuk membantu Anda menggunakan aplikasi dan menjelaskan apa yang terlihat.";
+"NSPhotoLibraryUsageDescription" = "Buka gambar yang disimpan";

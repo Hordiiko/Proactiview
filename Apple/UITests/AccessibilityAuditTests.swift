@@ -11,6 +11,28 @@ final class AccessibilityAuditTests: XCTestCase {
         }
     }
 
+    @available(iOS 17.0, *)
+    private func performAccessibilityAuditWithTimeoutRecovery() throws {
+        let auditTypes = XCUIAccessibilityAuditType.all.subtracting(.dynamicType)
+        do {
+            try app.performAccessibilityAudit(for: auditTypes)
+        } catch {
+            let auditError = error as NSError
+            guard auditError.domain == "com.apple.xcode.xctest.accessibilityAudit",
+                  auditError.code == -56 else {
+                throw error
+            }
+
+            app.terminate()
+            app.launch()
+            XCTAssertTrue(
+                app.buttons["Rozpocznij rozmowę"].waitForExistence(timeout: 10),
+                "Aplikacja nie uruchomiła się ponownie po przekroczeniu czasu audytu dostępności."
+            )
+            try app.performAccessibilityAudit(for: auditTypes)
+        }
+    }
+
     override func setUpWithError() throws {
         continueAfterFailure = false
         app = XCUIApplication()
@@ -31,6 +53,7 @@ final class AccessibilityAuditTests: XCTestCase {
         XCTAssertTrue(start.waitForExistence(timeout: 5))
         XCTAssertTrue(historia.exists)
         XCTAssertTrue(ustawienia.exists)
+        XCTAssertTrue(app.buttons["Otwórz zapisane zdjęcia i zrzuty"].exists)
         XCTAssertTrue(start.isHittable)
         XCTAssertTrue(historia.isHittable)
         XCTAssertTrue(ustawienia.isHittable)
@@ -48,7 +71,7 @@ final class AccessibilityAuditTests: XCTestCase {
     func testSystemowyAudytDostepnosci() throws {
         // SwiftUI zgłasza fałszywy wynik Dynamic Type dla etykiet NavigationLink,
         // dlatego skalowanie tekstu sprawdzamy osobnym testem na maksymalnym rozmiarze.
-        try app.performAccessibilityAudit(for: .all.subtracting(.dynamicType))
+        try performAccessibilityAuditWithTimeoutRecovery()
     }
 
     func testGlowneEkranyPrzyNajwiekszymRozmiarzeTekstu() throws {

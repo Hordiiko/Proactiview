@@ -159,3 +159,6 @@
 "call.camera_unavailable" = "Kamera je nedostupná.";
 "call.camera_config_error" = "Nepodarilo sa nastaviť fotoaparát.";
 "call.light_unavailable" = "Baterka nie je k dispozícii pre vybraný fotoaparát.";
+"home.capture_open" = "Otvorte nasnímané obrázky";
+"capture.open_error" = "Nepodarilo sa otvoriť alebo zmeniť priečinok so záznamom.";
+"capture.empty" = "Žiadne zachytené snímky.";
