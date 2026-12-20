@@ -162,3 +162,4 @@
 "home.capture_open" = "Avage jäädvustatud pildid";
 "capture.open_error" = "Jäädvustamiskausta ei saanud avada ega muuta.";
 "capture.empty" = "Jäädvustatud pilte pole.";
+"whats_new.automatic_light" = "Taskulamp võib kõne ajal automaatselt sisse lülituda, kui tagakaamera pilt muutub väga tumedaks.";

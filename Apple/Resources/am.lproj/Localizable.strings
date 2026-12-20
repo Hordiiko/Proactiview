@@ -162,3 +162,4 @@
 "home.capture_open" = "የተቀረጹ ምስሎችን ይክፈቱ";
 "capture.open_error" = "የተቀረጸውን አቃፊ መክፈት ወይም መቀየር አልተቻለም።";
 "capture.empty" = "ምንም የተቀረጸ ምስል የለም።";
+"whats_new.automatic_light" = "በጥሪ ወቅት የኋላ ካሜራው ምስል በጣም ሲጨልም የእጅ ባትሪው በራስ ሰር ሊበራ ይችላል።";

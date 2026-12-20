@@ -162,3 +162,4 @@
 "home.capture_open" = "Otvorite snimljene slike";
 "capture.open_error" = "Nije moguće otvoriti ili promijeniti fasciklu za snimanje.";
 "capture.empty" = "Nema snimljenih slika.";
+"whats_new.automatic_light" = "Svjetiljka se tokom razgovora može automatski uključiti kada slika sa zadnje kamere postane veoma tamna.";

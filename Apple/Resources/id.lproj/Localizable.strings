@@ -181,3 +181,4 @@
 "home.capture_open" = "Buka gambar yang disimpan";
 "capture.open_error" = "Folder tidak dapat dibuka atau diubah.";
 "capture.empty" = "Belum ada gambar yang diambil.";
+"whats_new.automatic_light" = "Senter dapat menyala secara otomatis selama panggilan saat gambar dari kamera belakang menjadi sangat gelap.";

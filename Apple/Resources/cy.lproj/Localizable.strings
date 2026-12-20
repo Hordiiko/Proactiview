@@ -162,3 +162,4 @@
 "home.capture_open" = "Agor lluniau wedi'u dal";
 "capture.open_error" = "Methu agor na newid y ffolder dal.";
 "capture.empty" = "Does dim delweddau wedi’u cipio.";
+"whats_new.automatic_light" = "Gall y dortsh droi ymlaen yn awtomatig yn ystod galwad pan fydd delwedd y camera cefn yn mynd yn dywyll iawn.";

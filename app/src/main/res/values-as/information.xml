@@ -11,7 +11,7 @@
     <string name="help_voice">কলৰ সময়ত ভইচ কমাণ্ড</string>
     <string name="help_voice_examples">“এই ফোনটো শেষ কৰক।”\n“এতিয়া ফটো এখন তুলি লোৱা।”\n“মোৰ গোটেই মুখখন ফ্ৰেমত থাকিলে ফটো এখন তুলি লোৱা।”\n“স্ক্ৰীণশ্বট এটা লওক।”\n“স্ক্ৰীণখন কেতিয়া পোহৰ হ’ব কোৱা।”\n“মই এনেকুৱা কিবা এটা ক’ৰ পৰা কিনিব পাৰো সেই বিষয়ে ৱেবত সন্ধান কৰক।”</string>
     <string name="help_voice_light">“টৰ্চটো জ্বলাই দিয়া।”\n“টৰ্চটো বন্ধ কৰি দিয়া।”</string>
-    <string name="release_notes">ছেটিংছ স্বয়ংক্ৰিয়ভাৱে সংৰক্ষণ হয়। মূল স্ক্ৰীণৰ পৰা তোলা ছবিবোৰ খোলক।</string>
+    <string name="release_notes">কথোপকথনৰ সময়ত পিছফালৰ কেমেৰাৰ ছবি বৰ আন্ধাৰ হ’লে টৰ্চটো স্বয়ংক্ৰিয়ভাৱে জ্বলিব পাৰে।</string>
     <string name="call_message_open">এটা বাৰ্তা লিখক</string>
     <string name="call_message">Gemini লৈ বাৰ্তা</string>
     <string name="call_message_send">পঠোৱা</string>

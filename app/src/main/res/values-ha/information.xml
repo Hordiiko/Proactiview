@@ -11,7 +11,7 @@
     <string name="help_voice">Umarnin murya yayin kira</string>
     <string name="help_voice_examples">\"Karshen wannan kiran.\"\n\"Dauki hoto yanzu.\"\n\"Ɗauki hoto lokacin da gaba ɗaya fuskata ke cikin firam.\"\n\"Dauki screenshot.\"\n\"Fada min lokacin da allon ya haskaka.\"\n\"Bincika gidan yanar gizon inda zan iya siyan wani abu kamar wannan.\"</string>
     <string name="help_voice_light">\"Kuna walƙiya.\"\n\"A kashe tocila.\"</string>
-    <string name="release_notes">Ana adana saituna ta atomatik. Buɗe hotunan da aka ɗauka daga babban allo.</string>
+    <string name="release_notes">Fitila na iya kunnawa ta atomatik yayin kira idan hoton kyamarar baya ya yi duhu sosai.</string>
     <string name="call_message_open">Rubuta sako</string>
     <string name="call_message">Sako zuwa Gemini</string>
     <string name="call_message_send">Aika</string>

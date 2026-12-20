@@ -11,7 +11,7 @@
     <string name="help_voice">Komàndu baat ci biir woote</string>
     <string name="help_voice_examples">\"Jeexal woote bii.\"\n\"Defal benn nataal leegi.\"\n\"Defal foto bi sama kanam yépp nekk ci kaadar bi.\"\n\"Jëlal ab nataalu ekraŋ.\"\n\"Wax ma kañ la ekraŋ bi leer.\"\n\"Seetal ci net bi fan laa mëna jëndee lu mel nii.\"</string>
     <string name="help_voice_light">\"Taalal làmp-tors bi.\"\n\"Fay làmp-tors bi.\"</string>
-    <string name="release_notes">Parametër yi dañuy denc seen bopp. Ubbil nataal yi ñu jël ci ekraanu dalal.</string>
+    <string name="release_notes">Leer bi mën na tàkkal boppam ci biir woote bi bu nataalu kamera ginnaaw bi lëndëmee lool.</string>
     <string name="call_message_open">Bindal ab mesaas</string>
     <string name="call_message">Bataaxal bu jëm ci Gemini</string>
     <string name="call_message_send">Yónnee</string>

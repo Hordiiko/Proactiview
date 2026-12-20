@@ -181,3 +181,4 @@
 "home.capture_open" = "打开已保存的图片";
 "capture.open_error" = "无法打开或更改图片文件夹。";
 "capture.empty" = "没有拍摄的图像。";
+"whats_new.automatic_light" = "通话期间，如果后置摄像头画面变得很暗，手电筒可以自动开启。";

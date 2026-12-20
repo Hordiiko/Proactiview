@@ -181,3 +181,4 @@
 "home.capture_open" = "Abrir imagens salvas";
 "capture.open_error" = "Não foi possível abrir ou alterar a pasta.";
 "capture.empty" = "Nenhuma imagem capturada.";
+"whats_new.automatic_light" = "A lanterna pode acender automaticamente durante uma chamada quando a imagem da câmera traseira fica muito escura.";

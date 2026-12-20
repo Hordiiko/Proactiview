@@ -183,3 +183,4 @@
 "home.capture_open" = "Open captured images";
 "capture.open_error" = "Could not open or change the capture folder.";
 "capture.empty" = "No captured images.";
+"whats_new.automatic_light" = "The flashlight can turn on automatically during a call when the rear camera view becomes very dark.";

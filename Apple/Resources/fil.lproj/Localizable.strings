@@ -162,3 +162,4 @@
 "home.capture_open" = "Buksan ang mga nakunan na larawan";
 "capture.open_error" = "Hindi mabuksan o mapalitan ang capture folder.";
 "capture.empty" = "Walang nakuhang larawan.";
+"whats_new.automatic_light" = "Maaaring awtomatikong bumukas ang flashlight habang may tawag kapag naging napakadilim ng larawan mula sa likurang camera.";

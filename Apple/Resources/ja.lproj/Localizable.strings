@@ -181,3 +181,4 @@
 "home.capture_open" = "保存した画像を開く";
 "capture.open_error" = "フォルダを開くか変更することができませんでした。";
 "capture.empty" = "撮影した画像はありません。";
+"whats_new.automatic_light" = "通話中に背面カメラの映像が非常に暗くなると、ライトが自動で点灯することがあります。";

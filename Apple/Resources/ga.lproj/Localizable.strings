@@ -162,3 +162,4 @@
 "home.capture_open" = "Oscail íomhánna gafa";
 "capture.open_error" = "Níorbh fhéidir an fillteán gabhála a oscailt nó a athrú.";
 "capture.empty" = "Níl aon íomhánna gafa.";
+"whats_new.automatic_light" = "Is féidir leis an tóirse lasadh go huathoibríoch le linn glao nuair a éiríonn íomhá an cheamara cúil an-dorcha.";

@@ -6,10 +6,6 @@ on:
       release_tag:
         description: Existing version tag to package
         required: true
-      windows_only:
-        description: Rebuild only the Windows downloads
-        type: boolean
-        default: false
   push:
     tags:
       - "v*"
@@ -25,45 +21,6 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  android:
-    if: ${{ !inputs.windows_only }}
-    name: Build Android APK for sideloading
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    permissions:
-      contents: read
-    steps:
-      - name: Check out source
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-        with:
-          ref: refs/tags/${{ env.RELEASE_TAG }}
-
-      - name: Set up Java
-        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880
-        with:
-          distribution: temurin
-          java-version: "17"
-
-      - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@0723195856401067f7a2779048b490ace7a47d7c
-
-      - name: Build unsigned GitHub testing APK
-        shell: bash
-        run: |
-          version="${RELEASE_TAG#v}"
-          [[ "$version" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]]
-          ./gradlew lintGithub assembleGithub \
-            "-PproactiviewVersionCode=$((GITHUB_RUN_NUMBER + 1000))" \
-            "-PproactiviewVersionName=$version"
-
-      - name: Upload APK for signing
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
-        with:
-          name: Proactiview-Android-GitHub-unsigned
-          path: app/build/outputs/apk/github/app-github-unsigned.apk
-          if-no-files-found: error
-          retention-days: 7
-
   release:
     name: Prepare Windows downloads and GitHub release
     runs-on: windows-latest

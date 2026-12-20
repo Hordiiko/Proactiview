@@ -162,3 +162,4 @@
 "home.capture_open" = "Abrir imaxes capturadas";
 "capture.open_error" = "Non se puido abrir nin cambiar o cartafol de captura.";
 "capture.empty" = "Non hai imaxes capturadas.";
+"whats_new.automatic_light" = "A lanterna pode acenderse automaticamente durante unha chamada cando a imaxe da cámara traseira se volve moi escura.";

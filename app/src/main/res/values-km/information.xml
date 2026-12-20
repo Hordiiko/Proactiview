@@ -11,7 +11,7 @@
     <string name="help_voice">ការ​បញ្ជា​ជា​សំឡេង​ពេល​ហៅ​ទូរសព្ទ</string>
     <string name="help_voice_examples">\"បញ្ចប់ការហៅទូរសព្ទនេះ។\"\n\"ថតរូបឥឡូវនេះ។\"\n\"ថតរូបពេលមុខរបស់ខ្ញុំទាំងមូលនៅក្នុងស៊ុម។\"\n\"ថតរូបអេក្រង់។\"\n\"ប្រាប់ខ្ញុំនៅពេលអេក្រង់ភ្លឺ។\"\n\"ស្វែងរកគេហទំព័រសម្រាប់កន្លែងដែលខ្ញុំអាចទិញរបស់បែបនេះ។\"</string>
     <string name="help_voice_light">\"បើកពិល។\"\n\"បិទពិល។\"</string>
-    <string name="release_notes">ការកំណត់ត្រូវបានរក្សាទុកដោយស្វ័យប្រវត្តិ។ បើករូបភាពដែលបានថតពីអេក្រង់ដើម។</string>
+    <string name="release_notes">ពិលអាចបើកដោយស្វ័យប្រវត្តិក្នុងពេលហៅទូរសព្ទ នៅពេលរូបភាពពីកាមេរ៉ាខាងក្រោយងងឹតខ្លាំង។</string>
     <string name="call_message_open">សរសេរសារ</string>
     <string name="call_message">សារទៅ Gemini</string>
     <string name="call_message_send">ផ្ញើ</string>

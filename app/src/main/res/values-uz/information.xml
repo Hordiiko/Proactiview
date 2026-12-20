@@ -11,7 +11,7 @@
     <string name="help_voice">Qo\'ng\'iroq paytida ovozli buyruqlar</string>
     <string name="help_voice_examples">\"Ushbu qo\'ng\'iroqni tugating.\"\n\"Hozir suratga oling.\"\n\"Mening butun yuzim ramkada bo\'lganda suratga oling.\"\n\"Skrinshot oling.\"\n\"Ekran qachon yonadi, menga ayting.\"\n\"Shunday narsalarni qaerdan sotib olishim mumkinligini Internetda qidiring.\"</string>
     <string name="help_voice_light">\"Chiroqni yoqing.\"\n\"Chiroqni o\'chiring.\"</string>
-    <string name="release_notes">Sozlamalar avtomatik saqlanadi. Olingan rasmlarni bosh ekrandan oching.</string>
+    <string name="release_notes">Suhbat paytida orqa kamera tasviri juda qorongʻi boʻlib qolsa, fonar avtomatik yonishi mumkin.</string>
     <string name="call_message_open">Xabar yozing</string>
     <string name="call_message">Gemini ga xabar</string>
     <string name="call_message_send">Yuborish</string>

@@ -11,7 +11,7 @@
     <string name="help_voice">Häälkäsklused kõne ajal</string>
     <string name="help_voice_examples">„Lõpeta kõne.“\n„Tee kohe foto.“\n„Tee foto, kui kogu mu nägu on kaadris.“\n„Tee ekraanipilt.“\n„Anna teada, kui ekraan süttib.“\n„Otsi veebist, kust ma saaksin midagi sarnast osta.“</string>
     <string name="help_voice_light">\"Turn the taskulamp sisse.\"\n\"Turn the taskulamp välja.\"</string>
-    <string name="release_notes">Seaded salvestatakse automaatselt. Ava jäädvustatud pildid avakuvalt.</string>
+    <string name="release_notes">Taskulamp võib kõne ajal automaatselt sisse lülituda, kui tagakaamera pilt muutub väga tumedaks.</string>
     <string name="call_message_open">Kirjutage sõnum</string>
     <string name="call_message">Sõnum aadressile Gemini</string>
     <string name="call_message_send">Saada</string>

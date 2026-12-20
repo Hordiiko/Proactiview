@@ -162,3 +162,4 @@
 "home.capture_open" = "Abrir imagens captadas";
 "capture.open_error" = "Não foi possível abrir ou alterar a pasta de captura.";
 "capture.empty" = "Não há imagens captadas.";
+"whats_new.automatic_light" = "A lanterna pode ligar-se automaticamente durante uma chamada quando a imagem da câmara traseira fica muito escura.";

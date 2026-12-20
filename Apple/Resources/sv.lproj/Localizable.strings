@@ -162,3 +162,4 @@
 "home.capture_open" = "Öppna tagna bilder";
 "capture.open_error" = "Det gick inte att öppna eller ändra inspelningsmappen.";
 "capture.empty" = "Inga bilder har tagits.";
+"whats_new.automatic_light" = "Ficklampan kan tändas automatiskt under ett samtal när bilden från den bakre kameran blir mycket mörk.";

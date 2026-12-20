@@ -162,3 +162,4 @@
 "home.capture_open" = "Otevřete zachycené obrázky";
 "capture.open_error" = "Nelze otevřít nebo změnit složku pro zachycení.";
 "capture.empty" = "Žádné pořízené snímky.";
+"whats_new.automatic_light" = "Svítilna se může během hovoru automaticky zapnout, když obraz ze zadní kamery příliš ztmavne.";

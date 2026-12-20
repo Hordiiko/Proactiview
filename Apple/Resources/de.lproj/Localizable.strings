@@ -181,3 +181,4 @@
 "home.capture_open" = "Gespeicherte Bilder öffnen";
 "capture.open_error" = "Der Ordner konnte nicht geöffnet oder geändert werden.";
 "capture.empty" = "Keine aufgenommenen Bilder.";
+"whats_new.automatic_light" = "Die Taschenlampe kann sich während eines Gesprächs automatisch einschalten, wenn das Bild der Rückkamera sehr dunkel wird.";

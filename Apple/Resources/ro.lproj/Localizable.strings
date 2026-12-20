@@ -162,3 +162,4 @@
 "home.capture_open" = "Deschideți imaginile capturate";
 "capture.open_error" = "Nu s-a putut deschide sau modifica folderul de captură.";
 "capture.empty" = "Nu există imagini capturate.";
+"whats_new.automatic_light" = "Lanterna se poate aprinde automat în timpul unui apel când imaginea de la camera din spate devine foarte întunecată.";

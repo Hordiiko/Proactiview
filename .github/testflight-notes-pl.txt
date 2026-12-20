@@ -1,10 +1,7 @@
 Prosimy sprawdzić:
 
-- przeglądanie zdjęć wykonanych podczas rozmowy bezpośrednio z ekranu głównego;
-- poprawny, polski komunikat dostępu do biblioteki zdjęć;
-- poprawność etykiet i czynności VoiceOver w ustawieniach;
-- ukrywanie przycisku „Usuń klucz API”, gdy klucz nie jest zapisany;
-- prawidłowy powrót do trwającej rozmowy;
-- domyślnie zwinięty transkrypt aktywnej rozmowy, ułatwiający nawigację po elementach sterujących;
-- stabilność rozmów głosowych z Gemini;
-- na macOS: udostępnianie ekranu i globalne skróty klawiaturowe.
+- na iPhonie: automatyczne włączanie latarki, gdy obraz z tylnego aparatu staje się ciemny w trakcie rozmowy;
+- reakcję Gemini po automatycznym włączeniu latarki oraz zachowanie po jej ręcznym wyłączeniu;
+- ukrywanie linku do uzyskania klucza API po wypełnieniu pola oraz spójność przełączników w ustawieniach;
+- domyślnie zwinięty transkrypt aktywnej rozmowy;
+- poruszanie się po ekranie rozmowy i ustawieniach z VoiceOver.

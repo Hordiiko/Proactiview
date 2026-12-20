@@ -11,7 +11,7 @@
     <string name="help_voice">Голосові команди під час розмови</string>
     <string name="help_voice_examples">«Заверши дзвінок.»\n«Зроби фото зараз.»\n«Зроби фото, коли все моє обличчя буде в кадрі.»\n«Зроби знімок екрана.»\n«Дай знати, коли екран засвітиться.»\n«Знайди в інтернеті, де можна купити щось подібне.»</string>
     <string name="help_voice_light">«Увімкни ліхтарик».\n«Вимкни ліхтарик».</string>
-    <string name="release_notes">Налаштування зберігаються автоматично. Відкривайте збережені знімки з головного екрана.</string>
+    <string name="release_notes">Ліхтарик може автоматично вмикатися під час розмови, якщо зображення із задньої камери стає дуже темним.</string>
     <string name="call_message_open">Написати повідомлення</string>
     <string name="call_message">Повідомлення до Gemini</string>
     <string name="call_message_send">Надіслати</string>

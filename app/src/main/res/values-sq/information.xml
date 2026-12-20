@@ -11,7 +11,7 @@
     <string name="help_voice">Komandat zanore gjatë një telefonate</string>
     <string name="help_voice_examples">\"Përfundoni këtë telefonatë.\"\n\"Bëni një foto tani.\"\n\"Bëni një foto kur e gjithë fytyra ime është në kornizë.\"\n\"Bëni një pamje nga ekrani.\"\n\"Më thuaj kur të ndizet ekrani.\"\n\"Kërko në ueb se ku mund të blej diçka të tillë.\"</string>
     <string name="help_voice_light">\"Ndizni elektrik dore.\"\n\"Fike elektrik dore.\"</string>
-    <string name="release_notes">Cilësimet ruhen automatikisht. Hapni imazhet e kapura nga ekrani kryesor.</string>
+    <string name="release_notes">Elektriku mund të ndizet automatikisht gjatë një telefonate kur pamja nga kamera e pasme errësohet shumë.</string>
     <string name="call_message_open">Shkruani një mesazh</string>
     <string name="call_message">Mesazh Gemini</string>
     <string name="call_message_send">Dërgo</string>

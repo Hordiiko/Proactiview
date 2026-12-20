@@ -148,6 +148,9 @@ private struct HelpView: View {
 private struct WhatsNewView: View {
     var body: some View {
         List {
+            #if os(iOS)
+            Text(L("whats_new.automatic_light"))
+            #endif
             Text(L("whats_new.share"))
             Text(L("whats_new.message"))
             Text(L("whats_new.search"))

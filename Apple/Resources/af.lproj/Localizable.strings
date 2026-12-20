@@ -162,3 +162,4 @@
 "home.capture_open" = "Maak gevange beelde oop";
 "capture.open_error" = "Kon nie die opname-vouer oopmaak of verander nie.";
 "capture.empty" = "Geen opnames nie.";
+"whats_new.automatic_light" = "Die flitslig kan tydens ’n oproep outomaties aanskakel wanneer die agterkamera se beeld baie donker word.";

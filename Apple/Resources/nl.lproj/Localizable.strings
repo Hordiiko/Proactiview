@@ -162,3 +162,4 @@
 "home.capture_open" = "Open vastgelegde afbeeldingen";
 "capture.open_error" = "Kan de opnamemap niet openen of wijzigen.";
 "capture.empty" = "Geen vastgelegde afbeeldingen.";
+"whats_new.automatic_light" = "De zaklamp kan tijdens een gesprek automatisch aangaan wanneer het beeld van de achtercamera erg donker wordt.";

@@ -1,4 +1,4 @@
-- Ustawienia na Androidzie zapisują się automatycznie.
-- Android pokazuje listę zmian po aktualizacji. Aplikacja nie sprawdza już aktualizacji na GitHubie.
-- Na wszystkich platformach przycisk zapisanych zdjęć i zrzutów jest na ekranie głównym między Ustawieniami a Pomocą.
-- Na iPhonie i iPadzie skrót pokazuje ujęcia Proactiview z biblioteki Zdjęć po udzieleniu dostępu. Na Macu otwiera folder w Finderze.
+- Latarka może włączyć się automatycznie, gdy obraz z tylnego aparatu ściemnieje w trakcie rozmowy. Gemini sprawdza jej stan przed zaproponowaniem włączenia.
+- Gdy pole klucza API jest wypełnione, link do uzyskania klucza znika.
+- Opcje włącz/wyłącz w ustawieniach są przełącznikami.
+- Na ekranie powitalnym „Użyj tego klucza” zatwierdza klucz API. Import jest w sekcji „Kopia danych”.

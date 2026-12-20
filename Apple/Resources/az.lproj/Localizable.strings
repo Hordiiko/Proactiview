@@ -162,3 +162,4 @@
 "home.capture_open" = "Çəkilmiş şəkilləri açın";
 "capture.open_error" = "Çəkmə qovluğunu açmaq və ya dəyişdirmək mümkün olmadı.";
 "capture.empty" = "Çəkilmiş şəkil yoxdur.";
+"whats_new.automatic_light" = "Zəng zamanı arxa kameranın görüntüsü çox qaralarsa, fənər avtomatik yandırıla bilər.";

@@ -162,3 +162,4 @@
 "home.capture_open" = "Avaa otetut kuvat";
 "capture.open_error" = "Sieppauskansiota ei voitu avata tai muuttaa.";
 "capture.empty" = "Ei otettuja kuvia.";
+"whats_new.automatic_light" = "Taskulamppu voi syttyä automaattisesti puhelun aikana, kun takakameran kuva pimenee voimakkaasti.";

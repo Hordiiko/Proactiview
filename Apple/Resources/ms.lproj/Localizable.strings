@@ -162,3 +162,4 @@
 "home.capture_open" = "Buka imej yang ditangkap";
 "capture.open_error" = "Tidak dapat membuka atau menukar folder tangkapan.";
 "capture.empty" = "Tiada imej yang dirakam.";
+"whats_new.automatic_light" = "Lampu suluh boleh menyala secara automatik semasa panggilan apabila imej kamera belakang menjadi sangat gelap.";

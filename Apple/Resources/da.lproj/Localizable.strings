@@ -162,3 +162,4 @@
 "home.capture_open" = "Åbn optagne billeder";
 "capture.open_error" = "Kunne ikke åbne eller ændre optagelsesmappen.";
 "capture.empty" = "Ingen optagede billeder.";
+"whats_new.automatic_light" = "Lommelygten kan tænde automatisk under et opkald, når billedet fra bagkameraet bliver meget mørkt.";

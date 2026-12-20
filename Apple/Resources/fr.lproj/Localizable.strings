@@ -181,3 +181,4 @@
 "home.capture_open" = "Ouvrir les images enregistrées";
 "capture.open_error" = "Impossible d’ouvrir ou de changer le dossier.";
 "capture.empty" = "Aucune image capturée.";
+"whats_new.automatic_light" = "La lampe torche peut s’allumer automatiquement pendant un appel lorsque l’image de la caméra arrière devient très sombre.";

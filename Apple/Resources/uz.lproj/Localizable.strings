@@ -162,3 +162,4 @@
 "home.capture_open" = "Olingan rasmlarni oching";
 "capture.open_error" = "Suratga olish papkasini ochib bo‘lmadi yoki o‘zgartirib bo‘lmadi.";
 "capture.empty" = "Olingan rasmlar yoʻq.";
+"whats_new.automatic_light" = "Suhbat paytida orqa kamera tasviri juda qorongʻi boʻlib qolsa, fonar avtomatik yonishi mumkin.";

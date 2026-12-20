@@ -162,3 +162,4 @@
 "home.capture_open" = "Obriu les imatges capturades";
 "capture.open_error" = "No s'ha pogut obrir ni canviar la carpeta de captura.";
 "capture.empty" = "No hi ha cap imatge capturada.";
+"whats_new.automatic_light" = "La llanterna es pot encendre automàticament durant una conversa quan la imatge de la càmera posterior es torna molt fosca.";

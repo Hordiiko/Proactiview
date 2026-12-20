@@ -183,3 +183,4 @@
 "home.capture_open" = "Otwórz zapisane zdjęcia i zrzuty";
 "capture.open_error" = "Nie udało się otworzyć lub zmienić folderu.";
 "capture.empty" = "Brak zapisanych zdjęć i zrzutów.";
+"whats_new.automatic_light" = "Latarka może się włączyć automatycznie w trakcie rozmowy, gdy obraz z tylnego aparatu stanie się bardzo ciemny.";

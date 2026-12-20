@@ -162,3 +162,4 @@
 "home.capture_open" = "Atveriet uzņemtos attēlus";
 "capture.open_error" = "Nevarēja atvērt vai mainīt uzņemšanas mapi.";
 "capture.empty" = "Nav uzņemtu attēlu.";
+"whats_new.automatic_light" = "Zibspuldze sarunas laikā var automātiski ieslēgties, ja aizmugurējās kameras attēls kļūst ļoti tumšs.";

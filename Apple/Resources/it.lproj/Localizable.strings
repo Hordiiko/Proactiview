@@ -162,3 +162,4 @@
 "home.capture_open" = "Apri le immagini catturate";
 "capture.open_error" = "Impossibile aprire o modificare la cartella di acquisizione.";
 "capture.empty" = "Nessuna immagine acquisita.";
+"whats_new.automatic_light" = "La torcia può accendersi automaticamente durante una chiamata quando l’immagine della fotocamera posteriore diventa molto scura.";

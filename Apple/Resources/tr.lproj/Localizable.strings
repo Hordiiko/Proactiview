@@ -162,3 +162,4 @@
 "home.capture_open" = "Yakalanan görüntüleri aç";
 "capture.open_error" = "Yakalama klasörü açılamadı veya değiştirilemedi.";
 "capture.empty" = "Çekilmiş görüntü yok.";
+"whats_new.automatic_light" = "Arka kamera görüntüsü çok karardığında el feneri görüşme sırasında otomatik olarak açılabilir.";

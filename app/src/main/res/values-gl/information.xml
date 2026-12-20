@@ -11,7 +11,7 @@
     <string name="help_voice">Comandos de voz durante unha chamada</string>
     <string name="help_voice_examples">\"Finalizar esta chamada\".\n\"Saca unha foto agora\".\n\"Sacar unha foto cando todo o meu rostro estea no marco\".\n\"Fai unha captura de pantalla\".\n\"Dime cando se ilumine a pantalla\".\n\"Busca na web onde podo mercar algo así\".</string>
     <string name="help_voice_light">\"Acende a lanterna\".\n\"Apaga a lanterna\".</string>
-    <string name="release_notes">Os axustes gárdanse automaticamente. Abre as imaxes capturadas desde a pantalla de inicio.</string>
+    <string name="release_notes">A lanterna pode acenderse automaticamente durante unha chamada cando a imaxe da cámara traseira se volve moi escura.</string>
     <string name="call_message_open">Escribe unha mensaxe</string>
     <string name="call_message">Mensaxe para Gemini</string>
     <string name="call_message_send">Enviar</string>

@@ -162,3 +162,4 @@
 "home.capture_open" = "Surata alnan suratlary açyň";
 "capture.open_error" = "Surata almak bukjasyny açyp ýa-da üýtgedip bolmady.";
 "capture.empty" = "Surata düşürilen şekil ýok.";
+"whats_new.automatic_light" = "Jaň wagty yzky kameranyň şekili gaty garaňky bolsa, çyra awtomatik ýanyp biler.";

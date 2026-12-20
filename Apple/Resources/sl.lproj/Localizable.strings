@@ -162,3 +162,4 @@
 "home.capture_open" = "Odprite zajete slike";
 "capture.open_error" = "Mape za zajemanje ni bilo mogoče odpreti ali spremeniti.";
 "capture.empty" = "Ni zajetih slik.";
+"whats_new.automatic_light" = "Svetilka se lahko med klicem samodejno vklopi, ko slika zadnje kamere postane zelo temna.";

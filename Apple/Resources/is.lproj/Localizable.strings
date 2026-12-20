@@ -162,3 +162,4 @@
 "home.capture_open" = "Opnaðu teknar myndir";
 "capture.open_error" = "Gat ekki opnað eða breytt myndatökumöppunni.";
 "capture.empty" = "Engar myndir hafa verið teknar.";
+"whats_new.automatic_light" = "Vasaljósið getur kviknað sjálfkrafa í símtali þegar myndin úr bakmyndavélinni verður mjög dökk.";

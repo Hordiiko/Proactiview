@@ -162,3 +162,4 @@
 "home.capture_open" = "打開捕捉的影像";
 "capture.open_error" = "無法開啟或變更捕獲資料夾。";
 "capture.empty" = "沒有拍攝的影像。";
+"whats_new.automatic_light" = "通話期間，如果後置相機的畫面變得很暗，手電筒可以自動開啟。";

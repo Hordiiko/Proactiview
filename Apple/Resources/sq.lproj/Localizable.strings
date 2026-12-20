@@ -162,3 +162,4 @@
 "home.capture_open" = "Hapni imazhet e kapura";
 "capture.open_error" = "Dosja e fotografimit nuk mund të hapej ose ndryshohej.";
 "capture.empty" = "Nuk ka imazhe të kapura.";
+"whats_new.automatic_light" = "Elektriku mund të ndizet automatikisht gjatë një telefonate kur pamja nga kamera e pasme errësohet shumë.";

@@ -181,3 +181,4 @@
 "home.capture_open" = "Abrir fotos y capturas";
 "capture.open_error" = "No se pudo abrir o cambiar la carpeta.";
 "capture.empty" = "No hay imágenes capturadas.";
+"whats_new.automatic_light" = "La linterna puede encenderse automáticamente durante una llamada cuando la imagen de la cámara trasera se oscurece mucho.";
