@@ -26,7 +26,7 @@ GitHub and Google Play use `pl.proactivelive.app` with separate signing certific
 ## Recovery
 
 - Re-running a tagged workflow keeps the same public version and creates a new store build number.
-- The GitHub Release workflow updates an existing release and replaces its Windows downloads. To rebuild Windows packaging from an existing tag using the current workflow, run it manually with that tag and select Windows only.
+- Run the GitHub Release workflow manually with an existing tag and select Android only to build the unsigned APK. Select Windows only to rebuild and replace the Windows downloads.
 - Failed workflows create one deduplicated GitHub issue. A later successful run closes it automatically.
 - Do not delete and recreate a public version tag after customers or testers have received it. Create a patch version instead.
 

@@ -10,6 +10,10 @@ on:
         description: Rebuild only the Windows downloads
         type: boolean
         default: false
+      android_only:
+        description: Build only the unsigned Android APK
+        type: boolean
+        default: false
   push:
     tags:
       - "v*"
@@ -63,6 +67,7 @@ jobs:
           retention-days: 7
 
   release:
+    if: ${{ !inputs.android_only }}
     name: Prepare Windows downloads and GitHub release
     runs-on: windows-latest
     timeout-minutes: 30
