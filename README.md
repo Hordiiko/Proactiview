@@ -42,7 +42,7 @@ The app interface covers all 96 language entries in the Gemini 4 Live language t
 
 During a call, select **Share screen** under **More conversation controls** on Android or **Share primary screen** on Windows. The shared screen replaces camera video. Android asks which screen or app to share. Select **Stop sharing screen** or **Turn on camera** to change the source again.
 
-On Android, Proactiview can turn on the flashlight if the rear-camera view is very dark at the start of a call. The TalkBack actions on **More conversation controls** include **Toggle flashlight**. You can use those actions directly from the button.
+On Android and iPhone, Proactiview can turn on the flashlight when the rear-camera view becomes very dark during a call. Turning it off manually stops automatic lighting until the next call. The TalkBack actions on **More conversation controls** include **Toggle flashlight**. You can use those actions directly from the button.
 
 You can switch to another app during a call. On Android, the Proactiview notification lets you reopen or end the call. On iPhone and iPad, the audio conversation continues in the background while iOS may pause camera capture. On Android, shake the phone during the call to pause the microphone, camera and screen sharing, and turn off the lights. Shake again to restore the previous state. You can disable the gesture or open **Shake sensitivity** in Settings.
 

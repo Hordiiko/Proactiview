@@ -90,7 +90,8 @@ final class ActiveCall implements GeminiLive.Listener {
     private MediaBeforePause paused;
     private boolean composingMessage;
     private boolean restoreFlashlight;
-    private boolean startupLightAllowed = true;
+    private boolean automaticLightAllowed = true;
+    private boolean checkingLight;
     private boolean savingPhoto;
 
     ActiveCall(Context context, ExecutorService storage, String instruction, String voiceName,
@@ -233,8 +234,13 @@ final class ActiveCall implements GeminiLive.Listener {
     }
 
     LightResult setFlashlight(boolean enabled) {
-        startupLightAllowed = false;
-        return setFlashlight(enabled, true);
+        LightResult result = setFlashlight(enabled, true);
+        if (!enabled && result == LightResult.APPLIED) {
+            // An explicit switch-off takes precedence over automatic lighting for this call.
+            automaticLightAllowed = false;
+            checkingLight = false;
+        }
+        return result;
     }
 
     private LightResult setFlashlight(boolean enabled, boolean cue) {
@@ -258,6 +264,14 @@ final class ActiveCall implements GeminiLive.Listener {
         }
         listener.onStateChanged();
         return applied ? LightResult.APPLIED : LightResult.UNAVAILABLE;
+    }
+
+    @Override
+    public GeminiLive.LightStatus lightStatus() {
+        boolean rearVideo = connected && !isMediaPaused() && !composingMessage && screenFeed == null && !frontCamera;
+        boolean checking = automaticLightAllowed && rearVideo && (cameraState == MediaState.STARTING || checkingLight);
+        boolean canOffer = automaticLightAllowed && rearVideo && camera != null && camera.canSetLight() && !checking;
+        return new GeminiLive.LightStatus(flashlightOn(), checking, canOffer);
     }
 
     @Override
@@ -505,19 +519,29 @@ final class ActiveCall implements GeminiLive.Listener {
             restoreLight();
             listener.onStateChanged();
         };
-        Runnable initiallyDark = startupLightAllowed && !frontCamera ? () -> {
-            if (startupLightAllowed && connected && !closed && token == cameraToken && cameraState == MediaState.ON) {
-                setFlashlight(true);
+        CameraLowLight lowLight = new CameraLowLight();
+        camera = new CameraFeed(context, frontCamera, frame -> {
+            if (closed || !connected || token != cameraToken) return;
+            checkingLight = false;
+            if (automaticLightAllowed && !frontCamera && camera.canSetLight() && !flashlightOn()) {
+                CameraLowLight.Decision decision = lowLight.observe(frame.dark(), frame.capturedAt());
+                if (decision == CameraLowLight.Decision.HOLD) {
+                    checkingLight = true;
+                    return;
+                }
+                if (decision == CameraLowLight.Decision.ENABLE && setFlashlight(true, true) == LightResult.APPLIED) {
+                    return;
+                }
             }
-        } : null;
-        camera = new CameraFeed(context, frontCamera, jpeg -> gemini.video(token, jpeg), () -> {
+            gemini.video(token, frame.jpeg());
+        }, () -> {
             if (closed || token != cameraToken) return;
             cameraState = MediaState.ON;
             if (cameraEnableCue) sounds.play(CallSounds.Cue.ENABLE);
             cameraEnableCue = false;
             restoreLight();
             listener.onStateChanged();
-        }, unavailable, initiallyDark);
+        }, unavailable);
         camera.start();
         main.postDelayed(() -> {
             if (cameraState == MediaState.STARTING) unavailable.run();
@@ -530,7 +554,7 @@ final class ActiveCall implements GeminiLive.Listener {
     }
 
     private void releaseCamera() {
-        startupLightAllowed = false;
+        checkingLight = false;
         if (camera != null) {
             camera.close();
             camera = null;
@@ -568,7 +592,7 @@ final class ActiveCall implements GeminiLive.Listener {
     @Override
     public void onReconnecting() {
         connected = false;
-        startupLightAllowed = false;
+        checkingLight = false;
         cancelScreenshot("The live connection was interrupted");
         status = R.string.call_reconnecting;
         if (speaker != null) speaker.interrupt();

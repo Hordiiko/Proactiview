@@ -275,6 +275,9 @@ final class AppModel: ObservableObject {
         }
 
         let cameraAuthorized = await LiveCameraController.requestPermission()
+        #if os(iOS)
+        camera.resetAutomaticLighting()
+        #endif
         shouldStartCameraForSession = cameraAuthorized && (camera.hasBackCamera || camera.hasFrontCamera)
 
         do {
@@ -495,15 +498,29 @@ final class AppModel: ObservableObject {
         }
         do {
             let position: LiveCameraController.CameraPosition = isUsingFrontCamera ? .front : .back
-            try await camera.start(position: position) { [transport] jpeg in
-                Task { await transport.sendVideo(jpeg) }
-            }
+            try await startCameraVideo(position: position)
             isCameraEnabled = true
             isCameraRequestedEnabled = true
             callSounds.play(.enable)
         } catch {
             isCameraRequestedEnabled = isCameraEnabled
             presentedError = error.localizedDescription
+        }
+    }
+
+    private func startCameraVideo(position: LiveCameraController.CameraPosition) async throws {
+        try await camera.start(position: position) { [weak self] in
+            #if os(iOS)
+            Task { @MainActor in
+                guard let self else { return }
+                let status = self.camera.lightStatus
+                guard status.enabled || status.checking else { return }
+                self.isLightEnabled = true
+                self.callSounds.play(.enable)
+            }
+            #endif
+        } frameHandler: { [transport] jpeg in
+            Task { await transport.sendVideo(jpeg) }
         }
     }
 
@@ -685,6 +702,16 @@ final class AppModel: ObservableObject {
                 }
                 return
             }
+            if call.name == "get_device_light" {
+                #if os(iOS)
+                let state = camera.lightStatus
+                let response = ["enabled": state.enabled, "checking": state.checking, "canOffer": state.canOffer]
+                #else
+                let response = ["enabled": isLightEnabled, "checking": false, "canOffer": isCameraEnabled && !isScreenSharing]
+                #endif
+                try? await transport.sendToolResponse(id: call.id, name: call.name, response: response)
+                return
+            }
             do {
                 guard call.name == "set_device_light" else {
                     throw LiveCameraError.cannotConfigure
@@ -840,9 +867,7 @@ final class AppModel: ObservableObject {
         guard !isCameraEnabled else { return }
         let position: LiveCameraController.CameraPosition = camera.hasBackCamera ? .back : .front
         do {
-            try await camera.start(position: position) { [transport] jpeg in
-                Task { await transport.sendVideo(jpeg) }
-            }
+            try await startCameraVideo(position: position)
             isUsingFrontCamera = position == .front
             isCameraEnabled = true
             isCameraRequestedEnabled = true
