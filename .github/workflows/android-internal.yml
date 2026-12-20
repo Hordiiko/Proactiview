@@ -40,11 +40,11 @@ jobs:
           java-version: "17"
 
       - name: Set up Gradle
-        if: ${ !inputs.existing_version_code }
+        if: inputs.existing_version_code == ''
         uses: gradle/actions/setup-gradle@0723195856401067f7a2779048b490ace7a47d7c
 
       - name: Restore Android upload key
-        if: ${ !inputs.existing_version_code }
+        if: inputs.existing_version_code == ''
         shell: bash
         env:
           ANDROID_UPLOAD_KEYSTORE_BASE64: ${{ secrets.ANDROID_UPLOAD_KEYSTORE_BASE64 }}
@@ -54,7 +54,7 @@ jobs:
           chmod 600 "$RUNNER_TEMP/proactiview-upload.p12"
 
       - name: Build signed Android bundle
-        if: ${ !inputs.existing_version_code }
+        if: inputs.existing_version_code == ''
         env:
           PROACTIVIEW_UPLOAD_STORE_FILE: ${{ runner.temp }}/proactiview-upload.p12
           PROACTIVIEW_UPLOAD_STORE_PASSWORD: ${{ secrets.ANDROID_UPLOAD_KEYSTORE_PASSWORD }}
@@ -74,7 +74,7 @@ jobs:
             "${version_args[@]}"
 
       - name: Prepare release notes
-        if: ${ !inputs.existing_version_code }
+        if: inputs.existing_version_code == ''
         shell: bash
         run: |
           mkdir -p "$RUNNER_TEMP/whatsnew"
@@ -89,7 +89,7 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload to Google Play internal testing
-        if: ${ !inputs.existing_version_code }
+        if: inputs.existing_version_code == ''
         uses: r0adkll/upload-google-play@e738b9dd8f2476ea806d921b64aacd24f34515a5
         with:
           serviceAccountJsonPlainText: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
