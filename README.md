@@ -7,7 +7,7 @@ Proactiview is an Android, Windows, iPhone, iPad, and Mac app for live voice con
 - [Latest Android version (APK)](https://github.com/paoscripts/Proactiview/releases/latest/download/Proactiview-Android.apk)
 - [Latest Windows x64 version (ZIP)](https://github.com/paoscripts/Proactiview/releases/latest/download/Proactiview-Windows-x64.zip)
 
-Install the APK on Android 8.0 or later. Starting with 4.5, it uses the same application ID and Google Play signing certificate as the version in the store. On Windows, extract the ZIP to a writable folder and run `Proactiview.exe`. The Windows package includes .NET.
+Install the APK on Android 8.0 or later. The GitHub and Google Play downloads use the same Android application ID. When switching between APKs with different signing certificates, export your Proactiview history and settings before reinstalling. On Windows, extract the ZIP to a writable folder and run `Proactiview.exe`. The Windows package includes .NET.
 
 The Windows GitHub build checks for updates at startup. It downloads a newer release in the background and verifies the file against the SHA-256 digest published by GitHub. Open the downloaded update from the app, close Proactiview, and extract the ZIP into the existing app folder to keep your `settings.json` there.
 

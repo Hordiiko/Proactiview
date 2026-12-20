@@ -7,7 +7,7 @@
 ## Android
 
 - The welcome screen uses **Use this key** to confirm the API key. Importing a backup is grouped under **Data backup**. The updated text is available in all supported interface languages.
-- The Android APK comes from the same signed Google Play build, so both sources use one installation and the same app data.
+- The GitHub APK uses the same Android application ID as Google Play and its own signing certificate.
 
 ## iPhone, iPad and Mac
 

@@ -2,15 +2,6 @@ name: Publish Android internal test
 
 on:
   workflow_dispatch:
-    inputs:
-      existing_version_code:
-        description: Existing Google Play build code to download without publishing again
-        required: false
-        type: string
-      existing_version_name:
-        description: Version name of the existing Google Play build
-        required: false
-        type: string
   push:
     tags:
       - "v*"
@@ -19,7 +10,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: android-internal-${{ inputs.existing_version_code && format('download-{0}', inputs.existing_version_code) || 'publish' }}
+  group: android-internal
   cancel-in-progress: false
 
 jobs:
@@ -40,11 +31,9 @@ jobs:
           java-version: "17"
 
       - name: Set up Gradle
-        if: inputs.existing_version_code == ''
         uses: gradle/actions/setup-gradle@0723195856401067f7a2779048b490ace7a47d7c
 
       - name: Restore Android upload key
-        if: inputs.existing_version_code == ''
         shell: bash
         env:
           ANDROID_UPLOAD_KEYSTORE_BASE64: ${{ secrets.ANDROID_UPLOAD_KEYSTORE_BASE64 }}
@@ -54,7 +43,6 @@ jobs:
           chmod 600 "$RUNNER_TEMP/proactiview-upload.p12"
 
       - name: Build signed Android bundle
-        if: inputs.existing_version_code == ''
         env:
           PROACTIVIEW_UPLOAD_STORE_FILE: ${{ runner.temp }}/proactiview-upload.p12
           PROACTIVIEW_UPLOAD_STORE_PASSWORD: ${{ secrets.ANDROID_UPLOAD_KEYSTORE_PASSWORD }}
@@ -74,7 +62,6 @@ jobs:
             "${version_args[@]}"
 
       - name: Prepare release notes
-        if: inputs.existing_version_code == ''
         shell: bash
         run: |
           mkdir -p "$RUNNER_TEMP/whatsnew"
@@ -89,7 +76,6 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload to Google Play internal testing
-        if: inputs.existing_version_code == ''
         uses: r0adkll/upload-google-play@e738b9dd8f2476ea806d921b64aacd24f34515a5
         with:
           serviceAccountJsonPlainText: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
@@ -99,28 +85,3 @@ jobs:
           status: completed
           inAppUpdatePriority: 0
           whatsNewDirectory: ${{ runner.temp }}/whatsnew
-
-      - name: Download universal APK signed by Google Play
-        if: github.ref_type == 'tag' || inputs.existing_version_code
-        shell: bash
-        env:
-          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
-          EXISTING_VERSION_CODE: ${{ inputs.existing_version_code }}
-          EXISTING_VERSION_NAME: ${{ inputs.existing_version_name }}
-        run: |
-          version_code="$EXISTING_VERSION_CODE"
-          version_name="$EXISTING_VERSION_NAME"
-          if [[ "$GITHUB_REF_TYPE" == "tag" ]]; then
-            version_code="$((GITHUB_RUN_NUMBER + 1000))"
-            version_name="${GITHUB_REF_NAME#v}"
-          fi
-          bash .github/scripts/download_play_apk.sh "$version_code" "$version_name" "$RUNNER_TEMP/Proactiview-Android.apk"
-
-      - name: Upload Play-signed APK for the GitHub release
-        if: github.ref_type == 'tag' || inputs.existing_version_code
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
-        with:
-          name: Proactiview-Android-Play-signed
-          path: ${{ runner.temp }}/Proactiview-Android.apk
-          if-no-files-found: error
-          retention-days: 7
