@@ -61,7 +61,7 @@ sdk_root=${ANDROID_HOME:-${ANDROID_SDK_ROOT:?Android SDK is required}}
 apksigner=$(find "$sdk_root/build-tools" -type f -name apksigner | sort -V | tail -n 1)
 test -x "$apksigner"
 signatures=$("$apksigner" verify --print-certs "$work/universal.apk")
-actual=$(sed -nE 's/^Signer #[0-9]+ certificate SHA-256 digest:[[:space:]]*([[:xdigit:]]{64})[[:space:]]*$/\1/p' <<< "$signatures" \
+actual=$(sed -nE 's/^(Signer #[0-9]+|V[0-9]+\.[0-9]+ Signer:) certificate SHA-256 digest:[[:space:]]*([[:xdigit:]]{64})[[:space:]]*$/\2/p' <<< "$signatures" \
   | tr '[:upper:]' '[:lower:]')
 if ! grep -Fxq "$certificate" <<< "$actual"; then
   printf 'Play metadata certificate SHA-256: %s\n' "$certificate" >&2
