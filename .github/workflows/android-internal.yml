@@ -2,6 +2,15 @@ name: Publish Android internal test
 
 on:
   workflow_dispatch:
+    inputs:
+      existing_version_code:
+        description: Existing Google Play build code to download without publishing again
+        required: false
+        type: string
+      existing_version_name:
+        description: Version name of the existing Google Play build
+        required: false
+        type: string
   push:
     tags:
       - "v*"
@@ -15,6 +24,7 @@ concurrency:
 
 jobs:
   publish:
+    if: ${{ !inputs.existing_version_code }}
     runs-on: ubuntu-latest
     timeout-minutes: 25
     environment: google-play-testing
@@ -86,16 +96,39 @@ jobs:
           inAppUpdatePriority: 0
           whatsNewDirectory: ${{ runner.temp }}/whatsnew
 
+  download-apk:
+    name: Verify and package Play-signed APK
+    needs: publish
+    if: ${{ !cancelled() && ((github.ref_type == 'tag' && needs.publish.result == 'success') || (inputs.existing_version_code && needs.publish.result == 'skipped')) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    environment: google-play-testing
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
+      - name: Set up Java
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880
+        with:
+          distribution: temurin
+          java-version: "17"
+
       - name: Download universal APK signed by Google Play
-        if: github.ref_type == 'tag'
         shell: bash
         env:
           GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          EXISTING_VERSION_CODE: ${{ inputs.existing_version_code }}
+          EXISTING_VERSION_NAME: ${{ inputs.existing_version_name }}
         run: |
-          bash .github/scripts/download_play_apk.sh "$((GITHUB_RUN_NUMBER + 1000))" "${GITHUB_REF_NAME#v}" "$RUNNER_TEMP/Proactiview-Android.apk"
+          version_code="$EXISTING_VERSION_CODE"
+          version_name="$EXISTING_VERSION_NAME"
+          if [[ "$GITHUB_REF_TYPE" == "tag" ]]; then
+            version_code="$((GITHUB_RUN_NUMBER + 1000))"
+            version_name="${GITHUB_REF_NAME#v}"
+          fi
+          bash .github/scripts/download_play_apk.sh "$version_code" "$version_name" "$RUNNER_TEMP/Proactiview-Android.apk"
 
       - name: Upload Play-signed APK for the GitHub release
-        if: github.ref_type == 'tag'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: Proactiview-Android-Play-signed

@@ -61,8 +61,14 @@ sdk_root=${ANDROID_HOME:-${ANDROID_SDK_ROOT:?Android SDK is required}}
 apksigner=$(find "$sdk_root/build-tools" -type f -name apksigner | sort -V | tail -n 1)
 test -x "$apksigner"
 signatures=$("$apksigner" verify --print-certs "$work/universal.apk")
-actual=$(sed -n 's/^Signer #1 certificate SHA-256 digest: //p' <<< "$signatures")
-[[ "$actual" == "$certificate" ]] || { echo "APK certificate differs from Play metadata." >&2; exit 1; }
+actual=$(sed -nE 's/^Signer #[0-9]+ certificate SHA-256 digest:[[:space:]]*([[:xdigit:]]{64})[[:space:]]*$/\1/p' <<< "$signatures" \
+  | tr '[:upper:]' '[:lower:]')
+if ! grep -Fxq "$certificate" <<< "$actual"; then
+  printf 'Play metadata certificate SHA-256: %s\n' "$certificate" >&2
+  grep -i 'SHA-256 digest' <<< "$signatures" >&2 || true
+  echo "APK certificate differs from Play metadata." >&2
+  exit 1
+fi
 badging=$("$(dirname "$apksigner")/aapt" dump badging "$work/universal.apk")
 [[ "$badging" == *"package: name='$package' versionCode='$version_code' versionName='$version_name'"* ]] \
   || { echo "APK package or version differs from the Play build." >&2; exit 1; }
