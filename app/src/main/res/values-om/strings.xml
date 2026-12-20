@@ -15,7 +15,8 @@
     <string name="key_missing">Haasaa jalqabuuf furtuu Gemini API galchi.</string>
     <string name="key_field">Gemini Furtuu API</string>
     <string name="key_paste">Furtuun gabatee kiliippii irraa maxxansi</string>
-    <string name="key_pasted">Furtuun maxxaneera. Furtuu Save filadhu, akka itti fufuuf.</string>
+    <string name="key_pasted">Furtuun maxxaneera.</string>
+    <string name="use_api_key">Furtuu kana fayyadami</string>
     <string name="key_clipboard_error">Furtuu API kiliipboordii keessa hin jiru. Furtuu Google AI Studio irraa waraabii irra deebi\'ii yaali.</string>
     <string name="key_remove">Furtuu qusatame haqi</string>
     <string name="key_invalid">Furtuu Gemini API sirrii ta\'e bakka hin qabne galchi.</string>

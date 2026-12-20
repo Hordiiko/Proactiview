@@ -15,7 +15,8 @@
     <string name="key_missing">Nhập khóa Gemini API để bắt đầu cuộc trò chuyện.</string>
     <string name="key_field">Phím Gemini API</string>
     <string name="key_paste">Dán khóa từ bảng nhớ tạm</string>
-    <string name="key_pasted">Đã dán chìa khóa. Chọn Lưu khóa để giữ nó.</string>
+    <string name="key_pasted">Đã dán chìa khóa.</string>
+    <string name="use_api_key">Dùng khóa này</string>
     <string name="key_clipboard_error">Không có khóa API trong bảng ghi tạm. Sao chép khóa từ Google AI Studio và thử lại.</string>
     <string name="key_remove">Xóa khóa đã lưu</string>
     <string name="key_invalid">Nhập khóa Gemini API hợp lệ không có dấu cách.</string>

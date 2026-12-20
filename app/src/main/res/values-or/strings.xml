@@ -15,7 +15,8 @@
     <string name="key_missing">ବାର୍ତ୍ତାଳାପ ଆରମ୍ଭ କରିବା ପାଇଁ ଏକ Gemini API କି ପ୍ରବେଶ କରନ୍ତୁ |</string>
     <string name="key_field">Gemini API କି</string>
     <string name="key_paste">କ୍ଲିପବୋର୍ଡରୁ ଚାବି ଲେପନ କରନ୍ତୁ |</string>
-    <string name="key_pasted">ଚାବି ଲେପନ | ଏହାକୁ ରଖିବା ପାଇଁ ସେଭ୍ କି ଚୟନ କରନ୍ତୁ |</string>
+    <string name="key_pasted">କି ପେଷ୍ଟ କରାଯାଇଛି।</string>
+    <string name="use_api_key">ଏହି କି ବ୍ୟବହାର କରନ୍ତୁ</string>
     <string name="key_clipboard_error">କ୍ଲିପବୋର୍ଡରେ କ Z ଣସି API କି ନାହିଁ | Google AI Studio ରୁ ଚାବି କପି କରନ୍ତୁ ଏବଂ ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ |</string>
     <string name="key_remove">ସଞ୍ଚିତ ଚାବିକୁ ହଟାନ୍ତୁ |</string>
     <string name="key_invalid">ଖାଲି ସ୍ଥାନ ବିନା ଏକ ବ valid ଧ Gemini API କି ପ୍ରବେଶ କରନ୍ତୁ |</string>

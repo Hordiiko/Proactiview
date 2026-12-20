@@ -15,7 +15,8 @@
     <string name="key_missing">ಸಂಭಾಷಣೆಯನ್ನು ಪ್ರಾರಂಭಿಸಲು Gemini API ಕೀಯನ್ನು ನಮೂದಿಸಿ.</string>
     <string name="key_field">Gemini API ಕೀ</string>
     <string name="key_paste">ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ನಿಂದ ಕೀಲಿಯನ್ನು ಅಂಟಿಸಿ</string>
-    <string name="key_pasted">ಕೀ ಅಂಟಿಸಲಾಗಿದೆ. ಅದನ್ನು ಇರಿಸಿಕೊಳ್ಳಲು ಉಳಿಸು ಕೀಲಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="key_pasted">ಕೀ ಅಂಟಿಸಲಾಗಿದೆ.</string>
+    <string name="use_api_key">ಈ ಕೀಲಿಯನ್ನು ಬಳಸಿ</string>
     <string name="key_clipboard_error">ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ನಲ್ಲಿ API ಕೀ ಇಲ್ಲ. Google AI Studio ನಿಂದ ಕೀಲಿಯನ್ನು ನಕಲಿಸಿ ಮತ್ತು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
     <string name="key_remove">ಉಳಿಸಿದ ಕೀಲಿಯನ್ನು ತೆಗೆದುಹಾಕಿ</string>
     <string name="key_invalid">ಸ್ಥಳಾವಕಾಶವಿಲ್ಲದೆ ಮಾನ್ಯವಾದ Gemini API ಕೀಯನ್ನು ನಮೂದಿಸಿ.</string>

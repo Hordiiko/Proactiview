@@ -15,7 +15,8 @@
     <string name="key_missing">Εισαγάγετε ένα κλειδί Gemini API για να ξεκινήσετε μια συνομιλία.</string>
     <string name="key_field">Gemini API κλειδί</string>
     <string name="key_paste">Επικόλληση κλειδιού από το πρόχειρο</string>
-    <string name="key_pasted">Κλειδί επικολλημένο. Επιλέξτε το πλήκτρο Αποθήκευση για να το διατηρήσετε.</string>
+    <string name="key_pasted">Κλειδί επικολλημένο.</string>
+    <string name="use_api_key">Χρήση αυτού του κλειδιού</string>
     <string name="key_clipboard_error">Δεν υπάρχει κλειδί API στο πρόχειρο. Αντιγράψτε το κλειδί από το Google AI Studio και δοκιμάστε ξανά.</string>
     <string name="key_remove">Αφαιρέστε το αποθηκευμένο κλειδί</string>
     <string name="key_invalid">Εισαγάγετε ένα έγκυρο κλειδί Gemini API χωρίς κενά.</string>

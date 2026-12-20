@@ -675,7 +675,9 @@ private struct SettingsView: View {
                     pasteAPIKey()
                 }
 
-                Link(L("settings.get_key"), destination: URL(string: "https://aistudio.google.com/apikey")!)
+                if apiKey.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+                    Link(L("settings.get_key"), destination: URL(string: "https://aistudio.google.com/apikey")!)
+                }
 
                 if hasStoredAPIKey {
                     Button(L("settings.delete_key"), role: .destructive) {
@@ -808,6 +810,9 @@ private struct SettingsView: View {
                 .padding(.vertical, 4)
             }
         }
+        #if os(iOS)
+        .toggleStyle(.switch)
+        #endif
         .id(localizationRevision)
         .navigationTitle("")
         .background {

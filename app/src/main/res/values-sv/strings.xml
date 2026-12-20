@@ -15,7 +15,8 @@
     <string name="key_missing">Ange en Gemini API-nyckel för att starta en konversation.</string>
     <string name="key_field">Gemini API nyckel</string>
     <string name="key_paste">Klistra in nyckel från urklipp</string>
-    <string name="key_pasted">Nyckel klistrad. Välj Spara nyckel för att behålla den.</string>
+    <string name="key_pasted">Nyckel klistrad.</string>
+    <string name="use_api_key">Använd den här nyckeln</string>
     <string name="key_clipboard_error">Det finns ingen API-nyckel i klippbordet. Kopiera nyckeln från Google AI Studio och försök igen.</string>
     <string name="key_remove">Ta bort sparad nyckel</string>
     <string name="key_invalid">Ange en giltig Gemini API-nyckel utan mellanslag.</string>

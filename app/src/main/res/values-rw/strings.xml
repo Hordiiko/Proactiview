@@ -15,7 +15,8 @@
     <string name="key_missing">Injira urufunguzo rwa Gemini API kugirango utangire ikiganiro.</string>
     <string name="key_field">Gemini API urufunguzo</string>
     <string name="key_paste">Shyira urufunguzo muri clip clip</string>
-    <string name="key_pasted">Urufunguzo rwanditse. Hitamo Kubika urufunguzo kugirango ubigumane.</string>
+    <string name="key_pasted">Urufunguzo rwometse.</string>
+    <string name="use_api_key">Koresha uru rufunguzo</string>
     <string name="key_clipboard_error">Nta rufunguzo rwa API muri clip clip. Gukoporora urufunguzo muri Google AI Studio hanyuma ugerageze.</string>
     <string name="key_remove">Kuraho urufunguzo rwabitswe</string>
     <string name="key_invalid">Injira urufunguzo rwa Gemini API rudafite umwanya.</string>

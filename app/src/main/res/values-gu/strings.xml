@@ -15,7 +15,8 @@
     <string name="key_missing">વાતચીત શરૂ કરવા માટે Gemini API કી દાખલ કરો.</string>
     <string name="key_field">Gemini API કી</string>
     <string name="key_paste">ક્લિપબોર્ડમાંથી કી પેસ્ટ કરો</string>
-    <string name="key_pasted">કી પેસ્ટ કરી. તેને રાખવા માટે સેવ કી પસંદ કરો.</string>
+    <string name="key_pasted">કી પેસ્ટ કરી.</string>
+    <string name="use_api_key">આ કીનો ઉપયોગ કરો</string>
     <string name="key_clipboard_error">ક્લિપબોર્ડમાં કોઈ API કી નથી. Google AI Studio માંથી કી કૉપિ કરો અને ફરી પ્રયાસ કરો.</string>
     <string name="key_remove">સાચવેલી કી દૂર કરો</string>
     <string name="key_invalid">ખાલી જગ્યા વિના માન્ય Gemini API કી દાખલ કરો.</string>

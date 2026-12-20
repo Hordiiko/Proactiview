@@ -15,7 +15,8 @@
     <string name="key_missing">कुराकानी सुरु गर्न Gemini API कुञ्जी प्रविष्ट गर्नुहोस्।</string>
     <string name="key_field">Gemini API कुञ्जी</string>
     <string name="key_paste">क्लिपबोर्डबाट कुञ्जी टाँस्नुहोस्</string>
-    <string name="key_pasted">कुञ्जी टाँसियो। यसलाई राख्नको लागि बचत कुञ्जी चयन गर्नुहोस्।</string>
+    <string name="key_pasted">कुञ्जी टाँसियो।</string>
+    <string name="use_api_key">यो कुञ्जी प्रयोग गर्नुहोस्</string>
     <string name="key_clipboard_error">क्लिपबोर्डमा कुनै API कुञ्जी छैन। Google AI Studio बाट कुञ्जी प्रतिलिपि गर्नुहोस् र फेरि प्रयास गर्नुहोस्।</string>
     <string name="key_remove">बचत गरिएको कुञ्जी हटाउनुहोस्</string>
     <string name="key_invalid">खाली ठाउँ बिना मान्य Gemini API कुञ्जी प्रविष्ट गर्नुहोस्।</string>

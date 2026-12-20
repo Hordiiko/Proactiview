@@ -15,7 +15,8 @@
     <string name="key_missing">ป้อนคีย์ Gemini API เพื่อเริ่มการสนทนา</string>
     <string name="key_field">คีย์ Gemini API</string>
     <string name="key_paste">วางคีย์จากคลิปบอร์ด</string>
-    <string name="key_pasted">วางคีย์แล้ว เลือกบันทึกคีย์เพื่อเก็บไว้</string>
+    <string name="key_pasted">วางคีย์แล้ว</string>
+    <string name="use_api_key">ใช้คีย์นี้</string>
     <string name="key_clipboard_error">ไม่มีคีย์ API ในคลิปบอร์ด คัดลอกคีย์จาก Google AI Studio แล้วลองอีกครั้ง</string>
     <string name="key_remove">ลบคีย์ที่บันทึกไว้</string>
     <string name="key_invalid">ป้อนคีย์ Gemini API ที่ถูกต้องโดยไม่มีช่องว่าง</string>

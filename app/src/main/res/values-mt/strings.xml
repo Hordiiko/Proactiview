@@ -15,7 +15,8 @@
     <string name="key_missing">Daħħal ċavetta Gemini API biex tibda konverżazzjoni.</string>
     <string name="key_field">Gemini API ċavetta</string>
     <string name="key_paste">Paste ċavetta mill-clipboard</string>
-    <string name="key_pasted">Ċavetta pasted. Agħżel Issejvja ċavetta biex iżżommha.</string>
+    <string name="key_pasted">Iċ-ċavetta twaħħlet.</string>
+    <string name="use_api_key">Uża din iċ-ċavetta</string>
     <string name="key_clipboard_error">M\'hemm l-ebda ċavetta API fil-clipboard. Ikkopja ċ-ċavetta minn Google AI Studio u erġa\' pprova.</string>
     <string name="key_remove">Neħħi ċ-ċavetta ssejvjata</string>
     <string name="key_invalid">Daħħal ċavetta Gemini API valida mingħajr spazji.</string>

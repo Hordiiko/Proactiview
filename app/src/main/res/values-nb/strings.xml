@@ -15,7 +15,8 @@
     <string name="key_missing">Skriv inn en Gemini API-tast for å starte en samtale.</string>
     <string name="key_field">Gemini API nøkkel</string>
     <string name="key_paste">Lim inn nøkkel fra utklippstavlen</string>
-    <string name="key_pasted">Nøkkel limt inn. Velg Lagre nøkkel for å beholde den.</string>
+    <string name="key_pasted">Nøkkel limt inn.</string>
+    <string name="use_api_key">Bruk denne nøkkelen</string>
     <string name="key_clipboard_error">Det er ingen API-nøkkel i utklippstavlen. Kopier nøkkelen fra Google AI Studio og prøv igjen.</string>
     <string name="key_remove">Fjern lagret nøkkel</string>
     <string name="key_invalid">Skriv inn en gyldig Gemini API-nøkkel uten mellomrom.</string>

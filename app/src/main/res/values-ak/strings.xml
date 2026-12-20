@@ -15,7 +15,8 @@
     <string name="key_missing">Hyehyɛ Gemini API safoa bi na fi nkɔmmɔbɔ ase.</string>
     <string name="key_field">Gemini API safoa no</string>
     <string name="key_paste">Fa safoa no hyɛ clipboard so</string>
-    <string name="key_pasted">Wɔde safoa ahyɛ mu. Paw Save key na fa sie.</string>
+    <string name="key_pasted">Wɔde safoa ahyɛ mu.</string>
+    <string name="use_api_key">Fa saa safoa yi di dwuma</string>
     <string name="key_clipboard_error">API safoa biara nni clipboard no mu. Kɔpi safoa no fi Google AI Studio na sɔ hwɛ bio.</string>
     <string name="key_remove">Yi safoa a wɔakora so no fi hɔ</string>
     <string name="key_invalid">Hyehyɛ Gemini API safoa a ɛfata a enni ntam.</string>

@@ -15,7 +15,8 @@
     <string name="key_missing">Futni një çelës Gemini API për të filluar një bisedë.</string>
     <string name="key_field">Gemini Çelësi API</string>
     <string name="key_paste">Ngjit tastin nga kujtesa</string>
-    <string name="key_pasted">Çelësi i ngjitur. Zgjidhni tastin Ruaj për ta mbajtur atë.</string>
+    <string name="key_pasted">Çelësi i ngjitur.</string>
+    <string name="use_api_key">Përdor këtë çelës</string>
     <string name="key_clipboard_error">Nuk ka asnjë çelës API në kujtesën e fragmenteve. Kopjo çelësin nga Google AI Studio dhe provo sërish.</string>
     <string name="key_remove">Hiq çelësin e ruajtur</string>
     <string name="key_invalid">Fut një çelës të vlefshëm Gemini API pa hapësira.</string>

@@ -15,7 +15,8 @@
     <string name="key_missing">Konuşma başlatmak için bir Gemini API anahtarı girin.</string>
     <string name="key_field">Gemini API anahtarı</string>
     <string name="key_paste">Anahtarı panodan yapıştır</string>
-    <string name="key_pasted">Anahtar yapıştırıldı. Saklamak için Kaydet tuşunu seçin.</string>
+    <string name="key_pasted">Anahtar yapıştırıldı.</string>
+    <string name="use_api_key">Bu anahtarı kullan</string>
     <string name="key_clipboard_error">Panoda API anahtarı yok. Anahtarı Google AI Studio\'den kopyalayın ve tekrar deneyin.</string>
     <string name="key_remove">Kaydedilen anahtarı kaldır</string>
     <string name="key_invalid">Geçerli bir Gemini API anahtarını boşluksuz girin.</string>

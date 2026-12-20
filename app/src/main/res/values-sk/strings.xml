@@ -15,7 +15,8 @@
     <string name="key_missing">Ak chcete začať konverzáciu, zadajte kľúč Gemini API.</string>
     <string name="key_field">Kľúč Gemini API</string>
     <string name="key_paste">Prilepte kľúč zo schránky</string>
-    <string name="key_pasted">Kľúč bol prilepený. Ak chcete kľúč uložiť, vyberte ho.</string>
+    <string name="key_pasted">Kľúč bol prilepený.</string>
+    <string name="use_api_key">Použiť tento kľúč</string>
     <string name="key_clipboard_error">V schránke nie je žiadny kľúč API. Skopírujte kľúč zo Google AI Studio a skúste to znova.</string>
     <string name="key_remove">Odstráňte uložený kľúč</string>
     <string name="key_invalid">Zadajte platný kľúč Gemini API bez medzier.</string>

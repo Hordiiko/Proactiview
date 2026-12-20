@@ -15,7 +15,8 @@
     <string name="key_missing">Sartu Gemini API tekla bat elkarrizketa hasteko.</string>
     <string name="key_field">Gemini API giltza</string>
     <string name="key_paste">Itsatsi tekla arbeletik</string>
-    <string name="key_pasted">Giltza itsatsi da. Hautatu Gorde tekla gordetzeko.</string>
+    <string name="key_pasted">Gakoa itsatsi da.</string>
+    <string name="use_api_key">Erabili gako hau</string>
     <string name="key_clipboard_error">Ez dago API gakorik arbelean. Kopiatu gakoa Google AI Studio-tik eta saiatu berriro.</string>
     <string name="key_remove">Kendu gordetako gakoa</string>
     <string name="key_invalid">Idatzi baliozko Gemini API gako bat zuriunerik gabe.</string>

@@ -15,7 +15,8 @@
     <string name="key_missing">কথোপকথন শুরু করতে একটি Gemini API কী লিখুন।</string>
     <string name="key_field">Gemini API কী</string>
     <string name="key_paste">ক্লিপবোর্ড থেকে কী পেস্ট করুন</string>
-    <string name="key_pasted">কী পেস্ট করা হয়েছে। এটি রাখতে কী সংরক্ষণ করুন বেছে নিন।</string>
+    <string name="key_pasted">কী পেস্ট করা হয়েছে।</string>
+    <string name="use_api_key">এই কী ব্যবহার করুন</string>
     <string name="key_clipboard_error">ক্লিপবোর্ডে কোনো API কী নেই। Google AI Studio থেকে কী কপি করে আবার চেষ্টা করুন।</string>
     <string name="key_remove">সংরক্ষিত কী সরান</string>
     <string name="key_invalid">স্পেস ছাড়া একটি বৈধ Gemini API কী লিখুন।</string>

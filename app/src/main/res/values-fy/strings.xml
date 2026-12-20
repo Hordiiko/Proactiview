@@ -15,7 +15,8 @@
     <string name="key_missing">Fier in Gemini API-kaai yn om in petear te begjinnen.</string>
     <string name="key_field">Gemini API kaai</string>
     <string name="key_paste">Plak kaai fan klamboerd</string>
-    <string name="key_pasted">Key plakt. Selektearje Bewarje kaai om it te hâlden.</string>
+    <string name="key_pasted">Key plakt.</string>
+    <string name="use_api_key">Brûk dizze kaai</string>
     <string name="key_clipboard_error">D\'r is gjin API-kaai yn it klamboerd. Kopiearje de kaai fan Google AI Studio en besykje it nochris.</string>
     <string name="key_remove">Fuortsmite bewarre kaai</string>
     <string name="key_invalid">Fier in jildige Gemini API-kaai yn sûnder spaasjes.</string>

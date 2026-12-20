@@ -15,7 +15,8 @@
     <string name="key_missing">Tsenya konopo ya Gemini API go simolola motlotlo.</string>
     <string name="key_field">Senotlolo sa Gemini API</string>
     <string name="key_paste">Kgomaretsa senotlolo go tswa mo lebokosong la peeletso</string>
-    <string name="key_pasted">Senotlolo se kgomareditswe. Tlhopha konopo ya Boloka go e boloka.</string>
+    <string name="key_pasted">Senotlolo se kgomareditswe.</string>
+    <string name="use_api_key">Dirisa senotlolo seno</string>
     <string name="key_clipboard_error">Ga go na selotlolo sa API mo lebokosong la go tshwara. Kopolola senotlolo go tswa mo Google AI Studio mme o leke gape.</string>
     <string name="key_remove">Tlosa senotlolo se se bolokilweng</string>
     <string name="key_invalid">Tsenya senotlolo sa Gemini API se se dirang kwantle ga diphatlha.</string>

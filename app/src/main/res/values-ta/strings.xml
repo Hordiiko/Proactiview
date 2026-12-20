@@ -15,7 +15,8 @@
     <string name="key_missing">உரையாடலைத் தொடங்க Gemini API விசையை உள்ளிடவும்.</string>
     <string name="key_field">Gemini API விசை</string>
     <string name="key_paste">கிளிப்போர்டிலிருந்து விசையை ஒட்டவும்</string>
-    <string name="key_pasted">விசை ஒட்டப்பட்டது. அதை வைத்திருக்க சேமி விசையைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="key_pasted">விசை ஒட்டப்பட்டது.</string>
+    <string name="use_api_key">இந்த விசையைப் பயன்படுத்து</string>
     <string name="key_clipboard_error">கிளிப்போர்டில் API விசை இல்லை. Google AI Studio இலிருந்து விசையை நகலெடுத்து மீண்டும் முயற்சிக்கவும்.</string>
     <string name="key_remove">சேமித்த விசையை அகற்று</string>
     <string name="key_invalid">இடைவெளிகள் இல்லாமல் சரியான Gemini API விசையை உள்ளிடவும்.</string>

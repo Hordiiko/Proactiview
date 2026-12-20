@@ -446,9 +446,9 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         add(content, label(R.string.welcome_description, 17), 0);
         EditText key = keyEditor();
         add(content, key, 18);
-        addKeyActions(button(R.string.key_paste, ButtonStyle.SECONDARY, () -> pasteKey(key)));
-        Button save = button(R.string.save, ButtonStyle.PRIMARY, null);
-        save.setOnClickListener(view -> {
+        addKeyActions(key, button(R.string.key_paste, ButtonStyle.SECONDARY, () -> pasteKey(key)));
+        Button useKey = button(R.string.use_api_key, ButtonStyle.PRIMARY, null);
+        useKey.setOnClickListener(view -> {
             if (backupBusy) return;
             String value = normalizeKey(key.getText());
             if (!KEY_FORMAT.matcher(value).matches()) {
@@ -456,7 +456,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 key.requestFocus();
                 return;
             }
-            save.setEnabled(false);
+            useKey.setEnabled(false);
             load(() -> {
                 SharedPreferences.Editor editor = preferences.edit().putBoolean(WELCOME_COMPLETE, true);
                 keys.update(editor, value);
@@ -468,12 +468,13 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 if (continueToCall) requestCall();
             }, () -> {
                 setNotice(R.string.settings_save_error);
-                save.setEnabled(true);
+                useKey.setEnabled(true);
             });
         });
         key.setOnEditorActionListener((view, action, event) ->
-                action == EditorInfo.IME_ACTION_DONE && save.isEnabled() && save.performClick());
-        add(content, save, 8);
+                action == EditorInfo.IME_ACTION_DONE && useKey.isEnabled() && useKey.performClick());
+        add(content, useKey, 8);
+        add(content, heading(R.string.backup_heading, 20), 20);
         add(content, button(R.string.backup_import, ButtonStyle.SECONDARY, () -> pickBackup(IMPORT_BACKUP)), 8);
     }
 
@@ -529,7 +530,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         EditText key = keyEditor();
         add(content, key, 4);
         Button paste = button(R.string.key_paste, ButtonStyle.SECONDARY, () -> pasteKey(key));
-        addKeyActions(paste);
+        addKeyActions(key, paste);
         Button remove = button(R.string.key_remove, ButtonStyle.SECONDARY, null);
         add(content, remove, 4);
         remove.setVisibility(keys.hasKey() ? View.VISIBLE : View.GONE);
@@ -570,26 +571,12 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         voice.setOnClickListener(view -> chooseVoice(voice, normalizeKey(key.getText())));
         add(content, voice, 4);
 
-        CheckBox echoProtection = new CheckBox(this);
-        echoProtection.setText(R.string.echo_protection);
-        echoProtection.setTextColor(INK);
-        echoProtection.setTextSize(17);
-        echoProtection.setMinHeight(dp(48));
-        echoProtection.setChecked(preferences.getBoolean(ECHO_PROTECTION_PREFERENCE, false));
-        echoProtection.setOnCheckedChangeListener((view, enabled) ->
-                preferences.edit().putBoolean(ECHO_PROTECTION_PREFERENCE, enabled).apply());
-        add(content, echoProtection, 20);
+        settingsSwitch(R.string.echo_protection, ECHO_PROTECTION_PREFERENCE, false, 20);
         add(content, label(R.string.echo_protection_info, 15), 0);
-        settingsCheckBox(R.string.allow_google_search, ALLOW_GOOGLE_SEARCH, true, 12);
+        settingsSwitch(R.string.allow_google_search, ALLOW_GOOGLE_SEARCH, true, 12);
 
-        Switch shakeEnabled = new Switch(this);
-        shakeEnabled.setText(R.string.shake_enabled);
-        shakeEnabled.setTextSize(17);
-        shakeEnabled.setTextColor(INK);
-        shakeEnabled.setMinHeight(dp(48));
-        shakeEnabled.setChecked(preferences.getBoolean(SHAKE_ENABLED, true));
+        Switch shakeEnabled = settingsSwitch(R.string.shake_enabled, preferences.getBoolean(SHAKE_ENABLED, true), 20);
         shakeEnabled.setContentDescription(getString(R.string.shake_enabled) + ". " + getString(R.string.call_shake_hint));
-        add(content, shakeEnabled, 20);
         TextView shakeHelp = label(R.string.call_shake_hint, 15);
         shakeHelp.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
         add(content, shakeHelp, 0);
@@ -629,8 +616,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         add(content, button(R.string.open_billing, ButtonStyle.SECONDARY,
                 () -> openInBrowser("https://aistudio.google.com/billing")), 20);
         add(content, button(R.string.shortcut_pin, ButtonStyle.SECONDARY, this::pinConversationShortcut), 8);
-        settingsCheckBox(R.string.capture_friendly_names, CallPhoto.FRIENDLY_PREFERENCE, true, 16);
-        settingsCheckBox(R.string.capture_date_name, CallPhoto.DATE_PREFERENCE, true, 4);
+        settingsSwitch(R.string.capture_friendly_names, CallPhoto.FRIENDLY_PREFERENCE, true, 16);
+        settingsSwitch(R.string.capture_date_name, CallPhoto.DATE_PREFERENCE, true, 4);
         captureFolderPath = label(0, 15);
         add(content, captureFolderPath, 8);
         updateCaptureFolderPath();
@@ -639,13 +626,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         add(content, heading(R.string.backup_heading, 20), 20);
         add(content, label(R.string.backup_notice, 15), 0);
         add(content, button(R.string.backup_import, ButtonStyle.SECONDARY, () -> pickBackup(IMPORT_BACKUP)), 8);
-        CheckBox includeKey = new CheckBox(this);
-        includeKey.setText(R.string.backup_include_api_key);
-        includeKey.setTextColor(INK);
-        includeKey.setTextSize(17);
-        includeKey.setMinHeight(dp(48));
-        includeKey.setChecked(true);
-        add(content, includeKey, 8);
+        Switch includeKey = settingsSwitch(R.string.backup_include_api_key, true, 8);
         add(content, button(R.string.backup_export, ButtonStyle.SECONDARY,
                 () -> pickBackup(includeKey.isChecked() ? EXPORT_BACKUP_WITH_KEY : EXPORT_BACKUP)), 0);
 
@@ -761,7 +742,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 ShakeGesture.Sensitivity.STANDARD.ordinal()));
     }
 
-    private void addKeyActions(Button paste) {
+    private void addKeyActions(EditText key, Button paste) {
         LinearLayout row = new LinearLayout(this);
         row.setLayoutDirection(View.LAYOUT_DIRECTION_LTR);
         row.setBaselineAligned(false);
@@ -771,6 +752,16 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         left.rightMargin = dp(8);
         row.addView(paste, left);
         row.addView(getKey, new LinearLayout.LayoutParams(0, -2, 1));
+        Runnable updateKeyLink = () -> {
+            boolean needsKey = normalizeKey(key.getText()).isEmpty();
+            int visibility = needsKey ? View.VISIBLE : View.GONE;
+            if (getKey.getVisibility() == visibility) return;
+            getKey.setVisibility(visibility);
+            left.rightMargin = needsKey ? dp(8) : 0;
+            paste.setLayoutParams(left);
+        };
+        updateKeyLink.run();
+        watchText(key, updateKeyLink);
         add(content, row, 4);
     }
 
@@ -829,16 +820,22 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         } catch (SecurityException ignored) { }
     }
 
-    private void settingsCheckBox(int title, String preference, boolean fallback, int top) {
-        CheckBox option = new CheckBox(this);
+    private void settingsSwitch(int title, String preference, boolean fallback, int top) {
+        Switch option = settingsSwitch(title, preferences.getBoolean(preference, fallback), top);
+        option.setOnCheckedChangeListener((view, checked) ->
+                preferences.edit().putBoolean(preference, checked).apply());
+    }
+
+    private Switch settingsSwitch(int title, boolean checked, int top) {
+        Switch option = new Switch(this);
         option.setText(title);
         option.setTextColor(INK);
         option.setTextSize(17);
         option.setMinHeight(dp(48));
-        option.setChecked(preferences.getBoolean(preference, fallback));
-        option.setOnCheckedChangeListener((view, checked) ->
-                preferences.edit().putBoolean(preference, checked).apply());
+        option.setSwitchPadding(dp(12));
+        option.setChecked(checked);
         add(content, option, top);
+        return option;
     }
 
     private TextView authorContact() {

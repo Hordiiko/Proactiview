@@ -15,7 +15,8 @@
     <string name="key_missing">ውይይት ለመጀመር የGemini API ቁልፍ አስገባ።</string>
     <string name="key_field">Gemini API ቁልፍ</string>
     <string name="key_paste">ቁልፍን ከቅንጥብ ሰሌዳ ለጥፍ</string>
-    <string name="key_pasted">ቁልፍ ተለጠፈ። እሱን ለማቆየት አስቀምጥ ቁልፍን ይምረጡ።</string>
+    <string name="key_pasted">ቁልፍ ተለጠፈ።</string>
+    <string name="use_api_key">ይህን ቁልፍ ተጠቀም</string>
     <string name="key_clipboard_error">በቅንጥብ ሰሌዳው ውስጥ API ቁልፍ የለም። ቁልፉን ከGoogle AI Studio ይቅዱ እና እንደገና ይሞክሩ።</string>
     <string name="key_remove">የተቀመጠ ቁልፍ አስወግድ</string>
     <string name="key_invalid">ያለቦታ ቦታ የሚሰራ Gemini API ቁልፍ አስገባ።</string>

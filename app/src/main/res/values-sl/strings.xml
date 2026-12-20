@@ -15,7 +15,8 @@
     <string name="key_missing">Vnesite ključ Gemini API, da začnete pogovor.</string>
     <string name="key_field">Ključ Gemini API</string>
     <string name="key_paste">Prilepi ključ iz odložišča</string>
-    <string name="key_pasted">Ključ prilepljen. Izberite Shrani ključ, da ga obdržite.</string>
+    <string name="key_pasted">Ključ prilepljen.</string>
+    <string name="use_api_key">Uporabi ta ključ</string>
     <string name="key_clipboard_error">V odložišču ni ključa API. Kopirajte ključ iz Google AI Studio in poskusite znova.</string>
     <string name="key_remove">Odstrani shranjeni ključ</string>
     <string name="key_invalid">Vnesite veljaven ključ Gemini API brez presledkov.</string>

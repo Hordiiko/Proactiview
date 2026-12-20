@@ -15,7 +15,8 @@
     <string name="key_missing">Whakauruhia he matua Gemini API hei timata i te korerorero.</string>
     <string name="key_field">Gemini API kī</string>
     <string name="key_paste">Whakapirihia te taviri mai i te papatopenga</string>
-    <string name="key_pasted">Kī whakapiri. Tīpakohia te Tiaki kī hei pupuri.</string>
+    <string name="key_pasted">Kī whakapiri.</string>
+    <string name="use_api_key">Whakamahia tēnei kī</string>
     <string name="key_clipboard_error">Karekau he kī API i te papatopenga. Tāruahia te kī mai i te Google AI Studio ka ngana ano.</string>
     <string name="key_remove">Tango kī kua tiakina</string>
     <string name="key_invalid">Tāuruhia he kī Gemini API whaimana me te kore mokowā.</string>

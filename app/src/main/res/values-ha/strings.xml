@@ -15,7 +15,8 @@
     <string name="key_missing">Shigar da maɓallin Gemini API don fara magana.</string>
     <string name="key_field">Maɓallin Gemini API</string>
     <string name="key_paste">Manna maɓalli daga allo</string>
-    <string name="key_pasted">Maɓalli ya liƙa. Zaɓi Ajiye maɓalli don kiyaye shi.</string>
+    <string name="key_pasted">Maɓalli ya liƙa.</string>
+    <string name="use_api_key">Yi amfani da wannan maɓalli</string>
     <string name="key_clipboard_error">Babu maɓallin API a cikin allo. Kwafi maɓallin daga Google AI Studio kuma a sake gwadawa.</string>
     <string name="key_remove">Cire adana maɓalli</string>
     <string name="key_invalid">Shigar da ingantaccen maɓallin Gemini API ba tare da sarari ba.</string>

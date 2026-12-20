@@ -15,7 +15,8 @@
     <string name="key_missing">أدخل مفتاح Gemini API لبدء محادثة.</string>
     <string name="key_field">مفتاح Gemini API</string>
     <string name="key_paste">لصق المفتاح من الحافظة</string>
-    <string name="key_pasted">تم لصق المفتاح. اختر حفظ المفتاح للاحتفاظ به.</string>
+    <string name="key_pasted">تم لصق المفتاح.</string>
+    <string name="use_api_key">استخدم هذا المفتاح</string>
     <string name="key_clipboard_error">لا يوجد مفتاح API في الحافظة. انسخ المفتاح من Google AI Studio وحاول مرة أخرى.</string>
     <string name="key_remove">إزالة المفتاح المحفوظ</string>
     <string name="key_invalid">أدخل مفتاح Gemini API صالحًا من دون مسافات.</string>

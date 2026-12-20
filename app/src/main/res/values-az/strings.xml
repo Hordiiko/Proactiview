@@ -15,7 +15,8 @@
     <string name="key_missing">Söhbətə başlamaq üçün Gemini API düyməsini daxil edin.</string>
     <string name="key_field">Gemini API açarı</string>
     <string name="key_paste">Düyməni buferdən yapışdırın</string>
-    <string name="key_pasted">Açar yapışdırıldı. Saxlamaq üçün düyməni Saxla seçin.</string>
+    <string name="key_pasted">Açar yapışdırıldı.</string>
+    <string name="use_api_key">Bu açardan istifadə et</string>
     <string name="key_clipboard_error">Mübadilə buferində API düyməsi yoxdur. Açarı Google AI Studio-dən kopyalayın və yenidən cəhd edin.</string>
     <string name="key_remove">Saxlanmış açarı çıxarın</string>
     <string name="key_invalid">Boşluq olmadan etibarlı Gemini API açarını daxil edin.</string>

@@ -15,7 +15,8 @@
     <string name="key_missing">Gib einen Gemini-API-Schlüssel ein, um ein Gespräch zu starten.</string>
     <string name="key_field">Gemini-API-Schlüssel</string>
     <string name="key_paste">Schlüssel aus der Zwischenablage einfügen</string>
-    <string name="key_pasted">Schlüssel eingefügt. Wähle Schlüssel speichern, um ihn zu behalten.</string>
+    <string name="key_pasted">Schlüssel eingefügt.</string>
+    <string name="use_api_key">Diesen Schlüssel verwenden</string>
     <string name="key_clipboard_error">Die Zwischenablage enthält keinen API-Schlüssel. Kopiere den Schlüssel aus Google AI Studio und versuche es erneut.</string>
     <string name="key_remove">Gespeicherten Schlüssel entfernen</string>
     <string name="key_invalid">Gib einen gültigen Gemini-API-Schlüssel ohne Leerzeichen ein.</string>

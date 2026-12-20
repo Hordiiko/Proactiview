@@ -15,7 +15,8 @@
     <string name="key_missing">Endatai ina clav Gemini API per lantschar ina conversaziun.</string>
     <string name="key_field">Clav Gemini API</string>
     <string name="key_paste">Inserir la clav da l’archiv provisoric.</string>
-    <string name="key_pasted">Copia clav. Tscherna «arcunar la clav» per tegnair en salv ella.</string>
+    <string name="key_pasted">La clav è vegnida incollada.</string>
+    <string name="use_api_key">Duvrar questa clav</string>
     <string name="key_clipboard_error">La clav «API» na sa chatta betg en l’archiv intermediar. Copiai la clav da «Google AI Studio» ed emprova anc ina giada.</string>
     <string name="key_remove">Allontanar la clav memorisada</string>
     <string name="key_invalid">Endatai ina clav da Gemini API valaivla senza segn vid.</string>

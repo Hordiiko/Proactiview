@@ -15,7 +15,8 @@
     <string name="key_missing">ഒരു സംഭാഷണം ആരംഭിക്കാൻ Gemini API കീ നൽകുക.</string>
     <string name="key_field">Gemini API കീ</string>
     <string name="key_paste">ക്ലിപ്പ്ബോർഡിൽ നിന്ന് കീ ഒട്ടിക്കുക</string>
-    <string name="key_pasted">കീ ഒട്ടിച്ചു. സൂക്ഷിക്കാൻ സംരക്ഷിക്കുക കീ തിരഞ്ഞെടുക്കുക.</string>
+    <string name="key_pasted">കീ ഒട്ടിച്ചു.</string>
+    <string name="use_api_key">ഈ കീ ഉപയോഗിക്കുക</string>
     <string name="key_clipboard_error">ക്ലിപ്പ്ബോർഡിൽ API കീ ഇല്ല. Google AI Studio-ൽ നിന്ന് കീ പകർത്തി വീണ്ടും ശ്രമിക്കുക.</string>
     <string name="key_remove">സംരക്ഷിച്ച കീ നീക്കം ചെയ്യുക</string>
     <string name="key_invalid">സ്‌പെയ്‌സുകളില്ലാതെ സാധുവായ Gemini API കീ നൽകുക.</string>

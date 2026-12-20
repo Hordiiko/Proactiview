@@ -15,7 +15,8 @@
     <string name="key_missing">Ingiza ufunguo wa Gemini API ili kuanzisha mazungumzo.</string>
     <string name="key_field">Kitufe cha Gemini API</string>
     <string name="key_paste">Bandika ufunguo kutoka kwenye ubao wa kunakili</string>
-    <string name="key_pasted">Ufunguo umebandikwa. Chagua kitufe cha Hifadhi ili uuhifadhi.</string>
+    <string name="key_pasted">Ufunguo umebandikwa.</string>
+    <string name="use_api_key">Tumia ufunguo huu</string>
     <string name="key_clipboard_error">Hakuna ufunguo wa API kwenye ubao wa kunakili. Nakili ufunguo kutoka Google AI Studio na ujaribu tena.</string>
     <string name="key_remove">Ondoa ufunguo uliohifadhiwa</string>
     <string name="key_invalid">Weka ufunguo halali wa Gemini API bila nafasi.</string>

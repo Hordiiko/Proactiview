@@ -15,7 +15,8 @@
     <string name="key_missing">Beszélgetés indításához írja be a Gemini API kulcsot.</string>
     <string name="key_field">Gemini API kulcs</string>
     <string name="key_paste">Kulcs beillesztése a vágólapról</string>
-    <string name="key_pasted">Kulcs beillesztve. Válassza a Kulcs mentése lehetőséget a kulcs megtartásához.</string>
+    <string name="key_pasted">Kulcs beillesztve.</string>
+    <string name="use_api_key">Kulcs használata</string>
     <string name="key_clipboard_error">A vágólapon nincs API kulcs. Másolja ki a kulcsot a Google AI Studio-ből, és próbálja újra.</string>
     <string name="key_remove">Elmentett kulcs eltávolítása</string>
     <string name="key_invalid">Adjon meg egy érvényes Gemini API kulcsot szóközök nélkül.</string>

@@ -15,7 +15,8 @@
     <string name="key_missing">Huk Gemini API llaveta qillqay rimayta qallarinapaq.</string>
     <string name="key_field">Gemini API llave</string>
     <string name="key_paste">Portapapeles nisqamanta llaveta k’askachiy</string>
-    <string name="key_pasted">Llave pegado. Waqaychay llaveta akllay chayta waqaychanaykipaq.</string>
+    <string name="key_pasted">Kichana k’askachisqa.</string>
+    <string name="use_api_key">Kay kichanata llamk’achiy</string>
     <string name="key_clipboard_error">Portapapeles nisqapiqa manam API llaveqa kanchu. Google AI Studiomanta llaveta copiay hinaspa hukmanta kallpanchakuy.</string>
     <string name="key_remove">Waqaychasqa llaveta hurquy</string>
     <string name="key_invalid">Huk allin Gemini API llaveta mana ch\'usaqyuqta qillqay.</string>

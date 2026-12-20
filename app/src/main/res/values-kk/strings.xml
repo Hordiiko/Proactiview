@@ -15,7 +15,8 @@
     <string name="key_missing">Сөйлесуді бастау үшін Gemini API пернесін енгізіңіз.</string>
     <string name="key_field">Gemini API пернесі</string>
     <string name="key_paste">Алмасу буферінен пернені қойыңыз</string>
-    <string name="key_pasted">Кілт қойылды. Оны сақтау үшін Сақтау пернесін таңдаңыз.</string>
+    <string name="key_pasted">Кілт қойылды.</string>
+    <string name="use_api_key">Осы кілтті пайдалану</string>
     <string name="key_clipboard_error">Алмасу буферінде API пернесі жоқ. Google AI Studio кілтін көшіріп, әрекетті қайталаңыз.</string>
     <string name="key_remove">Сақталған кілтті алып тастаңыз</string>
     <string name="key_invalid">Жарамды Gemini API кілтін бос орынсыз енгізіңіз.</string>

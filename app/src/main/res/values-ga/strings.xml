@@ -15,7 +15,8 @@
     <string name="key_missing">Cuir isteach eochair Gemini API chun comhrá a thosú.</string>
     <string name="key_field">Gemini API eochair</string>
     <string name="key_paste">Greamaigh eochair ón ngearrthaisce</string>
-    <string name="key_pasted">Eochair greamaithe. Roghnaigh Sábháil eochair chun é a choinneáil.</string>
+    <string name="key_pasted">Eochair greamaithe.</string>
+    <string name="use_api_key">Úsáid an eochair seo</string>
     <string name="key_clipboard_error">Níl aon eochair API sa ghearrthaisce. Cóipeáil an eochair ó Google AI Studio agus bain triail eile as.</string>
     <string name="key_remove">Bain eochair shábháilte</string>
     <string name="key_invalid">Cuir isteach eochair bhailí Gemini API gan spásanna.</string>

@@ -15,7 +15,8 @@
     <string name="key_missing">Харилцаа эхлүүлэхийн тулд Gemini API товчийг оруулна уу.</string>
     <string name="key_field">Gemini API түлхүүр</string>
     <string name="key_paste">Түр санах ойноос товчлуурыг буулгана уу</string>
-    <string name="key_pasted">Түлхүүрийг буулгав. Түлхүүрийг хадгалахын тулд Хадгалах товчийг сонгоно уу.</string>
+    <string name="key_pasted">Түлхүүрийг буулгав.</string>
+    <string name="use_api_key">Энэ түлхүүрийг ашиглах</string>
     <string name="key_clipboard_error">Түр санах ойд API товчлуур алга. Google AI Studio-аас түлхүүрийг хуулаад дахин оролдоно уу.</string>
     <string name="key_remove">Хадгалсан түлхүүрийг устгана уу</string>
     <string name="key_invalid">Хүчинтэй Gemini API түлхүүрийг хоосон зайгүйгээр оруулна уу.</string>

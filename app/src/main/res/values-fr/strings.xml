@@ -15,7 +15,8 @@
     <string name="key_missing">Saisissez une clé API Gemini pour démarrer une conversation.</string>
     <string name="key_field">Clé API Gemini</string>
     <string name="key_paste">Coller la clé depuis le presse-papiers</string>
-    <string name="key_pasted">Clé collée. Sélectionnez Enregistrer la clé pour la conserver.</string>
+    <string name="key_pasted">Clé collée.</string>
+    <string name="use_api_key">Utiliser cette clé</string>
     <string name="key_clipboard_error">Le presse-papiers ne contient pas de clé API. Copiez la clé depuis Google AI Studio et réessayez.</string>
     <string name="key_remove">Supprimer la clé enregistrée</string>
     <string name="key_invalid">Saisissez une clé API Gemini valide, sans espaces.</string>

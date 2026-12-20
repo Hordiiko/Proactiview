@@ -15,7 +15,8 @@
     <string name="key_missing">برای شروع مکالمه، کلید Gemini API را وارد کنید.</string>
     <string name="key_field">کلید Gemini API</string>
     <string name="key_paste">چسباندن کلید از کلیپ بورد</string>
-    <string name="key_pasted">کلید چسبانده شد. کلید ذخیره را برای حفظ آن انتخاب کنید.</string>
+    <string name="key_pasted">کلید چسبانده شد.</string>
+    <string name="use_api_key">از این کلید استفاده کنید</string>
     <string name="key_clipboard_error">هیچ کلید API در کلیپ بورد وجود ندارد. کلید Google AI Studio را کپی کنید و دوباره امتحان کنید.</string>
     <string name="key_remove">حذف کلید ذخیره شده</string>
     <string name="key_invalid">یک کلید معتبر Gemini API بدون فاصله وارد کنید.</string>

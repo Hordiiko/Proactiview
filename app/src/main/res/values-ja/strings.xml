@@ -15,7 +15,8 @@
     <string name="key_missing">会話を始めるには Gemini API キーを入力してください。</string>
     <string name="key_field">Gemini API キー</string>
     <string name="key_paste">クリップボードからキーを貼り付け</string>
-    <string name="key_pasted">キーを貼り付けました。「キーを保存」を選択すると保存できます。</string>
+    <string name="key_pasted">キーを貼り付けました。</string>
+    <string name="use_api_key">このキーを使用</string>
     <string name="key_clipboard_error">クリップボードに API キーがありません。Google AI Studio からキーをコピーして、もう一度お試しください。</string>
     <string name="key_remove">保存済みのキーを削除</string>
     <string name="key_invalid">空白のない有効な Gemini API キーを入力してください。</string>

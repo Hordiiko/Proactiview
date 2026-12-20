@@ -17,7 +17,8 @@
     <string name="key_missing">Enter a Gemini API key to start a conversation.</string>
     <string name="key_field">Gemini API key</string>
     <string name="key_paste">Paste key from clipboard</string>
-    <string name="key_pasted">Key pasted. Select Save key to keep it.</string>
+    <string name="key_pasted">Key pasted.</string>
+    <string name="use_api_key">Use this key</string>
     <string name="key_clipboard_error">There is no API key in the clipboard. Copy the key from Google AI Studio and try again.</string>
     <string name="key_remove">Remove saved key</string>
     <string name="key_invalid">Enter a valid Gemini API key without spaces.</string>

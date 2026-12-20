@@ -15,7 +15,8 @@
     <string name="key_missing">Tẹ bọtini Gemini API lati bẹrẹ ibaraẹnisọrọ kan.</string>
     <string name="key_field">Gemini API bọtini</string>
     <string name="key_paste">Lẹẹmọ bọtini lati agekuru agekuru</string>
-    <string name="key_pasted">Bọtini lẹẹmọ. Yan Fipamọ bọtini lati tọju rẹ.</string>
+    <string name="key_pasted">Bọtini lẹẹmọ.</string>
+    <string name="use_api_key">Lo kọ́kọ́rọ́ yìí</string>
     <string name="key_clipboard_error">Ko si bọtini API ninu agekuru agekuru. Da bọtini kọ lati Google AI Studio ki o tun gbiyanju lẹẹkansi.</string>
     <string name="key_remove">Yọ bọtini ti o fipamọ kuro</string>
     <string name="key_invalid">Tẹ bọtini Gemini API to wulo laisi awọn alafo.</string>

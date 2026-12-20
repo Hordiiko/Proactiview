@@ -15,7 +15,8 @@
     <string name="key_missing">Каб пачаць размову, увядзіце ключ Gemini API.</string>
     <string name="key_field">Ключ Gemini API</string>
     <string name="key_paste">Уставіць ключ з буфера абмену</string>
-    <string name="key_pasted">Ключ устаўлены. Выберыце Захаваць ключ, каб захаваць яго.</string>
+    <string name="key_pasted">Ключ устаўлены.</string>
+    <string name="use_api_key">Выкарыстаць гэты ключ</string>
     <string name="key_clipboard_error">У буферы абмену няма ключа API. Скапіруйце ключ з Google AI Studio і паўтарыце спробу.</string>
     <string name="key_remove">Выдаліць захаваны ключ</string>
     <string name="key_invalid">Увядзіце сапраўдны ключ Gemini API без прабелаў.</string>

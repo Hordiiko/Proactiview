@@ -15,7 +15,8 @@
     <string name="key_missing">ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਇੱਕ Gemini API ਕੁੰਜੀ ਦਰਜ ਕਰੋ।</string>
     <string name="key_field">Gemini API ਕੁੰਜੀ</string>
     <string name="key_paste">ਕਲਿੱਪਬੋਰਡ ਤੋਂ ਕੁੰਜੀ ਪੇਸਟ ਕਰੋ</string>
-    <string name="key_pasted">ਕੁੰਜੀ ਪੇਸਟ ਕੀਤੀ ਗਈ। ਇਸਨੂੰ ਰੱਖਣ ਲਈ ਸੇਵ ਕੁੰਜੀ ਨੂੰ ਚੁਣੋ।</string>
+    <string name="key_pasted">ਕੁੰਜੀ ਪੇਸਟ ਕੀਤੀ ਗਈ।</string>
+    <string name="use_api_key">ਇਹ ਕੁੰਜੀ ਵਰਤੋ</string>
     <string name="key_clipboard_error">ਕਲਿੱਪਬੋਰਡ ਵਿੱਚ ਕੋਈ API ਕੁੰਜੀ ਨਹੀਂ ਹੈ। Google AI Studio ਤੋਂ ਕੁੰਜੀ ਨੂੰ ਕਾਪੀ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
     <string name="key_remove">ਸੁਰੱਖਿਅਤ ਕੀਤੀ ਕੁੰਜੀ ਨੂੰ ਹਟਾਓ</string>
     <string name="key_invalid">ਖਾਲੀ ਥਾਂ ਤੋਂ ਬਿਨਾਂ ਇੱਕ ਵੈਧ Gemini API ਕੁੰਜੀ ਦਾਖਲ ਕਰੋ।</string>

@@ -15,7 +15,8 @@
     <string name="key_missing">Introduceți o cheie Gemini API pentru a începe o conversație.</string>
     <string name="key_field">Gemini API cheie</string>
     <string name="key_paste">Lipiți tasta din clipboard</string>
-    <string name="key_pasted">Cheia lipită. Selectați tasta Salvare pentru a o păstra.</string>
+    <string name="key_pasted">Cheia lipită.</string>
+    <string name="use_api_key">Folosește această cheie</string>
     <string name="key_clipboard_error">Nu există nicio cheie API în clipboard. Copiați cheia de pe Google AI Studio și încercați din nou.</string>
     <string name="key_remove">Eliminați cheia salvată</string>
     <string name="key_invalid">Introduceți o cheie Gemini API validă fără spații.</string>

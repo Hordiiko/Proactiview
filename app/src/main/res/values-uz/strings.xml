@@ -15,7 +15,8 @@
     <string name="key_missing">Suhbatni boshlash uchun Gemini API kalitini kiriting.</string>
     <string name="key_field">Gemini API kaliti</string>
     <string name="key_paste">Kalitni vaqtinchalik xotiradan joylang</string>
-    <string name="key_pasted">Kalit joylashtirildi. Saqlash uchun kalitni saqlashni tanlang.</string>
+    <string name="key_pasted">Kalit joylashtirildi.</string>
+    <string name="use_api_key">Bu kalitdan foydalanish</string>
     <string name="key_clipboard_error">Buferda API tugmasi yo\'q. Kalitni Google AI Studio dan nusxa oling va qayta urinib ko\'ring.</string>
     <string name="key_remove">Saqlangan kalitni olib tashlang</string>
     <string name="key_invalid">Bo‘sh joy qoldirmasdan yaroqli Gemini API kalitini kiriting.</string>

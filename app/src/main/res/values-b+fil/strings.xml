@@ -15,7 +15,8 @@
     <string name="key_missing">Maglagay ng Gemini API key para magsimula ng pag-uusap.</string>
     <string name="key_field">Susi ng Gemini API</string>
     <string name="key_paste">I-paste ang key mula sa clipboard</string>
-    <string name="key_pasted">Na-paste ang susi. Piliin ang Save key para panatilihin ito.</string>
+    <string name="key_pasted">Na-paste ang susi.</string>
+    <string name="use_api_key">Gamitin ang susi na ito</string>
     <string name="key_clipboard_error">Walang API key sa clipboard. Kopyahin ang key mula sa Google AI Studio at subukang muli.</string>
     <string name="key_remove">Alisin ang naka-save na key</string>
     <string name="key_invalid">Maglagay ng wastong Gemini API key na walang mga puwang.</string>

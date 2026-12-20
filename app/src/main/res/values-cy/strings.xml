@@ -15,7 +15,8 @@
     <string name="key_missing">Rhowch allwedd Gemini API i ddechrau sgwrs.</string>
     <string name="key_field">Gemini API allwedd</string>
     <string name="key_paste">Gludo\'r allwedd o\'r clipfwrdd</string>
-    <string name="key_pasted">Allwedd wedi\'i gludo. Dewiswch Cadw allwedd i\'w gadw.</string>
+    <string name="key_pasted">Allwedd wedi\'i gludo.</string>
+    <string name="use_api_key">Defnyddio’r allwedd hon</string>
     <string name="key_clipboard_error">Nid oes allwedd API yn y clipfwrdd. Copïwch yr allwedd o Google AI Studio a cheisiwch eto.</string>
     <string name="key_remove">Dileu\'r allwedd sydd wedi\'i chadw</string>
     <string name="key_invalid">Rhowch allwedd Gemini API dilys heb fylchau.</string>

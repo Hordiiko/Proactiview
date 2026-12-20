@@ -15,7 +15,8 @@
     <string name="key_missing">הזן מפתח Gemini API כדי להתחיל שיחה.</string>
     <string name="key_field">מפתח Gemini API</string>
     <string name="key_paste">הדבק מקש מהלוח</string>
-    <string name="key_pasted">המפתח הודבק. בחר מקש שמור כדי לשמור אותו.</string>
+    <string name="key_pasted">המפתח הודבק.</string>
+    <string name="use_api_key">שימוש במפתח הזה</string>
     <string name="key_clipboard_error">אין מפתח API בלוח. העתק את המפתח מ-Google AI Studio ונסה שוב.</string>
     <string name="key_remove">הסר מפתח שמור</string>
     <string name="key_invalid">הזן מפתח Gemini API חוקי ללא רווחים.</string>

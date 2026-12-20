@@ -15,7 +15,8 @@
     <string name="key_missing">د خبرو اترو پیل کولو لپاره Gemini API کیلي دننه کړئ.</string>
     <string name="key_field">Gemini API کیلي</string>
     <string name="key_paste">د کلپ بورډ څخه کیلي پیسټ کړئ</string>
-    <string name="key_pasted">کیلي پیسټ کړه. د ساتلو لپاره د خوندي کولو کیلي غوره کړئ.</string>
+    <string name="key_pasted">کیلي پېسټ شوه.</string>
+    <string name="use_api_key">دا کیلي وکاروئ</string>
     <string name="key_clipboard_error">په کلپ بورډ کې د API کیلي نشته. کیلي د Google AI Studio څخه کاپي کړئ او بیا هڅه وکړئ.</string>
     <string name="key_remove">خوندي شوي کیلي لرې کړئ</string>
     <string name="key_invalid">د ځای پرته د اعتبار وړ Gemini API کیلي دننه کړئ.</string>

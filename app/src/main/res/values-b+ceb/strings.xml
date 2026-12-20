@@ -15,7 +15,8 @@
     <string name="key_missing">Pagsulod ug Gemini API nga yawe aron makasugod ug panag-istoryahanay.</string>
     <string name="key_field">Gemini API yawe</string>
     <string name="key_paste">Idikit ang yawe gikan sa clipboard</string>
-    <string name="key_pasted">Gipapilit ang yawe. Pilia ang Save key aron matipigan kini.</string>
+    <string name="key_pasted">Gipapilit ang yawe.</string>
+    <string name="use_api_key">Gamita kini nga yawe</string>
     <string name="key_clipboard_error">Walay API nga yawe sa clipboard. Kopyaha ang yawe gikan sa Google AI Studio ug sulayi pag-usab.</string>
     <string name="key_remove">Kuhaa ang gitipigan nga yawe</string>
     <string name="key_invalid">Pagsulod ug balido nga Gemini API nga yawe nga walay mga luna.</string>

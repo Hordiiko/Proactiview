@@ -15,7 +15,8 @@
     <string name="key_missing">Lai sāktu sarunu, ievadiet taustiņu Gemini API.</string>
     <string name="key_field">Gemini API atslēga</string>
     <string name="key_paste">Ielīmējiet atslēgu no starpliktuves</string>
-    <string name="key_pasted">Atslēga ielīmēta. Izvēlieties Saglabāt atslēgu, lai to saglabātu.</string>
+    <string name="key_pasted">Atslēga ielīmēta.</string>
+    <string name="use_api_key">Izmantot šo atslēgu</string>
     <string name="key_clipboard_error">Starpliktuvē nav atslēgas API. Kopējiet atslēgu no Google AI Studio un mēģiniet vēlreiz.</string>
     <string name="key_remove">Noņemiet saglabāto atslēgu</string>
     <string name="key_invalid">Ievadiet derīgu Gemini API atslēgu bez atstarpēm.</string>

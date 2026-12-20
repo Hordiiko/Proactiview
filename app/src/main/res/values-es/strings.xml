@@ -15,7 +15,8 @@
     <string name="key_missing">Introduce una clave de API de Gemini para iniciar una conversación.</string>
     <string name="key_field">Clave de API de Gemini</string>
     <string name="key_paste">Pegar clave del portapapeles</string>
-    <string name="key_pasted">Clave pegada. Selecciona Guardar clave para conservarla.</string>
+    <string name="key_pasted">Clave pegada.</string>
+    <string name="use_api_key">Usar esta clave</string>
     <string name="key_clipboard_error">No hay una clave de API en el portapapeles. Copia la clave desde Google AI Studio y vuelve a intentarlo.</string>
     <string name="key_remove">Eliminar clave guardada</string>
     <string name="key_invalid">Introduce una clave de API de Gemini válida, sin espacios.</string>

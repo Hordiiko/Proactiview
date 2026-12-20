@@ -15,7 +15,8 @@
     <string name="key_missing">Барои оғози сӯҳбат калиди Gemini API -ро ворид кунед.</string>
     <string name="key_field">Калиди Gemini API</string>
     <string name="key_paste">Калидро аз буфер часбонед</string>
-    <string name="key_pasted">Калид часбонда шуд. Барои нигоҳ доштани он калиди Захира -ро интихоб кунед.</string>
+    <string name="key_pasted">Калид часбонда шуд.</string>
+    <string name="use_api_key">Ин калидро истифода баред</string>
     <string name="key_clipboard_error">Дар буфер калиди API нест. Калидро аз Google AI Studio нусхабардорӣ кунед ва дубора кӯшиш кунед.</string>
     <string name="key_remove">Калиди захирашударо хориҷ кунед</string>
     <string name="key_invalid">Калиди дурусти Gemini API-ро бидуни хол ворид кунед.</string>

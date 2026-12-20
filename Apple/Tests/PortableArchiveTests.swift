@@ -93,8 +93,11 @@ final class PortableArchiveTests: XCTestCase {
         )
         XCTAssertEqual(
             cameraDeclarations.compactMap { $0["name"] as? String },
-            ["set_device_light", "end_call"]
+            ["get_device_light", "set_device_light", "end_call"]
         )
+
+        let statusTool = try XCTUnwrap(cameraDeclarations.first)
+        XCTAssertEqual(statusTool["behavior"] as? String, "BLOCKING")
 
         let photoConfiguration = GeminiLiveConfiguration(
             instruction: "Opisuj otoczenie.",

@@ -15,7 +15,8 @@
     <string name="key_missing">Kenya konopo ea Gemini API ho qala moqoqo.</string>
     <string name="key_field">Gemini API senotlolo</string>
     <string name="key_paste">Beha senotlolo ho clipboard</string>
-    <string name="key_pasted">Senotlolo se peisitsoe. Kgetha konopo ya Boloka ho e boloka.</string>
+    <string name="key_pasted">Senotlolo se peisitsoe.</string>
+    <string name="use_api_key">Sebelisa senotlolo sena</string>
     <string name="key_clipboard_error">Ha ho na senotlolo sa API ka har\'a clipboard. Kopitsa senotlolo ho Google AI Studio ebe o leka hape.</string>
     <string name="key_remove">Tlosa senotlolo se bolokiloeng</string>
     <string name="key_invalid">Kenya konopo e nepahetseng ea Gemini API ntle le libaka.</string>

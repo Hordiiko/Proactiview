@@ -15,7 +15,8 @@
     <string name="key_missing">Unesite tipku Gemini API da započnete razgovor.</string>
     <string name="key_field">Gemini API ključ</string>
     <string name="key_paste">Zalijepi ključ iz međuspremnika</string>
-    <string name="key_pasted">Ključ zalijepljen. Odaberite Sačuvaj ključ da ga zadržite.</string>
+    <string name="key_pasted">Ključ zalijepljen.</string>
+    <string name="use_api_key">Koristi ovaj ključ</string>
     <string name="key_clipboard_error">U međuspremniku nema ključa API. Kopirajte ključ iz Google AI Studio i pokušajte ponovo.</string>
     <string name="key_remove">Uklonite sačuvani ključ</string>
     <string name="key_invalid">Unesite važeći Gemini API ključ bez razmaka.</string>

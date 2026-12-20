@@ -15,7 +15,8 @@
     <string name="key_missing">సంభాషణను ప్రారంభించడానికి Gemini API కీని నమోదు చేయండి.</string>
     <string name="key_field">Gemini API కీ</string>
     <string name="key_paste">క్లిప్‌బోర్డ్ నుండి కీని అతికించండి</string>
-    <string name="key_pasted">కీ అతికించబడింది. దాన్ని ఉంచడానికి సేవ్ కీని ఎంచుకోండి.</string>
+    <string name="key_pasted">కీ అతికించబడింది.</string>
+    <string name="use_api_key">ఈ కీని ఉపయోగించండి</string>
     <string name="key_clipboard_error">క్లిప్‌బోర్డ్‌లో API కీ లేదు. Google AI Studio నుండి కీని కాపీ చేసి, మళ్లీ ప్రయత్నించండి.</string>
     <string name="key_remove">సేవ్ చేసిన కీని తీసివేయండి</string>
     <string name="key_invalid">ఖాళీలు లేకుండా చెల్లుబాటు అయ్యే Gemini API కీని నమోదు చేయండి.</string>

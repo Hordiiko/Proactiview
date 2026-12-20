@@ -15,7 +15,8 @@
     <string name="key_missing">Bindal ab butoŋu Gemini API ngir tàmbali waxtaan.</string>
     <string name="key_field">Gemini Caabi API</string>
     <string name="key_paste">Teg butoŋu clipboard</string>
-    <string name="key_pasted">Caabi Tannal butoŋu Save ngir denc ko.</string>
+    <string name="key_pasted">Taf nañu caabi bi.</string>
+    <string name="use_api_key">Jëfandikoo caabi bii</string>
     <string name="key_clipboard_error">Amul benn butoŋu API ci clipboard bi. Kopieel caabi gi ci Google AI Studio nga jéemaat.</string>
     <string name="key_remove">Dindi caabi biñ denc</string>
     <string name="key_invalid">Bindal ab caabi Gemini API bu baax te du am benn bayaal.</string>

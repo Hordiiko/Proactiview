@@ -15,7 +15,8 @@
     <string name="key_missing">Въведете ключ Gemini API, за да започнете разговор.</string>
     <string name="key_field">Ключ Gemini API</string>
     <string name="key_paste">Поставяне на ключ от клипборда</string>
-    <string name="key_pasted">Ключът е поставен. Изберете Запазване на ключа, за да го запазите.</string>
+    <string name="key_pasted">Ключът е поставен.</string>
+    <string name="use_api_key">Използвай този ключ</string>
     <string name="key_clipboard_error">В клипборда няма ключ API. Копирайте ключа от Google AI Studio и опитайте отново.</string>
     <string name="key_remove">Премахване на запазения ключ</string>
     <string name="key_invalid">Въведете валиден ключ Gemini API без интервали.</string>

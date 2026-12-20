@@ -15,7 +15,8 @@
     <string name="key_missing">बातचीत शुरू करने के लिए Gemini API कुंजी डालें।</string>
     <string name="key_field">Gemini API कुंजी</string>
     <string name="key_paste">क्लिपबोर्ड से कुंजी चिपकाएँ</string>
-    <string name="key_pasted">कुंजी चिपका दी गई है। इसे रखने के लिए कुंजी सहेजें चुनें।</string>
+    <string name="key_pasted">कुंजी चिपका दी गई है।</string>
+    <string name="use_api_key">इस कुंजी का इस्तेमाल करें</string>
     <string name="key_clipboard_error">क्लिपबोर्ड में कोई API कुंजी नहीं है। Google AI Studio से कुंजी कॉपी करें और फिर कोशिश करें।</string>
     <string name="key_remove">सहेजी गई कुंजी हटाएँ</string>
     <string name="key_invalid">खाली जगहों के बिना मान्य Gemini API कुंजी डालें।</string>

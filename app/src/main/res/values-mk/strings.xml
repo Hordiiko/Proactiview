@@ -15,7 +15,8 @@
     <string name="key_missing">Внесете копче Gemini API за да започнете разговор.</string>
     <string name="key_field">Gemini API клуч</string>
     <string name="key_paste">Залепете го клучот од таблата со исечоци</string>
-    <string name="key_pasted">Клучот е залепен. Изберете го копчето Зачувај за да го задржите.</string>
+    <string name="key_pasted">Клучот е залепен.</string>
+    <string name="use_api_key">Користи го овој клуч</string>
     <string name="key_clipboard_error">Нема клуч API во таблата со исечоци. Копирајте го клучот од Google AI Studio и обидете се повторно.</string>
     <string name="key_remove">Отстранете го зачуваниот клуч</string>
     <string name="key_invalid">Внесете важечки Gemini API клуч без празни места.</string>

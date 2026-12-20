@@ -15,7 +15,8 @@
     <string name="key_missing">Introduza uma chave Gemini API para iniciar uma conversa.</string>
     <string name="key_field">Chave Gemini API</string>
     <string name="key_paste">Colar chave da área de transferência</string>
-    <string name="key_pasted">Chave colada. Selecione Guardar chave para a manter.</string>
+    <string name="key_pasted">Chave colada.</string>
+    <string name="use_api_key">Utilizar esta chave</string>
     <string name="key_clipboard_error">Não existe chave API na área de transferência. Copie a chave de Google AI Studio e tente novamente.</string>
     <string name="key_remove">Remover chave guardada</string>
     <string name="key_invalid">Introduza uma chave da API Gemini v?lida, sem espa?os.</string>

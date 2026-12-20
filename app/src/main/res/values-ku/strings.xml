@@ -15,7 +15,8 @@
     <string name="key_missing">Bişkojek Gemini API têkevin da ku danûstendinê dest pê bikin.</string>
     <string name="key_field">Mifteya API ya Gemini</string>
     <string name="key_paste">Bişkojka ji clipboardê bixin</string>
-    <string name="key_pasted">Kilîda pêçayî. Bişkojka tomarkirinê hilbijêrin da ku wê biparêzin.</string>
+    <string name="key_pasted">Kilîda pêçayî.</string>
+    <string name="use_api_key">Vê kilîlê bi kar bîne</string>
     <string name="key_clipboard_error">Di klîpboardê de mifteya API tune. Mifteya Google AI Studio kopî bikin û dîsa biceribînin.</string>
     <string name="key_remove">Mifteya tomarkirî rakin</string>
     <string name="key_invalid">Mifteyek derbasdar Gemini API bêyî valahiyê binivîse.</string>

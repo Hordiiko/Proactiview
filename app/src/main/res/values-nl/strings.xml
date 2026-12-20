@@ -15,7 +15,8 @@
     <string name="key_missing">Voer een Gemini API-sleutel in om een ​​gesprek te starten.</string>
     <string name="key_field">Gemini API-sleutel</string>
     <string name="key_paste">Plak de sleutel vanaf het klembord</string>
-    <string name="key_pasted">Sleutel geplakt. Selecteer Sleutel opslaan om deze te behouden.</string>
+    <string name="key_pasted">Sleutel geplakt.</string>
+    <string name="use_api_key">Deze sleutel gebruiken</string>
     <string name="key_clipboard_error">Er staat geen API-sleutel op het klembord. Kopieer de sleutel van Google AI Studio en probeer het opnieuw.</string>
     <string name="key_remove">Verwijder de opgeslagen sleutel</string>
     <string name="key_invalid">Voer een geldige Gemini API-sleutel in, zonder spaties.</string>

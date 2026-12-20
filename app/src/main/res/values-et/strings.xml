@@ -15,7 +15,8 @@
     <string name="key_missing">Vestluse alustamiseks sisestage võti Gemini API.</string>
     <string name="key_field">Võti Gemini API</string>
     <string name="key_paste">Kleepige võti lõikelaualt</string>
-    <string name="key_pasted">Võti kleebitud. Selle säilitamiseks valige Salvesta võti.</string>
+    <string name="key_pasted">Võti kleebitud.</string>
+    <string name="use_api_key">Kasuta seda võtit</string>
     <string name="key_clipboard_error">Lõikepuhvril pole võtit API. Kopeerige võti Google AI Studio-st ja proovige uuesti.</string>
     <string name="key_remove">Eemalda salvestatud võti</string>
     <string name="key_invalid">Sisestage kehtiv võti Gemini API ilma tühikuteta.</string>

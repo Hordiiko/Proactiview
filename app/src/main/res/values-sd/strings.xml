@@ -15,7 +15,8 @@
     <string name="key_missing">گفتگو شروع ڪرڻ لاءِ Gemini API چيڪ داخل ڪريو.</string>
     <string name="key_field">Gemini API چاٻي</string>
     <string name="key_paste">ڪلپ بورڊ مان چيڪ پيسٽ ڪريو</string>
-    <string name="key_pasted">چيڪ پيسٽ ڪيو ويو. منتخب ڪريو Save key ان کي رکڻ لاءِ.</string>
+    <string name="key_pasted">چاٻي پيسٽ ڪئي وئي.</string>
+    <string name="use_api_key">هيءَ چاٻي استعمال ڪريو</string>
     <string name="key_clipboard_error">ڪلپ بورڊ ۾ ڪو به API ڪيڏو نه آهي. Google AI Studio مان چيڪ کي نقل ڪريو ۽ ٻيهر ڪوشش ڪريو.</string>
     <string name="key_remove">محفوظ ڪيل چاٻي کي هٽايو</string>
     <string name="key_invalid">خالي جاءِ کان سواءِ صحيح Gemini API چيڪ داخل ڪريو.</string>

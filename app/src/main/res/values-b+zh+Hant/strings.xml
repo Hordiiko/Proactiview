@@ -15,7 +15,8 @@
     <string name="key_missing">輸入 Gemini API 鍵開始對話。</string>
     <string name="key_field">Gemini API 鑰匙</string>
     <string name="key_paste">從剪貼簿貼上金鑰</string>
-    <string name="key_pasted">鑰匙已貼上。選擇保存密鑰以保留它。</string>
+    <string name="key_pasted">已貼上金鑰。</string>
+    <string name="use_api_key">使用此金鑰</string>
     <string name="key_clipboard_error">剪貼簿中沒有 API 金鑰。從 Google AI Studio 複製金鑰並重試。</string>
     <string name="key_remove">刪除已儲存的密鑰</string>
     <string name="key_invalid">輸入有效的 Gemini API 金鑰（不含空格）。</string>

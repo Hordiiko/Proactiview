@@ -15,7 +15,8 @@
     <string name="key_missing">Masukkan kunci API Gemini untuk memulai percakapan.</string>
     <string name="key_field">Kunci API Gemini</string>
     <string name="key_paste">Tempel kunci dari papan klip</string>
-    <string name="key_pasted">Kunci ditempel. Pilih Simpan kunci untuk menyimpannya.</string>
+    <string name="key_pasted">Kunci ditempel.</string>
+    <string name="use_api_key">Gunakan kunci ini</string>
     <string name="key_clipboard_error">Tidak ada kunci API di papan klip. Salin kunci dari Google AI Studio dan coba lagi.</string>
     <string name="key_remove">Hapus kunci tersimpan</string>
     <string name="key_invalid">Masukkan kunci API Gemini yang valid tanpa spasi.</string>

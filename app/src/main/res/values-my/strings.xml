@@ -15,7 +15,8 @@
     <string name="key_missing">စကားဝိုင်းတစ်ခုစတင်ရန် Gemini API သော့ကိုထည့်ပါ။</string>
     <string name="key_field">Gemini API သော့</string>
     <string name="key_paste">ကီးဘုတ်ကို ကလစ်ဘုတ်မှ ကူးထည့်ပါ။</string>
-    <string name="key_pasted">သော့ကို ကူးထားသည်။ သိမ်းရန် သော့ကို ရွေးပါ။</string>
+    <string name="key_pasted">ကီးကို ကူးထည့်ပြီးပါပြီ။</string>
+    <string name="use_api_key">ဤကီးကို အသုံးပြုပါ</string>
     <string name="key_clipboard_error">ကလစ်ဘုတ်တွင် API သော့မရှိပါ။ Google AI Studio မှသော့ကို ကူးယူပြီး ထပ်စမ်းကြည့်ပါ။</string>
     <string name="key_remove">သိမ်းဆည်းထားသောသော့ကို ဖယ်ရှားပါ။</string>
     <string name="key_invalid">နေရာလွတ်များမပါဘဲ တရားဝင် Gemini API သော့ကို ထည့်ပါ။</string>

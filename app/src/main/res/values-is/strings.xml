@@ -15,7 +15,8 @@
     <string name="key_missing">Sláðu inn Gemini API lykil til að hefja samtal.</string>
     <string name="key_field">Gemini API lykill</string>
     <string name="key_paste">Límdu lykilinn af klemmuspjaldinu</string>
-    <string name="key_pasted">Lykill límdur. Veldu Vista lykil til að halda honum.</string>
+    <string name="key_pasted">Lykill límdur.</string>
+    <string name="use_api_key">Nota þennan lykil</string>
     <string name="key_clipboard_error">Það er enginn API lykill á klemmuspjaldinu. Afritaðu lykilinn frá Google AI Studio og reyndu aftur.</string>
     <string name="key_remove">Fjarlægðu vistaðan lykil</string>
     <string name="key_invalid">Sláðu inn gildan Gemini API lykil án bils.</string>

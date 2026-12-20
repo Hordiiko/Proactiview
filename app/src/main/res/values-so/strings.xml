@@ -15,7 +15,8 @@
     <string name="key_missing">Geli furaha Gemini API si aad u bilowdo wada hadal.</string>
     <string name="key_field">Gemini API furaha</string>
     <string name="key_paste">Ku dheji furaha kilibboodhka</string>
-    <string name="key_pasted">Furaha la dhejiyay. Dooro Keydi furaha si aad u ilaaliso.</string>
+    <string name="key_pasted">Furaha la dhejiyay.</string>
+    <string name="use_api_key">Isticmaal furahan</string>
     <string name="key_clipboard_error">Ma jiro fure API ah oo ku jira sabuuradda. Ka guuri furaha Google AI Studio oo isku day mar kale.</string>
     <string name="key_remove">Ka saar furaha kaydsan</string>
     <string name="key_invalid">Geli furaha Gemini API oo sax ah iyada oo aan meelna bannaanayn.</string>

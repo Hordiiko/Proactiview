@@ -15,7 +15,8 @@
     <string name="key_missing">සංවාදයක් ආරම්භ කිරීමට Gemini API යතුරක් ඇතුළු කරන්න.</string>
     <string name="key_field">Gemini API යතුර</string>
     <string name="key_paste">පසුරු පුවරුවෙන් යතුර අලවන්න</string>
-    <string name="key_pasted">යතුර අලවා ඇත. එය තබා ගැනීමට සුරකින්න යතුර තෝරන්න.</string>
+    <string name="key_pasted">යතුර අලවා ඇත.</string>
+    <string name="use_api_key">මෙම යතුර භාවිත කරන්න</string>
     <string name="key_clipboard_error">පසුරු පුවරුවේ API යතුරක් නොමැත. Google AI Studio වෙතින් යතුර පිටපත් කර නැවත උත්සාහ කරන්න.</string>
     <string name="key_remove">සුරකින ලද යතුර ඉවත් කරන්න</string>
     <string name="key_invalid">හිස්තැන් නොමැතිව වලංගු Gemini API යතුරක් ඇතුළු කරන්න.</string>

@@ -15,7 +15,8 @@
     <string name="key_missing">Norėdami pradėti pokalbį, įveskite raktą Gemini API.</string>
     <string name="key_field">Gemini API raktas</string>
     <string name="key_paste">Įklijuokite raktą iš mainų srities</string>
-    <string name="key_pasted">Raktas įklijuotas. Pasirinkite Išsaugoti raktą, kad jį išsaugotumėte.</string>
+    <string name="key_pasted">Raktas įklijuotas.</string>
+    <string name="use_api_key">Naudoti šį raktą</string>
     <string name="key_clipboard_error">Iškarpinėje nėra rakto API. Nukopijuokite raktą iš Google AI Studio ir bandykite dar kartą.</string>
     <string name="key_remove">Pašalinti išsaugotą raktą</string>
     <string name="key_invalid">Įveskite galiojantį Gemini API raktą be tarpų.</string>

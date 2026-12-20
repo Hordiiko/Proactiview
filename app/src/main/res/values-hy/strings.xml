@@ -15,7 +15,8 @@
     <string name="key_missing">Զրույց սկսելու համար մուտքագրեք Gemini API ստեղնը:</string>
     <string name="key_field">Gemini API բանալի</string>
     <string name="key_paste">Տեղադրեք ստեղնը clipboard-ից</string>
-    <string name="key_pasted">Բանալին փակցված է: Ընտրեք Պահպանել ստեղնը՝ այն պահելու համար:</string>
+    <string name="key_pasted">Բանալին փակցված է:</string>
+    <string name="use_api_key">Օգտագործել այս բանալին</string>
     <string name="key_clipboard_error">Clipboard-ում API բանալի չկա: Պատճենեք բանալին Google AI Studio-ից և նորից փորձեք:</string>
     <string name="key_remove">Հեռացնել պահված բանալին</string>
     <string name="key_invalid">Մուտքագրեք վավեր Gemini API բանալի առանց բացատների:</string>

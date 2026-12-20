@@ -15,7 +15,8 @@
     <string name="key_missing">Შეიყვანეთ Gemini API გასაღები საუბრის დასაწყებად.</string>
     <string name="key_field">Gemini API გასაღები</string>
     <string name="key_paste">Ჩასვით გასაღები ბუფერიდან</string>
-    <string name="key_pasted">Გასაღები ჩასმულია. აირჩიეთ Save გასაღები მის შესანახად.</string>
+    <string name="key_pasted">Გასაღები ჩასმულია.</string>
+    <string name="use_api_key">ამ გასაღების გამოყენება</string>
     <string name="key_clipboard_error">Ბუფერში API გასაღები არ არის. დააკოპირეთ გასაღები Google AI Studio-დან და სცადეთ ხელახლა.</string>
     <string name="key_remove">Ამოიღეთ შენახული გასაღები</string>
     <string name="key_invalid">Შეიყვანეთ მოქმედი Gemini API გასაღები სივრცეების გარეშე.</string>

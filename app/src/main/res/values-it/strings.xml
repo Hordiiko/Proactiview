@@ -15,7 +15,8 @@
     <string name="key_missing">Inserisci una chiave Gemini API per avviare una conversazione.</string>
     <string name="key_field">Chiave Gemini API</string>
     <string name="key_paste">Incolla la chiave dagli appunti</string>
-    <string name="key_pasted">Chiave incollata. Selezionare Salva chiave per conservarla.</string>
+    <string name="key_pasted">Chiave incollata.</string>
+    <string name="use_api_key">Usa questa chiave</string>
     <string name="key_clipboard_error">Negli appunti non è presente la chiave API. Copia la chiave da Google AI Studio e riprova.</string>
     <string name="key_remove">Rimuovi la chiave salvata</string>
     <string name="key_invalid">Inserisci una chiave Gemini API valida senza spazi.</string>
