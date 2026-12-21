@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Bi Gemini re bipeyivin û bihêlin ku ew di dîmena kamerayê de guhertinên kêrhatî diyar bike.</string>
     <string name="start_call">Gotûbêjê dest pê bikin</string>
-    <string name="shortcut_short">Bi Gemini re bipeyivin</string>
+    <string name="shortcut_short">Gotûbêjê dest pê bikin</string>
     <string name="settings">Settings</string>
     <string name="voice_heading">Dengê alîkar</string>
     <string name="voice_button">Deng hilbijêre ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Destûrê bide Lêgerîna Google</string>
     <string name="api_settings">API key</string>
     <string name="key_missing">Bişkojek Gemini API têkevin da ku danûstendinê dest pê bikin.</string>
-    <string name="key_field">Mifteya API ya Gemini</string>
+    <string name="key_field">API key (Gemini)</string>
     <string name="key_paste">Bişkojka ji clipboardê bixin</string>
     <string name="key_pasted">Kilîda pêçayî. Bişkojka tomarkirinê hilbijêrin da ku wê biparêzin.</string>
     <string name="key_clipboard_error">Di klîpboardê de mifteya API tune. Mifteya Google AI Studio kopî bikin û dîsa biceribînin.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Dengê alîkar xilas bû.</string>
     <string name="settings_saved">Mîhengên xilas kirin.</string>
     <string name="welcome_title">Bi xêr hatî Proactiview</string>
-    <string name="welcome_description">Proactiview we bi Gemini 4 Live ve girêdide. Bi Vîdyoya Proaktîf re, Gemini dikare biaxive dema ku di dîmena kamerayê de guheztinek bikêr dibîne jî heke we pirsek nekiriye. Bişkojka Gemini API-a xwe binivîse ku hûn dest pê bikin.</string>
+    <string name="welcome_description">Bi Gemini 4 Live an GPT-Live-1.2 re zindî biaxive û guhdarî ravekirina tiştên ku kamera dibîne bike.</string>
     <string name="backup_heading">Backup Data</string>
     <string name="backup_notice">Hûn dikarin pelek ku dîroka danûstendina we û mîhengên sepanê vedihewîne têxin û derxînin.</string>
     <string name="backup_import">Dîrok û mîhengan Import</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Mifteya xalbendiyê</string>
     <string name="settings_unsaved">Guhertinên li mîhengan tomar bike?</string>
     <string name="settings_discard">Guhertinan berdin</string>
-    <string name="backup_include_api_key">Bişkojka API vekin</string>
+    <string name="backup_include_api_key">Mifteyên API tê de bike</string>
     <string name="call_photo">Wêne bigirin</string>
     <string name="call_photo_failed">Nekarî wêne bikişîne.</string>
     <string name="call_shortcut_photo_global">Dema ku sepanek din çalak e destûr bide kurtebirra wêneyê</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Çi nû ye</string>
     <string name="whats_new_version">Di {0} de çi nû ye</string>
     <string name="help_voice_examples">"Dawî li vê bangê bînin."&#10;"Niha wêneyek bikişînin."&#10;"Gava ku tevahiya rûyê min di çarçoveyê de ye wêneyek bigire."&#10;"Screenshotek bikişîne."&#10;"Kengî ekran ronî bibe ji min re bêje."&#10;"Ji bo ku ez dikarim tiştek bi vî rengî bikirim li tevnê bigerim."</string>
-    <string name="release_notes">Mîhengan naha Destûrê bide Lêgerîna Google. Rakirina vê vebijarkê dibe ku ji we re bibe alîkar ku hûn di danûstendinên nû de zûtir bersivan bistînin.</string>
-    <string name="call_message">Ji Gemini re peyam</string>
+    <string name="release_notes">Parastina echo Extra — Zêdetir kontrolên danûstendinê&#10;Balansa krediyê li Google AI Studio kontrol bikin&#10;Balansa krediyê li OpenAI Platform kontrol bikin</string>
+    <string name="call_message">Peyam</string>
     <string name="call_message_send">Şandin</string>
     <string name="call_message_error">Peyam nehat şandin.</string>
     <string name="call_disable_media">Mîkrofon û vîdyoyê vekin</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Ji hêla: {0} ve hatî afirandin</string>
     <string name="settings_email_label">Email:</string>
     <string name="settings_email_error">Nekarî sepanek e-nameyê veke.</string>
+    <string name="live_model">Modela axaftina zindî</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime saz bike.</string>
+    <string name="switch_model">Modelê biguherîne</string>
+    <string name="model_switched">Model hat guhertin</string>
+    <string name="allow_openai_search">Destûrê bide Lêgerîna OpenAI</string>
 </resources>

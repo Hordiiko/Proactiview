@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Runājiet ar Gemini un ļaujiet tam aprakstīt noderīgas izmaiņas kameras skatā.</string>
     <string name="start_call">Sāciet sarunu</string>
-    <string name="shortcut_short">Runājiet ar Gemini</string>
+    <string name="shortcut_short">Sāciet sarunu</string>
     <string name="settings">Iestatījumi</string>
     <string name="voice_heading">Asistenta balss</string>
     <string name="voice_button">Izvēlieties balsi ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Atļaut Google meklēšanu</string>
     <string name="api_settings">API atslēga</string>
     <string name="key_missing">Lai sāktu sarunu, ievadiet taustiņu Gemini API.</string>
-    <string name="key_field">Gemini API atslēga</string>
+    <string name="key_field">API atslēga (Gemini)</string>
     <string name="key_paste">Ielīmējiet atslēgu no starpliktuves</string>
     <string name="key_pasted">Atslēga ielīmēta. Izvēlieties Saglabāt atslēgu, lai to saglabātu.</string>
     <string name="key_clipboard_error">Starpliktuvē nav atslēgas API. Kopējiet atslēgu no Google AI Studio un mēģiniet vēlreiz.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Asistenta balss saglabāta.</string>
     <string name="settings_saved">Iestatījumi saglabāti.</string>
     <string name="welcome_title">Laipni lūdzam Proactiview</string>
-    <string name="welcome_description">Proactiview savieno jūs ar Gemini 4 Live. Izmantojot proaktīvo video, Gemini var runāt, kad pamana noderīgas izmaiņas kameras skatā, pat ja neesat uzdevis jautājumu. Lai sāktu, ievadiet savu Gemini API atslēgu.</string>
+    <string name="welcome_description">Runā tiešraidē ar Gemini 4 Live vai GPT-Live-1.2 un klausies aprakstus par to, ko redz kamera.</string>
     <string name="backup_heading">Datu dublēšana</string>
     <string name="backup_notice">Varat importēt un eksportēt failu, kurā ir jūsu sarunu vēsture un lietotņu iestatījumi.</string>
     <string name="backup_import">Importēt vēsturi un iestatījumus</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Pieturzīmju taustiņš</string>
     <string name="settings_unsaved">Vai saglabāt iestatījumu izmaiņas?</string>
     <string name="settings_discard">Atmest izmaiņas</string>
-    <string name="backup_include_api_key">Iekļaujiet atslēgu API</string>
+    <string name="backup_include_api_key">Iekļaut API atslēgas</string>
     <string name="call_photo">Uzņemiet fotoattēlu</string>
     <string name="call_photo_failed">Nevarēja uzņemt fotoattēlu.</string>
     <string name="call_shortcut_photo_global">Atļaujiet fotoattēla saīsni, kamēr ir aktīva cita lietotne</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Kas jauns</string>
     <string name="whats_new_version">Kas jauns {0}</string>
     <string name="help_voice_examples">“Pabeidz zvanu.”&#10;“Nofotografē tagad.”&#10;“Nofotografē, kad visa mana seja būs kadrā.”&#10;“Uzņem ekrānuzņēmumu.”&#10;“Pasaki, kad ekrāns iedegsies.”&#10;“Sameklē internetā, kur es varu nopirkt kaut ko līdzīgu.”</string>
-    <string name="release_notes">Iestatījumos tagad ir iekļauta opcija Atļaut Google meklēšanu. Izslēdzot šo opciju, varat ātrāk saņemt atbildes jaunās sarunās.</string>
-    <string name="call_message">Ziņojums Gemini</string>
+    <string name="release_notes">Papildu atbalss aizsardzība — Vairāk sarunu vadīklu&#10;Pārbaudiet kredīta atlikumu Google AI Studio&#10;Pārbaudiet kredīta atlikumu OpenAI Platform</string>
+    <string name="call_message">Ziņojums</string>
     <string name="call_message_send">Sūtīt</string>
     <string name="call_message_error">Ziņojumu nevarēja nosūtīt.</string>
     <string name="call_disable_media">Izslēdziet mikrofonu un video</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Izveidoja: {0}</string>
     <string name="settings_email_label">E-pasts:</string>
     <string name="settings_email_error">Nevarēja atvērt e-pasta lietotni.</string>
+    <string name="live_model">Tiešsaistes sarunas modelis</string>
+    <string name="openai_runtime_required">Instalējiet Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Mainīt modeli</string>
+    <string name="model_switched">Modelis nomainīts</string>
+    <string name="allow_openai_search">Atļaut OpenAI meklēšanu</string>
 </resources>

@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">با Gemini صحبت کنید و اجازه دهید تغییرات مفید در نمای دوربین را شرح دهد.</string>
     <string name="start_call">شروع مکالمه</string>
-    <string name="shortcut_short">با Gemini صحبت کنید</string>
+    <string name="shortcut_short">شروع مکالمه</string>
     <string name="settings">تنظیمات</string>
     <string name="voice_heading">صدای دستیار</string>
     <string name="voice_button">انتخاب صدا ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">جستجوی Google مجاز است</string>
     <string name="api_settings">کلید API</string>
     <string name="key_missing">برای شروع مکالمه، کلید Gemini API را وارد کنید.</string>
-    <string name="key_field">کلید Gemini API</string>
+    <string name="key_field">کلید API (Gemini)</string>
     <string name="key_paste">چسباندن کلید از کلیپ بورد</string>
     <string name="key_pasted">کلید چسبانده شد. کلید ذخیره را برای حفظ آن انتخاب کنید.</string>
     <string name="key_clipboard_error">هیچ کلید API در کلیپ بورد وجود ندارد. کلید Google AI Studio را کپی کنید و دوباره امتحان کنید.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">صدای دستیار ذخیره شد.</string>
     <string name="settings_saved">تنظیمات ذخیره شد.</string>
     <string name="welcome_title">به Proactiview خوش آمدید</string>
-    <string name="welcome_description">Proactiview شما را به Gemini 4 Live متصل می کند. با فیلم Proactive، Gemini می‌تواند وقتی متوجه تغییر مفید در نمای دوربین شود، حتی اگر سوالی نپرسیده‌اید، صحبت کند. کلید Gemini API خود را برای شروع وارد کنید.</string>
+    <string name="welcome_description">با Gemini 4 Live یا GPT-Live-1.2 زنده گفت‌وگو کنید و توضیح آنچه را دوربین می‌بیند بشنوید.</string>
     <string name="backup_heading">پشتیبان گیری از داده ها</string>
     <string name="backup_notice">می‌توانید فایلی حاوی سابقه مکالمه و تنظیمات برنامه را وارد و صادر کنید.</string>
     <string name="backup_import">تاریخچه و تنظیمات را وارد کنید</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">کلید نقطه گذاری</string>
     <string name="settings_unsaved">تغییرات در تنظیمات ذخیره شود؟</string>
     <string name="settings_discard">تغییرات را کنار بگذارید</string>
-    <string name="backup_include_api_key">کلید API را وارد کنید</string>
+    <string name="backup_include_api_key">گنجاندن کلیدهای API</string>
     <string name="call_photo">عکس بگیرید</string>
     <string name="call_photo_failed">نتونستم عکس بگیرم</string>
     <string name="call_shortcut_photo_global">وقتی برنامه دیگری فعال است، میانبر عکس را مجاز کنید</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">چه چیزی جدید است</string>
     <string name="whats_new_version">آنچه در {0} جدید است</string>
     <string name="help_voice_examples">«این تماس را تمام کن.»&#10;«الان عکس بگیر.»&#10;«وقتی تمام صورتم در کادر بود، عکس بگیر.»&#10;«از صفحه عکس بگیر.»&#10;«وقتی صفحه روشن شد، به من خبر بده.»&#10;«در اینترنت بگرد و ببین از کجا می‌توانم چیزی شبیه این بخرم.»</string>
-    <string name="release_notes">تنظیمات اکنون شامل اجازه جستجوی Google است. خاموش کردن این گزینه ممکن است به شما کمک کند در مکالمات جدید پاسخ‌ها را سریع‌تر دریافت کنید.</string>
-    <string name="call_message">به Gemini پیام دهید</string>
+    <string name="release_notes">حفاظت از اکو اضافی — کنترل‌های مکالمه بیشتر&#10;موجودی اعتبار را در Google AI Studio بررسی کنید&#10;موجودی اعتبار را در OpenAI Platform بررسی کنید</string>
+    <string name="call_message">پیام</string>
     <string name="call_message_send">ارسال کنید</string>
     <string name="call_message_error">پیام ارسال نشد.</string>
     <string name="call_disable_media">میکروفون و ویدئو را خاموش کنید</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">ایجاد شده توسط: {0}</string>
     <string name="settings_email_label">ایمیل:</string>
     <string name="settings_email_error">برنامه ایمیل باز نشد.</string>
+    <string name="live_model">مدل گفت‌وگوی زنده</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime را نصب کنید.</string>
+    <string name="switch_model">تغییر مدل</string>
+    <string name="model_switched">مدل تغییر کرد</string>
+    <string name="allow_openai_search">جستجوی OpenAI مجاز است</string>
 </resources>

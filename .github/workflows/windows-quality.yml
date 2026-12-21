@@ -5,6 +5,7 @@ on:
   pull_request:
     paths:
       - "PC/**"
+      - "LiveMedia/**"
       - ".github/scripts/check_accessibility_contracts.py"
       - ".github/workflows/windows-quality.yml"
   push:

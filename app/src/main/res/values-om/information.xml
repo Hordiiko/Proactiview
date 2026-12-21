@@ -11,7 +11,7 @@
     <string name="help_voice">Ajaja sagalee yeroo bilbilaa</string>
     <string name="help_voice_examples">“Waamicha kana xumuraa.”\n“Amma suuraa kaasi.”\n“Fuulli koo guutuun suuraa keessatti yoo mul’ate, suuraa kaasi.”\n“Suuraa iskiriinii fudhadhu.”\n“Yommuu iskiriiniin ibsu natti himi.”\n“Eessaa akkan waan akkanaa bitachuu danda’u weebsaayitii irratti barbaadaa.”</string>
     <string name="help_voice_light">“Ibsaa harkaa qabsiisi.”\n“Ibsaa harkaa dhaamsi.”</string>
-    <string name="release_notes">Qindaa’inni ofumaan kuufama. Suuraawwan kaafaman iskiriinii ijoo irraa bani.</string>
+    <string name="release_notes">Qabduu sagalee dabalu dhiibii qabi — Suuraa ka\'aa / suuraa iskiriinii\nQabduu sagalee hir’isu dhiibii qabi — Haasaa xumuraa\n\nEegumsa sagalee dabalataa — To’annoo haasawa dabalataa\nHafnaan liqii Google AI Studio keessatti ilaali\nHafnaan liqii OpenAI Platform keessatti ilaali</string>
     <string name="call_message_open">Ergaa barreessi</string>
     <string name="call_message">Ergaa gara Gemini</string>
     <string name="call_message_send">Erguu</string>

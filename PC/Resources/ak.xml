@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Wo ne Gemini nkasa na ma ɛnkyerɛkyerɛ nsakrae a mfaso wɔ so wɔ mfoninitwa afiri no hwɛ mu.</string>
     <string name="start_call">Fi ase bɔ nkɔmmɔ</string>
-    <string name="shortcut_short">Wo ne Gemini nkasa</string>
+    <string name="shortcut_short">Fi ase bɔ nkɔmmɔ</string>
     <string name="settings">Nsiesiei a Wɔde Yɛ Adwuma</string>
     <string name="voice_heading">Ɔboafo nne</string>
     <string name="voice_button">Paw ɛnne ({0}) .</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Ma kwan ma Google Hwehwɛ</string>
     <string name="api_settings">API safoa no</string>
     <string name="key_missing">Hyehyɛ Gemini API safoa bi na fi nkɔmmɔbɔ ase.</string>
-    <string name="key_field">Gemini API safoa no</string>
+    <string name="key_field">API safoa no (Gemini)</string>
     <string name="key_paste">Fa safoa no hyɛ clipboard so</string>
     <string name="key_pasted">Wɔde safoa ahyɛ mu. Paw Save key na fa sie.</string>
     <string name="key_clipboard_error">API safoa biara nni clipboard no mu. Kɔpi safoa no fi Google AI Studio na sɔ hwɛ bio.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Assistant nne a wɔakora so.</string>
     <string name="settings_saved">Nsiesiei ahorow a wɔakora so.</string>
     <string name="welcome_title">Yɛma wo akwaaba ba Proactiview</string>
-    <string name="welcome_description">Proactiview de wo bata Gemini 4 Live ho. Proactive Video no, Gemini tumi kasa bere a ohu nsakrae a mfaso wɔ so wɔ mfoninitwa afiri no hwɛbea mu sɛ woanbisa asɛm mpo a. Hyehyɛ wo Gemini API safoa no na fi ase.</string>
+    <string name="welcome_description">Wo ne Gemini 4 Live anaa GPT-Live-1.2 nkasa tẽẽ na tie nea mfoninitwa mfiri no hu ho nkyerɛkyerɛmu.</string>
     <string name="backup_heading">Data a wɔde sie</string>
     <string name="backup_notice">Wubetumi de fael bi a wo nkɔmmɔbɔ abakɔsɛm ne app nhyehyɛe ahorow wom aba na wode akɔ amannɔne.</string>
     <string name="backup_import">Fa abakɔsɛm ne nhyehyɛe ahorow ba</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Nkyerɛwde nkyerɛwde safe</string>
     <string name="settings_unsaved">Fa nsakrae ahorow sie nhyehyɛe ahorow mu?</string>
     <string name="settings_discard">Tow nsakrae ahorow gu</string>
-    <string name="backup_include_api_key">Fa API safoa no ka ho</string>
+    <string name="backup_include_api_key">Fa API safoa ahorow ka ho</string>
     <string name="call_photo">Twa mfonini</string>
     <string name="call_photo_failed">Antumi antwa mfonini no.</string>
     <string name="call_shortcut_photo_global">Ma kwan ma mfonini no kwan tiawa bere a app foforo reyɛ adwuma no</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Nea ɛyɛ foforo</string>
     <string name="whats_new_version">Nea ɛyɛ foforo wɔ {0} mu</string>
     <string name="help_voice_examples">“Fa ɔfrɛ yi ba awiei.”&#10;“Twa mfonini mprempren.”&#10;“Twa mfonini bere a m’anim nyinaa wɔ frame no mu no.”&#10;“Twa mfonini a ɛwɔ screen so.”&#10;“Ka kyerɛ me bere a screen no hyerɛn.”&#10;“Hwehwɛ baabi a metumi atɔ biribi te sɛ eyi wɔ wɛbsaet no so.”</string>
-    <string name="release_notes">Mprempren nhyehyɛe no bi ne Ma Google Search ho kwan. Sɛ wudum saa nhyehyɛe yi a, ebetumi aboa wo ma woanya mmuae ntɛmntɛm wɔ nkɔmmɔbɔ foforo mu.</string>
-    <string name="call_message">Nkrasɛm a wɔde kɔma Gemini</string>
+    <string name="release_notes">Echo ahobammɔ foforo — Nkɔmmɔbɔ so tumidi pii&#10;Hwɛ credit balance wɔ Google AI Studio mu&#10;Hwɛ credit balance wɔ OpenAI Platform mu</string>
+    <string name="call_message">Nkra</string>
     <string name="call_message_send">Mane</string>
     <string name="call_message_error">Wɔantumi amfa nkrasɛm no ankɔ.</string>
     <string name="call_disable_media">Dum afiri a wɔde kasa ne video</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Ɔbɔɔ no: {0}</string>
     <string name="settings_email_label">Email:</string>
     <string name="settings_email_error">Entumi mmue email app biara.</string>
+    <string name="live_model">Nkɔmmɔbɔ mfonini</string>
+    <string name="openai_runtime_required">Fa Microsoft Edge WebView2 Runtime hyɛ wo kɔmputa no so.</string>
+    <string name="switch_model">Sesa mfonini</string>
+    <string name="model_switched">Wɔasesa mfonini no</string>
+    <string name="allow_openai_search">Ma kwan ma OpenAI Hwehwɛ</string>
 </resources>

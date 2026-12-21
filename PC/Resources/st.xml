@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Bua le Gemini 'me u e lumelle ho hlalosa liphetoho tse molemo ponong ea khamera.</string>
     <string name="start_call">Qala moqoqo</string>
-    <string name="shortcut_short">Bua le Gemini</string>
+    <string name="shortcut_short">Qala moqoqo</string>
     <string name="settings">Litlhophiso</string>
     <string name="voice_heading">Mothusi oa lentsoe</string>
     <string name="voice_button">Khetha lentsoe ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Dumella Google Search</string>
     <string name="api_settings">API senotlolo</string>
     <string name="key_missing">Kenya konopo ea Gemini API ho qala moqoqo.</string>
-    <string name="key_field">Gemini API senotlolo</string>
+    <string name="key_field">API senotlolo (Gemini)</string>
     <string name="key_paste">Beha senotlolo ho clipboard</string>
     <string name="key_pasted">Senotlolo se peisitsoe. Kgetha konopo ya Boloka ho e boloka.</string>
     <string name="key_clipboard_error">Ha ho na senotlolo sa API ka har'a clipboard. Kopitsa senotlolo ho Google AI Studio ebe o leka hape.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Lentsoe la mothusi le bolokiloe.</string>
     <string name="settings_saved">Litlhophiso li bolokiloe.</string>
     <string name="welcome_title">Rea u amohela ho Proactiview</string>
-    <string name="welcome_description">Proactiview e o hokahanya le Gemini 4 Live. Ka Video ea Proactive, Gemini e ka bua ha e hlokomela phetoho e molemo ponong ea khamera le haeba o sa botsa potso. Kenya senotlolo sa hau sa Gemini API ho qala.</string>
+    <string name="welcome_description">Buisana ka kotloloho le Gemini 4 Live kapa GPT-Live-1.2, ebe u mamela tlhaloso ea seo khamera e se bonang.</string>
     <string name="backup_heading">Backup ya data</string>
     <string name="backup_notice">O ka kenya le ho romella faele e nang le nalane ea moqoqo oa hau le litlhophiso tsa app.</string>
     <string name="backup_import">Kenya nalane le litlhophiso</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Senotlolo sa matshwao a puo</string>
     <string name="settings_unsaved">Boloka liphetoho ho litlhophiso?</string>
     <string name="settings_discard">Lahla liphetoho</string>
-    <string name="backup_include_api_key">Kenyelletsa konopo ea API</string>
+    <string name="backup_include_api_key">Kenyelletsa linotlolo tsa API</string>
     <string name="call_photo">Nka senepe</string>
     <string name="call_photo_failed">Ha e khone ho nka senepe.</string>
     <string name="call_shortcut_photo_global">Dumella kgaoletso ya senepe ha sesebelisoa se seng se ntse se sebetsa</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Tse ncha ke life</string>
     <string name="whats_new_version">Ke eng e ncha ho {0}</string>
     <string name="help_voice_examples">"Khaola mohala ona."&#10;"Nka senepe hona joale."&#10;"Nka senepe ha sefahleho sa ka kaofela se le foreiming."&#10;"Nka skrini."&#10;"Mpolelle ha skrine e khantša."&#10;“Batla tepong moo nka rekang ntho e kang ena.”</string>
-    <string name="release_notes">Litlhophiso hona joale li kenyelletsa Lumella Lipatlisiso tsa Google. Ho tima khetho ena ho ka u thusa ho fumana likarabo kapele lipuisanong tse ncha.</string>
-    <string name="call_message">Molaetsa ho Gemini</string>
+    <string name="release_notes">Tšireletso e eketsehileng ea echo — Litaolo tse ling tsa moqoqo&#10;Sheba tekanyo ea mokitlane ho Google AI Studio&#10;Sheba tekanyo ea mokitlane ho OpenAI Platform</string>
+    <string name="call_message">Molaetsa</string>
     <string name="call_message_send">Romela</string>
     <string name="call_message_error">Molaetsa ha oa khona ho romelloa.</string>
     <string name="call_disable_media">Tima microphone le video</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">E entsoe ke: {0}</string>
     <string name="settings_email_label">Lengolo-tsoibila:</string>
     <string name="settings_email_error">Ha e khone ho bula sesebelisoa sa lengolo-tsoibila.</string>
+    <string name="live_model">Moetso oa puisano e phelang</string>
+    <string name="openai_runtime_required">Kenya Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Fetola moetso</string>
+    <string name="model_switched">Moetso o fetotsoe</string>
+    <string name="allow_openai_search">Dumella OpenAI Search</string>
 </resources>

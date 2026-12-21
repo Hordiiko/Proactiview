@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">تحدّث مع Gemini ودعه يصف التغييرات المهمة التي تظهر في صورة الكاميرا.</string>
     <string name="start_call">بدء محادثة</string>
-    <string name="shortcut_short">التحدث مع Gemini</string>
+    <string name="shortcut_short">بدء محادثة</string>
     <string name="settings">الإعدادات</string>
     <string name="voice_heading">صوت المساعد</string>
     <string name="voice_button">اختيار الصوت (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">السماح بالبحث في Google</string>
     <string name="api_settings">مفتاح واجهة برمجة التطبيقات</string>
     <string name="key_missing">أدخل مفتاح Gemini API لبدء محادثة.</string>
-    <string name="key_field">مفتاح Gemini API</string>
+    <string name="key_field">مفتاح واجهة برمجة التطبيقات (Gemini)</string>
     <string name="key_paste">لصق المفتاح من الحافظة</string>
-    <string name="key_pasted">تم لصق المفتاح. اختر حفظ المفتاح للاحتفاظ به.</string>
+    <string name="key_pasted">تم لصق المفتاح.</string>
+    <string name="use_api_key">استخدم هذا المفتاح</string>
     <string name="key_clipboard_error">لا يوجد مفتاح API في الحافظة. انسخ المفتاح من Google AI Studio وحاول مرة أخرى.</string>
     <string name="key_remove">إزالة المفتاح المحفوظ</string>
     <string name="key_invalid">أدخل مفتاح Gemini API صالحًا من دون مسافات.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">تم حفظ الإعدادات.</string>
     <string name="settings_save_error">تعذّر حفظ الإعدادات.</string>
     <string name="welcome_title">مرحبًا بك في Proactiview</string>
-    <string name="welcome_description">يتيح لك Proactiview التحدث مع Gemini 4 Live. باستخدام Proactive Video يمكن لـ Gemini وصف تغير ملحوظ في صورة الكاميرا دون أن تطرح سؤالًا. أدخل مفتاح Gemini API للبدء.</string>
+    <string name="welcome_description">تحدّث مباشرة مع Gemini 4 Live أو GPT-Live-1.2 واستمع إلى وصف ما تلتقطه الكاميرا.</string>
     <string name="backup_heading">نسخة احتياطية</string>
     <string name="backup_notice">يمكنك استيراد وتصدير ملف يحتوي على سجل المحادثات وإعدادات التطبيق.</string>
     <string name="backup_import">استيراد سجل المحادثات والإعدادات</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">منخفضة</string>
     <string name="shake_sensitivity_standard">عادية</string>
     <string name="shake_sensitivity_high">عالية</string>
-    <string name="backup_include_api_key">تضمين مفتاح API</string>
+    <string name="backup_include_api_key">تضمين مفاتيح API</string>
     <string name="shake_sensitivity_hide">إخفاء حساسية الاهتزاز</string>
     <string name="open_conversation">فتح المحادثة</string>
     <string name="call_photo">التقاط صورة</string>
@@ -155,4 +156,16 @@
     <string name="report_error">تعذر إرسال البلاغ. تحقق من الاتصال وحاول مرة أخرى.</string>
     <string name="report_unavailable">الإبلاغ غير متاح مؤقتًا في هذا الإصدار.</string>
     <string name="report_reason_required">اختر سببًا.</string>
+    <string name="live_model">نموذج المحادثة المباشرة</string>
+    <string name="switch_model">تبديل النموذج</string>
+    <string name="model_switched">تم تبديل النموذج</string>
+    <string name="allow_openai_search">السماح بالبحث في OpenAI</string>
+    <string name="call_volume_up_hold">الضغط المطوّل على زر رفع الصوت</string>
+    <string name="call_volume_down_hold">الضغط المطوّل على زر خفض الصوت</string>
+    <string name="call_send_shortcut_message">إرسال رسالة معدّة مسبقًا</string>
+    <string name="call_toggle_microphone">كتم صوت الميكروفون / إلغاء كتم صوت الميكروفون</string>
+    <string name="call_toggle_camera">تشغيل الكاميرا / إيقاف الكاميرا</string>
+    <string name="call_capture_view">التقاط صورة / لقطة شاشة</string>
+    <string name="call_control_on">تم تشغيل الضوء.</string>
+    <string name="call_control_off">تم إطفاء الضوء.</string>
 </resources>

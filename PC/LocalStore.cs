@@ -12,6 +12,25 @@ internal sealed record Settings
     [JsonRequired] public string Voice { get; init; } = "";
     [JsonRequired, JsonPropertyName("windowsCameraId")] public string CameraId { get; init; } = "";
     public string ApiKey { get; init; } = "";
+    [JsonPropertyName("liveProvider"), JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public string? WindowsLiveProvider { get; init; }
+    [JsonPropertyName("openAiVoice"), JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public string? OpenAiVoice { get; init; }
+    [JsonPropertyName("allowOpenAiSearch"), JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault)]
+    public bool AllowOpenAiSearch { get; init; }
+    [JsonPropertyName("windowsLiveProvider"), JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public string? TestProvider { get => null; init => WindowsLiveProvider ??= value; }
+    [JsonPropertyName("windowsOpenAiVoice"), JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public string? TestVoice { get => null; init => OpenAiVoice ??= value; }
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public string? ProtectedOpenAiKey { get; init; }
+    [JsonIgnore] public bool UsesOpenAi => WindowsLiveProvider == OpenAiLiveProtocol.Provider;
+    [JsonIgnore] public string CallKey => KeyFor(UsesOpenAi);
+    [JsonIgnore] public bool HasBothKeys => ApiKey.Length != 0 && KeyFor(true).Length != 0;
+    [JsonIgnore] public bool HasAnyKey => ApiKey.Length != 0 || KeyFor(true).Length != 0;
+    [JsonIgnore] public bool AvailableModelIsOpenAi => (UsesOpenAi || ApiKey.Length == 0) && KeyFor(true).Length != 0;
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? OpenAiApiKey { get; init; }
+    public string KeyFor(bool openAi) => openAi ? OpenAiCredential.Read(ProtectedOpenAiKey) : ApiKey;
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? CaptureFolder { get; init; }
     public bool FriendlyCaptureNames { get; init; } = true;
     public bool CaptureNameDateTime { get; init; } = true;
@@ -20,10 +39,24 @@ internal sealed record Settings
     public bool WelcomeCompleted { get; init; }
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? LastRunVersion { get; init; }
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public CallShortcuts? CallShortcuts { get; init; }
+    [JsonPropertyName("callShortcutsMobile"), JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public PortableCallShortcuts? CallShortcutsMobile { get; init; }
     [JsonRequired] public Dictionary<string, string> Prompts { get; init; } = [];
 }
 
-internal sealed record TranscriptLine(bool Gemini, string Text);
+internal sealed record PortableCallShortcuts(
+    [property: JsonPropertyName("firstAction")] string FirstAction,
+    [property: JsonPropertyName("secondAction")] string SecondAction,
+    [property: JsonPropertyName("firstMessage")] string FirstMessage,
+    [property: JsonPropertyName("secondMessage")] string SecondMessage);
+
+internal sealed record TranscriptLine(bool Gemini, string Text)
+{
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? Provider { get; init; }
+
+    public string Speaker(Strings strings) => !Gemini ? strings["speaker_user"]
+        : Provider == OpenAiLiveProtocol.Provider ? OpenAiLiveProtocol.Name : strings["speaker_gemini"];
+}
 
 internal sealed record Conversation(Guid Id, DateTimeOffset Updated, string Name, bool Favorite,
     List<TranscriptLine> Transcript)
@@ -119,7 +152,12 @@ internal sealed class LocalStore
         {
             var data = Load();
             if (!string.Equals(Path.GetFullPath(path), settingsPath, StringComparison.OrdinalIgnoreCase))
-                data = data with { Settings = data.Settings with { CaptureFolder = null, LastRunVersion = null } };
+                data = data with { Settings = data.Settings with
+                {
+                    CaptureFolder = null, LastRunVersion = null, ProtectedOpenAiKey = null,
+                    WindowsLiveProvider = data.Settings.UsesOpenAi ? OpenAiLiveProtocol.Provider : "gemini",
+                    OpenAiApiKey = includeApiKey && data.Settings.KeyFor(true) is { Length: > 0 } key ? key : null
+                } };
             PortableBackup.Write(path, data, includeApiKey);
         }
     }
@@ -140,6 +178,14 @@ internal sealed class LocalStore
                     ? incoming.Settings.AllowGoogleSearch : current.Settings.AllowGoogleSearch,
                 CallShortcuts = incoming.Settings.CallShortcuts ?? current.Settings.CallShortcuts,
                 CaptureFolder = current.Settings.CaptureFolder,
+                WindowsLiveProvider = incoming.Settings.WindowsLiveProvider ?? current.Settings.WindowsLiveProvider,
+                OpenAiVoice = incoming.Settings.OpenAiVoice ?? current.Settings.OpenAiVoice,
+                AllowOpenAiSearch = importedSettings.TryGetProperty("allowOpenAiSearch", out _)
+                    ? incoming.Settings.AllowOpenAiSearch : current.Settings.AllowOpenAiSearch,
+                ProtectedOpenAiKey = incoming.Settings.OpenAiApiKey is { } openAiKey
+                    ? OpenAiCredential.Protect(openAiKey) : current.Settings.ProtectedOpenAiKey,
+                OpenAiApiKey = null,
+                CallShortcutsMobile = incoming.Settings.CallShortcutsMobile ?? current.Settings.CallShortcutsMobile,
                 LastRunVersion = current.Settings.LastRunVersion,
                 FriendlyCaptureNames = importedSettings.TryGetProperty("friendlyCaptureNames", out _)
                     ? incoming.Settings.FriendlyCaptureNames : current.Settings.FriendlyCaptureNames,

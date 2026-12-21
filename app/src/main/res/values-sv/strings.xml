@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Prata med Gemini och låt den beskriva användbara ändringar i kameravyn.</string>
     <string name="start_call">Starta konversation</string>
-    <string name="shortcut_short">Prata med Gemini</string>
+    <string name="shortcut_short">Starta konversation</string>
     <string name="settings">Inställningar</string>
     <string name="voice_heading">Assistent röst</string>
     <string name="voice_button">Välj röst (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Tillåt Google Sök</string>
     <string name="api_settings">API nyckel</string>
     <string name="key_missing">Ange en Gemini API-nyckel för att starta en konversation.</string>
-    <string name="key_field">Gemini API nyckel</string>
+    <string name="key_field">API nyckel (Gemini)</string>
     <string name="key_paste">Klistra in nyckel från urklipp</string>
-    <string name="key_pasted">Nyckel klistrad. Välj Spara nyckel för att behålla den.</string>
+    <string name="key_pasted">Nyckel klistrad.</string>
+    <string name="use_api_key">Använd den här nyckeln</string>
     <string name="key_clipboard_error">Det finns ingen API-nyckel i klippbordet. Kopiera nyckeln från Google AI Studio och försök igen.</string>
     <string name="key_remove">Ta bort sparad nyckel</string>
     <string name="key_invalid">Ange en giltig Gemini API-nyckel utan mellanslag.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Inställningar sparade.</string>
     <string name="settings_save_error">Det gick inte att spara inställningarna.</string>
     <string name="welcome_title">Välkommen till Proactiview</string>
-    <string name="welcome_description">Proactiview ansluter dig till Gemini 4 Live. Med Proactive Video kan Gemini tala när den märker en användbar förändring i kameravyn även om du inte har ställt en fråga. Ange din Gemini API-nyckel för att komma igång.</string>
+    <string name="welcome_description">Prata i realtid med Gemini 4 Live eller GPT-Live-1.2 och hör beskrivningar av vad kameran ser.</string>
     <string name="backup_heading">Säkerhetskopiering av data</string>
     <string name="backup_notice">Du kan importera och exportera en fil som innehåller din konversationshistorik och appinställningar.</string>
     <string name="backup_import">Importera historik och inställningar</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Låg</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">Hög</string>
-    <string name="backup_include_api_key">Inkludera API-nyckeln</string>
+    <string name="backup_include_api_key">Inkludera API-nycklar</string>
     <string name="shake_sensitivity_hide">Dölj skakkänslighet</string>
     <string name="open_conversation">Öppna konversation</string>
     <string name="call_photo">Ta foto</string>
@@ -155,4 +156,16 @@
     <string name="report_error">Rapporten kunde inte skickas. Kontrollera din anslutning och försök igen.</string>
     <string name="report_unavailable">Rapportering är tillfälligt otillgänglig i den här versionen.</string>
     <string name="report_reason_required">Välj en anledning.</string>
+    <string name="live_model">Modell för livesamtal</string>
+    <string name="switch_model">Byt modell</string>
+    <string name="model_switched">Modellen har bytts</string>
+    <string name="allow_openai_search">Tillåt OpenAI Sök</string>
+    <string name="call_volume_up_hold">Håll inne volym upp</string>
+    <string name="call_volume_down_hold">Håll inne volym ned</string>
+    <string name="call_send_shortcut_message">Skicka ett förinställt meddelande</string>
+    <string name="call_toggle_microphone">Stäng av mikrofonen / Slå på mikrofonen</string>
+    <string name="call_toggle_camera">Slå på kameran / Stäng av kameran</string>
+    <string name="call_capture_view">Ta foto / skärmdump</string>
+    <string name="call_control_on">På</string>
+    <string name="call_control_off">Av</string>
 </resources>

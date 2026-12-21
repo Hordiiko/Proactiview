@@ -21,6 +21,54 @@ internal sealed partial class MainWindow
         public override string ToString() => Label;
     }
 
+    private ComboBox ProviderPicker() => Picker("live_model",
+        [new("gemini", strings["model_name"]), new(OpenAiLiveProtocol.Provider, OpenAiLiveProtocol.Name)],
+        settings.UsesOpenAi ? OpenAiLiveProtocol.Provider : "gemini");
+
+    private void OpenKeyPage(bool openAi) =>
+        OpenUrl(openAi ? "https://platform.openai.com/api-keys" : "https://aistudio.google.com/apikey");
+
+    private TextBox AddProviderKey(StackPanel content, bool openAi, string value)
+    {
+        var editor = KeyEditor();
+        var label = strings.ForProvider("key_field", openAi);
+        AutomationProperties.SetName(editor, label);
+        content.Children.Add(FieldLabel(label, editor));
+        content.Children.Add(editor);
+        var get = Button("get_api_key", () => OpenKeyPage(openAi));
+        var billing = Button("open_billing", () => OpenUrl(openAi
+            ? "https://platform.openai.com/settings/organization/billing/overview"
+            : "https://aistudio.google.com/billing"));
+        SetButtonText(billing, strings.ForProvider("open_billing", openAi));
+        content.Children.Add(get);
+        content.Children.Add(billing);
+        void Update()
+        {
+            var hasKey = NormalizeKey(editor.Text).Length != 0;
+            get.Visibility = hasKey ? Visibility.Collapsed : Visibility.Visible;
+            billing.Visibility = hasKey ? Visibility.Visible : Visibility.Collapsed;
+        }
+        editor.TextChanged += (_, _) => Update();
+        editor.Text = value;
+        Update();
+        return editor;
+    }
+
+    private bool SaveCredentials(Settings draft, string openAiKey, string originalOpenAiKey)
+    {
+        try
+        {
+            if (openAiKey != originalOpenAiKey)
+                draft = draft with { ProtectedOpenAiKey = OpenAiCredential.Protect(openAiKey) };
+            return SaveSettings(draft);
+        }
+        catch (System.Security.Cryptography.CryptographicException)
+        {
+            Announce("storage_error");
+            return false;
+        }
+    }
+
     private void OpenCaptures()
     {
         try
@@ -40,18 +88,19 @@ internal sealed partial class MainWindow
         content.Children.Add(Heading(strings["settings"]));
         var goBack = Button("back");
         content.Children.Add(goBack);
-        content.Children.Add(Heading(strings["api_settings"], false));
-        var key = KeyEditor();
-        key.Text = settings.ApiKey;
-        content.Children.Add(key);
-        var links = new WrapPanel();
-        links.Children.Add(Button("get_api_key", () => OpenUrl("https://aistudio.google.com/apikey")));
-        links.Children.Add(Button("open_billing", () => OpenUrl("https://aistudio.google.com/billing")));
-        content.Children.Add(links);
+        var provider = ProviderPicker();
+        content.Children.Add(FieldLabel(strings["live_model"], provider));
+        content.Children.Add(provider);
+        var openAi = settings.UsesOpenAi;
+        var originalOpenAiKey = OpenAiCredential.Read(settings.ProtectedOpenAiKey);
+        var geminiEditor = AddProviderKey(content, false, settings.ApiKey);
+        var openAiEditor = AddProviderKey(content, true, originalOpenAiKey);
+        TextBox SelectedKeyEditor() => openAi ? openAiEditor : geminiEditor;
+        string OpenAiKey() => NormalizeKey(openAiEditor.Text);
         content.Children.Add(Heading(strings["voice_heading"], false));
-        var selectedVoice = settings.Voice;
+        var geminiVoice = settings.Voice;
+        var openAiVoice = settings.OpenAiVoice ?? "";
         var voiceButton = Button("voice_heading");
-        SetButtonText(voiceButton, strings.Format("voice_button", VoiceLabel(selectedVoice)));
         content.Children.Add(voiceButton);
         var languages = new[] { new Choice("", strings["system_language"]) }.Concat(Strings.Languages.Select(language =>
             new Choice(language, Strings.LanguageCulture(language).NativeName))
@@ -71,7 +120,9 @@ internal sealed partial class MainWindow
         AutomationProperties.SetName(prompt, strings["system_prompt"]);
         content.Children.Add(FieldLabel(strings["system_prompt"], prompt));
         content.Children.Add(prompt);
-        content.Children.Add(Button("reset_system_prompt", () => prompt.Text = promptStrings["assistant_instruction"]));
+        var resetPrompt = Button("reset_system_prompt", () => prompt.Text = promptStrings["assistant_instruction"]);
+        content.Children.Add(resetPrompt);
+        prompt.TextChanged += (_, _) => UpdateReset();
         ReadPrompt();
         languagePicker.SelectionChanged += (_, _) =>
         {
@@ -93,8 +144,16 @@ internal sealed partial class MainWindow
             Text = strings["echo_protection_info"], TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 0, 0, 10)
         });
         var googleSearch = SettingsCheckBox("allow_google_search", settings.AllowGoogleSearch);
-        var enterActions = new HashSet<Button> { voiceButton };
-        var callShortcuts = EditCallShortcuts(content, enterActions);
+        var openAiSearch = SettingsCheckBox("allow_google_search", settings.AllowOpenAiSearch);
+        openAiSearch.Content = strings.ForProvider("allow_google_search", true);
+        AutomationProperties.SetName(openAiSearch, (string)openAiSearch.Content);
+        ShowProvider();
+        provider.SelectionChanged += (_, _) =>
+        {
+            openAi = (string)provider.SelectedValue == OpenAiLiveProtocol.Provider;
+            ShowProvider();
+        };
+        var callShortcuts = EditCallShortcuts(content);
         var captureFolder = settings.CaptureFolder;
         var friendlyNames = SettingsCheckBox("capture_friendly_names", settings.FriendlyCaptureNames);
         var dateInName = SettingsCheckBox("capture_date_name", settings.CaptureNameDateTime);
@@ -104,15 +163,12 @@ internal sealed partial class MainWindow
             captureFolder = null;
             Announce("capture_folder_selected");
         });
-        foreach (var button in new[] { changeFolder, resetFolder })
-        {
-            content.Children.Add(button);
-            enterActions.Add(button);
-        }
+        content.Children.Add(changeFolder);
+        content.Children.Add(resetFolder);
         var saved = Draft();
         goBack.Click += (_, _) => Leave();
         content.Children.Add(Button("shortcut_create", CreateShortcut));
-        AddBackupActions(content, welcome: false, enterActions);
+        AddBackupActions(content, welcome: false);
         var layout = new Grid();
         layout.RowDefinitions.Add(new RowDefinition());
         layout.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
@@ -154,13 +210,13 @@ internal sealed partial class MainWindow
         {
             if (args.Key != Key.Enter || prompt.IsKeyboardFocusWithin || ReferenceEquals(args.Source, prompt)
                 || emailLink.IsKeyboardFocused || ReferenceEquals(args.OriginalSource, emailLink)) return;
-            if ((args.OriginalSource as Button ?? Keyboard.FocusedElement as Button) is { } button
-                && enterActions.Contains(button))
+            if ((args.OriginalSource as Button ?? Keyboard.FocusedElement as Button) is { } button)
             {
                 args.Handled = true;
                 if (!args.IsRepeat) button.RaiseEvent(new RoutedEventArgs(System.Windows.Controls.Button.ClickEvent));
                 return;
             }
+            if (provider.IsDropDownOpen) return;
             if (languagePicker.IsDropDownOpen)
             {
                 if (!args.IsRepeat) _ = Dispatcher.BeginInvoke(DispatcherPriority.Input, SaveAll);
@@ -169,7 +225,7 @@ internal sealed partial class MainWindow
             args.Handled = true;
             if (!args.IsRepeat) SaveAll();
         };
-        Display(layout, focusKey ? key : goBack, Leave, Leave);
+        Display(layout, focusKey ? SelectedKeyEditor() : goBack, Leave, Leave);
         confirmSettingsExit = ConfirmExit;
 
         CheckBox SettingsCheckBox(string keyName, bool initial)
@@ -201,7 +257,11 @@ internal sealed partial class MainWindow
                 ? FlowDirection.RightToLeft : FlowDirection.LeftToRight;
             prompt.Language = System.Windows.Markup.XmlLanguage.GetLanguage(promptStrings.Language);
             prompt.Text = prompts.GetValueOrDefault(promptStrings.Language) ?? promptStrings["assistant_instruction"];
+            UpdateReset();
         }
+
+        void UpdateReset() => resetPrompt.Visibility = prompt.Text.Trim() == promptStrings["assistant_instruction"].Trim()
+            ? Visibility.Collapsed : Visibility.Visible;
 
         void CapturePrompt()
         {
@@ -215,15 +275,18 @@ internal sealed partial class MainWindow
         Settings Draft()
         {
             CapturePrompt();
-            var value = NormalizeKey(key.Text);
+            var geminiKey = NormalizeKey(geminiEditor.Text);
             return settings with
             {
-                ApiKey = value, Voice = selectedVoice,
+                ApiKey = geminiKey, Voice = geminiVoice,
+                WindowsLiveProvider = openAi ? OpenAiLiveProtocol.Provider : null,
+                OpenAiVoice = openAiVoice.Length == 0 ? null : openAiVoice,
                 Language = (string)languagePicker.SelectedValue, EchoProtection = echo.IsChecked == true,
                 AllowGoogleSearch = googleSearch.IsChecked == true,
+                AllowOpenAiSearch = openAiSearch.IsChecked == true,
                 Prompts = new(prompts), CallShortcuts = callShortcuts(), CaptureFolder = captureFolder,
                 FriendlyCaptureNames = friendlyNames.IsChecked == true, CaptureNameDateTime = dateInName.IsChecked == true,
-                WelcomeCompleted = settings.WelcomeCompleted || settings.ApiKey.Length != 0 || value.Length != 0
+                WelcomeCompleted = settings.WelcomeCompleted || geminiKey.Length != 0 || OpenAiKey().Length != 0
             };
         }
 
@@ -231,6 +294,8 @@ internal sealed partial class MainWindow
         {
             var oldShortcuts = saved.CallShortcuts ?? CallShortcuts.Defaults;
             return draft.ApiKey != saved.ApiKey || draft.Voice != saved.Voice || draft.Language != saved.Language
+                || draft.WindowsLiveProvider != saved.WindowsLiveProvider || draft.OpenAiVoice != saved.OpenAiVoice
+                || OpenAiKey() != originalOpenAiKey || draft.AllowOpenAiSearch != saved.AllowOpenAiSearch
                 || draft.EchoProtection != saved.EchoProtection || draft.CaptureFolder != saved.CaptureFolder
                 || draft.AllowGoogleSearch != saved.AllowGoogleSearch
                 || draft.FriendlyCaptureNames != saved.FriendlyCaptureNames || draft.CaptureNameDateTime != saved.CaptureNameDateTime
@@ -241,10 +306,12 @@ internal sealed partial class MainWindow
 
         bool SaveDraft(Settings draft)
         {
-            if (!IsKeyFormat(draft.ApiKey))
+            var openAiKey = OpenAiKey();
+            if (!IsKeyFormat(draft.ApiKey) || !IsKeyFormat(openAiKey))
             {
-                Announce("key_invalid");
-                key.Focus();
+                var invalidOpenAi = IsKeyFormat(draft.ApiKey);
+                SetStatus(strings.ForProvider("key_invalid", invalidOpenAi));
+                (invalidOpenAi ? openAiEditor : geminiEditor).Focus();
                 return false;
             }
             if (draft.CallShortcuts?.IsValid != true)
@@ -253,7 +320,7 @@ internal sealed partial class MainWindow
                 return false;
             }
             var languageChanged = settings.Language != draft.Language;
-            if (!SaveSettings(draft)) return false;
+            if (!SaveCredentials(draft, openAiKey, originalOpenAiKey)) return false;
             if (languageChanged) strings = new Strings(settings.Language);
             return true;
         }
@@ -266,7 +333,7 @@ internal sealed partial class MainWindow
             var favorites = pendingFavorites;
             ShowHome();
             Announce("settings_saved");
-            if (focusKey && draft.ApiKey.Length != 0) StartConversation(conversation, favorites);
+            if (focusKey && settings.HasAnyKey) StartConversation(conversation, favorites);
         }
 
         void Leave()
@@ -286,11 +353,21 @@ internal sealed partial class MainWindow
             };
         }
 
-        void ChooseVoice() => ShowVoiceList(NormalizeKey(key.Text), promptStrings, selectedVoice, choice =>
+        void ShowProvider()
         {
-            selectedVoice = choice.Value;
-            SetButtonText(voiceButton, strings.Format("voice_button", choice.Label));
-        });
+            var voice = openAi ? OpenAiLiveProtocol.VoiceLabel(OpenAiLiveProtocol.Voice(openAiVoice)) : VoiceLabel(geminiVoice);
+            SetButtonText(voiceButton, strings.Format("voice_button", voice));
+            googleSearch.Visibility = openAi ? Visibility.Collapsed : Visibility.Visible;
+            openAiSearch.Visibility = openAi ? Visibility.Visible : Visibility.Collapsed;
+        }
+
+        void ChooseVoice() => ShowVoiceList(NormalizeKey(SelectedKeyEditor().Text), promptStrings,
+            openAi ? OpenAiLiveProtocol.Voice(openAiVoice) : geminiVoice, openAi, choice =>
+            {
+                if (openAi) openAiVoice = choice.Value;
+                else geminiVoice = choice.Value;
+                SetButtonText(voiceButton, strings.Format("voice_button", choice.Label));
+            });
     }
 
     private MessageBoxResult ConfirmSettingsChanges()
@@ -324,7 +401,7 @@ internal sealed partial class MainWindow
         }
     }
 
-    private Func<CallShortcuts> EditCallShortcuts(StackPanel parent, HashSet<Button> enterActions)
+    private Func<CallShortcuts> EditCallShortcuts(StackPanel parent)
     {
         var content = Column();
         content.Visibility = Visibility.Collapsed;
@@ -334,7 +411,6 @@ internal sealed partial class MainWindow
         });
         section.Click += (_, _) => SetButtonText(section,
             strings[content.Visibility == Visibility.Visible ? "call_shortcuts_hide" : "call_shortcuts"]);
-        enterActions.Add(section);
         parent.Children.Add(section);
         parent.Children.Add(content);
         content.Children.Add(new TextBlock
@@ -358,7 +434,6 @@ internal sealed partial class MainWindow
         {
             var shortcut = initial;
             var change = Button(actionName);
-            enterActions.Add(change);
             var global = new CheckBox
             {
                 Content = strings[scopeName], IsChecked = initial.Global, Margin = new Thickness(0, 0, 0, 10)
@@ -439,7 +514,7 @@ internal sealed partial class MainWindow
 
     private string VoiceLabel(string voice) => voice.Length == 0 ? strings["voice_default"] : voice;
 
-    private void ShowVoiceList(string key, Strings voiceStrings, string selected, Action<Choice> select)
+    private void ShowVoiceList(string key, Strings voiceStrings, string selected, bool openAi, Action<Choice> select)
     {
         var window = new Window
         {
@@ -480,6 +555,12 @@ internal sealed partial class MainWindow
         window.ContentRendered += async (_, _) =>
         {
             list.Focus();
+            if (openAi)
+            {
+                Populate(OpenAiLiveProtocol.VoicesFor(voiceStrings.Language)
+                    .Select(name => new Choice(name, OpenAiLiveProtocol.VoiceLabel(name))).ToList());
+                return;
+            }
             var catalog = Array.Empty<GeminiVoices.Voice>();
             if (validKey) Report("voice_catalog_loading");
             try
@@ -498,6 +579,19 @@ internal sealed partial class MainWindow
             if (standard) choices.AddRange(VoicePreview.Voices.Skip(1).Select(name => new Choice(name, name)));
             else choices.AddRange(catalog.Select(voice => new Choice(voice.Id, voice.Label)));
             if (choices.All(voice => voice.Value != selected)) choices.Add(new Choice(selected, VoiceLabel(selected)));
+            Populate(choices);
+        };
+        window.Closed += (_, _) =>
+        {
+            cancellation.Cancel();
+            preview.Stop();
+        };
+        dialog = window;
+        try { window.ShowDialog(); }
+        finally { ReleaseDialog(); }
+
+        void Populate(List<Choice> choices)
+        {
             list.ItemsSource = choices;
             list.SelectedItem = choices.First(voice => voice.Value == selected);
             list.ScrollIntoView(list.SelectedItem);
@@ -515,29 +609,26 @@ internal sealed partial class MainWindow
                 args.Handled = true;
                 if (!args.IsRepeat) _ = PlaySample(choice);
             };
-        };
-        window.Closed += (_, _) =>
-        {
-            cancellation.Cancel();
-            preview.Stop();
-        };
-        dialog = window;
-        try { window.ShowDialog(); }
-        finally { ReleaseDialog(); }
+        }
 
         async Task PlaySample(Choice choice)
         {
             var number = ++sampleNumber;
             preview.Stop();
+            Report("");
             var useDemo = choice.Value.Length == 0 || (standard && VoicePreview.Voices.Contains(choice.Value));
             stop.IsEnabled = true;
             try
             {
-                if (!await preview.PlayAsync(choice.Value, validKey ? key : "", voiceStrings["voice_sample_text"], useDemo)
-                    && !cancellation.IsCancellationRequested && sampleNumber == number) Report("key_missing");
+                var sample = voiceStrings["voice_sample_text"];
+                var played = openAi
+                    ? await preview.PlayOpenAiAsync(choice.Value, validKey ? key : "", sample)
+                    : await preview.PlayAsync(choice.Value, validKey ? key : "", sample, useDemo);
+                if (!played && !cancellation.IsCancellationRequested && sampleNumber == number) Report("key_missing");
             }
-            catch (Exception ex) when (ex is HttpRequestException or IOException or JsonException or
-                OperationCanceledException or NAudio.MmException or InvalidOperationException or FormatException)
+            catch (Exception ex) when (ex is HttpRequestException or IOException or InvalidDataException or JsonException or
+                OperationCanceledException or NAudio.MmException or InvalidOperationException or FormatException
+                or System.Net.WebSockets.WebSocketException)
             {
                 if (!cancellation.IsCancellationRequested && sampleNumber == number) Report("voice_preview_error");
             }
@@ -549,7 +640,7 @@ internal sealed partial class MainWindow
 
         void Report(string message)
         {
-            feedback.Text = message.Length == 0 ? "" : strings[message];
+            feedback.Text = message.Length == 0 ? "" : strings.ForProvider(message, openAi);
             feedback.Visibility = message.Length == 0 ? Visibility.Collapsed : Visibility.Visible;
             if (message.Length != 0)
                 UIElementAutomationPeer.CreatePeerForElement(feedback)?.RaiseAutomationEvent(AutomationEvents.LiveRegionChanged);

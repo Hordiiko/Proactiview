@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Praat mei Gemini en lit it nuttige feroarings beskriuwe yn 'e kamerawerjefte.</string>
     <string name="start_call">Begjin petear</string>
-    <string name="shortcut_short">Praat mei Gemini</string>
+    <string name="shortcut_short">Begjin petear</string>
     <string name="settings">Ynstellings</string>
     <string name="voice_heading">Assistant stim</string>
     <string name="voice_button">Kies stim ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google Search tastean</string>
     <string name="api_settings">API kaai</string>
     <string name="key_missing">Fier in Gemini API-kaai yn om in petear te begjinnen.</string>
-    <string name="key_field">Gemini API kaai</string>
+    <string name="key_field">API kaai (Gemini)</string>
     <string name="key_paste">Plak kaai fan klamboerd</string>
     <string name="key_pasted">Key plakt. Selektearje Bewarje kaai om it te hâlden.</string>
     <string name="key_clipboard_error">D'r is gjin API-kaai yn it klamboerd. Kopiearje de kaai fan Google AI Studio en besykje it nochris.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Assistant stim bewarre.</string>
     <string name="settings_saved">Ynstellings bewarre.</string>
     <string name="welcome_title">Wolkom by Proactiview</string>
-    <string name="welcome_description">Proactiview ferbynt jo mei Gemini 4 Live. Mei Proactive Video kin Gemini prate as it in nuttige feroaring yn 'e kamerawerjefte opnimt, sels as jo gjin fraach hawwe steld. Fier jo Gemini API-kaai yn om te begjinnen.</string>
+    <string name="welcome_description">Petearje live mei Gemini 4 Live of GPT-Live-1.2 en harkje nei beskriuwingen fan wat de kamera sjocht.</string>
     <string name="backup_heading">Data backup</string>
     <string name="backup_notice">Jo kinne in bestân ymportearje en eksportearje mei jo konversaasjeskiednis en app-ynstellingen.</string>
     <string name="backup_import">Ymportearje skiednis en ynstellings</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Learpunksje kaai</string>
     <string name="settings_unsaved">Feroarings yn ynstellings bewarje?</string>
     <string name="settings_discard">Ferwiderje feroarings</string>
-    <string name="backup_include_api_key">Meitsje de API-kaai yn</string>
+    <string name="backup_include_api_key">API-kaaien opnimme</string>
     <string name="call_photo">Nim foto</string>
     <string name="call_photo_failed">Koe de foto net nimme.</string>
     <string name="call_shortcut_photo_global">Tastean de foto fluchtoets wylst in oare app is aktyf</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Wat is nij</string>
     <string name="whats_new_version">Wat is nij yn {0}</string>
     <string name="help_voice_examples">"Beëinigje dizze oprop."&#10;"Nim in foto no."&#10;"Nim in foto as myn hiele gesicht yn it frame is."&#10;"Nim in skermôfbylding."&#10;"Fertel my as it skerm opljochtet."&#10;"Sykje op it web wêr't ik sa'n ding kin keapje."</string>
-    <string name="release_notes">Ynstellings omfetsje no Google Search tastean. It útskeakeljen fan dizze opsje kin jo helpe om antwurden rapper te ûntfangen yn nije petearen.</string>
-    <string name="call_message">Berjocht oan Gemini</string>
+    <string name="release_notes">Ekstra echo beskerming — Mear konversaasjekontrôles&#10;Kontrolearje kredytbalâns yn Google AI Studio&#10;Kontrolearje kredytbalâns yn OpenAI Platform</string>
+    <string name="call_message">Berjocht</string>
     <string name="call_message_send">Stjoere</string>
     <string name="call_message_error">It berjocht koe net ferstjoerd wurde.</string>
     <string name="call_disable_media">Mikrofoan en fideo útsette</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Makke troch: {0}</string>
     <string name="settings_email_label">E-post:</string>
     <string name="settings_email_error">Koe gjin e-postapp iepenje.</string>
+    <string name="live_model">Model foar livepetearen</string>
+    <string name="openai_runtime_required">Ynstallearje Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Wikselje fan model</string>
+    <string name="model_switched">Model wiksele</string>
+    <string name="allow_openai_search">OpenAI Search tastean</string>
 </resources>

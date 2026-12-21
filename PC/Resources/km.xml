@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">និយាយជាមួយ Gemini ហើយអនុញ្ញាតឱ្យវាពិពណ៌នាអំពីការផ្លាស់ប្តូរដែលមានប្រយោជន៍នៅក្នុងទិដ្ឋភាពកាមេរ៉ា។</string>
     <string name="start_call">ចាប់ផ្តើមការសន្ទនា</string>
-    <string name="shortcut_short">និយាយជាមួយ Gemini</string>
+    <string name="shortcut_short">ចាប់ផ្តើមការសន្ទនា</string>
     <string name="settings">ការកំណត់</string>
     <string name="voice_heading">សំឡេងជំនួយ</string>
     <string name="voice_button">ជ្រើសរើសសំឡេង ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">អនុញ្ញាតឱ្យ Google ស្វែងរក</string>
     <string name="api_settings">គ្រាប់ចុច API</string>
     <string name="key_missing">បញ្ចូលលេខកូដ Gemini API ដើម្បីចាប់ផ្តើមការសន្ទនា។</string>
-    <string name="key_field">គ្រាប់ចុច Gemini API</string>
+    <string name="key_field">គ្រាប់ចុច API (Gemini)</string>
     <string name="key_paste">បិទភ្ជាប់គន្លឹះពីក្តារតម្បៀតខ្ទាស់</string>
     <string name="key_pasted">គ្រាប់ចុចបិទភ្ជាប់។ ជ្រើសរើសគ្រាប់ចុចរក្សាទុកដើម្បីរក្សាវា។</string>
     <string name="key_clipboard_error">មិនមានគ្រាប់ចុច API នៅក្នុងក្ដារតម្បៀតខ្ទាស់ទេ។ ចម្លងគន្លឹះពី Google AI Studio ហើយព្យាយាមម្តងទៀត។</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">សំឡេងជំនួយការត្រូវបានរក្សាទុក។</string>
     <string name="settings_saved">ការកំណត់ត្រូវបានរក្សាទុក។</string>
     <string name="welcome_title">សូមស្វាគមន៍មកកាន់ Proactiview</string>
-    <string name="welcome_description">Proactiview ភ្ជាប់អ្នកទៅ Gemini 4 Live ។ ជាមួយនឹង Proactive Video Gemini អាចនិយាយបាន នៅពេលដែលវាសម្គាល់ឃើញការផ្លាស់ប្តូរដ៏មានប្រយោជន៍នៅក្នុងទិដ្ឋភាពកាមេរ៉ា ទោះបីជាអ្នកមិនបានសួរសំណួរក៏ដោយ។ បញ្ចូលលេខកូដ Gemini API របស់អ្នកដើម្បីចាប់ផ្តើម។</string>
+    <string name="welcome_description">ជជែកផ្ទាល់ជាមួយ Gemini 4 Live ឬ GPT-Live-1.2 ហើយស្ដាប់ការពិពណ៌នាអំពីអ្វីដែលកាមេរ៉ាមើលឃើញ។</string>
     <string name="backup_heading">ការបម្រុងទុកទិន្នន័យ</string>
     <string name="backup_notice">អ្នកអាចនាំចូល និងនាំចេញឯកសារដែលមានប្រវត្តិសន្ទនា និងការកំណត់កម្មវិធីរបស់អ្នក។</string>
     <string name="backup_import">នាំចូលប្រវត្តិ និងការកំណត់</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">សញ្ញាវណ្ណយុត្តិ</string>
     <string name="settings_unsaved">រក្សាទុកការផ្លាស់ប្តូរទៅការកំណត់?</string>
     <string name="settings_discard">បោះបង់ការផ្លាស់ប្តូរ</string>
-    <string name="backup_include_api_key">បញ្ចូលគ្រាប់ចុច API</string>
+    <string name="backup_include_api_key">រួមបញ្ចូលសោ API</string>
     <string name="call_photo">ថតរូប</string>
     <string name="call_photo_failed">មិនអាចថតរូបបានទេ។</string>
     <string name="call_shortcut_photo_global">អនុញ្ញាតឱ្យផ្លូវកាត់រូបថតខណៈពេលដែលកម្មវិធីផ្សេងទៀតសកម្ម</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">តើមានអ្វីថ្មី។</string>
     <string name="whats_new_version">តើមានអ្វីថ្មីនៅក្នុង {0}</string>
     <string name="help_voice_examples">"បញ្ចប់ការហៅទូរសព្ទនេះ។"&#10;"ថតរូបឥឡូវនេះ។"&#10;"ថតរូបពេលមុខរបស់ខ្ញុំទាំងមូលនៅក្នុងស៊ុម។"&#10;"ថតរូបអេក្រង់។"&#10;"ប្រាប់ខ្ញុំនៅពេលអេក្រង់ភ្លឺ។"&#10;"ស្វែងរកគេហទំព័រសម្រាប់កន្លែងដែលខ្ញុំអាចទិញរបស់បែបនេះ។"</string>
-    <string name="release_notes">ឥឡូវនេះការកំណត់រួមបញ្ចូល អនុញ្ញាតការស្វែងរកតាម Google ។ ការបិទជម្រើសនេះអាចជួយឱ្យអ្នកទទួលបានការឆ្លើយតបលឿនជាងមុននៅក្នុងការសន្ទនាថ្មី។</string>
-    <string name="call_message">សារទៅ Gemini</string>
+    <string name="release_notes">ការការពារអេកូបន្ថែម — ការគ្រប់គ្រងការសន្ទនាច្រើនទៀត&#10;ពិនិត្យសមតុល្យឥណទានក្នុង Google AI Studio&#10;ពិនិត្យសមតុល្យឥណទានក្នុង OpenAI Platform</string>
+    <string name="call_message">សារ</string>
     <string name="call_message_send">ផ្ញើ</string>
     <string name="call_message_error">សារមិនអាចផ្ញើបានទេ។</string>
     <string name="call_disable_media">បិទមីក្រូហ្វូន និងវីដេអូ</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">បង្កើតឡើងដោយ៖ {0}</string>
     <string name="settings_email_label">អ៊ីមែល៖</string>
     <string name="settings_email_error">មិនអាចបើកកម្មវិធីអ៊ីមែលបានទេ។</string>
+    <string name="live_model">ម៉ូដែលសន្ទនាផ្ទាល់</string>
+    <string name="openai_runtime_required">ដំឡើង Microsoft Edge WebView2 Runtime។</string>
+    <string name="switch_model">ប្ដូរម៉ូដែល</string>
+    <string name="model_switched">បានប្ដូរម៉ូដែល</string>
+    <string name="allow_openai_search">អនុញ្ញាតឱ្យ OpenAI ស្វែងរក</string>
 </resources>

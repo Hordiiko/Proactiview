@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Fale com Gemini e deixe-o descrever alterações úteis na visão da câmara.</string>
     <string name="start_call">Iniciar conversa</string>
-    <string name="shortcut_short">Fale com Gemini</string>
+    <string name="shortcut_short">Iniciar conversa</string>
     <string name="settings">Configurações</string>
     <string name="voice_heading">Voz do assistente</string>
     <string name="voice_button">Escolha a voz (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Permitir Pesquisa Google</string>
     <string name="api_settings">Chave API</string>
     <string name="key_missing">Introduza uma chave Gemini API para iniciar uma conversa.</string>
-    <string name="key_field">Chave Gemini API</string>
+    <string name="key_field">Chave API (Gemini)</string>
     <string name="key_paste">Colar chave da área de transferência</string>
-    <string name="key_pasted">Chave colada. Selecione Guardar chave para a manter.</string>
+    <string name="key_pasted">Chave colada.</string>
+    <string name="use_api_key">Utilizar esta chave</string>
     <string name="key_clipboard_error">Não existe chave API na área de transferência. Copie a chave de Google AI Studio e tente novamente.</string>
     <string name="key_remove">Remover chave guardada</string>
     <string name="key_invalid">Introduza uma chave da API Gemini v?lida, sem espa?os.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Configurações guardadas.</string>
     <string name="settings_save_error">Não foi possível guardar as definições.</string>
     <string name="welcome_title">Bem-vindo ao Proactiview</string>
-    <string name="welcome_description">Proactiview liga-o ao Gemini 4 Live. Com o Vídeo Proactivo, o Gemini pode falar quando nota uma mudança útil na visualização da câmara, mesmo que não tenha feito nenhuma pergunta. Digite sua chave Gemini API para começar.</string>
+    <string name="welcome_description">Converse em direto com Gemini 4 Live ou GPT-Live-1.2 e ouça descrições do que a câmara vê.</string>
     <string name="backup_heading">Backup de dados</string>
     <string name="backup_notice">Pode importar e exportar um ficheiro contendo o seu histórico de conversas e as definições da aplicação.</string>
     <string name="backup_import">Importar histórico e definições</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Baixo</string>
     <string name="shake_sensitivity_standard">Padrão</string>
     <string name="shake_sensitivity_high">Alto</string>
-    <string name="backup_include_api_key">Incluir a chave API</string>
+    <string name="backup_include_api_key">Incluir as chaves da API</string>
     <string name="shake_sensitivity_hide">Ocultar a sensibilidade ao tremor</string>
     <string name="open_conversation">Conversa aberta</string>
     <string name="call_photo">Tirar foto</string>
@@ -155,4 +156,16 @@
     <string name="report_error">Não foi possível enviar o relatório. Verifique sua conexão e tente novamente.</string>
     <string name="report_unavailable">Os relatórios estão temporariamente indisponíveis nesta versão.</string>
     <string name="report_reason_required">Escolha um motivo.</string>
+    <string name="live_model">Modelo de conversação em direto</string>
+    <string name="switch_model">Mudar de modelo</string>
+    <string name="model_switched">Modelo alterado</string>
+    <string name="allow_openai_search">Permitir Pesquisa OpenAI</string>
+    <string name="call_volume_up_hold">Mantenha premido o botão de aumentar o volume</string>
+    <string name="call_volume_down_hold">Mantenha premido o botão de reduzir o volume</string>
+    <string name="call_send_shortcut_message">Enviar mensagem predefinida</string>
+    <string name="call_toggle_microphone">Microfone mudo / Ativar microfone</string>
+    <string name="call_toggle_camera">Ligue a câmara / Desligue a câmara</string>
+    <string name="call_capture_view">Tirar foto / captura de ecrã</string>
+    <string name="call_control_on">Em</string>
+    <string name="call_control_off">Desligado</string>
 </resources>

@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Beszéljen a Gemini-vel, és hagyja, hogy hasznos változásokat írjon le a kameranézetben.</string>
     <string name="start_call">Indítsa el a beszélgetést</string>
-    <string name="shortcut_short">Beszéljen a Gemini-vel</string>
+    <string name="shortcut_short">Indítsa el a beszélgetést</string>
     <string name="settings">Beállítások elemre</string>
     <string name="voice_heading">Asszisztens hangja</string>
     <string name="voice_button">Hang kiválasztása (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Google Keresés engedélyezése</string>
     <string name="api_settings">API kulcs</string>
     <string name="key_missing">Beszélgetés indításához írja be a Gemini API kulcsot.</string>
-    <string name="key_field">Gemini API kulcs</string>
+    <string name="key_field">API kulcs (Gemini)</string>
     <string name="key_paste">Kulcs beillesztése a vágólapról</string>
-    <string name="key_pasted">Kulcs beillesztve. Válassza a Kulcs mentése lehetőséget a kulcs megtartásához.</string>
+    <string name="key_pasted">Kulcs beillesztve.</string>
+    <string name="use_api_key">Kulcs használata</string>
     <string name="key_clipboard_error">A vágólapon nincs API kulcs. Másolja ki a kulcsot a Google AI Studio-ből, és próbálja újra.</string>
     <string name="key_remove">Elmentett kulcs eltávolítása</string>
     <string name="key_invalid">Adjon meg egy érvényes Gemini API kulcsot szóközök nélkül.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">A beállítások mentve.</string>
     <string name="settings_save_error">Nem sikerült menteni a beállításokat.</string>
     <string name="welcome_title">Üdvözöljük a Proactiview-ben</string>
-    <string name="welcome_description">A Proactiview összeköti Önt a Gemini 4 Live szolgáltatással. A Proaktív videó funkcióval a Gemini akkor is tud beszélni, ha hasznos változást észlel a kameranézetben, még akkor is, ha nem tett fel kérdést. A kezdéshez írja be a Gemini API kulcsát.</string>
+    <string name="welcome_description">Beszélgess élőben a Gemini 4 Live vagy a GPT-Live-1.2 modellel, és hallgasd meg, mit lát a kamera.</string>
     <string name="backup_heading">Adatmentés</string>
     <string name="backup_notice">Importálhat és exportálhat egy fájlt, amely a beszélgetési előzményeket és az alkalmazásbeállításokat tartalmazza.</string>
     <string name="backup_import">Előzmények és beállítások importálása</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Alacsony</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">Magas</string>
-    <string name="backup_include_api_key">Tartalmazza a API kulcsot</string>
+    <string name="backup_include_api_key">API-kulcsok felvétele</string>
     <string name="shake_sensitivity_hide">Remegés érzékenység elrejtése</string>
     <string name="open_conversation">Nyissa meg a beszélgetést</string>
     <string name="call_photo">Fotózni</string>
@@ -155,4 +156,16 @@
     <string name="report_error">A jelentést nem sikerült elküldeni. Ellenőrizze a kapcsolatot, és próbálja újra.</string>
     <string name="report_unavailable">Reporting is temporarily unavailable in this build.</string>
     <string name="report_reason_required">Válassz egy okot.</string>
+    <string name="live_model">Élő beszélgetési modell</string>
+    <string name="switch_model">Modellváltás</string>
+    <string name="model_switched">Modellváltás megtörtént</string>
+    <string name="allow_openai_search">OpenAI Keresés engedélyezése</string>
+    <string name="call_volume_up_hold">Hangerő fel gomb nyomva tartása</string>
+    <string name="call_volume_down_hold">Hangerő le gomb nyomva tartása</string>
+    <string name="call_send_shortcut_message">Előre megírt üzenet küldése</string>
+    <string name="call_toggle_microphone">Mikrofon némítása / Mikrofon némításának feloldása</string>
+    <string name="call_toggle_camera">Kapcsolja be a kamerát / Kapcsolja ki a kamerát</string>
+    <string name="call_capture_view">Fotózni / képernyőkép</string>
+    <string name="call_control_on">On</string>
+    <string name="call_control_off">Le</string>
 </resources>

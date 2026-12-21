@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Discurri cun Gemini e laschai explitgar quai midadas nizzaivlas en la vista da la camera.</string>
     <string name="start_call">Cumenzar in discurs</string>
-    <string name="shortcut_short">Discurri cun Gemini.</string>
+    <string name="shortcut_short">Cumenzar in discurs</string>
     <string name="settings">Parameters</string>
     <string name="voice_heading">Assistent linguistic</string>
     <string name="voice_button">Tscherner la vusch (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Permetter la tschertga da Google</string>
     <string name="api_settings">Clav API</string>
     <string name="key_missing">Endatai ina clav Gemini API per lantschar ina conversaziun.</string>
-    <string name="key_field">Clav Gemini API</string>
+    <string name="key_field">Clav API (Gemini)</string>
     <string name="key_paste">Inserir la clav da l’archiv provisoric.</string>
-    <string name="key_pasted">Copia clav. Tscherna «arcunar la clav» per tegnair en salv ella.</string>
+    <string name="key_pasted">La clav è vegnida incollada.</string>
+    <string name="use_api_key">Duvrar questa clav</string>
     <string name="key_clipboard_error">La clav «API» na sa chatta betg en l’archiv intermediar. Copiai la clav da «Google AI Studio» ed emprova anc ina giada.</string>
     <string name="key_remove">Allontanar la clav memorisada</string>
     <string name="key_invalid">Endatai ina clav da Gemini API valaivla senza segn vid.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Pensums memorisads.</string>
     <string name="settings_save_error">Ils parameters n’ han betg pudì vegnir memorisads.</string>
     <string name="welcome_title">Bainvegni tar Proactiview.</string>
-    <string name="welcome_description">Proactiview collia cun Gemini 4 Live. Grazia a la funcziun da video proactiv po Gemini discurrer, uschespert che Vus constatais ina modificaziun relevanta en il maletg da la camera. Endatai Vossa clav Gemini API per cumenzar.</string>
+    <string name="welcome_description">Discurra directamain cun Gemini 4 Live u GPT-Live-1.2 e ta lascha descriver quai che la camera vesa.</string>
     <string name="backup_heading">Segirada da datas</string>
     <string name="backup_notice">Vus pudais importar ed exportar ina datoteca che cuntegna l’andament dal chat e las preferenzas da l’app.</string>
     <string name="backup_import">Importai il decurs e las parameters.</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Bass</string>
     <string name="shake_sensitivity_standard">Standard.\nCun in telefon (1231) Cumenzar cun quel.</string>
     <string name="shake_sensitivity_high">Aut</string>
-    <string name="backup_include_api_key">Agiuntai la clav API.</string>
+    <string name="backup_include_api_key">Includer las clavs API</string>
     <string name="shake_sensitivity_hide">Deactivar la sensibladad da vibraziun.</string>
     <string name="open_conversation">Discurs avert</string>
     <string name="call_photo">Fotografias.</string>
@@ -155,4 +156,16 @@
     <string name="report_error">L\'annunzia n\'ha betg pudì vegnir tramessa. Controllai Vossa connexiun ed empruvai anc ina giada.</string>
     <string name="report_unavailable">La funcziun d\'annunzia n\'è temporarmain betg disponibla en questa versiun.</string>
     <string name="report_reason_required">Tscherner in motiv.</string>
+    <string name="live_model">Model per discurs en direct</string>
+    <string name="switch_model">Midar model</string>
+    <string name="model_switched">Model midà</string>
+    <string name="allow_openai_search">Permetter la tschertga da OpenAI</string>
+    <string name="call_volume_up_hold">Tegna smatgà la tasta per auzar il volumen</string>
+    <string name="call_volume_down_hold">Tegna smatgà la tasta per sbassar il volumen</string>
+    <string name="call_send_shortcut_message">Trametter in messadi preparà</string>
+    <string name="call_toggle_microphone">Deactivar il microfon / Activar il microfon</string>
+    <string name="call_toggle_camera">Envidar la camera. / Envidai la camera.</string>
+    <string name="call_capture_view">Fotografias. / Maletg dal visur</string>
+    <string name="call_control_on">An</string>
+    <string name="call_control_off">Messa ord funcziun.</string>
 </resources>

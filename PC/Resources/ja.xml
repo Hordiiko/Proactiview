@@ -2,7 +2,7 @@
 <resources>
     <string name="home_description">Gemini と話しながら、カメラに映る変化を説明してもらえます。</string>
     <string name="start_call">会話を始める</string>
-    <string name="shortcut_short">Gemini と話す</string>
+    <string name="shortcut_short">会話を始める</string>
     <string name="settings">設定</string>
     <string name="voice_heading">アシスタントの声</string>
     <string name="voice_button">声を選択（{0}）</string>
@@ -16,7 +16,7 @@
     <string name="allow_google_search">Google 検索を許可する</string>
     <string name="api_settings">API キー</string>
     <string name="key_missing">会話を始めるには Gemini API キーを入力してください。</string>
-    <string name="key_field">Gemini API キー</string>
+    <string name="key_field">API キー (Gemini)</string>
     <string name="key_paste">クリップボードからキーを貼り付け</string>
     <string name="key_pasted">キーを貼り付けました。「キーを保存」を選択すると保存できます。</string>
     <string name="key_clipboard_error">クリップボードに API キーがありません。Google AI Studio からキーをコピーして、もう一度お試しください。</string>
@@ -100,7 +100,7 @@
     <string name="voice_saved">アシスタントの音声を保存しました。</string>
     <string name="settings_saved">設定を保存しました。</string>
     <string name="welcome_title">Proactiview へようこそ</string>
-    <string name="welcome_description">Proactiview では Gemini 4 Live と会話できます。Proactive Video を使うと、質問しなくても Gemini がカメラ映像の重要な変化を説明します。Gemini API キーを入力して始めます。</string>
+    <string name="welcome_description">Gemini 4 Live または GPT-Live-1.2 とリアルタイムで会話し、カメラに映っているものの説明を音声で聞けます。</string>
     <string name="backup_heading">データのバックアップ</string>
     <string name="backup_notice">会話履歴とアプリの設定を含むファイルをインポート、エクスポートできます。</string>
     <string name="backup_import">履歴と設定をインポート</string>
@@ -163,8 +163,8 @@
     <string name="whats_new">新機能</string>
     <string name="whats_new_version">バージョン {0} の新機能</string>
     <string name="help_voice_examples">「この通話を終了して」&#10;「今すぐ写真を撮って」&#10;「私の顔全体が画面に入ったら写真を撮って」&#10;「スクリーンショットを撮って」&#10;「画面が明るくなったら教えて」&#10;「インターネットでこれと似たものが買える場所を調べて」</string>
-    <string name="release_notes">設定に Google 検索を許可する項目が追加されました。この項目をオフにすると、新しい会話で応答が早くなる場合があります。</string>
-    <string name="call_message">Gemini へのメッセージ</string>
+    <string name="release_notes">追加のエコー対策 — その他の会話操作&#10;Google AI Studio でクレジット残高を確認&#10;OpenAI Platform でクレジット残高を確認</string>
+    <string name="call_message">メッセージ</string>
     <string name="call_message_send">送信</string>
     <string name="call_message_error">メッセージを送信できませんでした。</string>
     <string name="call_disable_media">マイクと映像をオフにする</string>
@@ -177,4 +177,9 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="speaker_gemini">Gemini</string>
     <string name="call_shortcut_binding">{0} ({1})</string>
+    <string name="live_model">ライブ会話モデル</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime をインストールしてください。</string>
+    <string name="switch_model">モデルを切り替える</string>
+    <string name="model_switched">モデルを切り替えました</string>
+    <string name="allow_openai_search">OpenAI 検索を許可する</string>
 </resources>

@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Parleu amb Gemini i deixeu que descrigui canvis útils a la vista de la càmera.</string>
     <string name="start_call">Inicia la conversa</string>
-    <string name="shortcut_short">Parleu amb Gemini</string>
+    <string name="shortcut_short">Inicia la conversa</string>
     <string name="settings">Configuració</string>
     <string name="voice_heading">Veu d\'assistent</string>
     <string name="voice_button">Tria la veu (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Permet la cerca de Google</string>
     <string name="api_settings">Clau API</string>
     <string name="key_missing">Introduïu una clau Gemini API per iniciar una conversa.</string>
-    <string name="key_field">Clau Gemini API</string>
+    <string name="key_field">Clau API (Gemini)</string>
     <string name="key_paste">Enganxa la tecla del porta-retalls</string>
-    <string name="key_pasted">Clau enganxada. Seleccioneu Desa la clau per conservar-la.</string>
+    <string name="key_pasted">Clau enganxada.</string>
+    <string name="use_api_key">Fes servir aquesta clau</string>
     <string name="key_clipboard_error">No hi ha cap tecla API al porta-retalls. Copieu la clau de Google AI Studio i torneu-ho a provar.</string>
     <string name="key_remove">Elimina la clau desada</string>
     <string name="key_invalid">Introduïu una clau Gemini API vàlida sense espais.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">S\'ha desat la configuració.</string>
     <string name="settings_save_error">No s\'ha pogut desar la configuració.</string>
     <string name="welcome_title">Benvingut a Proactiview</string>
-    <string name="welcome_description">Proactiview et connecta a Gemini 4 Live. Amb Proactive Video, Gemini pot parlar quan noti un canvi útil a la vista de la càmera encara que no hagi fet cap pregunta. Introduïu la vostra clau Gemini API per començar.</string>
+    <string name="welcome_description">Parla en directe amb Gemini 4 Live o GPT-Live-1.2 i escolta la descripció del que veu la càmera.</string>
     <string name="backup_heading">Còpia de seguretat de dades</string>
     <string name="backup_notice">Pots importar i exportar un fitxer que contingui l\'historial de converses i la configuració de l\'aplicació.</string>
     <string name="backup_import">Importa l\'historial i la configuració</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Baixa</string>
     <string name="shake_sensitivity_standard">Estàndard</string>
     <string name="shake_sensitivity_high">Alt</string>
-    <string name="backup_include_api_key">Incloeu la clau API</string>
+    <string name="backup_include_api_key">Inclou les claus d’API</string>
     <string name="shake_sensitivity_hide">Amaga la sensibilitat de sacsejada</string>
     <string name="open_conversation">Conversa oberta</string>
     <string name="call_photo">Fes una foto</string>
@@ -155,4 +156,16 @@
     <string name="report_error">No s\'ha pogut enviar l\'informe. Comprova la teva connexió i torna-ho a provar.</string>
     <string name="report_unavailable">Els informes no estan disponibles temporalment en aquesta compilació.</string>
     <string name="report_reason_required">Trieu un motiu.</string>
+    <string name="live_model">Model de conversa en directe</string>
+    <string name="switch_model">Canvia de model</string>
+    <string name="model_switched">S’ha canviat de model</string>
+    <string name="allow_openai_search">Permet la cerca de OpenAI</string>
+    <string name="call_volume_up_hold">Mantén premut el botó d’apujar el volum</string>
+    <string name="call_volume_down_hold">Mantén premut el botó d’abaixar el volum</string>
+    <string name="call_send_shortcut_message">Envia un missatge predefinit</string>
+    <string name="call_toggle_microphone">Silencia el micròfon / Activa el micròfon</string>
+    <string name="call_toggle_camera">Enceneu la càmera / Apagueu la càmera</string>
+    <string name="call_capture_view">Fes una foto / captura de pantalla</string>
+    <string name="call_control_on">Encès</string>
+    <string name="call_control_off">Apagat</string>
 </resources>

@@ -11,7 +11,7 @@
     <string name="help_voice">Qo\'ng\'iroq paytida ovozli buyruqlar</string>
     <string name="help_voice_examples">\"Ushbu qo\'ng\'iroqni tugating.\"\n\"Hozir suratga oling.\"\n\"Mening butun yuzim ramkada bo\'lganda suratga oling.\"\n\"Skrinshot oling.\"\n\"Ekran qachon yonadi, menga ayting.\"\n\"Shunday narsalarni qaerdan sotib olishim mumkinligini Internetda qidiring.\"</string>
     <string name="help_voice_light">\"Chiroqni yoqing.\"\n\"Chiroqni o\'chiring.\"</string>
-    <string name="release_notes">Sozlamalar avtomatik saqlanadi. Olingan rasmlarni bosh ekrandan oching.</string>
+    <string name="release_notes">Ovozni oshirish tugmasini bosib turing — Suratga olish / skrinshot\nOvozni pasaytirish tugmasini bosib turing — Suhbatni tugatish\n\nQo\'shimcha aks sado himoyasi — Koʻproq suhbat boshqaruvlari\nGoogle AI Studio kredit balansini tekshiring\nOpenAI Platform kredit balansini tekshiring</string>
     <string name="call_message_open">Xabar yozing</string>
     <string name="call_message">Gemini ga xabar</string>
     <string name="call_message_send">Yuborish</string>

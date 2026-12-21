@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Talaðu við Gemini og láttu það lýsa gagnlegum breytingum á myndavélarsýninni.</string>
     <string name="start_call">Byrjaðu samtal</string>
-    <string name="shortcut_short">Talaðu við Gemini</string>
+    <string name="shortcut_short">Byrjaðu samtal</string>
     <string name="settings">Stillingar</string>
     <string name="voice_heading">Aðstoðarrödd</string>
     <string name="voice_button">Veldu rödd (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Leyfa Google leit</string>
     <string name="api_settings">API lykill</string>
     <string name="key_missing">Sláðu inn Gemini API lykil til að hefja samtal.</string>
-    <string name="key_field">Gemini API lykill</string>
+    <string name="key_field">API lykill (Gemini)</string>
     <string name="key_paste">Límdu lykilinn af klemmuspjaldinu</string>
-    <string name="key_pasted">Lykill límdur. Veldu Vista lykil til að halda honum.</string>
+    <string name="key_pasted">Lykill límdur.</string>
+    <string name="use_api_key">Nota þennan lykil</string>
     <string name="key_clipboard_error">Það er enginn API lykill á klemmuspjaldinu. Afritaðu lykilinn frá Google AI Studio og reyndu aftur.</string>
     <string name="key_remove">Fjarlægðu vistaðan lykil</string>
     <string name="key_invalid">Sláðu inn gildan Gemini API lykil án bils.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Stillingar vistaðar.</string>
     <string name="settings_save_error">Ekki tókst að vista stillingar.</string>
     <string name="welcome_title">Velkomin í Proactiview</string>
-    <string name="welcome_description">Proactiview tengir þig við Gemini 4 Live. Með Proactive Video getur Gemini talað þegar það tekur eftir gagnlegri breytingu á myndavélarsýninni, jafnvel þótt þú hafir ekki spurt spurningar. Sláðu inn Gemini API lykilinn þinn til að byrja.</string>
+    <string name="welcome_description">Talaðu í beinni við Gemini 4 Live eða GPT-Live-1.2 og fáðu lýsingar á því sem myndavélin sér.</string>
     <string name="backup_heading">Gagnaafrit</string>
     <string name="backup_notice">Þú getur flutt inn og flutt út skrá sem inniheldur samtalsferilinn þinn og forritastillingar.</string>
     <string name="backup_import">Flytja inn feril og stillingar</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Lágt</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">Hátt</string>
-    <string name="backup_include_api_key">Láttu API lykilinn fylgja með</string>
+    <string name="backup_include_api_key">Hafa API-lykla með</string>
     <string name="shake_sensitivity_hide">Fela hristingsnæmi</string>
     <string name="open_conversation">Opið samtal</string>
     <string name="call_photo">Taktu mynd</string>
@@ -155,4 +156,16 @@
     <string name="report_error">Ekki tókst að senda skýrsluna. Athugaðu tenginguna þína og reyndu aftur.</string>
     <string name="report_unavailable">Skýrslugerð er tímabundið ekki tiltæk í þessari byggingu.</string>
     <string name="report_reason_required">Veldu ástæðu.</string>
+    <string name="live_model">Líkan fyrir samtöl í rauntíma</string>
+    <string name="switch_model">Skipta um líkan</string>
+    <string name="model_switched">Skipt var um líkan</string>
+    <string name="allow_openai_search">Leyfa OpenAI leit</string>
+    <string name="call_volume_up_hold">Haltu hnappinum til að hækka hljóðstyrk inni</string>
+    <string name="call_volume_down_hold">Haltu hnappinum til að lækka hljóðstyrk inni</string>
+    <string name="call_send_shortcut_message">Senda fyrirfram skrifuð skilaboð</string>
+    <string name="call_toggle_microphone">Slökkva á hljóðnema / Kveikja á hljóðnema</string>
+    <string name="call_toggle_camera">Kveiktu á myndavélinni / Slökktu á myndavélinni</string>
+    <string name="call_capture_view">Taktu mynd / skjáskot</string>
+    <string name="call_control_on">Á</string>
+    <string name="call_control_off">Slökkt</string>
 </resources>

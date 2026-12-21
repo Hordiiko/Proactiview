@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Gemini bilan gaplashing va u kamera ko'rinishidagi foydali o'zgarishlarni tasvirlashiga ruxsat bering.</string>
     <string name="start_call">Suhbatni boshlang</string>
-    <string name="shortcut_short">Gemini bilan gaplashing</string>
+    <string name="shortcut_short">Suhbatni boshlang</string>
     <string name="settings">Sozlamalar</string>
     <string name="voice_heading">Yordamchi ovozi</string>
     <string name="voice_button">Ovozni tanlang ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google qidiruviga ruxsat bering</string>
     <string name="api_settings">API kaliti</string>
     <string name="key_missing">Suhbatni boshlash uchun Gemini API kalitini kiriting.</string>
-    <string name="key_field">Gemini API kaliti</string>
+    <string name="key_field">API kaliti (Gemini)</string>
     <string name="key_paste">Kalitni vaqtinchalik xotiradan joylang</string>
     <string name="key_pasted">Kalit joylashtirildi. Saqlash uchun kalitni saqlashni tanlang.</string>
     <string name="key_clipboard_error">Buferda API tugmasi yo'q. Kalitni Google AI Studio dan nusxa oling va qayta urinib ko'ring.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Assistent ovozi saqlandi.</string>
     <string name="settings_saved">Sozlamalar saqlandi.</string>
     <string name="welcome_title">Proactiview ga xush kelibsiz</string>
-    <string name="welcome_description">Proactiview sizni Gemini 4 Live ga ulaydi. Proactive Video yordamida Gemini siz savol bermagan bo'lsangiz ham kamera ko'rinishidagi foydali o'zgarishlarni sezganda gapira oladi. Boshlash uchun Gemini API kalitingizni kiriting.</string>
+    <string name="welcome_description">Gemini 4 Live yoki GPT-Live-1.2 bilan jonli suhbatlashing va kamera koʻrayotgan narsalar tavsifini tinglang.</string>
     <string name="backup_heading">Ma'lumotlarni zaxiralash</string>
     <string name="backup_notice">Siz suhbatlar tarixi va ilova sozlamalarini o'z ichiga olgan faylni import qilishingiz va eksport qilishingiz mumkin.</string>
     <string name="backup_import">Import tarixi va sozlamalari</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Tinish belgisi</string>
     <string name="settings_unsaved">Sozlamalarga kiritilgan oʻzgarishlar saqlansinmi?</string>
     <string name="settings_discard">O'zgarishlarni bekor qiling</string>
-    <string name="backup_include_api_key">API kalitini qo'shing</string>
+    <string name="backup_include_api_key">API kalitlarini qo‘shish</string>
     <string name="call_photo">Suratga olish</string>
     <string name="call_photo_failed">Suratga olinmadi.</string>
     <string name="call_shortcut_photo_global">Boshqa ilova faol boʻlsa, surat yorligʻiga ruxsat bering</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Nima yangiliklar</string>
     <string name="whats_new_version">{0}-da nima yangiliklar</string>
     <string name="help_voice_examples">"Ushbu qo'ng'iroqni tugating."&#10;"Hozir suratga oling."&#10;"Mening butun yuzim ramkada bo'lganda suratga oling."&#10;"Skrinshot oling."&#10;"Ekran qachon yonadi, menga ayting."&#10;"Shunday narsalarni qaerdan sotib olishim mumkinligini Internetda qidiring."</string>
-    <string name="release_notes">Sozlamalar endi Google qidiruviga ruxsat berishni oʻz ichiga oladi. Ushbu parametrni oʻchirib qoʻysangiz, yangi suhbatlarda tezroq javob olishingiz mumkin.</string>
-    <string name="call_message">Gemini ga xabar</string>
+    <string name="release_notes">Qo'shimcha aks sado himoyasi — Koʻproq suhbat boshqaruvlari&#10;Google AI Studio kredit balansini tekshiring&#10;OpenAI Platform kredit balansini tekshiring</string>
+    <string name="call_message">Xabar</string>
     <string name="call_message_send">Yuborish</string>
     <string name="call_message_error">Xabarni jo‘natib bo‘lmadi.</string>
     <string name="call_disable_media">Mikrofon va videoni o'chiring</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Muallif: {0}</string>
     <string name="settings_email_label">Email:</string>
     <string name="settings_email_error">Elektron pochta ilovasini ochib bo‘lmadi.</string>
+    <string name="live_model">Jonli suhbat modeli</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime’ni o‘rnating.</string>
+    <string name="switch_model">Modelni almashtirish</string>
+    <string name="model_switched">Model almashtirildi</string>
+    <string name="allow_openai_search">OpenAI qidiruviga ruxsat bering</string>
 </resources>

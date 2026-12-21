@@ -2,7 +2,7 @@
 <resources>
     <string name="home_description">Rozmawiaj z Gemini i słuchaj opisów istotnych zmian w obrazie z kamery.</string>
     <string name="start_call">Rozpocznij rozmowę</string>
-    <string name="shortcut_short">Rozmowa z Gemini</string>
+    <string name="shortcut_short">Rozpocznij rozmowę</string>
     <string name="settings">Ustawienia</string>
     <string name="voice_heading">Głos asystenta</string>
     <string name="voice_button">Wybierz głos ({0})</string>
@@ -16,7 +16,7 @@
     <string name="allow_google_search">Zezwalaj na wyszukiwanie w Google</string>
     <string name="api_settings">Klucz API</string>
     <string name="key_missing">Wprowadź klucz API Gemini, aby rozpocząć rozmowę.</string>
-    <string name="key_field">Klucz API Gemini</string>
+    <string name="key_field">Klucz API (Gemini)</string>
     <string name="key_paste">Wklej klucz ze schowka</string>
     <string name="key_pasted">Klucz został wklejony. Wybierz Zapisz klucz, aby go zachować.</string>
     <string name="key_clipboard_error">W schowku nie ma klucza API. Skopiuj klucz z Google AI Studio i spróbuj ponownie.</string>
@@ -61,7 +61,7 @@
     <string name="call_closed">Gemini zakończyło rozmowę.</string>
     <string name="call_network_error">Utracono połączenie z Gemini. Sprawdź połączenie z internetem i spróbuj ponownie.</string>
     <string name="call_api_error">Gemini odrzuciło połączenie. Sprawdź klucz API i jego dostęp do Gemini 4 Live.</string>
-    <string name="call_quota_error">Wyczerpano limit żądań Gemini API. Sprawdź limity projektu w Google AI Studio.</string>
+    <string name="call_quota_error">Brak dostępnych środków API lub osiągnięto limit użycia. Sprawdź saldo, rozliczenia i limity projektu u wybranego dostawcy, a następnie spróbuj ponownie.</string>
     <string name="call_audio_error">Odtwarzanie dźwięku jest niedostępne na tym urządzeniu.</string>
     <string name="call_timeout">Gemini nie odpowiedziało na czas. Spróbuj ponownie.</string>
     <string name="mic_mute">Wycisz mikrofon</string>
@@ -83,7 +83,7 @@
     <string name="speaker_user">Ty</string>
     <string name="transcript_line">{0}: {1}</string>
     <string name="prompt_language">pl</string>
-    <string name="system_prompt">Instrukcja systemowa Gemini</string>
+    <string name="system_prompt">Instrukcja systemowa</string>
     <string name="edit_system_prompt">Edytuj instrukcję systemową</string>
     <string name="reset_system_prompt">Przywróć domyślną</string>
     <string name="system_prompt_saved">Instrukcja systemowa została zapisana dla tego języka.</string>
@@ -100,7 +100,7 @@
     <string name="voice_saved">Zapisano głos asystenta.</string>
     <string name="settings_saved">Ustawienia zapisane.</string>
     <string name="welcome_title">Witaj w Proactiview</string>
-    <string name="welcome_description">Proactiview łączy Cię z Gemini 4 Live. Dzięki Proactive Video Gemini może samodzielnie opisać istotną zmianę w obrazie z kamery, nawet gdy o nic nie pytasz. Aby zacząć, wprowadź klucz API Gemini.</string>
+    <string name="welcome_description">Rozmawiaj na żywo z Gemini 4 Live lub GPT-Live-1.2 i słuchaj opisów tego, co widzi kamera. Dzięki Proactive Video Gemini może samodzielnie opisać istotną zmianę w obrazie, nawet gdy o nic nie pytasz.</string>
     <string name="backup_heading">Kopia danych</string>
     <string name="backup_notice">Możesz zaimportować oraz wyeksportować plik zawierający historię rozmów i ustawienia aplikacji.</string>
     <string name="backup_import">Zaimportuj historię i ustawienia</string>
@@ -140,7 +140,7 @@
     <string name="key_punctuation">Klawisz znaku interpunkcyjnego</string>
     <string name="settings_unsaved">Czy zapisać zmiany w ustawieniach?</string>
     <string name="settings_discard">Odrzuć zmiany</string>
-    <string name="backup_include_api_key">Dołącz klucz API</string>
+    <string name="backup_include_api_key">Dołącz klucze API</string>
     <string name="call_photo">Zrób zdjęcie</string>
     <string name="call_photo_failed">Nie udało się zrobić zdjęcia.</string>
     <string name="call_shortcut_photo_global">Skrót robienia zdjęcia działa także w innych aplikacjach</string>
@@ -163,8 +163,8 @@
     <string name="whats_new">Co nowego</string>
     <string name="whats_new_version">Co nowego w wersji {0}</string>
     <string name="help_voice_examples">„Zakończ rozmowę”.&#10;„Zrób zdjęcie teraz”.&#10;„Zrób zdjęcie, gdy cała moja twarz będzie w kadrze”.&#10;„Zrób zrzut ekranu”.&#10;„Daj znać, kiedy ekran się rozjaśni”.&#10;„Zobacz w internecie, gdzie mogę kupić coś takiego”.</string>
-    <string name="release_notes">W ustawieniach jest teraz opcja „Zezwalaj na wyszukiwanie w Google”. Jej wyłączenie może przyspieszyć otrzymywanie odpowiedzi w nowych rozmowach.</string>
-    <string name="call_message">Wiadomość do Gemini</string>
+    <string name="release_notes">Obok wypełnionych pól kluczy API znajdziesz linki do salda Gemini i OpenAI. Dodatkową ochronę przed echem możesz przełączyć w trakcie rozmowy. Ekran główny przedstawia oba modele.</string>
+    <string name="call_message">Wiadomość</string>
     <string name="call_message_send">Wyślij</string>
     <string name="call_message_error">Nie udało się wysłać wiadomości.</string>
     <string name="call_disable_media">Wyłącz mikrofon i obraz</string>
@@ -177,4 +177,9 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="speaker_gemini">Gemini</string>
     <string name="call_shortcut_binding">{0} ({1})</string>
+    <string name="live_model">Model rozmowy na żywo</string>
+    <string name="openai_runtime_required">Zainstaluj Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Przełącz model</string>
+    <string name="model_switched">Przełączono model</string>
+    <string name="allow_openai_search">Zezwalaj OpenAI na wyszukiwanie w internecie</string>
 </resources>

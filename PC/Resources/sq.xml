@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Flisni me Gemini dhe lëreni të përshkruajë ndryshime të dobishme në pamjen e kamerës.</string>
     <string name="start_call">Filloni bisedën</string>
-    <string name="shortcut_short">Bisedoni me Gemini</string>
+    <string name="shortcut_short">Filloni bisedën</string>
     <string name="settings">Cilësimet</string>
     <string name="voice_heading">Zëri i asistentit</string>
     <string name="voice_button">Zgjidh zërin ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Lejo Kërkimin në Google</string>
     <string name="api_settings">Çelësi API</string>
     <string name="key_missing">Futni një çelës Gemini API për të filluar një bisedë.</string>
-    <string name="key_field">Gemini Çelësi API</string>
+    <string name="key_field">Çelësi API (Gemini)</string>
     <string name="key_paste">Ngjit tastin nga kujtesa</string>
     <string name="key_pasted">Çelësi i ngjitur. Zgjidhni tastin Ruaj për ta mbajtur atë.</string>
     <string name="key_clipboard_error">Nuk ka asnjë çelës API në kujtesën e fragmenteve. Kopjo çelësin nga Google AI Studio dhe provo sërish.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Zëri i "Asistentit" u ruajt.</string>
     <string name="settings_saved">Cilësimet u ruajtën.</string>
     <string name="welcome_title">Mirë se vini në Proactiview</string>
-    <string name="welcome_description">Proactiview ju lidh me Gemini 4 Live. Me Video Proaktive, Gemini mund të flasë kur vëren një ndryshim të dobishëm në pamjen e kamerës edhe nëse nuk keni bërë një pyetje. Futni çelësin tuaj Gemini API për të filluar.</string>
+    <string name="welcome_description">Bisedo në kohë reale me Gemini 4 Live ose GPT-Live-1.2 dhe dëgjo përshkrime të asaj që sheh kamera.</string>
     <string name="backup_heading">Rezervimi i të dhënave</string>
     <string name="backup_notice">Mund të importoni dhe eksportoni një skedar që përmban historikun tuaj të bisedave dhe cilësimet e aplikacionit.</string>
     <string name="backup_import">Historiku dhe cilësimet e importit</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Çelësi i pikësimit</string>
     <string name="settings_unsaved">Të ruhen ndryshimet në cilësime?</string>
     <string name="settings_discard">Hiq ndryshimet</string>
-    <string name="backup_include_api_key">Përfshini çelësin API</string>
+    <string name="backup_include_api_key">Përfshi çelësat API</string>
     <string name="call_photo">Bëj foto</string>
     <string name="call_photo_failed">Fotografia nuk mund të bëhej.</string>
     <string name="call_shortcut_photo_global">Lejo shkurtoren e fotografisë kur një aplikacion tjetër është aktiv</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Çfarë ka të re</string>
     <string name="whats_new_version">Çfarë ka të re në {0}</string>
     <string name="help_voice_examples">"Përfundoni këtë telefonatë."&#10;"Bëni një foto tani."&#10;"Bëni një foto kur e gjithë fytyra ime është në kornizë."&#10;"Bëni një pamje nga ekrani."&#10;"Më thuaj kur të ndizet ekrani."&#10;"Kërko në ueb se ku mund të blej diçka të tillë."</string>
-    <string name="release_notes">Cilësimet tani përfshijnë Lejo kërkimin në Google. Çaktivizimi i këtij opsioni mund t'ju ndihmojë të merrni më shpejt përgjigje në bisedat e reja.</string>
-    <string name="call_message">Mesazh Gemini</string>
+    <string name="release_notes">Mbrojtje shtesë nga jehona — Më shumë kontrolle bisedash&#10;Kontrolloni gjendjen e kredisë në Google AI Studio&#10;Kontrolloni gjendjen e kredisë në OpenAI Platform</string>
+    <string name="call_message">Mesazh</string>
     <string name="call_message_send">Dërgo</string>
     <string name="call_message_error">Mesazhi nuk mund të dërgohej.</string>
     <string name="call_disable_media">Fik mikrofonin dhe videon</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Krijuar nga: {0}</string>
     <string name="settings_email_label">Email:</string>
     <string name="settings_email_error">Një aplikacion emaili nuk mund të hapej.</string>
+    <string name="live_model">Modeli i bisedës në kohë reale</string>
+    <string name="openai_runtime_required">Instalo Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Ndërro modelin</string>
+    <string name="model_switched">Modeli u ndërrua</string>
+    <string name="allow_openai_search">Lejo Kërkimin në OpenAI</string>
 </resources>

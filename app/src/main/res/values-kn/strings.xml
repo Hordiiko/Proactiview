@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini ಗೆ ಮಾತನಾಡಿ ಮತ್ತು ಕ್ಯಾಮರಾ ವೀಕ್ಷಣೆಯಲ್ಲಿ ಉಪಯುಕ್ತ ಬದಲಾವಣೆಗಳನ್ನು ವಿವರಿಸಲು ಅವಕಾಶ ಮಾಡಿಕೊಡಿ.</string>
     <string name="start_call">ಸಂಭಾಷಣೆಯನ್ನು ಪ್ರಾರಂಭಿಸಿ</string>
-    <string name="shortcut_short">Gemini ಗೆ ಮಾತನಾಡಿ</string>
+    <string name="shortcut_short">ಸಂಭಾಷಣೆಯನ್ನು ಪ್ರಾರಂಭಿಸಿ</string>
     <string name="settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
     <string name="voice_heading">ಸಹಾಯಕ ಧ್ವನಿ</string>
     <string name="voice_button">ಧ್ವನಿಯನ್ನು ಆರಿಸಿ (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Google ಹುಡುಕಾಟವನ್ನು ಅನುಮತಿಸಿ</string>
     <string name="api_settings">API ಕೀ</string>
     <string name="key_missing">ಸಂಭಾಷಣೆಯನ್ನು ಪ್ರಾರಂಭಿಸಲು Gemini API ಕೀಯನ್ನು ನಮೂದಿಸಿ.</string>
-    <string name="key_field">Gemini API ಕೀ</string>
+    <string name="key_field">API ಕೀ (Gemini)</string>
     <string name="key_paste">ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ನಿಂದ ಕೀಲಿಯನ್ನು ಅಂಟಿಸಿ</string>
-    <string name="key_pasted">ಕೀ ಅಂಟಿಸಲಾಗಿದೆ. ಅದನ್ನು ಇರಿಸಿಕೊಳ್ಳಲು ಉಳಿಸು ಕೀಲಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="key_pasted">ಕೀ ಅಂಟಿಸಲಾಗಿದೆ.</string>
+    <string name="use_api_key">ಈ ಕೀಲಿಯನ್ನು ಬಳಸಿ</string>
     <string name="key_clipboard_error">ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ನಲ್ಲಿ API ಕೀ ಇಲ್ಲ. Google AI Studio ನಿಂದ ಕೀಲಿಯನ್ನು ನಕಲಿಸಿ ಮತ್ತು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
     <string name="key_remove">ಉಳಿಸಿದ ಕೀಲಿಯನ್ನು ತೆಗೆದುಹಾಕಿ</string>
     <string name="key_invalid">ಸ್ಥಳಾವಕಾಶವಿಲ್ಲದೆ ಮಾನ್ಯವಾದ Gemini API ಕೀಯನ್ನು ನಮೂದಿಸಿ.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಉಳಿಸಲಾಗಿದೆ.</string>
     <string name="settings_save_error">ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಉಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</string>
     <string name="welcome_title">Proactiview ಗೆ ಸುಸ್ವಾಗತ</string>
-    <string name="welcome_description">Proactiview ನಿಮ್ಮನ್ನು Gemini 4 ಲೈವ್‌ಗೆ ಸಂಪರ್ಕಿಸುತ್ತದೆ. ಪ್ರೊಆಕ್ಟಿವ್ ವೀಡಿಯೊದೊಂದಿಗೆ, Gemini ನೀವು ಪ್ರಶ್ನೆಯನ್ನು ಕೇಳದಿದ್ದರೂ ಸಹ ಕ್ಯಾಮರಾ ವೀಕ್ಷಣೆಯಲ್ಲಿ ಉಪಯುಕ್ತ ಬದಲಾವಣೆಯನ್ನು ಗಮನಿಸಿದಾಗ ಮಾತನಾಡಬಹುದು. ಪ್ರಾರಂಭಿಸಲು ನಿಮ್ಮ Gemini API ಕೀಯನ್ನು ನಮೂದಿಸಿ.</string>
+    <string name="welcome_description">Gemini 4 Live ಅಥವಾ GPT-Live-1.2 ಜೊತೆಗೆ ನೇರವಾಗಿ ಮಾತನಾಡಿ ಮತ್ತು ಕ್ಯಾಮೆರಾ ನೋಡುತ್ತಿರುವುದರ ವಿವರಣೆಗಳನ್ನು ಕೇಳಿ.</string>
     <string name="backup_heading">ಡೇಟಾ ಬ್ಯಾಕಪ್</string>
     <string name="backup_notice">ನಿಮ್ಮ ಸಂಭಾಷಣೆ ಇತಿಹಾಸ ಮತ್ತು ಅಪ್ಲಿಕೇಶನ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಹೊಂದಿರುವ ಫೈಲ್ ಅನ್ನು ನೀವು ಆಮದು ಮಾಡಿಕೊಳ್ಳಬಹುದು ಮತ್ತು ರಫ್ತು ಮಾಡಬಹುದು.</string>
     <string name="backup_import">ಇತಿಹಾಸ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಆಮದು ಮಾಡಿ</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">ಕಡಿಮೆ</string>
     <string name="shake_sensitivity_standard">ಪ್ರಮಾಣಿತ</string>
     <string name="shake_sensitivity_high">ಹೆಚ್ಚು</string>
-    <string name="backup_include_api_key">API ಕೀಯನ್ನು ಸೇರಿಸಿ</string>
+    <string name="backup_include_api_key">API ಕೀಲಿಗಳನ್ನು ಸೇರಿಸಿ</string>
     <string name="shake_sensitivity_hide">ಶೇಕ್ ಸೂಕ್ಷ್ಮತೆಯನ್ನು ಮರೆಮಾಡಿ</string>
     <string name="open_conversation">ಸಂಭಾಷಣೆಯನ್ನು ತೆರೆಯಿರಿ</string>
     <string name="call_photo">ಫೋಟೋ ತೆಗೆಯಿರಿ</string>
@@ -155,4 +156,16 @@
     <string name="report_error">ವರದಿ ಕಳುಹಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ ಹಾಗೂ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
     <string name="report_unavailable">ಈ ನಿರ್ಮಾಣದಲ್ಲಿ ವರದಿ ಮಾಡುವಿಕೆಯು ತಾತ್ಕಾಲಿಕವಾಗಿ ಲಭ್ಯವಿಲ್ಲ.</string>
     <string name="report_reason_required">ಒಂದು ಕಾರಣವನ್ನು ಆರಿಸಿ.</string>
+    <string name="live_model">ನೇರ ಸಂಭಾಷಣೆಯ ಮಾದರಿ</string>
+    <string name="switch_model">ಮಾದರಿಯನ್ನು ಬದಲಿಸಿ</string>
+    <string name="model_switched">ಮಾದರಿಯನ್ನು ಬದಲಿಸಲಾಗಿದೆ</string>
+    <string name="allow_openai_search">OpenAI ಹುಡುಕಾಟವನ್ನು ಅನುಮತಿಸಿ</string>
+    <string name="call_volume_up_hold">ಧ್ವನಿ ಹೆಚ್ಚಿಸುವ ಗುಂಡಿಯನ್ನು ಒತ್ತಿಹಿಡಿಯಿರಿ</string>
+    <string name="call_volume_down_hold">ಧ್ವನಿ ಕಡಿಮೆ ಮಾಡುವ ಗುಂಡಿಯನ್ನು ಒತ್ತಿಹಿಡಿಯಿರಿ</string>
+    <string name="call_send_shortcut_message">ಮೊದಲೇ ಬರೆದ ಸಂದೇಶ ಕಳುಹಿಸಿ</string>
+    <string name="call_toggle_microphone">ಮೈಕ್ರೊಫೋನ್ ಅನ್ನು ಮ್ಯೂಟ್ ಮಾಡಿ / ಮೈಕ್ರೊಫೋನ್ ಅನ್ನು ಅನ್‌ಮ್ಯೂಟ್ ಮಾಡಿ</string>
+    <string name="call_toggle_camera">ಕ್ಯಾಮರಾ ಆನ್ ಮಾಡಿ / ಕ್ಯಾಮರಾ ಆಫ್ ಮಾಡಿ</string>
+    <string name="call_capture_view">ಫೋಟೋ ತೆಗೆಯಿರಿ / ಸ್ಕ್ರೀನ್ಶಾಟ್</string>
+    <string name="call_control_on">ಆನ್</string>
+    <string name="call_control_off">ಆಫ್</string>
 </resources>

@@ -11,7 +11,7 @@
     <string name="help_voice">Ahots-aginduak dei batean zehar</string>
     <string name="help_voice_examples">\"Amaitu dei hau\".\n\"Atera argazki bat orain\".\n\"Atera argazki bat nire aurpegi osoa markoan dagoenean\".\n\"Hartu pantaila-argazkia\".\n\"Esadazu pantaila noiz pizten den\".\n\"Bilatu sarean non erosi dezakedan horrelako zerbait\".</string>
     <string name="help_voice_light">\"Piztu linterna.\"\n\"Itzali linterna.\"</string>
-    <string name="release_notes">Ezarpenak automatikoki gordetzen dira. Ireki hartutako irudiak hasierako pantailatik.</string>
+    <string name="release_notes">Eduki sakatuta bolumena igotzeko botoia — Atera argazkia / pantaila-argazkia\nEduki sakatuta bolumena jaisteko botoia — Amaitu elkarrizketa\n\nOihartzunaren babes gehigarria — Elkarrizketa-kontrol gehiago\nEgiaztatu kreditu-saldoa Google AI Studio-n\nEgiaztatu kreditu-saldoa OpenAI Platform-n</string>
     <string name="call_message_open">Idatzi mezu bat</string>
     <string name="call_message">Gemini-ri mezua</string>
     <string name="call_message_send">Bidali</string>

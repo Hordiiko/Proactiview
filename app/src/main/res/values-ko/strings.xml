@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini와 대화하여 카메라 뷰의 유용한 변경 사항을 설명하게 하세요.</string>
     <string name="start_call">대화 시작</string>
-    <string name="shortcut_short">Gemini와 대화하세요</string>
+    <string name="shortcut_short">대화 시작</string>
     <string name="settings">설정</string>
     <string name="voice_heading">어시스턴트 음성</string>
     <string name="voice_button">음성 선택(%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Google 검색 허용</string>
     <string name="api_settings">API 키</string>
     <string name="key_missing">대화를 시작하려면 Gemini API 키를 입력하세요.</string>
-    <string name="key_field">Gemini API 키</string>
+    <string name="key_field">API 키 (Gemini)</string>
     <string name="key_paste">클립보드에서 키 붙여넣기</string>
-    <string name="key_pasted">키를 붙여넣었습니다. 키를 유지하려면 저장 키를 선택하세요.</string>
+    <string name="key_pasted">키를 붙여넣었습니다.</string>
+    <string name="use_api_key">이 키 사용</string>
     <string name="key_clipboard_error">클립보드에 API 키가 없습니다. Google AI Studio에서 키를 복사하고 다시 시도하세요.</string>
     <string name="key_remove">저장된 키 삭제</string>
     <string name="key_invalid">공백 없이 유효한 Gemini API 키를 입력하세요.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">설정이 저장되었습니다.</string>
     <string name="settings_save_error">설정을 저장할 수 없습니다.</string>
     <string name="welcome_title">Proactiview에 오신 것을 환영합니다</string>
-    <string name="welcome_description">Proactiview는 Gemini 4 Live에 연결됩니다. Proactive Video를 사용하면 Gemini는 사용자가 질문하지 않은 경우에도 카메라 보기에서 유용한 변화를 발견하면 말할 수 있습니다. 시작하려면 Gemini API 키를 입력하세요.</string>
+    <string name="welcome_description">Gemini 4 Live 또는 GPT-Live-1.2와 실시간으로 대화하고 카메라에 보이는 장면에 대한 설명을 들어 보세요.</string>
     <string name="backup_heading">데이터 백업</string>
     <string name="backup_notice">대화 기록과 앱 설정이 포함된 파일을 가져오고 내보낼 수 있습니다.</string>
     <string name="backup_import">가져오기 기록 및 설정</string>
@@ -155,4 +156,16 @@
     <string name="report_error">보고서를 보낼 수 없습니다. 연결을 확인하고 다시 시도하세요.</string>
     <string name="report_unavailable">이 빌드에서는 보고를 일시적으로 사용할 수 없습니다.</string>
     <string name="report_reason_required">이유를 선택하세요.</string>
+    <string name="live_model">실시간 대화 모델</string>
+    <string name="switch_model">모델 전환</string>
+    <string name="model_switched">모델이 전환되었습니다</string>
+    <string name="allow_openai_search">OpenAI 검색 허용</string>
+    <string name="call_volume_up_hold">음량 높이기 버튼 길게 누르기</string>
+    <string name="call_volume_down_hold">음량 낮추기 버튼 길게 누르기</string>
+    <string name="call_send_shortcut_message">미리 작성한 메시지 보내기</string>
+    <string name="call_toggle_microphone">마이크 음소거 / 마이크 음소거 해제</string>
+    <string name="call_toggle_camera">카메라 켜기 / 카메라 끄기</string>
+    <string name="call_capture_view">사진 찍기 / 스크린샷</string>
+    <string name="call_control_on">~에</string>
+    <string name="call_control_off">끄다</string>
 </resources>

@@ -1,29 +1,29 @@
 package pl.proactivelive.app;
 
-final class StartupLowLight {
+final class CameraLowLight {
+    enum Decision { SEND, HOLD, ENABLE }
+
     private static final long EXPOSURE_SETTLE_MS = 1_000;
-    private static final long STARTUP_WINDOW_MS = 5_000;
     private static final int GRID = 12;
     private static final int DARK_LUMA = 35;
     private long firstFrameAt = -1;
     private int darkFrames;
-    private boolean finished;
+    private boolean attempted;
 
-    boolean shouldTurnOn(byte[] luminance, int width, int height, long capturedAt) {
-        if (finished) return false;
+    Decision observe(boolean dark, long capturedAt) {
         if (firstFrameAt < 0) firstFrameAt = capturedAt;
-        long elapsed = capturedAt - firstFrameAt;
-        if (elapsed < EXPOSURE_SETTLE_MS) return false;
-        if (elapsed > STARTUP_WINDOW_MS || !isVeryDark(luminance, width, height)) {
-            finished = true;
-            return false;
+        if (!dark) {
+            darkFrames = 0;
+            attempted = false;
+            return Decision.SEND;
         }
-        if (++darkFrames < 2) return false;
-        finished = true;
-        return true;
+        if (attempted) return Decision.SEND;
+        if (capturedAt - firstFrameAt < EXPOSURE_SETTLE_MS || ++darkFrames < 2) return Decision.HOLD;
+        attempted = true;
+        return Decision.ENABLE;
     }
 
-    private static boolean isVeryDark(byte[] luminance, int width, int height) {
+    static boolean isVeryDark(byte[] luminance, int width, int height) {
         int dark = 0;
         for (int row = 0; row < GRID; row++) {
             int rowOffset = ((2 * row + 1) * height / (2 * GRID)) * width;

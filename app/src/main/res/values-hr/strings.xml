@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Razgovarajte sa Gemini i neka vam opiše korisne promjene u prikazu kamere.</string>
     <string name="start_call">Započni razgovor</string>
-    <string name="shortcut_short">Razgovarajte sa Gemini</string>
+    <string name="shortcut_short">Započni razgovor</string>
     <string name="settings">Postavke</string>
     <string name="voice_heading">Glas pomoćnika</string>
     <string name="voice_button">Odaberite glas (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Dopusti Google pretraživanje</string>
     <string name="api_settings">Ključ API</string>
     <string name="key_missing">Unesite ključ Gemini API za početak razgovora.</string>
-    <string name="key_field">Gemini API ključ</string>
+    <string name="key_field">Ključ API (Gemini)</string>
     <string name="key_paste">Zalijepi ključ iz međuspremnika</string>
-    <string name="key_pasted">Ključ zalijepljen. Odaberite Spremi ključ da biste ga zadržali.</string>
+    <string name="key_pasted">Ključ zalijepljen.</string>
+    <string name="use_api_key">Upotrijebi ovaj ključ</string>
     <string name="key_clipboard_error">U međuspremniku nema ključa API. Kopirajte ključ iz Google AI Studio i pokušajte ponovno.</string>
     <string name="key_remove">Ukloni spremljeni ključ</string>
     <string name="key_invalid">Unesite važeći ključ Gemini API bez razmaka.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Postavke su spremljene.</string>
     <string name="settings_save_error">Nije moguće spremiti postavke.</string>
     <string name="welcome_title">Dobrodošli u Proactiview</string>
-    <string name="welcome_description">Proactiview vas povezuje sa Gemini 4 Live. Uz Proactive Video, Gemini može govoriti kada primijeti korisnu promjenu u prikazu kamere čak i ako niste postavili pitanje. Unesite svoj Gemini API ključ za početak.</string>
+    <string name="welcome_description">Razgovarajte uživo s Gemini 4 Live ili GPT-Live-1.2 i slušajte opise onoga što kamera vidi.</string>
     <string name="backup_heading">Sigurnosna kopija podataka</string>
     <string name="backup_notice">Možete uvesti i izvesti datoteku koja sadrži vašu povijest razgovora i postavke aplikacije.</string>
     <string name="backup_import">Uvoz povijesti i postavki</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Niska</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">Visoko</string>
-    <string name="backup_include_api_key">Uključite ključ API</string>
+    <string name="backup_include_api_key">Uključi API ključeve</string>
     <string name="shake_sensitivity_hide">Sakrij osjetljivost na potresanje</string>
     <string name="open_conversation">Otvoren razgovor</string>
     <string name="call_photo">Snimite fotografiju</string>
@@ -155,4 +156,16 @@
     <string name="report_error">Izvješće nije bilo moguće poslati. Provjerite vezu i pokušajte ponovno.</string>
     <string name="report_unavailable">Izvješćivanje je privremeno nedostupno u ovoj verziji.</string>
     <string name="report_reason_required">Odaberite razlog.</string>
+    <string name="live_model">Model za razgovor uživo</string>
+    <string name="switch_model">Promijeni model</string>
+    <string name="model_switched">Model je promijenjen</string>
+    <string name="allow_openai_search">Dopusti OpenAI pretraživanje</string>
+    <string name="call_volume_up_hold">Zadržite tipku za pojačavanje zvuka</string>
+    <string name="call_volume_down_hold">Zadržite tipku za stišavanje zvuka</string>
+    <string name="call_send_shortcut_message">Pošalji unaprijed pripremljenu poruku</string>
+    <string name="call_toggle_microphone">Isključi mikrofon / Uključi mikrofon</string>
+    <string name="call_toggle_camera">Uključi kameru / Isključite kameru</string>
+    <string name="call_capture_view">Snimite fotografiju / snimka zaslona</string>
+    <string name="call_control_on">Na</string>
+    <string name="call_control_off">Isključeno</string>
 </resources>

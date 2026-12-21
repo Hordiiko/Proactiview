@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Vugana na Gemini hanyuma ureke isobanure impinduka zingirakamaro muburyo bwa kamera.</string>
     <string name="start_call">Tangira ikiganiro</string>
-    <string name="shortcut_short">Vugana na Gemini</string>
+    <string name="shortcut_short">Tangira ikiganiro</string>
     <string name="settings">Igenamiterere</string>
     <string name="voice_heading">Ijwi ryungirije</string>
     <string name="voice_button">Hitamo ijwi (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Emerera Gushakisha Google</string>
     <string name="api_settings">Urufunguzo rwa API</string>
     <string name="key_missing">Injira urufunguzo rwa Gemini API kugirango utangire ikiganiro.</string>
-    <string name="key_field">Gemini API urufunguzo</string>
+    <string name="key_field">Urufunguzo rwa API (Gemini)</string>
     <string name="key_paste">Shyira urufunguzo muri clip clip</string>
-    <string name="key_pasted">Urufunguzo rwanditse. Hitamo Kubika urufunguzo kugirango ubigumane.</string>
+    <string name="key_pasted">Urufunguzo rwometse.</string>
+    <string name="use_api_key">Koresha uru rufunguzo</string>
     <string name="key_clipboard_error">Nta rufunguzo rwa API muri clip clip. Gukoporora urufunguzo muri Google AI Studio hanyuma ugerageze.</string>
     <string name="key_remove">Kuraho urufunguzo rwabitswe</string>
     <string name="key_invalid">Injira urufunguzo rwa Gemini API rudafite umwanya.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Igenamiterere ryabitswe.</string>
     <string name="settings_save_error">Ntushobora kubika igenamiterere.</string>
     <string name="welcome_title">Murakaza neza kuri Proactiview</string>
-    <string name="welcome_description">Proactiview iguhuza na Gemini 4 Live. Hamwe na Video ikora, Gemini irashobora kuvuga mugihe ibonye impinduka zingirakamaro muburyo bwa kamera nubwo utabajije ikibazo. Injira urufunguzo rwa Gemini API kugirango utangire.</string>
+    <string name="welcome_description">Ganira ako kanya na Gemini 4 Live cyangwa GPT-Live-1.2 maze wumve ibisobanuro by\'ibyo kamera ibona.</string>
     <string name="backup_heading">Kubika amakuru</string>
     <string name="backup_notice">Urashobora gutumiza no kohereza hanze dosiye ikubiyemo amateka y\'ibiganiro byawe hamwe nigenamiterere rya porogaramu.</string>
     <string name="backup_import">Kuzana amateka nigenamiterere</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Hasi</string>
     <string name="shake_sensitivity_standard">Bisanzwe</string>
     <string name="shake_sensitivity_high">Hejuru</string>
-    <string name="backup_include_api_key">Shyiramo urufunguzo rwa API</string>
+    <string name="backup_include_api_key">Shyiramo imfunguzo za API</string>
     <string name="shake_sensitivity_hide">Hisha ibyiyumvo bya shake</string>
     <string name="open_conversation">Fungura ikiganiro</string>
     <string name="call_photo">Fata ifoto</string>
@@ -155,4 +156,16 @@
     <string name="report_error">Raporo ntishobora koherezwa. Reba aho uhurira hanyuma ugerageze.</string>
     <string name="report_unavailable">Raporo ntishobora kuboneka byigihe gito muriyi nyubako.</string>
     <string name="report_reason_required">Hitamo impamvu.</string>
+    <string name="live_model">Moderi y\'ikiganiro ako kanya</string>
+    <string name="switch_model">Hindura modeli</string>
+    <string name="model_switched">Modeli yahinduwe</string>
+    <string name="allow_openai_search">Emerera Gushakisha OpenAI</string>
+    <string name="call_volume_up_hold">Komeza ukande buto yo kongera ijwi</string>
+    <string name="call_volume_down_hold">Komeza ukande buto yo kugabanya ijwi</string>
+    <string name="call_send_shortcut_message">Ohereza ubutumwa bwateguwe</string>
+    <string name="call_toggle_microphone">Zimya mikoro / Ongera ufungure mikoro</string>
+    <string name="call_toggle_camera">Fungura kamera / Zimya kamera</string>
+    <string name="call_capture_view">Fata ifoto / amashusho</string>
+    <string name="call_control_on">Kuri</string>
+    <string name="call_control_off">Hanze</string>
 </resources>

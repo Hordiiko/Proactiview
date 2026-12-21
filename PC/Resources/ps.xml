@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">د Gemini سره خبرې وکړئ او اجازه ورکړئ چې د کیمرې لید کې ګټور بدلونونه تشریح کړئ.</string>
     <string name="start_call">خبرې اترې پیل کړئ</string>
-    <string name="shortcut_short">د Gemini سره خبرې وکړئ</string>
+    <string name="shortcut_short">خبرې اترې پیل کړئ</string>
     <string name="settings">ترتیبات</string>
     <string name="voice_heading">د معاون غږ</string>
     <string name="voice_button">غږ غوره کړئ ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">د ګوګل لټون ته اجازه ورکړئ</string>
     <string name="api_settings">API کیلي</string>
     <string name="key_missing">د خبرو اترو پیل کولو لپاره Gemini API کیلي دننه کړئ.</string>
-    <string name="key_field">Gemini API کیلي</string>
+    <string name="key_field">API کیلي (Gemini)</string>
     <string name="key_paste">د کلپ بورډ څخه کیلي پیسټ کړئ</string>
     <string name="key_pasted">کیلي پیسټ کړه. د ساتلو لپاره د خوندي کولو کیلي غوره کړئ.</string>
     <string name="key_clipboard_error">په کلپ بورډ کې د API کیلي نشته. کیلي د Google AI Studio څخه کاپي کړئ او بیا هڅه وکړئ.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">د معاون غږ خوندي شو.</string>
     <string name="settings_saved">ترتیبات خوندي شوي.</string>
     <string name="welcome_title">Proactiview ته ښه راغلاست</string>
-    <string name="welcome_description">Proactiview تاسو د Gemini 4 ژوندۍ سره نښلوي. د فعال ویډیو سره ، Gemini کولی شي خبرې وکړي کله چې دا د کیمرې لید کې ګټور بدلون ګوري حتی که تاسو پوښتنه نه وي کړې. د پیل کولو لپاره خپل Gemini API کیلي دننه کړئ.</string>
+    <string name="welcome_description">له Gemini 4 Live یا GPT-Live-1.2 سره ژوندۍ خبرې وکړئ او د هغه څه تشریح واورئ چې کمره یې ویني.</string>
     <string name="backup_heading">د معلوماتو بیک اپ</string>
     <string name="backup_notice">تاسو کولی شئ یو فایل وارد او صادر کړئ چې ستاسو د خبرو اترو تاریخ او د ایپ ترتیبات لري.</string>
     <string name="backup_import">تاریخ او ترتیبات وارد کړئ</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">د ټکي ټکي</string>
     <string name="settings_unsaved">په ترتیباتو کې بدلونونه خوندي کړئ؟</string>
     <string name="settings_discard">بدلونونه پریږدئ</string>
-    <string name="backup_include_api_key">د API کیلي شامل کړئ</string>
+    <string name="backup_include_api_key">د API کیلي شاملې کړئ</string>
     <string name="call_photo">عکس واخلئ</string>
     <string name="call_photo_failed">عکس نشي اخیستلی.</string>
     <string name="call_shortcut_photo_global">د عکس شارټ کټ ته اجازه ورکړئ پداسې حال کې چې بل اپلیکیشن فعال وي</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">څه نوي دي</string>
     <string name="whats_new_version">په {0} کې څه نوي دي</string>
     <string name="help_voice_examples">"دا کال پای ته ورسوئ."&#10;"اوس یو عکس واخلئ."&#10;"کله چې زما ټول مخ په چوکاټ کې وي عکس واخلئ."&#10;"یو سکرین شاټ واخلئ."&#10;"ما ته ووایاست کله چې سکرین روښانه شي."&#10;"د ویب پاڼې لټون وکړئ چیرې چې زه کولی شم داسې یو څه واخلم."</string>
-    <string name="release_notes">په ترتیباتو کې اوس د ګوګل لټون ته اجازه ورکول شامل دي. د دې اختیار بندول ممکن تاسو سره په نوي خبرو اترو کې ګړندي ځوابونو ترلاسه کولو کې مرسته وکړي.</string>
-    <string name="call_message">Gemini ته پیغام</string>
+    <string name="release_notes">د اکو اضافي محافظت — د خبرو اترو نور کنټرولونه&#10;په Google AI Studio کې د کریډیټ بیلانس چیک کړئ&#10;په OpenAI Platform کې د کریډیټ بیلانس چیک کړئ</string>
+    <string name="call_message">پیغام</string>
     <string name="call_message_send">لیږل</string>
     <string name="call_message_error">پیغام نشي لیږلی.</string>
     <string name="call_disable_media">مایکروفون او ویډیو بند کړئ</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">لخوا جوړ شوی: {0}</string>
     <string name="settings_email_label">بریښنالیک:</string>
     <string name="settings_email_error">د بریښنالیک اپلیکیشن خلاص نشو.</string>
+    <string name="live_model">د ژوندۍ خبرې ماډل</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime نصب کړئ.</string>
+    <string name="switch_model">ماډل بدل کړئ</string>
+    <string name="model_switched">ماډل بدل شو</string>
+    <string name="allow_openai_search">د OpenAI لټون ته اجازه ورکړئ</string>
 </resources>

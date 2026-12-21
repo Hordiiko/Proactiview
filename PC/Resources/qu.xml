@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Gemini kaqwan rimay chaymanta saqiy allin tikraykunata cámara qhawaypi willananpaq.</string>
     <string name="start_call">Rimayta qallariy</string>
-    <string name="shortcut_short">Geminiwan rimay</string>
+    <string name="shortcut_short">Rimayta qallariy</string>
     <string name="settings">Ajustes nisqa</string>
     <string name="voice_heading">Yanapakuq kunka</string>
     <string name="voice_button">Kunka akllay ({0}) .</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google maskanapaq saqiy</string>
     <string name="api_settings">API llave</string>
     <string name="key_missing">Huk Gemini API llaveta qillqay rimayta qallarinapaq.</string>
-    <string name="key_field">Gemini API llave</string>
+    <string name="key_field">API llave (Gemini)</string>
     <string name="key_paste">Portapapeles nisqamanta llaveta k’askachiy</string>
     <string name="key_pasted">Llave pegado. Waqaychay llaveta akllay chayta waqaychanaykipaq.</string>
     <string name="key_clipboard_error">Portapapeles nisqapiqa manam API llaveqa kanchu. Google AI Studiomanta llaveta copiay hinaspa hukmanta kallpanchakuy.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Yanapakuq kunka waqaychasqa.</string>
     <string name="settings_saved">Waqaychasqa churasqakuna.</string>
     <string name="welcome_title">Allin hamusqayki Proactiview nisqaman</string>
-    <string name="welcome_description">Proactiview Gemini 4 Live kaqwan tinkisunki. Video Proactivo kaqwan, Gemini rimayta atin mayk'aq huk allin tikrayta cámara qhawaypi reparan mana tapuyta ruwankichu chaypas. Gemini API llaveykita qillqay qallariypaq.</string>
+    <string name="welcome_description">Gemini 4 Live utaq GPT-Live-1.2 nisqawan kikin pachapi rimay, hinaspa imatachus cámara rikun chaypa willakuyninta uyariy.</string>
     <string name="backup_heading">Willayta waqaychay</string>
     <string name="backup_notice">Huk willakuyta hawaman apamuyta chaymanta hawaman apachiyta atikunki mayqinchus rimanakuy historiayki chaymanta ruwana churanakunayuq kachkan.</string>
     <string name="backup_import">Historia chaymanta churanakuna hawamanta apamuy</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Llave de puntuación</string>
     <string name="settings_unsaved">¿Ajustekunapi tikraykunata waqaychay?</string>
     <string name="settings_discard">Cambiokunata wikch’uy</string>
-    <string name="backup_include_api_key">API llaveta churay</string>
+    <string name="backup_include_api_key">API kichanakunata yapay</string>
     <string name="call_photo">Fotota hurquy</string>
     <string name="call_photo_failed">Mana fotota hurquyta atirqanichu.</string>
     <string name="call_shortcut_photo_global">Huk app llamk'achkaptin foto llalliq ñanta saqiy</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Imataq musuq</string>
     <string name="whats_new_version">Imataq musuq kachkan {0} nisqapi</string>
     <string name="help_voice_examples">“Kay waqyakuyta tukuchiy”.&#10;“Kunanqa fotota horqoy”, nispa.&#10;“Lliw uyay marcopi kachkaptin fotota hurquy”.&#10;“Pantallapa fotonta hurquy.”&#10;“Pantalla k’anchariqtin willaway”, nispa.&#10;“Web nisqapi maskhay maymantachus kay hinata rantiyman chayta”.</string>
-    <string name="release_notes">Kunan churanakuna Google maskanata saqiy. Kay akllanata wañuchiyqa yanapasunkimanmi musuq rimanakuykunapi kutichiykunata aswan utqaylla chaskinaykipaq.</string>
-    <string name="call_message">Gemini nisqaman willakuy</string>
+    <string name="release_notes">Yapa eco hark’ay — Aswan rimanakuy kamachiy&#10;Google AI Studio nisqapi qullqimanta qullqita qhaway&#10;OpenAI Platform nisqapi qullqimanta qullqita qhaway</string>
+    <string name="call_message">Willay</string>
     <string name="call_message_send">Apachiy</string>
     <string name="call_message_error">Chay willakuytaqa manam apachiyta atirqakuchu.</string>
     <string name="call_disable_media">Microfonota videotapas wañuchiy</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Paqarisqa: {0}</string>
     <string name="settings_email_label">Correo electrónico:</string>
     <string name="settings_email_error">Mana huk correo electrónico app kichayta atirqanchu.</string>
+    <string name="live_model">Kikin pacha rimanakuy modelu</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime nisqata churay.</string>
+    <string name="switch_model">Modeluta tikray</string>
+    <string name="model_switched">Modelu tikrasqa</string>
+    <string name="allow_openai_search">OpenAI maskanapaq saqiy</string>
 </resources>

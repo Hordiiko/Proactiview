@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini سان ڳالهايو ۽ ان کي ڪئميرا جي ڏيک ۾ مفيد تبديلين کي بيان ڪرڻ ڏيو.</string>
     <string name="start_call">گفتگو شروع ڪريو</string>
-    <string name="shortcut_short">Gemini سان ڳالهايو</string>
+    <string name="shortcut_short">گفتگو شروع ڪريو</string>
     <string name="settings">سيٽنگون</string>
     <string name="voice_heading">مددگار آواز</string>
     <string name="voice_button">آواز چونڊيو (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">گوگل سرچ جي اجازت ڏيو</string>
     <string name="api_settings">API چاٻي</string>
     <string name="key_missing">گفتگو شروع ڪرڻ لاءِ Gemini API چيڪ داخل ڪريو.</string>
-    <string name="key_field">Gemini API چاٻي</string>
+    <string name="key_field">API چاٻي (Gemini)</string>
     <string name="key_paste">ڪلپ بورڊ مان چيڪ پيسٽ ڪريو</string>
-    <string name="key_pasted">چيڪ پيسٽ ڪيو ويو. منتخب ڪريو Save key ان کي رکڻ لاءِ.</string>
+    <string name="key_pasted">چاٻي پيسٽ ڪئي وئي.</string>
+    <string name="use_api_key">هيءَ چاٻي استعمال ڪريو</string>
     <string name="key_clipboard_error">ڪلپ بورڊ ۾ ڪو به API ڪيڏو نه آهي. Google AI Studio مان چيڪ کي نقل ڪريو ۽ ٻيهر ڪوشش ڪريو.</string>
     <string name="key_remove">محفوظ ڪيل چاٻي کي هٽايو</string>
     <string name="key_invalid">خالي جاءِ کان سواءِ صحيح Gemini API چيڪ داخل ڪريو.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">سيٽنگون محفوظ ڪيون ويون.</string>
     <string name="settings_save_error">سيٽنگون محفوظ نه ٿي سگھيون.</string>
     <string name="welcome_title">ڀلي ڪري آيا Proactiview</string>
-    <string name="welcome_description">Proactiview توهان کي Gemini 4 Live سان ڳنڍي ٿو. Proactive وڊيو سان، Gemini ڳالهائي سگهي ٿو جڏهن اهو ڪئميرا جي ڏيک ۾ هڪ مفيد تبديلي محسوس ڪري ٿو جيتوڻيڪ توهان هڪ سوال نه پڇيو آهي. شروع ڪرڻ لاءِ پنھنجي Gemini API چيڪ داخل ڪريو.</string>
+    <string name="welcome_description">Gemini 4 Live يا GPT-Live-1.2 سان سڌي ڳالهه ٻولهه ڪريو ۽ ڪئميرا جيڪو ڏسي ٿي ان جو بيان ٻڌو.</string>
     <string name="backup_heading">ڊيٽا بيڪ اپ</string>
     <string name="backup_notice">توهان هڪ فائل درآمد ۽ برآمد ڪري سگهو ٿا جنهن ۾ توهان جي گفتگو جي تاريخ ۽ ايپ سيٽنگون شامل آهن.</string>
     <string name="backup_import">تاريخ ۽ سيٽنگون درآمد ڪريو</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">گھٽ</string>
     <string name="shake_sensitivity_standard">معياري</string>
     <string name="shake_sensitivity_high">هاءِ</string>
-    <string name="backup_include_api_key">API چاٻي شامل ڪريو</string>
+    <string name="backup_include_api_key">API جون ڪنجيون شامل ڪريو</string>
     <string name="shake_sensitivity_hide">ڇڪڻ جي حساسيت کي لڪايو</string>
     <string name="open_conversation">کليل گفتگو</string>
     <string name="call_photo">فوٽو ڪڍو</string>
@@ -155,4 +156,16 @@
     <string name="report_error">رپورٽ نه اچي سگهي آهي. پنهنجو ڪنيڪشن چيڪ ڪريو ۽ ٻيهر ڪوشش ڪريو.</string>
     <string name="report_unavailable">رپورٽنگ هن تعمير ۾ عارضي طور تي دستياب ناهي.</string>
     <string name="report_reason_required">ھڪڙو سبب چونڊيو.</string>
+    <string name="live_model">سڌي ڳالهه ٻولهه جو ماڊل</string>
+    <string name="switch_model">ماڊل مٽايو</string>
+    <string name="model_switched">ماڊل مٽجي ويو</string>
+    <string name="allow_openai_search">OpenAI سرچ جي اجازت ڏيو</string>
+    <string name="call_volume_up_hold">آواز وڌائڻ وارو بٽڻ دٻائي رکو</string>
+    <string name="call_volume_down_hold">آواز گهٽائڻ وارو بٽڻ دٻائي رکو</string>
+    <string name="call_send_shortcut_message">تيار ڪيل پيغام موڪليو</string>
+    <string name="call_toggle_microphone">مائڪروفون بند ڪريو / مائڪروفون جو آواز ٻيهر کوليو</string>
+    <string name="call_toggle_camera">ڪئميرا آن ڪريو / ڪئميرا بند ڪريو</string>
+    <string name="call_capture_view">فوٽو ڪڍو / اسڪرين شاٽ</string>
+    <string name="call_control_on">تي</string>
+    <string name="call_control_off">بند</string>
 </resources>

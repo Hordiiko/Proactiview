@@ -18,15 +18,22 @@ import javax.crypto.spec.GCMParameterSpec;
 
 final class ApiKeyStore {
     private static final String PROVIDER = "AndroidKeyStore";
-    private static final String ALIAS = "gemini_api_key";
     private static final String CIPHER = "AES/GCM/NoPadding";
-    private static final String VALUE = "ciphertext";
-    private static final String IV = "iv";
+    private final String alias;
+    private final String valueField;
+    private final String ivField;
 
     private final SharedPreferences preferences;
 
     ApiKeyStore(Context context) {
+        this(context, false);
+    }
+
+    ApiKeyStore(Context context, boolean openAi) {
         preferences = context.getSharedPreferences("private_settings", Context.MODE_PRIVATE);
+        alias = openAi ? "openai_api_key" : "gemini_api_key";
+        valueField = openAi ? "openai_ciphertext" : "ciphertext";
+        ivField = openAi ? "openai_iv" : "iv";
     }
 
     SharedPreferences preferences() {
@@ -34,29 +41,29 @@ final class ApiKeyStore {
     }
 
     boolean hasKey() {
-        return preferences.contains(VALUE);
+        return preferences.contains(valueField);
     }
 
     String read() throws GeneralSecurityException, IOException {
         if (!hasKey()) return null;
         KeyStore store = loadKeyStore();
-        SecretKey key = (SecretKey) store.getKey(ALIAS, null);
+        SecretKey key = (SecretKey) store.getKey(alias, null);
         if (key == null) throw new GeneralSecurityException("Key unavailable");
         Cipher cipher = Cipher.getInstance(CIPHER);
         cipher.init(Cipher.DECRYPT_MODE, key, new GCMParameterSpec(128,
-                Base64.decode(preferences.getString(IV, ""), Base64.DEFAULT)));
+                Base64.decode(preferences.getString(ivField, ""), Base64.DEFAULT)));
         byte[] plain = cipher.doFinal(
-                Base64.decode(preferences.getString(VALUE, ""), Base64.DEFAULT));
+                Base64.decode(preferences.getString(valueField, ""), Base64.DEFAULT));
         return new String(plain, StandardCharsets.UTF_8);
     }
 
     void update(SharedPreferences.Editor editor, String value) throws GeneralSecurityException, IOException {
         if (value.isEmpty()) {
-            editor.remove(IV).remove(VALUE);
+            editor.remove(ivField).remove(valueField);
             return;
         }
         KeyStore store = loadKeyStore();
-        SecretKey key = (SecretKey) store.getKey(ALIAS, null);
+        SecretKey key = (SecretKey) store.getKey(alias, null);
         Cipher cipher = Cipher.getInstance(CIPHER);
         if (key == null) {
             key = generateKey();
@@ -64,12 +71,12 @@ final class ApiKeyStore {
         try {
             cipher.init(Cipher.ENCRYPT_MODE, key);
         } catch (java.security.InvalidKeyException error) {
-            store.deleteEntry(ALIAS);
+            store.deleteEntry(alias);
             cipher.init(Cipher.ENCRYPT_MODE, generateKey());
         }
         byte[] encrypted = cipher.doFinal(value.getBytes(StandardCharsets.UTF_8));
-        editor.putString(IV, Base64.encodeToString(cipher.getIV(), Base64.NO_WRAP))
-                .putString(VALUE, Base64.encodeToString(encrypted, Base64.NO_WRAP));
+        editor.putString(ivField, Base64.encodeToString(cipher.getIV(), Base64.NO_WRAP))
+                .putString(valueField, Base64.encodeToString(encrypted, Base64.NO_WRAP));
     }
 
     private KeyStore loadKeyStore() throws GeneralSecurityException, IOException {
@@ -80,7 +87,7 @@ final class ApiKeyStore {
 
     private SecretKey generateKey() throws GeneralSecurityException {
         KeyGenerator generator = KeyGenerator.getInstance(KeyProperties.KEY_ALGORITHM_AES, PROVIDER);
-        generator.init(new KeyGenParameterSpec.Builder(ALIAS,
+        generator.init(new KeyGenParameterSpec.Builder(alias,
                 KeyProperties.PURPOSE_ENCRYPT | KeyProperties.PURPOSE_DECRYPT)
                 .setBlockModes(KeyProperties.BLOCK_MODE_GCM)
                 .setEncryptionPaddings(KeyProperties.ENCRYPTION_PADDING_NONE)

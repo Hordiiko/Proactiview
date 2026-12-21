@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini bilan gaplashing va u kamera ko\'rinishidagi foydali o\'zgarishlarni tasvirlashiga ruxsat bering.</string>
     <string name="start_call">Suhbatni boshlang</string>
-    <string name="shortcut_short">Gemini bilan gaplashing</string>
+    <string name="shortcut_short">Suhbatni boshlang</string>
     <string name="settings">Sozlamalar</string>
     <string name="voice_heading">Yordamchi ovozi</string>
     <string name="voice_button">Ovozni tanlang (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Google qidiruviga ruxsat bering</string>
     <string name="api_settings">API kaliti</string>
     <string name="key_missing">Suhbatni boshlash uchun Gemini API kalitini kiriting.</string>
-    <string name="key_field">Gemini API kaliti</string>
+    <string name="key_field">API kaliti (Gemini)</string>
     <string name="key_paste">Kalitni vaqtinchalik xotiradan joylang</string>
-    <string name="key_pasted">Kalit joylashtirildi. Saqlash uchun kalitni saqlashni tanlang.</string>
+    <string name="key_pasted">Kalit joylashtirildi.</string>
+    <string name="use_api_key">Bu kalitdan foydalanish</string>
     <string name="key_clipboard_error">Buferda API tugmasi yo\'q. Kalitni Google AI Studio dan nusxa oling va qayta urinib ko\'ring.</string>
     <string name="key_remove">Saqlangan kalitni olib tashlang</string>
     <string name="key_invalid">Bo‘sh joy qoldirmasdan yaroqli Gemini API kalitini kiriting.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Sozlamalar saqlandi.</string>
     <string name="settings_save_error">Sozlamalarni saqlab bo‘lmadi.</string>
     <string name="welcome_title">Proactiview ga xush kelibsiz</string>
-    <string name="welcome_description">Proactiview sizni Gemini 4 Live ga ulaydi. Proactive Video yordamida Gemini siz savol bermagan bo\'lsangiz ham kamera ko\'rinishidagi foydali o\'zgarishlarni sezganda gapira oladi. Boshlash uchun Gemini API kalitingizni kiriting.</string>
+    <string name="welcome_description">Gemini 4 Live yoki GPT-Live-1.2 bilan jonli suhbatlashing va kamera koʻrayotgan narsalar tavsifini tinglang.</string>
     <string name="backup_heading">Ma\'lumotlarni zaxiralash</string>
     <string name="backup_notice">Siz suhbatlar tarixi va ilova sozlamalarini o\'z ichiga olgan faylni import qilishingiz va eksport qilishingiz mumkin.</string>
     <string name="backup_import">Import tarixi va sozlamalari</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Past</string>
     <string name="shake_sensitivity_standard">Standart</string>
     <string name="shake_sensitivity_high">Yuqori</string>
-    <string name="backup_include_api_key">API kalitini qo\'shing</string>
+    <string name="backup_include_api_key">API kalitlarini qo‘shish</string>
     <string name="shake_sensitivity_hide">Tebranish sezgirligini yashirish</string>
     <string name="open_conversation">Ochiq suhbat</string>
     <string name="call_photo">Suratga olish</string>
@@ -155,4 +156,16 @@
     <string name="report_error">Hisobot yuborilmadi. Ulanishingizni tekshiring va qaytadan urining.</string>
     <string name="report_unavailable">Ushbu tuzilmada hisobot berish vaqtincha ishlamaydi.</string>
     <string name="report_reason_required">Sababni tanlang.</string>
+    <string name="live_model">Jonli suhbat modeli</string>
+    <string name="switch_model">Modelni almashtirish</string>
+    <string name="model_switched">Model almashtirildi</string>
+    <string name="allow_openai_search">OpenAI qidiruviga ruxsat bering</string>
+    <string name="call_volume_up_hold">Ovozni oshirish tugmasini bosib turing</string>
+    <string name="call_volume_down_hold">Ovozni pasaytirish tugmasini bosib turing</string>
+    <string name="call_send_shortcut_message">Oldindan yozilgan xabarni yuboring</string>
+    <string name="call_toggle_microphone">Mikrofon ovozini o\'chirish / Mikrofon ovozini yoqish</string>
+    <string name="call_toggle_camera">Kamerani yoqing / Kamerani o\'chiring</string>
+    <string name="call_capture_view">Suratga olish / skrinshot</string>
+    <string name="call_control_on">Yoniq</string>
+    <string name="call_control_off">Oʻchirilgan</string>
 </resources>

@@ -20,7 +20,17 @@ import java.util.UUID;
 
 record PortableBackup(String apiKey, String voice, boolean echoProtection, String language,
         String windowsCameraId, Map<String, String> prompts, List<SavedConversation> conversations,
-        Boolean friendlyCaptureNames, Boolean captureNameDateTime, Boolean allowGoogleSearch) {
+        Boolean friendlyCaptureNames, Boolean captureNameDateTime, Boolean allowGoogleSearch,
+        String openAiApiKey, String liveProvider, String openAiVoice, Boolean allowOpenAiSearch,
+        CallShortcuts callShortcutsMobile) {
+    record CallShortcuts(String firstAction, String secondAction, String firstMessage, String secondMessage) {}
+
+    PortableBackup(String apiKey, String voice, boolean echoProtection, String language,
+            String windowsCameraId, Map<String, String> prompts, List<SavedConversation> conversations,
+            Boolean friendlyCaptureNames, Boolean captureNameDateTime, Boolean allowGoogleSearch) {
+        this(apiKey, voice, echoProtection, language, windowsCameraId, prompts, conversations,
+                friendlyCaptureNames, captureNameDateTime, allowGoogleSearch, null, null, null, null, null);
+    }
     private static final String FORMAT = "Proactiview";
     private static final int MAX_BYTES = 32 * 1024 * 1024;
     private static final Set<String> LANGUAGES = Set.of(
@@ -41,9 +51,18 @@ record PortableBackup(String apiKey, String voice, boolean echoProtection, Strin
                 .put("language", language).put("windowsCameraId", windowsCameraId)
                 .put("prompts", new JSONObject(prompts));
         if (apiKey != null) settings.put("apiKey", apiKey);
+        if (openAiApiKey != null) settings.put("openAiApiKey", openAiApiKey);
+        if (liveProvider != null) settings.put("liveProvider", liveProvider);
+        if (openAiVoice != null) settings.put("openAiVoice", openAiVoice);
+        if (allowOpenAiSearch != null) settings.put("allowOpenAiSearch", allowOpenAiSearch);
         if (friendlyCaptureNames != null) settings.put("friendlyCaptureNames", friendlyCaptureNames);
         if (captureNameDateTime != null) settings.put("captureNameDateTime", captureNameDateTime);
         if (allowGoogleSearch != null) settings.put("allowGoogleSearch", allowGoogleSearch);
+        if (callShortcutsMobile != null) settings.put("callShortcutsMobile", new JSONObject()
+                .put("firstAction", callShortcutsMobile.firstAction())
+                .put("secondAction", callShortcutsMobile.secondAction())
+                .put("firstMessage", callShortcutsMobile.firstMessage())
+                .put("secondMessage", callShortcutsMobile.secondMessage()));
         JSONArray items = new JSONArray();
         for (SavedConversation conversation : conversations) {
             JSONArray transcript = new JSONArray();
@@ -111,7 +130,21 @@ record PortableBackup(String apiKey, String voice, boolean echoProtection, Strin
                 bool(settings, "echoProtection"), language, string(settings, "windowsCameraId"), prompts, conversations,
                 settings.has("friendlyCaptureNames") ? bool(settings, "friendlyCaptureNames") : null,
                 settings.has("captureNameDateTime") ? bool(settings, "captureNameDateTime") : null,
-                settings.has("allowGoogleSearch") ? bool(settings, "allowGoogleSearch") : null);
+                settings.has("allowGoogleSearch") ? bool(settings, "allowGoogleSearch") : null,
+                settings.has("openAiApiKey") ? string(settings, "openAiApiKey") : null,
+                settings.has("liveProvider") ? string(settings, "liveProvider") : null,
+                settings.has("openAiVoice") ? string(settings, "openAiVoice") : null,
+                settings.has("allowOpenAiSearch") ? bool(settings, "allowOpenAiSearch") : null,
+                readCallShortcuts(settings.optJSONObject("callShortcutsMobile")));
+    }
+
+    private static CallShortcuts readCallShortcuts(JSONObject settings) throws JSONException {
+        if (settings == null) return null;
+        String firstAction = string(settings, "firstAction"), secondAction = string(settings, "secondAction");
+        String firstMessage = string(settings, "firstMessage"), secondMessage = string(settings, "secondMessage");
+        if (firstMessage.length() > 4000 || secondMessage.length() > 4000)
+            throw new JSONException("Invalid shortcut message");
+        return new CallShortcuts(firstAction, secondAction, firstMessage, secondMessage);
     }
 
     static boolean supportsLanguage(String language) {

@@ -11,7 +11,7 @@
     <string name="help_voice">Balso komandos pokalbio metu</string>
     <string name="help_voice_examples">„Baik skambutį.“\n„Nufotografuok dabar.“\n„Nufotografuok, kai kadre bus visas mano veidas.“\n„Padaryk ekrano nuotrauką.“\n„Pranešk, kai ekranas įsijungs.“\n„Paieškok internete, kur galėčiau nusipirkti ką nors panašaus.“</string>
     <string name="help_voice_light">„Įjunk žibintuvėlį.“\n„Išjunk žibintuvėlį.“</string>
-    <string name="release_notes">Nustatymai išsaugomi automatiškai. Užfiksuotus vaizdus atidarykite pagrindiniame ekrane.</string>
+    <string name="release_notes">Palaikyti garsumo didinimo mygtuką — Fotografuoti / ekrano kopija\nPalaikyti garsumo mažinimo mygtuką — Baigti pokalbį\n\nPapildoma apsauga nuo aido — Daugiau pokalbio valdiklių\nPatikrinkite kredito likutį Google AI Studio\nPatikrinkite kredito likutį OpenAI Platform</string>
     <string name="call_message_open">Parašyk žinutę</string>
     <string name="call_message">Pranešimas Gemini</string>
     <string name="call_message_send">Siųsti</string>

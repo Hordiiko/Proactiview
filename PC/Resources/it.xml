@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Parla con Gemini e lascia che descriva cambiamenti utili nella vista della telecamera.</string>
     <string name="start_call">Inizia la conversazione</string>
-    <string name="shortcut_short">Parla con Gemini</string>
+    <string name="shortcut_short">Inizia la conversazione</string>
     <string name="settings">Impostazioni</string>
     <string name="voice_heading">Voce dell'assistente</string>
     <string name="voice_button">Scegli voce ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Consenti Ricerca Google</string>
     <string name="api_settings">Chiave API</string>
     <string name="key_missing">Inserisci una chiave Gemini API per avviare una conversazione.</string>
-    <string name="key_field">Chiave Gemini API</string>
+    <string name="key_field">Chiave API (Gemini)</string>
     <string name="key_paste">Incolla la chiave dagli appunti</string>
     <string name="key_pasted">Chiave incollata. Selezionare Salva chiave per conservarla.</string>
     <string name="key_clipboard_error">Negli appunti non è presente la chiave API. Copia la chiave da Google AI Studio e riprova.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Voce dell'assistente salvata.</string>
     <string name="settings_saved">Impostazioni salvate.</string>
     <string name="welcome_title">Benvenuti in Proactiview</string>
-    <string name="welcome_description">Proactiview ti connette a Gemini 4 Live. Con Proactive Video, Gemini può parlare quando nota un cambiamento utile nella visualizzazione della telecamera anche se non hai posto una domanda. Inserisci la tua chiave Gemini API per iniziare.</string>
+    <string name="welcome_description">Parla in diretta con Gemini 4 Live o GPT-Live-1.2 e ascolta le descrizioni di ciò che vede la fotocamera.</string>
     <string name="backup_heading">Backup dei dati</string>
     <string name="backup_notice">Puoi importare ed esportare un file contenente la cronologia delle conversazioni e le impostazioni dell'app.</string>
     <string name="backup_import">Importa cronologia e impostazioni</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Tasto di punteggiatura</string>
     <string name="settings_unsaved">Vuoi salvare le modifiche alle impostazioni?</string>
     <string name="settings_discard">Annulla modifiche</string>
-    <string name="backup_include_api_key">Includere la chiave API</string>
+    <string name="backup_include_api_key">Includi le chiavi API</string>
     <string name="call_photo">Scatta una foto</string>
     <string name="call_photo_failed">Impossibile scattare la foto.</string>
     <string name="call_shortcut_photo_global">Consenti il ​​collegamento alla foto mentre è attiva un'altra app</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Cosa c'è di nuovo</string>
     <string name="whats_new_version">Novità in {0}</string>
     <string name="help_voice_examples">«Termina la chiamata.»&#10;«Scatta una foto adesso.»&#10;«Scatta una foto quando il mio viso è interamente nell’inquadratura.»&#10;«Fai uno screenshot.»&#10;«Avvisami quando si accende lo schermo.»&#10;«Cerca su Internet dove posso comprare qualcosa del genere.»</string>
-    <string name="release_notes">Le impostazioni ora includono Consenti ricerca Google. Disattivare questa opzione può aiutarti a ricevere risposte più velocemente nelle nuove conversazioni.</string>
-    <string name="call_message">Messaggio a Gemini</string>
+    <string name="release_notes">Protezione extra dall'eco — Più controlli di conversazione&#10;Controllare il saldo del credito in Google AI Studio&#10;Controllare il saldo del credito in OpenAI Platform</string>
+    <string name="call_message">Messaggio</string>
     <string name="call_message_send">Inviare</string>
     <string name="call_message_error">Impossibile inviare il messaggio.</string>
     <string name="call_disable_media">Disattiva microfono e video</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Creato da: {0}</string>
     <string name="settings_email_label">E-mail:</string>
     <string name="settings_email_error">Impossibile aprire un'app di posta elettronica.</string>
+    <string name="live_model">Modello di conversazione in tempo reale</string>
+    <string name="openai_runtime_required">Installa Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Cambia modello</string>
+    <string name="model_switched">Modello cambiato</string>
+    <string name="allow_openai_search">Consenti Ricerca OpenAI</string>
 </resources>

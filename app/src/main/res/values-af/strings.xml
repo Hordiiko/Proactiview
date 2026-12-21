@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Praat met Gemini en laat dit nuttige veranderinge in die kamera-aansig beskryf.</string>
     <string name="start_call">Begin gesprek</string>
-    <string name="shortcut_short">Praat met Gemini</string>
+    <string name="shortcut_short">Begin gesprek</string>
     <string name="settings">Instellings</string>
     <string name="voice_heading">Assistent-stem</string>
     <string name="voice_button">Kies stem (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Laat Google Search toe</string>
     <string name="api_settings">API sleutel</string>
     <string name="key_missing">Voer \'n Gemini API-sleutel in om \'n gesprek te begin.</string>
-    <string name="key_field">Gemini API sleutel</string>
+    <string name="key_field">API sleutel (Gemini)</string>
     <string name="key_paste">Plak sleutel vanaf knipbord</string>
-    <string name="key_pasted">Sleutel geplak. Kies Stoor sleutel om dit te hou.</string>
+    <string name="key_pasted">Sleutel geplak.</string>
+    <string name="use_api_key">Gebruik hierdie sleutel</string>
     <string name="key_clipboard_error">Daar is geen API-sleutel in die knipbord nie. Kopieer die sleutel vanaf Google AI Studio en probeer weer.</string>
     <string name="key_remove">Verwyder gestoorde sleutel</string>
     <string name="key_invalid">Voer \'n geldige Gemini API-sleutel sonder spasies in.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Instellings gestoor.</string>
     <string name="settings_save_error">Kon nie instellings stoor nie.</string>
     <string name="welcome_title">Welkom by Proactiview</string>
-    <string name="welcome_description">Proactiview verbind jou met Gemini 4 Live. Met Proactive Video kan Gemini praat wanneer dit \'n nuttige verandering in die kamera-aansig opmerk, selfs al het jy nie \'n vraag gevra nie. Voer jou Gemini API-sleutel in om te begin.</string>
+    <string name="welcome_description">Gesels regstreeks met Gemini 4 Live of GPT-Live-1.2 en hoor beskrywings van wat die kamera sien.</string>
     <string name="backup_heading">Rugsteun van data</string>
     <string name="backup_notice">Jy kan \'n lêer invoer en uitvoer wat jou gesprekgeskiedenis en programinstellings bevat.</string>
     <string name="backup_import">Voer geskiedenis en instellings in</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Laag</string>
     <string name="shake_sensitivity_standard">Standaard</string>
     <string name="shake_sensitivity_high">Hoog</string>
-    <string name="backup_include_api_key">Sluit die API-sleutel in</string>
+    <string name="backup_include_api_key">Sluit API-sleutels in</string>
     <string name="shake_sensitivity_hide">Versteek skudsensitiwiteit</string>
     <string name="open_conversation">Oop gesprek</string>
     <string name="call_photo">Neem foto</string>
@@ -155,4 +156,16 @@
     <string name="report_error">Die verslag kon nie gestuur word nie. Gaan jou verbinding na en probeer weer.</string>
     <string name="report_unavailable">Verslaggewing is tydelik onbeskikbaar in hierdie gebou.</string>
     <string name="report_reason_required">Kies \'n rede.</string>
+    <string name="live_model">Regstreekse model</string>
+    <string name="switch_model">Verander model</string>
+    <string name="model_switched">Model verander</string>
+    <string name="allow_openai_search">Laat OpenAI Search toe</string>
+    <string name="call_volume_up_hold">Hou volume op in</string>
+    <string name="call_volume_down_hold">Hou volume af in</string>
+    <string name="call_send_shortcut_message">Stuur voorafingestelde boodskap</string>
+    <string name="call_toggle_microphone">Demp mikrofoon / Ontdemp mikrofoon</string>
+    <string name="call_toggle_camera">Skakel kamera aan / Skakel kamera af</string>
+    <string name="call_capture_view">Neem foto / skermkiekie</string>
+    <string name="call_control_on">Aan</string>
+    <string name="call_control_off">Af</string>
 </resources>

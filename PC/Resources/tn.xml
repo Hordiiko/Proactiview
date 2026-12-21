@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Bua le Gemini mme o e letle go tlhalosa diphetogo tse di mosola mo ponong ya khamera.</string>
     <string name="start_call">Simolola motlotlo</string>
-    <string name="shortcut_short">Bua le Gemini</string>
+    <string name="shortcut_short">Simolola motlotlo</string>
     <string name="settings">Diseting</string>
     <string name="voice_heading">Lentswe la mothusi</string>
     <string name="voice_button">Tlhopha lentswe ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Letla Patlo ya Google</string>
     <string name="api_settings">Senotlolo sa API</string>
     <string name="key_missing">Tsenya konopo ya Gemini API go simolola motlotlo.</string>
-    <string name="key_field">Senotlolo sa Gemini API</string>
+    <string name="key_field">Senotlolo sa API (Gemini)</string>
     <string name="key_paste">Kgomaretsa senotlolo go tswa mo lebokosong la peeletso</string>
     <string name="key_pasted">Senotlolo se kgomareditswe. Tlhopha konopo ya Boloka go e boloka.</string>
     <string name="key_clipboard_error">Ga go na selotlolo sa API mo lebokosong la go tshwara. Kopolola senotlolo go tswa mo Google AI Studio mme o leke gape.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Lentswe la mothusi le bolokilwe.</string>
     <string name="settings_saved">Diseting di bolokilwe.</string>
     <string name="welcome_title">O amogetswe mo Proactiview</string>
-    <string name="welcome_description">Proactiview e go golaganya le Gemini 4 Tshela. Ka Proactive Video, Gemini e ka bua fa e lemoga phetogo e e mosola mo ponong ya khamera le fa o sa botsa potso. Tsenya senotlolo sa gago sa Gemini API go simolola.</string>
+    <string name="welcome_description">Bua ka tlhamalalo le Gemini 4 Live kgotsa GPT-Live-1.2 mme o reetse tlhaloso ya se khamera e se bonang.</string>
     <string name="backup_heading">Bekapo ya tshedimosetso</string>
     <string name="backup_notice">O ka reka le go romela ntle faele e e nang le hisitori ya motlotlo wa gago le diseting tsa tiriswa.</string>
     <string name="backup_import">Hisitori ya thomeloteng le diseting</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Senotlolo sa matshwao a puiso</string>
     <string name="settings_unsaved">Boloka diphetogo mo diseting?</string>
     <string name="settings_discard">Latlha diphetogo</string>
-    <string name="backup_include_api_key">Akaretsa senotlolo sa API</string>
+    <string name="backup_include_api_key">Akaretsa dilotlolo tsa API</string>
     <string name="call_photo">Tsaya senepe</string>
     <string name="call_photo_failed">Ga ke a kgona go tsaya senepe.</string>
     <string name="call_shortcut_photo_global">Letla tlhabanyetso ya senepe fa tiriswa e nngwe e ntse e dira</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Ke eng se sesha</string>
     <string name="whats_new_version">Ke eng se sesha mo {0}</string>
     <string name="help_voice_examples">“Fedisa pitso ena.”&#10;“Tsaya senepe jaanong.”&#10;“Tsaya senepe fa sefatlhego sa me sotlhe se le mo foreimeng.”&#10;“Tsaya senepe sa sekerini.”&#10;“Mpolelele gore sekerini se bonesa leng.”&#10;“Batla mo webong gore nka reka kae sengwe se se tshwanang le seno.”</string>
-    <string name="release_notes">Diseting jaanong di akaretsa Letla Patlo ya Google. Go tima tlhopho eno go ka go thusa go amogela dikarabo ka bonako mo metlotlong e mesha.</string>
-    <string name="call_message">Molaetsa go Gemini</string>
+    <string name="release_notes">Tshireletso e e oketsegileng ya modumo — Ditaolo tse dingwe tsa motlotlo&#10;Tlhola balanse ya sekoloto mo Google AI Studio&#10;Tlhola balanse ya sekoloto mo OpenAI Platform</string>
+    <string name="call_message">Molaetsa</string>
     <string name="call_message_send">Romela</string>
     <string name="call_message_error">Molaetsa ga o a kgona go romelwa.</string>
     <string name="call_disable_media">Tima maekerofouno le bidio</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">E tlhamilwe ke: {0}</string>
     <string name="settings_email_label">Imeile:</string>
     <string name="settings_email_error">Ga e kgone go bula tiriswa ya imeile.</string>
+    <string name="live_model">Sekao sa puisano ya ka tlhamalalo</string>
+    <string name="openai_runtime_required">Tsenya Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Fetola sekao</string>
+    <string name="model_switched">Sekao se fetotswe</string>
+    <string name="allow_openai_search">Letla Patlo ya OpenAI</string>
 </resources>

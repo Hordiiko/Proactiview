@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Runājiet ar Gemini un ļaujiet tam aprakstīt noderīgas izmaiņas kameras skatā.</string>
     <string name="start_call">Sāciet sarunu</string>
-    <string name="shortcut_short">Runājiet ar Gemini</string>
+    <string name="shortcut_short">Sāciet sarunu</string>
     <string name="settings">Iestatījumi</string>
     <string name="voice_heading">Asistenta balss</string>
     <string name="voice_button">Izvēlieties balsi (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Atļaut Google meklēšanu</string>
     <string name="api_settings">API atslēga</string>
     <string name="key_missing">Lai sāktu sarunu, ievadiet taustiņu Gemini API.</string>
-    <string name="key_field">Gemini API atslēga</string>
+    <string name="key_field">API atslēga (Gemini)</string>
     <string name="key_paste">Ielīmējiet atslēgu no starpliktuves</string>
-    <string name="key_pasted">Atslēga ielīmēta. Izvēlieties Saglabāt atslēgu, lai to saglabātu.</string>
+    <string name="key_pasted">Atslēga ielīmēta.</string>
+    <string name="use_api_key">Izmantot šo atslēgu</string>
     <string name="key_clipboard_error">Starpliktuvē nav atslēgas API. Kopējiet atslēgu no Google AI Studio un mēģiniet vēlreiz.</string>
     <string name="key_remove">Noņemiet saglabāto atslēgu</string>
     <string name="key_invalid">Ievadiet derīgu Gemini API atslēgu bez atstarpēm.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Iestatījumi saglabāti.</string>
     <string name="settings_save_error">Nevarēja saglabāt iestatījumus.</string>
     <string name="welcome_title">Laipni lūdzam Proactiview</string>
-    <string name="welcome_description">Proactiview savieno jūs ar Gemini 4 Live. Izmantojot proaktīvo video, Gemini var runāt, kad pamana noderīgas izmaiņas kameras skatā, pat ja neesat uzdevis jautājumu. Lai sāktu, ievadiet savu Gemini API atslēgu.</string>
+    <string name="welcome_description">Runā tiešraidē ar Gemini 4 Live vai GPT-Live-1.2 un klausies aprakstus par to, ko redz kamera.</string>
     <string name="backup_heading">Datu dublēšana</string>
     <string name="backup_notice">Varat importēt un eksportēt failu, kurā ir jūsu sarunu vēsture un lietotņu iestatījumi.</string>
     <string name="backup_import">Importēt vēsturi un iestatījumus</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Zems</string>
     <string name="shake_sensitivity_standard">Standarta</string>
     <string name="shake_sensitivity_high">Augsts</string>
-    <string name="backup_include_api_key">Iekļaujiet atslēgu API</string>
+    <string name="backup_include_api_key">Iekļaut API atslēgas</string>
     <string name="shake_sensitivity_hide">Paslēpt vibrācijas jutību</string>
     <string name="open_conversation">Atvērt sarunu</string>
     <string name="call_photo">Uzņemiet fotoattēlu</string>
@@ -155,4 +156,16 @@
     <string name="report_error">Pārskatu nevarēja nosūtīt. Pārbaudiet savienojumu un mēģiniet vēlreiz.</string>
     <string name="report_unavailable">Šajā būvniecībā pārskatu sniegšana īslaicīgi nav pieejama.</string>
     <string name="report_reason_required">Izvēlieties iemeslu.</string>
+    <string name="live_model">Tiešsaistes sarunas modelis</string>
+    <string name="switch_model">Mainīt modeli</string>
+    <string name="model_switched">Modelis nomainīts</string>
+    <string name="allow_openai_search">Atļaut OpenAI meklēšanu</string>
+    <string name="call_volume_up_hold">Turēt nospiestu skaļuma palielināšanas pogu</string>
+    <string name="call_volume_down_hold">Turēt nospiestu skaļuma samazināšanas pogu</string>
+    <string name="call_send_shortcut_message">Sūtīt iepriekš sagatavotu ziņu</string>
+    <string name="call_toggle_microphone">Izslēgt mikrofonu / Ieslēgt mikrofona skaņu</string>
+    <string name="call_toggle_camera">Ieslēdziet kameru / Izslēdziet kameru</string>
+    <string name="call_capture_view">Uzņemiet fotoattēlu / ekrānuzņēmums</string>
+    <string name="call_control_on">Ieslēgts</string>
+    <string name="call_control_off">Izslēgts</string>
 </resources>

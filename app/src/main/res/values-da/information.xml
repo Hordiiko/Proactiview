@@ -11,7 +11,7 @@
     <string name="help_voice">Stemmekommandoer under et opkald</string>
     <string name="help_voice_examples">“Afslut opkaldet.”\n“Tag et billede nu.”\n“Tag et billede, når hele mit ansigt er med på billedet.”\n“Tag et skærmbillede.”\n“Sig til, når skærmen lyser op.”\n“Find ud af på nettet, hvor jeg kan købe noget lignende.”</string>
     <string name="help_voice_light">\"Tænd lommelygten.\"\n\"Sluk lommelygten.\"</string>
-    <string name="release_notes">Indstillinger gemmes automatisk. Åbn optagede billeder fra startskærmen.</string>
+    <string name="release_notes">Hold lydstyrke op nede — Tag billede / skærmbillede\nHold lydstyrke ned nede — Afslut samtalen\n\nEkstra ekkobeskyttelse — Flere samtalekontroller\nTjek kreditsaldo i Google AI Studio\nTjek kreditsaldo i OpenAI Platform</string>
     <string name="call_message_open">Skriv en besked</string>
     <string name="call_message">Besked til Gemini</string>
     <string name="call_message_send">Sende</string>

@@ -2,6 +2,20 @@ import XCTest
 @testable import Proactiview
 
 final class PortableArchiveTests: XCTestCase {
+    func testWyczerpaneKredytySaRozpoznawaneJakoBladRozliczen() {
+        let error = GeminiLiveError.service(
+            code: 1011,
+            status: "WebSocket",
+            message: "Your prepayment credits are depleted."
+        )
+        XCTAssertTrue(error.isQuotaOrBillingError)
+    }
+
+    func testNieprawidlowyKluczNieJestBledemRozliczen() {
+        let error = GeminiLiveError.service(code: 1008, status: "PERMISSION_DENIED", message: "Invalid API key")
+        XCTAssertFalse(error.isQuotaOrBillingError)
+    }
+
     func testImportujeFormatProactiviewWersjaPierwsza() throws {
         let json = #"""
         {
@@ -93,8 +107,11 @@ final class PortableArchiveTests: XCTestCase {
         )
         XCTAssertEqual(
             cameraDeclarations.compactMap { $0["name"] as? String },
-            ["set_device_light", "end_call"]
+            ["get_device_light", "set_device_light", "end_call"]
         )
+
+        let statusTool = try XCTUnwrap(cameraDeclarations.first)
+        XCTAssertEqual(statusTool["behavior"] as? String, "BLOCKING")
 
         let photoConfiguration = GeminiLiveConfiguration(
             instruction: "Opisuj otoczenie.",

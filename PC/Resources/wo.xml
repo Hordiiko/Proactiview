@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Waxtaan ak Gemini nga bàyyi ko mu leeral coppite yu am njariñ yi ci melokaanu kameraa bi.</string>
     <string name="start_call">Tambalil waxtaan</string>
-    <string name="shortcut_short">Waxtaan ak Gemini</string>
+    <string name="shortcut_short">Tambalil waxtaan</string>
     <string name="settings">Jekkal</string>
     <string name="voice_heading">Baatu ndimbal</string>
     <string name="voice_button">Tannal baat ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Nangu seetug Google</string>
     <string name="api_settings">Caabi API</string>
     <string name="key_missing">Bindal ab butoŋu Gemini API ngir tàmbali waxtaan.</string>
-    <string name="key_field">Gemini Caabi API</string>
+    <string name="key_field">Caabi API (Gemini)</string>
     <string name="key_paste">Teg butoŋu clipboard</string>
     <string name="key_pasted">Caabi Tannal butoŋu Save ngir denc ko.</string>
     <string name="key_clipboard_error">Amul benn butoŋu API ci clipboard bi. Kopieel caabi gi ci Google AI Studio nga jéemaat.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Baatu assistant bi denc nañu ko.</string>
     <string name="settings_saved">Dañu denc jekkal yi.</string>
     <string name="welcome_title">Nanga def ci Proactiview</string>
-    <string name="welcome_description">Proactiview daf lay boole ak Gemini 4 Live. Ak Wideo Proactive, Gemini mën na wax su gisee coppite bu am njariñ ci xoolum kamera doonte laajoo. Bindal sa caabi Gemini API ngir tàmbali.</string>
+    <string name="welcome_description">Waxtaanal ci saa si ak Gemini 4 Live walla GPT-Live-1.2 te déglu li kamera bi di gis.</string>
     <string name="backup_heading">Sauvegarde de données</string>
     <string name="backup_notice">Mën nga indi wala génne ab fichier bu def sa jaar-jaaru waxtaan ak jekkal aplikaasioŋ bi.</string>
     <string name="backup_import">Dugal jaar-jaar ak jekkal</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Caabi ponksioŋ</string>
     <string name="settings_unsaved">Sanc coppite yi ci jekkal yi?</string>
     <string name="settings_discard">Sànni coppite yi</string>
-    <string name="backup_include_api_key">Boole ci caabi API</string>
+    <string name="backup_include_api_key">Dugal caabi API yi</string>
     <string name="call_photo">Defal nataal</string>
     <string name="call_photo_failed">Mënu ma jël nataal bi.</string>
     <string name="call_shortcut_photo_global">May gaawaayu nataal bi beneen aplikaasioŋ aktif</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Lu bees</string>
     <string name="whats_new_version">Lu bees ci {0}</string>
     <string name="help_voice_examples">"Jeexal woote bii."&#10;"Defal benn nataal leegi."&#10;"Defal foto bi sama kanam yépp nekk ci kaadar bi."&#10;"Jëlal ab nataalu ekraŋ."&#10;"Wax ma kañ la ekraŋ bi leer."&#10;"Seetal ci net bi fan laa mëna jëndee lu mel nii."</string>
-    <string name="release_notes">Leegi jekkal yi dañuy Nangu Seetug Google. Soo defee tànneef bii dinga mëna am tontu yu gëna gaaw ci waxtaan yu bees yi.</string>
-    <string name="call_message">Bataaxal bu jëm ci Gemini</string>
+    <string name="release_notes">Aar echo bu gëna mag — Yeneen doxalinu waxtaan&#10;Saytu saldo leble bi ci Google AI Studio&#10;Saytu saldo leble bi ci OpenAI Platform</string>
+    <string name="call_message">Bataaxal</string>
     <string name="call_message_send">Yónnee</string>
     <string name="call_message_error">Mënu ñu yónnee mesaas bi.</string>
     <string name="call_disable_media">Fatt mikro bi ak wideo bi</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Ki ko defar mooy: {0}</string>
     <string name="settings_email_label">Imeel:</string>
     <string name="settings_email_error">Mënu ma ubbi aplikaasioŋu imeel.</string>
+    <string name="live_model">Modelu waxtaan ci saa si</string>
+    <string name="openai_runtime_required">Sampal Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Soppi model bi</string>
+    <string name="model_switched">Model bi soppeeku na</string>
+    <string name="allow_openai_search">Nangu seetug OpenAI</string>
 </resources>

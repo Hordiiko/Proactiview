@@ -11,22 +11,36 @@ struct RootView: View {
 
     var body: some View {
         NavigationStack {
-            List {
+            if model.didLoad && !model.hasCredentials && !model.settings.welcomeCompleted
+                && model.conversations.isEmpty && !isCallActive {
+                WelcomeView()
+            } else {
+                homeList
+            }
+        }
+        .alert(L("common.error"), isPresented: Binding(
+            get: { model.presentedError != nil },
+            set: { if !$0 { model.presentedError = nil } }
+        )) {
+            Button("OK", role: .cancel) {}
+        } message: {
+            Text(model.presentedError ?? "")
+        }
+    }
+
+    private var homeList: some View {
+        List {
                 Section {
                     VStack(alignment: .leading, spacing: 8) {
                         Text(L("app.name"))
                             .font(.largeTitle.bold())
-                        Text(L("home.subtitle"))
-                            .font(.title2.bold())
-                        Text(L("home.description"))
+                        Text(L("welcome.description"))
                             .foregroundStyle(.primary)
                     }
                     .padding(.vertical, 8)
                     .accessibilityElement(children: .ignore)
                     .accessibilityLabel(
-                        "\(L("app.name")). " +
-                        "\(L("home.subtitle")). " +
-                        L("home.description")
+                        "\(L("app.name")). " + L("welcome.description")
                     )
                     .accessibilityAddTraits(.isHeader)
 
@@ -66,15 +80,6 @@ struct RootView: View {
                         )
                     }
 
-                    NavigationLink {
-                        SettingsView()
-                    } label: {
-                        HomeNavigationLabel(
-                            title: L("home.settings"),
-                            systemImage: "gear"
-                        )
-                    }
-
                     #if os(iOS)
                     NavigationLink {
                         CapturedImagesView()
@@ -107,18 +112,20 @@ struct RootView: View {
                     } label: {
                         HomeNavigationLabel(title: L("home.whats_new"), systemImage: "sparkles")
                     }
+
+                    NavigationLink {
+                        SettingsView()
+                    } label: {
+                        HomeNavigationLabel(
+                            title: L("home.settings"),
+                            systemImage: "gear",
+                            alignment: .trailing
+                        )
+                    }
+                    .accessibilityLabel(L("home.settings"))
                 }
             }
-            .navigationTitle("")
-            .alert(L("common.error"), isPresented: Binding(
-                get: { model.presentedError != nil },
-                set: { if !$0 { model.presentedError = nil } }
-            )) {
-                Button("OK", role: .cancel) {}
-            } message: {
-                Text(model.presentedError ?? "")
-            }
-        }
+        .navigationTitle("")
     }
 
     private var isCallActive: Bool {
@@ -126,6 +133,121 @@ struct RootView: View {
             || model.callState == .connected
             || model.callState == .reconnecting
     }
+}
+
+private struct WelcomeView: View {
+    @EnvironmentObject private var model: AppModel
+    @State private var gemini = ""
+    @State private var openAi = ""
+    @State private var provider = "gemini"
+    @State private var importing = false
+
+    var body: some View {
+        Form {
+            Section(L("app.name")) {
+                Text(L("welcome.description"))
+                Picker(L("live_model"), selection: $provider) {
+                    Text("Gemini 4 Live").tag("gemini")
+                    Text(OpenAiLiveTransport.name).tag("openai")
+                }
+                ProviderKeyField(title: L("settings.api_key"), key: $gemini, openAi: false)
+                ProviderKeyField(title: L("openai_api_key"), key: $openAi, openAi: true)
+                Button(L("settings.key_use")) { save() }
+                Button(L("settings.import")) { importing = true }
+            }
+        }
+        .onAppear { provider = model.settings.liveProvider }
+        .fileImporter(isPresented: $importing, allowedContentTypes: [.json]) { result in
+            do {
+                let url = try result.get()
+                let access = url.startAccessingSecurityScopedResource()
+                defer { if access { url.stopAccessingSecurityScopedResource() } }
+                let data = try Data(contentsOf: url)
+                Task { await model.importArchive(data) }
+            } catch { model.presentedError = error.localizedDescription }
+        }
+    }
+
+    private func save() {
+        let google = normalKey(gemini)
+        let gpt = normalKey(openAi)
+        guard validKey(google), validKey(gpt) else { model.presentedError = L("settings.key_invalid"); return }
+        guard !(provider == "openai" ? gpt : google).isEmpty else {
+            model.presentedError = L("settings.key_empty")
+            return
+        }
+        do {
+            if !google.isEmpty { try model.keyStore.save(google) }
+            if !gpt.isEmpty { try model.openAiKeyStore.save(gpt) }
+            var settings = model.settings
+            settings.liveProvider = provider
+            settings.welcomeCompleted = true
+            Task {
+                await model.saveSettings(settings)
+                model.refreshKeys()
+            }
+        } catch { model.presentedError = error.localizedDescription }
+    }
+}
+
+private struct ProviderKeyField: View {
+    let title: String
+    @Binding var key: String
+    let openAi: Bool
+    var didPaste: (() -> Void)? = nil
+
+    var body: some View {
+        TextField(title, text: $key)
+            .accessibilityLabel(title)
+#if os(iOS)
+            .textInputAutocapitalization(.never)
+            .autocorrectionDisabled()
+#endif
+        ProviderKeyActions(key: $key, openAi: openAi, didPaste: didPaste)
+    }
+}
+
+private struct ProviderKeyActions: View {
+    @EnvironmentObject private var model: AppModel
+    @Binding var key: String
+    let openAi: Bool
+    let didPaste: (() -> Void)?
+
+    var body: some View {
+        if normalKey(key).isEmpty {
+            Button(L("settings.paste_key")) {
+                #if os(iOS)
+                let clipboard = UIPasteboard.general.string
+                #else
+                let clipboard = NSPasteboard.general.string(forType: .string)
+                #endif
+                let value = normalKey(clipboard ?? "")
+                guard !value.isEmpty, validKey(value) else {
+                    model.presentedError = L("settings.key_clipboard_error")
+                    return
+                }
+                key = value
+                didPaste?()
+            }
+            Link(L("settings.get_key"), destination: URL(string: openAi
+                 ? "https://platform.openai.com/api-keys" : "https://aistudio.google.com/apikey")!)
+        } else {
+            Link(openAi ? L("settings.billing").replacingOccurrences(of: "Google AI Studio", with: "OpenAI Platform")
+                : L("settings.billing"), destination: URL(string: openAi
+                    ? "https://platform.openai.com/settings/organization/billing/overview"
+                    : "https://aistudio.google.com/billing")!)
+        }
+    }
+}
+
+private func normalKey(_ key: String) -> String {
+    key.unicodeScalars.filter { $0.properties.generalCategory != .format }.map { String($0) }.joined()
+        .trimmingCharacters(in: .whitespacesAndNewlines)
+}
+
+private func validKey(_ key: String) -> Bool {
+    let allowed = CharacterSet(charactersIn: "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789._~-")
+    return key.unicodeScalars.allSatisfy(allowed.contains)
 }
 
 private struct HelpView: View {
@@ -148,24 +270,33 @@ private struct HelpView: View {
 private struct WhatsNewView: View {
     var body: some View {
         List {
-            Text(L("whats_new.share"))
-            Text(L("whats_new.message"))
-            Text(L("whats_new.search"))
-            Text(L("whats_new.accessibility"))
+            Section(String(format: L("settings.version"), installedAppVersion)) {
+                ForEach(L("release_notes").components(separatedBy: "\n\n"), id: \.self) { paragraph in
+                    Text(paragraph)
+                }
+                #if os(iOS)
+                Text(L("release_notes_ios"))
+                #endif
+            }
         }
         .navigationTitle(L("home.whats_new"))
     }
 }
 
+private var installedAppVersion: String {
+    Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "5.0.3"
+}
+
 private struct HomeNavigationLabel: View {
     let title: String
     let systemImage: String
+    var alignment: Alignment = .leading
 
     var body: some View {
         Text(title)
             .lineLimit(nil)
             .multilineTextAlignment(.leading)
-        .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+        .frame(maxWidth: .infinity, minHeight: 44, alignment: alignment)
         .padding(.vertical, 4)
     }
 }
@@ -302,6 +433,39 @@ private struct CallView: View {
     }
 
     private var controls: some View {
+        VStack(spacing: 8) {
+            primaryControls
+            DisclosureGroup(L("call.options")) {
+                moreControls
+            }
+            .accessibilityActions {
+                Button(echoProtectionActionLabel) {
+                    model.toggleCallEchoProtection()
+                    AccessibilityAnnouncer.announce(echoProtectionActionLabel)
+                }
+                #if os(iOS)
+                ForEach(IOSCallShortcutSlot.allCases, id: \.self) { slot in
+                    Button(callShortcutTitle(slot)) { Task { await model.runCallShortcut(slot) } }
+                }
+                #endif
+            }
+        }
+        .buttonStyle(.bordered)
+    }
+
+    private var echoProtectionActionLabel: String {
+        L("settings.echo_protection") + ". "
+            + L(model.callEchoProtection ? "common.enabled" : "common.disabled")
+    }
+
+    #if os(iOS)
+    private func callShortcutTitle(_ slot: IOSCallShortcutSlot) -> String {
+        let action = slot == .first ? model.settings.firstCallShortcut : model.settings.secondCallShortcut
+        return "\(L(slot.titleKey)): \(L(action.titleKey))"
+    }
+    #endif
+
+    private var primaryControls: some View {
         LazyVGrid(columns: [GridItem(.adaptive(minimum: 135), spacing: 8)], spacing: 8) {
             Button {
                 model.toggleMicrophone()
@@ -353,6 +517,18 @@ private struct CallView: View {
                 : L("call.camera_back"))
 
             Button {
+                model.isTranscriptVisible.toggle()
+            } label: {
+                Label(model.isTranscriptVisible ? L("call.transcript_hide") : L("call.transcript_show"),
+                      systemImage: "captions.bubble")
+                    .frame(maxWidth: .infinity, minHeight: 44)
+            }
+        }
+    }
+
+    private var moreControls: some View {
+        LazyVGrid(columns: [GridItem(.adaptive(minimum: 135), spacing: 8)], spacing: 8) {
+            Button {
                 Task { await model.takePhoto() }
             } label: {
                 Label(L("call.photo"), systemImage: "camera.shutter.button")
@@ -387,25 +563,30 @@ private struct CallView: View {
             .disabled(!model.isCameraEnabled)
 
             Button {
-                model.isTranscriptVisible.toggle()
-            } label: {
-                Label(
-                    model.isTranscriptVisible
-                        ? L("call.transcript_hide")
-                        : L("call.transcript_show"),
-                    systemImage: "captions.bubble"
-                )
-                .frame(maxWidth: .infinity, minHeight: 44)
-            }
-
-            Button {
                 showsMessageComposer = true
             } label: {
                 Label(L("call.message_open"), systemImage: "keyboard")
                     .frame(maxWidth: .infinity, minHeight: 44)
             }
+
+            if model.canSwitchModel {
+                Button {
+                    Task { await model.switchModel() }
+                } label: {
+                    Label(L("switch_model"), systemImage: "arrow.triangle.swap")
+                        .frame(maxWidth: .infinity, minHeight: 44)
+                }
+            }
+            Toggle(L("settings.echo_protection"), isOn: Binding(
+                get: { model.callEchoProtection },
+                set: { if $0 != model.callEchoProtection { model.toggleCallEchoProtection() } }
+            ))
+            #if os(iOS)
+            ForEach(IOSCallShortcutSlot.allCases, id: \.self) { slot in
+                Button(callShortcutTitle(slot)) { Task { await model.runCallShortcut(slot) } }
+            }
+            #endif
         }
-        .buttonStyle(.bordered)
     }
 }
 
@@ -650,6 +831,7 @@ private func conversationShareText(_ conversation: Conversation) -> String {
 private struct SettingsView: View {
     @EnvironmentObject private var model: AppModel
     @State private var apiKey = ""
+    @State private var openAiKey = ""
     @State private var hasStoredAPIKey = false
     @State private var confirmation = ""
     @State private var showsDeleteConfirmation = false
@@ -669,13 +851,26 @@ private struct SettingsView: View {
     var body: some View {
         Form {
             Section(L("settings.api_section")) {
-                apiKeyField
-
-                Button(L("settings.paste_key")) {
-                    pasteAPIKey()
+                Picker(L("live_model"), selection: $draft.liveProvider) {
+                    Text("Gemini 4 Live").tag("gemini")
+                    Text(OpenAiLiveTransport.name).tag("openai")
                 }
+                apiKeyField
+                ProviderKeyActions(key: $apiKey, openAi: false, didPaste: saveAPIKeyIfNeeded)
 
-                Link(L("settings.get_key"), destination: URL(string: "https://aistudio.google.com/apikey")!)
+                ProviderKeyField(title: L("openai_api_key"), key: $openAiKey, openAi: true, didPaste: saveOpenAiKey)
+                    .onSubmit { saveOpenAiKey() }
+                if !normalKey(openAiKey).isEmpty || (try? model.openAiKeyStore.read()) != nil {
+                    Button(role: .destructive) {
+                        do {
+                            try model.openAiKeyStore.delete()
+                            openAiKey = ""
+                            model.refreshKeys()
+                        } catch { model.presentedError = error.localizedDescription }
+                    } label: {
+                        Text(L("settings.delete_key") + " (OpenAI)")
+                    }
+                }
 
                 if hasStoredAPIKey {
                     Button(L("settings.delete_key"), role: .destructive) {
@@ -692,6 +887,7 @@ private struct SettingsView: View {
                                 try model.keyStore.delete()
                                 apiKey = ""
                                 hasStoredAPIKey = false
+                                model.refreshKeys()
                                 confirmation = L("settings.key_deleted")
                             } catch {
                                 model.presentedError = error.localizedDescription
@@ -718,11 +914,15 @@ private struct SettingsView: View {
                     .frame(minHeight: 120)
                     .accessibilityLabel(L("settings.system_instruction"))
 
-                Button(L("settings.reset_instruction")) {
-                    draft.systemInstruction = AppSettings.defaultSystemInstruction(for: draft.languageCode)
+                if draft.systemInstruction.trimmingCharacters(in: .whitespacesAndNewlines)
+                    != AppSettings.defaultSystemInstruction(for: draft.languageCode).trimmingCharacters(in: .whitespacesAndNewlines) {
+                    Button(L("settings.reset_instruction")) {
+                        draft.systemInstruction = AppSettings.defaultSystemInstruction(for: draft.languageCode)
+                    }
                 }
 
                 Button {
+                    saveOpenAiKey()
                     showsVoicePicker = true
                 } label: {
                     Text(String(
@@ -739,9 +939,12 @@ private struct SettingsView: View {
                 Toggle(L("settings.echo_protection"), isOn: $draft.echoProtection)
                 Text(L("settings.echo_protection_info"))
                     .font(.footnote)
-                Toggle(L("settings.allow_google_search"), isOn: $draft.allowGoogleSearch)
-                Text(L("settings.allow_google_search_info"))
-                    .font(.footnote)
+                if draft.liveProvider == "openai" {
+                    Toggle(L("allow_openai_search"), isOn: $draft.allowOpenAiSearch)
+                } else {
+                    Toggle(L("settings.allow_google_search"), isOn: $draft.allowGoogleSearch)
+                    Text(L("settings.allow_google_search_info")).font(.footnote)
+                }
             }
 
             Section(L("settings.gestures_section")) {
@@ -753,6 +956,8 @@ private struct SettingsView: View {
                     Text("\(L("settings.shake_sensitivity")): \(shakeSensitivityName)")
                 }
                 .disabled(!draft.shakeEnabled)
+                callShortcutSettings(slot: .first, action: $draft.firstCallShortcut, message: $draft.firstCallShortcutMessage)
+                callShortcutSettings(slot: .second, action: $draft.secondCallShortcut, message: $draft.secondCallShortcutMessage)
 #else
                 Text(L("settings.shortcuts_info"))
                     .font(.footnote)
@@ -786,11 +991,8 @@ private struct SettingsView: View {
                     .font(.footnote)
             }
 
-            Section {
-                Link(L("settings.billing"), destination: URL(string: "https://aistudio.google.com/billing")!)
-            }
-
             Section(L("settings.about_section")) {
+                Text(String(format: L("settings.version"), installedAppVersion))
                 VStack(alignment: .leading, spacing: 4) {
                     Text(L("settings.original_author"))
                         .font(.headline)
@@ -808,6 +1010,9 @@ private struct SettingsView: View {
                 .padding(.vertical, 4)
             }
         }
+        #if os(iOS)
+        .toggleStyle(.switch)
+        #endif
         .id(localizationRevision)
         .navigationTitle("")
         .background {
@@ -820,8 +1025,9 @@ private struct SettingsView: View {
             draft = model.settings
             let storedAPIKey = (try? model.keyStore.read()) ?? ""
             apiKey = storedAPIKey
+            openAiKey = (try? model.openAiKeyStore.read()) ?? ""
             hasStoredAPIKey = !storedAPIKey.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
-            await model.loadAssistantVoices(languageCode: draft.languageCode)
+            await model.loadAssistantVoices(languageCode: draft.languageCode, useOpenAi: draft.liveProvider == "openai")
         }
         .onChange(of: draft) { _, newValue in
             settingsSaveTask?.cancel()
@@ -839,7 +1045,10 @@ private struct SettingsView: View {
                 draft.systemInstruction = AppSettings.defaultSystemInstruction(for: newLanguage)
             }
             draft.voiceName = ""
-            Task { await model.loadAssistantVoices(languageCode: newLanguage) }
+            Task { await model.loadAssistantVoices(languageCode: newLanguage, useOpenAi: draft.liveProvider == "openai") }
+        }
+        .onChange(of: draft.liveProvider) { _, value in
+            Task { await model.loadAssistantVoices(languageCode: draft.languageCode, useOpenAi: value == "openai") }
         }
         .onChange(of: isAPIKeyFocused) { wasFocused, isFocused in
             if wasFocused && !isFocused { saveAPIKeyIfNeeded() }
@@ -848,6 +1057,7 @@ private struct SettingsView: View {
             settingsSaveTask?.cancel()
             Task { await model.saveSettings(draft) }
             saveAPIKeyIfNeeded()
+            saveOpenAiKey()
         }
         .fileImporter(isPresented: $showsImporter, allowedContentTypes: [.json]) { result in
             do {
@@ -860,6 +1070,7 @@ private struct SettingsView: View {
                     draft = model.settings
                     let storedAPIKey = (try? model.keyStore.read()) ?? ""
                     apiKey = storedAPIKey
+                    openAiKey = (try? model.openAiKeyStore.read()) ?? ""
                     hasStoredAPIKey = !storedAPIKey.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
                     confirmation = L("settings.imported")
                 }
@@ -881,7 +1092,9 @@ private struct SettingsView: View {
             exportedDocument = nil
         }
         .sheet(isPresented: $showsVoicePicker) {
-            VoicePickerView(selection: $draft.voiceName)
+            VoicePickerView(selection: draft.liveProvider == "openai" ? $draft.openAiVoice : $draft.voiceName,
+                            useOpenAi: draft.liveProvider == "openai",
+                            apiKey: normalKey(draft.liveProvider == "openai" ? openAiKey : apiKey))
                 .environmentObject(model)
         }
         .sheet(isPresented: $showsLanguagePicker) {
@@ -893,6 +1106,7 @@ private struct SettingsView: View {
     }
 
     private var selectedVoiceName: String {
+        if draft.liveProvider == "openai" { return draft.openAiVoice.capitalized }
         guard !draft.voiceName.isEmpty else { return L("settings.voice_auto") }
         return model.assistantVoices.first(where: { $0.id == draft.voiceName })?.name ?? draft.voiceName
     }
@@ -948,28 +1162,40 @@ private struct SettingsView: View {
             try model.keyStore.save(normalizedKey)
             apiKey = normalizedKey
             hasStoredAPIKey = true
+            model.refreshKeys()
             confirmation = L("settings.key_saved")
         } catch {
             model.presentedError = error.localizedDescription
         }
     }
 
-    private func pasteAPIKey() {
-#if os(iOS)
-        let clipboardText = UIPasteboard.general.string
-#else
-        let clipboardText = NSPasteboard.general.string(forType: .string)
-#endif
-        let normalizedKey = clipboardText?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
-        let allowed = CharacterSet(charactersIn: "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789._~-")
-        guard !normalizedKey.isEmpty,
-              normalizedKey.unicodeScalars.allSatisfy(allowed.contains) else {
-            model.presentedError = L("settings.key_clipboard_error")
-            return
-        }
-        apiKey = normalizedKey
-        saveAPIKeyIfNeeded()
+    private func saveOpenAiKey() {
+        let value = normalKey(openAiKey)
+        guard !value.isEmpty else { return }
+        guard validKey(value) else { model.presentedError = L("settings.key_invalid"); return }
+        do {
+            try model.openAiKeyStore.save(value)
+            model.refreshKeys()
+        } catch { model.presentedError = error.localizedDescription }
     }
+
+    #if os(iOS)
+    @ViewBuilder
+    private func callShortcutSettings(slot: IOSCallShortcutSlot, action: Binding<IOSCallShortcutAction>,
+                                      message: Binding<String>) -> some View {
+        Picker(L(slot.titleKey), selection: action) {
+            ForEach(IOSCallShortcutAction.allCases, id: \.self) { value in
+                Text(L(value.titleKey)).tag(value)
+            }
+        }
+        if action.wrappedValue == .message {
+            TextField(L("call.send_shortcut_message"), text: Binding(get: { message.wrappedValue }, set: {
+                message.wrappedValue = String(decoding: $0.utf16.prefix(4000), as: UTF16.self)
+            }), axis: .vertical)
+                .lineLimit(1...4)
+        }
+    }
+    #endif
 }
 
 private struct LanguagePickerView: View {
@@ -1058,6 +1284,8 @@ private struct VoicePickerView: View {
     @EnvironmentObject private var model: AppModel
     @Environment(\.dismiss) private var dismiss
     @Binding var selection: String
+    let useOpenAi: Bool
+    let apiKey: String
     @State private var previewTask: Task<Void, Never>?
 
     var body: some View {
@@ -1071,7 +1299,7 @@ private struct VoicePickerView: View {
                         selection = voice.id
                         previewTask?.cancel()
                         model.stopVoicePreview()
-                        previewTask = Task { await model.previewAssistantVoice(id: voice.id) }
+                        previewTask = Task { await model.previewAssistantVoice(id: voice.id, useOpenAi: useOpenAi, draftKey: apiKey) }
                     } label: {
                         HStack {
                             Text(voice.id.isEmpty ? L("settings.voice_auto") : voice.name)

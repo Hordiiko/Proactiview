@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini सँग कुरा गर्नुहोस् र यसलाई क्यामेरा दृश्यमा उपयोगी परिवर्तनहरू वर्णन गर्न दिनुहोस्।</string>
     <string name="start_call">कुराकानी सुरु गर्नुहोस्</string>
-    <string name="shortcut_short">Gemini सँग कुरा गर्नुहोस्</string>
+    <string name="shortcut_short">कुराकानी सुरु गर्नुहोस्</string>
     <string name="settings">सेटिङहरू</string>
     <string name="voice_heading">सहायक आवाज</string>
     <string name="voice_button">आवाज छान्नुहोस् (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Google खोजलाई अनुमति दिनुहोस्</string>
     <string name="api_settings">API कुञ्जी</string>
     <string name="key_missing">कुराकानी सुरु गर्न Gemini API कुञ्जी प्रविष्ट गर्नुहोस्।</string>
-    <string name="key_field">Gemini API कुञ्जी</string>
+    <string name="key_field">API कुञ्जी (Gemini)</string>
     <string name="key_paste">क्लिपबोर्डबाट कुञ्जी टाँस्नुहोस्</string>
-    <string name="key_pasted">कुञ्जी टाँसियो। यसलाई राख्नको लागि बचत कुञ्जी चयन गर्नुहोस्।</string>
+    <string name="key_pasted">कुञ्जी टाँसियो।</string>
+    <string name="use_api_key">यो कुञ्जी प्रयोग गर्नुहोस्</string>
     <string name="key_clipboard_error">क्लिपबोर्डमा कुनै API कुञ्जी छैन। Google AI Studio बाट कुञ्जी प्रतिलिपि गर्नुहोस् र फेरि प्रयास गर्नुहोस्।</string>
     <string name="key_remove">बचत गरिएको कुञ्जी हटाउनुहोस्</string>
     <string name="key_invalid">खाली ठाउँ बिना मान्य Gemini API कुञ्जी प्रविष्ट गर्नुहोस्।</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">सेटिङहरू सुरक्षित गरियो।</string>
     <string name="settings_save_error">सेटिङहरू सुरक्षित गर्न सकिएन।</string>
     <string name="welcome_title">Proactiview मा स्वागत छ</string>
-    <string name="welcome_description">Proactiview तपाईंलाई Gemini 4 लाइभमा जडान गर्दछ। प्रोएक्टिभ भिडियोको साथमा, Gemini ले बोल्न सक्छ जब यसले क्यामेरा दृश्यमा उपयोगी परिवर्तनहरू देखेमा तपाईले प्रश्न सोध्नुभएन भने पनि। सुरु गर्न आफ्नो Gemini API कुञ्जी प्रविष्ट गर्नुहोस्।</string>
+    <string name="welcome_description">Gemini 4 Live वा GPT-Live-1.2 सँग प्रत्यक्ष कुराकानी गर्नुहोस् र क्यामेराले देखेको कुराको वर्णन सुन्नुहोस्।</string>
     <string name="backup_heading">डाटा ब्याकअप</string>
     <string name="backup_notice">तपाईं आफ्नो कुराकानी इतिहास र एप सेटिङहरू समावेश भएको फाइल आयात र निर्यात गर्न सक्नुहुन्छ।</string>
     <string name="backup_import">इतिहास र सेटिङहरू आयात गर्नुहोस्</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">कम</string>
     <string name="shake_sensitivity_standard">मानक</string>
     <string name="shake_sensitivity_high">उच्च</string>
-    <string name="backup_include_api_key">API कुञ्जी समावेश गर्नुहोस्</string>
+    <string name="backup_include_api_key">API कुञ्जीहरू समावेश गर्नुहोस्</string>
     <string name="shake_sensitivity_hide">शेक संवेदनशीलता लुकाउनुहोस्</string>
     <string name="open_conversation">कुराकानी खोल्नुहोस्</string>
     <string name="call_photo">फोटो खिच्नुहोस्</string>
@@ -155,4 +156,16 @@
     <string name="report_error">प्रतिवेदन पठाउन सकिएन। आफ्नो जडान जाँच गर्नुहोस् र फेरि प्रयास गर्नुहोस्।</string>
     <string name="report_unavailable">यस निर्माणमा रिपोर्टिङ अस्थायी रूपमा अनुपलब्ध छ।</string>
     <string name="report_reason_required">कारण छान्नुहोस्।</string>
+    <string name="live_model">प्रत्यक्ष कुराकानीको मोडेल</string>
+    <string name="switch_model">मोडेल बदल्नुहोस्</string>
+    <string name="model_switched">मोडेल बदलियो</string>
+    <string name="allow_openai_search">OpenAI खोजलाई अनुमति दिनुहोस्</string>
+    <string name="call_volume_up_hold">आवाज बढाउने बटन थिचिराख्नुहोस्</string>
+    <string name="call_volume_down_hold">आवाज घटाउने बटन थिचिराख्नुहोस्</string>
+    <string name="call_send_shortcut_message">पहिले लेखेको सन्देश पठाउनुहोस्</string>
+    <string name="call_toggle_microphone">माइक्रोफोन म्युट गर्नुहोस् / माइक्रोफोन अनम्युट गर्नुहोस्</string>
+    <string name="call_toggle_camera">क्यामेरा अन गर्नुहोस् / क्यामेरा बन्द गर्नुहोस्</string>
+    <string name="call_capture_view">फोटो खिच्नुहोस् / स्क्रिनसट</string>
+    <string name="call_control_on">अन</string>
+    <string name="call_control_off">बन्द</string>
 </resources>

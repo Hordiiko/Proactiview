@@ -11,7 +11,7 @@
     <string name="help_voice">Mga voice command atol sa tawag</string>
     <string name="help_voice_examples">\"Tapusa kini nga tawag.\"\n“Pagkuha ug litrato karon.”\n\"Pagkuha og litrato kung ang akong tibuuk nga nawong naa sa frame.\"\n“Pagkuha ug screenshot.”\n“Sultihi ko kon mosiga na ang screen.”\n“Pangitaa sa web kon asa ko makapalit ug sama niini.”</string>
     <string name="help_voice_light">“I-on ang flashlight.”\n“Palonga ang flashlight.”</string>
-    <string name="release_notes">Awtomatikong ma-save ang mga setting. Ablihi ang nakuhang mga hulagway gikan sa home screen.</string>
+    <string name="release_notes">Pislita ug kupti ang buton sa pagpataas sa volume — Pagkuha og litrato / screenshot\nPislita ug kupti ang buton sa pagpaubos sa volume — Tapusa ang panag-istoryahanay\n\nDugang nga proteksyon sa echo — Dugang nga kontrol sa panag-istoryahanay\nSusiha ang balanse sa kredito sa Google AI Studio\nSusiha ang balanse sa kredito sa OpenAI Platform</string>
     <string name="call_message_open">Pagsulat og mensahe</string>
     <string name="call_message">Mensahe sa Gemini</string>
     <string name="call_message_send">Ipadala</string>

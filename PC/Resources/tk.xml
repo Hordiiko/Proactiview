@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Gemini bilen gürleşiň we kamera görnüşindäki peýdaly üýtgeşmeleri suratlandyryň.</string>
     <string name="start_call">Söhbetdeşlige başlaň</string>
-    <string name="shortcut_short">Gemini bilen gürleşiň</string>
+    <string name="shortcut_short">Söhbetdeşlige başlaň</string>
     <string name="settings">Sazlamalar</string>
     <string name="voice_heading">Kömekçi ses</string>
     <string name="voice_button">Ses saýlaň ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google gözlegine rugsat beriň</string>
     <string name="api_settings">API açary</string>
     <string name="key_missing">Söhbetdeşlige başlamak üçin Gemini API düwmesini giriziň.</string>
-    <string name="key_field">Gemini API açary</string>
+    <string name="key_field">API açary (Gemini)</string>
     <string name="key_paste">Düwmäni buferden goýuň</string>
     <string name="key_pasted">Açar Saklamak üçin Saklamak düwmesini saýlaň.</string>
     <string name="key_clipboard_error">Buferde API açary ýok. Açary Google AI Studio-den göçüriň we gaýtadan synanyşyň.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Kömekçi ses saklandy.</string>
     <string name="settings_saved">Sazlamalar saklandy</string>
     <string name="welcome_title">Proactiview-e hoş geldiňiz</string>
-    <string name="welcome_description">Proactiview sizi Gemini 4 Live bilen baglanyşdyrýar. Işjeň wideo bilen, Gemini, sorag bermeseňizem kamera görnüşindäki peýdaly üýtgeşmäni duýanda gürläp biler. Başlamak üçin Gemini API açaryňyzy giriziň.</string>
+    <string name="welcome_description">Gemini 4 Live ýa-da GPT-Live-1.2 bilen göni gürleşiň we kameranyň görýän zatlarynyň düşündirişini diňläň.</string>
     <string name="backup_heading">Maglumatlaryň ätiýaçlyk nusgasy</string>
     <string name="backup_notice">Gepleşik taryhyňyzy we programma sazlamalaryny öz içine alýan faýly import edip we eksport edip bilersiňiz.</string>
     <string name="backup_import">Taryhy we sazlamalary import ediň</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Dyngy belgisi</string>
     <string name="settings_unsaved">Sazlamalara üýtgeşmeler ýazdyrmalymy?</string>
     <string name="settings_discard">Üýtgeşmeleri ret et</string>
-    <string name="backup_include_api_key">API düwmesini goşuň</string>
+    <string name="backup_include_api_key">API açarlaryny goş</string>
     <string name="call_photo">Surata alyň</string>
     <string name="call_photo_failed">Surata alyp bilmedim</string>
     <string name="call_shortcut_photo_global">Başga bir programma işjeň bolsa, surat salgylanmasyna rugsat beriň</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Täzelik</string>
     <string name="whats_new_version">{0}-de täzelik</string>
     <string name="help_voice_examples">"Bu jaňy bes ediň."&#10;"Indi surata düşüň"&#10;"Faceüzüm çarçuwada bolanda surata düşüň."&#10;"Skrinshot alyň."&#10;"Ekranyň ýakylanda aýdyň."&#10;"Şuňa meňzeş zady satyn alyp boljak ýerimi internetden gözläň."</string>
-    <string name="release_notes">Sazlamalar indi Google Gözlegine rugsat beriň. Bu opsiýany öçürmek, täze gepleşiklerde has çalt jogap almaga kömek edip biler.</string>
-    <string name="call_message">Gemini-e habar</string>
+    <string name="release_notes">Goşmaça eho goragy — Has köp gepleşik dolandyryşlary&#10;Google AI Studio-de karz balansyny barlaň&#10;OpenAI Platform-de karz balansyny barlaň</string>
+    <string name="call_message">Habar</string>
     <string name="call_message_send">Iber</string>
     <string name="call_message_error">Habar iberilip bilinmedi</string>
     <string name="call_disable_media">Mikrofony we wideony öçüriň</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Döreden: {0}</string>
     <string name="settings_email_label">E-poçta:</string>
     <string name="settings_email_error">E-poçta programmasyny açyp bolmady.</string>
+    <string name="live_model">Göni söhbetdeşlik modeli</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime-y guruň.</string>
+    <string name="switch_model">Modeli çalyş</string>
+    <string name="model_switched">Model çalşyldy</string>
+    <string name="allow_openai_search">OpenAI gözlegine rugsat beriň</string>
 </resources>

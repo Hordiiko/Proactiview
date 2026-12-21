@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini-мен сөйлесіп, оған камера көрінісіндегі пайдалы өзгерістерді сипаттауға мүмкіндік беріңіз.</string>
     <string name="start_call">Әңгімені бастаңыз</string>
-    <string name="shortcut_short">Gemini-мен сөйлесіңіз</string>
+    <string name="shortcut_short">Әңгімені бастаңыз</string>
     <string name="settings">Параметрлер</string>
     <string name="voice_heading">Көмекші дауысы</string>
     <string name="voice_button">Дауысты таңдаңыз (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Google іздеуге рұқсат етіңіз</string>
     <string name="api_settings">API кілті</string>
     <string name="key_missing">Сөйлесуді бастау үшін Gemini API пернесін енгізіңіз.</string>
-    <string name="key_field">Gemini API пернесі</string>
+    <string name="key_field">API кілті (Gemini)</string>
     <string name="key_paste">Алмасу буферінен пернені қойыңыз</string>
-    <string name="key_pasted">Кілт қойылды. Оны сақтау үшін Сақтау пернесін таңдаңыз.</string>
+    <string name="key_pasted">Кілт қойылды.</string>
+    <string name="use_api_key">Осы кілтті пайдалану</string>
     <string name="key_clipboard_error">Алмасу буферінде API пернесі жоқ. Google AI Studio кілтін көшіріп, әрекетті қайталаңыз.</string>
     <string name="key_remove">Сақталған кілтті алып тастаңыз</string>
     <string name="key_invalid">Жарамды Gemini API кілтін бос орынсыз енгізіңіз.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Параметрлер сақталды.</string>
     <string name="settings_save_error">Параметрлерді сақтау мүмкін болмады.</string>
     <string name="welcome_title">Proactiview сайтына қош келдіңіз</string>
-    <string name="welcome_description">Proactiview сізді Gemini 4 Live қызметіне қосады. Proactive Video көмегімен Gemini сіз сұрақ қоймасаңыз да камера көрінісіндегі пайдалы өзгерісті байқаған кезде сөйлей алады. Бастау үшін Gemini API кілтін енгізіңіз.</string>
+    <string name="welcome_description">Gemini 4 Live немесе GPT-Live-1.2 модельдерімен тікелей сөйлесіп, камера көріп тұрған нәрсенің сипаттамасын тыңдаңыз.</string>
     <string name="backup_heading">Деректердің сақтық көшірмесі</string>
     <string name="backup_notice">Әңгімелесу журналы мен қолданба параметрлері бар файлды импорттауға және экспорттауға болады.</string>
     <string name="backup_import">Импорттау журналы мен параметрлері</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Төмен</string>
     <string name="shake_sensitivity_standard">Стандартты</string>
     <string name="shake_sensitivity_high">Жоғары</string>
-    <string name="backup_include_api_key">API кілтін қосыңыз</string>
+    <string name="backup_include_api_key">API кілттерін қосу</string>
     <string name="shake_sensitivity_hide">Шайқау сезімталдығын жасыру</string>
     <string name="open_conversation">Ашық әңгіме</string>
     <string name="call_photo">Фотоға түсіру</string>
@@ -155,4 +156,16 @@
     <string name="report_error">Есепті жіберу мүмкін болмады. Байланысты тексеріп, әрекетті қайталаңыз.</string>
     <string name="report_unavailable">Бұл құрастыруда есеп беру уақытша қолжетімсіз.</string>
     <string name="report_reason_required">Себебін таңдаңыз.</string>
+    <string name="live_model">Тікелей сөйлесу моделі</string>
+    <string name="switch_model">Модельді ауыстыру</string>
+    <string name="model_switched">Модель ауыстырылды</string>
+    <string name="allow_openai_search">OpenAI іздеуге рұқсат етіңіз</string>
+    <string name="call_volume_up_hold">Дыбысты арттыру түймесін басып тұру</string>
+    <string name="call_volume_down_hold">Дыбысты азайту түймесін басып тұру</string>
+    <string name="call_send_shortcut_message">Алдын ала жазылған хабарды жіберу</string>
+    <string name="call_toggle_microphone">Микрофонның дыбысын өшіру / Микрофонның дыбысын қосу</string>
+    <string name="call_toggle_camera">Камераны қосыңыз / Камераны өшіріңіз</string>
+    <string name="call_capture_view">Фотоға түсіру / скриншот</string>
+    <string name="call_control_on">Қосулы</string>
+    <string name="call_control_off">Өшірулі</string>
 </resources>

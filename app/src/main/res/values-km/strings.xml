@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">និយាយជាមួយ Gemini ហើយអនុញ្ញាតឱ្យវាពិពណ៌នាអំពីការផ្លាស់ប្តូរដែលមានប្រយោជន៍នៅក្នុងទិដ្ឋភាពកាមេរ៉ា។</string>
     <string name="start_call">ចាប់ផ្តើមការសន្ទនា</string>
-    <string name="shortcut_short">និយាយជាមួយ Gemini</string>
+    <string name="shortcut_short">ចាប់ផ្តើមការសន្ទនា</string>
     <string name="settings">ការកំណត់</string>
     <string name="voice_heading">សំឡេងជំនួយ</string>
     <string name="voice_button">ជ្រើសរើសសំឡេង (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">អនុញ្ញាតឱ្យ Google ស្វែងរក</string>
     <string name="api_settings">គ្រាប់ចុច API</string>
     <string name="key_missing">បញ្ចូលលេខកូដ Gemini API ដើម្បីចាប់ផ្តើមការសន្ទនា។</string>
-    <string name="key_field">គ្រាប់ចុច Gemini API</string>
+    <string name="key_field">គ្រាប់ចុច API (Gemini)</string>
     <string name="key_paste">បិទភ្ជាប់គន្លឹះពីក្តារតម្បៀតខ្ទាស់</string>
-    <string name="key_pasted">គ្រាប់ចុចបិទភ្ជាប់។ ជ្រើសរើសគ្រាប់ចុចរក្សាទុកដើម្បីរក្សាវា។</string>
+    <string name="key_pasted">បានបិទភ្ជាប់សោ។</string>
+    <string name="use_api_key">ប្រើសោនេះ</string>
     <string name="key_clipboard_error">មិនមានគ្រាប់ចុច API នៅក្នុងក្ដារតម្បៀតខ្ទាស់ទេ។ ចម្លងគន្លឹះពី Google AI Studio ហើយព្យាយាមម្តងទៀត។</string>
     <string name="key_remove">ដកសោដែលបានរក្សាទុក</string>
     <string name="key_invalid">បញ្ចូលសោ Gemini API ត្រឹមត្រូវដោយគ្មានដកឃ្លា។</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">ការកំណត់ត្រូវបានរក្សាទុក។</string>
     <string name="settings_save_error">មិនអាចរក្សាទុកការកំណត់បានទេ។</string>
     <string name="welcome_title">សូមស្វាគមន៍មកកាន់ Proactiview</string>
-    <string name="welcome_description">Proactiview ភ្ជាប់អ្នកទៅ Gemini 4 Live ។ ជាមួយនឹង Proactive Video Gemini អាចនិយាយបាន នៅពេលដែលវាសម្គាល់ឃើញការផ្លាស់ប្តូរដ៏មានប្រយោជន៍នៅក្នុងទិដ្ឋភាពកាមេរ៉ា ទោះបីជាអ្នកមិនបានសួរសំណួរក៏ដោយ។ បញ្ចូលលេខកូដ Gemini API របស់អ្នកដើម្បីចាប់ផ្តើម។</string>
+    <string name="welcome_description">ជជែកផ្ទាល់ជាមួយ Gemini 4 Live ឬ GPT-Live-1.2 ហើយស្ដាប់ការពិពណ៌នាអំពីអ្វីដែលកាមេរ៉ាមើលឃើញ។</string>
     <string name="backup_heading">ការបម្រុងទុកទិន្នន័យ</string>
     <string name="backup_notice">អ្នកអាចនាំចូល និងនាំចេញឯកសារដែលមានប្រវត្តិសន្ទនា និងការកំណត់កម្មវិធីរបស់អ្នក។</string>
     <string name="backup_import">នាំចូលប្រវត្តិ និងការកំណត់</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">ទាប</string>
     <string name="shake_sensitivity_standard">ស្តង់ដារ</string>
     <string name="shake_sensitivity_high">ខ្ពស់។</string>
-    <string name="backup_include_api_key">បញ្ចូលគ្រាប់ចុច API</string>
+    <string name="backup_include_api_key">រួមបញ្ចូលសោ API</string>
     <string name="shake_sensitivity_hide">លាក់ភាពរសើបនៃការញ័រ</string>
     <string name="open_conversation">បើកការសន្ទនា</string>
     <string name="call_photo">ថតរូប</string>
@@ -155,4 +156,16 @@
     <string name="report_error">របាយការណ៍នេះមិនអាចផ្ញើបានទេ។ ពិនិត្យការតភ្ជាប់របស់អ្នក ហើយព្យាយាមម្តងទៀត។</string>
     <string name="report_unavailable">ការរាយការណ៍គឺមិនមានជាបណ្ដោះអាសន្ននៅក្នុងការបង្កើតនេះ។</string>
     <string name="report_reason_required">ជ្រើសរើសហេតុផល។</string>
+    <string name="live_model">ម៉ូដែលសន្ទនាផ្ទាល់</string>
+    <string name="switch_model">ប្ដូរម៉ូដែល</string>
+    <string name="model_switched">បានប្ដូរម៉ូដែល</string>
+    <string name="allow_openai_search">អនុញ្ញាតឱ្យ OpenAI ស្វែងរក</string>
+    <string name="call_volume_up_hold">ចុចប៊ូតុងដំឡើងសំឡេងឱ្យជាប់</string>
+    <string name="call_volume_down_hold">ចុចប៊ូតុងបន្ថយសំឡេងឱ្យជាប់</string>
+    <string name="call_send_shortcut_message">ផ្ញើសារដែលបានកំណត់ជាមុន</string>
+    <string name="call_toggle_microphone">បិទមីក្រូហ្វូន / បើកមីក្រូហ្វូន</string>
+    <string name="call_toggle_camera">បើកកាមេរ៉ា / បិទកាមេរ៉ា</string>
+    <string name="call_capture_view">ថតរូប / រូបថតអេក្រង់</string>
+    <string name="call_control_on">បើក</string>
+    <string name="call_control_off">បិទ</string>
 </resources>

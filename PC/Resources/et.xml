@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Rääkige Gemini-ga ja laske tal kirjeldada kasulikke muudatusi kaameravaates.</string>
     <string name="start_call">Alusta vestlust</string>
-    <string name="shortcut_short">Rääkige Gemini-ga</string>
+    <string name="shortcut_short">Alusta vestlust</string>
     <string name="settings">Seaded</string>
     <string name="voice_heading">Assistendi hääl</string>
     <string name="voice_button">Vali hääl ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Luba Google'i otsing</string>
     <string name="api_settings">API võti</string>
     <string name="key_missing">Vestluse alustamiseks sisestage võti Gemini API.</string>
-    <string name="key_field">Võti Gemini API</string>
+    <string name="key_field">API võti (Gemini)</string>
     <string name="key_paste">Kleepige võti lõikelaualt</string>
     <string name="key_pasted">Võti kleebitud. Selle säilitamiseks valige Salvesta võti.</string>
     <string name="key_clipboard_error">Lõikepuhvril pole võtit API. Kopeerige võti Google AI Studio-st ja proovige uuesti.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Assistendi hääl on salvestatud.</string>
     <string name="settings_saved">Seaded salvestatud.</string>
     <string name="welcome_title">Tere tulemast rakendusse Proactiview</string>
-    <string name="welcome_description">Proactiview ühendab teid rakendusega Gemini 4 Live. Proaktiivse video abil saab Gemini rääkida, kui märkab kaameravaates kasulikku muutust, isegi kui te pole küsimust esitanud. Alustamiseks sisestage oma Gemini API võti.</string>
+    <string name="welcome_description">Vestle reaalajas Gemini 4 Live’i või GPT-Live-1.2-ga ja kuula, mida kaamera näeb.</string>
     <string name="backup_heading">Andmete varundamine</string>
     <string name="backup_notice">Saate importida ja eksportida faili, mis sisaldab teie vestluste ajalugu ja rakenduse seadeid.</string>
     <string name="backup_import">Impordi ajalugu ja seaded</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Kirjavahemärkide klahv</string>
     <string name="settings_unsaved">Kas salvestada seadete muudatused?</string>
     <string name="settings_discard">Loobu muudatustest</string>
-    <string name="backup_include_api_key">Kaasake võti API</string>
+    <string name="backup_include_api_key">Kaasa API võtmed</string>
     <string name="call_photo">Pildistage</string>
     <string name="call_photo_failed">Fotot ei saanud teha.</string>
     <string name="call_shortcut_photo_global">Lubage foto otsetee, kui mõni muu rakendus on aktiivne</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Mis on uut</string>
     <string name="whats_new_version">Mis on {0} uut?</string>
     <string name="help_voice_examples">„Lõpeta kõne.“&#10;„Tee kohe foto.“&#10;„Tee foto, kui kogu mu nägu on kaadris.“&#10;„Tee ekraanipilt.“&#10;„Anna teada, kui ekraan süttib.“&#10;„Otsi veebist, kust ma saaksin midagi sarnast osta.“</string>
-    <string name="release_notes">Seaded hõlmavad nüüd Google'i otsingu lubamist. Selle valiku väljalülitamine võib aidata teil uutes vestlustes kiiremini vastuseid saada.</string>
-    <string name="call_message">Sõnum aadressile Gemini</string>
+    <string name="release_notes">Täiendav kajakaitse — Rohkem vestluse juhtelemente&#10;Kontrollige krediidijääki dokumendis Google AI Studio&#10;Kontrollige krediidijääki dokumendis OpenAI Platform</string>
+    <string name="call_message">Sõnum</string>
     <string name="call_message_send">Saada</string>
     <string name="call_message_error">Sõnumit ei saanud saata.</string>
     <string name="call_disable_media">Lülitage mikrofon ja video välja</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Loodud: {0}</string>
     <string name="settings_email_label">E-post:</string>
     <string name="settings_email_error">Meilirakendust ei saanud avada.</string>
+    <string name="live_model">Reaalajas vestluse mudel</string>
+    <string name="openai_runtime_required">Paigalda Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Vaheta mudelit</string>
+    <string name="model_switched">Mudel vahetatud</string>
+    <string name="allow_openai_search">Luba OpenAI'i otsing</string>
 </resources>

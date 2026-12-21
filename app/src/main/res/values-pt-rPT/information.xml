@@ -11,7 +11,7 @@
     <string name="help_voice">Comandos de voz durante uma chamada</string>
     <string name="help_voice_examples">“Termina a chamada.”\n“Tira uma fotografia agora.”\n“Tira uma fotografia quando o meu rosto estiver todo no enquadramento.”\n“Faz uma captura de ecrã.”\n“Avisa-me quando o ecrã se acender.”\n“Procura na Internet onde posso comprar algo parecido.”</string>
     <string name="help_voice_light">“Ligue a lanterna.”\n“Desligue a lanterna.”</string>
-    <string name="release_notes">As definições são guardadas automaticamente. Abra as imagens captadas a partir do ecrã inicial.</string>
+    <string name="release_notes">Mantenha premido o botão de aumentar o volume — Tirar foto / captura de ecrã\nMantenha premido o botão de reduzir o volume — Encerrar conversa\n\nProteção extra contra eco — Mais controlos de conversa\nConsulte o saldo de crédito em Google AI Studio\nConsulte o saldo de crédito em OpenAI Platform</string>
     <string name="call_message_open">Escrever uma mensagem</string>
     <string name="call_message">Mensagem para Gemini</string>
     <string name="call_message_send">Enviar</string>

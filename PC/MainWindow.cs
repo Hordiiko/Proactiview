@@ -241,22 +241,22 @@ internal sealed partial class MainWindow : Window
         pendingConversation = null;
         var content = Column();
         var heading = Heading("");
+        var description = strings["welcome_description"];
         heading.Inlines.Add(new Run("Proactiview") { FontSize = 32 });
         heading.Inlines.Add(new LineBreak());
-        heading.Inlines.Add(new Run(strings["model_name"]) { FontSize = 21 });
-        heading.Inlines.Add(new LineBreak());
-        heading.Inlines.Add(new Run(strings["home_description"]) { FontSize = 16, FontWeight = FontWeights.Normal });
-        AutomationProperties.SetName(heading, $"Proactiview. {strings["model_name"]}. {strings["home_description"]}");
+        heading.Inlines.Add(new Run(description) { FontSize = 16, FontWeight = FontWeights.Normal });
+        AutomationProperties.SetName(heading, $"Proactiview. {description}");
         content.Children.Add(heading);
         var start = Button("start_call", () => StartConversation());
         var settingsButton = Button("settings", () => ShowSettings());
-        if (settings.ApiKey.Length != 0) content.Children.Add(start);
+        var hasKey = settings.HasAnyKey;
+        if (hasKey) content.Children.Add(start);
         content.Children.Add(Button("history", () => ShowHistory(false)));
         content.Children.Add(Button("favorites", () => ShowHistory(true)));
         content.Children.Add(settingsButton);
         content.Children.Add(Button("capture_open", OpenCaptures));
         content.Children.Add(Button("help", ShowHelp));
-        Display(Scroll(content), settings.ApiKey.Length != 0 ? start : settingsButton, null);
+        Display(Scroll(content), hasKey ? start : settingsButton, null);
         escape = null;
         if (releaseNotesPending) ShowWhatsNew(true);
     }
@@ -268,7 +268,8 @@ internal sealed partial class MainWindow : Window
 
     private void ShowWhatsNew(bool automatic)
     {
-        ShowInformation(strings.Format("whats_new_version", ReleaseUpdater.CurrentVersion), strings["release_notes"], Leave);
+        ShowInformation(strings.Format("whats_new_version", ReleaseUpdater.CurrentVersion),
+            strings["release_notes"], Leave);
 
         void Leave()
         {
@@ -309,7 +310,7 @@ internal sealed partial class MainWindow : Window
         Display(layout, body, goBack, goBack);
     }
 
-    private bool NeedsWelcome => !settings.WelcomeCompleted && settings.ApiKey.Length == 0;
+    private bool NeedsWelcome => !settings.WelcomeCompleted && !settings.HasAnyKey;
 
     private void ShowInitialPage()
     {
@@ -317,17 +318,24 @@ internal sealed partial class MainWindow : Window
         else ShowHome();
     }
 
-    private void StartConversation(Conversation? previous = null, bool favorites = false)
+    private void StartConversation(Conversation? previous = null, bool favorites = false, bool? useOpenAi = null,
+        LiveCall.MediaState? media = null, bool allowFallback = true, bool? continuing = null,
+        bool? echoProtection = null)
     {
         if (activeCall is not null) return;
-        var key = settings.ApiKey;
+        var callSettings = settings with
+        {
+            WindowsLiveProvider = (useOpenAi ?? settings.AvailableModelIsOpenAi) ? OpenAiLiveProtocol.Provider : null,
+            EchoProtection = echoProtection ?? settings.EchoProtection
+        };
+        var key = callSettings.CallKey;
         if (key.Length == 0)
         {
             pendingConversation = previous;
             pendingFavorites = favorites;
             if (NeedsWelcome) ShowWelcome(startAfterSave: true);
             else ShowSettings(focusKey: true);
-            Announce("key_missing");
+            SetStatus(strings.ForProvider("key_missing", settings.UsesOpenAi));
             return;
         }
 
@@ -340,14 +348,17 @@ internal sealed partial class MainWindow : Window
         preview.Stop();
         outputIdle.Stop();
         var instruction = settings.Prompts.GetValueOrDefault(strings.Language) ?? strings["assistant_instruction"];
-        var call = new LiveCall(Dispatcher, store, settings, output, key, instruction, previous);
+        var call = new LiveCall(Dispatcher, store, callSettings, output, key, instruction, previous,
+            new WindowInteropHelper(this).Handle, media);
         activeCall = call;
-        ShowCall(call, previous is not null, favorites);
+        ShowCall(call, continuing ?? previous is not null, favorites, allowFallback);
         _ = call.RunAsync();
     }
 
-    private void ShowCall(LiveCall call, bool continuing, bool favorites)
+    private void ShowCall(LiveCall call, bool continuing, bool favorites, bool allowFallback)
     {
+        var openAi = call.UsesOpenAi;
+        var switchRequested = false;
         var shortcuts = settings.CallShortcuts ?? CallShortcuts.Defaults;
         var unavailable = globalCallShortcuts?.Register(shortcuts)
             ?? CallShortcuts.Actions.Where(action => shortcuts.For(action).Global).ToList();
@@ -375,7 +386,18 @@ internal sealed partial class MainWindow : Window
         actions.Children.Add(camera);
         actions.Children.Add(photo);
         actions.Children.Add(screen);
+        if (settings.HasBothKeys)
+            actions.Children.Add(Button("switch_model", () =>
+            {
+                switchRequested = true;
+                call.End();
+            }));
         controls.Children.Add(actions);
+        var echoProtection = new CheckBox { Content = strings["echo_protection"], IsChecked = call.EchoProtection,
+            Margin = new Thickness(0, 4, 0, 4) };
+        echoProtection.Checked += (_, _) => call.EchoProtection = true;
+        echoProtection.Unchecked += (_, _) => call.EchoProtection = false;
+        controls.Children.Add(echoProtection);
         var devices = new ComboBox { Margin = new Thickness(0, 4, 0, 12), MinHeight = 34, MaxDropDownHeight = 300 };
         AutomationProperties.SetName(devices, strings["camera_device"]);
         controls.Children.Add(devices);
@@ -394,8 +416,9 @@ internal sealed partial class MainWindow : Window
         var composer = Column();
         composer.Margin = new Thickness(0, 10, 0, 0);
         var message = new TextBox { MinHeight = 34, Padding = new Thickness(6), VerticalContentAlignment = VerticalAlignment.Center };
-        AutomationProperties.SetName(message, strings["call_message"]);
-        composer.Children.Add(FieldLabel(strings["call_message"], message));
+        var messageLabel = strings["call_message"];
+        AutomationProperties.SetName(message, messageLabel);
+        composer.Children.Add(FieldLabel(messageLabel, message));
         composer.Children.Add(message);
         var send = Button("call_message_send");
         composer.Children.Add(send);
@@ -458,10 +481,17 @@ internal sealed partial class MainWindow : Window
             globalCallShortcuts?.Unregister();
             refresh.Stop();
             activeCall = null;
+            if (settings.HasBothKeys && (switchRequested || (allowFallback && message == "call_quota_error")))
+            {
+                StartConversation(call.Conversation, favorites, !openAi, call.Media, allowFallback: switchRequested && allowFallback,
+                    continuing: continuing, echoProtection: call.EchoProtection);
+                SetStatus(strings["model_switched"] + " " + (!openAi ? OpenAiLiveProtocol.Name : strings["model_name"]));
+                return;
+            }
             outputIdle.Start();
             if (continuing && !returnHome) ShowConversation(call.Conversation, favorites);
             else ShowHome();
-            SetStatus(string.Join(" ", new[] { message == "call_ended" ? "" : strings[message],
+            SetStatus(string.Join(" ", new[] { message == "call_ended" ? "" : strings.ForProvider(message, openAi),
                 saveFailed ? strings["history_error"] : "" }.Where(text => text.Length != 0)));
         };
 

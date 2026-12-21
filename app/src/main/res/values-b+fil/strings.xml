@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Makipag-usap sa Gemini at hayaan itong ilarawan ang mga kapaki-pakinabang na pagbabago sa view ng camera.</string>
     <string name="start_call">Simulan ang pag-uusap</string>
-    <string name="shortcut_short">Makipag-usap sa Gemini</string>
+    <string name="shortcut_short">Simulan ang pag-uusap</string>
     <string name="settings">Mga setting</string>
     <string name="voice_heading">Boses ng assistant</string>
     <string name="voice_button">Pumili ng boses (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Payagan ang Google Search</string>
     <string name="api_settings">API key</string>
     <string name="key_missing">Maglagay ng Gemini API key para magsimula ng pag-uusap.</string>
-    <string name="key_field">Susi ng Gemini API</string>
+    <string name="key_field">API key (Gemini)</string>
     <string name="key_paste">I-paste ang key mula sa clipboard</string>
-    <string name="key_pasted">Na-paste ang susi. Piliin ang Save key para panatilihin ito.</string>
+    <string name="key_pasted">Na-paste ang susi.</string>
+    <string name="use_api_key">Gamitin ang susi na ito</string>
     <string name="key_clipboard_error">Walang API key sa clipboard. Kopyahin ang key mula sa Google AI Studio at subukang muli.</string>
     <string name="key_remove">Alisin ang naka-save na key</string>
     <string name="key_invalid">Maglagay ng wastong Gemini API key na walang mga puwang.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Na-save ang mga setting.</string>
     <string name="settings_save_error">Hindi ma-save ang mga setting.</string>
     <string name="welcome_title">Maligayang pagdating sa Proactiview</string>
-    <string name="welcome_description">Ikinokonekta ka ng Proactiview sa Gemini 4 Live. Sa Proactive Video, makakapagsalita ang Gemini kapag may napansin itong kapaki-pakinabang na pagbabago sa view ng camera kahit na hindi ka pa nagtanong. Ilagay ang iyong Gemini API key upang makapagsimula.</string>
+    <string name="welcome_description">Makipag-usap nang live sa Gemini 4 Live o GPT-Live-1.2 at pakinggan ang paglalarawan ng nakikita ng camera.</string>
     <string name="backup_heading">Pag-backup ng data</string>
     <string name="backup_notice">Maaari kang mag-import at mag-export ng file na naglalaman ng iyong history ng pag-uusap at mga setting ng app.</string>
     <string name="backup_import">Mag-import ng kasaysayan at mga setting</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Mababa</string>
     <string name="shake_sensitivity_standard">Pamantayan</string>
     <string name="shake_sensitivity_high">Mataas</string>
-    <string name="backup_include_api_key">Isama ang API key</string>
+    <string name="backup_include_api_key">Isama ang mga API key</string>
     <string name="shake_sensitivity_hide">Itago ang sensitivity ng shake</string>
     <string name="open_conversation">Buksan ang pag-uusap</string>
     <string name="call_photo">Kumuha ng larawan</string>
@@ -155,4 +156,16 @@
     <string name="report_error">Hindi maipadala ang ulat. Suriin ang iyong koneksyon at subukang muli.</string>
     <string name="report_unavailable">Pansamantalang hindi available ang pag-uulat sa build na ito.</string>
     <string name="report_reason_required">Pumili ng dahilan.</string>
+    <string name="live_model">Modelo para sa live na pag-uusap</string>
+    <string name="switch_model">Palitan ang modelo</string>
+    <string name="model_switched">Pinalitan ang modelo</string>
+    <string name="allow_openai_search">Payagan ang OpenAI Search</string>
+    <string name="call_volume_up_hold">Pindutin nang matagal ang Volume Up</string>
+    <string name="call_volume_down_hold">Pindutin nang matagal ang Volume Down</string>
+    <string name="call_send_shortcut_message">Magpadala ng nakahandang mensahe</string>
+    <string name="call_toggle_microphone">I-mute ang mikropono / I-unmute ang mikropono</string>
+    <string name="call_toggle_camera">I-on ang camera / I-off ang camera</string>
+    <string name="call_capture_view">Kumuha ng larawan / screenshot</string>
+    <string name="call_control_on">Naka-on</string>
+    <string name="call_control_off">Naka-off</string>
 </resources>

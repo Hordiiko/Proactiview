@@ -1,10 +1,14 @@
+## All platforms
+
+- Each filled API key field now has a link to the corresponding provider’s credit balance. The paste button, where available, appears when the field is empty.
+- You can turn extra echo protection on or off during an active conversation.
+- The home screen introduces both Gemini 4 Live and GPT-Live-1.2.
+
 ## Android
 
-- Settings are saved automatically.
-- The app shows what changed after you install an update. GitHub builds no longer check for updates inside the app.
+- On the call screen, hold Volume Up to take a photo or capture the shared screen. Hold Volume Down to hang up. Change either action in Settings. You can also assign an action that sends a message you write in advance.
 
-## Android, Windows, iPhone, iPad and Mac
+## iPhone and iPad
 
-- Open captured images directly from the home screen, between Settings and Help.
-- Settings now sits directly after Favorite conversations.
-- On iPhone and iPad, the new screen shows Proactiview captures from the Photos library when access is allowed. On Mac, the shortcut opens the captures folder in Finder.
+- Configure two conversation shortcuts in Settings. Run them from **More conversation controls**, its VoiceOver actions, or the Shortcuts app. On supported iPhones you can assign one to the Action button.
+- Apple beta builds for iPhone, iPad, and Mac are distributed through TestFlight. [Apple beta installation guide](https://github.com/paoscripts/Proactiview/blob/main/Apple/README.md#install-the-apple-beta)

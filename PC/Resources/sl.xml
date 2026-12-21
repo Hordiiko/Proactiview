@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Pogovorite se z Gemini in pustite, da opiše uporabne spremembe v pogledu kamere.</string>
     <string name="start_call">Začni pogovor</string>
-    <string name="shortcut_short">Pogovorite se z Gemini</string>
+    <string name="shortcut_short">Začni pogovor</string>
     <string name="settings">Nastavitve</string>
     <string name="voice_heading">Glas pomočnika</string>
     <string name="voice_button">Izberite glas ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Dovoli Iskanje Google</string>
     <string name="api_settings">Ključ API</string>
     <string name="key_missing">Vnesite ključ Gemini API, da začnete pogovor.</string>
-    <string name="key_field">Ključ Gemini API</string>
+    <string name="key_field">Ključ API (Gemini)</string>
     <string name="key_paste">Prilepi ključ iz odložišča</string>
     <string name="key_pasted">Ključ prilepljen. Izberite Shrani ključ, da ga obdržite.</string>
     <string name="key_clipboard_error">V odložišču ni ključa API. Kopirajte ključ iz Google AI Studio in poskusite znova.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Glas Pomočnika je shranjen.</string>
     <string name="settings_saved">Nastavitve shranjene.</string>
     <string name="welcome_title">Dobrodošli v Proactiview</string>
-    <string name="welcome_description">Proactiview vas poveže z Gemini 4 Live. S proaktivnim videom lahko Gemini govori, ko opazi koristno spremembo v pogledu kamere, tudi če niste zastavili vprašanja. Za začetek vnesite svoj ključ Gemini API.</string>
+    <string name="welcome_description">Pogovarjajte se v živo z Gemini 4 Live ali GPT-Live-1.2 in poslušajte opise tega, kar vidi kamera.</string>
     <string name="backup_heading">Varnostno kopiranje podatkov</string>
     <string name="backup_notice">Lahko uvozite in izvozite datoteko, ki vsebuje zgodovino pogovorov in nastavitve aplikacije.</string>
     <string name="backup_import">Uvoz zgodovine in nastavitev</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Ključ za ločila</string>
     <string name="settings_unsaved">Shrani spremembe nastavitev?</string>
     <string name="settings_discard">Zavrzi spremembe</string>
-    <string name="backup_include_api_key">Vključite ključ API</string>
+    <string name="backup_include_api_key">Vključi ključe API</string>
     <string name="call_photo">Posnemi fotografijo</string>
     <string name="call_photo_failed">Ni bilo mogoče posneti fotografije.</string>
     <string name="call_shortcut_photo_global">Dovolite bližnjico do fotografije, ko je aktivna druga aplikacija</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Kaj je novega</string>
     <string name="whats_new_version">Kaj je novega v {0}</string>
     <string name="help_voice_examples">»Končaj klic.«&#10;»Zdaj posnemi fotografijo.«&#10;»Posnemi fotografijo, ko bo moj obraz v celoti v kadru.«&#10;»Zajemi posnetek zaslona.«&#10;»Povej mi, ko zaslon zasveti.«&#10;»Poišči na spletu, kje lahko kupim kaj podobnega.«</string>
-    <string name="release_notes">Nastavitve zdaj vključujejo Dovoli iskanje Google. Če izklopite to možnost, boste morda hitreje prejemali odgovore v novih pogovorih.</string>
-    <string name="call_message">Sporočilo za Gemini</string>
+    <string name="release_notes">Dodatna zaščita pred odmevom — Več kontrolnikov za pogovor&#10;Preverite dobroimetje v Google AI Studio&#10;Preverite dobroimetje v OpenAI Platform</string>
+    <string name="call_message">Sporočilo</string>
     <string name="call_message_send">Pošlji</string>
     <string name="call_message_error">Sporočila ni bilo mogoče poslati.</string>
     <string name="call_disable_media">Izklopite mikrofon in video</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Ustvaril: {0}</string>
     <string name="settings_email_label">E-pošta:</string>
     <string name="settings_email_error">E-poštne aplikacije ni bilo mogoče odpreti.</string>
+    <string name="live_model">Model za pogovor v živo</string>
+    <string name="openai_runtime_required">Namestite Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Zamenjaj model</string>
+    <string name="model_switched">Model je zamenjan</string>
+    <string name="allow_openai_search">Dovoli Iskanje OpenAI</string>
 </resources>

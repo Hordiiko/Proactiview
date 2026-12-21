@@ -2,7 +2,7 @@
 <resources>
     <string name="home_description">تحدّث مع Gemini ودعه يصف التغييرات المهمة التي تظهر في صورة الكاميرا.</string>
     <string name="start_call">بدء محادثة</string>
-    <string name="shortcut_short">التحدث مع Gemini</string>
+    <string name="shortcut_short">بدء محادثة</string>
     <string name="settings">الإعدادات</string>
     <string name="voice_heading">صوت المساعد</string>
     <string name="voice_button">اختيار الصوت ({0})</string>
@@ -16,7 +16,7 @@
     <string name="allow_google_search">السماح بالبحث في Google</string>
     <string name="api_settings">مفتاح واجهة برمجة التطبيقات</string>
     <string name="key_missing">أدخل مفتاح Gemini API لبدء محادثة.</string>
-    <string name="key_field">مفتاح Gemini API</string>
+    <string name="key_field">مفتاح واجهة برمجة التطبيقات (Gemini)</string>
     <string name="key_paste">لصق المفتاح من الحافظة</string>
     <string name="key_pasted">تم لصق المفتاح. اختر حفظ المفتاح للاحتفاظ به.</string>
     <string name="key_clipboard_error">لا يوجد مفتاح API في الحافظة. انسخ المفتاح من Google AI Studio وحاول مرة أخرى.</string>
@@ -100,7 +100,7 @@
     <string name="voice_saved">تم حفظ صوت المساعد.</string>
     <string name="settings_saved">تم حفظ الإعدادات.</string>
     <string name="welcome_title">مرحبًا بك في Proactiview</string>
-    <string name="welcome_description">يتيح لك Proactiview التحدث مع Gemini 4 Live. باستخدام Proactive Video يمكن لـ Gemini وصف تغير ملحوظ في صورة الكاميرا دون أن تطرح سؤالًا. أدخل مفتاح Gemini API للبدء.</string>
+    <string name="welcome_description">تحدّث مباشرة مع Gemini 4 Live أو GPT-Live-1.2 واستمع إلى وصف ما تلتقطه الكاميرا.</string>
     <string name="backup_heading">نسخة احتياطية</string>
     <string name="backup_notice">يمكنك استيراد وتصدير ملف يحتوي على سجل المحادثات وإعدادات التطبيق.</string>
     <string name="backup_import">استيراد سجل المحادثات والإعدادات</string>
@@ -140,7 +140,7 @@
     <string name="key_punctuation">مفتاح علامات الترقيم</string>
     <string name="settings_unsaved">هل تريد حفظ تغييرات الإعدادات؟</string>
     <string name="settings_discard">تجاهل التغييرات</string>
-    <string name="backup_include_api_key">تضمين مفتاح API</string>
+    <string name="backup_include_api_key">تضمين مفاتيح API</string>
     <string name="call_photo">التقاط صورة</string>
     <string name="call_photo_failed">تعذّر التقاط الصورة.</string>
     <string name="call_shortcut_photo_global">السماح باختصار التقاط الصورة أثناء استخدام تطبيق آخر</string>
@@ -163,8 +163,8 @@
     <string name="whats_new">ما الجديد</string>
     <string name="whats_new_version">ما الجديد في الإصدار {0}</string>
     <string name="help_voice_examples">«أنهِ هذه المكالمة».&#10;«التقط صورة الآن».&#10;«التقط صورة عندما يظهر وجهي بالكامل».&#10;«التقط لقطة شاشة».&#10;«أخبرني عندما تضيء الشاشة».&#10;«ابحث في الإنترنت عن مكان شراء شيء كهذا».</string>
-    <string name="release_notes">تتضمن الإعدادات الآن خيار السماح بالبحث في Google. قد يساعد إيقاف هذا الخيار في تلقي الردود بسرعة أكبر في المحادثات الجديدة.</string>
-    <string name="call_message">رسالة إلى Gemini</string>
+    <string name="release_notes">حماية إضافية من الصدى — المزيد من أدوات التحكم في المحادثة&#10;التحقّق من الرصيد في Google AI Studio&#10;التحقّق من الرصيد في OpenAI Platform</string>
+    <string name="call_message">رسالة</string>
     <string name="call_message_send">إرسال</string>
     <string name="call_message_error">تعذر إرسال الرسالة.</string>
     <string name="call_disable_media">إيقاف الميكروفون والفيديو</string>
@@ -177,4 +177,9 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="speaker_gemini">Gemini</string>
     <string name="call_shortcut_binding">{0} ({1})</string>
+    <string name="live_model">نموذج المحادثة المباشرة</string>
+    <string name="openai_runtime_required">ثبّت Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">تبديل النموذج</string>
+    <string name="model_switched">تم تبديل النموذج</string>
+    <string name="allow_openai_search">السماح بالبحث في OpenAI</string>
 </resources>

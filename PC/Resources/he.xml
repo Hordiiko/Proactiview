@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">דבר עם Gemini ותנו לו לתאר שינויים שימושיים בתצוגת המצלמה.</string>
     <string name="start_call">התחל שיחה</string>
-    <string name="shortcut_short">דבר עם Gemini</string>
+    <string name="shortcut_short">התחל שיחה</string>
     <string name="settings">הגדרות</string>
     <string name="voice_heading">קול עוזר</string>
     <string name="voice_button">בחר קול ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">אפשר חיפוש Google</string>
     <string name="api_settings">מפתח API</string>
     <string name="key_missing">הזן מפתח Gemini API כדי להתחיל שיחה.</string>
-    <string name="key_field">מפתח Gemini API</string>
+    <string name="key_field">מפתח API (Gemini)</string>
     <string name="key_paste">הדבק מקש מהלוח</string>
     <string name="key_pasted">המפתח הודבק. בחר מקש שמור כדי לשמור אותו.</string>
     <string name="key_clipboard_error">אין מפתח API בלוח. העתק את המפתח מ-Google AI Studio ונסה שוב.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">קול העוזר נשמר.</string>
     <string name="settings_saved">ההגדרות נשמרו.</string>
     <string name="welcome_title">ברוכים הבאים ל-Proactiview</string>
-    <string name="welcome_description">Proactiview מחבר אותך ל-Gemini 4 Live. עם וידאו פרואקטיבי, Gemini יכול לדבר כאשר הוא מבחין בשינוי שימושי בתצוגת המצלמה גם אם לא שאלת שאלה. הזן את מפתח ה-Gemini API שלך כדי להתחיל.</string>
+    <string name="welcome_description">שוחחו בזמן אמת עם Gemini 4 Live או GPT-Live-1.2 והאזינו לתיאורים של מה שהמצלמה רואה.</string>
     <string name="backup_heading">גיבוי נתונים</string>
     <string name="backup_notice">אתה יכול לייבא ולייצא קובץ המכיל את היסטוריית השיחות והגדרות האפליקציה שלך.</string>
     <string name="backup_import">ייבוא ​​היסטוריה והגדרות</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">מפתח פיסוק</string>
     <string name="settings_unsaved">האם לשמור שינויים בהגדרות?</string>
     <string name="settings_discard">בטל שינויים</string>
-    <string name="backup_include_api_key">כלול את מפתח API</string>
+    <string name="backup_include_api_key">כלילת מפתחות API</string>
     <string name="call_photo">צלם תמונה</string>
     <string name="call_photo_failed">לא ניתן היה לצלם את התמונה.</string>
     <string name="call_shortcut_photo_global">אפשר את קיצור הדרך לתמונה בזמן שאפליקציה אחרת פעילה</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">מה חדש</string>
     <string name="whats_new_version">מה חדש ב-{0}</string>
     <string name="help_voice_examples">“סיים את השיחה.”&#10;“צלם עכשיו.”&#10;“צלם כשכל הפנים שלי בתמונה.”&#10;“צלם את המסך.”&#10;“תגיד לי כשהמסך נדלק.”&#10;“חפש באינטרנט איפה אפשר לקנות משהו כזה.”</string>
-    <string name="release_notes">ההגדרות כוללות כעת אפשר חיפוש Google. כיבוי אפשרות זו עשוי לעזור לך לקבל תשובות מהר יותר בשיחות חדשות.</string>
-    <string name="call_message">הודעה ל-Gemini</string>
+    <string name="release_notes">הגנת הד נוסף — יותר בקרות שיחה&#10;בדוק את יתרת האשראי ב-Google AI Studio&#10;בדוק את יתרת האשראי ב-OpenAI Platform</string>
+    <string name="call_message">הודעה</string>
     <string name="call_message_send">לִשְׁלוֹחַ</string>
     <string name="call_message_error">לא ניתן היה לשלוח את ההודעה.</string>
     <string name="call_disable_media">כבה את המיקרופון והווידאו</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">נוצר על ידי: {0}</string>
     <string name="settings_email_label">דוא"ל:</string>
     <string name="settings_email_error">לא ניתן היה לפתוח אפליקציית אימייל.</string>
+    <string name="live_model">מודל לשיחה בזמן אמת</string>
+    <string name="openai_runtime_required">יש להתקין את Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">החלפת מודל</string>
+    <string name="model_switched">המודל הוחלף</string>
+    <string name="allow_openai_search">אפשר חיפוש OpenAI</string>
 </resources>

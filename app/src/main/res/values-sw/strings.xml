@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Zungumza na Gemini na iruhusu ieleze mabadiliko muhimu katika mwonekano wa kamera.</string>
     <string name="start_call">Anza mazungumzo</string>
-    <string name="shortcut_short">Ongea na Gemini</string>
+    <string name="shortcut_short">Anza mazungumzo</string>
     <string name="settings">Mipangilio</string>
     <string name="voice_heading">Sauti ya msaidizi</string>
     <string name="voice_button">Chagua sauti (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Ruhusu Utafutaji wa Google</string>
     <string name="api_settings">Kitufe cha API</string>
     <string name="key_missing">Ingiza ufunguo wa Gemini API ili kuanzisha mazungumzo.</string>
-    <string name="key_field">Kitufe cha Gemini API</string>
+    <string name="key_field">Kitufe cha API (Gemini)</string>
     <string name="key_paste">Bandika ufunguo kutoka kwenye ubao wa kunakili</string>
-    <string name="key_pasted">Ufunguo umebandikwa. Chagua kitufe cha Hifadhi ili uuhifadhi.</string>
+    <string name="key_pasted">Ufunguo umebandikwa.</string>
+    <string name="use_api_key">Tumia ufunguo huu</string>
     <string name="key_clipboard_error">Hakuna ufunguo wa API kwenye ubao wa kunakili. Nakili ufunguo kutoka Google AI Studio na ujaribu tena.</string>
     <string name="key_remove">Ondoa ufunguo uliohifadhiwa</string>
     <string name="key_invalid">Weka ufunguo halali wa Gemini API bila nafasi.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Mipangilio imehifadhiwa.</string>
     <string name="settings_save_error">Haikuweza kuhifadhi mipangilio.</string>
     <string name="welcome_title">Karibu na Proactiview</string>
-    <string name="welcome_description">Proactiview inakuunganisha kwa Gemini 4 Live. Kwa Video Inayotumika, Gemini inaweza kuzungumza inapogundua mabadiliko muhimu katika mwonekano wa kamera hata kama hujauliza swali. Ingiza ufunguo wako wa Gemini API ili kuanza.</string>
+    <string name="welcome_description">Zungumza moja kwa moja na Gemini 4 Live au GPT-Live-1.2 na usikilize maelezo ya kile kamera inachoona.</string>
     <string name="backup_heading">Hifadhi nakala ya data</string>
     <string name="backup_notice">Unaweza kuleta na kuhamisha faili iliyo na historia ya mazungumzo yako na mipangilio ya programu.</string>
     <string name="backup_import">Ingiza historia na mipangilio</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Chini</string>
     <string name="shake_sensitivity_standard">Kawaida</string>
     <string name="shake_sensitivity_high">Juu</string>
-    <string name="backup_include_api_key">Jumuisha ufunguo wa API</string>
+    <string name="backup_include_api_key">Jumuisha funguo za API</string>
     <string name="shake_sensitivity_hide">Ficha unyeti wa kutikisa</string>
     <string name="open_conversation">Fungua mazungumzo</string>
     <string name="call_photo">Piga picha</string>
@@ -155,4 +156,16 @@
     <string name="report_error">Ripoti haikuweza kutumwa. Angalia muunganisho wako na ujaribu tena.</string>
     <string name="report_unavailable">Kuripoti hakupatikani kwa muda katika muundo huu.</string>
     <string name="report_reason_required">Chagua sababu.</string>
+    <string name="live_model">Muundo wa mazungumzo ya moja kwa moja</string>
+    <string name="switch_model">Badilisha modeli</string>
+    <string name="model_switched">Modeli imebadilishwa</string>
+    <string name="allow_openai_search">Ruhusu Utafutaji wa OpenAI</string>
+    <string name="call_volume_up_hold">Shikilia kitufe cha kuongeza sauti</string>
+    <string name="call_volume_down_hold">Shikilia kitufe cha kupunguza sauti</string>
+    <string name="call_send_shortcut_message">Tuma ujumbe ulioandaliwa</string>
+    <string name="call_toggle_microphone">Zima maikrofoni / Washa maikrofoni</string>
+    <string name="call_toggle_camera">Washa kamera / Zima kamera</string>
+    <string name="call_capture_view">Piga picha / picha ya skrini</string>
+    <string name="call_control_on">Washa</string>
+    <string name="call_control_off">Imezimwa</string>
 </resources>

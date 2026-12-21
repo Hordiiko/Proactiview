@@ -11,7 +11,7 @@
     <string name="help_voice">Amri za sauti wakati wa simu</string>
     <string name="help_voice_examples">“Katisha simu hii.”\n\"Piga picha sasa.\"\n\"Piga picha uso wangu wote ukiwa kwenye fremu.\"\n\"Piga picha ya skrini.\"\n\"Niambie wakati skrini inawaka.\"\n\"Tafuta kwenye wavuti mahali naweza kununua kitu kama hiki.\"</string>
     <string name="help_voice_light">\"Washa tochi.\"\n\"Zima tochi.\"</string>
-    <string name="release_notes">Mipangilio huhifadhiwa kiotomatiki. Fungua picha zilizopigwa kutoka skrini ya mwanzo.</string>
+    <string name="release_notes">Shikilia kitufe cha kuongeza sauti — Piga picha / picha ya skrini\nShikilia kitufe cha kupunguza sauti — Maliza mazungumzo\n\nKinga ya ziada ya mwangwi — Vidhibiti zaidi vya mazungumzo\nAngalia salio la mkopo katika Google AI Studio\nAngalia salio la mkopo katika OpenAI Platform</string>
     <string name="call_message_open">Andika ujumbe</string>
     <string name="call_message">Ujumbe kwa Gemini</string>
     <string name="call_message_send">Tuma</string>

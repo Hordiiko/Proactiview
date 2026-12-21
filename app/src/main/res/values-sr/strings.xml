@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Разговарајте са Gemini и пустите га да опише корисне промене у погледу камере.</string>
     <string name="start_call">Започните разговор</string>
-    <string name="shortcut_short">Разговарајте са Gemini</string>
+    <string name="shortcut_short">Започните разговор</string>
     <string name="settings">Подешавања</string>
     <string name="voice_heading">Глас помоћника</string>
     <string name="voice_button">Изаберите глас (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Дозволи Гоогле претрагу</string>
     <string name="api_settings">Кључ API</string>
     <string name="key_missing">Унесите тастер Gemini API да бисте започели разговор.</string>
-    <string name="key_field">Gemini API кључ</string>
+    <string name="key_field">Кључ API (Gemini)</string>
     <string name="key_paste">Налепите кључ из међуспремника</string>
-    <string name="key_pasted">Кључ је залепљен. Изаберите Сачувај тастер да га задржите.</string>
+    <string name="key_pasted">Кључ је залепљен.</string>
+    <string name="use_api_key">Користи овај кључ</string>
     <string name="key_clipboard_error">У клипборду нема кључа API. Копирајте кључ са Google AI Studio и покушајте поново.</string>
     <string name="key_remove">Уклоните сачувани кључ</string>
     <string name="key_invalid">Унесите важећи Gemini API кључ без размака.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Подешавања су сачувана.</string>
     <string name="settings_save_error">Није могуће сачувати подешавања.</string>
     <string name="welcome_title">Добродошли у Proactiview</string>
-    <string name="welcome_description">Proactiview вас повезује са Gemini 4 Ливе. Уз проактивни видео, Gemini може да говори када примети корисну промену у приказу камере чак и ако нисте поставили питање. Унесите свој Gemini API кључ да бисте започели.</string>
+    <string name="welcome_description">Разговарајте уживо са Gemini 4 Live или GPT-Live-1.2 и слушајте описе онога што камера види.</string>
     <string name="backup_heading">Резервна копија података</string>
     <string name="backup_notice">Можете да увезете и извезете датотеку која садржи историју разговора и подешавања апликације.</string>
     <string name="backup_import">Историја увоза и подешавања</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Ниско</string>
     <string name="shake_sensitivity_standard">Стандард</string>
     <string name="shake_sensitivity_high">Високо</string>
-    <string name="backup_include_api_key">Укључите кључ API</string>
+    <string name="backup_include_api_key">Укључи API кључеве</string>
     <string name="shake_sensitivity_hide">Сакриј осетљивост на подрхтавање</string>
     <string name="open_conversation">Отвори разговор</string>
     <string name="call_photo">Снимите фотографију</string>
@@ -155,4 +156,16 @@
     <string name="report_error">Извештај није могао да се пошаље. Проверите везу и покушајте поново.</string>
     <string name="report_unavailable">Извештавање је привремено недоступно у овој верзији.</string>
     <string name="report_reason_required">Изаберите разлог.</string>
+    <string name="live_model">Модел за разговор уживо</string>
+    <string name="switch_model">Промени модел</string>
+    <string name="model_switched">Модел је промењен</string>
+    <string name="allow_openai_search">Дозволи OpenAI претрагу</string>
+    <string name="call_volume_up_hold">Држите дугме за појачавање звука</string>
+    <string name="call_volume_down_hold">Држите дугме за утишавање звука</string>
+    <string name="call_send_shortcut_message">Пошаљи унапред припремљену поруку</string>
+    <string name="call_toggle_microphone">Искључите микрофон / Укључи микрофон</string>
+    <string name="call_toggle_camera">Укључите камеру / Искључите камеру</string>
+    <string name="call_capture_view">Снимите фотографију / снимак екрана</string>
+    <string name="call_control_on">Он</string>
+    <string name="call_control_off">Офф</string>
 </resources>

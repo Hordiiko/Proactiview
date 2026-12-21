@@ -2,7 +2,7 @@
 <resources>
     <string name="home_description">Общайтесь с Gemini и слушайте описания заметных изменений в кадре.</string>
     <string name="start_call">Начать разговор</string>
-    <string name="shortcut_short">Поговорить с Gemini</string>
+    <string name="shortcut_short">Начать разговор</string>
     <string name="settings">Настройки</string>
     <string name="voice_heading">Голос помощника</string>
     <string name="voice_button">Выбрать голос ({0})</string>
@@ -16,7 +16,7 @@
     <string name="allow_google_search">Разрешить поиск в Google</string>
     <string name="api_settings">Ключ API</string>
     <string name="key_missing">Чтобы начать разговор, введите ключ API Gemini.</string>
-    <string name="key_field">Ключ API Gemini</string>
+    <string name="key_field">Ключ API (Gemini)</string>
     <string name="key_paste">Вставить ключ из буфера обмена</string>
     <string name="key_pasted">Ключ вставлен. Нажмите «Сохранить ключ», чтобы сохранить его.</string>
     <string name="key_clipboard_error">В буфере обмена нет ключа API. Скопируйте ключ из Google AI Studio и попробуйте снова.</string>
@@ -100,7 +100,7 @@
     <string name="voice_saved">Голос ассистента сохранён.</string>
     <string name="settings_saved">Настройки сохранены.</string>
     <string name="welcome_title">Добро пожаловать в Proactiview</string>
-    <string name="welcome_description">Proactiview подключается к Gemini 4 Live. С Proactive Video Gemini может сам описать важное изменение в кадре, даже если вы не задали вопрос. Введите ключ API Gemini, чтобы начать.</string>
+    <string name="welcome_description">Общайтесь в реальном времени с Gemini 4 Live или GPT-Live-1.2 и слушайте описание того, что видит камера.</string>
     <string name="backup_heading">Резервная копия данных</string>
     <string name="backup_notice">Вы можете импортировать и экспортировать файл с историей разговоров и настройками приложения.</string>
     <string name="backup_import">Импортировать историю и настройки</string>
@@ -140,7 +140,7 @@
     <string name="key_punctuation">Клавиша знака препинания</string>
     <string name="settings_unsaved">Сохранить изменения настроек?</string>
     <string name="settings_discard">Отменить изменения</string>
-    <string name="backup_include_api_key">Включить ключ API</string>
+    <string name="backup_include_api_key">Включить ключи API</string>
     <string name="call_photo">Сделать фото</string>
     <string name="call_photo_failed">Не удалось сделать фото.</string>
     <string name="call_shortcut_photo_global">Разрешить сочетание клавиш для фото в других приложениях</string>
@@ -163,8 +163,8 @@
     <string name="whats_new">Что нового</string>
     <string name="whats_new_version">Что нового в версии {0}</string>
     <string name="help_voice_examples">«Заверши разговор».&#10;«Сделай фото сейчас».&#10;«Сделай фото, когда всё моё лицо будет видно».&#10;«Сделай снимок экрана».&#10;«Сообщи, когда экран загорится».&#10;«Найди в интернете, где можно купить что-то похожее».</string>
-    <string name="release_notes">В настройках появилась возможность разрешать поиск в Google. Если отключить эту опцию, ответы в новых разговорах могут приходить быстрее.</string>
-    <string name="call_message">Сообщение для Gemini</string>
+    <string name="release_notes">Дополнительная защита от эха — Дополнительное управление разговором&#10;Проверить остаток средств в Google AI Studio&#10;Проверить остаток средств в OpenAI Platform</string>
+    <string name="call_message">Сообщение</string>
     <string name="call_message_send">Отправить</string>
     <string name="call_message_error">Не удалось отправить сообщение.</string>
     <string name="call_disable_media">Выключить микрофон и видео</string>
@@ -177,4 +177,9 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="speaker_gemini">Gemini</string>
     <string name="call_shortcut_binding">{0} ({1})</string>
+    <string name="live_model">Модель для разговора в реальном времени</string>
+    <string name="openai_runtime_required">Установите Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Переключить модель</string>
+    <string name="model_switched">Модель переключена</string>
+    <string name="allow_openai_search">Разрешить поиск в OpenAI</string>
 </resources>

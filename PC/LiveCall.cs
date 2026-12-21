@@ -12,6 +12,7 @@ namespace Proactiview;
 internal sealed class LiveCall
 {
     private enum VideoSource { Off, Camera, Screen }
+    public readonly record struct MediaState(bool Microphone, bool Camera, bool Screen);
     private sealed record CaptureFrame(byte[] Jpeg, long Timestamp, DateTime CapturedAt);
     private sealed record PhotoResult(string? FileName, string? Error);
     private sealed class CameraFrames
@@ -21,7 +22,7 @@ internal sealed class LiveCall
 
     private static readonly SemaphoreSlim CameraAccess = new(1, 1);
     private readonly Dispatcher dispatcher;
-    private readonly GeminiLive live;
+    private readonly ILiveSession live;
     private readonly CallOutput output;
     private readonly LocalStore store;
     private readonly Settings settings;
@@ -47,6 +48,8 @@ internal sealed class LiveCall
     private bool enableVideoCue;
     private bool findingCameras;
     private bool savingPhoto;
+    private volatile bool echoProtection;
+    private MediaState? pausedMedia;
 
     public event Action? Changed;
     public event Action? TranscriptChanged;
@@ -56,28 +59,55 @@ internal sealed class LiveCall
 
     public Conversation Conversation { get; private set; }
     public bool HasMicrophoneError { get; private set; }
+    public bool EchoProtection
+    {
+        get => echoProtection;
+        set => echoProtection = value;
+    }
     public string? VideoError { get; private set; }
     public bool MicrophoneEnabled { get; private set; } = true;
     public bool CameraEnabled => videoSource == VideoSource.Camera;
     public bool SharingScreen => videoSource == VideoSource.Screen;
+    public MediaState Media => new(MicrophoneEnabled, CameraEnabled, SharingScreen);
+    public bool UsesOpenAi => settings.UsesOpenAi;
     public bool CanSendText => ready && !ended;
     public bool CanTakePhoto => !ended && ready && CameraEnabled && videoFrames?.Latest is not null && !savingPhoto;
     public CameraDevice[] Cameras { get; private set; } = [];
     public CameraDevice? SelectedCamera { get; private set; }
 
     public LiveCall(Dispatcher dispatcher, LocalStore store, Settings settings, CallOutput output, string apiKey,
-        string instruction, Conversation? previous)
+        string instruction, Conversation? previous, nint owner, MediaState? media = null)
     {
         this.dispatcher = dispatcher;
         this.store = store;
         this.settings = settings;
-        this.apiKey = apiKey;
+        echoProtection = settings.EchoProtection;
+        this.apiKey = settings.UsesOpenAi ? "" : apiKey;
         strings = new Strings(settings.Language);
         this.output = output;
+        if (media is { } initial)
+        {
+            MicrophoneEnabled = initial.Microphone;
+            videoSource = initial.Screen ? VideoSource.Screen : initial.Camera ? VideoSource.Camera : VideoSource.Off;
+        }
         Conversation = previous is null ? Conversation.New() : previous with { Transcript = [.. previous.Transcript] };
-        live = new GeminiLive(apiKey, instruction + "\n\nVideo may show the Windows desktop. When it does, "
-            + "describe the relevant window or control by its label and location in the user's language.",
-            settings.Voice, Conversation.Transcript.ToArray(), allowGoogleSearch: settings.AllowGoogleSearch);
+        var transcript = Conversation.Transcript.ToArray();
+        if (settings.UsesOpenAi)
+        {
+            var openAi = new OpenAiLive(dispatcher, owner, apiKey, instruction,
+                settings.OpenAiVoice ?? "", transcript, settings.AllowOpenAiSearch);
+            openAi.VideoFailed += token => OnUi(() =>
+            {
+                if (token == cameraToken && videoSource != VideoSource.Off) VideoFailed(videoSource);
+            });
+            live = openAi;
+        }
+        else
+        {
+            live = new GeminiLive(apiKey, instruction + "\n\nVideo may show the Windows desktop. When it does, "
+                + "describe the relevant window or control by its label and location in the user's language.",
+                settings.Voice, transcript, allowGoogleSearch: settings.AllowGoogleSearch);
+        }
         live.Ready += () => OnUi(Ready);
         live.Reconnecting += () => OnUi(Reconnecting);
         live.FirstAudioSent += token => OnUi(() => AudioSent(token));
@@ -94,7 +124,7 @@ internal sealed class LiveCall
         };
         live.Transcript += (gemini, text) => OnUi(() => SetTranscript(gemini, text));
         live.TurnComplete += () => OnUi(CompleteTurn);
-        live.CaptureRequested = CaptureForGeminiAsync;
+        live.CaptureRequested = CaptureForModelAsync;
         saveTimer = new DispatcherTimer(TimeSpan.FromMilliseconds(800), DispatcherPriority.Background,
             (_, _) => SaveTranscript(), dispatcher);
     }
@@ -142,6 +172,7 @@ internal sealed class LiveCall
 
     public void ToggleMicrophone()
     {
+        pausedMedia = null;
         MicrophoneEnabled = !MicrophoneEnabled;
         HasMicrophoneError = false;
         enableMicCue = MicrophoneEnabled;
@@ -159,7 +190,21 @@ internal sealed class LiveCall
 
     public void DisableMedia()
     {
-        if (ended || (!MicrophoneEnabled && videoSource == VideoSource.Off)) return;
+        if (ended) return;
+        if (pausedMedia is { } restore)
+        {
+            pausedMedia = null;
+            MicrophoneEnabled = restore.Microphone;
+            videoSource = restore.Screen ? VideoSource.Screen : restore.Camera ? VideoSource.Camera : VideoSource.Off;
+            if (ready && MicrophoneEnabled) StartMicrophone();
+            if (CameraEnabled && SelectedCamera is null) _ = FindCamerasAsync();
+            else if (ready) StartVideo();
+            output.Play(Cue.Enable);
+            Changed?.Invoke();
+            return;
+        }
+        if (!MicrophoneEnabled && videoSource == VideoSource.Off) return;
+        pausedMedia = Media;
         (microphoneToken, cameraToken) = live.PauseInputs();
         MicrophoneEnabled = false;
         videoSource = VideoSource.Off;
@@ -190,7 +235,7 @@ internal sealed class LiveCall
         var device = new WaveInEvent { DeviceNumber = -1, WaveFormat = new WaveFormat(16_000, 16, 1), BufferMilliseconds = 40 };
         device.DataAvailable += (_, args) =>
         {
-            if (!settings.EchoProtection || !output.IsSpeaking)
+            if (!echoProtection || !output.IsSpeaking)
                 live.SendAudio(token, args.Buffer.AsSpan(0, args.BytesRecorded));
         };
         device.RecordingStopped += (_, args) =>
@@ -282,6 +327,7 @@ internal sealed class LiveCall
 
     private void ChangeVideoSource(VideoSource source)
     {
+        pausedMedia = null;
         StopVideo();
         videoSource = source;
         enableVideoCue = source != VideoSource.Off;
@@ -372,7 +418,7 @@ internal sealed class LiveCall
         if (!ended && result.Error is not null) PhotoNotice?.Invoke("call_photo_failed");
     }
 
-    private async Task<object> CaptureForGeminiAsync(bool screenshot, string? name, bool userNamed, CancellationToken cancellation)
+    private async Task<object> CaptureForModelAsync(bool screenshot, string? name, bool userNamed, CancellationToken cancellation)
     {
         var result = await dispatcher.InvokeAsync(() => CaptureAsync(screenshot, name, userNamed, requireMicrophone: true, cancellation),
             DispatcherPriority.Normal, cancellation).Task.Unwrap();
@@ -385,11 +431,14 @@ internal sealed class LiveCall
     {
         if (requireMicrophone && !MicrophoneEnabled)
             return new(null, "Live voice input is paused or unavailable");
+        if (settings.UsesOpenAi && screenshot && !SharingScreen)
+            return new(null, "Screen sharing must be enabled to save a screenshot");
         if (savingPhoto) return new(null, "A photo is already being saved");
         var frame = videoFrames?.Latest;
         if (ended || !ready) return new(null, "The call is unavailable");
         var current = frame is not null && Stopwatch.GetElapsedTime(frame.Timestamp) <= TimeSpan.FromSeconds(3);
         if (!screenshot && (!CameraEnabled || !current)) return new(null, "The active camera has no fresh frame");
+        if (settings.UsesOpenAi && screenshot && !current) return new(null, "The shared display has no fresh frame");
         var fromLive = current && (screenshot ? SharingScreen : CameraEnabled) ? frame : null;
 
         savingPhoto = true;
@@ -404,7 +453,8 @@ internal sealed class LiveCall
                 if (!settings.FriendlyCaptureNames && !userNamed) title = null;
                 if (settings.FriendlyCaptureNames && CallPhoto.CleanName(title, "").Length == 0)
                 {
-                    title = await CallPhoto.SuggestNameAsync(apiKey, strings.Language, jpeg, cancellation);
+                    if (apiKey.Length != 0)
+                        title = await CallPhoto.SuggestNameAsync(apiKey, strings.Language, jpeg, cancellation);
                     if (CallPhoto.CleanName(title, "").Length == 0)
                         title = strings[screenshot ? "capture_screen_kind" : "capture_photo_kind"];
                 }
@@ -452,7 +502,10 @@ internal sealed class LiveCall
         var speaker = gemini ? 1 : 0;
         var body = textParts[speaker].Append(text).ToString().Trim();
         if (body.Length == 0) return;
-        var line = new TranscriptLine(gemini, body);
+        var line = new TranscriptLine(gemini, body)
+        {
+            Provider = gemini && settings.UsesOpenAi ? OpenAiLiveProtocol.Provider : null
+        };
         if (positions[speaker] == -1)
         {
             positions[speaker] = Conversation.Transcript.Count;

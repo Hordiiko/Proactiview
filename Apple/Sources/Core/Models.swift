@@ -44,13 +44,25 @@ struct Conversation: Codable, Equatable, Identifiable, Sendable {
 }
 
 struct PortableSettings: Codable, Equatable, Sendable {
+    struct CallShortcuts: Codable, Equatable, Sendable {
+        var firstAction: String
+        var secondAction: String
+        var firstMessage: String
+        var secondMessage: String
+    }
+
     var apiKey: String?
+    var openAiApiKey: String?
+    var liveProvider: String?
+    var openAiVoice: String?
+    var allowOpenAiSearch: Bool?
     var voice: String?
     var language: String?
     var windowsCameraId: String?
     var echoProtection: Bool?
     var allowGoogleSearch: Bool?
     var prompts: [String: String]?
+    var callShortcutsMobile: CallShortcuts?
 
     init(
         apiKey: String? = nil,
@@ -59,15 +71,25 @@ struct PortableSettings: Codable, Equatable, Sendable {
         windowsCameraId: String? = nil,
         echoProtection: Bool? = nil,
         allowGoogleSearch: Bool? = nil,
-        prompts: [String: String]? = nil
+        prompts: [String: String]? = nil,
+        openAiApiKey: String? = nil,
+        liveProvider: String? = nil,
+        openAiVoice: String? = nil,
+        allowOpenAiSearch: Bool? = nil,
+        callShortcutsMobile: CallShortcuts? = nil
     ) {
         self.apiKey = apiKey
+        self.openAiApiKey = openAiApiKey
+        self.liveProvider = liveProvider
+        self.openAiVoice = openAiVoice
+        self.allowOpenAiSearch = allowOpenAiSearch
         self.voice = voice
         self.language = language
         self.windowsCameraId = windowsCameraId
         self.echoProtection = echoProtection
         self.allowGoogleSearch = allowGoogleSearch
         self.prompts = prompts
+        self.callShortcutsMobile = callShortcutsMobile
     }
 }
 

@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Ესაუბრეთ Gemini-ს და მიეცით საშუალება აღწეროს სასარგებლო ცვლილებები კამერის ხედში.</string>
     <string name="start_call">Დაიწყეთ საუბარი</string>
-    <string name="shortcut_short">Ესაუბრეთ Gemini-ს</string>
+    <string name="shortcut_short">Დაიწყეთ საუბარი</string>
     <string name="settings">Პარამეტრები</string>
     <string name="voice_heading">Ასისტენტის ხმა</string>
     <string name="voice_button">Აირჩიეთ ხმა ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google Search-ის დაშვება</string>
     <string name="api_settings">API გასაღები</string>
     <string name="key_missing">Შეიყვანეთ Gemini API გასაღები საუბრის დასაწყებად.</string>
-    <string name="key_field">Gemini API გასაღები</string>
+    <string name="key_field">API გასაღები (Gemini)</string>
     <string name="key_paste">Ჩასვით გასაღები ბუფერიდან</string>
     <string name="key_pasted">Გასაღები ჩასმულია. აირჩიეთ Save გასაღები მის შესანახად.</string>
     <string name="key_clipboard_error">Ბუფერში API გასაღები არ არის. დააკოპირეთ გასაღები Google AI Studio-დან და სცადეთ ხელახლა.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Ასისტენტის ხმა შენახულია.</string>
     <string name="settings_saved">Პარამეტრები შენახულია.</string>
     <string name="welcome_title">Კეთილი იყოს თქვენი მობრძანება Proactiview-ში</string>
-    <string name="welcome_description">Proactiview აკავშირებს თქვენ Gemini 4 Live-თან. პროაქტიული ვიდეოს საშუალებით, Gemini-ს შეუძლია ისაუბროს, როდესაც შეამჩნევს სასარგებლო ცვლილებას კამერის ხედში, მაშინაც კი, თუ შეკითხვა არ დაგისვამთ. დასაწყებად შეიყვანეთ თქვენი Gemini API გასაღები.</string>
+    <string name="welcome_description">პირდაპირ ესაუბრეთ Gemini 4 Live-ს ან GPT-Live-1.2-ს და მოისმინეთ აღწერა იმისა, რასაც კამერა ხედავს.</string>
     <string name="backup_heading">Მონაცემთა სარეზერვო</string>
     <string name="backup_notice">Შეგიძლიათ თქვენი საუბრის ისტორია და აპის პარამეტრების შემცველი ფაილის იმპორტი და ექსპორტი.</string>
     <string name="backup_import">Ისტორიისა და პარამეტრების იმპორტი</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Პუნქტუაციის გასაღები</string>
     <string name="settings_unsaved">Გსურთ ცვლილებების შენახვა პარამეტრებში?</string>
     <string name="settings_discard">Ცვლილებების გაუქმება</string>
-    <string name="backup_include_api_key">Ჩართეთ API გასაღები</string>
+    <string name="backup_include_api_key">API გასაღებების ჩართვა</string>
     <string name="call_photo">Ფოტოს გადაღება</string>
     <string name="call_photo_failed">Ფოტოს გადაღება ვერ მოხერხდა.</string>
     <string name="call_shortcut_photo_global">Დაუშვით ფოტო მალსახმობი, სანამ სხვა აპი აქტიურია</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Რა არის ახალი</string>
     <string name="whats_new_version">Რა არის ახალი {0}-ში</string>
     <string name="help_voice_examples">"დაასრულეთ ეს ზარი."&#10;"ახლავე გადაიღე ფოტო."&#10;"გადაიღე ფოტო, როცა მთელი ჩემი სახე ჩარჩოშია."&#10;"სკრინშოტის გადაღება."&#10;"მითხარი, როცა ეკრანი ანათებს."&#10;"მოძებნე ინტერნეტში, სადაც შემიძლია ვიყიდო მსგავსი რამ."</string>
-    <string name="release_notes">Პარამეტრები ახლა მოიცავს Google Search-ის დაშვებას. ამ პარამეტრის გამორთვა დაგეხმარებათ უფრო სწრაფად მიიღოთ პასუხები ახალ საუბრებში.</string>
-    <string name="call_message">Შეტყობინება Gemini-ს</string>
+    <string name="release_notes">Დამატებითი ექოს დაცვა — Მეტი საუბრის კონტროლი&#10;Შეამოწმეთ საკრედიტო ბალანსი Google AI Studio-ში&#10;Შეამოწმეთ საკრედიტო ბალანსი OpenAI Platform-ში</string>
+    <string name="call_message">შეტყობინება</string>
     <string name="call_message_send">Გაგზავნა</string>
     <string name="call_message_error">Შეტყობინების გაგზავნა ვერ მოხერხდა.</string>
     <string name="call_disable_media">Გამორთეთ მიკროფონი და ვიდეო</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Შემქმნელი: {0}</string>
     <string name="settings_email_label">Ელფოსტა:</string>
     <string name="settings_email_error">Ელფოსტის აპის გახსნა ვერ მოხერხდა.</string>
+    <string name="live_model">ცოცხალი საუბრის მოდელი</string>
+    <string name="openai_runtime_required">დააინსტალირეთ Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">მოდელის შეცვლა</string>
+    <string name="model_switched">მოდელი შეიცვალა</string>
+    <string name="allow_openai_search">OpenAI Search-ის დაშვება</string>
 </resources>

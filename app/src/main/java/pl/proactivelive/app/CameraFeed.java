@@ -35,18 +35,17 @@ import java.util.function.Consumer;
 
 final class CameraFeed {
     private static final long FRAME_INTERVAL_MS = 1000;
+    private static final long TORCH_SETTLE_MS = 450;
     private static final long MAX_PHOTO_AGE_MS = 3000;
 
-    private record Frame(long capturedAt, byte[] jpeg) {}
+    record Frame(long capturedAt, byte[] jpeg, boolean dark) {}
 
     private final CameraManager manager;
     private final DisplayManager displays;
     private final boolean front;
-    private final Consumer<byte[]> frames;
+    private final Consumer<Frame> frames;
     private final Runnable started;
     private final Runnable failed;
-    private final Runnable initiallyDark;
-    private final StartupLowLight startupLowLight;
     private final Handler main = new Handler(Looper.getMainLooper());
     private volatile boolean closed;
     private volatile Frame latestFrame;
@@ -59,21 +58,19 @@ final class CameraFeed {
     private String cameraId;
     private boolean flashAvailable;
     private boolean lightOn;
+    private long lightSettlesAt;
     private long nextFrameAt;
     private boolean receivedFrame;
     private int sensorOrientation;
     private boolean continuousFocus;
 
-    CameraFeed(Context context, boolean front, Consumer<byte[]> frames, Runnable started, Runnable failed,
-               Runnable initiallyDark) {
+    CameraFeed(Context context, boolean front, Consumer<Frame> frames, Runnable started, Runnable failed) {
         manager = context.getSystemService(CameraManager.class);
         displays = context.getSystemService(DisplayManager.class);
         this.front = front;
         this.frames = frames;
         this.started = started;
         this.failed = failed;
-        this.initiallyDark = initiallyDark;
-        startupLowLight = initiallyDark == null ? null : new StartupLowLight();
     }
 
     @SuppressLint("MissingPermission")
@@ -202,6 +199,7 @@ final class CameraFeed {
                     enabled ? CaptureRequest.FLASH_MODE_TORCH : CaptureRequest.FLASH_MODE_OFF);
             session.setRepeatingRequest(request.build(), null, main);
             lightOn = enabled;
+            lightSettlesAt = enabled ? SystemClock.elapsedRealtime() + TORCH_SETTLE_MS : 0;
             return true;
         } catch (CameraAccessException | RuntimeException error) {
             return false;
@@ -214,29 +212,30 @@ final class CameraFeed {
             long now = SystemClock.elapsedRealtime();
             if (image == null || now < nextFrameAt) return;
             nextFrameAt = now + FRAME_INTERVAL_MS;
-            byte[] jpeg = encode(image, now);
+            Frame frame = encode(image, now);
             if (!closed) {
-                latestFrame = new Frame(now, jpeg);
-                frames.accept(jpeg);
-                if (!receivedFrame) {
-                    receivedFrame = true;
-                    main.post(started);
-                }
+                latestFrame = frame;
+                main.post(() -> {
+                    if (closed) return;
+                    if (!receivedFrame) {
+                        receivedFrame = true;
+                        started.run();
+                    }
+                    if (frame.capturedAt() >= lightSettlesAt) frames.accept(frame);
+                });
             }
         } catch (RuntimeException error) {
             main.post(this::fail);
         }
     }
 
-    private byte[] encode(Image image, long capturedAt) {
+    private Frame encode(Image image, long capturedAt) {
         int width = image.getWidth();
         int height = image.getHeight();
         byte[] nv21 = new byte[width * height * 3 / 2];
         Image.Plane[] planes = image.getPlanes();
         copyPlane(planes[0], width, height, nv21, 0, 1);
-        if (startupLowLight != null && startupLowLight.shouldTurnOn(nv21, width, height, capturedAt)) {
-            main.post(initiallyDark);
-        }
+        boolean dark = !front && flashAvailable && CameraLowLight.isVeryDark(nv21, width, height);
         copyPlane(planes[2], width / 2, height / 2, nv21, width * height, 2);
         copyPlane(planes[1], width / 2, height / 2, nv21, width * height + 1, 2);
         ByteArrayOutputStream jpeg = new ByteArrayOutputStream();
@@ -255,7 +254,7 @@ final class CameraFeed {
         };
         int rotation = (sensorOrientation + (front ? degrees : -degrees) + 360) % 360;
         byte[] encoded = jpeg.toByteArray();
-        if (rotation == 0) return encoded;
+        if (rotation == 0) return new Frame(capturedAt, encoded, dark);
         Bitmap bitmap = BitmapFactory.decodeByteArray(encoded, 0, encoded.length);
         if (bitmap == null) throw new IllegalStateException("Frame decoding failed");
         Matrix transform = new Matrix();
@@ -266,7 +265,7 @@ final class CameraFeed {
             if (!upright.compress(Bitmap.CompressFormat.JPEG, 80, jpeg)) {
                 throw new IllegalStateException("Frame encoding failed");
             }
-            return jpeg.toByteArray();
+            return new Frame(capturedAt, jpeg.toByteArray(), dark);
         } finally {
             if (upright != bitmap) upright.recycle();
             bitmap.recycle();

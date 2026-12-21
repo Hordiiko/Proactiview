@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Hitz egin Gemini-rekin eta utzi kameraren ikuspegian aldaketa erabilgarriak deskribatzen.</string>
     <string name="start_call">Hasi elkarrizketa</string>
-    <string name="shortcut_short">Hitz egin Gemini-rekin</string>
+    <string name="shortcut_short">Hasi elkarrizketa</string>
     <string name="settings">Ezarpenak</string>
     <string name="voice_heading">Laguntzailearen ahotsa</string>
     <string name="voice_button">Aukeratu ahotsa ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Baimendu Google Bilaketa</string>
     <string name="api_settings">API tekla</string>
     <string name="key_missing">Sartu Gemini API tekla bat elkarrizketa hasteko.</string>
-    <string name="key_field">Gemini API giltza</string>
+    <string name="key_field">API tekla (Gemini)</string>
     <string name="key_paste">Itsatsi tekla arbeletik</string>
     <string name="key_pasted">Giltza itsatsi da. Hautatu Gorde tekla gordetzeko.</string>
     <string name="key_clipboard_error">Ez dago API gakorik arbelean. Kopiatu gakoa Google AI Studio-tik eta saiatu berriro.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Laguntzailea eginbidearen ahotsa gorde da.</string>
     <string name="settings_saved">Ezarpenak gorde dira.</string>
     <string name="welcome_title">Ongi etorri Proactiview-ra</string>
-    <string name="welcome_description">Proactiview Gemini 4 Live-ra konektatzen zaitu. Proactive Video-rekin, Gemini-k hitz egin dezake kameraren ikuspegian aldaketa erabilgarria ikusten duenean, galderarik egin ez baduzu ere. Idatzi zure Gemini API gakoa hasteko.</string>
+    <string name="welcome_description">Hitz egin zuzenean Gemini 4 Live edo GPT-Live-1.2-rekin eta entzun kamerak ikusten duenaren deskribapena.</string>
     <string name="backup_heading">Datuen babeskopia</string>
     <string name="backup_notice">Zure elkarrizketen historia eta aplikazioaren ezarpenak dituen fitxategi bat inportatu eta esportatu dezakezu.</string>
     <string name="backup_import">Inportatu historia eta ezarpenak</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Puntuazio tekla</string>
     <string name="settings_unsaved">Ezarpenetan aldaketak gorde nahi dituzu?</string>
     <string name="settings_discard">Baztertu aldaketak</string>
-    <string name="backup_include_api_key">Sartu API gakoa</string>
+    <string name="backup_include_api_key">Sartu API gakoak</string>
     <string name="call_photo">Atera argazkia</string>
     <string name="call_photo_failed">Ezin izan da argazkia atera.</string>
     <string name="call_shortcut_photo_global">Baimendu argazki-lasterbidea beste aplikazio bat aktibo dagoen bitartean</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Zer berri</string>
     <string name="whats_new_version">Zer berri dago {0}-n</string>
     <string name="help_voice_examples">"Amaitu dei hau".&#10;"Atera argazki bat orain".&#10;"Atera argazki bat nire aurpegi osoa markoan dagoenean".&#10;"Hartu pantaila-argazkia".&#10;"Esadazu pantaila noiz pizten den".&#10;"Bilatu sarean non erosi dezakedan horrelako zerbait".</string>
-    <string name="release_notes">Orain ezarpenak Onartu Google Bilaketa barne hartzen du. Aukera hau desaktibatzen baduzu, baliteke erantzunak azkarrago jasotzen elkarrizketa berrietan.</string>
-    <string name="call_message">Gemini-ri mezua</string>
+    <string name="release_notes">Oihartzunaren babes gehigarria — Elkarrizketa-kontrol gehiago&#10;Egiaztatu kreditu-saldoa Google AI Studio-n&#10;Egiaztatu kreditu-saldoa OpenAI Platform-n</string>
+    <string name="call_message">Mezua</string>
     <string name="call_message_send">Bidali</string>
     <string name="call_message_error">Ezin izan da mezua bidali.</string>
     <string name="call_disable_media">Itzali mikrofonoa eta bideoa</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Sortzailea: {0}</string>
     <string name="settings_email_label">Posta elektronikoa:</string>
     <string name="settings_email_error">Ezin izan da posta elektronikoko aplikazio bat ireki.</string>
+    <string name="live_model">Zuzeneko elkarrizketarako eredua</string>
+    <string name="openai_runtime_required">Instalatu Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Aldatu eredua</string>
+    <string name="model_switched">Eredua aldatu da</string>
+    <string name="allow_openai_search">Baimendu OpenAI Bilaketa</string>
 </resources>

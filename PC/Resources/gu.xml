@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Gemini સાથે વાત કરો અને તેને કેમેરા વ્યૂમાં ઉપયોગી ફેરફારોનું વર્ણન કરવા દો.</string>
     <string name="start_call">વાતચીત શરૂ કરો</string>
-    <string name="shortcut_short">Gemini સાથે વાત કરો</string>
+    <string name="shortcut_short">વાતચીત શરૂ કરો</string>
     <string name="settings">સેટિંગ્સ</string>
     <string name="voice_heading">સહાયક અવાજ</string>
     <string name="voice_button">અવાજ પસંદ કરો ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google શોધને મંજૂરી આપો</string>
     <string name="api_settings">API કી</string>
     <string name="key_missing">વાતચીત શરૂ કરવા માટે Gemini API કી દાખલ કરો.</string>
-    <string name="key_field">Gemini API કી</string>
+    <string name="key_field">API કી (Gemini)</string>
     <string name="key_paste">ક્લિપબોર્ડમાંથી કી પેસ્ટ કરો</string>
     <string name="key_pasted">કી પેસ્ટ કરી. તેને રાખવા માટે સેવ કી પસંદ કરો.</string>
     <string name="key_clipboard_error">ક્લિપબોર્ડમાં કોઈ API કી નથી. Google AI Studio માંથી કી કૉપિ કરો અને ફરી પ્રયાસ કરો.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">સહાયકનો અવાજ સાચવ્યો.</string>
     <string name="settings_saved">સેટિંગ્સ સાચવી.</string>
     <string name="welcome_title">Proactiview માં આપનું સ્વાગત છે</string>
-    <string name="welcome_description">Proactiview તમને Gemini 4 લાઈવ સાથે જોડે છે. પ્રોએક્ટિવ વિડિયો સાથે, Gemini જ્યારે તમે કોઈ પ્રશ્ન ન પૂછ્યો હોય તો પણ તે કેમેરા વ્યૂમાં ઉપયોગી ફેરફારની નોંધ લે ત્યારે બોલી શકે છે. પ્રારંભ કરવા માટે તમારી Gemini API કી દાખલ કરો.</string>
+    <string name="welcome_description">Gemini 4 Live અથવા GPT-Live-1.2 સાથે લાઇવ વાત કરો અને કૅમેરા જે જુએ તેનું વર્ણન સાંભળો.</string>
     <string name="backup_heading">ડેટા બેકઅપ</string>
     <string name="backup_notice">તમે તમારા વાર્તાલાપ ઇતિહાસ અને એપ્લિકેશન સેટિંગ્સ ધરાવતી ફાઇલને આયાત અને નિકાસ કરી શકો છો.</string>
     <string name="backup_import">ઇતિહાસ અને સેટિંગ્સ આયાત કરો</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">વિરામચિહ્ન કી</string>
     <string name="settings_unsaved">સેટિંગ્સમાં ફેરફારો સાચવીએ?</string>
     <string name="settings_discard">ફેરફારો કાઢી નાખો</string>
-    <string name="backup_include_api_key">API કી શામેલ કરો</string>
+    <string name="backup_include_api_key">API કી સામેલ કરો</string>
     <string name="call_photo">ફોટો લો</string>
     <string name="call_photo_failed">ફોટો લઈ શકાયો નથી.</string>
     <string name="call_shortcut_photo_global">જ્યારે અન્ય એપ્લિકેશન સક્રિય હોય ત્યારે ફોટો શોર્ટકટને મંજૂરી આપો</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">નવું શું છે</string>
     <string name="whats_new_version">{0} માં નવું શું છે</string>
     <string name="help_voice_examples">"આ કૉલ સમાપ્ત કરો."&#10;"હવે એક ફોટો લો."&#10;"જ્યારે મારો આખો ચહેરો ફ્રેમમાં હોય ત્યારે ફોટો લો."&#10;"સ્ક્રીનશોટ લો."&#10;"જ્યારે સ્ક્રીન લાઇટ થાય ત્યારે મને કહો."&#10;"હું આના જેવું કંઈક ક્યાંથી ખરીદી શકું તે માટે વેબ પર શોધો."</string>
-    <string name="release_notes">સેટિંગ્સમાં હવે Google શોધને મંજૂરી આપો શામેલ છે. આ વિકલ્પને બંધ કરવાથી તમને નવી વાતચીતમાં ઝડપથી જવાબો પ્રાપ્ત કરવામાં મદદ મળી શકે છે.</string>
-    <string name="call_message">Gemini ને સંદેશ</string>
+    <string name="release_notes">વધારાની ઇકો પ્રોટેક્શન — વધુ વાતચીત નિયંત્રણો&#10;Google AI Studio માં ક્રેડિટ બેલેન્સ તપાસો&#10;OpenAI Platform માં ક્રેડિટ બેલેન્સ તપાસો</string>
+    <string name="call_message">સંદેશ</string>
     <string name="call_message_send">મોકલો</string>
     <string name="call_message_error">સંદેશ મોકલી શકાયો નથી.</string>
     <string name="call_disable_media">માઇક્રોફોન અને વિડિયો બંધ કરો</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">બનાવનાર: {0}</string>
     <string name="settings_email_label">ઈમેલ:</string>
     <string name="settings_email_error">ઇમેઇલ એપ્લિકેશન ખોલી શકાઈ નથી.</string>
+    <string name="live_model">લાઇવ વાતચીતનું મોડેલ</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime ઇન્સ્ટોલ કરો.</string>
+    <string name="switch_model">મોડેલ બદલો</string>
+    <string name="model_switched">મોડેલ બદલાયું</string>
+    <string name="allow_openai_search">OpenAI શોધને મંજૂરી આપો</string>
 </resources>

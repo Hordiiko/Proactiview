@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">با Gemini صحبت کنید و اجازه دهید تغییرات مفید در نمای دوربین را شرح دهد.</string>
     <string name="start_call">شروع مکالمه</string>
-    <string name="shortcut_short">با Gemini صحبت کنید</string>
+    <string name="shortcut_short">شروع مکالمه</string>
     <string name="settings">تنظیمات</string>
     <string name="voice_heading">صدای دستیار</string>
     <string name="voice_button">انتخاب صدا (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">جستجوی Google مجاز است</string>
     <string name="api_settings">کلید API</string>
     <string name="key_missing">برای شروع مکالمه، کلید Gemini API را وارد کنید.</string>
-    <string name="key_field">کلید Gemini API</string>
+    <string name="key_field">کلید API (Gemini)</string>
     <string name="key_paste">چسباندن کلید از کلیپ بورد</string>
-    <string name="key_pasted">کلید چسبانده شد. کلید ذخیره را برای حفظ آن انتخاب کنید.</string>
+    <string name="key_pasted">کلید چسبانده شد.</string>
+    <string name="use_api_key">از این کلید استفاده کنید</string>
     <string name="key_clipboard_error">هیچ کلید API در کلیپ بورد وجود ندارد. کلید Google AI Studio را کپی کنید و دوباره امتحان کنید.</string>
     <string name="key_remove">حذف کلید ذخیره شده</string>
     <string name="key_invalid">یک کلید معتبر Gemini API بدون فاصله وارد کنید.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">تنظیمات ذخیره شد.</string>
     <string name="settings_save_error">تنظیمات ذخیره نشد.</string>
     <string name="welcome_title">به Proactiview خوش آمدید</string>
-    <string name="welcome_description">Proactiview شما را به Gemini 4 Live متصل می کند. با فیلم Proactive، Gemini می‌تواند وقتی متوجه تغییر مفید در نمای دوربین شود، حتی اگر سوالی نپرسیده‌اید، صحبت کند. کلید Gemini API خود را برای شروع وارد کنید.</string>
+    <string name="welcome_description">با Gemini 4 Live یا GPT-Live-1.2 زنده گفت‌وگو کنید و توضیح آنچه را دوربین می‌بیند بشنوید.</string>
     <string name="backup_heading">پشتیبان گیری از داده ها</string>
     <string name="backup_notice">می‌توانید فایلی حاوی سابقه مکالمه و تنظیمات برنامه را وارد و صادر کنید.</string>
     <string name="backup_import">تاریخچه و تنظیمات را وارد کنید</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">کم</string>
     <string name="shake_sensitivity_standard">استاندارد</string>
     <string name="shake_sensitivity_high">بالا</string>
-    <string name="backup_include_api_key">کلید API را وارد کنید</string>
+    <string name="backup_include_api_key">گنجاندن کلیدهای API</string>
     <string name="shake_sensitivity_hide">حساسیت لرزش را پنهان کنید</string>
     <string name="open_conversation">گفتگو را باز کنید</string>
     <string name="call_photo">عکس بگیرید</string>
@@ -155,4 +156,16 @@
     <string name="report_error">گزارش ارسال نشد. اتصال خود را بررسی کنید و دوباره امتحان کنید.</string>
     <string name="report_unavailable">گزارش به طور موقت در این ساخت در دسترس نیست.</string>
     <string name="report_reason_required">دلیلی انتخاب کنید</string>
+    <string name="live_model">مدل گفت‌وگوی زنده</string>
+    <string name="switch_model">تغییر مدل</string>
+    <string name="model_switched">مدل تغییر کرد</string>
+    <string name="allow_openai_search">جستجوی OpenAI مجاز است</string>
+    <string name="call_volume_up_hold">نگه‌داشتن دکمهٔ افزایش صدا</string>
+    <string name="call_volume_down_hold">نگه‌داشتن دکمهٔ کاهش صدا</string>
+    <string name="call_send_shortcut_message">ارسال پیام ازپیش‌نوشته</string>
+    <string name="call_toggle_microphone">میکروفون را بی صدا کنید / میکروفون را باصدا کنید</string>
+    <string name="call_toggle_camera">دوربین را روشن کنید / دوربین را خاموش کنید</string>
+    <string name="call_capture_view">عکس بگیرید / اسکرین شات</string>
+    <string name="call_control_on">روشن</string>
+    <string name="call_control_off">خاموش</string>
 </resources>

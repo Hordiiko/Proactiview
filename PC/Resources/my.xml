@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Gemini နှင့် စကားပြောပြီး ကင်မရာမြင်ကွင်းတွင် အသုံးဝင်သောပြောင်းလဲမှုများကို ဖော်ပြပါစေ။</string>
     <string name="start_call">စကားဝိုင်းကို စတင်ပါ။</string>
-    <string name="shortcut_short">Gemini နှင့် စကားပြောပါ။</string>
+    <string name="shortcut_short">စကားဝိုင်းကို စတင်ပါ။</string>
     <string name="settings">ဆက်တင်များ</string>
     <string name="voice_heading">လက်ထောက်အသံ</string>
     <string name="voice_button">အသံကို ရွေးပါ ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google Search ကို ခွင့်ပြုပါ။</string>
     <string name="api_settings">API သော့</string>
     <string name="key_missing">စကားဝိုင်းတစ်ခုစတင်ရန် Gemini API သော့ကိုထည့်ပါ။</string>
-    <string name="key_field">Gemini API သော့</string>
+    <string name="key_field">API သော့ (Gemini)</string>
     <string name="key_paste">ကီးဘုတ်ကို ကလစ်ဘုတ်မှ ကူးထည့်ပါ။</string>
     <string name="key_pasted">သော့ကို ကူးထားသည်။ သိမ်းရန် သော့ကို ရွေးပါ။</string>
     <string name="key_clipboard_error">ကလစ်ဘုတ်တွင် API သော့မရှိပါ။ Google AI Studio မှသော့ကို ကူးယူပြီး ထပ်စမ်းကြည့်ပါ။</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Assistant အသံကို သိမ်းဆည်းပြီးပါပြီ။</string>
     <string name="settings_saved">ဆက်တင်များကို သိမ်းဆည်းထားသည်။</string>
     <string name="welcome_title">Proactiview မှလှိုက်လှဲစွာကြိုဆိုပါသည်။</string>
-    <string name="welcome_description">Proactiview သည် သင့်အား Gemini 4 Live သို့ ချိတ်ဆက်ပေးသည်။ Proactive Video ဖြင့် Gemini သည် မေးခွန်းမမေးရသေးသော်လည်း ကင်မရာမြင်ကွင်းတွင် အသုံးဝင်သောပြောင်းလဲမှုတစ်ခုကို သတိပြုမိသည့်အခါ စကားပြောနိုင်သည်။ စတင်ရန် သင်၏ Gemini API သော့ကို ထည့်ပါ။</string>
+    <string name="welcome_description">Gemini 4 Live သို့မဟုတ် GPT-Live-1.2 နှင့် တိုက်ရိုက်စကားပြောပြီး ကင်မရာမြင်ရသည့်အရာ၏ ဖော်ပြချက်ကို နားထောင်ပါ။</string>
     <string name="backup_heading">ဒေတာအရံ</string>
     <string name="backup_notice">သင့်စကားဝိုင်းမှတ်တမ်းနှင့် အက်ပ်ဆက်တင်များပါရှိသော ဖိုင်တစ်ဖိုင်ကို တင်သွင်းနိုင်ပြီး ထုတ်ယူနိုင်သည်။</string>
     <string name="backup_import">မှတ်တမ်းနှင့် ဆက်တင်များကို တင်သွင်းပါ။</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">သတ်ပုံကီး</string>
     <string name="settings_unsaved">အပြောင်းအလဲများကို ဆက်တင်များတွင် သိမ်းဆည်းမလား။</string>
     <string name="settings_discard">အပြောင်းအလဲများကို စွန့်ပစ်ပါ။</string>
-    <string name="backup_include_api_key">API သော့ကို ထည့်သွင်းပါ။</string>
+    <string name="backup_include_api_key">API သော့များ ထည့်သွင်းရန်</string>
     <string name="call_photo">ဓာတ်ပုံရိုက်ပါ။</string>
     <string name="call_photo_failed">ဓာတ်ပုံမရိုက်နိုင်ခဲ့ပါ။</string>
     <string name="call_shortcut_photo_global">အခြားအက်ပ်တစ်ခုဖွင့်နေချိန်တွင် ဓာတ်ပုံဖြတ်လမ်းကို ခွင့်ပြုပါ။</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">ဘာထူးသလဲ</string>
     <string name="whats_new_version">{0} တွင် ဘာအသစ်များ ရှိပါသနည်း။</string>
     <string name="help_voice_examples">“ဒီခေါ်ဆိုမှုကို အဆုံးသတ်ပါ။”&#10;"အခု ဓာတ်ပုံရိုက်။"&#10;"ကျွန်တော့်မျက်နှာတစ်ခုလုံး ဘောင်ထဲမှာရှိနေရင် ဓာတ်ပုံရိုက်ပါ။"&#10;“စခရင်ရှော့ရိုက်ပါ။”&#10;"ဖန်သားပြင်မီးလင်းလာတဲ့အခါ ငါ့ကိုပြောပါ။"&#10;“ဒီလိုမျိုး တစ်ခုခု ဝယ်လို့ရနိုင်တဲ့ ဝဘ်ဆိုက်ကို ရှာပါ။”</string>
-    <string name="release_notes">ယခုဆက်တင်များတွင် Google Search ကိုခွင့်ပြုပါ ဤရွေးချယ်မှုကို ပိတ်ခြင်းဖြင့် စကားဝိုင်းအသစ်များတွင် စာပြန်စာများကို ပိုမိုမြန်ဆန်စွာ ရရှိရန် ကူညီပေးပါမည်။</string>
-    <string name="call_message">Gemini သို့ စာတိုပေးပို့ပါ။</string>
+    <string name="release_notes">အပိုသံယောင်ကာကွယ်ရေး — နောက်ထပ် စကားဝိုင်း ထိန်းချုပ်မှုများ&#10;Google AI Studio တွင် ခရက်ဒစ်လက်ကျန်ကို စစ်ဆေးပါ။&#10;OpenAI Platform တွင် ခရက်ဒစ်လက်ကျန်ကို စစ်ဆေးပါ။</string>
+    <string name="call_message">မက်ဆေ့ချ်</string>
     <string name="call_message_send">ပို့ပါ။</string>
     <string name="call_message_error">မက်ဆေ့ချ် မပို့နိုင်ခဲ့ပါ။</string>
     <string name="call_disable_media">မိုက်ခရိုဖုန်းနှင့် ဗီဒီယိုကို ပိတ်ပါ။</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">ဖန်တီးသူ- {0}</string>
     <string name="settings_email_label">အီးမေးလ်-</string>
     <string name="settings_email_error">အီးမေးလ်အက်ပ်ကို ဖွင့်၍မရပါ။</string>
+    <string name="live_model">တိုက်ရိုက် စကားပြောမော်ဒယ်</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime ကို ထည့်သွင်းပါ။</string>
+    <string name="switch_model">မော်ဒယ်ပြောင်းရန်</string>
+    <string name="model_switched">မော်ဒယ်ကို ပြောင်းပြီးပါပြီ</string>
+    <string name="allow_openai_search">OpenAI Search ကို ခွင့်ပြုပါ။</string>
 </resources>

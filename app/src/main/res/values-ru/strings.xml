@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Общайтесь с Gemini и слушайте описания заметных изменений в кадре.</string>
     <string name="start_call">Начать разговор</string>
-    <string name="shortcut_short">Поговорить с Gemini</string>
+    <string name="shortcut_short">Начать разговор</string>
     <string name="settings">Настройки</string>
     <string name="voice_heading">Голос помощника</string>
     <string name="voice_button">Выбрать голос (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Разрешить поиск в Google</string>
     <string name="api_settings">Ключ API</string>
     <string name="key_missing">Чтобы начать разговор, введите ключ API Gemini.</string>
-    <string name="key_field">Ключ API Gemini</string>
+    <string name="key_field">Ключ API (Gemini)</string>
     <string name="key_paste">Вставить ключ из буфера обмена</string>
-    <string name="key_pasted">Ключ вставлен. Нажмите «Сохранить ключ», чтобы сохранить его.</string>
+    <string name="key_pasted">Ключ вставлен.</string>
+    <string name="use_api_key">Использовать этот ключ</string>
     <string name="key_clipboard_error">В буфере обмена нет ключа API. Скопируйте ключ из Google AI Studio и попробуйте снова.</string>
     <string name="key_remove">Удалить сохранённый ключ</string>
     <string name="key_invalid">Введите действительный ключ API Gemini без пробелов.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Настройки сохранены.</string>
     <string name="settings_save_error">Не удалось сохранить настройки.</string>
     <string name="welcome_title">Добро пожаловать в Proactiview</string>
-    <string name="welcome_description">Proactiview подключается к Gemini 4 Live. С Proactive Video Gemini может сам описать важное изменение в кадре, даже если вы не задали вопрос. Введите ключ API Gemini, чтобы начать.</string>
+    <string name="welcome_description">Общайтесь в реальном времени с Gemini 4 Live или GPT-Live-1.2 и слушайте описание того, что видит камера.</string>
     <string name="backup_heading">Резервная копия данных</string>
     <string name="backup_notice">Вы можете импортировать и экспортировать файл с историей разговоров и настройками приложения.</string>
     <string name="backup_import">Импортировать историю и настройки</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Низкая</string>
     <string name="shake_sensitivity_standard">Стандартная</string>
     <string name="shake_sensitivity_high">Высокая</string>
-    <string name="backup_include_api_key">Включить ключ API</string>
+    <string name="backup_include_api_key">Включить ключи API</string>
     <string name="shake_sensitivity_hide">Скрыть чувствительность встряхивания</string>
     <string name="open_conversation">Открыть разговор</string>
     <string name="call_photo">Сделать фото</string>
@@ -155,4 +156,16 @@
     <string name="report_error">Не удалось отправить жалобу. Проверьте подключение и повторите попытку.</string>
     <string name="report_unavailable">В этой версии отправка жалоб временно недоступна.</string>
     <string name="report_reason_required">Выберите причину.</string>
+    <string name="live_model">Модель для разговора в реальном времени</string>
+    <string name="switch_model">Переключить модель</string>
+    <string name="model_switched">Модель переключена</string>
+    <string name="allow_openai_search">Разрешить поиск в OpenAI</string>
+    <string name="call_volume_up_hold">Удержание кнопки увеличения громкости</string>
+    <string name="call_volume_down_hold">Удержание кнопки уменьшения громкости</string>
+    <string name="call_send_shortcut_message">Отправить заранее написанное сообщение</string>
+    <string name="call_toggle_microphone">Выключить микрофон / Включить микрофон</string>
+    <string name="call_toggle_camera">Включить камеру / Выключить камеру</string>
+    <string name="call_capture_view">Сделать фото / снимок экрана</string>
+    <string name="call_control_on">Свет включён.</string>
+    <string name="call_control_off">Свет выключен.</string>
 </resources>

@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">د Gemini سره خبرې وکړئ او اجازه ورکړئ چې د کیمرې لید کې ګټور بدلونونه تشریح کړئ.</string>
     <string name="start_call">خبرې اترې پیل کړئ</string>
-    <string name="shortcut_short">د Gemini سره خبرې وکړئ</string>
+    <string name="shortcut_short">خبرې اترې پیل کړئ</string>
     <string name="settings">ترتیبات</string>
     <string name="voice_heading">د معاون غږ</string>
     <string name="voice_button">غږ غوره کړئ (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">د ګوګل لټون ته اجازه ورکړئ</string>
     <string name="api_settings">API کیلي</string>
     <string name="key_missing">د خبرو اترو پیل کولو لپاره Gemini API کیلي دننه کړئ.</string>
-    <string name="key_field">Gemini API کیلي</string>
+    <string name="key_field">API کیلي (Gemini)</string>
     <string name="key_paste">د کلپ بورډ څخه کیلي پیسټ کړئ</string>
-    <string name="key_pasted">کیلي پیسټ کړه. د ساتلو لپاره د خوندي کولو کیلي غوره کړئ.</string>
+    <string name="key_pasted">کیلي پېسټ شوه.</string>
+    <string name="use_api_key">دا کیلي وکاروئ</string>
     <string name="key_clipboard_error">په کلپ بورډ کې د API کیلي نشته. کیلي د Google AI Studio څخه کاپي کړئ او بیا هڅه وکړئ.</string>
     <string name="key_remove">خوندي شوي کیلي لرې کړئ</string>
     <string name="key_invalid">د ځای پرته د اعتبار وړ Gemini API کیلي دننه کړئ.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">ترتیبات خوندي شوي.</string>
     <string name="settings_save_error">ترتیبات نشي خوندي کولی.</string>
     <string name="welcome_title">Proactiview ته ښه راغلاست</string>
-    <string name="welcome_description">Proactiview تاسو د Gemini 4 ژوندۍ سره نښلوي. د فعال ویډیو سره ، Gemini کولی شي خبرې وکړي کله چې دا د کیمرې لید کې ګټور بدلون ګوري حتی که تاسو پوښتنه نه وي کړې. د پیل کولو لپاره خپل Gemini API کیلي دننه کړئ.</string>
+    <string name="welcome_description">له Gemini 4 Live یا GPT-Live-1.2 سره ژوندۍ خبرې وکړئ او د هغه څه تشریح واورئ چې کمره یې ویني.</string>
     <string name="backup_heading">د معلوماتو بیک اپ</string>
     <string name="backup_notice">تاسو کولی شئ یو فایل وارد او صادر کړئ چې ستاسو د خبرو اترو تاریخ او د ایپ ترتیبات لري.</string>
     <string name="backup_import">تاریخ او ترتیبات وارد کړئ</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">ټیټ</string>
     <string name="shake_sensitivity_standard">معیاري</string>
     <string name="shake_sensitivity_high">لوړ</string>
-    <string name="backup_include_api_key">د API کیلي شامل کړئ</string>
+    <string name="backup_include_api_key">د API کیلي شاملې کړئ</string>
     <string name="shake_sensitivity_hide">د شاک حساسیت پټ کړئ</string>
     <string name="open_conversation">خلاصې خبرې اترې</string>
     <string name="call_photo">عکس واخلئ</string>
@@ -155,4 +156,16 @@
     <string name="report_error">راپور نشي لیږلی. خپل پیوستون وګورئ او بیا هڅه وکړئ.</string>
     <string name="report_unavailable">راپور ورکول په لنډمهاله توګه په دې جوړښت کې شتون نلري.</string>
     <string name="report_reason_required">یو دلیل وټاکئ.</string>
+    <string name="live_model">د ژوندۍ خبرې ماډل</string>
+    <string name="switch_model">ماډل بدل کړئ</string>
+    <string name="model_switched">ماډل بدل شو</string>
+    <string name="allow_openai_search">د OpenAI لټون ته اجازه ورکړئ</string>
+    <string name="call_volume_up_hold">د غږ لوړولو تڼۍ ونیسئ</string>
+    <string name="call_volume_down_hold">د غږ ټیټولو تڼۍ ونیسئ</string>
+    <string name="call_send_shortcut_message">چمتو شوی پیغام ولېږئ</string>
+    <string name="call_toggle_microphone">مایکروفون خاموش کړئ / مایکروفون بېرته چالان کړئ</string>
+    <string name="call_toggle_camera">کیمره چالان کړئ / کیمره بنده کړئ</string>
+    <string name="call_capture_view">عکس واخلئ / سکرین شاټ</string>
+    <string name="call_control_on">پر</string>
+    <string name="call_control_off">بند</string>
 </resources>

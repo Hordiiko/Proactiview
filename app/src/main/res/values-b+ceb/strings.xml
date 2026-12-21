@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Pakigsulti sa Gemini ug ipahulagway kini nga mapuslanon nga mga pagbag-o sa pagtan-aw sa camera.</string>
     <string name="start_call">Sugdi ang panag-istoryahanay</string>
-    <string name="shortcut_short">Pakigsulti sa Gemini</string>
+    <string name="shortcut_short">Sugdi ang panag-istoryahanay</string>
     <string name="settings">Mga setting</string>
     <string name="voice_heading">Tingog sa katabang</string>
     <string name="voice_button">Pilia ang tingog (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Tugoti ang Google Search</string>
     <string name="api_settings">API yawe</string>
     <string name="key_missing">Pagsulod ug Gemini API nga yawe aron makasugod ug panag-istoryahanay.</string>
-    <string name="key_field">Gemini API yawe</string>
+    <string name="key_field">API yawe (Gemini)</string>
     <string name="key_paste">Idikit ang yawe gikan sa clipboard</string>
-    <string name="key_pasted">Gipapilit ang yawe. Pilia ang Save key aron matipigan kini.</string>
+    <string name="key_pasted">Gipapilit ang yawe.</string>
+    <string name="use_api_key">Gamita kini nga yawe</string>
     <string name="key_clipboard_error">Walay API nga yawe sa clipboard. Kopyaha ang yawe gikan sa Google AI Studio ug sulayi pag-usab.</string>
     <string name="key_remove">Kuhaa ang gitipigan nga yawe</string>
     <string name="key_invalid">Pagsulod ug balido nga Gemini API nga yawe nga walay mga luna.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Gitipigan ang mga setting.</string>
     <string name="settings_save_error">Dili ma-save ang mga setting.</string>
     <string name="welcome_title">Welcome sa Proactiview</string>
-    <string name="welcome_description">Ang Proactiview nagkonektar kanimo sa Gemini 4 Live. Uban sa Proactive Video, ang Gemini makasulti kung nakamatikod kini nga mapuslanon nga pagbag-o sa pagtan-aw sa camera bisan kung wala ka mangutana. Pagsulod sa imong Gemini API nga yawe aron makasugod.</string>
+    <string name="welcome_description">Pakigsulti sa Gemini 4 Live o GPT-Live-1.2 sa aktuwal nga oras ug paminawa ang paghulagway sa makita sa kamera.</string>
     <string name="backup_heading">Pag-backup sa datos</string>
     <string name="backup_notice">Mahimo nimong i-import ug i-export ang usa ka file nga adunay sulud sa imong kasaysayan sa panag-istoryahanay ug mga setting sa app.</string>
     <string name="backup_import">Pag-import sa kasaysayan ug mga setting</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Ubos</string>
     <string name="shake_sensitivity_standard">Estandard</string>
     <string name="shake_sensitivity_high">Taas</string>
-    <string name="backup_include_api_key">Ilakip ang API nga yawe</string>
+    <string name="backup_include_api_key">Iapil ang mga API key</string>
     <string name="shake_sensitivity_hide">Itago ang pagkasensitibo sa pag-uyog</string>
     <string name="open_conversation">Bukas nga panag-istoryahanay</string>
     <string name="call_photo">Pagkuha og litrato</string>
@@ -155,4 +156,16 @@
     <string name="report_error">Dili mapadala ang report. Susiha ang imong koneksyon ug sulayi pag-usab.</string>
     <string name="report_unavailable">Ang pagreport temporaryo nga dili magamit sa kini nga pagtukod.</string>
     <string name="report_reason_required">Pagpili og rason.</string>
+    <string name="live_model">Modelo sa live nga panag-istorya</string>
+    <string name="switch_model">Ilisi ang modelo</string>
+    <string name="model_switched">Nailisan ang modelo</string>
+    <string name="allow_openai_search">Tugoti ang OpenAI Search</string>
+    <string name="call_volume_up_hold">Pislita ug kupti ang buton sa pagpataas sa volume</string>
+    <string name="call_volume_down_hold">Pislita ug kupti ang buton sa pagpaubos sa volume</string>
+    <string name="call_send_shortcut_message">Ipadala ang giandam nga mensahe</string>
+    <string name="call_toggle_microphone">Ihilum ang mikropono / I-unmute ang mikropono</string>
+    <string name="call_toggle_camera">I-on ang camera / I-off ang camera</string>
+    <string name="call_capture_view">Pagkuha og litrato / screenshot</string>
+    <string name="call_control_on">Sa</string>
+    <string name="call_control_off">Off</string>
 </resources>

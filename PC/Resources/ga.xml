@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Labhair le Gemini agus lig dó cur síos ar athruithe úsáideacha i radharc an cheamara.</string>
     <string name="start_call">Tosaigh comhrá</string>
-    <string name="shortcut_short">Labhair le Gemini</string>
+    <string name="shortcut_short">Tosaigh comhrá</string>
     <string name="settings">Socruithe</string>
     <string name="voice_heading">Guth cúntóir</string>
     <string name="voice_button">Roghnaigh guth ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Ceadaigh Cuardach Google</string>
     <string name="api_settings">API eochair</string>
     <string name="key_missing">Cuir isteach eochair Gemini API chun comhrá a thosú.</string>
-    <string name="key_field">Gemini API eochair</string>
+    <string name="key_field">API eochair (Gemini)</string>
     <string name="key_paste">Greamaigh eochair ón ngearrthaisce</string>
     <string name="key_pasted">Eochair greamaithe. Roghnaigh Sábháil eochair chun é a choinneáil.</string>
     <string name="key_clipboard_error">Níl aon eochair API sa ghearrthaisce. Cóipeáil an eochair ó Google AI Studio agus bain triail eile as.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Sábháladh guth Assistant.</string>
     <string name="settings_saved">Socruithe sábháilte.</string>
     <string name="welcome_title">Fáilte go dtí Proactiview</string>
-    <string name="welcome_description">Nascann Proactiview tú le Gemini 4 Live. Le Físeán Réamhghníomhach, is féidir le Gemini labhairt nuair a thugann sé athrú úsáideach ar radharc an cheamara faoi deara fiú mura bhfuil ceist curtha agat. Cuir isteach d'eochair Gemini API chun tús a chur leis.</string>
+    <string name="welcome_description">Labhair beo le Gemini 4 Live nó GPT-Live-1.2 agus éist le cur síos ar a bhfeiceann an ceamara.</string>
     <string name="backup_heading">Cúltaca sonraí</string>
     <string name="backup_notice">Is féidir leat comhad a allmhairiú agus a onnmhairiú ina bhfuil do stair chomhrá agus socruithe aipe.</string>
     <string name="backup_import">Iompórtáil stair agus socruithe</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Eochair poncaíochta</string>
     <string name="settings_unsaved">Sábháil na hathruithe ar na socruithe?</string>
     <string name="settings_discard">Scrios na hathruithe</string>
-    <string name="backup_include_api_key">Cuir an eochair API san áireamh</string>
+    <string name="backup_include_api_key">Cuir na heochracha API san áireamh</string>
     <string name="call_photo">Tóg grianghraf</string>
     <string name="call_photo_failed">Níorbh fhéidir an grianghraf a thógáil.</string>
     <string name="call_shortcut_photo_global">Ceadaigh an t-aicearra grianghraf fad is atá aip eile gníomhach</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Cad atá nua</string>
     <string name="whats_new_version">Cad atá nua i {0}</string>
     <string name="help_voice_examples">“Cuir deireadh leis an nglao seo.”&#10;“Glac grianghraf anois.”&#10;"Glac grianghraf nuair atá m'aghaidh iomlán sa fhráma."&#10;“Tóg seat scáileáin.”&#10;"Inis dom nuair a lasann an scáileán."&#10;“Cuardaigh an gréasán áit ar féidir liom rud éigin mar seo a cheannach.”</string>
-    <string name="release_notes">Áiríonn socruithe anois Ceadaigh Cuardach Google. Má mhúchadh an rogha seo, seans go gcabhróidh sé seo leat freagraí a fháil níos tapúla i gcomhráite nua.</string>
-    <string name="call_message">Teachtaireacht chuig Gemini</string>
+    <string name="release_notes">Cosaint macalla breise — Tuilleadh rialuithe comhrá&#10;Seiceáil an t-iarmhéid creidmheasa i Google AI Studio&#10;Seiceáil an t-iarmhéid creidmheasa i OpenAI Platform</string>
+    <string name="call_message">Teachtaireacht</string>
     <string name="call_message_send">Seol</string>
     <string name="call_message_error">Níorbh fhéidir an teachtaireacht a sheoladh.</string>
     <string name="call_disable_media">Múch an micreafón agus an físeán</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Cruthaithe ag: {0}</string>
     <string name="settings_email_label">Ríomhphost:</string>
     <string name="settings_email_error">Níorbh fhéidir aip ríomhphoist a oscailt.</string>
+    <string name="live_model">Samhail chomhrá bheo</string>
+    <string name="openai_runtime_required">Suiteáil Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Athraigh an tsamhail</string>
+    <string name="model_switched">Athraíodh an tsamhail</string>
+    <string name="allow_openai_search">Ceadaigh Cuardach OpenAI</string>
 </resources>

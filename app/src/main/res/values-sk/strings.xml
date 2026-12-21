@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Porozprávajte sa so Gemini a nechajte ho popísať užitočné zmeny v pohľade kamery.</string>
     <string name="start_call">Začnite konverzáciu</string>
-    <string name="shortcut_short">Porozprávajte sa so Gemini</string>
+    <string name="shortcut_short">Začnite konverzáciu</string>
     <string name="settings">Nastavenia</string>
     <string name="voice_heading">Hlas asistenta</string>
     <string name="voice_button">Vybrať hlas (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Povoliť vyhľadávanie Google</string>
     <string name="api_settings">Kľúč API</string>
     <string name="key_missing">Ak chcete začať konverzáciu, zadajte kľúč Gemini API.</string>
-    <string name="key_field">Kľúč Gemini API</string>
+    <string name="key_field">Kľúč API (Gemini)</string>
     <string name="key_paste">Prilepte kľúč zo schránky</string>
-    <string name="key_pasted">Kľúč bol prilepený. Ak chcete kľúč uložiť, vyberte ho.</string>
+    <string name="key_pasted">Kľúč bol prilepený.</string>
+    <string name="use_api_key">Použiť tento kľúč</string>
     <string name="key_clipboard_error">V schránke nie je žiadny kľúč API. Skopírujte kľúč zo Google AI Studio a skúste to znova.</string>
     <string name="key_remove">Odstráňte uložený kľúč</string>
     <string name="key_invalid">Zadajte platný kľúč Gemini API bez medzier.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Nastavenia boli uložené.</string>
     <string name="settings_save_error">Nastavenia sa nepodarilo uložiť.</string>
     <string name="welcome_title">Vitajte v Proactiview</string>
-    <string name="welcome_description">Proactiview vás pripojí k Gemini 4 Live. S proaktívnym videom môže Gemini hovoriť, keď zaznamená užitočnú zmenu v pohľade kamery, aj keď ste nepoložili otázku. Začnite zadaním kľúča Gemini API.</string>
+    <string name="welcome_description">Rozprávajte sa naživo s Gemini 4 Live alebo GPT-Live-1.2 a vypočujte si opis toho, čo vidí kamera.</string>
     <string name="backup_heading">Zálohovanie dát</string>
     <string name="backup_notice">Môžete importovať a exportovať súbor obsahujúci históriu konverzácií a nastavenia aplikácie.</string>
     <string name="backup_import">Importujte históriu a nastavenia</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Nízka</string>
     <string name="shake_sensitivity_standard">Štandardné</string>
     <string name="shake_sensitivity_high">Vysoká</string>
-    <string name="backup_include_api_key">Zahrňte kľúč API</string>
+    <string name="backup_include_api_key">Zahrnúť kľúče API</string>
     <string name="shake_sensitivity_hide">Skryť citlivosť na trasenie</string>
     <string name="open_conversation">Otvorte konverzáciu</string>
     <string name="call_photo">Fotografujte</string>
@@ -155,4 +156,16 @@
     <string name="report_error">Hlásenie sa nepodarilo odoslať. Skontrolujte pripojenie a skúste to znova.</string>
     <string name="report_unavailable">Prehľady sú v tejto zostave dočasne nedostupné.</string>
     <string name="report_reason_required">Vyberte dôvod.</string>
+    <string name="live_model">Model pre živý rozhovor</string>
+    <string name="switch_model">Prepnúť model</string>
+    <string name="model_switched">Model bol prepnutý</string>
+    <string name="allow_openai_search">Povoliť vyhľadávanie OpenAI</string>
+    <string name="call_volume_up_hold">Podržanie tlačidla zvýšenia hlasitosti</string>
+    <string name="call_volume_down_hold">Podržanie tlačidla zníženia hlasitosti</string>
+    <string name="call_send_shortcut_message">Odoslať prednastavenú správu</string>
+    <string name="call_toggle_microphone">Stlmiť mikrofón / Zapnúť mikrofón</string>
+    <string name="call_toggle_camera">Zapnite fotoaparát / Vypnite fotoaparát</string>
+    <string name="call_capture_view">Fotografujte / snímka obrazovky</string>
+    <string name="call_control_on">Zapnuté</string>
+    <string name="call_control_off">Vypnuté</string>
 </resources>

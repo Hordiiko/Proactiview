@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Говорете с Gemini и го оставете да опише полезни промени в изгледа на камерата.</string>
     <string name="start_call">Започнете разговор</string>
-    <string name="shortcut_short">Говорете с Gemini</string>
+    <string name="shortcut_short">Започнете разговор</string>
     <string name="settings">Настройки</string>
     <string name="voice_heading">Глас на асистента</string>
     <string name="voice_button">Изберете глас (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Разрешете Google Търсене</string>
     <string name="api_settings">API ключ</string>
     <string name="key_missing">Въведете ключ Gemini API, за да започнете разговор.</string>
-    <string name="key_field">Ключ Gemini API</string>
+    <string name="key_field">API ключ (Gemini)</string>
     <string name="key_paste">Поставяне на ключ от клипборда</string>
-    <string name="key_pasted">Ключът е поставен. Изберете Запазване на ключа, за да го запазите.</string>
+    <string name="key_pasted">Ключът е поставен.</string>
+    <string name="use_api_key">Използвай този ключ</string>
     <string name="key_clipboard_error">В клипборда няма ключ API. Копирайте ключа от Google AI Studio и опитайте отново.</string>
     <string name="key_remove">Премахване на запазения ключ</string>
     <string name="key_invalid">Въведете валиден ключ Gemini API без интервали.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Настройките са запазени.</string>
     <string name="settings_save_error">Настройките не можаха да бъдат запазени.</string>
     <string name="welcome_title">Добре дошли в Proactiview</string>
-    <string name="welcome_description">Proactiview ви свързва със Gemini 4 Live. С проактивно видео Gemini може да говори, когато забележи полезна промяна в изгледа на камерата, дори ако не сте задали въпрос. Въведете своя ключ Gemini API, за да започнете.</string>
+    <string name="welcome_description">Разговаряйте на живо с Gemini 4 Live или GPT-Live-1.2 и слушайте описания на това, което вижда камерата.</string>
     <string name="backup_heading">Архивиране на данни</string>
     <string name="backup_notice">Можете да импортирате и експортирате файл, съдържащ историята на вашите разговори и настройките на приложението.</string>
     <string name="backup_import">Импортиране на история и настройки</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Ниско</string>
     <string name="shake_sensitivity_standard">Стандартен</string>
     <string name="shake_sensitivity_high">Високо</string>
-    <string name="backup_include_api_key">Включете ключа API</string>
+    <string name="backup_include_api_key">Включи ключовете за API</string>
     <string name="shake_sensitivity_hide">Скриване на чувствителността към трепване</string>
     <string name="open_conversation">Отворен разговор</string>
     <string name="call_photo">Направете снимка</string>
@@ -155,4 +156,16 @@
     <string name="report_error">Докладът не можа да бъде изпратен. Проверете връзката си и опитайте отново.</string>
     <string name="report_unavailable">Отчитането временно не е налично в тази компилация.</string>
     <string name="report_reason_required">Изберете причина.</string>
+    <string name="live_model">Модел за разговор на живо</string>
+    <string name="switch_model">Смени модела</string>
+    <string name="model_switched">Моделът е сменен</string>
+    <string name="allow_openai_search">Разрешете OpenAI Търсене</string>
+    <string name="call_volume_up_hold">Задържане на бутона за усилване</string>
+    <string name="call_volume_down_hold">Задържане на бутона за намаляване на звука</string>
+    <string name="call_send_shortcut_message">Изпрати предварително зададено съобщение</string>
+    <string name="call_toggle_microphone">Изключване на микрофона / Включване на микрофона</string>
+    <string name="call_toggle_camera">Включете камерата / Изключете камерата</string>
+    <string name="call_capture_view">Направете снимка / екранна снимка</string>
+    <string name="call_control_on">Включено</string>
+    <string name="call_control_off">Изкл</string>
 </resources>

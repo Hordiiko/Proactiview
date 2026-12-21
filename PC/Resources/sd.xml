@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Gemini سان ڳالهايو ۽ ان کي ڪئميرا جي ڏيک ۾ مفيد تبديلين کي بيان ڪرڻ ڏيو.</string>
     <string name="start_call">گفتگو شروع ڪريو</string>
-    <string name="shortcut_short">Gemini سان ڳالهايو</string>
+    <string name="shortcut_short">گفتگو شروع ڪريو</string>
     <string name="settings">سيٽنگون</string>
     <string name="voice_heading">مددگار آواز</string>
     <string name="voice_button">آواز چونڊيو ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">گوگل سرچ جي اجازت ڏيو</string>
     <string name="api_settings">API چاٻي</string>
     <string name="key_missing">گفتگو شروع ڪرڻ لاءِ Gemini API چيڪ داخل ڪريو.</string>
-    <string name="key_field">Gemini API چاٻي</string>
+    <string name="key_field">API چاٻي (Gemini)</string>
     <string name="key_paste">ڪلپ بورڊ مان چيڪ پيسٽ ڪريو</string>
     <string name="key_pasted">چيڪ پيسٽ ڪيو ويو. منتخب ڪريو Save key ان کي رکڻ لاءِ.</string>
     <string name="key_clipboard_error">ڪلپ بورڊ ۾ ڪو به API ڪيڏو نه آهي. Google AI Studio مان چيڪ کي نقل ڪريو ۽ ٻيهر ڪوشش ڪريو.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">اسسٽنٽ آواز محفوظ ڪيو ويو.</string>
     <string name="settings_saved">سيٽنگون محفوظ ڪيون ويون.</string>
     <string name="welcome_title">ڀلي ڪري آيا Proactiview</string>
-    <string name="welcome_description">Proactiview توهان کي Gemini 4 Live سان ڳنڍي ٿو. Proactive وڊيو سان، Gemini ڳالهائي سگهي ٿو جڏهن اهو ڪئميرا جي ڏيک ۾ هڪ مفيد تبديلي محسوس ڪري ٿو جيتوڻيڪ توهان هڪ سوال نه پڇيو آهي. شروع ڪرڻ لاءِ پنھنجي Gemini API چيڪ داخل ڪريو.</string>
+    <string name="welcome_description">Gemini 4 Live يا GPT-Live-1.2 سان سڌي ڳالهه ٻولهه ڪريو ۽ ڪئميرا جيڪو ڏسي ٿي ان جو بيان ٻڌو.</string>
     <string name="backup_heading">ڊيٽا بيڪ اپ</string>
     <string name="backup_notice">توهان هڪ فائل درآمد ۽ برآمد ڪري سگهو ٿا جنهن ۾ توهان جي گفتگو جي تاريخ ۽ ايپ سيٽنگون شامل آهن.</string>
     <string name="backup_import">تاريخ ۽ سيٽنگون درآمد ڪريو</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">اوقاف جي چاٻي</string>
     <string name="settings_unsaved">سيٽنگون ۾ تبديليون محفوظ ڪريو؟</string>
     <string name="settings_discard">تبديلين کي رد ڪريو</string>
-    <string name="backup_include_api_key">API چاٻي شامل ڪريو</string>
+    <string name="backup_include_api_key">API جون ڪنجيون شامل ڪريو</string>
     <string name="call_photo">فوٽو ڪڍو</string>
     <string name="call_photo_failed">فوٽو ڪڍي نه سگهيو.</string>
     <string name="call_shortcut_photo_global">فوٽو شارٽ ڪٽ کي اجازت ڏيو جڏهن ٻي ايپ فعال هجي</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">نئون ڇا آهي</string>
     <string name="whats_new_version">{0} ۾ نئون ڇا آهي</string>
     <string name="help_voice_examples">"اها ڪال ختم ڪريو."&#10;"هاڻي هڪ فوٽو وٺو."&#10;"هڪ فوٽو وٺو جڏهن منهنجو سڄو منهن فريم ۾ هجي."&#10;"هڪ اسڪرين شاٽ وٺو."&#10;"مون کي ٻڌاءِ جڏهن اسڪرين روشن ٿئي."&#10;"ويب ڳولھيو جتي مان ڪجھ خريد ڪري سگھان ٿو ھن جھڙو."</string>
-    <string name="release_notes">سيٽنگون ھاڻي شامل آھن Google ڳولا جي اجازت ڏيو. ھن آپشن کي بند ڪرڻ سان توھان جي مدد ٿي سگھي ٿي توھان جي جوابن کي تيزيءَ سان نيون گفتگون ۾.</string>
-    <string name="call_message">Gemini ڏانهن پيغام</string>
+    <string name="release_notes">اضافي گونج تحفظ — وڌيڪ گفتگو ڪنٽرول&#10;Google AI Studio ۾ ڪريڊٽ بيلنس چيڪ ڪريو&#10;OpenAI Platform ۾ ڪريڊٽ بيلنس چيڪ ڪريو</string>
+    <string name="call_message">پيغام</string>
     <string name="call_message_send">موڪليو</string>
     <string name="call_message_error">پيغام موڪلي نه سگهيو.</string>
     <string name="call_disable_media">مائڪروفون ۽ وڊيو بند ڪريو</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">ٺاهيل: {0}</string>
     <string name="settings_email_label">اي ميل:</string>
     <string name="settings_email_error">هڪ اي ميل ايپ کوليو نه سگهيو.</string>
+    <string name="live_model">سڌي ڳالهه ٻولهه جو ماڊل</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime انسٽال ڪريو.</string>
+    <string name="switch_model">ماڊل مٽايو</string>
+    <string name="model_switched">ماڊل مٽجي ويو</string>
+    <string name="allow_openai_search">OpenAI سرچ جي اجازت ڏيو</string>
 </resources>

@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini ସହିତ କଥା ହୁଅନ୍ତୁ ଏବଂ ଏହାକୁ କ୍ୟାମେରା ଦୃଶ୍ୟରେ ଉପଯୋଗୀ ପରିବର୍ତ୍ତନ ବର୍ଣ୍ଣନା କରିବାକୁ ଦିଅନ୍ତୁ |</string>
     <string name="start_call">ବାର୍ତ୍ତାଳାପ ଆରମ୍ଭ କରନ୍ତୁ |</string>
-    <string name="shortcut_short">Gemini ସହିତ କଥା ହୁଅନ୍ତୁ |</string>
+    <string name="shortcut_short">ବାର୍ତ୍ତାଳାପ ଆରମ୍ଭ କରନ୍ତୁ |</string>
     <string name="settings">ସେଟିଂସମୂହ</string>
     <string name="voice_heading">ସହକାରୀ ସ୍ୱର</string>
     <string name="voice_button">ସ୍ୱର ବାଛନ୍ତୁ (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">ଗୁଗୁଲ୍ ସନ୍ଧାନକୁ ଅନୁମତି ଦିଅନ୍ତୁ |</string>
     <string name="api_settings">API କି</string>
     <string name="key_missing">ବାର୍ତ୍ତାଳାପ ଆରମ୍ଭ କରିବା ପାଇଁ ଏକ Gemini API କି ପ୍ରବେଶ କରନ୍ତୁ |</string>
-    <string name="key_field">Gemini API କି</string>
+    <string name="key_field">API କି (Gemini)</string>
     <string name="key_paste">କ୍ଲିପବୋର୍ଡରୁ ଚାବି ଲେପନ କରନ୍ତୁ |</string>
-    <string name="key_pasted">ଚାବି ଲେପନ | ଏହାକୁ ରଖିବା ପାଇଁ ସେଭ୍ କି ଚୟନ କରନ୍ତୁ |</string>
+    <string name="key_pasted">କି ପେଷ୍ଟ କରାଯାଇଛି।</string>
+    <string name="use_api_key">ଏହି କି ବ୍ୟବହାର କରନ୍ତୁ</string>
     <string name="key_clipboard_error">କ୍ଲିପବୋର୍ଡରେ କ Z ଣସି API କି ନାହିଁ | Google AI Studio ରୁ ଚାବି କପି କରନ୍ତୁ ଏବଂ ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ |</string>
     <string name="key_remove">ସଞ୍ଚିତ ଚାବିକୁ ହଟାନ୍ତୁ |</string>
     <string name="key_invalid">ଖାଲି ସ୍ଥାନ ବିନା ଏକ ବ valid ଧ Gemini API କି ପ୍ରବେଶ କରନ୍ତୁ |</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">ସେଟିଂସମୂହ ସଞ୍ଚୟ ହୋଇଛି |</string>
     <string name="settings_save_error">ସେଟିଂସମୂହ ସଞ୍ଚୟ କରିପାରିଲା ନାହିଁ |</string>
     <string name="welcome_title">Proactiview କୁ ସ୍ୱାଗତ |</string>
-    <string name="welcome_description">Proactiview ଆପଣଙ୍କୁ Gemini 4 Live ସହିତ ସଂଯୋଗ କରେ | ପ୍ରାକ୍ଟିଭ୍ ଭିଡିଓ ସହିତ, Gemini ଯେତେବେଳେ କ୍ୟାମେରା ଦୃଶ୍ୟରେ ଏକ ଉପଯୋଗୀ ପରିବର୍ତ୍ତନ ଲକ୍ଷ୍ୟ କରେ ସେତେବେଳେ କହିପାରେ ଯଦିଓ ତୁମେ କ question ଣସି ପ୍ରଶ୍ନ ପଚାରି ନାହଁ | ଆରମ୍ଭ କରିବାକୁ ଆପଣଙ୍କର Gemini API କି ପ୍ରବେଶ କରନ୍ତୁ |</string>
+    <string name="welcome_description">Gemini 4 Live କିମ୍ବା GPT-Live-1.2 ସହିତ ସିଧାସଳଖ କଥା ହୁଅନ୍ତୁ ଏବଂ କ୍ୟାମେରାରେ ଯାହା ଦେଖାଯାଏ ତାହାର ବର୍ଣ୍ଣନା ଶୁଣନ୍ତୁ।</string>
     <string name="backup_heading">ଡାଟା ବ୍ୟାକଅପ୍ |</string>
     <string name="backup_notice">ତୁମର ବାର୍ତ୍ତାଳାପ ଇତିହାସ ଏବଂ ଆପ୍ ସେଟିଙ୍ଗ୍ ଧାରଣ କରିଥିବା ଏକ ଫାଇଲ୍ ଆମଦାନି ଏବଂ ରପ୍ତାନି କରିପାରିବ |</string>
     <string name="backup_import">ଇତିହାସ ଏବଂ ସେଟିଂସମୂହ ଆମଦାନୀ କରନ୍ତୁ |</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">ନିମ୍ନ</string>
     <string name="shake_sensitivity_standard">ମାନକ</string>
     <string name="shake_sensitivity_high">ଉଚ୍ଚ</string>
-    <string name="backup_include_api_key">API କି ଅନ୍ତର୍ଭୂକ୍ତ କରନ୍ତୁ |</string>
+    <string name="backup_include_api_key">API କିଗୁଡ଼ିକ ଅନ୍ତର୍ଭୁକ୍ତ କରନ୍ତୁ</string>
     <string name="shake_sensitivity_hide">କମ୍ପନ ସମ୍ବେଦନଶୀଳତା ଲୁଚାନ୍ତୁ |</string>
     <string name="open_conversation">ଖୋଲା ବାର୍ତ୍ତାଳାପ |</string>
     <string name="call_photo">ଫଟୋ ନିଅନ୍ତୁ |</string>
@@ -155,4 +156,16 @@
     <string name="report_error">ରିପୋର୍ଟ ପଠାଯାଇ ପାରିଲା ନାହିଁ | ଆପଣଙ୍କର ସଂଯୋଗ ଯାଞ୍ଚ କରନ୍ତୁ ଏବଂ ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ |</string>
     <string name="report_unavailable">ଏହି ବିଲ୍ଡରେ ରିପୋର୍ଟ କରିବା ସାମୟିକ ଭାବରେ ଉପଲବ୍ଧ ନାହିଁ |</string>
     <string name="report_reason_required">ଏକ କାରଣ ବାଛନ୍ତୁ |</string>
+    <string name="live_model">ଲାଇଭ୍ କଥାବାର୍ତ୍ତାର ମଡେଲ୍</string>
+    <string name="switch_model">ମଡେଲ୍ ବଦଳାନ୍ତୁ</string>
+    <string name="model_switched">ମଡେଲ୍ ବଦଳିଛି</string>
+    <string name="allow_openai_search">OpenAI ସନ୍ଧାନକୁ ଅନୁମତି ଦିଅନ୍ତୁ |</string>
+    <string name="call_volume_up_hold">ଭଲ୍ୟୁମ୍ ବଢ଼ାଇବା ବଟନ୍ ଦବାଇ ଧରନ୍ତୁ</string>
+    <string name="call_volume_down_hold">ଭଲ୍ୟୁମ୍ କମାଇବା ବଟନ୍ ଦବାଇ ଧରନ୍ତୁ</string>
+    <string name="call_send_shortcut_message">ଆଗରୁ ଲେଖା ବାର୍ତ୍ତା ପଠାନ୍ତୁ</string>
+    <string name="call_toggle_microphone">ମାଇକ୍ରୋଫୋନ୍ ଚୁପ୍ କର | / ମାଇକ୍ରୋଫୋନ୍ ପୁଣି ଚାଲୁ କରନ୍ତୁ</string>
+    <string name="call_toggle_camera">କ୍ୟାମେରା ଅନ୍ କରନ୍ତୁ | / କ୍ୟାମେରା ବନ୍ଦ କର |</string>
+    <string name="call_capture_view">ଫଟୋ ନିଅନ୍ତୁ | / ସ୍କ୍ରିନ୍ ସଟ୍</string>
+    <string name="call_control_on">ଅନ୍</string>
+    <string name="call_control_off">ବନ୍ଦ</string>
 </resources>

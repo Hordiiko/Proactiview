@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Keskustele Gemini:n kanssa ja anna sen kuvata hyödyllisiä muutoksia kameranäkymään.</string>
     <string name="start_call">Aloita keskustelu</string>
-    <string name="shortcut_short">Puhu Gemini:lle</string>
+    <string name="shortcut_short">Aloita keskustelu</string>
     <string name="settings">Asetukset</string>
     <string name="voice_heading">Assistentin ääni</string>
     <string name="voice_button">Valitse ääni ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Salli Google-haku</string>
     <string name="api_settings">API avain</string>
     <string name="key_missing">Aloita keskustelu antamalla Gemini API-avain.</string>
-    <string name="key_field">Gemini API avain</string>
+    <string name="key_field">API avain (Gemini)</string>
     <string name="key_paste">Liitä avain leikepöydältä</string>
     <string name="key_pasted">Avain liitetty. Valitse Tallenna avain säilyttääksesi sen.</string>
     <string name="key_clipboard_error">Leikepöydällä ei ole API-näppäintä. Kopioi avain tiedostosta Google AI Studio ja yritä uudelleen.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Assistentin ääni tallennettu.</string>
     <string name="settings_saved">Asetukset tallennettu.</string>
     <string name="welcome_title">Tervetuloa Proactiview:ään</string>
-    <string name="welcome_description">Proactiview yhdistää sinut Gemini 4 Liveen. Proaktiivisen videon avulla Gemini voi puhua, kun se havaitsee hyödyllisen muutoksen kameranäkymässä, vaikka et olisi esittänyt kysymystä. Aloita kirjoittamalla Gemini API-avain.</string>
+    <string name="welcome_description">Keskustele reaaliajassa Gemini 4 Liven tai GPT-Live-1.2:n kanssa ja kuuntele kuvauksia siitä, mitä kamera näkee.</string>
     <string name="backup_heading">Tietojen varmuuskopiointi</string>
     <string name="backup_notice">Voit tuoda ja viedä tiedoston, joka sisältää keskusteluhistoriasi ja sovellusasetukset.</string>
     <string name="backup_import">Tuo historia ja asetukset</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Välimerkit</string>
     <string name="settings_unsaved">Tallennetaanko asetusten muutokset?</string>
     <string name="settings_discard">Hylkää muutokset</string>
-    <string name="backup_include_api_key">Mukana API-avain</string>
+    <string name="backup_include_api_key">Sisällytä API-avaimet</string>
     <string name="call_photo">Ota valokuva</string>
     <string name="call_photo_failed">Kuvaa ei voitu ottaa.</string>
     <string name="call_shortcut_photo_global">Salli valokuvapikakuvake, kun toinen sovellus on aktiivinen</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Mitä uutta</string>
     <string name="whats_new_version">Mitä uutta {0}:ssä</string>
     <string name="help_voice_examples">”Lopeta puhelu.”&#10;”Ota kuva nyt.”&#10;”Ota kuva, kun koko kasvoni näkyvät kuvassa.”&#10;”Ota kuvakaappaus.”&#10;”Kerro, kun näyttö syttyy.”&#10;”Etsi netistä, mistä voisin ostaa jotain tällaista.”</string>
-    <string name="release_notes">Asetukset sisältävät nyt Salli Google-haun. Tämän vaihtoehdon poistaminen käytöstä voi auttaa sinua saamaan vastauksia nopeammin uusissa keskusteluissa.</string>
-    <string name="call_message">Viesti numeroon Gemini</string>
+    <string name="release_notes">Ylimääräinen kaikusuojaus — Lisää keskustelun ohjausta&#10;Tarkista luottosaldo muodossa Google AI Studio&#10;Tarkista luottosaldo muodossa OpenAI Platform</string>
+    <string name="call_message">Viesti</string>
     <string name="call_message_send">Lähetä</string>
     <string name="call_message_error">Viestiä ei voitu lähettää.</string>
     <string name="call_disable_media">Sammuta mikrofoni ja video</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Luonut: {0}</string>
     <string name="settings_email_label">Sähköposti:</string>
     <string name="settings_email_error">Sähköpostisovellusta ei voitu avata.</string>
+    <string name="live_model">Reaaliaikaisen keskustelun malli</string>
+    <string name="openai_runtime_required">Asenna Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Vaihda mallia</string>
+    <string name="model_switched">Malli vaihdettu</string>
+    <string name="allow_openai_search">Salli OpenAI-haku</string>
 </resources>

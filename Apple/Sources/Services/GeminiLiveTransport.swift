@@ -19,6 +19,8 @@ actor GeminiLiveTransport {
     private var socket: URLSessionWebSocketTask?
     private var receiveTask: Task<Void, Never>?
     private var continuation: AsyncThrowingStream<Event, Error>.Continuation?
+    private var streamID: UUID?
+    private var openAi: OpenAiLiveTransport?
     private var configuration: GeminiLiveConfiguration?
     private var apiKey: String?
     private var resumptionHandle: String?
@@ -42,28 +44,55 @@ actor GeminiLiveTransport {
     private var enqueuedAudio = 0
 
     func eventStream() -> AsyncThrowingStream<Event, Error> {
-        AsyncThrowingStream { continuation in
+        let id = UUID()
+        streamID = id
+        return AsyncThrowingStream { continuation in
             self.continuation = continuation
             continuation.onTermination = { [weak self] _ in
-                Task { await self?.close() }
+                Task { await self?.closeStream(id) }
             }
         }
+    }
+
+    private func closeStream(_ id: UUID) async {
+        if streamID == id { await close() }
     }
 
     func connect(apiKey: String, configuration: GeminiLiveConfiguration) async throws {
         let normalizedKey = apiKey.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !normalizedKey.isEmpty else { throw GeminiLiveError.missingAPIKey }
-        await closeSocketOnly()
+        closeSocketOnly()
         self.apiKey = normalizedKey
         self.configuration = configuration
         resumptionHandle = nil
         seededHistory = false
         reconnectAttempts = 0
         closed = false
+        if configuration.useOpenAi {
+            let id = streamID
+            let live = await OpenAiLiveTransport(key: normalizedKey, configuration: configuration) { [weak self] result in
+                Task { await self?.receiveOpenAi(result, stream: id) }
+            }
+            openAi = live
+            try await live.start()
+            return
+        }
         try await openSocket()
     }
 
-    func sendAudio(_ pcm: Data) {
+    private func receiveOpenAi(_ result: Result<Event, Error>, stream: UUID?) {
+        guard streamID == stream, !closed else { return }
+        switch result {
+        case .success(let event):
+            if case .connected = event { ready = true }
+            continuation?.yield(event)
+        case .failure(let error):
+            continuation?.finish(throwing: error)
+        }
+    }
+
+    func sendAudio(_ pcm: Data) async {
+        if let openAi { await openAi.sendAudio(pcm); return }
         do {
             enqueueMedia(
                 try GeminiLiveConfiguration.realtimeAudioMessage(pcm),
@@ -76,15 +105,18 @@ actor GeminiLiveTransport {
     }
 
     func finishAudioStream() async throws {
+        if let openAi { await openAi.mute(); return }
         try await send(GeminiLiveConfiguration.audioStreamEndMessage())
     }
 
     func sendText(_ text: String) async throws {
         guard ready else { throw GeminiLiveError.disconnected }
+        if let openAi { try await openAi.sendText(text); return }
         try await send(GeminiLiveConfiguration.textTurnMessage(text))
     }
 
-    func sendVideo(_ jpeg: Data) {
+    func sendVideo(_ jpeg: Data) async {
+        if let openAi { await openAi.sendVideo(jpeg); return }
         do {
             enqueueMedia(
                 try GeminiLiveConfiguration.realtimeVideoMessage(jpeg),
@@ -96,7 +128,15 @@ actor GeminiLiveTransport {
         }
     }
 
+    func stopVideo() async {
+        if let openAi { await openAi.stopVideo() }
+    }
+
     func sendToolResponse(id: String, name: String, response: [String: Any]) async throws {
+        if let openAi {
+            try await openAi.toolResponse(id: id, data: JSONSerialization.data(withJSONObject: response))
+            return
+        }
         try await send(GeminiLiveConfiguration.toolResponseMessage(id: id, name: name, response: response))
     }
 
@@ -105,13 +145,17 @@ actor GeminiLiveTransport {
         closed = true
         ready = false
         clearMediaQueue()
-        await closeSocketOnly()
+        let previousOpenAi = openAi
+        openAi = nil
+        closeSocketOnly()
         continuation?.yield(.ended)
         continuation?.finish()
         continuation = nil
+        streamID = nil
         apiKey = nil
         configuration = nil
         resumptionHandle = nil
+        if let previousOpenAi { await previousOpenAi.close() }
     }
 
     private func openSocket() async throws {
@@ -144,7 +188,13 @@ actor GeminiLiveTransport {
         } catch is CancellationError {
             return
         } catch {
-            await recoverOrFinish(error)
+            let closeReason = task.closeReason.flatMap { String(data: $0, encoding: .utf8) } ?? ""
+            let closeCode = Int(task.closeCode.rawValue)
+            if closeCode != 0, closeCode != 1000, !closeReason.isEmpty {
+                await recoverOrFinish(GeminiLiveError.service(code: closeCode, status: "WebSocket", message: closeReason))
+            } else {
+                await recoverOrFinish(error)
+            }
         }
     }
 
@@ -184,7 +234,7 @@ actor GeminiLiveTransport {
     private func resumeSession() async {
         guard !closed, resumptionHandle != nil else { return }
         continuation?.yield(.reconnecting)
-        await closeSocketOnly()
+        closeSocketOnly()
         do {
             try await openSocket()
         } catch {
@@ -198,7 +248,7 @@ actor GeminiLiveTransport {
             reconnectAttempts += 1
             continuation?.yield(.reconnecting)
             if reconnectAttempts > 1 { try? await Task.sleep(for: .seconds(1)) }
-            await closeSocketOnly()
+            closeSocketOnly()
             do {
                 try await openSocket()
                 return
@@ -209,7 +259,7 @@ actor GeminiLiveTransport {
         }
         continuation?.finish(throwing: error)
         continuation = nil
-        await closeSocketOnly()
+        closeSocketOnly()
     }
 
     private func send(_ data: Data) async throws {
@@ -292,7 +342,7 @@ actor GeminiLiveTransport {
         drainingMedia = false
     }
 
-    private func closeSocketOnly() async {
+    private func closeSocketOnly() {
         ready = false
         clearMediaQueue()
         receiveTask?.cancel()

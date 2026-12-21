@@ -1,5 +1,6 @@
 import AVFoundation
 import CoreImage
+import CoreVideo
 import Foundation
 import ImageIO
 
@@ -15,9 +16,17 @@ final class LiveCameraController: NSObject, AVCaptureVideoDataOutputSampleBuffer
     private let context = CIContext(options: [.cacheIntermediates: false])
     private let lock = NSLock()
     private var currentDevice: AVCaptureDevice?
+    private var currentOutput: AVCaptureVideoDataOutput?
+    #if os(iOS)
+    private var lowLight = CameraLowLight()
+    private var automaticLightingAllowed = true
+    private var checkingLight = false
+    private var enablingAutomaticTorch = false
+    private var torchSettlesAt: TimeInterval = 0
+    private var onAutomaticTorch: (@Sendable () -> Void)?
+    #endif
     private var frameHandler: (@Sendable (Data) -> Void)?
     private var lastFrameTime = Date.distantPast
-    private var position: CameraPosition = .back
     private var isDeliveringFrames = false
     private var latestPhotoFrame: (data: Data, date: Date)?
 
@@ -46,7 +55,11 @@ final class LiveCameraController: NSObject, AVCaptureVideoDataOutputSampleBuffer
         lock.withCameraLock { currentDevice?.hasTorch == true } || device(for: .back)?.hasTorch == true
     }
 
-    func start(position: CameraPosition, frameHandler: @escaping @Sendable (Data) -> Void) async throws {
+    func start(
+        position: CameraPosition,
+        onAutomaticTorch: @escaping @Sendable () -> Void,
+        frameHandler: @escaping @Sendable (Data) -> Void
+    ) async throws {
         try await withCheckedThrowingContinuation { (continuation: CheckedContinuation<Void, Error>) in
             sessionQueue.async { [weak self] in
                 guard let self else {
@@ -58,6 +71,9 @@ final class LiveCameraController: NSObject, AVCaptureVideoDataOutputSampleBuffer
                     self.lock.withCameraLock {
                         self.frameHandler = frameHandler
                         self.isDeliveringFrames = true
+                        #if os(iOS)
+                        self.onAutomaticTorch = onAutomaticTorch
+                        #endif
                     }
                     if !self.session.isRunning { self.session.startRunning() }
                     continuation.resume()
@@ -96,13 +112,15 @@ final class LiveCameraController: NSObject, AVCaptureVideoDataOutputSampleBuffer
                     guard let device = self.lock.withCameraLock({ self.currentDevice }), device.hasTorch else {
                         throw LiveCameraError.torchUnavailable
                     }
-                    try device.lockForConfiguration()
-                    defer { device.unlockForConfiguration() }
-                    if enabled {
-                        try device.setTorchModeOn(level: min(AVCaptureDevice.maxAvailableTorchLevel, 1))
-                    } else {
-                        device.torchMode = .off
+                    #if os(iOS)
+                    if !enabled {
+                        self.lock.withCameraLock {
+                            self.automaticLightingAllowed = false
+                            self.checkingLight = false
+                        }
                     }
+                    #endif
+                    try self.applyTorch(enabled, to: device)
                     continuation.resume()
                 } catch {
                     continuation.resume(throwing: error)
@@ -111,11 +129,91 @@ final class LiveCameraController: NSObject, AVCaptureVideoDataOutputSampleBuffer
         }
     }
 
+    private func applyTorch(_ enabled: Bool, to device: AVCaptureDevice) throws {
+        try device.lockForConfiguration()
+        defer { device.unlockForConfiguration() }
+        if enabled {
+            try device.setTorchModeOn(level: min(AVCaptureDevice.maxAvailableTorchLevel, 1))
+            #if os(iOS)
+            lock.withCameraLock { torchSettlesAt = ProcessInfo.processInfo.systemUptime + 0.45 }
+            #endif
+        } else {
+            device.torchMode = .off
+        }
+    }
+
+    #if os(iOS)
+    func resetAutomaticLighting() {
+        lock.withCameraLock { automaticLightingAllowed = true }
+    }
+
+    var lightStatus: (enabled: Bool, checking: Bool, canOffer: Bool) {
+        lock.withCameraLock {
+            let active = isDeliveringFrames && currentDevice?.isTorchActive == true
+            let rearLight = isDeliveringFrames && currentDevice?.position == .back && currentDevice?.isTorchAvailable == true
+            let checking = isDeliveringFrames && (checkingLight || enablingAutomaticTorch
+                || ProcessInfo.processInfo.systemUptime < torchSettlesAt)
+            return (active, checking, automaticLightingAllowed && rearLight && !checking && !active)
+        }
+    }
+
+    private func holdForLighting(_ pixelBuffer: CVPixelBuffer, source: ObjectIdentifier, capturedAt: TimeInterval) -> Bool {
+        let shouldCheck = lock.withCameraLock {
+            isDeliveringFrames && currentOutput.map(ObjectIdentifier.init) == source && automaticLightingAllowed
+                && currentDevice?.position == .back && currentDevice?.isTorchAvailable == true
+                && currentDevice?.torchMode == .off
+        }
+        let dark = shouldCheck && CameraLowLight.isVeryDark(pixelBuffer)
+        return lock.withCameraLock {
+            guard isDeliveringFrames, currentOutput.map(ObjectIdentifier.init) == source else { return true }
+            if enablingAutomaticTorch || capturedAt < torchSettlesAt { return true }
+            guard shouldCheck, automaticLightingAllowed, currentDevice?.torchMode == .off else {
+                checkingLight = false
+                return false
+            }
+            switch lowLight.observe(dark: dark, capturedAt: capturedAt) {
+            case .send:
+                checkingLight = false
+                return false
+            case .hold:
+                checkingLight = true
+                return true
+            case .enable:
+                checkingLight = true
+                enablingAutomaticTorch = true
+                sessionQueue.async { [weak self] in self?.enableAutomaticTorch(source: source) }
+                return true
+            }
+        }
+    }
+
+    private func enableAutomaticTorch(source: ObjectIdentifier) {
+        let device = lock.withCameraLock {
+            isDeliveringFrames && currentOutput.map(ObjectIdentifier.init) == source && automaticLightingAllowed
+                ? currentDevice : nil
+        }
+        let enabled = device.map { (try? applyTorch(true, to: $0)) != nil } ?? false
+        let notify: (@Sendable () -> Void)? = lock.withCameraLock {
+            guard currentOutput.map(ObjectIdentifier.init) == source else { return nil }
+            checkingLight = false
+            enablingAutomaticTorch = false
+            return enabled && isDeliveringFrames ? onAutomaticTorch : nil
+        }
+        notify?()
+    }
+    #endif
+
     func stop() {
         lock.withCameraLock {
             isDeliveringFrames = false
             frameHandler = nil
             latestPhotoFrame = nil
+            #if os(iOS)
+            onAutomaticTorch = nil
+            checkingLight = false
+            enablingAutomaticTorch = false
+            torchSettlesAt = 0
+            #endif
         }
         sessionQueue.async { [weak self] in
             guard let self else { return }
@@ -137,6 +235,10 @@ final class LiveCameraController: NSObject, AVCaptureVideoDataOutputSampleBuffer
         guard now.timeIntervalSince(lastFrameTime) >= 1 else { return }
         lastFrameTime = now
         guard let pixelBuffer = CMSampleBufferGetImageBuffer(sampleBuffer) else { return }
+        #if os(iOS)
+        let source = ObjectIdentifier(output)
+        if holdForLighting(pixelBuffer, source: source, capturedAt: ProcessInfo.processInfo.systemUptime) { return }
+        #endif
         let image = CIImage(cvPixelBuffer: pixelBuffer)
         let colorSpace = CGColorSpaceCreateDeviceRGB()
         guard let jpeg = context.jpegRepresentation(
@@ -148,8 +250,11 @@ final class LiveCameraController: NSObject, AVCaptureVideoDataOutputSampleBuffer
                 ): 0.62
             ]
         ) else { return }
-        let handler = lock.withCameraLock { isDeliveringFrames ? frameHandler : nil }
-        lock.withCameraLock { latestPhotoFrame = (jpeg, now) }
+        let handler: (@Sendable (Data) -> Void)? = lock.withCameraLock {
+            guard isDeliveringFrames, output === currentOutput else { return nil }
+            latestPhotoFrame = (jpeg, now)
+            return frameHandler
+        }
         handler?(jpeg)
     }
 
@@ -169,6 +274,12 @@ final class LiveCameraController: NSObject, AVCaptureVideoDataOutputSampleBuffer
         output.alwaysDiscardsLateVideoFrames = true
         output.setSampleBufferDelegate(self, queue: outputQueue)
 
+        #if os(iOS)
+        if let previous = lock.withCameraLock({ currentDevice }), previous.torchMode != .off {
+            try? applyTorch(false, to: previous)
+        }
+        #endif
+
         session.beginConfiguration()
         defer { session.commitConfiguration() }
         session.sessionPreset = .medium
@@ -179,8 +290,22 @@ final class LiveCameraController: NSObject, AVCaptureVideoDataOutputSampleBuffer
         }
         session.addInput(input)
         session.addOutput(output)
-        self.position = position
-        lock.withCameraLock { currentDevice = device }
+        #if os(iOS)
+        if output.availableVideoPixelFormatTypes.contains(kCVPixelFormatType_420YpCbCr8BiPlanarVideoRange) {
+            output.videoSettings = [kCVPixelBufferPixelFormatTypeKey as String: kCVPixelFormatType_420YpCbCr8BiPlanarVideoRange]
+        }
+        #endif
+        lock.withCameraLock {
+            currentDevice = device
+            currentOutput = output
+            latestPhotoFrame = nil
+            #if os(iOS)
+            lowLight = CameraLowLight()
+            checkingLight = position == .back && device.hasTorch && automaticLightingAllowed
+            enablingAutomaticTorch = false
+            torchSettlesAt = 0
+            #endif
+        }
     }
 
     private func device(for position: AVCaptureDevice.Position) -> AVCaptureDevice? {

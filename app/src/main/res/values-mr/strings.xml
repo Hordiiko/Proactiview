@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini शी बोला आणि कॅमेरा दृश्यातील उपयुक्त बदलांचे वर्णन करू द्या.</string>
     <string name="start_call">संभाषण सुरू करा</string>
-    <string name="shortcut_short">Gemini शी बोला</string>
+    <string name="shortcut_short">संभाषण सुरू करा</string>
     <string name="settings">सेटिंग्ज</string>
     <string name="voice_heading">सहाय्यक आवाज</string>
     <string name="voice_button">आवाज निवडा (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Google शोध ला अनुमती द्या</string>
     <string name="api_settings">API की</string>
     <string name="key_missing">संभाषण सुरू करण्यासाठी Gemini API की एंटर करा.</string>
-    <string name="key_field">Gemini API की</string>
+    <string name="key_field">API की (Gemini)</string>
     <string name="key_paste">क्लिपबोर्डवरून की पेस्ट करा</string>
-    <string name="key_pasted">की पेस्ट केली. ती ठेवण्यासाठी सेव्ह की निवडा.</string>
+    <string name="key_pasted">की पेस्ट केली.</string>
+    <string name="use_api_key">ही की वापरा</string>
     <string name="key_clipboard_error">क्लिपबोर्डमध्ये API की नाही. Google AI Studio वरून की कॉपी करा आणि पुन्हा प्रयत्न करा.</string>
     <string name="key_remove">जतन केलेली की काढा</string>
     <string name="key_invalid">रिक्त स्थानांशिवाय वैध Gemini API की प्रविष्ट करा.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">सेटिंग्ज सेव्ह केल्या.</string>
     <string name="settings_save_error">सेटिंग्ज सेव्ह करू शकलो नाही.</string>
     <string name="welcome_title">Proactiview मध्ये आपले स्वागत आहे</string>
-    <string name="welcome_description">Proactiview तुम्हाला Gemini 4 लाईव्हशी जोडते. प्रोएक्टिव्ह व्हिडिओसह, तुम्ही प्रश्न विचारला नसला तरीही कॅमेरा व्ह्यूमध्ये उपयुक्त बदल लक्षात आल्यावर Gemini बोलू शकतो. सुरू करण्यासाठी तुमची Gemini API की एंटर करा.</string>
+    <string name="welcome_description">Gemini 4 Live किंवा GPT-Live-1.2 शी थेट बोला आणि कॅमेऱ्यात काय दिसते याचे वर्णन ऐका.</string>
     <string name="backup_heading">डेटा बॅकअप</string>
     <string name="backup_notice">तुमचा संभाषण इतिहास आणि ॲप सेटिंग्ज असलेली फाइल तुम्ही इंपोर्ट आणि एक्सपोर्ट करू शकता.</string>
     <string name="backup_import">इतिहास आणि सेटिंग्ज आयात करा</string>
@@ -155,4 +156,16 @@
     <string name="report_error">अहवाल पाठवता आला नाही. तुमचे कनेक्शन तपासा आणि पुन्हा प्रयत्न करा.</string>
     <string name="report_unavailable">या बिल्डमध्ये अहवाल देणे तात्पुरते अनुपलब्ध आहे.</string>
     <string name="report_reason_required">एक कारण निवडा.</string>
+    <string name="live_model">लाइव्ह संभाषणाचे मॉडेल</string>
+    <string name="switch_model">मॉडेल बदला</string>
+    <string name="model_switched">मॉडेल बदलले</string>
+    <string name="allow_openai_search">OpenAI शोध ला अनुमती द्या</string>
+    <string name="call_volume_up_hold">आवाज वाढवण्याचे बटण दाबून ठेवा</string>
+    <string name="call_volume_down_hold">आवाज कमी करण्याचे बटण दाबून ठेवा</string>
+    <string name="call_send_shortcut_message">आधी लिहिलेला संदेश पाठवा</string>
+    <string name="call_toggle_microphone">मायक्रोफोन निःशब्द करा / मायक्रोफोन अनम्यूट करा</string>
+    <string name="call_toggle_camera">कॅमेरा चालू करा / कॅमेरा बंद करा</string>
+    <string name="call_capture_view">फोटो काढा / स्क्रीनशॉट</string>
+    <string name="call_control_on">चालू</string>
+    <string name="call_control_off">बंद</string>
 </resources>

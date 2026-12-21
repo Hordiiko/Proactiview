@@ -11,7 +11,7 @@
     <string name="help_voice">Sprachbefehle während eines Gesprächs</string>
     <string name="help_voice_examples">„Beende das Gespräch.“\n„Mach jetzt ein Foto.“\n„Mach ein Foto, sobald mein ganzes Gesicht im Bild ist.“\n„Mach einen Screenshot.“\n„Sag mir Bescheid, sobald der Bildschirm heller wird.“\n„Suche im Internet, wo ich so etwas kaufen kann.“</string>
     <string name="help_voice_light">„Schalte die Taschenlampe ein.“\n„Schalte die Taschenlampe aus.“</string>
-    <string name="release_notes">Einstellungen werden automatisch gespeichert. Öffne aufgenommene Bilder vom Startbildschirm aus.</string>
+    <string name="release_notes">Lautertaste gedrückt halten — Foto aufnehmen / Bildschirmfoto\nLeisertaste gedrückt halten — Gespräch beenden\n\nZusätzlicher Echoschutz — Weitere Gesprächsaktionen\nGuthaben in Google AI Studio prüfen\nGuthaben in OpenAI Platform prüfen</string>
     <string name="call_message_open">Nachricht schreiben</string>
     <string name="call_message">Nachricht an Gemini</string>
     <string name="call_message_send">Senden</string>

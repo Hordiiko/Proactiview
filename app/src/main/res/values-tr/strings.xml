@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini ile konuşun ve kamera görüntüsündeki yararlı değişiklikleri açıklamasını sağlayın.</string>
     <string name="start_call">Konuşmayı başlat</string>
-    <string name="shortcut_short">Gemini ile konuş</string>
+    <string name="shortcut_short">Konuşmayı başlat</string>
     <string name="settings">Ayarlar</string>
     <string name="voice_heading">Asistan sesi</string>
     <string name="voice_button">Sesi seçin (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Google Arama\'ya izin ver</string>
     <string name="api_settings">API anahtarı</string>
     <string name="key_missing">Konuşma başlatmak için bir Gemini API anahtarı girin.</string>
-    <string name="key_field">Gemini API anahtarı</string>
+    <string name="key_field">API anahtarı (Gemini)</string>
     <string name="key_paste">Anahtarı panodan yapıştır</string>
-    <string name="key_pasted">Anahtar yapıştırıldı. Saklamak için Kaydet tuşunu seçin.</string>
+    <string name="key_pasted">Anahtar yapıştırıldı.</string>
+    <string name="use_api_key">Bu anahtarı kullan</string>
     <string name="key_clipboard_error">Panoda API anahtarı yok. Anahtarı Google AI Studio\'den kopyalayın ve tekrar deneyin.</string>
     <string name="key_remove">Kaydedilen anahtarı kaldır</string>
     <string name="key_invalid">Geçerli bir Gemini API anahtarını boşluksuz girin.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Ayarlar kaydedildi.</string>
     <string name="settings_save_error">Ayarlar kaydedilemedi.</string>
     <string name="welcome_title">Proactiview\'ye hoş geldiniz</string>
-    <string name="welcome_description">Proactiview sizi Gemini 4 Live\'a bağlar. Proaktif Video ile Gemini, siz bir soru sormamış olsanız bile kamera görünümünde faydalı bir değişiklik fark ettiğinde konuşabilir. Başlamak için Gemini API anahtarınızı girin.</string>
+    <string name="welcome_description">Gemini 4 Live veya GPT-Live-1.2 ile canlı konuşun ve kameranın gördüklerinin açıklamasını dinleyin.</string>
     <string name="backup_heading">Veri yedekleme</string>
     <string name="backup_notice">Konuşma geçmişinizi ve uygulama ayarlarınızı içeren bir dosyayı içe ve dışa aktarabilirsiniz.</string>
     <string name="backup_import">Geçmişi ve ayarları içe aktar</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Düşük</string>
     <string name="shake_sensitivity_standard">Standart</string>
     <string name="shake_sensitivity_high">Yüksek</string>
-    <string name="backup_include_api_key">API anahtarını ekleyin</string>
+    <string name="backup_include_api_key">API anahtarlarını dahil et</string>
     <string name="shake_sensitivity_hide">Sarsıntı hassasiyetini gizle</string>
     <string name="open_conversation">Konuşmayı aç</string>
     <string name="call_photo">Fotoğraf çek</string>
@@ -155,4 +156,16 @@
     <string name="report_error">Rapor gönderilemedi. Bağlantınızı kontrol edip tekrar deneyin.</string>
     <string name="report_unavailable">Bu yapıda raporlama geçici olarak kullanılamıyor.</string>
     <string name="report_reason_required">Bir neden seçin.</string>
+    <string name="live_model">Canlı görüşme modeli</string>
+    <string name="switch_model">Modeli değiştir</string>
+    <string name="model_switched">Model değiştirildi</string>
+    <string name="allow_openai_search">OpenAI Arama\'ya izin ver</string>
+    <string name="call_volume_up_hold">Ses açma düğmesini basılı tut</string>
+    <string name="call_volume_down_hold">Ses kısma düğmesini basılı tut</string>
+    <string name="call_send_shortcut_message">Hazır mesajı gönder</string>
+    <string name="call_toggle_microphone">Mikrofonun sesini kapat / Mikrofonun sesini aç</string>
+    <string name="call_toggle_camera">Kamerayı aç / Kamerayı kapat</string>
+    <string name="call_capture_view">Fotoğraf çek / ekran görüntüsü</string>
+    <string name="call_control_on">Açık</string>
+    <string name="call_control_off">Kapalı</string>
 </resources>

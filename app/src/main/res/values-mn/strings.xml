@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini-тэй ярилцаж, камерын харагдах байдалд хэрэгтэй өөрчлөлтүүдийг тайлбарлахыг зөвшөөрнө үү.</string>
     <string name="start_call">Яриа эхлүүлэх</string>
-    <string name="shortcut_short">Gemini-тэй ярилц</string>
+    <string name="shortcut_short">Яриа эхлүүлэх</string>
     <string name="settings">Тохиргоо</string>
     <string name="voice_heading">Туслах дуу хоолой</string>
     <string name="voice_button">Дуу сонгох (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Google хайлтыг зөвшөөрөх</string>
     <string name="api_settings">API түлхүүр</string>
     <string name="key_missing">Харилцаа эхлүүлэхийн тулд Gemini API товчийг оруулна уу.</string>
-    <string name="key_field">Gemini API түлхүүр</string>
+    <string name="key_field">API түлхүүр (Gemini)</string>
     <string name="key_paste">Түр санах ойноос товчлуурыг буулгана уу</string>
-    <string name="key_pasted">Түлхүүрийг буулгав. Түлхүүрийг хадгалахын тулд Хадгалах товчийг сонгоно уу.</string>
+    <string name="key_pasted">Түлхүүрийг буулгав.</string>
+    <string name="use_api_key">Энэ түлхүүрийг ашиглах</string>
     <string name="key_clipboard_error">Түр санах ойд API товчлуур алга. Google AI Studio-аас түлхүүрийг хуулаад дахин оролдоно уу.</string>
     <string name="key_remove">Хадгалсан түлхүүрийг устгана уу</string>
     <string name="key_invalid">Хүчинтэй Gemini API түлхүүрийг хоосон зайгүйгээр оруулна уу.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Тохиргоог хадгалсан.</string>
     <string name="settings_save_error">Тохиргоог хадгалж чадсангүй.</string>
     <string name="welcome_title">Proactiview-д тавтай морил</string>
-    <string name="welcome_description">Proactiview нь таныг Gemini 4 Live руу холбодог. Proactive Video-ийн тусламжтайгаар Gemini нь таныг асуулт асуугаагүй байсан ч камерын харагдах байдалд хэрэгтэй өөрчлөлтийг анзаарсан үед ярих боломжтой. Эхлүүлэхийн тулд Gemini API түлхүүрээ оруулна уу.</string>
+    <string name="welcome_description">Gemini 4 Live эсвэл GPT-Live-1.2-той шууд ярилцаж, камер юу харж байгааг сонсоорой.</string>
     <string name="backup_heading">Өгөгдлийн нөөц</string>
     <string name="backup_notice">Та харилцан ярианы түүх болон програмын тохиргоог агуулсан файлыг импортлох, экспортлох боломжтой.</string>
     <string name="backup_import">Түүх болон тохиргоог импортлох</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Бага</string>
     <string name="shake_sensitivity_standard">Стандарт</string>
     <string name="shake_sensitivity_high">Өндөр</string>
-    <string name="backup_include_api_key">API түлхүүрийг оруулна уу</string>
+    <string name="backup_include_api_key">API түлхүүрүүдийг оруулах</string>
     <string name="shake_sensitivity_hide">Сэгсрэх мэдрэмжийг нуух</string>
     <string name="open_conversation">Нээлттэй харилцан яриа</string>
     <string name="call_photo">Зураг авах</string>
@@ -155,4 +156,16 @@
     <string name="report_error">Тайланг илгээх боломжгүй байна. Холболтоо шалгаад дахин оролдоно уу.</string>
     <string name="report_unavailable">Энэ бүтээцэд тайлагнах нь түр хугацаанд боломжгүй байна.</string>
     <string name="report_reason_required">Шалтгааныг сонгоно уу.</string>
+    <string name="live_model">Шууд ярианы загвар</string>
+    <string name="switch_model">Загвар солих</string>
+    <string name="model_switched">Загварыг сольсон</string>
+    <string name="allow_openai_search">OpenAI хайлтыг зөвшөөрөх</string>
+    <string name="call_volume_up_hold">Дуу нэмэх товчлуурыг удаан дарах</string>
+    <string name="call_volume_down_hold">Дуу багасгах товчлуурыг удаан дарах</string>
+    <string name="call_send_shortcut_message">Урьдчилан бэлдсэн зурвас илгээх</string>
+    <string name="call_toggle_microphone">Микрофоны дууг хаах / Микрофоны дууг нээх</string>
+    <string name="call_toggle_camera">Камерыг асаана уу / Камерыг унтраа</string>
+    <string name="call_capture_view">Зураг авах / дэлгэцийн агшин</string>
+    <string name="call_control_on">Асаалттай</string>
+    <string name="call_control_off">Унтраах</string>
 </resources>

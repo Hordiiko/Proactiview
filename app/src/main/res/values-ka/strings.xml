@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Ესაუბრეთ Gemini-ს და მიეცით საშუალება აღწეროს სასარგებლო ცვლილებები კამერის ხედში.</string>
     <string name="start_call">Დაიწყეთ საუბარი</string>
-    <string name="shortcut_short">Ესაუბრეთ Gemini-ს</string>
+    <string name="shortcut_short">Დაიწყეთ საუბარი</string>
     <string name="settings">Პარამეტრები</string>
     <string name="voice_heading">Ასისტენტის ხმა</string>
     <string name="voice_button">Აირჩიეთ ხმა (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Google Search-ის დაშვება</string>
     <string name="api_settings">API გასაღები</string>
     <string name="key_missing">Შეიყვანეთ Gemini API გასაღები საუბრის დასაწყებად.</string>
-    <string name="key_field">Gemini API გასაღები</string>
+    <string name="key_field">API გასაღები (Gemini)</string>
     <string name="key_paste">Ჩასვით გასაღები ბუფერიდან</string>
-    <string name="key_pasted">Გასაღები ჩასმულია. აირჩიეთ Save გასაღები მის შესანახად.</string>
+    <string name="key_pasted">Გასაღები ჩასმულია.</string>
+    <string name="use_api_key">ამ გასაღების გამოყენება</string>
     <string name="key_clipboard_error">Ბუფერში API გასაღები არ არის. დააკოპირეთ გასაღები Google AI Studio-დან და სცადეთ ხელახლა.</string>
     <string name="key_remove">Ამოიღეთ შენახული გასაღები</string>
     <string name="key_invalid">Შეიყვანეთ მოქმედი Gemini API გასაღები სივრცეების გარეშე.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Პარამეტრები შენახულია.</string>
     <string name="settings_save_error">Პარამეტრების შენახვა ვერ მოხერხდა.</string>
     <string name="welcome_title">Კეთილი იყოს თქვენი მობრძანება Proactiview-ში</string>
-    <string name="welcome_description">Proactiview აკავშირებს თქვენ Gemini 4 Live-თან. პროაქტიული ვიდეოს საშუალებით, Gemini-ს შეუძლია ისაუბროს, როდესაც შეამჩნევს სასარგებლო ცვლილებას კამერის ხედში, მაშინაც კი, თუ შეკითხვა არ დაგისვამთ. დასაწყებად შეიყვანეთ თქვენი Gemini API გასაღები.</string>
+    <string name="welcome_description">პირდაპირ ესაუბრეთ Gemini 4 Live-ს ან GPT-Live-1.2-ს და მოისმინეთ აღწერა იმისა, რასაც კამერა ხედავს.</string>
     <string name="backup_heading">Მონაცემთა სარეზერვო</string>
     <string name="backup_notice">Შეგიძლიათ თქვენი საუბრის ისტორია და აპის პარამეტრების შემცველი ფაილის იმპორტი და ექსპორტი.</string>
     <string name="backup_import">Ისტორიისა და პარამეტრების იმპორტი</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Დაბალი</string>
     <string name="shake_sensitivity_standard">Სტანდარტული</string>
     <string name="shake_sensitivity_high">Მაღალი</string>
-    <string name="backup_include_api_key">Ჩართეთ API გასაღები</string>
+    <string name="backup_include_api_key">API გასაღებების ჩართვა</string>
     <string name="shake_sensitivity_hide">Შერყევის მგრძნობელობის დამალვა</string>
     <string name="open_conversation">Გახსენით საუბარი</string>
     <string name="call_photo">Ფოტოს გადაღება</string>
@@ -155,4 +156,16 @@
     <string name="report_error">ანგარიშის გაგზავნა ვერ მოხერხდა. შეამოწმეთ თქვენი კავშირი და სცადეთ ხელახლა.</string>
     <string name="report_unavailable">მოხსენება დროებით მიუწვდომელია ამ build-ში.</string>
     <string name="report_reason_required">აირჩიეთ მიზეზი.</string>
+    <string name="live_model">ცოცხალი საუბრის მოდელი</string>
+    <string name="switch_model">მოდელის შეცვლა</string>
+    <string name="model_switched">მოდელი შეიცვალა</string>
+    <string name="allow_openai_search">OpenAI Search-ის დაშვება</string>
+    <string name="call_volume_up_hold">ხმის აწევის ღილაკის დაჭერა და დაყოვნება</string>
+    <string name="call_volume_down_hold">ხმის დაწევის ღილაკის დაჭერა და დაყოვნება</string>
+    <string name="call_send_shortcut_message">წინასწარ მომზადებული შეტყობინების გაგზავნა</string>
+    <string name="call_toggle_microphone">Მიკროფონის დადუმება / Მიკროფონის დადუმების მოხსნა</string>
+    <string name="call_toggle_camera">Ჩართეთ კამერა / Გამორთეთ კამერა</string>
+    <string name="call_capture_view">Ფოტოს გადაღება / ეკრანის ანაბეჭდი</string>
+    <string name="call_control_on">Ჩართულია</string>
+    <string name="call_control_off">Გამორთულია</string>
 </resources>
