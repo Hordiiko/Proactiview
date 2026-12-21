@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google qidiruviga ruxsat bering</string>
     <string name="api_settings">API kaliti</string>
     <string name="key_missing">Suhbatni boshlash uchun Gemini API kalitini kiriting.</string>
-    <string name="key_field">Gemini API kaliti</string>
+    <string name="key_field">API kaliti (Gemini)</string>
     <string name="key_paste">Kalitni vaqtinchalik xotiradan joylang</string>
     <string name="key_pasted">Kalit joylashtirildi. Saqlash uchun kalitni saqlashni tanlang.</string>
     <string name="key_clipboard_error">Buferda API tugmasi yo'q. Kalitni Google AI Studio dan nusxa oling va qayta urinib ko'ring.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Nima yangiliklar</string>
     <string name="whats_new_version">{0}-da nima yangiliklar</string>
     <string name="help_voice_examples">"Ushbu qo'ng'iroqni tugating."&#10;"Hozir suratga oling."&#10;"Mening butun yuzim ramkada bo'lganda suratga oling."&#10;"Skrinshot oling."&#10;"Ekran qachon yonadi, menga ayting."&#10;"Shunday narsalarni qaerdan sotib olishim mumkinligini Internetda qidiring."</string>
-    <string name="release_notes">Sozlamalar endi Google qidiruviga ruxsat berishni oʻz ichiga oladi. Ushbu parametrni oʻchirib qoʻysangiz, yangi suhbatlarda tezroq javob olishingiz mumkin.</string>
+    <string name="release_notes">Gemini 4 Live yoki GPT-Live-1.2 modelini standart model sifatida tanlang. Ikkala API kalitini ham saqlashingiz va GPT-Live’ning 48 ovozi namunalarini tinglashingiz mumkin.&#10;&#10;Ikkala kalit saqlangan boʻlsa, suhbat davomida modelni almashtirishingiz mumkin. Foydalanish chegarasiga yetganda Proactiview boshqa modelni sinab koʻradi. Eksport fayliga ikkala kalitni ham qoʻshish mumkin.</string>
     <string name="call_message">Gemini ga xabar</string>
     <string name="call_message_send">Yuborish</string>
     <string name="call_message_error">Xabarni jo‘natib bo‘lmadi.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Modelni almashtirish</string>
     <string name="model_switched">Model almashtirildi</string>
     <string name="allow_openai_search">OpenAI qidiruviga ruxsat bering</string>
+    <string name="release_notes_windows">Sozlamalardagi tugmalarni Enter yoki boʻsh joy tugmasi bilan faollashtiring. Mikrofon va videoning avvalgi holatini tiklash uchun pauza yorligʻini yana bosing.</string>
 </resources>

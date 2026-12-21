@@ -13,7 +13,7 @@
     <string name="allow_google_search">Google Search tastean</string>
     <string name="api_settings">API kaai</string>
     <string name="key_missing">Fier in Gemini API-kaai yn om in petear te begjinnen.</string>
-    <string name="key_field">Gemini API kaai</string>
+    <string name="key_field">API kaai (Gemini)</string>
     <string name="key_paste">Plak kaai fan klamboerd</string>
     <string name="key_pasted">Key plakt.</string>
     <string name="use_api_key">Brûk dizze kaai</string>

@@ -17,7 +17,7 @@
     <string name="allow_google_search">Loyv Google leitan</string>
     <string name="api_settings">API lykil</string>
     <string name="key_missing">Skriva ein Gemini API lykil fyri at byrja eina samrøðu.</string>
-    <string name="key_field">Gemini API lykil</string>
+    <string name="key_field">API lykil (Gemini)</string>
     <string name="key_paste">Líma lykil inn frá útklippiborði</string>
     <string name="key_pasted">Lykil límaður. Vel Goym knøttin fyri at varðveita hann.</string>
     <string name="key_clipboard_error">Tað er eingin API lykil í klippiborðinum. Avrita lykilin frá Google AI Studio og royn aftur.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Hvat er nýtt</string>
     <string name="whats_new_version">Hvat er nýtt í {0}</string>
     <string name="help_voice_examples">„Enda hetta samrøðuna.“&#10;„Tak eina mynd nú.“&#10;“Tak eina mynd, tá alt andlitið hjá mær er í rammuni.”&#10;„Tak eina skermmynd.“&#10;„Sig mær, tá skermurin tendrar.“&#10;“Leita á netinum eftir, hvar eg kann keypa okkurt sovorðið.”</string>
-    <string name="release_notes">Innstillingarnar innihalda nú Loyva Google leitan. At sløkkja hendan møguleikan kann hjálpa tær at fáa svar skjótari í nýggjum samrøðum.</string>
+    <string name="release_notes">Vel Gemini 4 Live ella GPT-Live-1.2 sum sjálvgevið modell. Tú kanst goyma báðar API-lyklarnar og lurta eftir royndum av 48 GPT-Live-røddum.&#10;&#10;Eru báðir lyklarnir goymdir, kanst tú skifta modell í eini samrøðu. Tá ið nýtslumarkið er rokkið, roynir Proactiview hitt modellið. Tú kanst taka báðar lyklarnar við í útfluttu fíluna.</string>
     <string name="call_message">Boð til Gemini</string>
     <string name="call_message_send">Senda</string>
     <string name="call_message_error">Boðini kundu ikki sendast.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Skift modell</string>
     <string name="model_switched">Modellið er skift</string>
     <string name="allow_openai_search">Loyv OpenAI leitan</string>
+    <string name="release_notes_windows">Brúka Enter ella millumrúm til knapparnar í stillingunum. Trýst á steðgsnarvegin aftur fyri at fáa undanfarnu støðuna hjá mikrofon og video aftur.</string>
 </resources>

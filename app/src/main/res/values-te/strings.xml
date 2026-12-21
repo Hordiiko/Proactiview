@@ -13,7 +13,7 @@
     <string name="allow_google_search">Google శోధనను అనుమతించండి</string>
     <string name="api_settings">API కీ</string>
     <string name="key_missing">సంభాషణను ప్రారంభించడానికి Gemini API కీని నమోదు చేయండి.</string>
-    <string name="key_field">Gemini API కీ</string>
+    <string name="key_field">API కీ (Gemini)</string>
     <string name="key_paste">క్లిప్‌బోర్డ్ నుండి కీని అతికించండి</string>
     <string name="key_pasted">కీ అతికించబడింది.</string>
     <string name="use_api_key">ఈ కీని ఉపయోగించండి</string>

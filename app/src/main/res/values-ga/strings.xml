@@ -13,7 +13,7 @@
     <string name="allow_google_search">Ceadaigh Cuardach Google</string>
     <string name="api_settings">API eochair</string>
     <string name="key_missing">Cuir isteach eochair Gemini API chun comhrá a thosú.</string>
-    <string name="key_field">Gemini API eochair</string>
+    <string name="key_field">API eochair (Gemini)</string>
     <string name="key_paste">Greamaigh eochair ón ngearrthaisce</string>
     <string name="key_pasted">Eochair greamaithe.</string>
     <string name="use_api_key">Úsáid an eochair seo</string>

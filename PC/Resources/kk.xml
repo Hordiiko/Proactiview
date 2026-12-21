@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google іздеуге рұқсат етіңіз</string>
     <string name="api_settings">API кілті</string>
     <string name="key_missing">Сөйлесуді бастау үшін Gemini API пернесін енгізіңіз.</string>
-    <string name="key_field">Gemini API пернесі</string>
+    <string name="key_field">API кілті (Gemini)</string>
     <string name="key_paste">Алмасу буферінен пернені қойыңыз</string>
     <string name="key_pasted">Кілт қойылды. Оны сақтау үшін Сақтау пернесін таңдаңыз.</string>
     <string name="key_clipboard_error">Алмасу буферінде API пернесі жоқ. Google AI Studio кілтін көшіріп, әрекетті қайталаңыз.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Не жаңалық</string>
     <string name="whats_new_version">{0}-де қандай жаңалықтар бар</string>
     <string name="help_voice_examples">«Бұл қоңырауды аяқтаңыз.»&#10;«Қазір суретке түсіріңіз.»&#10;«Бүкіл бетім кадрда болған кезде суретке түсіріңіз».&#10;«Скриншот түсіріңіз».&#10;«Экран жанған кезде айтыңыз.»&#10;«Осындай нәрсені қайдан сатып алуға болатынын интернеттен іздеңіз».</string>
-    <string name="release_notes">Параметрлер енді Google іздеуге рұқсат беруді қамтиды. Бұл опцияны өшіру жаңа сөйлесулерде жауаптарды жылдам алуға көмектесуі мүмкін.</string>
+    <string name="release_notes">Әдепкі модель ретінде Gemini 4 Live немесе GPT-Live-1.2 таңдаңыз. Екі API кілтін де сақтап, GPT-Live моделінің 48 дауыс үлгісін тыңдай аласыз.&#10;&#10;Екі кілт те сақталған болса, әңгіме кезінде модельді ауыстыруға болады. Пайдалану шегіне жеткенде Proactiview екінші модельді қолданып көреді. Экспорт файлына екі кілтті де қосуға болады.</string>
     <string name="call_message">Gemini хабарлама</string>
     <string name="call_message_send">Жіберу</string>
     <string name="call_message_error">Хабарды жіберу мүмкін болмады.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Модельді ауыстыру</string>
     <string name="model_switched">Модель ауыстырылды</string>
     <string name="allow_openai_search">OpenAI іздеуге рұқсат етіңіз</string>
+    <string name="release_notes_windows">Баптаулардағы түймелерді Enter немесе бос орын пернесімен іске қосыңыз. Кідірту тіркесімін қайта бассаңыз, микрофон мен бейненің бұрынғы күйі қалпына келеді.</string>
 </resources>

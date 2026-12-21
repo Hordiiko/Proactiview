@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google શોધને મંજૂરી આપો</string>
     <string name="api_settings">API કી</string>
     <string name="key_missing">વાતચીત શરૂ કરવા માટે Gemini API કી દાખલ કરો.</string>
-    <string name="key_field">Gemini API કી</string>
+    <string name="key_field">API કી (Gemini)</string>
     <string name="key_paste">ક્લિપબોર્ડમાંથી કી પેસ્ટ કરો</string>
     <string name="key_pasted">કી પેસ્ટ કરી. તેને રાખવા માટે સેવ કી પસંદ કરો.</string>
     <string name="key_clipboard_error">ક્લિપબોર્ડમાં કોઈ API કી નથી. Google AI Studio માંથી કી કૉપિ કરો અને ફરી પ્રયાસ કરો.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">નવું શું છે</string>
     <string name="whats_new_version">{0} માં નવું શું છે</string>
     <string name="help_voice_examples">"આ કૉલ સમાપ્ત કરો."&#10;"હવે એક ફોટો લો."&#10;"જ્યારે મારો આખો ચહેરો ફ્રેમમાં હોય ત્યારે ફોટો લો."&#10;"સ્ક્રીનશોટ લો."&#10;"જ્યારે સ્ક્રીન લાઇટ થાય ત્યારે મને કહો."&#10;"હું આના જેવું કંઈક ક્યાંથી ખરીદી શકું તે માટે વેબ પર શોધો."</string>
-    <string name="release_notes">સેટિંગ્સમાં હવે Google શોધને મંજૂરી આપો શામેલ છે. આ વિકલ્પને બંધ કરવાથી તમને નવી વાતચીતમાં ઝડપથી જવાબો પ્રાપ્ત કરવામાં મદદ મળી શકે છે.</string>
+    <string name="release_notes">ડિફૉલ્ટ મોડલ તરીકે Gemini 4 Live અથવા GPT-Live-1.2 પસંદ કરો. તમે બંને API કી સાચવી શકો છો અને GPT-Liveના 48 અવાજોના નમૂના સાંભળી શકો છો.&#10;&#10;બંને કી સાચવ્યા પછી વાતચીત દરમિયાન મોડલ બદલી શકો છો. વપરાશ મર્યાદા પૂરી થાય ત્યારે Proactiview બીજું મોડલ અજમાવે છે. નિકાસ કરેલી ફાઇલમાં બંને કી સામેલ કરી શકાય છે.</string>
     <string name="call_message">Gemini ને સંદેશ</string>
     <string name="call_message_send">મોકલો</string>
     <string name="call_message_error">સંદેશ મોકલી શકાયો નથી.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">મોડેલ બદલો</string>
     <string name="model_switched">મોડેલ બદલાયું</string>
     <string name="allow_openai_search">OpenAI શોધને મંજૂરી આપો</string>
+    <string name="release_notes_windows">સેટિંગ્સનાં બટન Enter અથવા Space વડે સક્રિય કરો. વિરામનો શૉર્ટકટ ફરી દબાવીને માઇક્રોફોન અને વિડિયોની અગાઉની સ્થિતિ પાછી મેળવો.</string>
 </resources>

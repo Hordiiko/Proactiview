@@ -11,7 +11,7 @@
     <string name="help_voice">פקודות קוליות במהלך שיחה</string>
     <string name="help_voice_examples">“סיים את השיחה.”\n“צלם עכשיו.”\n“צלם כשכל הפנים שלי בתמונה.”\n“צלם את המסך.”\n“תגיד לי כשהמסך נדלק.”\n“חפש באינטרנט איפה אפשר לקנות משהו כזה.”</string>
     <string name="help_voice_light">\"תדליק את הפנס.\"\n\"תכבה את הפנס.\"</string>
-    <string name="release_notes">הפנס יכול להידלק אוטומטית במהלך שיחה כשהתמונה מהמצלמה האחורית נעשית חשוכה מאוד.</string>
+    <string name="release_notes">בחרו ב־Gemini 4 Live או ב־GPT-Live-1.2 כמודל ברירת המחדל. אפשר לשמור את שני מפתחות ה־API ולהאזין לדוגמאות של 48 קולות של GPT-Live.\n\nלאחר שמירת שני המפתחות אפשר להחליף מודל במהלך שיחה. כשמגיעים למגבלת השימוש, Proactiview מנסה להשתמש במודל השני. אפשר לכלול את שני המפתחות בקובץ הייצוא.</string>
     <string name="call_message_open">כתוב הודעה</string>
     <string name="call_message">הודעה ל-Gemini</string>
     <string name="call_message_send">לִשְׁלוֹחַ</string>

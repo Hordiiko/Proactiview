@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Labhair le Gemini agus éist le tuairiscí ar athruithe suntasacha san íomhá ceamara.";
 "home.no_key" = "Sábháil d'eochair Gemini API sna Socruithe ar dtús.";
-"settings.api_key" = "Gemini API eochair";
+"settings.api_key" = "API eochair (Gemini)";
 "settings.save_key" = "Sábháil eochair API";
 "settings.key_saved" = "Sábháladh an eochair API go daingean i Keychain.";
 "history.empty" = "Níl aon chomhráite sábháilte agat fós.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API eochair (OpenAI)";
 "settings.key_use" = "Úsáid an eochair seo";
 "call.options" = "Tuilleadh rialuithe comhrá";
+"release_notes" = "Roghnaigh Gemini 4 Live nó GPT-Live-1.2 mar an tsamhail réamhshocraithe. Is féidir an dá eochair API a shábháil agus éisteacht le samplaí de 48 guth GPT-Live.\n\nMá shábhálann tú an dá eochair, is féidir an tsamhail a athrú le linn comhrá. Bainfidh Proactiview triail as an tsamhail eile má shroichtear an teorainn úsáide. Is féidir an dá eochair a chur san áireamh in easpórtáil.";
+"release_notes_apple" = "Tá na lipéid chéanna ar rialtáin na tras-scríbhinne beo agus atá ar Android. Taispeántar an leagan suiteáilte sna Socruithe.";

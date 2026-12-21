@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google хайлтыг зөвшөөрөх</string>
     <string name="api_settings">API түлхүүр</string>
     <string name="key_missing">Харилцаа эхлүүлэхийн тулд Gemini API товчийг оруулна уу.</string>
-    <string name="key_field">Gemini API түлхүүр</string>
+    <string name="key_field">API түлхүүр (Gemini)</string>
     <string name="key_paste">Түр санах ойноос товчлуурыг буулгана уу</string>
     <string name="key_pasted">Түлхүүрийг буулгав. Түлхүүрийг хадгалахын тулд Хадгалах товчийг сонгоно уу.</string>
     <string name="key_clipboard_error">Түр санах ойд API товчлуур алга. Google AI Studio-аас түлхүүрийг хуулаад дахин оролдоно уу.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Шинэ юу байна</string>
     <string name="whats_new_version">{0}-д шинэ зүйл юу байна</string>
     <string name="help_voice_examples">"Энэ дуудлагыг дуусга."&#10;"Одоо зураг ав."&#10;"Миний нүүр бүхэлдээ хүрээн дотор байх үед зураг ав."&#10;"Дэлгэцийн зураг авах."&#10;"Дэлгэц асах үед надад хэлээч."&#10;"Иймэрхүү зүйлийг хаанаас худалдаж авахыг вэбээс хай."</string>
-    <string name="release_notes">Тохиргоонд одоо Google хайлтыг зөвшөөрөх. Энэ сонголтыг унтрааснаар танд шинэ харилцан ярианд илүү хурдан хариу хүлээж авах боломжтой.</string>
+    <string name="release_notes">Gemini 4 Live эсвэл GPT-Live-1.2-ыг үндсэн загвараар сонгоно уу. Та API-ийн хоёр түлхүүрийг хоёуланг нь хадгалж, GPT-Live-ийн 48 дуу хоолойны жишээг сонсож болно.&#10;&#10;Хоёр түлхүүрийг хадгалсан бол ярианы үеэр загварыг сольж болно. Хэрэглээний хязгаарт хүрвэл Proactiview нөгөө загварыг туршина. Экспортын файлд хоёр түлхүүрийг хоёуланг нь оруулж болно.</string>
     <string name="call_message">Gemini руу мессеж илгээх</string>
     <string name="call_message_send">Илгээх</string>
     <string name="call_message_error">Зурвас илгээх боломжгүй.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Загвар солих</string>
     <string name="model_switched">Загварыг сольсон</string>
     <string name="allow_openai_search">OpenAI хайлтыг зөвшөөрөх</string>
+    <string name="release_notes_windows">Тохиргооны товчлуурыг Enter эсвэл зай авах товчоор идэвхжүүлнэ үү. Түр зогсоох товчлолыг дахин дарахад микрофон, дүрс өмнөх төлөвтөө орно.</string>
 </resources>

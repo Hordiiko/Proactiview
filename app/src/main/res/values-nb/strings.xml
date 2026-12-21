@@ -13,7 +13,7 @@
     <string name="allow_google_search">Tillat Google Søk</string>
     <string name="api_settings">API nøkkel</string>
     <string name="key_missing">Skriv inn en Gemini API-tast for å starte en samtale.</string>
-    <string name="key_field">Gemini API nøkkel</string>
+    <string name="key_field">API nøkkel (Gemini)</string>
     <string name="key_paste">Lim inn nøkkel fra utklippstavlen</string>
     <string name="key_pasted">Nøkkel limt inn.</string>
     <string name="use_api_key">Bruk denne nøkkelen</string>

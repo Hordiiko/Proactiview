@@ -13,7 +13,7 @@
     <string name="allow_google_search">Google хайлтыг зөвшөөрөх</string>
     <string name="api_settings">API түлхүүр</string>
     <string name="key_missing">Харилцаа эхлүүлэхийн тулд Gemini API товчийг оруулна уу.</string>
-    <string name="key_field">Gemini API түлхүүр</string>
+    <string name="key_field">API түлхүүр (Gemini)</string>
     <string name="key_paste">Түр санах ойноос товчлуурыг буулгана уу</string>
     <string name="key_pasted">Түлхүүрийг буулгав.</string>
     <string name="use_api_key">Энэ түлхүүрийг ашиглах</string>

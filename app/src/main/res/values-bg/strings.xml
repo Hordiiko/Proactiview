@@ -13,7 +13,7 @@
     <string name="allow_google_search">Разрешете Google Търсене</string>
     <string name="api_settings">API ключ</string>
     <string name="key_missing">Въведете ключ Gemini API, за да започнете разговор.</string>
-    <string name="key_field">Ключ Gemini API</string>
+    <string name="key_field">API ключ (Gemini)</string>
     <string name="key_paste">Поставяне на ключ от клипборда</string>
     <string name="key_pasted">Ключът е поставен.</string>
     <string name="use_api_key">Използвай този ключ</string>

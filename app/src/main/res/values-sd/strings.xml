@@ -13,7 +13,7 @@
     <string name="allow_google_search">گوگل سرچ جي اجازت ڏيو</string>
     <string name="api_settings">API چاٻي</string>
     <string name="key_missing">گفتگو شروع ڪرڻ لاءِ Gemini API چيڪ داخل ڪريو.</string>
-    <string name="key_field">Gemini API چاٻي</string>
+    <string name="key_field">API چاٻي (Gemini)</string>
     <string name="key_paste">ڪلپ بورڊ مان چيڪ پيسٽ ڪريو</string>
     <string name="key_pasted">چاٻي پيسٽ ڪئي وئي.</string>
     <string name="use_api_key">هيءَ چاٻي استعمال ڪريو</string>

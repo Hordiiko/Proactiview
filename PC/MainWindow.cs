@@ -272,7 +272,8 @@ internal sealed partial class MainWindow : Window
 
     private void ShowWhatsNew(bool automatic)
     {
-        ShowInformation(strings.Format("whats_new_version", ReleaseUpdater.CurrentVersion), strings["release_notes"], Leave);
+        ShowInformation(strings.Format("whats_new_version", ReleaseUpdater.CurrentVersion),
+            $"{strings["release_notes"]}\n\n{strings["release_notes_windows"]}", Leave);
 
         void Leave()
         {

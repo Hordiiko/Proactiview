@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Discutați cu Gemini și auziți descrieri ale modificărilor semnificative ale imaginii camerei.";
 "home.no_key" = "Salvați mai întâi cheia Gemini API în Setări.";
-"settings.api_key" = "Gemini API cheie";
+"settings.api_key" = "Cheie API (Gemini)";
 "settings.save_key" = "Salvați cheia API";
 "settings.key_saved" = "Cheia API a fost salvată în siguranță în Keychain.";
 "history.empty" = "Nu aveți încă conversații salvate.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "Cheie API (OpenAI)";
 "settings.key_use" = "Folosește această cheie";
 "call.options" = "Mai multe controale pentru conversație";
+"release_notes" = "Alege Gemini 4 Live sau GPT-Live-1.2 ca model implicit. Poți salva ambele chei API și asculta mostre din 48 de voci GPT-Live.\n\nDupă ce salvezi ambele chei, poți schimba modelul în timpul conversației. Când atingi limita de utilizare, Proactiview încearcă celălalt model. Poți include ambele chei în fișierul exportat.";
+"release_notes_apple" = "Butoanele transcrierii în timp real au aceleași denumiri ca pe Android. În Setări apare versiunea instalată.";

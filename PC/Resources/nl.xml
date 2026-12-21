@@ -17,7 +17,7 @@
     <string name="allow_google_search">Sta Google Zoeken toe</string>
     <string name="api_settings">API-sleutel</string>
     <string name="key_missing">Voer een Gemini API-sleutel in om een ​​gesprek te starten.</string>
-    <string name="key_field">Gemini API-sleutel</string>
+    <string name="key_field">API-sleutel (Gemini)</string>
     <string name="key_paste">Plak de sleutel vanaf het klembord</string>
     <string name="key_pasted">Sleutel geplakt. Selecteer Sleutel opslaan om deze te behouden.</string>
     <string name="key_clipboard_error">Er staat geen API-sleutel op het klembord. Kopieer de sleutel van Google AI Studio en probeer het opnieuw.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Wat is er nieuw</string>
     <string name="whats_new_version">Wat is er nieuw in de {0}</string>
     <string name="help_voice_examples">“Beëindig dit gesprek.”&#10;“Maak nu een foto.”&#10;“Maak een foto zodra mijn hele gezicht in beeld is.”&#10;“Maak een schermafbeelding.”&#10;“Laat het me weten als het scherm oplicht.”&#10;“Zoek op internet waar ik zoiets kan kopen.”</string>
-    <string name="release_notes">Instellingen omvatten nu Google Zoeken toestaan. Als u deze optie uitschakelt, kunt u mogelijk sneller antwoorden ontvangen in nieuwe gesprekken.</string>
+    <string name="release_notes">Kies Gemini 4 Live of GPT-Live-1.2 als standaardmodel. Je kunt beide API-sleutels opslaan en voorbeelden van 48 GPT-Live-stemmen beluisteren.&#10;&#10;Als beide sleutels zijn opgeslagen, kun je tijdens een gesprek van model wisselen. Bij het bereiken van de gebruikslimiet probeert Proactiview het andere model. Je kunt beide sleutels opnemen in de export.</string>
     <string name="call_message">Bericht aan Gemini</string>
     <string name="call_message_send">Versturen</string>
     <string name="call_message_error">Het bericht kon niet worden verzonden.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Wissel van model</string>
     <string name="model_switched">Model gewisseld</string>
     <string name="allow_openai_search">Sta OpenAI Zoeken toe</string>
+    <string name="release_notes_windows">Activeer knoppen in Instellingen met Enter of de spatiebalk. Druk opnieuw op de sneltoets voor pauzeren om de eerdere stand van de microfoon en video te herstellen.</string>
 </resources>

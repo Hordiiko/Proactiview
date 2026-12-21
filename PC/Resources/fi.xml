@@ -17,7 +17,7 @@
     <string name="allow_google_search">Salli Google-haku</string>
     <string name="api_settings">API avain</string>
     <string name="key_missing">Aloita keskustelu antamalla Gemini API-avain.</string>
-    <string name="key_field">Gemini API avain</string>
+    <string name="key_field">API avain (Gemini)</string>
     <string name="key_paste">Liitä avain leikepöydältä</string>
     <string name="key_pasted">Avain liitetty. Valitse Tallenna avain säilyttääksesi sen.</string>
     <string name="key_clipboard_error">Leikepöydällä ei ole API-näppäintä. Kopioi avain tiedostosta Google AI Studio ja yritä uudelleen.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Mitä uutta</string>
     <string name="whats_new_version">Mitä uutta {0}:ssä</string>
     <string name="help_voice_examples">”Lopeta puhelu.”&#10;”Ota kuva nyt.”&#10;”Ota kuva, kun koko kasvoni näkyvät kuvassa.”&#10;”Ota kuvakaappaus.”&#10;”Kerro, kun näyttö syttyy.”&#10;”Etsi netistä, mistä voisin ostaa jotain tällaista.”</string>
-    <string name="release_notes">Asetukset sisältävät nyt Salli Google-haun. Tämän vaihtoehdon poistaminen käytöstä voi auttaa sinua saamaan vastauksia nopeammin uusissa keskusteluissa.</string>
+    <string name="release_notes">Valitse oletusmalliksi Gemini 4 Live tai GPT-Live-1.2. Voit tallentaa molemmat API-avaimet ja kuunnella näytteitä 48 GPT-Live-äänestä.&#10;&#10;Kun molemmat avaimet on tallennettu, voit vaihtaa mallia kesken puhelun. Käyttörajan täyttyessä Proactiview kokeilee toista mallia. Molemmat avaimet voi sisällyttää vientitiedostoon.</string>
     <string name="call_message">Viesti numeroon Gemini</string>
     <string name="call_message_send">Lähetä</string>
     <string name="call_message_error">Viestiä ei voitu lähettää.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Vaihda mallia</string>
     <string name="model_switched">Malli vaihdettu</string>
     <string name="allow_openai_search">Salli OpenAI-haku</string>
+    <string name="release_notes_windows">Aktivoi asetusten painikkeet Enterillä tai välilyönnillä. Tauon pikanäppäimen painaminen uudelleen palauttaa mikrofonin ja videon aiemman tilan.</string>
 </resources>

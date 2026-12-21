@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "דבר עם Gemini ושמע תיאורים של שינויים משמעותיים בתמונת המצלמה.";
 "home.no_key" = "שמור תחילה את מפתח Gemini API בהגדרות.";
-"settings.api_key" = "מפתח Gemini API";
+"settings.api_key" = "מפתח API (Gemini)";
 "settings.save_key" = "שמור מפתח API";
 "settings.key_saved" = "מפתח API נשמר בצורה מאובטחת ב-Keychain.";
 "history.empty" = "אין לך עדיין שיחות שמורות.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "מפתח API (OpenAI)";
 "settings.key_use" = "שימוש במפתח הזה";
 "call.options" = "יותר בקרות שיחה";
+"release_notes" = "בחרו ב־Gemini 4 Live או ב־GPT-Live-1.2 כמודל ברירת המחדל. אפשר לשמור את שני מפתחות ה־API ולהאזין לדוגמאות של 48 קולות של GPT-Live.\n\nלאחר שמירת שני המפתחות אפשר להחליף מודל במהלך שיחה. כשמגיעים למגבלת השימוש, Proactiview מנסה להשתמש במודל השני. אפשר לכלול את שני המפתחות בקובץ הייצוא.";
+"release_notes_apple" = "שמות לחצני התמלול החי זהים לאלה שב־Android. הגרסה המותקנת מוצגת בהגדרות.";

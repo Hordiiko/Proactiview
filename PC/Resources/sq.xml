@@ -17,7 +17,7 @@
     <string name="allow_google_search">Lejo Kërkimin në Google</string>
     <string name="api_settings">Çelësi API</string>
     <string name="key_missing">Futni një çelës Gemini API për të filluar një bisedë.</string>
-    <string name="key_field">Gemini Çelësi API</string>
+    <string name="key_field">Çelësi API (Gemini)</string>
     <string name="key_paste">Ngjit tastin nga kujtesa</string>
     <string name="key_pasted">Çelësi i ngjitur. Zgjidhni tastin Ruaj për ta mbajtur atë.</string>
     <string name="key_clipboard_error">Nuk ka asnjë çelës API në kujtesën e fragmenteve. Kopjo çelësin nga Google AI Studio dhe provo sërish.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Çfarë ka të re</string>
     <string name="whats_new_version">Çfarë ka të re në {0}</string>
     <string name="help_voice_examples">"Përfundoni këtë telefonatë."&#10;"Bëni një foto tani."&#10;"Bëni një foto kur e gjithë fytyra ime është në kornizë."&#10;"Bëni një pamje nga ekrani."&#10;"Më thuaj kur të ndizet ekrani."&#10;"Kërko në ueb se ku mund të blej diçka të tillë."</string>
-    <string name="release_notes">Cilësimet tani përfshijnë Lejo kërkimin në Google. Çaktivizimi i këtij opsioni mund t'ju ndihmojë të merrni më shpejt përgjigje në bisedat e reja.</string>
+    <string name="release_notes">Zgjidh Gemini 4 Live ose GPT-Live-1.2 si model të parazgjedhur. Mund t’i ruash të dy çelësat API dhe të dëgjosh mostra të 48 zërave të GPT-Live.&#10;&#10;Kur të dy çelësat janë ruajtur, mund të ndërrosh model gjatë bisedës. Kur arrihet kufiri i përdorimit, Proactiview provon modelin tjetër. Skedari i eksportuar mund t’i përfshijë të dy çelësat.</string>
     <string name="call_message">Mesazh Gemini</string>
     <string name="call_message_send">Dërgo</string>
     <string name="call_message_error">Mesazhi nuk mund të dërgohej.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Ndërro modelin</string>
     <string name="model_switched">Modeli u ndërrua</string>
     <string name="allow_openai_search">Lejo Kërkimin në OpenAI</string>
+    <string name="release_notes_windows">Përdor Enter ose tastin e hapësirës për të aktivizuar butonat te Cilësimet. Shtyp përsëri shkurtoren e pauzës për të rikthyer gjendjen e mëparshme të mikrofonit dhe videos.</string>
 </resources>

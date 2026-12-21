@@ -13,7 +13,7 @@
     <string name="allow_google_search">Caniatáu Google Search</string>
     <string name="api_settings">Allwedd API</string>
     <string name="key_missing">Rhowch allwedd Gemini API i ddechrau sgwrs.</string>
-    <string name="key_field">Gemini API allwedd</string>
+    <string name="key_field">Allwedd API (Gemini)</string>
     <string name="key_paste">Gludo\'r allwedd o\'r clipfwrdd</string>
     <string name="key_pasted">Allwedd wedi\'i gludo.</string>
     <string name="use_api_key">Defnyddio’r allwedd hon</string>

@@ -17,7 +17,7 @@
     <string name="allow_google_search">د ګوګل لټون ته اجازه ورکړئ</string>
     <string name="api_settings">API کیلي</string>
     <string name="key_missing">د خبرو اترو پیل کولو لپاره Gemini API کیلي دننه کړئ.</string>
-    <string name="key_field">Gemini API کیلي</string>
+    <string name="key_field">API کیلي (Gemini)</string>
     <string name="key_paste">د کلپ بورډ څخه کیلي پیسټ کړئ</string>
     <string name="key_pasted">کیلي پیسټ کړه. د ساتلو لپاره د خوندي کولو کیلي غوره کړئ.</string>
     <string name="key_clipboard_error">په کلپ بورډ کې د API کیلي نشته. کیلي د Google AI Studio څخه کاپي کړئ او بیا هڅه وکړئ.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">څه نوي دي</string>
     <string name="whats_new_version">په {0} کې څه نوي دي</string>
     <string name="help_voice_examples">"دا کال پای ته ورسوئ."&#10;"اوس یو عکس واخلئ."&#10;"کله چې زما ټول مخ په چوکاټ کې وي عکس واخلئ."&#10;"یو سکرین شاټ واخلئ."&#10;"ما ته ووایاست کله چې سکرین روښانه شي."&#10;"د ویب پاڼې لټون وکړئ چیرې چې زه کولی شم داسې یو څه واخلم."</string>
-    <string name="release_notes">په ترتیباتو کې اوس د ګوګل لټون ته اجازه ورکول شامل دي. د دې اختیار بندول ممکن تاسو سره په نوي خبرو اترو کې ګړندي ځوابونو ترلاسه کولو کې مرسته وکړي.</string>
+    <string name="release_notes">Gemini 4 Live یا GPT-Live-1.2 د تلوالیز ماډل په توګه وټاکئ. دواړه API کیلي خوندي کولای شئ او د GPT-Live د ۴۸ غږونو بېلګې اورېدلی شئ.&#10;&#10;که دواړه کیلي خوندي وي، د خبرو پر مهال ماډل بدلولای شئ. که د کارونې حد ته ورسېږئ، Proactiview بل ماډل ازمويي. دواړه کیلي په صادرېدونکي فایل کې شاملولای شئ.</string>
     <string name="call_message">Gemini ته پیغام</string>
     <string name="call_message_send">لیږل</string>
     <string name="call_message_error">پیغام نشي لیږلی.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">ماډل بدل کړئ</string>
     <string name="model_switched">ماډل بدل شو</string>
     <string name="allow_openai_search">د OpenAI لټون ته اجازه ورکړئ</string>
+    <string name="release_notes_windows">د امستنو تڼیو لپاره Enter یا Space وکاروئ. د ځنډ لنډلار بیا کېکاږئ چې مایکروفون او ویډیو خپل مخکیني حالت ته راوګرځي.</string>
 </resources>

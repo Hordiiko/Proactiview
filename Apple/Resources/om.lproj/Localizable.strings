@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Gemini waliin haasa'aatii ibsa jijjiirama hiika qabu suuraa kaameraa irratti dhaga'aa.";
 "home.no_key" = "Dursa furtuu Gemini API kee Sajoo keessatti saagi.";
-"settings.api_key" = "Gemini Furtuu API";
+"settings.api_key" = "Furtuu API (Gemini)";
 "settings.save_key" = "Furtuu API saagi";
 "settings.key_saved" = "Furtuu API Keychain keessatti haala nageenya qabuun kuufame.";
 "history.empty" = "Ammatti haasawa qusatame hin qabdu.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "Furtuu API (OpenAI)";
 "settings.key_use" = "Furtuu kana fayyadami";
 "call.options" = "To’annoo haasawa dabalataa";
+"release_notes" = "Gemini 4 Live yookaan GPT-Live-1.2 akka moodeela durtiitti filadhu. Furtuuwwan API lamaan kuusuu fi fakkeenya sagaleewwan GPT-Live 48 dhaggeeffachuu dandeessa.\n\nFurtuuwwan lamaan yoo kuufaman, yeroo marii moodeela jijjiiruu dandeessa. Daangaan itti fayyadamaa yoo ga'e, Proactiview moodeela isa kaan yaala. Faayila ergamu keessatti furtuuwwan lamaan dabaluu dandeessa.";
+"release_notes_apple" = "Maqaan qabduuwwan barruu kallattii kan Android wajjin tokko. Sajoon gosa fe'ame agarsiisa.";

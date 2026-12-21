@@ -17,7 +17,7 @@
     <string name="allow_google_search">جستجوی Google مجاز است</string>
     <string name="api_settings">کلید API</string>
     <string name="key_missing">برای شروع مکالمه، کلید Gemini API را وارد کنید.</string>
-    <string name="key_field">کلید Gemini API</string>
+    <string name="key_field">کلید API (Gemini)</string>
     <string name="key_paste">چسباندن کلید از کلیپ بورد</string>
     <string name="key_pasted">کلید چسبانده شد. کلید ذخیره را برای حفظ آن انتخاب کنید.</string>
     <string name="key_clipboard_error">هیچ کلید API در کلیپ بورد وجود ندارد. کلید Google AI Studio را کپی کنید و دوباره امتحان کنید.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">چه چیزی جدید است</string>
     <string name="whats_new_version">آنچه در {0} جدید است</string>
     <string name="help_voice_examples">«این تماس را تمام کن.»&#10;«الان عکس بگیر.»&#10;«وقتی تمام صورتم در کادر بود، عکس بگیر.»&#10;«از صفحه عکس بگیر.»&#10;«وقتی صفحه روشن شد، به من خبر بده.»&#10;«در اینترنت بگرد و ببین از کجا می‌توانم چیزی شبیه این بخرم.»</string>
-    <string name="release_notes">تنظیمات اکنون شامل اجازه جستجوی Google است. خاموش کردن این گزینه ممکن است به شما کمک کند در مکالمات جدید پاسخ‌ها را سریع‌تر دریافت کنید.</string>
+    <string name="release_notes">Gemini 4 Live یا GPT-Live-1.2 را به‌عنوان مدل پیش‌فرض انتخاب کنید. می‌توانید هر دو کلید API را ذخیره کنید و نمونه‌های ۴۸ صدای GPT-Live را بشنوید.&#10;&#10;با ذخیرهٔ هر دو کلید می‌توانید در حین مکالمه مدل را تغییر دهید. اگر به سقف مصرف برسید، Proactiview مدل دیگر را امتحان می‌کند. فایل خروجی می‌تواند شامل هر دو کلید باشد.</string>
     <string name="call_message">به Gemini پیام دهید</string>
     <string name="call_message_send">ارسال کنید</string>
     <string name="call_message_error">پیام ارسال نشد.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">تغییر مدل</string>
     <string name="model_switched">مدل تغییر کرد</string>
     <string name="allow_openai_search">جستجوی OpenAI مجاز است</string>
+    <string name="release_notes_windows">برای فعال کردن دکمه‌های تنظیمات از Enter یا فاصله استفاده کنید. میان‌بر مکث را دوباره فشار دهید تا میکروفون و ویدیو به حالت قبلی برگردند.</string>
 </resources>

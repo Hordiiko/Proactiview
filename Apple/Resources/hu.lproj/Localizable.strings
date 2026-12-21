@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Beszéljen a Gemini-vel, és hallgassa meg a kamerakép jelentős változásainak leírását.";
 "home.no_key" = "Először mentse el a Gemini API kulcsot a Beállításokban.";
-"settings.api_key" = "Gemini API kulcs";
+"settings.api_key" = "API kulcs (Gemini)";
 "settings.save_key" = "Mentse el a API kulcsot";
 "settings.key_saved" = "A API kulcs biztonságosan el lett mentve a Keychain mappába.";
 "history.empty" = "Még nincsenek mentett beszélgetései.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API kulcs (OpenAI)";
 "settings.key_use" = "Kulcs használata";
 "call.options" = "További beszélgetésvezérlők";
+"release_notes" = "Válaszd a Gemini 4 Live vagy a GPT-Live-1.2 modellt alapértelmezettként. Mindkét API-kulcsot elmentheted, és 48 GPT-Live-hang mintáját hallgathatod meg.\n\nHa mindkét kulcsot elmentetted, beszélgetés közben is válthatsz modellt. A használati korlát elérésekor a Proactiview megpróbálja használni a másik modellt. Exportáláskor mindkét kulcsot belefoglalhatod a fájlba.";
+"release_notes_apple" = "Az élő átirat gombjainak neve megegyezik az androidos változatban használttal. A beállításokban látható a telepített verzió.";

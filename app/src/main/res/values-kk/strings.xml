@@ -13,7 +13,7 @@
     <string name="allow_google_search">Google іздеуге рұқсат етіңіз</string>
     <string name="api_settings">API кілті</string>
     <string name="key_missing">Сөйлесуді бастау үшін Gemini API пернесін енгізіңіз.</string>
-    <string name="key_field">Gemini API пернесі</string>
+    <string name="key_field">API кілті (Gemini)</string>
     <string name="key_paste">Алмасу буферінен пернені қойыңыз</string>
     <string name="key_pasted">Кілт қойылды.</string>
     <string name="use_api_key">Осы кілтті пайдалану</string>

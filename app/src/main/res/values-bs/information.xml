@@ -11,7 +11,7 @@
     <string name="help_voice">Glasovne komande tokom poziva</string>
     <string name="help_voice_examples">\"Završi ovaj poziv.\"\n“Uslikaj sada.”\n“Fotografiraj kada mi je cijelo lice u kadru.”\n\"Napravi snimak ekrana.\"\n\"Reci mi kada se ekran upali.\"\n“Potražite na webu gdje mogu kupiti ovako nešto.”</string>
     <string name="help_voice_light">\"Upali baterijsku lampu.\"\n\"Ugasi baterijsku lampu.\"</string>
-    <string name="release_notes">Svjetiljka se tokom razgovora može automatski uključiti kada slika sa zadnje kamere postane veoma tamna.</string>
+    <string name="release_notes">Odaberite Gemini 4 Live ili GPT-Live-1.2 kao zadani model. Možete sačuvati oba API ključa i poslušati uzorke 48 glasova GPT-Live.\n\nKada sačuvate oba ključa, možete promijeniti model tokom razgovora. Kada se dosegne ograničenje upotrebe, Proactiview pokušava koristiti drugi model. U izvezenu datoteku možete uključiti oba ključa.</string>
     <string name="call_message_open">Napišite poruku</string>
     <string name="call_message">Poruka za Gemini</string>
     <string name="call_message_send">Pošalji</string>

@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google ಹುಡುಕಾಟವನ್ನು ಅನುಮತಿಸಿ</string>
     <string name="api_settings">API ಕೀ</string>
     <string name="key_missing">ಸಂಭಾಷಣೆಯನ್ನು ಪ್ರಾರಂಭಿಸಲು Gemini API ಕೀಯನ್ನು ನಮೂದಿಸಿ.</string>
-    <string name="key_field">Gemini API ಕೀ</string>
+    <string name="key_field">API ಕೀ (Gemini)</string>
     <string name="key_paste">ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ನಿಂದ ಕೀಲಿಯನ್ನು ಅಂಟಿಸಿ</string>
     <string name="key_pasted">ಕೀ ಅಂಟಿಸಲಾಗಿದೆ. ಅದನ್ನು ಇರಿಸಿಕೊಳ್ಳಲು ಉಳಿಸು ಕೀಲಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.</string>
     <string name="key_clipboard_error">ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ನಲ್ಲಿ API ಕೀ ಇಲ್ಲ. Google AI Studio ನಿಂದ ಕೀಲಿಯನ್ನು ನಕಲಿಸಿ ಮತ್ತು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">ಹೊಸತೇನಿದೆ</string>
     <string name="whats_new_version">{0} ನಲ್ಲಿ ಹೊಸದೇನಿದೆ</string>
     <string name="help_voice_examples">"ಈ ಕರೆಯನ್ನು ಕೊನೆಗೊಳಿಸಿ."&#10;"ಈಗ ಫೋಟೋ ತೆಗೆಯಿರಿ."&#10;"ನನ್ನ ಸಂಪೂರ್ಣ ಮುಖವು ಚೌಕಟ್ಟಿನಲ್ಲಿದ್ದಾಗ ಫೋಟೋ ತೆಗೆದುಕೊಳ್ಳಿ."&#10;"ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ತೆಗೆದುಕೊಳ್ಳಿ."&#10;"ಸ್ಕ್ರೀನ್ ಯಾವಾಗ ಬೆಳಗುತ್ತದೆ ಎಂದು ಹೇಳಿ."&#10;"ನಾನು ಅಂತಹದನ್ನು ಎಲ್ಲಿ ಖರೀದಿಸಬಹುದು ಎಂದು ವೆಬ್‌ನಲ್ಲಿ ಹುಡುಕಿ."</string>
-    <string name="release_notes">ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಈಗ Google ಹುಡುಕಾಟವನ್ನು ಅನುಮತಿಸುವುದನ್ನು ಒಳಗೊಂಡಿವೆ. ಈ ಆಯ್ಕೆಯನ್ನು ಆಫ್ ಮಾಡುವುದರಿಂದ ಹೊಸ ಸಂಭಾಷಣೆಗಳಲ್ಲಿ ಪ್ರತ್ಯುತ್ತರಗಳನ್ನು ವೇಗವಾಗಿ ಸ್ವೀಕರಿಸಲು ನಿಮಗೆ ಸಹಾಯ ಮಾಡಬಹುದು.</string>
+    <string name="release_notes">ಡೀಫಾಲ್ಟ್ ಮಾದರಿಯಾಗಿ Gemini 4 Live ಅಥವಾ GPT-Live-1.2 ಆಯ್ಕೆಮಾಡಿ. ಎರಡೂ API ಕೀಲಿಗಳನ್ನು ಉಳಿಸಬಹುದು ಮತ್ತು GPT-Live ನ 48 ಧ್ವನಿಗಳ ಮಾದರಿಗಳನ್ನು ಕೇಳಬಹುದು.&#10;&#10;ಎರಡೂ ಕೀಲಿಗಳನ್ನು ಉಳಿಸಿದ್ದರೆ ಸಂಭಾಷಣೆಯ ನಡುವೆ ಮಾದರಿಯನ್ನು ಬದಲಾಯಿಸಬಹುದು. ಬಳಕೆಯ ಮಿತಿ ತಲುಪಿದರೆ Proactiview ಇನ್ನೊಂದು ಮಾದರಿಯನ್ನು ಪ್ರಯತ್ನಿಸುತ್ತದೆ. ರಫ್ತು ಮಾಡಿದ ಕಡತದಲ್ಲಿ ಎರಡೂ ಕೀಲಿಗಳನ್ನು ಸೇರಿಸಬಹುದು.</string>
     <string name="call_message">Gemini ಗೆ ಸಂದೇಶ</string>
     <string name="call_message_send">ಕಳುಹಿಸು</string>
     <string name="call_message_error">ಸಂದೇಶವನ್ನು ಕಳುಹಿಸಲಾಗಲಿಲ್ಲ.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">ಮಾದರಿಯನ್ನು ಬದಲಿಸಿ</string>
     <string name="model_switched">ಮಾದರಿಯನ್ನು ಬದಲಿಸಲಾಗಿದೆ</string>
     <string name="allow_openai_search">OpenAI ಹುಡುಕಾಟವನ್ನು ಅನುಮತಿಸಿ</string>
+    <string name="release_notes_windows">ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಬಟನ್‌ಗಳನ್ನು Enter ಅಥವಾ Space ಮೂಲಕ ಸಕ್ರಿಯಗೊಳಿಸಿ. ವಿರಾಮದ ಶಾರ್ಟ್‌ಕಟ್ ಅನ್ನು ಮತ್ತೆ ಒತ್ತಿದರೆ ಮೈಕ್ರೊಫೋನ್ ಮತ್ತು ವೀಡಿಯೊ ಹಿಂದಿನ ಸ್ಥಿತಿಗೆ ಮರಳುತ್ತವೆ.</string>
 </resources>

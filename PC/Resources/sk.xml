@@ -17,7 +17,7 @@
     <string name="allow_google_search">Povoliť vyhľadávanie Google</string>
     <string name="api_settings">Kľúč API</string>
     <string name="key_missing">Ak chcete začať konverzáciu, zadajte kľúč Gemini API.</string>
-    <string name="key_field">Kľúč Gemini API</string>
+    <string name="key_field">Kľúč API (Gemini)</string>
     <string name="key_paste">Prilepte kľúč zo schránky</string>
     <string name="key_pasted">Kľúč bol prilepený. Ak chcete kľúč uložiť, vyberte ho.</string>
     <string name="key_clipboard_error">V schránke nie je žiadny kľúč API. Skopírujte kľúč zo Google AI Studio a skúste to znova.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Čo je nové</string>
     <string name="whats_new_version">Čo je nové v {0}</string>
     <string name="help_voice_examples">„Ukonči hovor.“&#10;„Odfoť to teraz.“&#10;„Urob fotku, keď bude celá moja tvár v zábere.“&#10;„Urob snímku obrazovky.“&#10;„Daj mi vedieť, keď sa rozsvieti obrazovka.“&#10;„Nájdi na internete, kde sa dá kúpiť niečo podobné.“</string>
-    <string name="release_notes">Nastavenia teraz zahŕňajú Povoliť vyhľadávanie Google. Vypnutie tejto možnosti vám môže pomôcť rýchlejšie dostávať odpovede v nových konverzáciách.</string>
+    <string name="release_notes">Vyberte Gemini 4 Live alebo GPT-Live-1.2 ako predvolený model. Môžete uložiť oba kľúče API a vypočuť si ukážky 48 hlasov GPT-Live.&#10;&#10;Po uložení oboch kľúčov môžete počas rozhovoru zmeniť model. Pri dosiahnutí limitu používania Proactiview skúsi druhý model. Do exportu môžete zahrnúť oba kľúče.</string>
     <string name="call_message">Správa pre Gemini</string>
     <string name="call_message_send">Odoslať</string>
     <string name="call_message_error">Správu nebolo možné odoslať.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Prepnúť model</string>
     <string name="model_switched">Model bol prepnutý</string>
     <string name="allow_openai_search">Povoliť vyhľadávanie OpenAI</string>
+    <string name="release_notes_windows">Tlačidlá v nastaveniach aktivujte klávesom Enter alebo medzerníkom. Opätovným stlačením skratky na pozastavenie obnovíte predošlý stav mikrofónu a videa.</string>
 </resources>

@@ -16,7 +16,7 @@
     <string name="allow_google_search">Google पर खोजने की अनुमति दें</string>
     <string name="api_settings">API कुंजी</string>
     <string name="key_missing">बातचीत शुरू करने के लिए Gemini API कुंजी डालें।</string>
-    <string name="key_field">Gemini API कुंजी</string>
+    <string name="key_field">API कुंजी (Gemini)</string>
     <string name="key_paste">क्लिपबोर्ड से कुंजी चिपकाएँ</string>
     <string name="key_pasted">कुंजी चिपका दी गई है। इसे रखने के लिए कुंजी सहेजें चुनें।</string>
     <string name="key_clipboard_error">क्लिपबोर्ड में कोई API कुंजी नहीं है। Google AI Studio से कुंजी कॉपी करें और फिर कोशिश करें।</string>
@@ -163,7 +163,7 @@
     <string name="whats_new">नया क्या है</string>
     <string name="whats_new_version">संस्करण {0} में नया क्या है</string>
     <string name="help_voice_examples">“यह कॉल खत्म करो।”&#10;“अभी फ़ोटो लो।”&#10;“जब मेरा पूरा चेहरा फ़्रेम में हो, तब फ़ोटो लो।”&#10;“स्क्रीनशॉट लो।”&#10;“स्क्रीन रोशन हो जाए तो मुझे बताओ।”&#10;“इंटरनेट पर खोजो कि ऐसी चीज़ कहाँ खरीद सकते हैं।”</string>
-    <string name="release_notes">सेटिंग में अब Google पर खोजने की अनुमति देने का विकल्प है। इसे बंद करने से नई बातचीत में जवाब जल्दी मिल सकते हैं।</string>
+    <string name="release_notes">Gemini 4 Live या GPT-Live-1.2 को अपना डिफ़ॉल्ट मॉडल चुनें। आप दोनों API कुंजियाँ सहेज सकते हैं और GPT-Live की 48 आवाज़ों के नमूने सुन सकते हैं।&#10;&#10;दोनों कुंजियाँ सहेजने पर आप बातचीत के दौरान मॉडल बदल सकते हैं। उपयोग सीमा पूरी होने पर Proactiview दूसरा मॉडल आज़माता है। निर्यात फ़ाइल में दोनों कुंजियाँ शामिल की जा सकती हैं।</string>
     <string name="call_message">Gemini के लिए संदेश</string>
     <string name="call_message_send">भेजें</string>
     <string name="call_message_error">संदेश नहीं भेजा जा सका।</string>
@@ -182,4 +182,5 @@
     <string name="switch_model">मॉडल बदलें</string>
     <string name="model_switched">मॉडल बदल गया</string>
     <string name="allow_openai_search">OpenAI पर खोजने की अनुमति दें</string>
+    <string name="release_notes_windows">सेटिंग के बटन Enter या Space से सक्रिय करें। माइक्रोफ़ोन और वीडियो की पिछली स्थिति बहाल करने के लिए रोकने वाला शॉर्टकट फिर से दबाएँ।</string>
 </resources>

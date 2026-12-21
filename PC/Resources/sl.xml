@@ -17,7 +17,7 @@
     <string name="allow_google_search">Dovoli Iskanje Google</string>
     <string name="api_settings">Ključ API</string>
     <string name="key_missing">Vnesite ključ Gemini API, da začnete pogovor.</string>
-    <string name="key_field">Ključ Gemini API</string>
+    <string name="key_field">Ključ API (Gemini)</string>
     <string name="key_paste">Prilepi ključ iz odložišča</string>
     <string name="key_pasted">Ključ prilepljen. Izberite Shrani ključ, da ga obdržite.</string>
     <string name="key_clipboard_error">V odložišču ni ključa API. Kopirajte ključ iz Google AI Studio in poskusite znova.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Kaj je novega</string>
     <string name="whats_new_version">Kaj je novega v {0}</string>
     <string name="help_voice_examples">»Končaj klic.«&#10;»Zdaj posnemi fotografijo.«&#10;»Posnemi fotografijo, ko bo moj obraz v celoti v kadru.«&#10;»Zajemi posnetek zaslona.«&#10;»Povej mi, ko zaslon zasveti.«&#10;»Poišči na spletu, kje lahko kupim kaj podobnega.«</string>
-    <string name="release_notes">Nastavitve zdaj vključujejo Dovoli iskanje Google. Če izklopite to možnost, boste morda hitreje prejemali odgovore v novih pogovorih.</string>
+    <string name="release_notes">Izberite Gemini 4 Live ali GPT-Live-1.2 kot privzeti model. Shranite lahko oba ključa API in poslušate vzorce 48 glasov GPT-Live.&#10;&#10;Ko sta shranjena oba ključa, lahko med pogovorom zamenjate model. Ob doseženi omejitvi uporabe Proactiview poskusi z drugim modelom. Pri izvozu lahko vključite oba ključa.</string>
     <string name="call_message">Sporočilo za Gemini</string>
     <string name="call_message_send">Pošlji</string>
     <string name="call_message_error">Sporočila ni bilo mogoče poslati.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Zamenjaj model</string>
     <string name="model_switched">Model je zamenjan</string>
     <string name="allow_openai_search">Dovoli Iskanje OpenAI</string>
+    <string name="release_notes_windows">Gumbe v nastavitvah aktivirajte s tipko Enter ali preslednico. S ponovnim pritiskom bližnjice za premor obnovite prejšnje stanje mikrofona in videa.</string>
 </resources>

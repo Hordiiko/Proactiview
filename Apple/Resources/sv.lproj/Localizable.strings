@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Prata med Gemini och hör beskrivningar av betydelsefulla förändringar i kamerabilden.";
 "home.no_key" = "Spara din Gemini API-nyckel i Inställningar först.";
-"settings.api_key" = "Gemini API nyckel";
+"settings.api_key" = "API nyckel (Gemini)";
 "settings.save_key" = "Spara API-nyckeln";
 "settings.key_saved" = "API-nyckeln sparades säkert i Keychain.";
 "history.empty" = "Du har inga sparade konversationer än.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API nyckel (OpenAI)";
 "settings.key_use" = "Använd den här nyckeln";
 "call.options" = "Fler konversationskontroller";
+"release_notes" = "Välj Gemini 4 Live eller GPT-Live-1.2 som standardmodell. Du kan spara båda API-nycklarna och lyssna på prov av 48 GPT-Live-röster.\n\nNär båda nycklarna är sparade kan du byta modell under ett samtal. Proactiview provar den andra modellen när användningsgränsen nås. Båda nycklarna kan ingå i exporten.";
+"release_notes_apple" = "Knapparna för direkttranskribering har samma namn som på Android. Inställningar visar den installerade versionen.";

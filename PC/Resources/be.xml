@@ -17,7 +17,7 @@
     <string name="allow_google_search">Дазволіць пошук Google</string>
     <string name="api_settings">Ключ API</string>
     <string name="key_missing">Каб пачаць размову, увядзіце ключ Gemini API.</string>
-    <string name="key_field">Ключ Gemini API</string>
+    <string name="key_field">Ключ API (Gemini)</string>
     <string name="key_paste">Уставіць ключ з буфера абмену</string>
     <string name="key_pasted">Ключ устаўлены. Выберыце Захаваць ключ, каб захаваць яго.</string>
     <string name="key_clipboard_error">У буферы абмену няма ключа API. Скапіруйце ключ з Google AI Studio і паўтарыце спробу.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Што новага</string>
     <string name="whats_new_version">Што новага ў {0}</string>
     <string name="help_voice_examples">«Завяршы размову.»&#10;«Зрабі фота зараз.»&#10;«Зрабі фота, калі ўвесь мой твар будзе ў кадры.»&#10;«Зрабі здымак экрана.»&#10;«Дай знаць, калі экран загарыцца.»&#10;«Пашукай у інтэрнэце, дзе можна купіць нешта падобнае.»</string>
-    <string name="release_notes">Налады цяпер уключаюць Дазволіць пошук Google. Адключэнне гэтай опцыі можа дапамагчы вам хутчэй атрымліваць адказы ў новых размовах.</string>
+    <string name="release_notes">Выберыце Gemini 4 Live або GPT-Live-1.2 як мадэль па змаўчанні. Можна захаваць абодва ключы API і праслухаць узоры 48 галасоў GPT-Live.&#10;&#10;Калі захаваны абодва ключы, мадэль можна змяніць падчас размовы. Калі ліміт выкарыстання вычарпаны, Proactiview паспрабуе іншую мадэль. Абодва ключы можна ўключыць у файл экспарту.</string>
     <string name="call_message">Паведамленне для Gemini</string>
     <string name="call_message_send">Адправіць</string>
     <string name="call_message_error">Паведамленне не можа быць адпраўлена.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Змяніць мадэль</string>
     <string name="model_switched">Мадэль зменена</string>
     <string name="allow_openai_search">Дазволіць пошук OpenAI</string>
+    <string name="release_notes_windows">Кнопкі ў наладах працуюць з Enter і прабелам. Паўторны націск спалучэння клавіш для паўзы вяртае папярэдні стан мікрафона і відэа.</string>
 </resources>

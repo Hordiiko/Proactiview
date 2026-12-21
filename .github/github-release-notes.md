@@ -13,3 +13,4 @@
 ## iPhone, iPad and Mac
 
 - The live transcript controls use the same labels as Android. Settings displays the installed app version.
+- Apple beta builds are distributed through TestFlight. Open your Proactiview invitation in TestFlight to install, or update your existing beta there. [Apple beta installation guide](https://github.com/paoscripts/Proactiview/blob/main/Apple/README.md#install-the-apple-beta)

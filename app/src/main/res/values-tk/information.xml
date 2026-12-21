@@ -11,7 +11,7 @@
     <string name="help_voice">Çagyryş wagtynda ses buýruklary</string>
     <string name="help_voice_examples">\"Bu jaňy bes ediň.\"\n\"Indi surata düşüň\"\n\"Faceüzüm çarçuwada bolanda surata düşüň.\"\n\"Skrinshot alyň.\"\n\"Ekranyň ýakylanda aýdyň.\"\n\"Şuňa meňzeş zady satyn alyp boljak ýerimi internetden gözläň.\"</string>
     <string name="help_voice_light">Elçyrany ýakyň. \"\nElçyrany öçüriň. \"</string>
-    <string name="release_notes">Jaň wagty yzky kameranyň şekili gaty garaňky bolsa, çyra awtomatik ýanyp biler.</string>
+    <string name="release_notes">Gemini 4 Live ýa-da GPT-Live-1.2 modelini deslapky model hökmünde saýlaň. Iki API açaryny hem saklap, GPT-Live-iň 48 sesiniň nusgasyny diňläp bilersiňiz.\n\nIki açar hem saklanan bolsa, söhbetdeşlik wagtynda modeli çalşyp bilersiňiz. Ulanyş çägine ýetilende Proactiview beýleki modeli synap görýär. Eksport faýlyna iki açary hem goşup bolýar.</string>
     <string name="call_message_open">Habar ýazyň</string>
     <string name="call_message">Gemini-e habar</string>
     <string name="call_message_send">Iber</string>

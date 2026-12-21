@@ -18,7 +18,7 @@
     <string name="allow_google_search">Allow Google Search</string>
     <string name="api_settings">API key</string>
     <string name="key_missing">Enter a Gemini API key to start a conversation.</string>
-    <string name="key_field">Gemini API key</string>
+    <string name="key_field">API key (Gemini)</string>
     <string name="key_paste">Paste key from clipboard</string>
     <string name="key_pasted">Key pasted. Select Save key to keep it.</string>
     <string name="key_clipboard_error">There is no API key in the clipboard. Copy the key from Google AI Studio and try again.</string>
@@ -167,7 +167,7 @@
     <string name="whats_new">What’s new</string>
     <string name="whats_new_version">What’s new in {0}</string>
     <string name="help_voice_examples">“End this call.”&#10;“Take a photo now.”&#10;“Take a photo when my whole face is in the frame.”&#10;“Take a screenshot.”&#10;“Tell me when the screen lights up.”&#10;“Search the web for where I can buy something like this.”</string>
-    <string name="release_notes">Settings now includes Allow Google Search. Turning off this option may help you receive replies faster in new conversations.</string>
+    <string name="release_notes">Choose Gemini 4 Live or GPT-Live-1.2 as your default model. You can save both API keys and listen to samples of 48 GPT-Live voices.&#10;&#10;With both keys saved, you can switch models during a call. If you reach a usage limit, Proactiview tries the other model. Exports can include both keys.</string>
     <string name="call_message">Message to Gemini</string>
     <string name="call_message_send">Send</string>
     <string name="call_message_error">The message could not be sent.</string>
@@ -182,4 +182,5 @@
     <string name="switch_model">Switch model</string>
     <string name="model_switched">Model switched</string>
     <string name="allow_openai_search">Allow OpenAI web search</string>
+    <string name="release_notes_windows">Use Enter or Space to activate buttons in Settings. Press the pause shortcut again to restore the previous microphone and video state.</string>
 </resources>

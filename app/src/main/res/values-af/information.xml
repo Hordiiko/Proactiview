@@ -11,7 +11,7 @@
     <string name="help_voice">Stemopdragte tydens \'n oproep</string>
     <string name="help_voice_examples">\"Beëindig hierdie oproep.\"\n\"Neem nou \'n foto.\"\n\"Neem \'n foto wanneer my hele gesig in die raam is.\"\n\"Neem \'n skermskoot.\"\n\"Sê vir my wanneer die skerm lig.\"\n\"Soek op die web waar ek so iets kan koop.\"</string>
     <string name="help_voice_light">“Skakel die flitslig aan.”\n“Skakel die flitslig af.”</string>
-    <string name="release_notes">Die flitslig kan tydens ’n oproep outomaties aanskakel wanneer die agterkamera se beeld baie donker word.</string>
+    <string name="release_notes">Kies Gemini 4 Live of GPT-Live-1.2 as jou verstekmodel. Jy kan albei API-sleutels stoor en na voorbeelde van 48 GPT-Live-stemme luister.\n\nMet albei sleutels kan jy tydens ’n gesprek van model verander. As jy ’n limiet bereik, probeer Proactiview die ander model. Uitvoere kan albei sleutels insluit.</string>
     <string name="call_message_open">Skryf \'n boodskap</string>
     <string name="call_message">Boodskap aan Gemini</string>
     <string name="call_message_send">Stuur</string>

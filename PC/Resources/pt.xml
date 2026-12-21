@@ -16,7 +16,7 @@
     <string name="allow_google_search">Permitir pesquisas no Google</string>
     <string name="api_settings">Chave de API</string>
     <string name="key_missing">Insira uma chave de API do Gemini para iniciar uma conversa.</string>
-    <string name="key_field">Chave de API do Gemini</string>
+    <string name="key_field">Chave de API (Gemini)</string>
     <string name="key_paste">Colar chave da área de transferência</string>
     <string name="key_pasted">Chave colada. Selecione Salvar chave para mantê-la.</string>
     <string name="key_clipboard_error">Não há uma chave de API na área de transferência. Copie a chave do Google AI Studio e tente novamente.</string>
@@ -163,7 +163,7 @@
     <string name="whats_new">Novidades</string>
     <string name="whats_new_version">Novidades da versão {0}</string>
     <string name="help_voice_examples">«Encerre esta chamada.»&#10;«Tire uma foto agora.»&#10;«Tire uma foto quando todo o meu rosto estiver no quadro.»&#10;«Faça uma captura de tela.»&#10;«Avise quando a tela se iluminar.»&#10;«Pesquise na internet onde posso comprar algo assim.»</string>
-    <string name="release_notes">As configurações agora permitem ativar ou desativar as pesquisas no Google. Ao desativar essa opção, você pode receber respostas mais rapidamente em novas conversas.</string>
+    <string name="release_notes">Escolha Gemini 4 Live ou GPT-Live-1.2 como modelo padrão. Você pode salvar as duas chaves de API e ouvir amostras de 48 vozes do GPT-Live.&#10;&#10;Com as duas chaves salvas, você pode trocar de modelo durante uma conversa. Ao atingir um limite de uso, o Proactiview tenta usar o outro modelo. Você pode incluir as duas chaves na exportação.</string>
     <string name="call_message">Mensagem para Gemini</string>
     <string name="call_message_send">Enviar</string>
     <string name="call_message_error">Não foi possível enviar a mensagem.</string>
@@ -182,4 +182,5 @@
     <string name="switch_model">Trocar de modelo</string>
     <string name="model_switched">Modelo trocado</string>
     <string name="allow_openai_search">Permitir pesquisas no OpenAI</string>
+    <string name="release_notes_windows">Use Enter ou Espaço para ativar os botões nas configurações. Pressione o atalho de pausa novamente para restaurar o estado anterior do microfone e do vídeo.</string>
 </resources>

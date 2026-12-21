@@ -13,7 +13,7 @@
     <string name="allow_google_search">Bada izinin Bincike na Google</string>
     <string name="api_settings">Maɓallin API</string>
     <string name="key_missing">Shigar da maɓallin Gemini API don fara magana.</string>
-    <string name="key_field">Maɓallin Gemini API</string>
+    <string name="key_field">Maɓallin API (Gemini)</string>
     <string name="key_paste">Manna maɓalli daga allo</string>
     <string name="key_pasted">Maɓalli ya liƙa.</string>
     <string name="use_api_key">Yi amfani da wannan maɓalli</string>

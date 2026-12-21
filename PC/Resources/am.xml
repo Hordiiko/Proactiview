@@ -17,7 +17,7 @@
     <string name="allow_google_search">ጉግል ፍለጋን ፍቀድ</string>
     <string name="api_settings">API ቁልፍ</string>
     <string name="key_missing">ውይይት ለመጀመር የGemini API ቁልፍ አስገባ።</string>
-    <string name="key_field">Gemini API ቁልፍ</string>
+    <string name="key_field">API ቁልፍ (Gemini)</string>
     <string name="key_paste">ቁልፍን ከቅንጥብ ሰሌዳ ለጥፍ</string>
     <string name="key_pasted">ቁልፍ ተለጠፈ። እሱን ለማቆየት አስቀምጥ ቁልፍን ይምረጡ።</string>
     <string name="key_clipboard_error">በቅንጥብ ሰሌዳው ውስጥ API ቁልፍ የለም። ቁልፉን ከGoogle AI Studio ይቅዱ እና እንደገና ይሞክሩ።</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">ምን አዲስ ነገር አለ</string>
     <string name="whats_new_version">በ{0} ውስጥ ምን አዲስ ነገር አለ?</string>
     <string name="help_voice_examples">"ይህን ጥሪ ጨርስ።"&#10;"አሁን ፎቶ አንሳ"&#10;"ፊቴ በሙሉ ፍሬም ውስጥ ሲሆን ፎቶ አንሳ።"&#10;"ቅጽበታዊ ገጽ እይታ ያንሱ።"&#10;"ስክሪኑ ሲበራ ንገረኝ"&#10;"እንዲህ ያለ ነገር የት እንደምገዛ ድሩን ፈልግ።"</string>
-    <string name="release_notes">ቅንብሮች አሁን Google ፍለጋን ፍቀድን ያካትታል። ይህን አማራጭ ማጥፋት በአዲስ ንግግሮች በፍጥነት ምላሾችን እንዲቀበሉ ሊያግዝዎት ይችላል።</string>
+    <string name="release_notes">Gemini 4 Live ወይም GPT-Live-1.2 እንደ ነባሪ ሞዴል ይምረጡ። ሁለቱንም የAPI ቁልፎች ማስቀመጥና የ48 የGPT-Live ድምፆችን ናሙና ማዳመጥ ይችላሉ።&#10;&#10;ሁለቱም ቁልፎች ከተቀመጡ በንግግር ላይ ሞዴሉን መቀየር ይችላሉ። ገደቡ ሲደርስ Proactiview ሌላውን ሞዴል ይሞክራል። ሁለቱንም ቁልፎች በሚላከው ፋይል ውስጥ ማካተት ይችላሉ።</string>
     <string name="call_message">መልእክት ወደ Gemini</string>
     <string name="call_message_send">ላክ</string>
     <string name="call_message_error">መልእክቱ መላክ አልተቻለም።</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">ሞዴል ቀይር</string>
     <string name="model_switched">ሞዴሉ ተቀይሯል</string>
     <string name="allow_openai_search">OpenAI ፍለጋን ፍቀድ</string>
+    <string name="release_notes_windows">የቅንብሮች አዝራሮችን በEnter ወይም Space ይጠቀሙ። የአፍታ ማቆሚያ አቋራጩን እንደገና ሲጫኑ ማይክሮፎኑና ቪዲዮው ወደ ቀድሞው ሁኔታ ይመለሳሉ።</string>
 </resources>

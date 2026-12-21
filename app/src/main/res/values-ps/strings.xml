@@ -13,7 +13,7 @@
     <string name="allow_google_search">د ګوګل لټون ته اجازه ورکړئ</string>
     <string name="api_settings">API کیلي</string>
     <string name="key_missing">د خبرو اترو پیل کولو لپاره Gemini API کیلي دننه کړئ.</string>
-    <string name="key_field">Gemini API کیلي</string>
+    <string name="key_field">API کیلي (Gemini)</string>
     <string name="key_paste">د کلپ بورډ څخه کیلي پیسټ کړئ</string>
     <string name="key_pasted">کیلي پېسټ شوه.</string>
     <string name="use_api_key">دا کیلي وکاروئ</string>

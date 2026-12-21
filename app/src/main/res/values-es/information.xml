@@ -11,7 +11,7 @@
     <string name="help_voice">Comandos de voz durante una llamada</string>
     <string name="help_voice_examples">«Termina esta llamada».\n«Haz una foto ahora».\n«Haz una foto cuando aparezca toda mi cara».\n«Haz una captura de pantalla».\n«Avísame cuando se ilumine la pantalla».\n«Busca en Internet dónde puedo comprar algo así».</string>
     <string name="help_voice_light">«Enciende la linterna».\n«Apaga la linterna».</string>
-    <string name="release_notes">La linterna puede encenderse automáticamente durante una llamada cuando la imagen de la cámara trasera se oscurece mucho.</string>
+    <string name="release_notes">Elige Gemini 4 Live o GPT-Live-1.2 como modelo predeterminado. Puedes guardar ambas claves de API y escuchar muestras de 48 voces de GPT-Live.\n\nCon ambas claves guardadas, puedes cambiar de modelo durante una conversación. Al alcanzar un límite de uso, Proactiview prueba el otro modelo. La exportación puede incluir las dos claves.</string>
     <string name="call_message_open">Escribir un mensaje</string>
     <string name="call_message">Mensaje para Gemini</string>
     <string name="call_message_send">Enviar</string>

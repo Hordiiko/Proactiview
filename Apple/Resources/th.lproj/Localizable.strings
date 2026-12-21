@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "พูดคุยกับ Gemini และฟังคำอธิบายการเปลี่ยนแปลงที่สำคัญของภาพจากกล้อง";
 "home.no_key" = "บันทึกคีย์ Gemini API ของคุณในการตั้งค่าก่อน";
-"settings.api_key" = "คีย์ Gemini API";
+"settings.api_key" = "กุญแจ API (Gemini)";
 "settings.save_key" = "บันทึกคีย์ API";
 "settings.key_saved" = "คีย์ API ได้รับการบันทึกอย่างปลอดภัยใน Keychain";
 "history.empty" = "คุณยังไม่มีการสนทนาที่บันทึกไว้";
@@ -171,3 +171,5 @@
 "openai_api_key" = "กุญแจ API (OpenAI)";
 "settings.key_use" = "ใช้คีย์นี้";
 "call.options" = "การควบคุมการสนทนาเพิ่มเติม";
+"release_notes" = "เลือก Gemini 4 Live หรือ GPT-Live-1.2 เป็นโมเดลเริ่มต้น คุณบันทึกคีย์ API ได้ทั้งสองคีย์และฟังตัวอย่างเสียง GPT-Live ได้ 48 เสียง\n\nเมื่อบันทึกคีย์ทั้งสองแล้ว คุณสามารถสลับโมเดลระหว่างสนทนาได้ เมื่อถึงขีดจำกัดการใช้งาน Proactiview จะลองใช้โมเดลอีกตัว คุณสามารถรวมทั้งสองคีย์ไว้ในไฟล์ส่งออกได้";
+"release_notes_apple" = "ปุ่มถอดเสียงสดใช้ชื่อเดียวกับบน Android เวอร์ชันที่ติดตั้งจะแสดงในการตั้งค่า";

@@ -13,7 +13,7 @@
     <string name="allow_google_search">Destûrê bide Lêgerîna Google</string>
     <string name="api_settings">API key</string>
     <string name="key_missing">Bişkojek Gemini API têkevin da ku danûstendinê dest pê bikin.</string>
-    <string name="key_field">Mifteya API ya Gemini</string>
+    <string name="key_field">API key (Gemini)</string>
     <string name="key_paste">Bişkojka ji clipboardê bixin</string>
     <string name="key_pasted">Kilîda pêçayî.</string>
     <string name="use_api_key">Vê kilîlê bi kar bîne</string>

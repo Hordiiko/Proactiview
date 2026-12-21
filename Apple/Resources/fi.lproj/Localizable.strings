@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Keskustele Gemini:n kanssa ja kuule kuvauksia merkittävistä muutoksista kamerakuvassa.";
 "home.no_key" = "Tallenna Gemini API -avain ensin asetuksiin.";
-"settings.api_key" = "Gemini API avain";
+"settings.api_key" = "API avain (Gemini)";
 "settings.save_key" = "Tallenna API-avain";
 "settings.key_saved" = "API-avain on tallennettu turvallisesti Keychain-kansioon.";
 "history.empty" = "Sinulla ei ole vielä tallennettuja keskusteluja.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API avain (OpenAI)";
 "settings.key_use" = "Käytä tätä avainta";
 "call.options" = "Lisää keskustelun ohjausta";
+"release_notes" = "Valitse oletusmalliksi Gemini 4 Live tai GPT-Live-1.2. Voit tallentaa molemmat API-avaimet ja kuunnella näytteitä 48 GPT-Live-äänestä.\n\nKun molemmat avaimet on tallennettu, voit vaihtaa mallia kesken puhelun. Käyttörajan täyttyessä Proactiview kokeilee toista mallia. Molemmat avaimet voi sisällyttää vientitiedostoon.";
+"release_notes_apple" = "Reaaliaikaisen litteroinnin painikkeet on nimetty kuten Androidissa. Asetuksissa näkyy asennettu versio.";

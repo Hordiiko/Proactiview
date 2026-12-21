@@ -17,7 +17,7 @@
     <string name="allow_google_search">Luba Google'i otsing</string>
     <string name="api_settings">API võti</string>
     <string name="key_missing">Vestluse alustamiseks sisestage võti Gemini API.</string>
-    <string name="key_field">Võti Gemini API</string>
+    <string name="key_field">API võti (Gemini)</string>
     <string name="key_paste">Kleepige võti lõikelaualt</string>
     <string name="key_pasted">Võti kleebitud. Selle säilitamiseks valige Salvesta võti.</string>
     <string name="key_clipboard_error">Lõikepuhvril pole võtit API. Kopeerige võti Google AI Studio-st ja proovige uuesti.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Mis on uut</string>
     <string name="whats_new_version">Mis on {0} uut?</string>
     <string name="help_voice_examples">„Lõpeta kõne.“&#10;„Tee kohe foto.“&#10;„Tee foto, kui kogu mu nägu on kaadris.“&#10;„Tee ekraanipilt.“&#10;„Anna teada, kui ekraan süttib.“&#10;„Otsi veebist, kust ma saaksin midagi sarnast osta.“</string>
-    <string name="release_notes">Seaded hõlmavad nüüd Google'i otsingu lubamist. Selle valiku väljalülitamine võib aidata teil uutes vestlustes kiiremini vastuseid saada.</string>
+    <string name="release_notes">Vali vaikemudeliks Gemini 4 Live või GPT-Live-1.2. Saad salvestada mõlemad API-võtmed ja kuulata 48 GPT-Live’i hääle näidiseid.&#10;&#10;Kui mõlemad võtmed on salvestatud, saad vestluse ajal mudelit vahetada. Kasutuspiirangu täitumisel proovib Proactiview teist mudelit. Ekspordifaili saab lisada mõlemad võtmed.</string>
     <string name="call_message">Sõnum aadressile Gemini</string>
     <string name="call_message_send">Saada</string>
     <string name="call_message_error">Sõnumit ei saanud saata.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Vaheta mudelit</string>
     <string name="model_switched">Mudel vahetatud</string>
     <string name="allow_openai_search">Luba OpenAI'i otsing</string>
+    <string name="release_notes_windows">Seadete nupud töötavad sisestus- ja tühikuklahviga. Pausi kiirklahvi uuesti vajutades taastad mikrofoni ja video eelmise oleku.</string>
 </resources>

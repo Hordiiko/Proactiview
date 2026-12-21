@@ -17,7 +17,7 @@
     <string name="allow_google_search">Leisti „Google“ paiešką</string>
     <string name="api_settings">API raktas</string>
     <string name="key_missing">Norėdami pradėti pokalbį, įveskite raktą Gemini API.</string>
-    <string name="key_field">Gemini API raktas</string>
+    <string name="key_field">API raktas (Gemini)</string>
     <string name="key_paste">Įklijuokite raktą iš mainų srities</string>
     <string name="key_pasted">Raktas įklijuotas. Pasirinkite Išsaugoti raktą, kad jį išsaugotumėte.</string>
     <string name="key_clipboard_error">Iškarpinėje nėra rakto API. Nukopijuokite raktą iš Google AI Studio ir bandykite dar kartą.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Kas naujo</string>
     <string name="whats_new_version">Kas naujo {0}</string>
     <string name="help_voice_examples">„Baik skambutį.“&#10;„Nufotografuok dabar.“&#10;„Nufotografuok, kai kadre bus visas mano veidas.“&#10;„Padaryk ekrano nuotrauką.“&#10;„Pranešk, kai ekranas įsijungs.“&#10;„Paieškok internete, kur galėčiau nusipirkti ką nors panašaus.“</string>
-    <string name="release_notes">Dabar nustatymuose yra „Leisti „Google“ paiešką. Išjungę šią parinktį galite greičiau gauti atsakymus naujuose pokalbiuose.</string>
+    <string name="release_notes">Pasirinkite „Gemini 4 Live“ arba „GPT-Live-1.2“ kaip numatytąjį modelį. Galite išsaugoti abu API raktus ir pasiklausyti 48 „GPT-Live“ balsų pavyzdžių.&#10;&#10;Išsaugoję abu raktus galite pakeisti modelį pokalbio metu. Pasiekus naudojimo ribą, „Proactiview“ išbando kitą modelį. Į eksportuojamą failą galima įtraukti abu raktus.</string>
     <string name="call_message">Pranešimas Gemini</string>
     <string name="call_message_send">Siųsti</string>
     <string name="call_message_error">Pranešimo išsiųsti nepavyko.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Keisti modelį</string>
     <string name="model_switched">Modelis pakeistas</string>
     <string name="allow_openai_search">Leisti „OpenAI“ paiešką</string>
+    <string name="release_notes_windows">Nustatymų mygtukus aktyvinkite klavišu „Enter“ arba tarpo klavišu. Dar kartą paspaudus pristabdymo spartųjį klavišą atkuriama ankstesnė mikrofono ir vaizdo būsena.</string>
 </resources>

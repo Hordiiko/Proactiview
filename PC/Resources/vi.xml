@@ -17,7 +17,7 @@
     <string name="allow_google_search">Cho phép Google Tìm kiếm</string>
     <string name="api_settings">Phím API</string>
     <string name="key_missing">Nhập khóa Gemini API để bắt đầu cuộc trò chuyện.</string>
-    <string name="key_field">Phím Gemini API</string>
+    <string name="key_field">Phím API (Gemini)</string>
     <string name="key_paste">Dán khóa từ bảng nhớ tạm</string>
     <string name="key_pasted">Đã dán chìa khóa. Chọn Lưu khóa để giữ nó.</string>
     <string name="key_clipboard_error">Không có khóa API trong bảng ghi tạm. Sao chép khóa từ Google AI Studio và thử lại.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Có gì mới</string>
     <string name="whats_new_version">Có gì mới trong {0}</string>
     <string name="help_voice_examples">“Kết thúc cuộc gọi này.”&#10;“Chụp ảnh ngay bây giờ.”&#10;“Chụp ảnh khi cả khuôn mặt tôi nằm trong khung hình.”&#10;“Chụp ảnh màn hình.”&#10;“Báo cho tôi khi màn hình sáng lên.”&#10;“Tìm trên mạng xem tôi có thể mua đồ tương tự ở đâu.”</string>
-    <string name="release_notes">Cài đặt hiện bao gồm Cho phép Google Tìm kiếm. Tắt tùy chọn này có thể giúp bạn nhận được câu trả lời nhanh hơn trong các cuộc trò chuyện mới.</string>
+    <string name="release_notes">Chọn Gemini 4 Live hoặc GPT-Live-1.2 làm mô hình mặc định. Bạn có thể lưu cả hai khóa API và nghe mẫu của 48 giọng GPT-Live.&#10;&#10;Sau khi lưu cả hai khóa, bạn có thể đổi mô hình giữa cuộc trò chuyện. Khi chạm giới hạn sử dụng, Proactiview sẽ thử mô hình còn lại. Bạn có thể đưa cả hai khóa vào tệp xuất.</string>
     <string name="call_message">Tin nhắn tới Gemini</string>
     <string name="call_message_send">Gửi</string>
     <string name="call_message_error">Tin nhắn không thể được gửi đi.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Chuyển mô hình</string>
     <string name="model_switched">Đã chuyển mô hình</string>
     <string name="allow_openai_search">Cho phép OpenAI Tìm kiếm</string>
+    <string name="release_notes_windows">Dùng Enter hoặc phím cách để kích hoạt các nút trong Cài đặt. Bấm lại phím tắt tạm dừng để khôi phục trạng thái trước đó của micrô và video.</string>
 </resources>

@@ -17,7 +17,7 @@
     <string name="allow_google_search">Povolit vyhledávání Google</string>
     <string name="api_settings">Klíč API</string>
     <string name="key_missing">Pro zahájení konverzace zadejte klíč Gemini API.</string>
-    <string name="key_field">Klíč Gemini API</string>
+    <string name="key_field">Klíč API (Gemini)</string>
     <string name="key_paste">Vložte klíč ze schránky</string>
     <string name="key_pasted">Klíč vložen. Chcete-li klíč uložit, vyberte jej.</string>
     <string name="key_clipboard_error">Ve schránce není žádný klíč API. Zkopírujte klíč ze Google AI Studio a zkuste to znovu.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Co je nového</string>
     <string name="whats_new_version">Co je nového v {0}</string>
     <string name="help_voice_examples">„Ukonči hovor.“&#10;„Vyfoť to teď.“&#10;„Pořiď fotku, až bude celý můj obličej v záběru.“&#10;„Pořiď snímek obrazovky.“&#10;„Dej mi vědět, až se rozsvítí obrazovka.“&#10;„Najdi na internetu, kde se dá koupit něco podobného.“</string>
-    <string name="release_notes">Nastavení nyní zahrnuje Povolit vyhledávání Google. Vypnutí této možnosti vám může pomoci rychleji přijímat odpovědi v nových konverzacích.</string>
+    <string name="release_notes">Vyberte Gemini 4 Live nebo GPT-Live-1.2 jako výchozí model. Můžete uložit oba klíče API a poslechnout si ukázky 48 hlasů GPT-Live.&#10;&#10;Po uložení obou klíčů můžete během hovoru přepnout model. Po dosažení limitu využití Proactiview zkusí druhý model. Při exportu lze zahrnout oba klíče.</string>
     <string name="call_message">Zpráva pro Gemini</string>
     <string name="call_message_send">Poslat</string>
     <string name="call_message_error">Zprávu nebylo možné odeslat.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Přepnout model</string>
     <string name="model_switched">Model byl přepnut</string>
     <string name="allow_openai_search">Povolit vyhledávání OpenAI</string>
+    <string name="release_notes_windows">Tlačítka v nastavení aktivujete Enterem nebo mezerníkem. Opětovný stisk zkratky pro pozastavení obnoví předchozí stav mikrofonu a videa.</string>
 </resources>

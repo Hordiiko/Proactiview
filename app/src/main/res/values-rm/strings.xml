@@ -13,7 +13,7 @@
     <string name="allow_google_search">Permetter la tschertga da Google</string>
     <string name="api_settings">Clav API</string>
     <string name="key_missing">Endatai ina clav Gemini API per lantschar ina conversaziun.</string>
-    <string name="key_field">Clav Gemini API</string>
+    <string name="key_field">Clav API (Gemini)</string>
     <string name="key_paste">Inserir la clav da l’archiv provisoric.</string>
     <string name="key_pasted">La clav è vegnida incollada.</string>
     <string name="use_api_key">Duvrar questa clav</string>

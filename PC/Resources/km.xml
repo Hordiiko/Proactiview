@@ -17,7 +17,7 @@
     <string name="allow_google_search">អនុញ្ញាតឱ្យ Google ស្វែងរក</string>
     <string name="api_settings">គ្រាប់ចុច API</string>
     <string name="key_missing">បញ្ចូលលេខកូដ Gemini API ដើម្បីចាប់ផ្តើមការសន្ទនា។</string>
-    <string name="key_field">គ្រាប់ចុច Gemini API</string>
+    <string name="key_field">គ្រាប់ចុច API (Gemini)</string>
     <string name="key_paste">បិទភ្ជាប់គន្លឹះពីក្តារតម្បៀតខ្ទាស់</string>
     <string name="key_pasted">គ្រាប់ចុចបិទភ្ជាប់។ ជ្រើសរើសគ្រាប់ចុចរក្សាទុកដើម្បីរក្សាវា។</string>
     <string name="key_clipboard_error">មិនមានគ្រាប់ចុច API នៅក្នុងក្ដារតម្បៀតខ្ទាស់ទេ។ ចម្លងគន្លឹះពី Google AI Studio ហើយព្យាយាមម្តងទៀត។</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">តើមានអ្វីថ្មី។</string>
     <string name="whats_new_version">តើមានអ្វីថ្មីនៅក្នុង {0}</string>
     <string name="help_voice_examples">"បញ្ចប់ការហៅទូរសព្ទនេះ។"&#10;"ថតរូបឥឡូវនេះ។"&#10;"ថតរូបពេលមុខរបស់ខ្ញុំទាំងមូលនៅក្នុងស៊ុម។"&#10;"ថតរូបអេក្រង់។"&#10;"ប្រាប់ខ្ញុំនៅពេលអេក្រង់ភ្លឺ។"&#10;"ស្វែងរកគេហទំព័រសម្រាប់កន្លែងដែលខ្ញុំអាចទិញរបស់បែបនេះ។"</string>
-    <string name="release_notes">ឥឡូវនេះការកំណត់រួមបញ្ចូល អនុញ្ញាតការស្វែងរកតាម Google ។ ការបិទជម្រើសនេះអាចជួយឱ្យអ្នកទទួលបានការឆ្លើយតបលឿនជាងមុននៅក្នុងការសន្ទនាថ្មី។</string>
+    <string name="release_notes">ជ្រើស Gemini 4 Live ឬ GPT-Live-1.2 ជាម៉ូដែលលំនាំដើម។ អ្នកអាចរក្សាទុកសោ API ទាំងពីរ និងស្ដាប់សំឡេងគំរូ GPT-Live ចំនួន 48។&#10;&#10;បើរក្សាទុកសោទាំងពីរ អ្នកអាចប្ដូរម៉ូដែលពេលកំពុងសន្ទនា។ ពេលដល់កម្រិតប្រើប្រាស់ Proactiview នឹងសាកល្បងម៉ូដែលមួយទៀត។ អ្នកអាចបញ្ចូលសោទាំងពីរក្នុងឯកសារនាំចេញ។</string>
     <string name="call_message">សារទៅ Gemini</string>
     <string name="call_message_send">ផ្ញើ</string>
     <string name="call_message_error">សារមិនអាចផ្ញើបានទេ។</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">ប្ដូរម៉ូដែល</string>
     <string name="model_switched">បានប្ដូរម៉ូដែល</string>
     <string name="allow_openai_search">អនុញ្ញាតឱ្យ OpenAI ស្វែងរក</string>
+    <string name="release_notes_windows">ប្រើ Enter ឬ Space ដើម្បីចុចប៊ូតុងក្នុងការកំណត់។ ចុចផ្លូវកាត់ផ្អាកម្តងទៀត ដើម្បីស្តារស្ថានភាពមីក្រូហ្វូន និងវីដេអូដូចមុន។</string>
 </resources>

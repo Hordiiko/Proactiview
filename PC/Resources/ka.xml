@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google Search-ის დაშვება</string>
     <string name="api_settings">API გასაღები</string>
     <string name="key_missing">Შეიყვანეთ Gemini API გასაღები საუბრის დასაწყებად.</string>
-    <string name="key_field">Gemini API გასაღები</string>
+    <string name="key_field">API გასაღები (Gemini)</string>
     <string name="key_paste">Ჩასვით გასაღები ბუფერიდან</string>
     <string name="key_pasted">Გასაღები ჩასმულია. აირჩიეთ Save გასაღები მის შესანახად.</string>
     <string name="key_clipboard_error">Ბუფერში API გასაღები არ არის. დააკოპირეთ გასაღები Google AI Studio-დან და სცადეთ ხელახლა.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Რა არის ახალი</string>
     <string name="whats_new_version">Რა არის ახალი {0}-ში</string>
     <string name="help_voice_examples">"დაასრულეთ ეს ზარი."&#10;"ახლავე გადაიღე ფოტო."&#10;"გადაიღე ფოტო, როცა მთელი ჩემი სახე ჩარჩოშია."&#10;"სკრინშოტის გადაღება."&#10;"მითხარი, როცა ეკრანი ანათებს."&#10;"მოძებნე ინტერნეტში, სადაც შემიძლია ვიყიდო მსგავსი რამ."</string>
-    <string name="release_notes">Პარამეტრები ახლა მოიცავს Google Search-ის დაშვებას. ამ პარამეტრის გამორთვა დაგეხმარებათ უფრო სწრაფად მიიღოთ პასუხები ახალ საუბრებში.</string>
+    <string name="release_notes">ნაგულისხმევ მოდელად აირჩიეთ Gemini 4 Live ან GPT-Live-1.2. შეგიძლიათ შეინახოთ ორივე API გასაღები და მოისმინოთ GPT-Live-ის 48 ხმის ნიმუში.&#10;&#10;ორივე გასაღების შენახვის შემდეგ მოდელის შეცვლა საუბრის დროსაც შეგიძლიათ. გამოყენების ლიმიტის მიღწევისას Proactiview მეორე მოდელს ცდის. ექსპორტირებულ ფაილში შეგიძლიათ ორივე გასაღები ჩართოთ.</string>
     <string name="call_message">Შეტყობინება Gemini-ს</string>
     <string name="call_message_send">Გაგზავნა</string>
     <string name="call_message_error">Შეტყობინების გაგზავნა ვერ მოხერხდა.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">მოდელის შეცვლა</string>
     <string name="model_switched">მოდელი შეიცვალა</string>
     <string name="allow_openai_search">OpenAI Search-ის დაშვება</string>
+    <string name="release_notes_windows">პარამეტრების ღილაკები გაააქტიურეთ Enter-ით ან გამოტოვების კლავიშით. პაუზის მალსახმობზე ხელახლა დაჭერა მიკროფონისა და ვიდეოს წინა მდგომარეობას აღადგენს.</string>
 </resources>

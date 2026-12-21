@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google தேடலை அனுமதிக்கவும்</string>
     <string name="api_settings">API விசை</string>
     <string name="key_missing">உரையாடலைத் தொடங்க Gemini API விசையை உள்ளிடவும்.</string>
-    <string name="key_field">Gemini API விசை</string>
+    <string name="key_field">API விசை (Gemini)</string>
     <string name="key_paste">கிளிப்போர்டிலிருந்து விசையை ஒட்டவும்</string>
     <string name="key_pasted">விசை ஒட்டப்பட்டது. அதை வைத்திருக்க சேமி விசையைத் தேர்ந்தெடுக்கவும்.</string>
     <string name="key_clipboard_error">கிளிப்போர்டில் API விசை இல்லை. Google AI Studio இலிருந்து விசையை நகலெடுத்து மீண்டும் முயற்சிக்கவும்.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">புதியது என்ன</string>
     <string name="whats_new_version">{0} இல் புதிதாக என்ன இருக்கிறது</string>
     <string name="help_voice_examples">"இந்த அழைப்பை முடிக்கவும்."&#10;"இப்போது புகைப்படம் எடு."&#10;"எனது முழு முகமும் சட்டத்தில் இருக்கும்போது புகைப்படம் எடு."&#10;"ஸ்கிரீன்ஷாட் எடு."&#10;"திரை ஒளிரும் போது சொல்லுங்கள்."&#10;"இது போன்ற ஒன்றை நான் எங்கே வாங்க முடியும் என்று இணையத்தில் தேடவும்."</string>
-    <string name="release_notes">அமைப்புகளில் இப்போது Google தேடலை அனுமதியுங்கள். இந்த விருப்பத்தை முடக்குவது புதிய உரையாடல்களில் விரைவாக பதில்களைப் பெற உதவும்.</string>
+    <string name="release_notes">இயல்புநிலை மாதிரியாக Gemini 4 Live அல்லது GPT-Live-1.2 ஐத் தேர்வுசெய்யுங்கள். இரு API விசைகளையும் சேமித்து, GPT-Live இன் 48 குரல் மாதிரிகளைக் கேட்கலாம்.&#10;&#10;இரு விசைகளும் சேமிக்கப்பட்டிருந்தால் உரையாடலின் போதே மாதிரியை மாற்றலாம். பயன்பாட்டு வரம்பை அடைந்தால் Proactiview மற்ற மாதிரியை முயற்சிக்கும். ஏற்றுமதிக் கோப்பில் இரு விசைகளையும் சேர்க்கலாம்.</string>
     <string name="call_message">Gemini க்கு செய்தி அனுப்பவும்</string>
     <string name="call_message_send">அனுப்பு</string>
     <string name="call_message_error">செய்தியை அனுப்ப முடியவில்லை.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">மாதிரியை மாற்று</string>
     <string name="model_switched">மாதிரி மாற்றப்பட்டது</string>
     <string name="allow_openai_search">OpenAI தேடலை அனுமதிக்கவும்</string>
+    <string name="release_notes_windows">அமைப்புகளில் உள்ள பொத்தான்களை இயக்க Enter அல்லது Space ஐப் பயன்படுத்துங்கள். இடைநிறுத்தக் குறுக்குவழியை மீண்டும் அழுத்தினால் ஒலிவாங்கியும் காணொளியும் முந்தைய நிலைக்குத் திரும்பும்.</string>
 </resources>

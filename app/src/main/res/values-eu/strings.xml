@@ -13,7 +13,7 @@
     <string name="allow_google_search">Baimendu Google Bilaketa</string>
     <string name="api_settings">API tekla</string>
     <string name="key_missing">Sartu Gemini API tekla bat elkarrizketa hasteko.</string>
-    <string name="key_field">Gemini API giltza</string>
+    <string name="key_field">API tekla (Gemini)</string>
     <string name="key_paste">Itsatsi tekla arbeletik</string>
     <string name="key_pasted">Gakoa itsatsi da.</string>
     <string name="use_api_key">Erabili gako hau</string>

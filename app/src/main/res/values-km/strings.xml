@@ -13,7 +13,7 @@
     <string name="allow_google_search">អនុញ្ញាតឱ្យ Google ស្វែងរក</string>
     <string name="api_settings">គ្រាប់ចុច API</string>
     <string name="key_missing">បញ្ចូលលេខកូដ Gemini API ដើម្បីចាប់ផ្តើមការសន្ទនា។</string>
-    <string name="key_field">គ្រាប់ចុច Gemini API</string>
+    <string name="key_field">គ្រាប់ចុច API (Gemini)</string>
     <string name="key_paste">បិទភ្ជាប់គន្លឹះពីក្តារតម្បៀតខ្ទាស់</string>
     <string name="key_pasted">បានបិទភ្ជាប់សោ។</string>
     <string name="use_api_key">ប្រើសោនេះ</string>

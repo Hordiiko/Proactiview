@@ -17,7 +17,7 @@
     <string name="allow_google_search">Dopusti Google pretraživanje</string>
     <string name="api_settings">Ključ API</string>
     <string name="key_missing">Unesite ključ Gemini API za početak razgovora.</string>
-    <string name="key_field">Gemini API ključ</string>
+    <string name="key_field">Ključ API (Gemini)</string>
     <string name="key_paste">Zalijepi ključ iz međuspremnika</string>
     <string name="key_pasted">Ključ zalijepljen. Odaberite Spremi ključ da biste ga zadržali.</string>
     <string name="key_clipboard_error">U međuspremniku nema ključa API. Kopirajte ključ iz Google AI Studio i pokušajte ponovno.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Što je novo</string>
     <string name="whats_new_version">Što je novo u {0}</string>
     <string name="help_voice_examples">„Završi poziv.”&#10;„Fotografiraj sada.”&#10;„Fotografiraj kad mi cijelo lice bude u kadru.”&#10;„Napravi snimku zaslona.”&#10;„Javi mi kad se zaslon upali.”&#10;„Potraži na internetu gdje mogu kupiti nešto slično.”</string>
-    <string name="release_notes">Postavke sada uključuju Dopusti Google pretraživanje. Isključivanje ove opcije može vam pomoći da brže primate odgovore u novim razgovorima.</string>
+    <string name="release_notes">Odaberite Gemini 4 Live ili GPT-Live-1.2 kao zadani model. Možete spremiti oba API ključa i poslušati uzorke 48 glasova GPT-Live.&#10;&#10;Uz oba spremljena ključa možete promijeniti model tijekom razgovora. Kad se dosegne ograničenje upotrebe, Proactiview pokušava s drugim modelom. Izvoz može obuhvatiti oba ključa.</string>
     <string name="call_message">Poruka za Gemini</string>
     <string name="call_message_send">Poslati</string>
     <string name="call_message_error">Poruka nije mogla biti poslana.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Promijeni model</string>
     <string name="model_switched">Model je promijenjen</string>
     <string name="allow_openai_search">Dopusti OpenAI pretraživanje</string>
+    <string name="release_notes_windows">Gumbe u postavkama aktivirajte tipkama Enter ili razmaknicom. Ponovno pritisnite prečac za pauzu da biste vratili prethodno stanje mikrofona i videa.</string>
 </resources>

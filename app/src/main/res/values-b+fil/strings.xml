@@ -13,7 +13,7 @@
     <string name="allow_google_search">Payagan ang Google Search</string>
     <string name="api_settings">API key</string>
     <string name="key_missing">Maglagay ng Gemini API key para magsimula ng pag-uusap.</string>
-    <string name="key_field">Susi ng Gemini API</string>
+    <string name="key_field">API key (Gemini)</string>
     <string name="key_paste">I-paste ang key mula sa clipboard</string>
     <string name="key_pasted">Na-paste ang susi.</string>
     <string name="use_api_key">Gamitin ang susi na ito</string>

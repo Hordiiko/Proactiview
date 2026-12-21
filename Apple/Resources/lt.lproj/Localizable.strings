@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Kalbėkite su Gemini ir išgirskite reikšmingų fotoaparato vaizdo pokyčių aprašymus.";
 "home.no_key" = "Pirmiausia išsaugokite savo Gemini API raktą nustatymuose.";
-"settings.api_key" = "Gemini API raktas";
+"settings.api_key" = "API raktas (Gemini)";
 "settings.save_key" = "Išsaugokite API raktą";
 "settings.key_saved" = "Raktas API buvo saugiai išsaugotas Keychain.";
 "history.empty" = "Dar neturite išsaugotų pokalbių.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API raktas (OpenAI)";
 "settings.key_use" = "Naudoti šį raktą";
 "call.options" = "Daugiau pokalbio valdiklių";
+"release_notes" = "Pasirinkite „Gemini 4 Live“ arba „GPT-Live-1.2“ kaip numatytąjį modelį. Galite išsaugoti abu API raktus ir pasiklausyti 48 „GPT-Live“ balsų pavyzdžių.\n\nIšsaugoję abu raktus galite pakeisti modelį pokalbio metu. Pasiekus naudojimo ribą, „Proactiview“ išbando kitą modelį. Į eksportuojamą failą galima įtraukti abu raktus.";
+"release_notes_apple" = "Tiesioginės transkripcijos mygtukai pavadinti taip pat kaip „Android“. Nustatymuose rodoma įdiegta versija.";

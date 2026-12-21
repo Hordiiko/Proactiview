@@ -17,7 +17,7 @@
     <string name="allow_google_search">אפשר חיפוש Google</string>
     <string name="api_settings">מפתח API</string>
     <string name="key_missing">הזן מפתח Gemini API כדי להתחיל שיחה.</string>
-    <string name="key_field">מפתח Gemini API</string>
+    <string name="key_field">מפתח API (Gemini)</string>
     <string name="key_paste">הדבק מקש מהלוח</string>
     <string name="key_pasted">המפתח הודבק. בחר מקש שמור כדי לשמור אותו.</string>
     <string name="key_clipboard_error">אין מפתח API בלוח. העתק את המפתח מ-Google AI Studio ונסה שוב.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">מה חדש</string>
     <string name="whats_new_version">מה חדש ב-{0}</string>
     <string name="help_voice_examples">“סיים את השיחה.”&#10;“צלם עכשיו.”&#10;“צלם כשכל הפנים שלי בתמונה.”&#10;“צלם את המסך.”&#10;“תגיד לי כשהמסך נדלק.”&#10;“חפש באינטרנט איפה אפשר לקנות משהו כזה.”</string>
-    <string name="release_notes">ההגדרות כוללות כעת אפשר חיפוש Google. כיבוי אפשרות זו עשוי לעזור לך לקבל תשובות מהר יותר בשיחות חדשות.</string>
+    <string name="release_notes">בחרו ב־Gemini 4 Live או ב־GPT-Live-1.2 כמודל ברירת המחדל. אפשר לשמור את שני מפתחות ה־API ולהאזין לדוגמאות של 48 קולות של GPT-Live.&#10;&#10;לאחר שמירת שני המפתחות אפשר להחליף מודל במהלך שיחה. כשמגיעים למגבלת השימוש, Proactiview מנסה להשתמש במודל השני. אפשר לכלול את שני המפתחות בקובץ הייצוא.</string>
     <string name="call_message">הודעה ל-Gemini</string>
     <string name="call_message_send">לִשְׁלוֹחַ</string>
     <string name="call_message_error">לא ניתן היה לשלוח את ההודעה.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">החלפת מודל</string>
     <string name="model_switched">המודל הוחלף</string>
     <string name="allow_openai_search">אפשר חיפוש OpenAI</string>
+    <string name="release_notes_windows">השתמשו ב־Enter או במקש הרווח כדי להפעיל לחצנים בהגדרות. לחצו שוב על קיצור ההשהיה כדי לשחזר את המצב הקודם של המיקרופון והווידאו.</string>
 </resources>

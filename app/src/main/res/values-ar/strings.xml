@@ -13,7 +13,7 @@
     <string name="allow_google_search">السماح بالبحث في Google</string>
     <string name="api_settings">مفتاح واجهة برمجة التطبيقات</string>
     <string name="key_missing">أدخل مفتاح Gemini API لبدء محادثة.</string>
-    <string name="key_field">مفتاح Gemini API</string>
+    <string name="key_field">مفتاح واجهة برمجة التطبيقات (Gemini)</string>
     <string name="key_paste">لصق المفتاح من الحافظة</string>
     <string name="key_pasted">تم لصق المفتاح.</string>
     <string name="use_api_key">استخدم هذا المفتاح</string>

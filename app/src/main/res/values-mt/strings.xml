@@ -13,7 +13,7 @@
     <string name="allow_google_search">Ħalli Google Search</string>
     <string name="api_settings">Ċavetta API</string>
     <string name="key_missing">Daħħal ċavetta Gemini API biex tibda konverżazzjoni.</string>
-    <string name="key_field">Gemini API ċavetta</string>
+    <string name="key_field">Ċavetta API (Gemini)</string>
     <string name="key_paste">Paste ċavetta mill-clipboard</string>
     <string name="key_pasted">Iċ-ċavetta twaħħlet.</string>
     <string name="use_api_key">Uża din iċ-ċavetta</string>

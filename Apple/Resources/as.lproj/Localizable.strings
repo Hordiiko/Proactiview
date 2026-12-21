@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Gemini ৰ সৈতে কথা পাতক আৰু কেমেৰাৰ ছবিত অৰ্থপূৰ্ণ পৰিৱৰ্তনৰ বিৱৰণ শুনা।";
 "home.no_key" = "আপোনাৰ Gemini API কি' প্ৰথমে সংহতিসমূহত সংৰক্ষণ কৰক।";
-"settings.api_key" = "Gemini API কি'";
+"settings.api_key" = "API কি' (Gemini)";
 "settings.save_key" = "API কি' সংৰক্ষণ কৰক";
 "settings.key_saved" = "API কি'ক Keychain ত সুৰক্ষিতভাৱে সংৰক্ষণ কৰা হৈছিল।";
 "history.empty" = "আপোনাৰ এতিয়াও কোনো সংৰক্ষিত কথোপকথন নাই।";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API কি' (OpenAI)";
 "settings.key_use" = "এই চাবিটো ব্যৱহাৰ কৰক";
 "call.options" = "অধিক কথোপকথন নিয়ন্ত্ৰণ";
+"release_notes" = "ডিফল্ট মডেল হিচাপে Gemini 4 Live বা GPT-Live-1.2 বাছক। দুয়োটা API কী সংৰক্ষণ কৰিব পাৰে আৰু GPT-Liveৰ 48টা কণ্ঠৰ নমুনা শুনিব পাৰে।\n\nদুয়োটা কী সংৰক্ষণ কৰিলে কথোপকথনৰ মাজতে মডেল সলাব পাৰে। ব্যৱহাৰৰ সীমা পালে Proactiview-এ আনটো মডেল চেষ্টা কৰে। ৰপ্তানি কৰা ফাইলত দুয়োটা কী ৰাখিব পাৰে।";
+"release_notes_apple" = "প্ৰত্যক্ষ প্ৰতিলিপিৰ বুটামবোৰৰ নাম Androidৰ সৈতে একে। ছেটিংছত ইনষ্টল কৰা সংস্কৰণ দেখা যায়।";

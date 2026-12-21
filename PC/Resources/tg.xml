@@ -17,7 +17,7 @@
     <string name="allow_google_search">Ҷустуҷӯи Google-ро иҷозат диҳед</string>
     <string name="api_settings">Калиди API</string>
     <string name="key_missing">Барои оғози сӯҳбат калиди Gemini API -ро ворид кунед.</string>
-    <string name="key_field">Калиди Gemini API</string>
+    <string name="key_field">Калиди API (Gemini)</string>
     <string name="key_paste">Калидро аз буфер часбонед</string>
     <string name="key_pasted">Калид часбонда шуд. Барои нигоҳ доштани он калиди Захира -ро интихоб кунед.</string>
     <string name="key_clipboard_error">Дар буфер калиди API нест. Калидро аз Google AI Studio нусхабардорӣ кунед ва дубора кӯшиш кунед.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Чӣ чизи нав</string>
     <string name="whats_new_version">Дар {0} чӣ нав аст</string>
     <string name="help_voice_examples">"Ин зангро хотима диҳед."&#10;"Ҳозир акс гиред."&#10;"Вақте ки тамоми чеҳраи ман дар чаҳорчӯба аст, акс гиред."&#10;"Скриншот гиред."&#10;"Ба ман бигӯед, ки экран кай фурӯзон мешавад."&#10;"Дар веб ҷустуҷӯ кунед, ки аз куҷо ман метавонам чунин чизе бихарам."</string>
-    <string name="release_notes">Танзимот ҳоло дар бар мегирад, ки Иҷозат ба Ҷустуҷӯи Google. Хомӯш кардани ин хосият метавонад ба шумо дар сӯҳбатҳои нав зудтар гирифтани ҷавобҳо кӯмак кунад.</string>
+    <string name="release_notes">Gemini 4 Live ё GPT-Live-1.2-ро ҳамчун модели пешфарз интихоб кунед. Метавонед ҳар ду калиди API-ро захира кунед ва намунаҳои 48 овози GPT-Live-ро гӯш кунед.&#10;&#10;Агар ҳар ду калид захира шаванд, метавонед ҳангоми суҳбат моделро иваз кунед. Вақте ба ҳадди истифода мерасед, Proactiview модели дигарро месанҷад. Дар файли содиротӣ ҳар ду калидро ҷой додан мумкин аст.</string>
     <string name="call_message">Паём ба Gemini</string>
     <string name="call_message_send">Ирсол</string>
     <string name="call_message_error">Паём фиристода нашуд.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Иваз кардани модел</string>
     <string name="model_switched">Модел иваз шуд</string>
     <string name="allow_openai_search">Ҷустуҷӯи OpenAI-ро иҷозат диҳед</string>
+    <string name="release_notes_windows">Тугмаҳои танзимотро бо Enter ё тугмаи фосила фаъол кунед. Миёнабури таваққуфро дубора пахш кунед, то ҳолати пешинаи микрофон ва видео барқарор шавад.</string>
 </resources>

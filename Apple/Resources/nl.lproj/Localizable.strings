@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Praat met Gemini en hoor beschrijvingen van betekenisvolle veranderingen in het camerabeeld.";
 "home.no_key" = "Sla eerst uw Gemini API-sleutel op in Instellingen.";
-"settings.api_key" = "Gemini API-sleutel";
+"settings.api_key" = "API-sleutel (Gemini)";
 "settings.save_key" = "Bewaar de API-sleutel";
 "settings.key_saved" = "De API-sleutel is veilig opgeslagen in Keychain.";
 "history.empty" = "Je hebt nog geen opgeslagen gesprekken.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API-sleutel (OpenAI)";
 "settings.key_use" = "Deze sleutel gebruiken";
 "call.options" = "Meer gespreksbediening";
+"release_notes" = "Kies Gemini 4 Live of GPT-Live-1.2 als standaardmodel. Je kunt beide API-sleutels opslaan en voorbeelden van 48 GPT-Live-stemmen beluisteren.\n\nAls beide sleutels zijn opgeslagen, kun je tijdens een gesprek van model wisselen. Bij het bereiken van de gebruikslimiet probeert Proactiview het andere model. Je kunt beide sleutels opnemen in de export.";
+"release_notes_apple" = "De knoppen voor livetranscriptie hebben dezelfde namen als op Android. Instellingen toont de geïnstalleerde versie.";

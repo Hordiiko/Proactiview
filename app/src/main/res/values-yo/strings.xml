@@ -13,7 +13,7 @@
     <string name="allow_google_search">Gba ìwádìí Google láàyè</string>
     <string name="api_settings">API bọtini</string>
     <string name="key_missing">Tẹ bọtini Gemini API lati bẹrẹ ibaraẹnisọrọ kan.</string>
-    <string name="key_field">Gemini API bọtini</string>
+    <string name="key_field">API bọtini (Gemini)</string>
     <string name="key_paste">Lẹẹmọ bọtini lati agekuru agekuru</string>
     <string name="key_pasted">Bọtini lẹẹmọ.</string>
     <string name="use_api_key">Lo kọ́kọ́rọ́ yìí</string>

@@ -13,7 +13,7 @@
     <string name="allow_google_search">Leyfa Google leit</string>
     <string name="api_settings">API lykill</string>
     <string name="key_missing">Sláðu inn Gemini API lykil til að hefja samtal.</string>
-    <string name="key_field">Gemini API lykill</string>
+    <string name="key_field">API lykill (Gemini)</string>
     <string name="key_paste">Límdu lykilinn af klemmuspjaldinu</string>
     <string name="key_pasted">Lykill límdur.</string>
     <string name="use_api_key">Nota þennan lykil</string>

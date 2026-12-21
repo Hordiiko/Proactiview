@@ -17,7 +17,7 @@
     <string name="allow_google_search">Caniatáu Google Search</string>
     <string name="api_settings">Allwedd API</string>
     <string name="key_missing">Rhowch allwedd Gemini API i ddechrau sgwrs.</string>
-    <string name="key_field">Gemini API allwedd</string>
+    <string name="key_field">Allwedd API (Gemini)</string>
     <string name="key_paste">Gludo'r allwedd o'r clipfwrdd</string>
     <string name="key_pasted">Allwedd wedi'i gludo. Dewiswch Cadw allwedd i'w gadw.</string>
     <string name="key_clipboard_error">Nid oes allwedd API yn y clipfwrdd. Copïwch yr allwedd o Google AI Studio a cheisiwch eto.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Beth sy'n newydd</string>
     <string name="whats_new_version">Beth sy'n newydd yn {0}</string>
     <string name="help_voice_examples">“Dod â’r alwad hon i ben.”&#10;“Tynnwch lun nawr.”&#10;“Tynnwch lun pan fydd fy wyneb cyfan yn y ffrâm.”&#10;“Cymerwch sgrinlun.”&#10;“Dywedwch wrthyf pan fydd y sgrin yn goleuo.”&#10;“Chwiliwch ar y we am le alla i brynu rhywbeth fel hyn.”</string>
-    <string name="release_notes">Mae gosodiadau bellach yn cynnwys Caniatáu Google Search. Gallai diffodd yr opsiwn hwn eich helpu i dderbyn atebion yn gyflymach mewn sgyrsiau newydd.</string>
+    <string name="release_notes">Dewiswch Gemini 4 Live neu GPT-Live-1.2 fel y model diofyn. Gallwch gadw'r ddwy allwedd API a gwrando ar samplau o 48 o leisiau GPT-Live.&#10;&#10;Ar ôl cadw'r ddwy allwedd, gallwch newid model yn ystod sgwrs. Pan gyrhaeddir y terfyn defnydd, bydd Proactiview yn rhoi cynnig ar y model arall. Gall y ffeil allforio gynnwys y ddwy allwedd.</string>
     <string name="call_message">Neges i Gemini</string>
     <string name="call_message_send">Anfon</string>
     <string name="call_message_error">Nid oedd modd anfon y neges.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Newid model</string>
     <string name="model_switched">Newidiwyd y model</string>
     <string name="allow_openai_search">Caniatáu OpenAI Search</string>
+    <string name="release_notes_windows">Defnyddiwch Enter neu Space i actifadu botymau'r Gosodiadau. Pwyswch y llwybr byr saib eto i adfer cyflwr blaenorol y meicroffon a'r fideo.</string>
 </resources>

@@ -17,7 +17,7 @@
     <string name="allow_google_search">Дозволи „Пребарување на Google“.</string>
     <string name="api_settings">Клучот API</string>
     <string name="key_missing">Внесете копче Gemini API за да започнете разговор.</string>
-    <string name="key_field">Gemini API клуч</string>
+    <string name="key_field">Клучот API (Gemini)</string>
     <string name="key_paste">Залепете го клучот од таблата со исечоци</string>
     <string name="key_pasted">Клучот е залепен. Изберете го копчето Зачувај за да го задржите.</string>
     <string name="key_clipboard_error">Нема клуч API во таблата со исечоци. Копирајте го клучот од Google AI Studio и обидете се повторно.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Што има ново</string>
     <string name="whats_new_version">Што има ново во {0}</string>
     <string name="help_voice_examples">„Завршете го овој повик“.&#10;„Фотографирајте сега“.&#10;„Фотографирајте кога целото мое лице е во кадарот“.&#10;„Направете слика од екранот“.&#10;„Кажи ми кога ќе светне екранот“.&#10;„Пребарај на интернет каде можам да купам вакво нешто“.</string>
-    <string name="release_notes">Поставките сега вклучуваат Дозволи пребарување на Google. Исклучувањето на оваа опција може да ви помогне побрзо да добивате одговори во новите разговори.</string>
+    <string name="release_notes">Изберете Gemini 4 Live или GPT-Live-1.2 како стандарден модел. Можете да ги зачувате двата API клуча и да слушнете примери од 48 гласа на GPT-Live.&#10;&#10;Со зачувани два клуча можете да го менувате моделот во текот на разговор. Кога ќе го достигнете ограничувањето за користење, Proactiview го пробува другиот модел. При извоз може да ги вклучите двата клуча.</string>
     <string name="call_message">Порака до Gemini</string>
     <string name="call_message_send">Испрати</string>
     <string name="call_message_error">Пораката не можеше да се испрати.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Смени модел</string>
     <string name="model_switched">Моделот е сменет</string>
     <string name="allow_openai_search">Дозволи „Пребарување на OpenAI“.</string>
+    <string name="release_notes_windows">Користете Enter или празно место за копчињата во Поставки. Повторно притиснете ја кратенката за пауза за да ја вратите претходната состојба на микрофонот и видеото.</string>
 </resources>

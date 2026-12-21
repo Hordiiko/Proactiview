@@ -17,7 +17,7 @@
     <string name="allow_google_search">Emerera Gushakisha Google</string>
     <string name="api_settings">Urufunguzo rwa API</string>
     <string name="key_missing">Injira urufunguzo rwa Gemini API kugirango utangire ikiganiro.</string>
-    <string name="key_field">Gemini API urufunguzo</string>
+    <string name="key_field">Urufunguzo rwa API (Gemini)</string>
     <string name="key_paste">Shyira urufunguzo muri clip clip</string>
     <string name="key_pasted">Urufunguzo rwanditse. Hitamo Kubika urufunguzo kugirango ubigumane.</string>
     <string name="key_clipboard_error">Nta rufunguzo rwa API muri clip clip. Gukoporora urufunguzo muri Google AI Studio hanyuma ugerageze.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Ni iki gishya</string>
     <string name="whats_new_version">Niki gishya muri {0}</string>
     <string name="help_voice_examples">“Kurangiza umuhamagaro.”&#10;“Fata ifoto ubu.”&#10;“Fata ifoto mugihe isura yanjye yose iri murwego.”&#10;“Fata ifoto y’ibiri kuri ecran.”&#10;“Mbwira igihe ecran yaka.”&#10;“Shakisha ku rubuga aho nshobora kugura ikintu nk'iki.”</string>
-    <string name="release_notes">Igenamiterere ririmo Emera Gushakisha Google. Kuzimya ubu buryo birashobora kugufasha kwakira ibisubizo byihuse mubiganiro bishya.</string>
+    <string name="release_notes">Hitamo Gemini 4 Live cyangwa GPT-Live-1.2 nk'icyitegererezo gisanzwe. Ushobora kubika imfunguzo zombi za API no kumva ingero z'amajwi 48 ya GPT-Live.&#10;&#10;Niba wabitse imfunguzo zombi, ushobora guhindura icyitegererezo mu kiganiro. Iyo ugeze ku rugero ntarengwa rwo gukoresha, Proactiview igerageza ikindi cyitegererezo. Ushobora gushyira imfunguzo zombi muri dosiye wohereza hanze.</string>
     <string name="call_message">Ubutumwa kuri Gemini</string>
     <string name="call_message_send">Ohereza</string>
     <string name="call_message_error">Ubutumwa ntibushobora koherezwa.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Hindura modeli</string>
     <string name="model_switched">Modeli yahinduwe</string>
     <string name="allow_openai_search">Emerera Gushakisha OpenAI</string>
+    <string name="release_notes_windows">Koresha Enter cyangwa Space kuri buto zo mu igenamiterere. Ongera ukande inzira y'ubusamo yo guhagarika by'agateganyo kugira ngo mikoro na videwo bisubire uko byari bimeze.</string>
 </resources>

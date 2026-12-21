@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Pakigsulti sa Gemini ug paminawa ang mga deskripsyon sa makahuluganon nga mga pagbag-o sa imahe sa camera.";
 "home.no_key" = "I-save una ang imong Gemini API key sa Settings.";
-"settings.api_key" = "Gemini API yawe";
+"settings.api_key" = "API yawe (Gemini)";
 "settings.save_key" = "I-save ang API nga yawe";
 "settings.key_saved" = "Ang API nga yawe luwas nga gitipigan sa Keychain.";
 "history.empty" = "Wala ka pa natipig nga mga panag-istoryahanay.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API yawe (OpenAI)";
 "settings.key_use" = "Gamita kini nga yawe";
 "call.options" = "Dugang nga kontrol sa panag-istoryahanay";
+"release_notes" = "Pilia ang Gemini 4 Live o GPT-Live-1.2 isip default nga modelo. Mahimo nimong tipigan ang duha ka API key ug paminawon ang mga sampol sa 48 ka tingog sa GPT-Live.\n\nKon natipigan ang duha ka key, mahimo kang mag-ilis og modelo samtang nag-istorya. Kon maabot ang limitasyon sa paggamit, sulayan sa Proactiview ang laing modelo. Mahimong iapil ang duha ka key sa gi-export nga file.";
+"release_notes_apple" = "Pareho na sa Android ang mga ngalan sa buton sa live nga transcript. Makita sa Mga Setting ang na-install nga bersyon.";

@@ -16,7 +16,7 @@
     <string name="allow_google_search">Permitir búsquedas en Google</string>
     <string name="api_settings">Clave de API</string>
     <string name="key_missing">Introduce una clave de API de Gemini para iniciar una conversación.</string>
-    <string name="key_field">Clave de API de Gemini</string>
+    <string name="key_field">Clave de API (Gemini)</string>
     <string name="key_paste">Pegar clave del portapapeles</string>
     <string name="key_pasted">Clave pegada. Selecciona Guardar clave para conservarla.</string>
     <string name="key_clipboard_error">No hay una clave de API en el portapapeles. Copia la clave desde Google AI Studio y vuelve a intentarlo.</string>
@@ -163,7 +163,7 @@
     <string name="whats_new">Novedades</string>
     <string name="whats_new_version">Novedades de la versión {0}</string>
     <string name="help_voice_examples">«Termina esta llamada».&#10;«Haz una foto ahora».&#10;«Haz una foto cuando aparezca toda mi cara».&#10;«Haz una captura de pantalla».&#10;«Avísame cuando se ilumine la pantalla».&#10;«Busca en Internet dónde puedo comprar algo así».</string>
-    <string name="release_notes">Los ajustes ahora permiten activar o desactivar las búsquedas en Google. Si desactivas esta opción, es posible que recibas respuestas más rápido en las conversaciones nuevas.</string>
+    <string name="release_notes">Elige Gemini 4 Live o GPT-Live-1.2 como modelo predeterminado. Puedes guardar ambas claves de API y escuchar muestras de 48 voces de GPT-Live.&#10;&#10;Con ambas claves guardadas, puedes cambiar de modelo durante una conversación. Al alcanzar un límite de uso, Proactiview prueba el otro modelo. La exportación puede incluir las dos claves.</string>
     <string name="call_message">Mensaje para Gemini</string>
     <string name="call_message_send">Enviar</string>
     <string name="call_message_error">No se pudo enviar el mensaje.</string>
@@ -182,4 +182,5 @@
     <string name="switch_model">Cambiar de modelo</string>
     <string name="model_switched">Se cambió el modelo</string>
     <string name="allow_openai_search">Permitir búsquedas en OpenAI</string>
+    <string name="release_notes_windows">Pulsa Intro o Espacio para activar los botones de Configuración. Pulsa de nuevo el atajo de pausa para restaurar el estado anterior del micrófono y del vídeo.</string>
 </resources>

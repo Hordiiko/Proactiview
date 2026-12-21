@@ -13,7 +13,7 @@
     <string name="allow_google_search">গুগল সন্ধানৰ অনুমতি দিয়ক</string>
     <string name="api_settings">API কি\'</string>
     <string name="key_missing">এটা কথোপকথন আৰম্ভ কৰিবলে এটা Gemini API কি\' সুমুৱাওক।</string>
-    <string name="key_field">Gemini API কি\'</string>
+    <string name="key_field">API কি\' (Gemini)</string>
     <string name="key_paste">ক্লিপবৰ্ডৰ পৰা কি\' পেষ্ট কৰক</string>
     <string name="key_pasted">চাবি পেষ্ট কৰা হৈছে।</string>
     <string name="use_api_key">এই চাবিটো ব্যৱহাৰ কৰক</string>

@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google खोजलाई अनुमति दिनुहोस्</string>
     <string name="api_settings">API कुञ्जी</string>
     <string name="key_missing">कुराकानी सुरु गर्न Gemini API कुञ्जी प्रविष्ट गर्नुहोस्।</string>
-    <string name="key_field">Gemini API कुञ्जी</string>
+    <string name="key_field">API कुञ्जी (Gemini)</string>
     <string name="key_paste">क्लिपबोर्डबाट कुञ्जी टाँस्नुहोस्</string>
     <string name="key_pasted">कुञ्जी टाँसियो। यसलाई राख्नको लागि बचत कुञ्जी चयन गर्नुहोस्।</string>
     <string name="key_clipboard_error">क्लिपबोर्डमा कुनै API कुञ्जी छैन। Google AI Studio बाट कुञ्जी प्रतिलिपि गर्नुहोस् र फेरि प्रयास गर्नुहोस्।</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">नयाँ के छ</string>
     <string name="whats_new_version">{0} मा नयाँ के छ</string>
     <string name="help_voice_examples">"यो कल अन्त्य गर्नुहोस्।"&#10;"अहिले फोटो खिच्नुहोस्।"&#10;"मेरो पूरै अनुहार फ्रेममा हुँदा फोटो खिच्नुहोस्।"&#10;"स्क्रिनसट लिनुहोस्।"&#10;"स्क्रिन उज्यालो हुँदा मलाई भन्नुहोस्।"&#10;"वेबमा खोज्नुहोस् जहाँ म यस्तो चीज किन्न सक्छु।"</string>
-    <string name="release_notes">सेटिङहरूमा अब Google खोजलाई अनुमति दिने समावेश छ। यो विकल्प बन्द गर्नाले तपाईंलाई नयाँ कुराकानीहरूमा छिटो जवाफहरू प्राप्त गर्न मद्दत गर्न सक्छ।</string>
+    <string name="release_notes">पूर्वनिर्धारित मोडेलका रूपमा Gemini 4 Live वा GPT-Live-1.2 छान्नुहोस्। तपाईं दुवै API कुञ्जी सुरक्षित गर्न र GPT-Live का 48 आवाजका नमुना सुन्न सक्नुहुन्छ।&#10;&#10;दुवै कुञ्जी सुरक्षित गरेपछि कुराकानीकै बीचमा मोडेल बदल्न सक्नुहुन्छ। प्रयोगको सीमा पुगेमा Proactiview ले अर्को मोडेल प्रयोग गरेर हेर्छ। निर्यात गरिएको फाइलमा दुवै कुञ्जी समावेश गर्न सकिन्छ।</string>
     <string name="call_message">Gemini लाई सन्देश</string>
     <string name="call_message_send">पठाउनुहोस्</string>
     <string name="call_message_error">सन्देश पठाउन सकिएन।</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">मोडेल बदल्नुहोस्</string>
     <string name="model_switched">मोडेल बदलियो</string>
     <string name="allow_openai_search">OpenAI खोजलाई अनुमति दिनुहोस्</string>
+    <string name="release_notes_windows">सेटिङका बटन चलाउन Enter वा Space थिच्नुहोस्। रोक्ने सर्टकट फेरि थिच्दा माइक्रोफोन र भिडिओ पहिलेकै अवस्थामा फर्कन्छन्।</string>
 </resources>

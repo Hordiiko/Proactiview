@@ -17,7 +17,7 @@
     <string name="allow_google_search">Bada izinin Bincike na Google</string>
     <string name="api_settings">Maɓallin API</string>
     <string name="key_missing">Shigar da maɓallin Gemini API don fara magana.</string>
-    <string name="key_field">Maɓallin Gemini API</string>
+    <string name="key_field">Maɓallin API (Gemini)</string>
     <string name="key_paste">Manna maɓalli daga allo</string>
     <string name="key_pasted">Maɓalli ya liƙa. Zaɓi Ajiye maɓalli don kiyaye shi.</string>
     <string name="key_clipboard_error">Babu maɓallin API a cikin allo. Kwafi maɓallin daga Google AI Studio kuma a sake gwadawa.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Me ke faruwa</string>
     <string name="whats_new_version">Menene sabo a cikin {0}</string>
     <string name="help_voice_examples">"Karshen wannan kiran."&#10;"Dauki hoto yanzu."&#10;"Ɗauki hoto lokacin da gaba ɗaya fuskata ke cikin firam."&#10;"Dauki screenshot."&#10;"Fada min lokacin da allon ya haskaka."&#10;"Bincika gidan yanar gizon inda zan iya siyan wani abu kamar wannan."</string>
-    <string name="release_notes">Saituna yanzu sun haɗa da Bada izinin Bincike na Google. Kashe wannan zaɓi na iya taimaka muku karɓar amsoshi cikin sauri a cikin sabbin tattaunawa.</string>
+    <string name="release_notes">Zaɓi Gemini 4 Live ko GPT-Live-1.2 a matsayin samfurin da za a yi amfani da shi ta atomatik. Za ka iya adana maɓallan API biyu ka saurari samfurin muryoyin GPT-Live guda 48.&#10;&#10;Idan ka adana maɓallan biyu, za ka iya canza samfuri yayin hira. Idan an kai iyakar amfani, Proactiview zai gwada ɗayan samfurin. Za ka iya haɗa maɓallan biyu a fayil ɗin da za ka fitar.</string>
     <string name="call_message">Sako zuwa Gemini</string>
     <string name="call_message_send">Aika</string>
     <string name="call_message_error">Ba a iya aika saƙon ba.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Canja samfuri</string>
     <string name="model_switched">An canja samfurin</string>
     <string name="allow_openai_search">Bada izinin Bincike na OpenAI</string>
+    <string name="release_notes_windows">Yi amfani da Enter ko Space don kunna maɓallan Saituna. Sake danna gajeriyar hanyar dakatarwa don mayar da makirufo da bidiyo yadda suke a da.</string>
 </resources>

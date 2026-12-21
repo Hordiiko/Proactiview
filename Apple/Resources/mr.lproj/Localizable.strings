@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Gemini सह बोला आणि कॅमेरा इमेजमधील अर्थपूर्ण बदलांचे वर्णन ऐका.";
 "home.no_key" = "तुमची Gemini API की प्रथम सेटिंग्जमध्ये सेव्ह करा.";
-"settings.api_key" = "Gemini API की";
+"settings.api_key" = "API की (Gemini)";
 "settings.save_key" = "API की जतन करा";
 "settings.key_saved" = "API की Keychain मध्ये सुरक्षितपणे सेव्ह केली गेली.";
 "history.empty" = "तुमच्याकडे अद्याप कोणतीही जतन केलेली संभाषणे नाहीत.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API की (OpenAI)";
 "settings.key_use" = "ही की वापरा";
 "call.options" = "अधिक संभाषण नियंत्रणे";
+"release_notes" = "डीफॉल्ट मॉडेल म्हणून Gemini 4 Live किंवा GPT-Live-1.2 निवडा. तुम्ही दोन्ही API की जतन करू शकता आणि GPT-Live च्या 48 आवाजांचे नमुने ऐकू शकता.\n\nदोन्ही की जतन केल्यावर संभाषणादरम्यान मॉडेल बदलू शकता. वापराची मर्यादा गाठल्यास Proactiview दुसरे मॉडेल वापरून पाहते. निर्यात केलेल्या फाइलमध्ये दोन्ही की समाविष्ट करता येतात.";
+"release_notes_apple" = "थेट प्रतिलेखाच्या बटणांची नावे Android प्रमाणे आहेत. सेटिंग्जमध्ये इंस्टॉल केलेली आवृत्ती दिसते.";

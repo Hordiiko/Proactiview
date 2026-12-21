@@ -11,7 +11,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Bicaralah dengan Gemini dan dengarkan deskripsi perubahan penting yang terlihat melalui kamera.";
 "home.no_key" = "Masukkan kunci API Gemini untuk memulai percakapan.";
-"settings.api_key" = "Kunci API Gemini";
+"settings.api_key" = "Kunci API (Gemini)";
 "settings.save_key" = "Simpan";
 "settings.key_saved" = "Kunci API disimpan dengan aman di Rantai Kunci.";
 "history.empty" = "Belum ada percakapan tersimpan.";
@@ -190,3 +190,5 @@
 "openai_api_key" = "Kunci API (OpenAI)";
 "settings.key_use" = "Gunakan kunci ini";
 "call.options" = "Kontrol percakapan lainnya";
+"release_notes" = "Pilih Gemini 4 Live atau GPT-Live-1.2 sebagai model bawaan. Anda dapat menyimpan kedua kunci API dan mendengarkan sampel dari 48 suara GPT-Live.\n\nJika kedua kunci tersimpan, Anda dapat berganti model saat percakapan berlangsung. Proactiview mencoba model lain saat batas penggunaan tercapai. Kedua kunci dapat disertakan dalam file ekspor.";
+"release_notes_apple" = "Label tombol transkrip langsung sama seperti di Android. Versi yang terpasang ditampilkan di Pengaturan.";

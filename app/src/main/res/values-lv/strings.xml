@@ -13,7 +13,7 @@
     <string name="allow_google_search">Atļaut Google meklēšanu</string>
     <string name="api_settings">API atslēga</string>
     <string name="key_missing">Lai sāktu sarunu, ievadiet taustiņu Gemini API.</string>
-    <string name="key_field">Gemini API atslēga</string>
+    <string name="key_field">API atslēga (Gemini)</string>
     <string name="key_paste">Ielīmējiet atslēgu no starpliktuves</string>
     <string name="key_pasted">Atslēga ielīmēta.</string>
     <string name="use_api_key">Izmantot šo atslēgu</string>

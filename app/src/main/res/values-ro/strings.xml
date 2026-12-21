@@ -13,7 +13,7 @@
     <string name="allow_google_search">Permite căutarea Google</string>
     <string name="api_settings">Cheie API</string>
     <string name="key_missing">Introduceți o cheie Gemini API pentru a începe o conversație.</string>
-    <string name="key_field">Gemini API cheie</string>
+    <string name="key_field">Cheie API (Gemini)</string>
     <string name="key_paste">Lipiți tasta din clipboard</string>
     <string name="key_pasted">Cheia lipită.</string>
     <string name="use_api_key">Folosește această cheie</string>

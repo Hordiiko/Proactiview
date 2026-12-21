@@ -13,7 +13,7 @@
     <string name="allow_google_search">Tillåt Google Sök</string>
     <string name="api_settings">API nyckel</string>
     <string name="key_missing">Ange en Gemini API-nyckel för att starta en konversation.</string>
-    <string name="key_field">Gemini API nyckel</string>
+    <string name="key_field">API nyckel (Gemini)</string>
     <string name="key_paste">Klistra in nyckel från urklipp</string>
     <string name="key_pasted">Nyckel klistrad.</string>
     <string name="use_api_key">Använd den här nyckeln</string>

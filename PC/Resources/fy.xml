@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google Search tastean</string>
     <string name="api_settings">API kaai</string>
     <string name="key_missing">Fier in Gemini API-kaai yn om in petear te begjinnen.</string>
-    <string name="key_field">Gemini API kaai</string>
+    <string name="key_field">API kaai (Gemini)</string>
     <string name="key_paste">Plak kaai fan klamboerd</string>
     <string name="key_pasted">Key plakt. Selektearje Bewarje kaai om it te hâlden.</string>
     <string name="key_clipboard_error">D'r is gjin API-kaai yn it klamboerd. Kopiearje de kaai fan Google AI Studio en besykje it nochris.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Wat is nij</string>
     <string name="whats_new_version">Wat is nij yn {0}</string>
     <string name="help_voice_examples">"Beëinigje dizze oprop."&#10;"Nim in foto no."&#10;"Nim in foto as myn hiele gesicht yn it frame is."&#10;"Nim in skermôfbylding."&#10;"Fertel my as it skerm opljochtet."&#10;"Sykje op it web wêr't ik sa'n ding kin keapje."</string>
-    <string name="release_notes">Ynstellings omfetsje no Google Search tastean. It útskeakeljen fan dizze opsje kin jo helpe om antwurden rapper te ûntfangen yn nije petearen.</string>
+    <string name="release_notes">Kies Gemini 4 Live of GPT-Live-1.2 as standertmodel. Do kinst beide API-kaaien bewarje en foarbylden fan 48 GPT-Live-stimmen beharkje.&#10;&#10;Mei beide kaaien bewarre kinst ûnder in petear fan model wikselje. By it berikken fan de gebrûkslimyt besiket Proactiview it oare model. By eksport kinst beide kaaien meinimme.</string>
     <string name="call_message">Berjocht oan Gemini</string>
     <string name="call_message_send">Stjoere</string>
     <string name="call_message_error">It berjocht koe net ferstjoerd wurde.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Wikselje fan model</string>
     <string name="model_switched">Model wiksele</string>
     <string name="allow_openai_search">OpenAI Search tastean</string>
+    <string name="release_notes_windows">Brûk Enter of Spaasje foar knoppen yn Ynstellingen. Druk nochris op de fluchtoets foar skoft om de foarige steat fan de mikrofoan en fideo werom te setten.</string>
 </resources>

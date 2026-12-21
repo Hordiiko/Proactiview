@@ -13,7 +13,7 @@
     <string name="allow_google_search">允许使用 Google 搜索</string>
     <string name="api_settings">API 密钥</string>
     <string name="key_missing">请输入 Gemini API 密钥才能开始对话。</string>
-    <string name="key_field">Gemini API 密钥</string>
+    <string name="key_field">API 密钥 (Gemini)</string>
     <string name="key_paste">从剪贴板粘贴密钥</string>
     <string name="key_pasted">已粘贴密钥。</string>
     <string name="use_api_key">使用此密钥</string>

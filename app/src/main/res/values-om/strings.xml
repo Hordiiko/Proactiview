@@ -13,7 +13,7 @@
     <string name="allow_google_search">Google Search hayyamaa</string>
     <string name="api_settings">Furtuu API</string>
     <string name="key_missing">Haasaa jalqabuuf furtuu Gemini API galchi.</string>
-    <string name="key_field">Gemini Furtuu API</string>
+    <string name="key_field">Furtuu API (Gemini)</string>
     <string name="key_paste">Furtuun gabatee kiliippii irraa maxxansi</string>
     <string name="key_pasted">Furtuun maxxaneera.</string>
     <string name="use_api_key">Furtuu kana fayyadami</string>

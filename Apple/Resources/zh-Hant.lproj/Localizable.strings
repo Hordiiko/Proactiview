@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "與 Gemini 交談並聽取有關攝影機影像中有意義的變化的描述。";
 "home.no_key" = "首先將您的 Gemini API 金鑰儲存在「設定」中。";
-"settings.api_key" = "Gemini API 鑰匙";
+"settings.api_key" = "API鑰匙 (Gemini)";
 "settings.save_key" = "保存API密鑰";
 "settings.key_saved" = "API 金鑰安全地保存在 Keychain 中。";
 "history.empty" = "您還沒有任何已儲存的對話。";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API鑰匙 (OpenAI)";
 "settings.key_use" = "使用此金鑰";
 "call.options" = "更多對話控制";
+"release_notes" = "可將 Gemini 4 Live 或 GPT-Live-1.2 設為預設模型。你可以儲存兩把 API 金鑰，並試聽 48 種 GPT-Live 語音。\n\n儲存兩把金鑰後，可以在通話中切換模型。達到用量上限時，Proactiview 會嘗試使用另一個模型。匯出的檔案可以包含兩把金鑰。";
+"release_notes_apple" = "即時轉錄按鈕採用與 Android 版相同的名稱。設定中會顯示已安裝的版本。";

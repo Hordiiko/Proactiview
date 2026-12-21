@@ -13,7 +13,7 @@
     <string name="allow_google_search">Letla Patlo ya Google</string>
     <string name="api_settings">Senotlolo sa API</string>
     <string name="key_missing">Tsenya konopo ya Gemini API go simolola motlotlo.</string>
-    <string name="key_field">Senotlolo sa Gemini API</string>
+    <string name="key_field">Senotlolo sa API (Gemini)</string>
     <string name="key_paste">Kgomaretsa senotlolo go tswa mo lebokosong la peeletso</string>
     <string name="key_pasted">Senotlolo se kgomareditswe.</string>
     <string name="use_api_key">Dirisa senotlolo seno</string>

@@ -17,7 +17,7 @@
     <string name="allow_google_search">Ceadaigh Cuardach Google</string>
     <string name="api_settings">API eochair</string>
     <string name="key_missing">Cuir isteach eochair Gemini API chun comhrá a thosú.</string>
-    <string name="key_field">Gemini API eochair</string>
+    <string name="key_field">API eochair (Gemini)</string>
     <string name="key_paste">Greamaigh eochair ón ngearrthaisce</string>
     <string name="key_pasted">Eochair greamaithe. Roghnaigh Sábháil eochair chun é a choinneáil.</string>
     <string name="key_clipboard_error">Níl aon eochair API sa ghearrthaisce. Cóipeáil an eochair ó Google AI Studio agus bain triail eile as.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Cad atá nua</string>
     <string name="whats_new_version">Cad atá nua i {0}</string>
     <string name="help_voice_examples">“Cuir deireadh leis an nglao seo.”&#10;“Glac grianghraf anois.”&#10;"Glac grianghraf nuair atá m'aghaidh iomlán sa fhráma."&#10;“Tóg seat scáileáin.”&#10;"Inis dom nuair a lasann an scáileán."&#10;“Cuardaigh an gréasán áit ar féidir liom rud éigin mar seo a cheannach.”</string>
-    <string name="release_notes">Áiríonn socruithe anois Ceadaigh Cuardach Google. Má mhúchadh an rogha seo, seans go gcabhróidh sé seo leat freagraí a fháil níos tapúla i gcomhráite nua.</string>
+    <string name="release_notes">Roghnaigh Gemini 4 Live nó GPT-Live-1.2 mar an tsamhail réamhshocraithe. Is féidir an dá eochair API a shábháil agus éisteacht le samplaí de 48 guth GPT-Live.&#10;&#10;Má shábhálann tú an dá eochair, is féidir an tsamhail a athrú le linn comhrá. Bainfidh Proactiview triail as an tsamhail eile má shroichtear an teorainn úsáide. Is féidir an dá eochair a chur san áireamh in easpórtáil.</string>
     <string name="call_message">Teachtaireacht chuig Gemini</string>
     <string name="call_message_send">Seol</string>
     <string name="call_message_error">Níorbh fhéidir an teachtaireacht a sheoladh.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Athraigh an tsamhail</string>
     <string name="model_switched">Athraíodh an tsamhail</string>
     <string name="allow_openai_search">Ceadaigh Cuardach OpenAI</string>
+    <string name="release_notes_windows">Úsáid Enter nó Spás chun cnaipí na Socruithe a ghníomhachtú. Brúigh aicearra an tsosa arís chun micreafón agus físeán a chur ar ais mar a bhí.</string>
 </resources>

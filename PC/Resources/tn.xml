@@ -17,7 +17,7 @@
     <string name="allow_google_search">Letla Patlo ya Google</string>
     <string name="api_settings">Senotlolo sa API</string>
     <string name="key_missing">Tsenya konopo ya Gemini API go simolola motlotlo.</string>
-    <string name="key_field">Senotlolo sa Gemini API</string>
+    <string name="key_field">Senotlolo sa API (Gemini)</string>
     <string name="key_paste">Kgomaretsa senotlolo go tswa mo lebokosong la peeletso</string>
     <string name="key_pasted">Senotlolo se kgomareditswe. Tlhopha konopo ya Boloka go e boloka.</string>
     <string name="key_clipboard_error">Ga go na selotlolo sa API mo lebokosong la go tshwara. Kopolola senotlolo go tswa mo Google AI Studio mme o leke gape.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Ke eng se sesha</string>
     <string name="whats_new_version">Ke eng se sesha mo {0}</string>
     <string name="help_voice_examples">“Fedisa pitso ena.”&#10;“Tsaya senepe jaanong.”&#10;“Tsaya senepe fa sefatlhego sa me sotlhe se le mo foreimeng.”&#10;“Tsaya senepe sa sekerini.”&#10;“Mpolelele gore sekerini se bonesa leng.”&#10;“Batla mo webong gore nka reka kae sengwe se se tshwanang le seno.”</string>
-    <string name="release_notes">Diseting jaanong di akaretsa Letla Patlo ya Google. Go tima tlhopho eno go ka go thusa go amogela dikarabo ka bonako mo metlotlong e mesha.</string>
+    <string name="release_notes">Tlhopha Gemini 4 Live kgotsa GPT-Live-1.2 go nna sekao sa tlwaelo. O ka boloka dilotlolo tsa API ka bobedi mme wa reetsa disampole tsa mantswe a le 48 a GPT-Live.&#10;&#10;Fa dilotlolo ka bobedi di bolokilwe, o ka fetola sekao fa o ntse o bua. Fa selekanyo sa tiriso se fitlheletswe, Proactiview e leka sekao se sengwe. O ka akaretsa dilotlolo ka bobedi mo faeleng e e romelwang kwa ntle.</string>
     <string name="call_message">Molaetsa go Gemini</string>
     <string name="call_message_send">Romela</string>
     <string name="call_message_error">Molaetsa ga o a kgona go romelwa.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Fetola sekao</string>
     <string name="model_switched">Sekao se fetotswe</string>
     <string name="allow_openai_search">Letla Patlo ya OpenAI</string>
+    <string name="release_notes_windows">Dirisa Enter kgotsa Space go dirisa dikonopo tsa Dithulaganyo. Tobetsa tsela e khutshwane ya go emisa nakwana gape go busetsa maekerofounu le bidio mo maemong a pele.</string>
 </resources>

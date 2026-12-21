@@ -11,7 +11,7 @@
     <string name="help_voice">Perintah suara saat panggilan</string>
     <string name="help_voice_examples">“Akhiri panggilan ini.”\n“Ambil foto sekarang.”\n“Ambil foto saat seluruh wajah saya terlihat.”\n“Ambil tangkapan layar.”\n“Beri tahu saya saat layar menyala.”\n“Cari di internet tempat membeli barang seperti ini.”</string>
     <string name="help_voice_light">“Nyalakan senter.”\n“Matikan senter.”</string>
-    <string name="release_notes">Senter dapat menyala secara otomatis selama panggilan saat gambar dari kamera belakang menjadi sangat gelap.</string>
+    <string name="release_notes">Pilih Gemini 4 Live atau GPT-Live-1.2 sebagai model bawaan. Anda dapat menyimpan kedua kunci API dan mendengarkan sampel dari 48 suara GPT-Live.\n\nJika kedua kunci tersimpan, Anda dapat berganti model saat percakapan berlangsung. Proactiview mencoba model lain saat batas penggunaan tercapai. Kedua kunci dapat disertakan dalam file ekspor.</string>
     <string name="call_message_open">Tulis pesan</string>
     <string name="call_message">Pesan untuk Gemini</string>
     <string name="call_message_send">Kirim</string>

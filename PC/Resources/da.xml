@@ -17,7 +17,7 @@
     <string name="allow_google_search">Tillad Google-søgning</string>
     <string name="api_settings">API nøgle</string>
     <string name="key_missing">Indtast en Gemini API-tast for at starte en samtale.</string>
-    <string name="key_field">Gemini API nøgle</string>
+    <string name="key_field">API nøgle (Gemini)</string>
     <string name="key_paste">Indsæt nøgle fra udklipsholder</string>
     <string name="key_pasted">Nøgle indsat. Vælg Gem nøgle for at beholde den.</string>
     <string name="key_clipboard_error">Der er ingen API-nøgle i udklipsholderen. Kopier nøglen fra Google AI Studio og prøv igen.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Hvad er nyt</string>
     <string name="whats_new_version">Hvad er nyt i {0}</string>
     <string name="help_voice_examples">“Afslut opkaldet.”&#10;“Tag et billede nu.”&#10;“Tag et billede, når hele mit ansigt er med på billedet.”&#10;“Tag et skærmbillede.”&#10;“Sig til, når skærmen lyser op.”&#10;“Find ud af på nettet, hvor jeg kan købe noget lignende.”</string>
-    <string name="release_notes">Indstillinger inkluderer nu Tillad Google-søgning. Hvis du slår denne indstilling fra, kan det hjælpe dig med at modtage svar hurtigere i nye samtaler.</string>
+    <string name="release_notes">Vælg Gemini 4 Live eller GPT-Live-1.2 som standardmodel. Du kan gemme begge API-nøgler og lytte til prøver af 48 GPT-Live-stemmer.&#10;&#10;Med begge nøgler gemt kan du skifte model under en samtale. Proactiview prøver den anden model, hvis forbrugsgrænsen nås. Begge nøgler kan medtages i eksporten.</string>
     <string name="call_message">Besked til Gemini</string>
     <string name="call_message_send">Sende</string>
     <string name="call_message_error">Meddelelsen kunne ikke sendes.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Skift model</string>
     <string name="model_switched">Modellen er skiftet</string>
     <string name="allow_openai_search">Tillad OpenAI-søgning</string>
+    <string name="release_notes_windows">Aktivér knapper i Indstillinger med Enter eller mellemrum. Tryk på genvejen til pause igen for at gendanne mikrofonens og videoens tidligere tilstand.</string>
 </resources>

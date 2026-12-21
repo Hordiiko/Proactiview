@@ -11,7 +11,7 @@
     <string name="help_voice">Ordres de veu durant una trucada</string>
     <string name="help_voice_examples">«Acaba la trucada.»\n«Fes una foto ara.»\n«Fes una foto quan se’m vegi tota la cara a la imatge.»\n«Fes una captura de pantalla.»\n«Avisa’m quan s’encengui la pantalla.»\n«Busca a Internet on puc comprar una cosa semblant.»</string>
     <string name="help_voice_light">\"Enceneu la llanterna\".\n\"Apaga la llanterna\".</string>
-    <string name="release_notes">La llanterna es pot encendre automàticament durant una conversa quan la imatge de la càmera posterior es torna molt fosca.</string>
+    <string name="release_notes">Tria Gemini 4 Live o GPT-Live-1.2 com a model predeterminat. Pots desar totes dues claus API i escoltar mostres de 48 veus de GPT-Live.\n\nAmb totes dues claus desades, pots canviar de model durant una conversa. Quan s\'arriba al límit d\'ús, Proactiview prova l\'altre model. Pots incloure les dues claus a l\'exportació.</string>
     <string name="call_message_open">Escriu un missatge</string>
     <string name="call_message">Missatge per a Gemini</string>
     <string name="call_message_send">Enviar</string>

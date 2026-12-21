@@ -11,7 +11,7 @@
     <string name="help_voice">Codka amarrada inta lagu jiro wicitaanka</string>
     <string name="help_voice_examples">\"Dhamee wicitaankan.\"\n\"Hadda sawir qaad.\"\n\"Sawir ka qaad marka wejigayga oo dhan uu ku dhex jiro qaabka.\"\n“Ka qaad sawir shaashadda.”\n\"Ii sheeg marka ay shaashadu iftiimiso.\"\n\"Ka raadi shabakada meesha aan ka iibsan karo wax sidan oo kale ah.\"</string>
     <string name="help_voice_light">\"Daar tooshashka.\"\n\"Dami tooshashka.\"</string>
-    <string name="release_notes">Tooshku si toos ah ayuu u shidmi karaa inta wicitaanku socdo haddii muuqaalka kamaradda dambe uu aad u madoobaado.</string>
+    <string name="release_notes">Dooro Gemini 4 Live ama GPT-Live-1.2 inuu noqdo moodeelka caadiga ah. Waxaad kaydin kartaa labada fure API, waxaadna dhageysan kartaa muunadaha 48 cod oo GPT-Live ah.\n\nMarka labada fure la kaydiyo, waad beddeli kartaa moodeelka adiga oo wada hadlaya. Marka xadka isticmaalka la gaaro, Proactiview wuxuu tijaabiyaa moodeelka kale. Labada fure waad ku dari kartaa faylka aad dhoofiso.</string>
     <string name="call_message_open">Qor fariin</string>
     <string name="call_message">Fariinta ku socota Gemini</string>
     <string name="call_message_send">Dir</string>

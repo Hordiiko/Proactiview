@@ -13,7 +13,7 @@
     <string name="allow_google_search">Google Axtarışa icazə verin</string>
     <string name="api_settings">API açarı</string>
     <string name="key_missing">Söhbətə başlamaq üçün Gemini API düyməsini daxil edin.</string>
-    <string name="key_field">Gemini API açarı</string>
+    <string name="key_field">API açarı (Gemini)</string>
     <string name="key_paste">Düyməni buferdən yapışdırın</string>
     <string name="key_pasted">Açar yapışdırıldı.</string>
     <string name="use_api_key">Bu açardan istifadə et</string>

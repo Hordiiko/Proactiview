@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Zungumza na Gemini na usikie maelezo ya mabadiliko ya maana katika picha ya kamera.";
 "home.no_key" = "Hifadhi ufunguo wako wa Gemini API katika Mipangilio kwanza.";
-"settings.api_key" = "Kitufe cha Gemini API";
+"settings.api_key" = "Kitufe cha API (Gemini)";
 "settings.save_key" = "Hifadhi kitufe cha API";
 "settings.key_saved" = "Kitufe cha API kilihifadhiwa kwa usalama katika Keychain.";
 "history.empty" = "Bado huna mazungumzo yoyote yaliyohifadhiwa.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "Kitufe cha API (OpenAI)";
 "settings.key_use" = "Tumia ufunguo huu";
 "call.options" = "Vidhibiti zaidi vya mazungumzo";
+"release_notes" = "Chagua Gemini 4 Live au GPT-Live-1.2 kama modeli chaguomsingi. Unaweza kuhifadhi funguo zote mbili za API na kusikiliza sampuli za sauti 48 za GPT-Live.\n\nUkiwa umehifadhi funguo zote mbili, unaweza kubadili modeli wakati wa mazungumzo. Ukifikia kikomo cha matumizi, Proactiview itajaribu modeli nyingine. Unaweza kujumuisha funguo zote mbili kwenye faili ya kuhamisha.";
+"release_notes_apple" = "Vitufe vya manukuu ya moja kwa moja vina majina sawa na vya Android. Mipangilio huonyesha toleo lililosakinishwa.";

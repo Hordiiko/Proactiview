@@ -17,7 +17,7 @@
     <string name="allow_google_search">Ħalli Google Search</string>
     <string name="api_settings">Ċavetta API</string>
     <string name="key_missing">Daħħal ċavetta Gemini API biex tibda konverżazzjoni.</string>
-    <string name="key_field">Gemini API ċavetta</string>
+    <string name="key_field">Ċavetta API (Gemini)</string>
     <string name="key_paste">Paste ċavetta mill-clipboard</string>
     <string name="key_pasted">Ċavetta pasted. Agħżel Issejvja ċavetta biex iżżommha.</string>
     <string name="key_clipboard_error">M'hemm l-ebda ċavetta API fil-clipboard. Ikkopja ċ-ċavetta minn Google AI Studio u erġa' pprova.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">X'hemm ġdid</string>
     <string name="whats_new_version">X'hemm ġdid f'{0}</string>
     <string name="help_voice_examples">"Itemm din is-sejħa."&#10;"Ħu ritratt issa."&#10;"Ħu ritratt meta wiċċi kollu jkun fil-qafas."&#10;"Ħu screenshot."&#10;"Għidli meta l-iskrin jixgħel."&#10;"Fittex fuq il-web fejn nista' nixtri xi ħaġa bħal din."</string>
-    <string name="release_notes">Is-settings issa jinkludu Ħalli Google Search. It-tifi ta' din l-għażla tista' tgħinek tirċievi tweġibiet aktar malajr f'konversazzjonijiet ġodda.</string>
+    <string name="release_notes">Agħżel Gemini 4 Live jew GPT-Live-1.2 bħala l-mudell predefinit. Tista’ tissejvja ż-żewġ ċwievet API u tisma’ kampjuni ta’ 48 vuċi ta’ GPT-Live.&#10;&#10;Meta ż-żewġ ċwievet ikunu ssejvjati, tista’ tibdel il-mudell waqt konverżazzjoni. Jekk jintlaħaq il-limitu tal-użu, Proactiview jipprova l-mudell l-ieħor. Tista’ tinkludi ż-żewġ ċwievet fil-fajl esportat.</string>
     <string name="call_message">Messaġġ lil Gemini</string>
     <string name="call_message_send">Ibgħat</string>
     <string name="call_message_error">Il-messaġġ ma setax jintbagħat.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Ibdel il-mudell</string>
     <string name="model_switched">Il-mudell inbidel</string>
     <string name="allow_openai_search">Ħalli OpenAI Search</string>
+    <string name="release_notes_windows">Uża Enter jew Space biex tattiva l-buttuni fis-Settings. Agħfas mill-ġdid ix-shortcut tal-pawża biex tirrestawra l-istat preċedenti tal-mikrofonu u tal-vidjow.</string>
 </resources>

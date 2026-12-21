@@ -13,7 +13,7 @@
     <string name="allow_google_search">Google qidiruviga ruxsat bering</string>
     <string name="api_settings">API kaliti</string>
     <string name="key_missing">Suhbatni boshlash uchun Gemini API kalitini kiriting.</string>
-    <string name="key_field">Gemini API kaliti</string>
+    <string name="key_field">API kaliti (Gemini)</string>
     <string name="key_paste">Kalitni vaqtinchalik xotiradan joylang</string>
     <string name="key_pasted">Kalit joylashtirildi.</string>
     <string name="use_api_key">Bu kalitdan foydalanish</string>

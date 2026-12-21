@@ -11,7 +11,7 @@
     <string name="help_voice">Lệnh thoại trong khi gọi</string>
     <string name="help_voice_examples">“Kết thúc cuộc gọi này.”\n“Chụp ảnh ngay bây giờ.”\n“Chụp ảnh khi cả khuôn mặt tôi nằm trong khung hình.”\n“Chụp ảnh màn hình.”\n“Báo cho tôi khi màn hình sáng lên.”\n“Tìm trên mạng xem tôi có thể mua đồ tương tự ở đâu.”</string>
     <string name="help_voice_light">“Bật đèn pin lên.”\n“Tắt đèn pin đi.”</string>
-    <string name="release_notes">Đèn pin có thể tự bật trong cuộc gọi khi hình ảnh từ camera sau trở nên rất tối.</string>
+    <string name="release_notes">Chọn Gemini 4 Live hoặc GPT-Live-1.2 làm mô hình mặc định. Bạn có thể lưu cả hai khóa API và nghe mẫu của 48 giọng GPT-Live.\n\nSau khi lưu cả hai khóa, bạn có thể đổi mô hình giữa cuộc trò chuyện. Khi chạm giới hạn sử dụng, Proactiview sẽ thử mô hình còn lại. Bạn có thể đưa cả hai khóa vào tệp xuất.</string>
     <string name="call_message_open">Viết tin nhắn</string>
     <string name="call_message">Tin nhắn tới Gemini</string>
     <string name="call_message_send">Gửi</string>

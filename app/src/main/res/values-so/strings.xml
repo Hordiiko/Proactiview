@@ -13,7 +13,7 @@
     <string name="allow_google_search">Oggolow raadinta Google</string>
     <string name="api_settings">API furaha</string>
     <string name="key_missing">Geli furaha Gemini API si aad u bilowdo wada hadal.</string>
-    <string name="key_field">Gemini API furaha</string>
+    <string name="key_field">API furaha (Gemini)</string>
     <string name="key_paste">Ku dheji furaha kilibboodhka</string>
     <string name="key_pasted">Furaha la dhejiyay.</string>
     <string name="use_api_key">Isticmaal furahan</string>

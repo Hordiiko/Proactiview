@@ -11,7 +11,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "与 Gemini 交谈，听它描述镜头中值得注意的变化。";
 "home.no_key" = "请输入 Gemini API 密钥才能开始对话。";
-"settings.api_key" = "Gemini API 密钥";
+"settings.api_key" = "API 密钥 (Gemini)";
 "settings.save_key" = "保存";
 "settings.key_saved" = "API 密钥已安全存入钥匙串。";
 "history.empty" = "没有已保存的对话。";
@@ -190,3 +190,5 @@
 "openai_api_key" = "API 密钥 (OpenAI)";
 "settings.key_use" = "使用此密钥";
 "call.options" = "更多对话控制";
+"release_notes" = "可将 Gemini 4 Live 或 GPT-Live-1.2 设为默认模型。可以保存两把 API 密钥，并试听 48 种 GPT-Live 语音。\n\n保存两把密钥后，可在通话中切换模型。达到使用限额时，Proactiview 会尝试使用另一个模型。导出文件可包含两把密钥。";
+"release_notes_apple" = "实时转写按钮与 Android 版使用相同的名称。设置中会显示已安装的版本。";

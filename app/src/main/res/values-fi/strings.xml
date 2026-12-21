@@ -13,7 +13,7 @@
     <string name="allow_google_search">Salli Google-haku</string>
     <string name="api_settings">API avain</string>
     <string name="key_missing">Aloita keskustelu antamalla Gemini API-avain.</string>
-    <string name="key_field">Gemini API avain</string>
+    <string name="key_field">API avain (Gemini)</string>
     <string name="key_paste">Liitä avain leikepöydältä</string>
     <string name="key_pasted">Avain liitetty.</string>
     <string name="use_api_key">Käytä tätä avainta</string>

@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Talaðu við Gemini og heyrðu lýsingar á þýðingarmiklum breytingum á myndavélarmyndinni.";
 "home.no_key" = "Vistaðu Gemini API lykilinn þinn í Stillingar fyrst.";
-"settings.api_key" = "Gemini API lykill";
+"settings.api_key" = "API lykill (Gemini)";
 "settings.save_key" = "Vistaðu API lykilinn";
 "settings.key_saved" = "API lykillinn var vistaður á öruggan hátt í Keychain.";
 "history.empty" = "Þú ert ekki með nein vistuð samtöl ennþá.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API lykill (OpenAI)";
 "settings.key_use" = "Nota þennan lykil";
 "call.options" = "Fleiri samtalsstýringar";
+"release_notes" = "Veldu Gemini 4 Live eða GPT-Live-1.2 sem sjálfgefið líkan. Þú getur vistað báða API-lyklana og hlustað á sýnishorn af 48 GPT-Live röddum.\n\nÞegar báðir lyklarnir hafa verið vistaðir geturðu skipt um líkan í miðju samtali. Proactiview prófar hitt líkanið þegar notkunarmörkum er náð. Útflutt skrá getur innihaldið báða lyklana.";
+"release_notes_apple" = "Hnappar fyrir umritun í beinni heita það sama og í Android. Í stillingunum sést hvaða útgáfa er uppsett.";

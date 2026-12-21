@@ -13,7 +13,7 @@
     <string name="allow_google_search">Google সার্চের অনুমতি দিন</string>
     <string name="api_settings">API কী</string>
     <string name="key_missing">কথোপকথন শুরু করতে একটি Gemini API কী লিখুন।</string>
-    <string name="key_field">Gemini API কী</string>
+    <string name="key_field">API কী (Gemini)</string>
     <string name="key_paste">ক্লিপবোর্ড থেকে কী পেস্ট করুন</string>
     <string name="key_pasted">কী পেস্ট করা হয়েছে।</string>
     <string name="use_api_key">এই কী ব্যবহার করুন</string>

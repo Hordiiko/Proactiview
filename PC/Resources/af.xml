@@ -17,7 +17,7 @@
     <string name="allow_google_search">Laat Google Search toe</string>
     <string name="api_settings">API sleutel</string>
     <string name="key_missing">Voer 'n Gemini API-sleutel in om 'n gesprek te begin.</string>
-    <string name="key_field">Gemini API sleutel</string>
+    <string name="key_field">API sleutel (Gemini)</string>
     <string name="key_paste">Plak sleutel vanaf knipbord</string>
     <string name="key_pasted">Sleutel geplak. Kies Stoor sleutel om dit te hou.</string>
     <string name="key_clipboard_error">Daar is geen API-sleutel in die knipbord nie. Kopieer die sleutel vanaf Google AI Studio en probeer weer.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Wat is nuut</string>
     <string name="whats_new_version">Wat is nuut in {0}</string>
     <string name="help_voice_examples">"Beëindig hierdie oproep."&#10;"Neem nou 'n foto."&#10;"Neem 'n foto wanneer my hele gesig in die raam is."&#10;"Neem 'n skermskoot."&#10;"Sê vir my wanneer die skerm lig."&#10;"Soek op die web waar ek so iets kan koop."</string>
-    <string name="release_notes">Instellings sluit nou Laat Google Search toe. As jy hierdie opsie afskakel, kan dit jou help om vinniger antwoorde in nuwe gesprekke te ontvang.</string>
+    <string name="release_notes">Kies Gemini 4 Live of GPT-Live-1.2 as jou verstekmodel. Jy kan albei API-sleutels stoor en na voorbeelde van 48 GPT-Live-stemme luister.&#10;&#10;Met albei sleutels kan jy tydens ’n gesprek van model verander. As jy ’n limiet bereik, probeer Proactiview die ander model. Uitvoere kan albei sleutels insluit.</string>
     <string name="call_message">Boodskap aan Gemini</string>
     <string name="call_message_send">Stuur</string>
     <string name="call_message_error">Die boodskap kon nie gestuur word nie.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Verander model</string>
     <string name="model_switched">Model verander</string>
     <string name="allow_openai_search">Laat OpenAI Search toe</string>
+    <string name="release_notes_windows">Gebruik Enter of spasiebalk op knoppies in Instellings. Die pousekortpad herstel mikrofoon en video as jy dit weer druk.</string>
 </resources>

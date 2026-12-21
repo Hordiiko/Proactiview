@@ -13,7 +13,7 @@
     <string name="allow_google_search">Google 검색 허용</string>
     <string name="api_settings">API 키</string>
     <string name="key_missing">대화를 시작하려면 Gemini API 키를 입력하세요.</string>
-    <string name="key_field">Gemini API 키</string>
+    <string name="key_field">API 키 (Gemini)</string>
     <string name="key_paste">클립보드에서 키 붙여넣기</string>
     <string name="key_pasted">키를 붙여넣었습니다.</string>
     <string name="use_api_key">이 키 사용</string>

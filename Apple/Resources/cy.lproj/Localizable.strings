@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Siaradwch â Gemini a chlywed disgrifiadau o newidiadau ystyrlon yn delwedd y camera.";
 "home.no_key" = "Arbedwch eich allwedd Gemini API yn y Gosodiadau yn gyntaf.";
-"settings.api_key" = "Gemini API allwedd";
+"settings.api_key" = "Allwedd API (Gemini)";
 "settings.save_key" = "Arbedwch allwedd API";
 "settings.key_saved" = "Arbedwyd allwedd API yn ddiogel yn Keychain.";
 "history.empty" = "Nid oes gennych unrhyw sgyrsiau wedi'u cadw eto.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "Allwedd API (OpenAI)";
 "settings.key_use" = "Defnyddio’r allwedd hon";
 "call.options" = "Mwy o reolaethau sgwrs";
+"release_notes" = "Dewiswch Gemini 4 Live neu GPT-Live-1.2 fel y model diofyn. Gallwch gadw'r ddwy allwedd API a gwrando ar samplau o 48 o leisiau GPT-Live.\n\nAr ôl cadw'r ddwy allwedd, gallwch newid model yn ystod sgwrs. Pan gyrhaeddir y terfyn defnydd, bydd Proactiview yn rhoi cynnig ar y model arall. Gall y ffeil allforio gynnwys y ddwy allwedd.";
+"release_notes_apple" = "Mae enwau botymau'r trawsgrifiad byw yr un fath ag ar Android. Mae'r Gosodiadau yn dangos y fersiwn sydd wedi'i gosod.";

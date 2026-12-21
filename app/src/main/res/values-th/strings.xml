@@ -13,7 +13,7 @@
     <string name="allow_google_search">อนุญาตการค้นหาของ Google</string>
     <string name="api_settings">กุญแจ API</string>
     <string name="key_missing">ป้อนคีย์ Gemini API เพื่อเริ่มการสนทนา</string>
-    <string name="key_field">คีย์ Gemini API</string>
+    <string name="key_field">กุญแจ API (Gemini)</string>
     <string name="key_paste">วางคีย์จากคลิปบอร์ด</string>
     <string name="key_pasted">วางคีย์แล้ว</string>
     <string name="use_api_key">ใช้คีย์นี้</string>

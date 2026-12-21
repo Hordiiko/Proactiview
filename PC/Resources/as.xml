@@ -17,7 +17,7 @@
     <string name="allow_google_search">গুগল সন্ধানৰ অনুমতি দিয়ক</string>
     <string name="api_settings">API কি'</string>
     <string name="key_missing">এটা কথোপকথন আৰম্ভ কৰিবলে এটা Gemini API কি' সুমুৱাওক।</string>
-    <string name="key_field">Gemini API কি'</string>
+    <string name="key_field">API কি' (Gemini)</string>
     <string name="key_paste">ক্লিপবৰ্ডৰ পৰা কি' পেষ্ট কৰক</string>
     <string name="key_pasted">চাবি পেষ্ট কৰা হৈছে। ইয়াক ৰাখিবলৈ সংৰক্ষণ চাবি নিৰ্ব্বাচন কৰক।</string>
     <string name="key_clipboard_error">ক্লিপবৰ্ডত কোনো API কি নাই। Google AI Studio ৰ পৰা কি' কপি কৰক আৰু পুনৰায় চেষ্টা কৰক।</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">নতুন কি আছে৷</string>
     <string name="whats_new_version">{0} ত নতুন কি আছে</string>
     <string name="help_voice_examples">“এই ফোনটো শেষ কৰক।”&#10;“এতিয়া ফটো এখন তুলি লোৱা।”&#10;“মোৰ গোটেই মুখখন ফ্ৰেমত থাকিলে ফটো এখন তুলি লোৱা।”&#10;“স্ক্ৰীণশ্বট এটা লওক।”&#10;“স্ক্ৰীণখন কেতিয়া পোহৰ হ’ব কোৱা।”&#10;“মই এনেকুৱা কিবা এটা ক’ৰ পৰা কিনিব পাৰো সেই বিষয়ে ৱেবত সন্ধান কৰক।”</string>
-    <string name="release_notes">ছেটিংছত এতিয়া গুগল সন্ধানৰ অনুমতি দিয়ক। এই বিকল্প বন্ধ কৰিলে নতুন কথোপকথনত উত্তৰ দ্ৰুতভাৱে লাভ কৰাত সহায় কৰিব পাৰে।</string>
+    <string name="release_notes">ডিফল্ট মডেল হিচাপে Gemini 4 Live বা GPT-Live-1.2 বাছক। দুয়োটা API কী সংৰক্ষণ কৰিব পাৰে আৰু GPT-Liveৰ 48টা কণ্ঠৰ নমুনা শুনিব পাৰে।&#10;&#10;দুয়োটা কী সংৰক্ষণ কৰিলে কথোপকথনৰ মাজতে মডেল সলাব পাৰে। ব্যৱহাৰৰ সীমা পালে Proactiview-এ আনটো মডেল চেষ্টা কৰে। ৰপ্তানি কৰা ফাইলত দুয়োটা কী ৰাখিব পাৰে।</string>
     <string name="call_message">Gemini লৈ বাৰ্তা</string>
     <string name="call_message_send">পঠোৱা</string>
     <string name="call_message_error">বাৰ্তাটো প্ৰেৰণ কৰিব পৰা নগ’ল।</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">মডেল সলনি কৰক</string>
     <string name="model_switched">মডেল সলনি কৰা হৈছে</string>
     <string name="allow_openai_search">OpenAI সন্ধানৰ অনুমতি দিয়ক</string>
+    <string name="release_notes_windows">ছেটিংছৰ বুটাম Enter বা Space-এৰে সক্ৰিয় কৰক। বিৰতিৰ চৰ্টকাট পুনৰ টিপিলে মাইক্ৰ'ফোন আৰু ভিডিঅ'ৰ আগৰ অৱস্থা ঘূৰি আহে।</string>
 </resources>

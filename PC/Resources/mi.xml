@@ -17,7 +17,7 @@
     <string name="allow_google_search">Whakaaetia a Google Rapu</string>
     <string name="api_settings">API kī</string>
     <string name="key_missing">Whakauruhia he matua Gemini API hei timata i te korerorero.</string>
-    <string name="key_field">Gemini API kī</string>
+    <string name="key_field">API kī (Gemini)</string>
     <string name="key_paste">Whakapirihia te taviri mai i te papatopenga</string>
     <string name="key_pasted">Kī whakapiri. Tīpakohia te Tiaki kī hei pupuri.</string>
     <string name="key_clipboard_error">Karekau he kī API i te papatopenga. Tāruahia te kī mai i te Google AI Studio ka ngana ano.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">He aha te mea hou</string>
     <string name="whats_new_version">He aha nga mea hou i roto i te {0}</string>
     <string name="help_voice_examples">"Whakamutua tenei waea."&#10;"Tangohia he whakaahua inaianei."&#10;"Tangohia he whakaahua ina ko toku mata katoa kei roto i te anga."&#10;“Hopukina he whakaahua o te mata.”&#10;"Korero mai ki ahau ina whiti te mata."&#10;"Rapuhia te paetukutuku mo te waahi ka taea e au te hoko i tetahi mea penei."</string>
-    <string name="release_notes">Kei roto i nga Tautuhinga Whakaaetia a Google Rapu. Ma te whakaweto i tenei whiringa ka awhina koe ki te whiwhi whakautu tere ake i nga korerorero hou.</string>
+    <string name="release_notes">Kōwhiria a Gemini 4 Live, a GPT-Live-1.2 rānei hei tauira taunoa. Ka taea te tiaki ngā kī API e rua me te whakarongo ki ngā tauira reo GPT-Live e 48.&#10;&#10;Ki te tiakina ngā kī e rua, ka taea te huri tauira i te wā e kōrero ana. Ka tae ki te tepenga whakamahi, ka whakamātau a Proactiview i tērā atu tauira. Ka taea te whakauru i ngā kī e rua ki te kōnae ka kaweake.</string>
     <string name="call_message">Karere ki a Gemini</string>
     <string name="call_message_send">Tukua</string>
     <string name="call_message_error">Kāore i taea te tuku te karere.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Hurihia te tauira</string>
     <string name="model_switched">Kua hurihia te tauira</string>
     <string name="allow_openai_search">Whakaaetia a OpenAI Rapu</string>
+    <string name="release_notes_windows">Whakamahia te Enter, te Space rānei hei whakahohe i ngā pātene Tautuhinga. Pēhia anō te pokatata whakatā kia hoki te hopureo me te ataata ki tō rāua āhua o mua.</string>
 </resources>

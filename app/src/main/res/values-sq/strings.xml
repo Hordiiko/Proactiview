@@ -13,7 +13,7 @@
     <string name="allow_google_search">Lejo Kërkimin në Google</string>
     <string name="api_settings">Çelësi API</string>
     <string name="key_missing">Futni një çelës Gemini API për të filluar një bisedë.</string>
-    <string name="key_field">Gemini Çelësi API</string>
+    <string name="key_field">Çelësi API (Gemini)</string>
     <string name="key_paste">Ngjit tastin nga kujtesa</string>
     <string name="key_pasted">Çelësi i ngjitur.</string>
     <string name="use_api_key">Përdor këtë çelës</string>

@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google 검색 허용</string>
     <string name="api_settings">API 키</string>
     <string name="key_missing">대화를 시작하려면 Gemini API 키를 입력하세요.</string>
-    <string name="key_field">Gemini API 키</string>
+    <string name="key_field">API 키 (Gemini)</string>
     <string name="key_paste">클립보드에서 키 붙여넣기</string>
     <string name="key_pasted">키를 붙여넣었습니다. 키를 유지하려면 저장 키를 선택하세요.</string>
     <string name="key_clipboard_error">클립보드에 API 키가 없습니다. Google AI Studio에서 키를 복사하고 다시 시도하세요.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">새로운 소식</string>
     <string name="whats_new_version">{0}의 새로운 기능</string>
     <string name="help_voice_examples">“통화를 끝내 줘.”&#10;“지금 사진을 찍어 줘.”&#10;“내 얼굴이 화면에 다 들어오면 사진을 찍어 줘.”&#10;“화면을 캡처해 줘.”&#10;“화면이 켜지면 알려 줘.”&#10;“이런 물건을 어디서 살 수 있는지 인터넷에서 찾아 줘.”</string>
-    <string name="release_notes">이제 설정에 Google 검색 허용이 포함됩니다. 이 옵션을 끄면 새로운 대화에서 더 빠르게 답장을 받는 데 도움이 될 수 있습니다.</string>
+    <string name="release_notes">Gemini 4 Live 또는 GPT-Live-1.2를 기본 모델로 선택할 수 있습니다. 두 API 키를 모두 저장하고 GPT-Live 음성 48개의 샘플을 들어 볼 수 있습니다.&#10;&#10;두 키를 모두 저장하면 대화 중에 모델을 바꿀 수 있습니다. 사용 한도에 도달하면 Proactiview가 다른 모델을 시도합니다. 내보낼 때 두 키를 모두 포함할 수 있습니다.</string>
     <string name="call_message">Gemini에게 보내는 메시지</string>
     <string name="call_message_send">보내기</string>
     <string name="call_message_error">메시지를 보낼 수 없습니다.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">모델 전환</string>
     <string name="model_switched">모델이 전환되었습니다</string>
     <string name="allow_openai_search">OpenAI 검색 허용</string>
+    <string name="release_notes_windows">설정의 버튼은 Enter 또는 Space 키로 실행할 수 있습니다. 일시 정지 단축키를 다시 누르면 마이크와 영상이 이전 상태로 돌아갑니다.</string>
 </resources>

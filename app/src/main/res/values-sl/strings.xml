@@ -13,7 +13,7 @@
     <string name="allow_google_search">Dovoli Iskanje Google</string>
     <string name="api_settings">Ključ API</string>
     <string name="key_missing">Vnesite ključ Gemini API, da začnete pogovor.</string>
-    <string name="key_field">Ključ Gemini API</string>
+    <string name="key_field">Ključ API (Gemini)</string>
     <string name="key_paste">Prilepi ključ iz odložišča</string>
     <string name="key_pasted">Ključ prilepljen.</string>
     <string name="use_api_key">Uporabi ta ključ</string>

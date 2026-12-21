@@ -17,7 +17,7 @@
     <string name="allow_google_search">Atļaut Google meklēšanu</string>
     <string name="api_settings">API atslēga</string>
     <string name="key_missing">Lai sāktu sarunu, ievadiet taustiņu Gemini API.</string>
-    <string name="key_field">Gemini API atslēga</string>
+    <string name="key_field">API atslēga (Gemini)</string>
     <string name="key_paste">Ielīmējiet atslēgu no starpliktuves</string>
     <string name="key_pasted">Atslēga ielīmēta. Izvēlieties Saglabāt atslēgu, lai to saglabātu.</string>
     <string name="key_clipboard_error">Starpliktuvē nav atslēgas API. Kopējiet atslēgu no Google AI Studio un mēģiniet vēlreiz.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Kas jauns</string>
     <string name="whats_new_version">Kas jauns {0}</string>
     <string name="help_voice_examples">“Pabeidz zvanu.”&#10;“Nofotografē tagad.”&#10;“Nofotografē, kad visa mana seja būs kadrā.”&#10;“Uzņem ekrānuzņēmumu.”&#10;“Pasaki, kad ekrāns iedegsies.”&#10;“Sameklē internetā, kur es varu nopirkt kaut ko līdzīgu.”</string>
-    <string name="release_notes">Iestatījumos tagad ir iekļauta opcija Atļaut Google meklēšanu. Izslēdzot šo opciju, varat ātrāk saņemt atbildes jaunās sarunās.</string>
+    <string name="release_notes">Izvēlies Gemini 4 Live vai GPT-Live-1.2 kā noklusējuma modeli. Vari saglabāt abas API atslēgas un noklausīties 48 GPT-Live balsu paraugus.&#10;&#10;Kad abas atslēgas ir saglabātas, vari sarunas laikā pārslēgt modeli. Sasniedzot lietošanas limitu, Proactiview izmēģina otru modeli. Eksporta failā vari iekļaut abas atslēgas.</string>
     <string name="call_message">Ziņojums Gemini</string>
     <string name="call_message_send">Sūtīt</string>
     <string name="call_message_error">Ziņojumu nevarēja nosūtīt.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Mainīt modeli</string>
     <string name="model_switched">Modelis nomainīts</string>
     <string name="allow_openai_search">Atļaut OpenAI meklēšanu</string>
+    <string name="release_notes_windows">Aktivizē iestatījumu pogas ar Enter vai atstarpes taustiņu. Vēlreiz nospied pauzes saīsni, lai atjaunotu iepriekšējo mikrofona un video stāvokli.</string>
 </resources>

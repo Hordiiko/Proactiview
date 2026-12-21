@@ -13,7 +13,7 @@
     <string name="allow_google_search">Whakaaetia a Google Rapu</string>
     <string name="api_settings">API kī</string>
     <string name="key_missing">Whakauruhia he matua Gemini API hei timata i te korerorero.</string>
-    <string name="key_field">Gemini API kī</string>
+    <string name="key_field">API kī (Gemini)</string>
     <string name="key_paste">Whakapirihia te taviri mai i te papatopenga</string>
     <string name="key_pasted">Kī whakapiri.</string>
     <string name="use_api_key">Whakamahia tēnei kī</string>

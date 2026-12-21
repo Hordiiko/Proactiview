@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Bua le Gemini 'me u utloe litlhaloso tsa liphetoho tse utloahalang setšoantšong sa khamera.";
 "home.no_key" = "Boloka senotlolo sa hau sa Gemini API ho Litlhophiso pele.";
-"settings.api_key" = "Gemini API senotlolo";
+"settings.api_key" = "API senotlolo (Gemini)";
 "settings.save_key" = "Boloka senotlolo sa API";
 "settings.key_saved" = "Senotlolo sa API se bolokiloe ka mokhoa o sireletsehileng ho Keychain.";
 "history.empty" = "Ha o so be le lipuisano tse bolokiloeng hajoale.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API senotlolo (OpenAI)";
 "settings.key_use" = "Sebelisa senotlolo sena";
 "call.options" = "Litaolo tse ling tsa moqoqo";
+"release_notes" = "Khetha Gemini 4 Live kapa GPT-Live-1.2 e le mofuta oa kamehla. U ka boloka linotlolo tsa API ka bobeli ’me ua mamela mehlala ea mantsoe a 48 a GPT-Live.\n\nHa linotlolo ka bobeli li bolokiloe, u ka fetola mofuta nakong ea moqoqo. Ha moeli oa tšebeliso o fihletsoe, Proactiview e leka mofuta o mong. U ka kenyelletsa linotlolo ka bobeli faeleng e romelloang kantle.";
+"release_notes_apple" = "Likonopo tsa sengoloa sa puisano li na le mabitso a tšoanang le a Android. Litlhophiso li bontša mofuta o kentsoeng.";

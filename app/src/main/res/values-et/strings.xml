@@ -13,7 +13,7 @@
     <string name="allow_google_search">Luba Google\'i otsing</string>
     <string name="api_settings">API võti</string>
     <string name="key_missing">Vestluse alustamiseks sisestage võti Gemini API.</string>
-    <string name="key_field">Võti Gemini API</string>
+    <string name="key_field">API võti (Gemini)</string>
     <string name="key_paste">Kleepige võti lõikelaualt</string>
     <string name="key_pasted">Võti kleebitud.</string>
     <string name="use_api_key">Kasuta seda võtit</string>

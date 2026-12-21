@@ -11,7 +11,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Gemini と話しながら、カメラに映る変化を説明してもらえます。";
 "home.no_key" = "会話を始めるには Gemini API キーを入力してください。";
-"settings.api_key" = "Gemini API キー";
+"settings.api_key" = "API キー (Gemini)";
 "settings.save_key" = "保存";
 "settings.key_saved" = "API キーをキーチェーンに安全に保存しました。";
 "history.empty" = "保存された会話はありません。";
@@ -190,3 +190,5 @@
 "openai_api_key" = "API キー (OpenAI)";
 "settings.key_use" = "このキーを使用";
 "call.options" = "その他の会話操作";
+"release_notes" = "既定のモデルとして Gemini 4 Live または GPT-Live-1.2 を選べます。両方の API キーを保存でき、GPT-Live の48種類の音声サンプルを試聴できます。\n\n両方のキーを保存すると、会話中にモデルを切り替えられます。利用上限に達した場合は、Proactiview がもう一方のモデルを試します。エクスポートには両方のキーを含められます。";
+"release_notes_apple" = "ライブ文字起こしのボタン名を Android と統一しました。設定でインストール済みのバージョンを確認できます。";

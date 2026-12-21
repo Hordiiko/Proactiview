@@ -13,7 +13,7 @@
     <string name="allow_google_search">Google Keresés engedélyezése</string>
     <string name="api_settings">API kulcs</string>
     <string name="key_missing">Beszélgetés indításához írja be a Gemini API kulcsot.</string>
-    <string name="key_field">Gemini API kulcs</string>
+    <string name="key_field">API kulcs (Gemini)</string>
     <string name="key_paste">Kulcs beillesztése a vágólapról</string>
     <string name="key_pasted">Kulcs beillesztve.</string>
     <string name="use_api_key">Kulcs használata</string>

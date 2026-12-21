@@ -13,7 +13,7 @@
     <string name="allow_google_search">אפשר חיפוש Google</string>
     <string name="api_settings">מפתח API</string>
     <string name="key_missing">הזן מפתח Gemini API כדי להתחיל שיחה.</string>
-    <string name="key_field">מפתח Gemini API</string>
+    <string name="key_field">מפתח API (Gemini)</string>
     <string name="key_paste">הדבק מקש מהלוח</string>
     <string name="key_pasted">המפתח הודבק.</string>
     <string name="use_api_key">שימוש במפתח הזה</string>

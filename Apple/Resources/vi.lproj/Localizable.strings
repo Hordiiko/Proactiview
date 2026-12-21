@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Trò chuyện với Gemini và nghe mô tả về những thay đổi có ý nghĩa trong hình ảnh camera.";
 "home.no_key" = "Trước tiên, hãy lưu khóa Gemini API của bạn trong Cài đặt.";
-"settings.api_key" = "Phím Gemini API";
+"settings.api_key" = "Phím API (Gemini)";
 "settings.save_key" = "Lưu khóa API";
 "settings.key_saved" = "Khóa API đã được lưu an toàn trong Keychain.";
 "history.empty" = "Bạn chưa lưu bất kỳ cuộc trò chuyện nào.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "Phím API (OpenAI)";
 "settings.key_use" = "Dùng khóa này";
 "call.options" = "Nhiều điều khiển cuộc trò chuyện hơn";
+"release_notes" = "Chọn Gemini 4 Live hoặc GPT-Live-1.2 làm mô hình mặc định. Bạn có thể lưu cả hai khóa API và nghe mẫu của 48 giọng GPT-Live.\n\nSau khi lưu cả hai khóa, bạn có thể đổi mô hình giữa cuộc trò chuyện. Khi chạm giới hạn sử dụng, Proactiview sẽ thử mô hình còn lại. Bạn có thể đưa cả hai khóa vào tệp xuất.";
+"release_notes_apple" = "Các nút của bản chép lời trực tiếp có cùng tên như trên Android. Cài đặt hiển thị phiên bản đã cài đặt.";

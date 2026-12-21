@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Hitz egin Gemini-rekin eta entzun kameraren irudian aldaketa esanguratsuen deskribapenak.";
 "home.no_key" = "Gorde lehenik Gemini API gakoa Ezarpenak atalean.";
-"settings.api_key" = "Gemini API giltza";
+"settings.api_key" = "API tekla (Gemini)";
 "settings.save_key" = "Gorde API gakoa";
 "settings.key_saved" = "API gakoa modu seguruan gorde da Keychain-n.";
 "history.empty" = "Oraindik ez duzu gordetako elkarrizketarik.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API tekla (OpenAI)";
 "settings.key_use" = "Erabili gako hau";
 "call.options" = "Elkarrizketa-kontrol gehiago";
+"release_notes" = "Aukeratu Gemini 4 Live edo GPT-Live-1.2 eredu lehenetsi gisa. Bi API gakoak gorde eta GPT-Live-ren 48 ahotsen laginak entzun ditzakezu.\n\nBi gakoak gordeta badituzu, elkarrizketan zehar eredua alda dezakezu. Erabilera-mugara iristean, Proactiview-k beste eredua probatzen du. Esportazioan bi gakoak sar ditzakezu.";
+"release_notes_apple" = "Zuzeneko transkripzioaren botoiek Androiden dituzten etiketa berak dituzte. Ezarpenek instalatutako bertsioa erakusten dute.";

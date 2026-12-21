@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google සෙවීමට ඉඩ දෙන්න</string>
     <string name="api_settings">API යතුර</string>
     <string name="key_missing">සංවාදයක් ආරම්භ කිරීමට Gemini API යතුරක් ඇතුළු කරන්න.</string>
-    <string name="key_field">Gemini API යතුර</string>
+    <string name="key_field">API යතුර (Gemini)</string>
     <string name="key_paste">පසුරු පුවරුවෙන් යතුර අලවන්න</string>
     <string name="key_pasted">යතුර අලවා ඇත. එය තබා ගැනීමට සුරකින්න යතුර තෝරන්න.</string>
     <string name="key_clipboard_error">පසුරු පුවරුවේ API යතුරක් නොමැත. Google AI Studio වෙතින් යතුර පිටපත් කර නැවත උත්සාහ කරන්න.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">මොනවද අළුත්</string>
     <string name="whats_new_version">{0} හි අලුත් දේ</string>
     <string name="help_voice_examples">"මෙම ඇමතුම අවසන් කරන්න."&#10;"දැන් ඡායාරූපයක් ගන්න."&#10;"මගේ මුළු මුහුණම රාමුවේ ඇති විට ඡායාරූපයක් ගන්න."&#10;"තිර රුවක් ගන්න."&#10;"තිරය දැල්වෙන විට මට කියන්න."&#10;"මට මෙවැනි දෙයක් මිලදී ගත හැක්කේ කොහිදැයි වෙබයේ සොයන්න."</string>
-    <string name="release_notes">සැකසීම්වලට දැන් Google සෙවීමට ඉඩ දෙන්න ඇතුළත් වේ. මෙම විකල්පය ක්‍රියාවිරහිත කිරීම ඔබට නව සංවාද වලදී පිළිතුරු ඉක්මනින් ලබා ගැනීමට උදවු විය හැක.</string>
+    <string name="release_notes">පෙරනිමි ආකෘතිය ලෙස Gemini 4 Live හෝ GPT-Live-1.2 තෝරන්න. API යතුරු දෙකම සුරැකීමට සහ GPT-Live හඬ 48ක සාම්පල ඇසීමට හැකිය.&#10;&#10;යතුරු දෙකම සුරැකි විට සංවාදය අතරතුර ආකෘතිය මාරු කළ හැකිය. භාවිත සීමාවට ළඟා වූ විට Proactiview අනෙක් ආකෘතිය උත්සාහ කරයි. නිර්යාත ගොනුවට යතුරු දෙකම ඇතුළත් කළ හැකිය.</string>
     <string name="call_message">Gemini වෙත පණිවිඩයක්</string>
     <string name="call_message_send">යවන්න</string>
     <string name="call_message_error">පණිවිඩය යැවීමට නොහැකි විය.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">ආකෘතිය මාරු කරන්න</string>
     <string name="model_switched">ආකෘතිය මාරු කෙරිණි</string>
     <string name="allow_openai_search">OpenAI සෙවීමට ඉඩ දෙන්න</string>
+    <string name="release_notes_windows">සැකසුම් බොත්තම් සක්‍රිය කිරීමට Enter හෝ Space භාවිත කරන්න. මයික්‍රෆෝනය සහ වීඩියෝව පෙර තත්ත්වයට ගෙන ඒමට විරාම කෙටිමඟ යළි ඔබන්න.</string>
 </resources>

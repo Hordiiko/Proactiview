@@ -13,7 +13,7 @@
     <string name="allow_google_search">Google पर खोजने की अनुमति दें</string>
     <string name="api_settings">API कुंजी</string>
     <string name="key_missing">बातचीत शुरू करने के लिए Gemini API कुंजी डालें।</string>
-    <string name="key_field">Gemini API कुंजी</string>
+    <string name="key_field">API कुंजी (Gemini)</string>
     <string name="key_paste">क्लिपबोर्ड से कुंजी चिपकाएँ</string>
     <string name="key_pasted">कुंजी चिपका दी गई है।</string>
     <string name="use_api_key">इस कुंजी का इस्तेमाल करें</string>

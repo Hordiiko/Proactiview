@@ -17,7 +17,7 @@
     <string name="allow_google_search">Consenti Ricerca Google</string>
     <string name="api_settings">Chiave API</string>
     <string name="key_missing">Inserisci una chiave Gemini API per avviare una conversazione.</string>
-    <string name="key_field">Chiave Gemini API</string>
+    <string name="key_field">Chiave API (Gemini)</string>
     <string name="key_paste">Incolla la chiave dagli appunti</string>
     <string name="key_pasted">Chiave incollata. Selezionare Salva chiave per conservarla.</string>
     <string name="key_clipboard_error">Negli appunti non è presente la chiave API. Copia la chiave da Google AI Studio e riprova.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Cosa c'è di nuovo</string>
     <string name="whats_new_version">Novità in {0}</string>
     <string name="help_voice_examples">«Termina la chiamata.»&#10;«Scatta una foto adesso.»&#10;«Scatta una foto quando il mio viso è interamente nell’inquadratura.»&#10;«Fai uno screenshot.»&#10;«Avvisami quando si accende lo schermo.»&#10;«Cerca su Internet dove posso comprare qualcosa del genere.»</string>
-    <string name="release_notes">Le impostazioni ora includono Consenti ricerca Google. Disattivare questa opzione può aiutarti a ricevere risposte più velocemente nelle nuove conversazioni.</string>
+    <string name="release_notes">Scegli Gemini 4 Live o GPT-Live-1.2 come modello predefinito. Puoi salvare entrambe le chiavi API e ascoltare campioni di 48 voci di GPT-Live.&#10;&#10;Una volta salvate entrambe le chiavi, puoi cambiare modello durante una conversazione. Quando raggiungi il limite di utilizzo, Proactiview prova l’altro modello. Puoi includere entrambe le chiavi nell’esportazione.</string>
     <string name="call_message">Messaggio a Gemini</string>
     <string name="call_message_send">Inviare</string>
     <string name="call_message_error">Impossibile inviare il messaggio.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Cambia modello</string>
     <string name="model_switched">Modello cambiato</string>
     <string name="allow_openai_search">Consenti Ricerca OpenAI</string>
+    <string name="release_notes_windows">Premi Invio o Spazio per attivare i pulsanti nelle impostazioni. Premi di nuovo la scorciatoia di pausa per ripristinare lo stato precedente del microfono e del video.</string>
 </resources>

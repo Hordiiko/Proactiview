@@ -16,7 +16,7 @@
     <string name="allow_google_search">السماح بالبحث في Google</string>
     <string name="api_settings">مفتاح واجهة برمجة التطبيقات</string>
     <string name="key_missing">أدخل مفتاح Gemini API لبدء محادثة.</string>
-    <string name="key_field">مفتاح Gemini API</string>
+    <string name="key_field">مفتاح واجهة برمجة التطبيقات (Gemini)</string>
     <string name="key_paste">لصق المفتاح من الحافظة</string>
     <string name="key_pasted">تم لصق المفتاح. اختر حفظ المفتاح للاحتفاظ به.</string>
     <string name="key_clipboard_error">لا يوجد مفتاح API في الحافظة. انسخ المفتاح من Google AI Studio وحاول مرة أخرى.</string>
@@ -163,7 +163,7 @@
     <string name="whats_new">ما الجديد</string>
     <string name="whats_new_version">ما الجديد في الإصدار {0}</string>
     <string name="help_voice_examples">«أنهِ هذه المكالمة».&#10;«التقط صورة الآن».&#10;«التقط صورة عندما يظهر وجهي بالكامل».&#10;«التقط لقطة شاشة».&#10;«أخبرني عندما تضيء الشاشة».&#10;«ابحث في الإنترنت عن مكان شراء شيء كهذا».</string>
-    <string name="release_notes">تتضمن الإعدادات الآن خيار السماح بالبحث في Google. قد يساعد إيقاف هذا الخيار في تلقي الردود بسرعة أكبر في المحادثات الجديدة.</string>
+    <string name="release_notes">اختر Gemini 4 Live أو GPT-Live-1.2 كنموذج افتراضي. يمكنك حفظ مفتاحَي API والاستماع إلى عينات من 48 صوتًا لـ GPT-Live.&#10;&#10;بعد حفظ المفتاحين، يمكنك تبديل النموذج أثناء المحادثة. يجرّب Proactiview النموذج الآخر عند بلوغ حد الاستخدام. يمكن تضمين المفتاحين في ملف التصدير.</string>
     <string name="call_message">رسالة إلى Gemini</string>
     <string name="call_message_send">إرسال</string>
     <string name="call_message_error">تعذر إرسال الرسالة.</string>
@@ -182,4 +182,5 @@
     <string name="switch_model">تبديل النموذج</string>
     <string name="model_switched">تم تبديل النموذج</string>
     <string name="allow_openai_search">السماح بالبحث في OpenAI</string>
+    <string name="release_notes_windows">استخدم Enter أو مفتاح المسافة لتنشيط أزرار الإعدادات. اضغط اختصار الإيقاف المؤقت مرة أخرى لاستعادة حالة الميكروفون والفيديو السابقة.</string>
 </resources>

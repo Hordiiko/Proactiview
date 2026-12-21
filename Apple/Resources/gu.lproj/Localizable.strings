@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Gemini સાથે વાત કરો અને કેમેરા ઈમેજમાં અર્થપૂર્ણ ફેરફારોનું વર્ણન સાંભળો.";
 "home.no_key" = "તમારી Gemini API કીને પહેલા સેટિંગ્સમાં સાચવો.";
-"settings.api_key" = "Gemini API કી";
+"settings.api_key" = "API કી (Gemini)";
 "settings.save_key" = "API કી સાચવો";
 "settings.key_saved" = "API કી Keychain માં સુરક્ષિત રીતે સાચવવામાં આવી હતી.";
 "history.empty" = "તમારી પાસે હજી સુધી કોઈ સાચવેલ વાર્તાલાપ નથી.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API કી (OpenAI)";
 "settings.key_use" = "આ કીનો ઉપયોગ કરો";
 "call.options" = "વધુ વાતચીત નિયંત્રણો";
+"release_notes" = "ડિફૉલ્ટ મોડલ તરીકે Gemini 4 Live અથવા GPT-Live-1.2 પસંદ કરો. તમે બંને API કી સાચવી શકો છો અને GPT-Liveના 48 અવાજોના નમૂના સાંભળી શકો છો.\n\nબંને કી સાચવ્યા પછી વાતચીત દરમિયાન મોડલ બદલી શકો છો. વપરાશ મર્યાદા પૂરી થાય ત્યારે Proactiview બીજું મોડલ અજમાવે છે. નિકાસ કરેલી ફાઇલમાં બંને કી સામેલ કરી શકાય છે.";
+"release_notes_apple" = "લાઇવ ટ્રાન્સક્રિપ્શનનાં બટનનાં નામ Android જેવાં જ છે. સેટિંગ્સમાં ઇન્સ્ટોલ કરેલું વર્ઝન દેખાય છે.";

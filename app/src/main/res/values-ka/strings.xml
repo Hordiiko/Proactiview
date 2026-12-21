@@ -13,7 +13,7 @@
     <string name="allow_google_search">Google Search-ის დაშვება</string>
     <string name="api_settings">API გასაღები</string>
     <string name="key_missing">Შეიყვანეთ Gemini API გასაღები საუბრის დასაწყებად.</string>
-    <string name="key_field">Gemini API გასაღები</string>
+    <string name="key_field">API გასაღები (Gemini)</string>
     <string name="key_paste">Ჩასვით გასაღები ბუფერიდან</string>
     <string name="key_pasted">Გასაღები ჩასმულია.</string>
     <string name="use_api_key">ამ გასაღების გამოყენება</string>

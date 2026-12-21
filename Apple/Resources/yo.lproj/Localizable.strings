@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Sọrọ pẹlu Gemini ki o gbọ awọn apejuwe ti awọn iyipada ti o nilari ninu aworan kamẹra.";
 "home.no_key" = "Ṣafipamọ bọtini Gemini API rẹ ni Eto akọkọ.";
-"settings.api_key" = "Gemini API bọtini";
+"settings.api_key" = "API bọtini (Gemini)";
 "settings.save_key" = "Fipamọ bọtini API";
 "settings.key_saved" = "Bọtini API ti wa ni fipamọ ni aabo ni Keychain.";
 "history.empty" = "O ko ni awọn ibaraẹnisọrọ eyikeyi ti o fipamọ sibẹsibẹ.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API bọtini (OpenAI)";
 "settings.key_use" = "Lo kọ́kọ́rọ́ yìí";
 "call.options" = "Awọn iṣakoso ibaraẹnisọrọ diẹ sii";
+"release_notes" = "Yan Gemini 4 Live tàbí GPT-Live-1.2 gẹ́gẹ́ bí àwòṣe àkọ́kọ́. O lè fi àwọn kọ́kọ́rọ́ API méjèèjì pamọ́, kí o sì tẹ́tí sí àpẹẹrẹ ohùn GPT-Live 48.\n\nTí o bá fi kọ́kọ́rọ́ méjèèjì pamọ́, o lè yí àwòṣe padà ní àárín ìjíròrò. Tí o bá dé ààlà ìlò, Proactiview yóò gbìyànjú àwòṣe kejì. O lè fi kọ́kọ́rọ́ méjèèjì sínú fáìlì tí o ń ṣàkójáde.";
+"release_notes_apple" = "Orúkọ bọ́tìnì ìkọ̀wé ìjíròrò lójú ẹsẹ̀ dà bí ti Android. Ètò fi ẹ̀yà tí a fi sí ẹ̀rọ hàn.";

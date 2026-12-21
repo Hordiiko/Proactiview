@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "د Gemini سره خبرې وکړئ او د کیمرې عکس کې د معنی بدلونونو توضیحات واورئ.";
 "home.no_key" = "خپل Gemini API کیلي لومړی په ترتیباتو کې خوندي کړئ.";
-"settings.api_key" = "Gemini API کیلي";
+"settings.api_key" = "API کیلي (Gemini)";
 "settings.save_key" = "د API کیلي خوندي کړئ";
 "settings.key_saved" = "د API کیلي په خوندي توګه په Keychain کې خوندي شوې.";
 "history.empty" = "تاسو لا تر اوسه هیڅ خوندي شوي خبرې نه لرئ.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API کیلي (OpenAI)";
 "settings.key_use" = "دا کیلي وکاروئ";
 "call.options" = "د خبرو اترو نور کنټرولونه";
+"release_notes" = "Gemini 4 Live یا GPT-Live-1.2 د تلوالیز ماډل په توګه وټاکئ. دواړه API کیلي خوندي کولای شئ او د GPT-Live د ۴۸ غږونو بېلګې اورېدلی شئ.\n\nکه دواړه کیلي خوندي وي، د خبرو پر مهال ماډل بدلولای شئ. که د کارونې حد ته ورسېږئ، Proactiview بل ماډل ازمويي. دواړه کیلي په صادرېدونکي فایل کې شاملولای شئ.";
+"release_notes_apple" = "د ژوندۍ لیکنې تڼۍ د Android په شان نومونه لري. په امستنو کې نصب شوې نسخه ښکاري.";

@@ -13,7 +13,7 @@
     <string name="allow_google_search">Sta Google Zoeken toe</string>
     <string name="api_settings">API-sleutel</string>
     <string name="key_missing">Voer een Gemini API-sleutel in om een ​​gesprek te starten.</string>
-    <string name="key_field">Gemini API-sleutel</string>
+    <string name="key_field">API-sleutel (Gemini)</string>
     <string name="key_paste">Plak de sleutel vanaf het klembord</string>
     <string name="key_pasted">Sleutel geplakt.</string>
     <string name="use_api_key">Deze sleutel gebruiken</string>

@@ -11,7 +11,7 @@
     <string name="help_voice">Arama sırasında sesli komutlar</string>
     <string name="help_voice_examples">“Bu görüşmeyi bitir.”\n“Şimdi bir fotoğraf çek.”\n“Yüzümün tamamı kadraja girince fotoğraf çek.”\n“Ekran görüntüsü al.”\n“Ekran aydınlanınca bana haber ver.”\n“Buna benzer bir şeyi nereden alabileceğimi internette ara.”</string>
     <string name="help_voice_light">\"El fenerini aç.\"\n\"El fenerini kapat.\"</string>
-    <string name="release_notes">Arka kamera görüntüsü çok karardığında el feneri görüşme sırasında otomatik olarak açılabilir.</string>
+    <string name="release_notes">Varsayılan model olarak Gemini 4 Live veya GPT-Live-1.2’yi seçin. İki API anahtarını da kaydedebilir ve 48 GPT-Live sesinin örneğini dinleyebilirsiniz.\n\nİki anahtar da kayıtlıysa görüşme sırasında model değiştirebilirsiniz. Kullanım sınırına ulaşıldığında Proactiview diğer modeli dener. Dışa aktarılan dosyaya iki anahtarı da ekleyebilirsiniz.</string>
     <string name="call_message_open">Bir mesaj yaz</string>
     <string name="call_message">Gemini\'ye mesaj</string>
     <string name="call_message_send">Göndermek</string>

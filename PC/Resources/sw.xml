@@ -17,7 +17,7 @@
     <string name="allow_google_search">Ruhusu Utafutaji wa Google</string>
     <string name="api_settings">Kitufe cha API</string>
     <string name="key_missing">Ingiza ufunguo wa Gemini API ili kuanzisha mazungumzo.</string>
-    <string name="key_field">Kitufe cha Gemini API</string>
+    <string name="key_field">Kitufe cha API (Gemini)</string>
     <string name="key_paste">Bandika ufunguo kutoka kwenye ubao wa kunakili</string>
     <string name="key_pasted">Ufunguo umebandikwa. Chagua kitufe cha Hifadhi ili uuhifadhi.</string>
     <string name="key_clipboard_error">Hakuna ufunguo wa API kwenye ubao wa kunakili. Nakili ufunguo kutoka Google AI Studio na ujaribu tena.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Nini kipya</string>
     <string name="whats_new_version">Nini kipya katika {0}</string>
     <string name="help_voice_examples">“Katisha simu hii.”&#10;"Piga picha sasa."&#10;"Piga picha uso wangu wote ukiwa kwenye fremu."&#10;"Piga picha ya skrini."&#10;"Niambie wakati skrini inawaka."&#10;"Tafuta kwenye wavuti mahali naweza kununua kitu kama hiki."</string>
-    <string name="release_notes">Mipangilio sasa inajumuisha Ruhusu Utafutaji wa Google. Kuzima chaguo hili kunaweza kukusaidia kupokea majibu haraka katika mazungumzo mapya.</string>
+    <string name="release_notes">Chagua Gemini 4 Live au GPT-Live-1.2 kama modeli chaguomsingi. Unaweza kuhifadhi funguo zote mbili za API na kusikiliza sampuli za sauti 48 za GPT-Live.&#10;&#10;Ukiwa umehifadhi funguo zote mbili, unaweza kubadili modeli wakati wa mazungumzo. Ukifikia kikomo cha matumizi, Proactiview itajaribu modeli nyingine. Unaweza kujumuisha funguo zote mbili kwenye faili ya kuhamisha.</string>
     <string name="call_message">Ujumbe kwa Gemini</string>
     <string name="call_message_send">Tuma</string>
     <string name="call_message_error">Ujumbe haukuweza kutumwa.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Badilisha modeli</string>
     <string name="model_switched">Modeli imebadilishwa</string>
     <string name="allow_openai_search">Ruhusu Utafutaji wa OpenAI</string>
+    <string name="release_notes_windows">Tumia Enter au Space kuwasha vitufe vya Mipangilio. Bonyeza tena njia ya mkato ya kusitisha ili kurudisha hali ya awali ya maikrofoni na video.</string>
 </resources>

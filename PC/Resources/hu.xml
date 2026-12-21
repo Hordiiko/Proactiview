@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google Keresés engedélyezése</string>
     <string name="api_settings">API kulcs</string>
     <string name="key_missing">Beszélgetés indításához írja be a Gemini API kulcsot.</string>
-    <string name="key_field">Gemini API kulcs</string>
+    <string name="key_field">API kulcs (Gemini)</string>
     <string name="key_paste">Kulcs beillesztése a vágólapról</string>
     <string name="key_pasted">Kulcs beillesztve. Válassza a Kulcs mentése lehetőséget a kulcs megtartásához.</string>
     <string name="key_clipboard_error">A vágólapon nincs API kulcs. Másolja ki a kulcsot a Google AI Studio-ből, és próbálja újra.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Újdonságok</string>
     <string name="whats_new_version">A {0} újdonságai</string>
     <string name="help_voice_examples">„Fejezd be a hívást.”&#10;„Most készíts egy fotót.”&#10;„Készíts fotót, amikor az egész arcom látszik a képen.”&#10;„Készíts képernyőképet.”&#10;„Szólj, amikor felvillan a képernyő.”&#10;„Keresd meg az interneten, hol vehetek ilyesmit.”</string>
-    <string name="release_notes">A beállításokban mostantól szerepel a Google Keresés engedélyezése. Ennek a lehetőségnek a kikapcsolásával gyorsabban kaphat válaszokat az új beszélgetésekben.</string>
+    <string name="release_notes">Válaszd a Gemini 4 Live vagy a GPT-Live-1.2 modellt alapértelmezettként. Mindkét API-kulcsot elmentheted, és 48 GPT-Live-hang mintáját hallgathatod meg.&#10;&#10;Ha mindkét kulcsot elmentetted, beszélgetés közben is válthatsz modellt. A használati korlát elérésekor a Proactiview megpróbálja használni a másik modellt. Exportáláskor mindkét kulcsot belefoglalhatod a fájlba.</string>
     <string name="call_message">Üzenet a Gemini címre</string>
     <string name="call_message_send">Elküld</string>
     <string name="call_message_error">Az üzenetet nem sikerült elküldeni.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Modellváltás</string>
     <string name="model_switched">Modellváltás megtörtént</string>
     <string name="allow_openai_search">OpenAI Keresés engedélyezése</string>
+    <string name="release_notes_windows">A beállítások gombjait az Enter vagy a szóköz billentyűvel aktiválhatod. A szüneteltetés gyorsbillentyűjének ismételt megnyomása visszaállítja a mikrofon és a videó korábbi állapotát.</string>
 </resources>

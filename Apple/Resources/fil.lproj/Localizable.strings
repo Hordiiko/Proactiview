@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Makipag-usap sa Gemini at marinig ang mga paglalarawan ng makabuluhang pagbabago sa larawan ng camera.";
 "home.no_key" = "I-save muna ang iyong Gemini API key sa Mga Setting.";
-"settings.api_key" = "Susi ng Gemini API";
+"settings.api_key" = "API key (Gemini)";
 "settings.save_key" = "I-save ang API key";
 "settings.key_saved" = "Ang API key ay ligtas na na-save sa Keychain.";
 "history.empty" = "Wala ka pang naka-save na pag-uusap.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API key (OpenAI)";
 "settings.key_use" = "Gamitin ang susi na ito";
 "call.options" = "Higit pang mga kontrol sa pag-uusap";
+"release_notes" = "Piliin ang Gemini 4 Live o GPT-Live-1.2 bilang default na modelo. Maaari mong i-save ang parehong API key at pakinggan ang mga sample ng 48 boses ng GPT-Live.\n\nKapag naka-save ang parehong key, maaari kang magpalit ng modelo habang nakikipag-usap. Susubukan ng Proactiview ang kabilang modelo kapag naabot ang limitasyon sa paggamit. Maaaring isama ang parehong key sa ine-export na file.";
+"release_notes_apple" = "Pareho na sa Android ang mga label ng button ng live na transcript. Makikita sa Mga Setting ang naka-install na bersyon.";

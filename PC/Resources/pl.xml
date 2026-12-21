@@ -16,7 +16,7 @@
     <string name="allow_google_search">Zezwalaj na wyszukiwanie w Google</string>
     <string name="api_settings">Klucz API</string>
     <string name="key_missing">Wprowadź klucz API Gemini, aby rozpocząć rozmowę.</string>
-    <string name="key_field">Klucz API Gemini</string>
+    <string name="key_field">Klucz API (Gemini)</string>
     <string name="key_paste">Wklej klucz ze schowka</string>
     <string name="key_pasted">Klucz został wklejony. Wybierz Zapisz klucz, aby go zachować.</string>
     <string name="key_clipboard_error">W schowku nie ma klucza API. Skopiuj klucz z Google AI Studio i spróbuj ponownie.</string>
@@ -163,7 +163,7 @@
     <string name="whats_new">Co nowego</string>
     <string name="whats_new_version">Co nowego w wersji {0}</string>
     <string name="help_voice_examples">„Zakończ rozmowę”.&#10;„Zrób zdjęcie teraz”.&#10;„Zrób zdjęcie, gdy cała moja twarz będzie w kadrze”.&#10;„Zrób zrzut ekranu”.&#10;„Daj znać, kiedy ekran się rozjaśni”.&#10;„Zobacz w internecie, gdzie mogę kupić coś takiego”.</string>
-    <string name="release_notes">W ustawieniach jest teraz opcja „Zezwalaj na wyszukiwanie w Google”. Jej wyłączenie może przyspieszyć otrzymywanie odpowiedzi w nowych rozmowach.</string>
+    <string name="release_notes">Wybierz Gemini 4 Live albo GPT-Live-1.2 jako domyślny model. Możesz zapisać oba klucze API i odsłuchać próbki 48 głosów GPT-Live.&#10;&#10;Gdy zapiszesz oba klucze, możesz przełączyć model w trakcie rozmowy. Po wyczerpaniu limitu Proactiview spróbuje użyć drugiego modelu. Do eksportu możesz dołączyć oba klucze.</string>
     <string name="call_message">Wiadomość do Gemini</string>
     <string name="call_message_send">Wyślij</string>
     <string name="call_message_error">Nie udało się wysłać wiadomości.</string>
@@ -182,4 +182,5 @@
     <string name="switch_model">Przełącz model</string>
     <string name="model_switched">Przełączono model</string>
     <string name="allow_openai_search">Zezwalaj OpenAI na wyszukiwanie w internecie</string>
+    <string name="release_notes_windows">Przyciski w ustawieniach działają po naciśnięciu Entera lub spacji. Naciśnij skrót pauzy ponownie, aby przywrócić poprzedni stan mikrofonu i obrazu.</string>
 </resources>

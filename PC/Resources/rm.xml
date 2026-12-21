@@ -17,7 +17,7 @@
     <string name="allow_google_search">Permetter la tschertga da Google</string>
     <string name="api_settings">Clav API</string>
     <string name="key_missing">Endatai ina clav Gemini API per lantschar ina conversaziun.</string>
-    <string name="key_field">Clav Gemini API</string>
+    <string name="key_field">Clav API (Gemini)</string>
     <string name="key_paste">Inserir la clav da l’archiv provisoric.</string>
     <string name="key_pasted">Copia clav. Tscherna «arcunar la clav» per tegnair en salv ella.</string>
     <string name="key_clipboard_error">La clav «API» na sa chatta betg en l’archiv intermediar. Copiai la clav da «Google AI Studio» ed emprova anc ina giada.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Tge è nov?</string>
     <string name="whats_new_version">Tge è nov tar {0}?</string>
     <string name="help_voice_examples">«Terminescha quest discurs.»&#10;«Fa ussa ina fotografia.»&#10;«Fa ina fotografia cur che mia fatscha è dal tuttafatg visibla en il maletg.»&#10;«Fa in maletg dal visur.»&#10;«Di a mai cur ch’il visur s’envida.»&#10;«Tschertga en l’internet nua che jau poss cumprar insatge sumegliant.»</string>
-    <string name="release_notes">En ils parameters chattais Vus ussa l’opziun «protecziun da google». Sche Vus deactivais questa opziun, survegnis Vus eventualmain pli svelt respostas en novs divertiments.</string>
+    <string name="release_notes">Tscherna Gemini 4 Live u GPT-Live-1.2 sco model da standard. Ti pos arcunar omaduas clavs API e tadlar emprovas da 48 vuschs da GPT-Live.&#10;&#10;Cun omaduas clavs arcunadas pos ti midar il model durant ina conversaziun. Sche la limita d’utilisaziun vegn cuntanschida, emprova Proactiview l’auter model. Ti pos includer omaduas clavs en l’export.</string>
     <string name="call_message">Messadi tar Gemini</string>
     <string name="call_message_send">Emissiuns</string>
     <string name="call_message_error">Il messadi n’è betg vegnì emess.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Midar model</string>
     <string name="model_switched">Model midà</string>
     <string name="allow_openai_search">Permetter la tschertga da OpenAI</string>
+    <string name="release_notes_windows">Activescha ils buttuns en las preferenzas cun Enter u la tasta da spazi. Smatga anc ina giada la cumbinaziun per pausa per restaurar il stadi precedent dal microfon e dal video.</string>
 </resources>

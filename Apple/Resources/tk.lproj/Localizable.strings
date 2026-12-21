@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Gemini bilen gürleşiň we kamera şekilindäki manyly üýtgeşmeleriň beýanyny diňläň.";
 "home.no_key" = "Gemini API açaryňyzy ilki Sazlamalarda ýazdyryň.";
-"settings.api_key" = "Gemini API açary";
+"settings.api_key" = "API açary (Gemini)";
 "settings.save_key" = "API düwmesini ýazdyryň";
 "settings.key_saved" = "API açary Keychain-de ygtybarly saklandy.";
 "history.empty" = "Entek ýatda saklanan gepleşikleriňiz ýok.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API açary (OpenAI)";
 "settings.key_use" = "Şu açary ulan";
 "call.options" = "Has köp gepleşik dolandyryşlary";
+"release_notes" = "Gemini 4 Live ýa-da GPT-Live-1.2 modelini deslapky model hökmünde saýlaň. Iki API açaryny hem saklap, GPT-Live-iň 48 sesiniň nusgasyny diňläp bilersiňiz.\n\nIki açar hem saklanan bolsa, söhbetdeşlik wagtynda modeli çalşyp bilersiňiz. Ulanyş çägine ýetilende Proactiview beýleki modeli synap görýär. Eksport faýlyna iki açary hem goşup bolýar.";
+"release_notes_apple" = "Göni transkripsiýa düwmeleriniň atlary Android-däki bilen deňdir. Sazlamalarda gurnalan wersiýa görkezilýär.";

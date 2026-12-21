@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Gemini ilə danışın və kamera təsvirindəki mənalı dəyişikliklərin təsvirlərini eşidin.";
 "home.no_key" = "Gemini API açarınızı əvvəlcə Parametrlərdə saxlayın.";
-"settings.api_key" = "Gemini API açarı";
+"settings.api_key" = "API açarı (Gemini)";
 "settings.save_key" = "API açarını yadda saxlayın";
 "settings.key_saved" = "API açarı Keychain-də təhlükəsiz şəkildə saxlanıldı.";
 "history.empty" = "Hələ saxlanmış söhbətiniz yoxdur.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API açarı (OpenAI)";
 "settings.key_use" = "Bu açardan istifadə et";
 "call.options" = "Daha çox söhbət nəzarəti";
+"release_notes" = "Defolt model kimi Gemini 4 Live və ya GPT-Live-1.2 seçin. Hər iki API açarını saxlaya və 48 GPT-Live səsinin nümunəsini dinləyə bilərsiniz.\n\nHər iki açar saxlanılıbsa, söhbət zamanı modeli dəyişə bilərsiniz. İstifadə həddi dolduqda Proactiview digər modeli sınayır. İxrac faylına hər iki açarı əlavə edə bilərsiniz.";
+"release_notes_apple" = "Canlı transkript düymələrinin adları Android ilə eynidir. Parametrlərdə quraşdırılmış versiya göstərilir.";

@@ -13,7 +13,7 @@
     <string name="allow_google_search">Google Search ကို ခွင့်ပြုပါ။</string>
     <string name="api_settings">API သော့</string>
     <string name="key_missing">စကားဝိုင်းတစ်ခုစတင်ရန် Gemini API သော့ကိုထည့်ပါ။</string>
-    <string name="key_field">Gemini API သော့</string>
+    <string name="key_field">API သော့ (Gemini)</string>
     <string name="key_paste">ကီးဘုတ်ကို ကလစ်ဘုတ်မှ ကူးထည့်ပါ။</string>
     <string name="key_pasted">ကီးကို ကူးထည့်ပြီးပါပြီ။</string>
     <string name="use_api_key">ဤကီးကို အသုံးပြုပါ</string>

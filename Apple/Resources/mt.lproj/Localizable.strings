@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Tkellem ma 'Gemini u isma' deskrizzjonijiet ta' bidliet sinifikanti fl-immaġni tal-kamera.";
 "home.no_key" = "Issejvja ċ-ċavetta Gemini API tiegħek fis-Settings l-ewwel.";
-"settings.api_key" = "Gemini API ċavetta";
+"settings.api_key" = "Ċavetta API (Gemini)";
 "settings.save_key" = "Ħlief API ċavetta";
 "settings.key_saved" = "Iċ-ċavetta API ġiet salvata b'mod sigur f'Keychain.";
 "history.empty" = "Għad m'għandek l-ebda konversazzjonijiet salvati.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "Ċavetta API (OpenAI)";
 "settings.key_use" = "Uża din iċ-ċavetta";
 "call.options" = "Aktar kontrolli tal-konversazzjoni";
+"release_notes" = "Agħżel Gemini 4 Live jew GPT-Live-1.2 bħala l-mudell predefinit. Tista’ tissejvja ż-żewġ ċwievet API u tisma’ kampjuni ta’ 48 vuċi ta’ GPT-Live.\n\nMeta ż-żewġ ċwievet ikunu ssejvjati, tista’ tibdel il-mudell waqt konverżazzjoni. Jekk jintlaħaq il-limitu tal-użu, Proactiview jipprova l-mudell l-ieħor. Tista’ tinkludi ż-żewġ ċwievet fil-fajl esportat.";
+"release_notes_apple" = "Il-buttuni tat-traskrizzjoni diretta għandhom l-istess tikketti bħal fuq Android. Is-Settings juru l-verżjoni installata.";

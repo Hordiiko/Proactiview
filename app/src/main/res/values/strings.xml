@@ -15,7 +15,7 @@
     <string name="allow_google_search">Allow Google Search</string>
     <string name="api_settings">API key</string>
     <string name="key_missing">Enter a Gemini API key to start a conversation.</string>
-    <string name="key_field">Gemini API key</string>
+    <string name="key_field">API key (Gemini)</string>
     <string name="key_paste">Paste key from clipboard</string>
     <string name="key_pasted">Key pasted.</string>
     <string name="use_api_key">Use this key</string>

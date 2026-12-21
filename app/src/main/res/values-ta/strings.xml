@@ -13,7 +13,7 @@
     <string name="allow_google_search">Google தேடலை அனுமதிக்கவும்</string>
     <string name="api_settings">API விசை</string>
     <string name="key_missing">உரையாடலைத் தொடங்க Gemini API விசையை உள்ளிடவும்.</string>
-    <string name="key_field">Gemini API விசை</string>
+    <string name="key_field">API விசை (Gemini)</string>
     <string name="key_paste">கிளிப்போர்டிலிருந்து விசையை ஒட்டவும்</string>
     <string name="key_pasted">விசை ஒட்டப்பட்டது.</string>
     <string name="use_api_key">இந்த விசையைப் பயன்படுத்து</string>

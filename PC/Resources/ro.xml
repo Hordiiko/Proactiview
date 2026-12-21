@@ -17,7 +17,7 @@
     <string name="allow_google_search">Permite căutarea Google</string>
     <string name="api_settings">Cheie API</string>
     <string name="key_missing">Introduceți o cheie Gemini API pentru a începe o conversație.</string>
-    <string name="key_field">Gemini API cheie</string>
+    <string name="key_field">Cheie API (Gemini)</string>
     <string name="key_paste">Lipiți tasta din clipboard</string>
     <string name="key_pasted">Cheia lipită. Selectați tasta Salvare pentru a o păstra.</string>
     <string name="key_clipboard_error">Nu există nicio cheie API în clipboard. Copiați cheia de pe Google AI Studio și încercați din nou.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Ce este nou</string>
     <string name="whats_new_version">Ce este nou în {0}</string>
     <string name="help_voice_examples">„Încheie apelul.”&#10;„Fă o fotografie acum.”&#10;„Fă o fotografie când toată fața mea este în cadru.”&#10;„Fă o captură de ecran.”&#10;„Spune-mi când se aprinde ecranul.”&#10;„Caută pe internet unde pot cumpăra ceva asemănător.”</string>
-    <string name="release_notes">Setările includ acum Permiteți căutarea Google. Dezactivarea acestei opțiuni vă poate ajuta să primiți răspunsuri mai rapid în conversațiile noi.</string>
+    <string name="release_notes">Alege Gemini 4 Live sau GPT-Live-1.2 ca model implicit. Poți salva ambele chei API și asculta mostre din 48 de voci GPT-Live.&#10;&#10;După ce salvezi ambele chei, poți schimba modelul în timpul conversației. Când atingi limita de utilizare, Proactiview încearcă celălalt model. Poți include ambele chei în fișierul exportat.</string>
     <string name="call_message">Mesaj pentru Gemini</string>
     <string name="call_message_send">Trimite</string>
     <string name="call_message_error">Mesajul nu a putut fi trimis.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Schimbă modelul</string>
     <string name="model_switched">Modelul a fost schimbat</string>
     <string name="allow_openai_search">Permite căutarea OpenAI</string>
+    <string name="release_notes_windows">Folosește Enter sau Spațiu pentru a activa butoanele din Setări. Apasă din nou comanda rapidă de pauză pentru a restabili starea anterioară a microfonului și a imaginii video.</string>
 </resources>

@@ -13,7 +13,7 @@
     <string name="allow_google_search">Nangu seetug Google</string>
     <string name="api_settings">Caabi API</string>
     <string name="key_missing">Bindal ab butoŋu Gemini API ngir tàmbali waxtaan.</string>
-    <string name="key_field">Gemini Caabi API</string>
+    <string name="key_field">Caabi API (Gemini)</string>
     <string name="key_paste">Teg butoŋu clipboard</string>
     <string name="key_pasted">Taf nañu caabi bi.</string>
     <string name="use_api_key">Jëfandikoo caabi bii</string>

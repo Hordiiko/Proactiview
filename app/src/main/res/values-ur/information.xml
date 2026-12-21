@@ -11,7 +11,7 @@
     <string name="help_voice">کال کے دوران صوتی احکامات</string>
     <string name="help_voice_examples">”یہ کال ختم کرو۔“\n”ابھی تصویر کھینچو۔“\n”جب میرا پورا چہرہ فریم میں ہو تو تصویر کھینچو۔“\n”اسکرین شاٹ لو۔“\n”اسکرین روشن ہو جائے تو مجھے بتاؤ۔“\n”انٹرنیٹ پر تلاش کرو کہ ایسی چیز کہاں خرید سکتا ہوں۔“</string>
     <string name="help_voice_light">”ٹارچ آن کرو۔“\n”ٹارچ آف کرو۔“</string>
-    <string name="release_notes">کال کے دوران جب پچھلے کیمرے کا منظر بہت تاریک ہو جائے تو ٹارچ خود بخود روشن ہو سکتی ہے۔</string>
+    <string name="release_notes">Gemini 4 Live یا GPT-Live-1.2 کو ڈیفالٹ ماڈل منتخب کریں۔ آپ دونوں API کلیدیں محفوظ کر سکتے ہیں اور GPT-Live کی 48 آوازوں کے نمونے سن سکتے ہیں۔\n\nدونوں کلیدیں محفوظ ہوں تو گفتگو کے دوران ماڈل بدل سکتے ہیں۔ استعمال کی حد تک پہنچنے پر Proactiview دوسرا ماڈل آزماتا ہے۔ برآمد شدہ فائل میں دونوں کلیدیں شامل ہو سکتی ہیں۔</string>
     <string name="call_message_open">پیغام لکھیں</string>
     <string name="call_message">Gemini کے لیے پیغام</string>
     <string name="call_message_send">بھیجیں</string>

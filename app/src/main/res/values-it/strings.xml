@@ -13,7 +13,7 @@
     <string name="allow_google_search">Consenti Ricerca Google</string>
     <string name="api_settings">Chiave API</string>
     <string name="key_missing">Inserisci una chiave Gemini API per avviare una conversazione.</string>
-    <string name="key_field">Chiave Gemini API</string>
+    <string name="key_field">Chiave API (Gemini)</string>
     <string name="key_paste">Incolla la chiave dagli appunti</string>
     <string name="key_pasted">Chiave incollata.</string>
     <string name="use_api_key">Usa questa chiave</string>

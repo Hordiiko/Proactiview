@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google ਖੋਜ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ</string>
     <string name="api_settings">API ਕੁੰਜੀ</string>
     <string name="key_missing">ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਇੱਕ Gemini API ਕੁੰਜੀ ਦਰਜ ਕਰੋ।</string>
-    <string name="key_field">Gemini API ਕੁੰਜੀ</string>
+    <string name="key_field">API ਕੁੰਜੀ (Gemini)</string>
     <string name="key_paste">ਕਲਿੱਪਬੋਰਡ ਤੋਂ ਕੁੰਜੀ ਪੇਸਟ ਕਰੋ</string>
     <string name="key_pasted">ਕੁੰਜੀ ਪੇਸਟ ਕੀਤੀ ਗਈ। ਇਸਨੂੰ ਰੱਖਣ ਲਈ ਸੇਵ ਕੁੰਜੀ ਨੂੰ ਚੁਣੋ।</string>
     <string name="key_clipboard_error">ਕਲਿੱਪਬੋਰਡ ਵਿੱਚ ਕੋਈ API ਕੁੰਜੀ ਨਹੀਂ ਹੈ। Google AI Studio ਤੋਂ ਕੁੰਜੀ ਨੂੰ ਕਾਪੀ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">ਨਵਾਂ ਕੀ ਹੈ</string>
     <string name="whats_new_version">{0} ਵਿੱਚ ਨਵਾਂ ਕੀ ਹੈ</string>
     <string name="help_voice_examples">"ਇਸ ਕਾਲ ਨੂੰ ਖਤਮ ਕਰੋ।"&#10;"ਹੁਣ ਇੱਕ ਫੋਟੋ ਖਿੱਚੋ।"&#10;"ਜਦੋਂ ਮੇਰਾ ਪੂਰਾ ਚਿਹਰਾ ਫਰੇਮ ਵਿੱਚ ਹੋਵੇ ਤਾਂ ਇੱਕ ਫੋਟੋ ਖਿੱਚੋ।"&#10;"ਸਕਰੀਨਸ਼ਾਟ ਲਓ।"&#10;"ਮੈਨੂੰ ਦੱਸੋ ਜਦੋਂ ਸਕ੍ਰੀਨ ਲਾਈਟ ਹੁੰਦੀ ਹੈ।"&#10;"ਵੈੱਬ 'ਤੇ ਖੋਜ ਕਰੋ ਜਿੱਥੇ ਮੈਂ ਇਸ ਤਰ੍ਹਾਂ ਦੀ ਕੋਈ ਚੀਜ਼ ਖਰੀਦ ਸਕਦਾ ਹਾਂ।"</string>
-    <string name="release_notes">ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਹੁਣ Google ਖੋਜ ਦੀ ਇਜਾਜ਼ਤ ਦੇਣਾ ਸ਼ਾਮਲ ਹੈ। ਇਸ ਵਿਕਲਪ ਨੂੰ ਬੰਦ ਕਰਨ ਨਾਲ ਤੁਹਾਨੂੰ ਨਵੀਂ ਗੱਲਬਾਤ ਵਿੱਚ ਤੇਜ਼ੀ ਨਾਲ ਜਵਾਬ ਪ੍ਰਾਪਤ ਕਰਨ ਵਿੱਚ ਮਦਦ ਮਿਲ ਸਕਦੀ ਹੈ।</string>
+    <string name="release_notes">Gemini 4 Live ਜਾਂ GPT-Live-1.2 ਨੂੰ ਮੂਲ ਮਾਡਲ ਵਜੋਂ ਚੁਣੋ। ਤੁਸੀਂ ਦੋਵੇਂ API ਕੁੰਜੀਆਂ ਸੰਭਾਲ ਸਕਦੇ ਹੋ ਅਤੇ GPT-Live ਦੀਆਂ 48 ਆਵਾਜ਼ਾਂ ਦੇ ਨਮੂਨੇ ਸੁਣ ਸਕਦੇ ਹੋ।&#10;&#10;ਦੋਵੇਂ ਕੁੰਜੀਆਂ ਸੰਭਾਲਣ ਤੋਂ ਬਾਅਦ ਗੱਲਬਾਤ ਦੌਰਾਨ ਮਾਡਲ ਬਦਲ ਸਕਦੇ ਹੋ। ਵਰਤੋਂ ਦੀ ਸੀਮਾ ਪੂਰੀ ਹੋਣ 'ਤੇ Proactiview ਦੂਜਾ ਮਾਡਲ ਅਜ਼ਮਾਉਂਦਾ ਹੈ। ਨਿਰਯਾਤ ਕੀਤੀ ਫ਼ਾਈਲ ਵਿੱਚ ਦੋਵੇਂ ਕੁੰਜੀਆਂ ਸ਼ਾਮਲ ਕੀਤੀਆਂ ਜਾ ਸਕਦੀਆਂ ਹਨ।</string>
     <string name="call_message">Gemini ਨੂੰ ਸੁਨੇਹਾ</string>
     <string name="call_message_send">ਭੇਜੋ</string>
     <string name="call_message_error">ਸੁਨੇਹਾ ਭੇਜਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">ਮਾਡਲ ਬਦਲੋ</string>
     <string name="model_switched">ਮਾਡਲ ਬਦਲ ਦਿੱਤਾ ਗਿਆ</string>
     <string name="allow_openai_search">OpenAI ਖੋਜ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ</string>
+    <string name="release_notes_windows">ਸੈਟਿੰਗਾਂ ਦੇ ਬਟਨ Enter ਜਾਂ Space ਨਾਲ ਚਲਾਓ। ਰੋਕਣ ਵਾਲਾ ਸ਼ਾਰਟਕੱਟ ਦੁਬਾਰਾ ਦਬਾਉਣ ਨਾਲ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਅਤੇ ਵੀਡੀਓ ਦੀ ਪਿਛਲੀ ਸਥਿਤੀ ਵਾਪਸ ਆ ਜਾਂਦੀ ਹੈ।</string>
 </resources>

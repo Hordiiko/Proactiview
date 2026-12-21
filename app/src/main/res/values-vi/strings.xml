@@ -13,7 +13,7 @@
     <string name="allow_google_search">Cho phép Google Tìm kiếm</string>
     <string name="api_settings">Phím API</string>
     <string name="key_missing">Nhập khóa Gemini API để bắt đầu cuộc trò chuyện.</string>
-    <string name="key_field">Phím Gemini API</string>
+    <string name="key_field">Phím API (Gemini)</string>
     <string name="key_paste">Dán khóa từ bảng nhớ tạm</string>
     <string name="key_pasted">Đã dán chìa khóa.</string>
     <string name="use_api_key">Dùng khóa này</string>

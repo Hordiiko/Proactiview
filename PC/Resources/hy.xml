@@ -17,7 +17,7 @@
     <string name="allow_google_search">Թույլատրել Google Որոնումը</string>
     <string name="api_settings">API բանալի</string>
     <string name="key_missing">Զրույց սկսելու համար մուտքագրեք Gemini API ստեղնը:</string>
-    <string name="key_field">Gemini API բանալի</string>
+    <string name="key_field">API բանալի (Gemini)</string>
     <string name="key_paste">Տեղադրեք ստեղնը clipboard-ից</string>
     <string name="key_pasted">Բանալին փակցված է: Ընտրեք Պահպանել ստեղնը՝ այն պահելու համար:</string>
     <string name="key_clipboard_error">Clipboard-ում API բանալի չկա: Պատճենեք բանալին Google AI Studio-ից և նորից փորձեք:</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Ինչ նորություն կա</string>
     <string name="whats_new_version">Ինչ նորություն կա {0}-ում</string>
     <string name="help_voice_examples">«Վերջացրեք այս զանգը»:&#10;«Հիմա լուսանկարիր»:&#10;«Լուսանկարիր, երբ ամբողջ դեմքս կադրում է»:&#10;«Վերցրեք սքրինշոթ»:&#10;«Ասա ինձ, երբ էկրանը լուսավորվի»:&#10;«Որոնեք համացանցում, որտեղ կարող եմ նման բան գնել»:</string>
-    <string name="release_notes">Կարգավորումներն այժմ ներառում են Թույլատրել Google որոնումը: Այս ընտրանքն անջատելը կարող է օգնել ձեզ ավելի արագ պատասխաններ ստանալ նոր խոսակցություններում:</string>
+    <string name="release_notes">Որպես լռելյայն մոդել ընտրեք Gemini 4 Live-ը կամ GPT-Live-1.2-ը։ Կարող եք պահել երկու API բանալիներն էլ և լսել GPT-Live-ի 48 ձայների նմուշները։&#10;&#10;Երկու բանալիները պահելու դեպքում կարող եք փոխել մոդելը զրույցի ընթացքում։ Օգտագործման սահմանաչափին հասնելիս Proactiview-ը փորձում է մյուս մոդելը։ Արտահանվող ֆայլում կարելի է ներառել երկու բանալիներն էլ։</string>
     <string name="call_message">Հաղորդագրություն Gemini-ին</string>
     <string name="call_message_send">Ուղարկել</string>
     <string name="call_message_error">Հաղորդագրությունը չհաջողվեց ուղարկել:</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Փոխել մոդելը</string>
     <string name="model_switched">Մոդելը փոխվել է</string>
     <string name="allow_openai_search">Թույլատրել OpenAI Որոնումը</string>
+    <string name="release_notes_windows">Կարգավորումների կոճակները գործարկեք Enter կամ բացատի ստեղնով։ Կրկին սեղմեք դադարի դյուրանցումը՝ խոսափողի և տեսանյութի նախկին վիճակը վերականգնելու համար։</string>
 </resources>

@@ -11,7 +11,7 @@
     <string name="help_voice">Talskipanir undir samrøðu</string>
     <string name="help_voice_examples">„Enda hetta samrøðuna.“\n„Tak eina mynd nú.“\n“Tak eina mynd, tá alt andlitið hjá mær er í rammuni.”\n„Tak eina skermmynd.“\n„Sig mær, tá skermurin tendrar.“\n“Leita á netinum eftir, hvar eg kann keypa okkurt sovorðið.”</string>
     <string name="help_voice_light">„Tendra vasaljósina.“\n„Sløkk vasaljósina.“</string>
-    <string name="release_notes">Lummalyktin kann tendra sjálvvirkandi undir eini samrøðu, tá ið myndin frá bakkameranum verður sera myrk.</string>
+    <string name="release_notes">Vel Gemini 4 Live ella GPT-Live-1.2 sum sjálvgevið modell. Tú kanst goyma báðar API-lyklarnar og lurta eftir royndum av 48 GPT-Live-røddum.\n\nEru báðir lyklarnir goymdir, kanst tú skifta modell í eini samrøðu. Tá ið nýtslumarkið er rokkið, roynir Proactiview hitt modellið. Tú kanst taka báðar lyklarnar við í útfluttu fíluna.</string>
     <string name="call_message_open">Skriva eini boð</string>
     <string name="call_message">Boð til Gemini</string>
     <string name="call_message_send">Senda</string>

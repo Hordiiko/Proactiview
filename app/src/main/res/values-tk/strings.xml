@@ -13,7 +13,7 @@
     <string name="allow_google_search">Google gözlegine rugsat beriň</string>
     <string name="api_settings">API açary</string>
     <string name="key_missing">Söhbetdeşlige başlamak üçin Gemini API düwmesini giriziň.</string>
-    <string name="key_field">Gemini API açary</string>
+    <string name="key_field">API açary (Gemini)</string>
     <string name="key_paste">Düwmäni buferden goýuň</string>
     <string name="key_pasted">Açar goýuldy.</string>
     <string name="use_api_key">Şu açary ulan</string>

@@ -17,7 +17,7 @@
     <string name="allow_google_search">Дозволи Гоогле претрагу</string>
     <string name="api_settings">Кључ API</string>
     <string name="key_missing">Унесите тастер Gemini API да бисте започели разговор.</string>
-    <string name="key_field">Gemini API кључ</string>
+    <string name="key_field">Кључ API (Gemini)</string>
     <string name="key_paste">Налепите кључ из међуспремника</string>
     <string name="key_pasted">Кључ је залепљен. Изаберите Сачувај тастер да га задржите.</string>
     <string name="key_clipboard_error">У клипборду нема кључа API. Копирајте кључ са Google AI Studio и покушајте поново.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Шта је ново</string>
     <string name="whats_new_version">Шта је ново у {0}</string>
     <string name="help_voice_examples">„Заврши позив.“&#10;„Сликај сада.“&#10;„Сликај кад ми цело лице буде у кадру.“&#10;„Направи снимак екрана.“&#10;„Јави ми кад се екран упали.“&#10;„Потражи на интернету где могу да купим нешто слично.“</string>
-    <string name="release_notes">Подешавања сада укључују Дозволи Гоогле претрагу. Искључивање ове опције може вам помоћи да брже примате одговоре у новим разговорима.</string>
+    <string name="release_notes">Изаберите Gemini 4 Live или GPT-Live-1.2 као подразумевани модел. Можете да сачувате оба API кључа и преслушате узорке 48 гласова GPT-Live.&#10;&#10;Ако су оба кључа сачувана, можете да промените модел усред разговора. Када се достигне ограничење употребе, Proactiview испробава други модел. У извезену датотеку можете да укључите оба кључа.</string>
     <string name="call_message">Порука за Gemini</string>
     <string name="call_message_send">Пошаљи</string>
     <string name="call_message_error">Порука није могла бити послата.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Промени модел</string>
     <string name="model_switched">Модел је промењен</string>
     <string name="allow_openai_search">Дозволи OpenAI претрагу</string>
+    <string name="release_notes_windows">Дугмад у подешавањима активирајте тастером Enter или размакницом. Поново притисните пречицу за паузу да вратите претходно стање микрофона и видеа.</string>
 </resources>

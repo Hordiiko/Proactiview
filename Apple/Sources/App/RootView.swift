@@ -240,16 +240,19 @@ private struct HelpView: View {
 private struct WhatsNewView: View {
     var body: some View {
         List {
-            #if os(iOS)
-            Text(L("whats_new.automatic_light"))
-            #endif
-            Text(L("whats_new.share"))
-            Text(L("whats_new.message"))
-            Text(L("whats_new.search"))
-            Text(L("whats_new.accessibility"))
+            Section(String(format: L("settings.version"), installedAppVersion)) {
+                ForEach(L("release_notes").components(separatedBy: "\n\n"), id: \.self) { paragraph in
+                    Text(paragraph)
+                }
+                Text(L("release_notes_apple"))
+            }
         }
         .navigationTitle(L("home.whats_new"))
     }
+}
+
+private var installedAppVersion: String {
+    Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "5.0"
 }
 
 private struct HomeNavigationLabel: View {
@@ -937,8 +940,7 @@ private struct SettingsView: View {
             }
 
             Section(L("settings.about_section")) {
-                Text(String(format: L("settings.version"),
-                            Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "5.0"))
+                Text(String(format: L("settings.version"), installedAppVersion))
                 VStack(alignment: .leading, spacing: 4) {
                     Text(L("settings.original_author"))
                         .font(.headline)

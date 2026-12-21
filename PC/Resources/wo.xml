@@ -17,7 +17,7 @@
     <string name="allow_google_search">Nangu seetug Google</string>
     <string name="api_settings">Caabi API</string>
     <string name="key_missing">Bindal ab butoŋu Gemini API ngir tàmbali waxtaan.</string>
-    <string name="key_field">Gemini Caabi API</string>
+    <string name="key_field">Caabi API (Gemini)</string>
     <string name="key_paste">Teg butoŋu clipboard</string>
     <string name="key_pasted">Caabi Tannal butoŋu Save ngir denc ko.</string>
     <string name="key_clipboard_error">Amul benn butoŋu API ci clipboard bi. Kopieel caabi gi ci Google AI Studio nga jéemaat.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Lu bees</string>
     <string name="whats_new_version">Lu bees ci {0}</string>
     <string name="help_voice_examples">"Jeexal woote bii."&#10;"Defal benn nataal leegi."&#10;"Defal foto bi sama kanam yépp nekk ci kaadar bi."&#10;"Jëlal ab nataalu ekraŋ."&#10;"Wax ma kañ la ekraŋ bi leer."&#10;"Seetal ci net bi fan laa mëna jëndee lu mel nii."</string>
-    <string name="release_notes">Leegi jekkal yi dañuy Nangu Seetug Google. Soo defee tànneef bii dinga mëna am tontu yu gëna gaaw ci waxtaan yu bees yi.</string>
+    <string name="release_notes">Tànnal Gemini 4 Live walla GPT-Live-1.2 muy sa model bu ñu jagleel. Mën nga denc ñaari caabi API yi te déglu royukaayi 48 baati GPT-Live.&#10;&#10;Boo dencee ñaari caabi yi, mën nga soppi model bi bi ngay waxtaan. Boo agsee ci àpp jëfandikoo bi, Proactiview dina jéem beneen model bi. Mën nga dugal ñaari caabi yi ci dencukaay bi ngay génne.</string>
     <string name="call_message">Bataaxal bu jëm ci Gemini</string>
     <string name="call_message_send">Yónnee</string>
     <string name="call_message_error">Mënu ñu yónnee mesaas bi.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Soppi model bi</string>
     <string name="model_switched">Model bi soppeeku na</string>
     <string name="allow_openai_search">Nangu seetug OpenAI</string>
+    <string name="release_notes_windows">Jëfandikool Enter walla Space ngir doxal butoŋi Tëralin yi. Bësaat gàttalu taxaw tuuti bi ngir delloo mikro ak wideyoo bi ci seen melokaanu njëkk.</string>
 </resources>

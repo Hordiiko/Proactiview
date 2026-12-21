@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Pogovarjajte se z Gemini in poslušajte opise pomembnih sprememb v sliki kamere.";
 "home.no_key" = "Najprej shranite ključ Gemini API v nastavitvah.";
-"settings.api_key" = "Ključ Gemini API";
+"settings.api_key" = "Ključ API (Gemini)";
 "settings.save_key" = "Shrani ključ API";
 "settings.key_saved" = "Ključ API je bil varno shranjen v Keychain.";
 "history.empty" = "Nimate še nobenega shranjenega pogovora.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "Ključ API (OpenAI)";
 "settings.key_use" = "Uporabi ta ključ";
 "call.options" = "Več kontrolnikov za pogovor";
+"release_notes" = "Izberite Gemini 4 Live ali GPT-Live-1.2 kot privzeti model. Shranite lahko oba ključa API in poslušate vzorce 48 glasov GPT-Live.\n\nKo sta shranjena oba ključa, lahko med pogovorom zamenjate model. Ob doseženi omejitvi uporabe Proactiview poskusi z drugim modelom. Pri izvozu lahko vključite oba ključa.";
+"release_notes_apple" = "Gumbi za prepis v živo imajo enaka imena kot v Androidu. V nastavitvah je prikazana nameščena različica.";

@@ -13,7 +13,7 @@
     <string name="allow_google_search">Google खोजलाई अनुमति दिनुहोस्</string>
     <string name="api_settings">API कुञ्जी</string>
     <string name="key_missing">कुराकानी सुरु गर्न Gemini API कुञ्जी प्रविष्ट गर्नुहोस्।</string>
-    <string name="key_field">Gemini API कुञ्जी</string>
+    <string name="key_field">API कुञ्जी (Gemini)</string>
     <string name="key_paste">क्लिपबोर्डबाट कुञ्जी टाँस्नुहोस्</string>
     <string name="key_pasted">कुञ्जी टाँसियो।</string>
     <string name="use_api_key">यो कुञ्जी प्रयोग गर्नुहोस्</string>

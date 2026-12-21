@@ -11,7 +11,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Gemini-এর সঙ্গে কথা বলুন এবং ক্যামেরার ছবিতে গুরুত্বপূর্ণ পরিবর্তনের বর্ণনা শুনুন।";
 "home.no_key" = "কথোপকথন শুরু করতে একটি Gemini API কী লিখুন।";
-"settings.api_key" = "Gemini API কী";
+"settings.api_key" = "API কী (Gemini)";
 "settings.save_key" = "সংরক্ষণ করুন";
 "settings.key_saved" = "API কী নিরাপদে কীচেইনে সংরক্ষণ করা হয়েছে।";
 "history.empty" = "সংরক্ষিত কথোপকথন নেই।";
@@ -190,3 +190,5 @@
 "openai_api_key" = "API কী (OpenAI)";
 "settings.key_use" = "এই কী ব্যবহার করুন";
 "call.options" = "কথোপকথন নিয়ন্ত্রণের আরও বিকল্প";
+"release_notes" = "ডিফল্ট মডেল হিসেবে Gemini 4 Live বা GPT-Live-1.2 বেছে নিন। দুটি API কী-ই সংরক্ষণ করতে পারবেন এবং GPT-Live-এর 48টি কণ্ঠের নমুনা শুনতে পারবেন।\n\nদুটি কী সংরক্ষণ করা থাকলে কথোপকথনের মাঝেই মডেল বদলানো যায়। ব্যবহারের সীমা পূর্ণ হলে Proactiview অন্য মডেলটি ব্যবহার করে দেখবে। রপ্তানি করা ফাইলে দুটি কী-ই রাখা যায়।";
+"release_notes_apple" = "লাইভ প্রতিলিপির বোতামগুলোর নাম Android-এর মতোই। সেটিংসে ইনস্টল করা সংস্করণ দেখা যায়।";

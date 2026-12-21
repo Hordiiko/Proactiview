@@ -13,7 +13,7 @@
     <string name="allow_google_search">Dumella Google Search</string>
     <string name="api_settings">API senotlolo</string>
     <string name="key_missing">Kenya konopo ea Gemini API ho qala moqoqo.</string>
-    <string name="key_field">Gemini API senotlolo</string>
+    <string name="key_field">API senotlolo (Gemini)</string>
     <string name="key_paste">Beha senotlolo ho clipboard</string>
     <string name="key_pasted">Senotlolo se peisitsoe.</string>
     <string name="use_api_key">Sebelisa senotlolo sena</string>

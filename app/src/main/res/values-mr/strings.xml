@@ -13,7 +13,7 @@
     <string name="allow_google_search">Google शोध ला अनुमती द्या</string>
     <string name="api_settings">API की</string>
     <string name="key_missing">संभाषण सुरू करण्यासाठी Gemini API की एंटर करा.</string>
-    <string name="key_field">Gemini API की</string>
+    <string name="key_field">API की (Gemini)</string>
     <string name="key_paste">क्लिपबोर्डवरून की पेस्ट करा</string>
     <string name="key_pasted">की पेस्ट केली.</string>
     <string name="use_api_key">ही की वापरा</string>

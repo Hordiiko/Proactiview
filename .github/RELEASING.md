@@ -23,6 +23,10 @@ The tag supplies the shared public version and release notes. Build numbers rema
 
 GitHub and Google Play use `pl.proactivelive.app` with separate signing certificates. Android allows one installation of this package. Moving between APKs with different signing certificates requires exporting app data and reinstalling.
 
+## Apple releases
+
+`Publish Apple TestFlight` archives the shared iPhone and iPad app and the separate macOS app. The workflow uploads both builds to App Store Connect and assigns them to the configured TestFlight groups after processing. External testing follows Apple’s beta review process. Track the upload and build number in the workflow summary. [Apple’s TestFlight guidance](https://developer.apple.com/testflight/) · [TestFlight publishing workflow](https://github.com/paoscripts/Proactiview/actions/workflows/apple-testflight.yml)
+
 ## Recovery
 
 - Re-running a tagged workflow keeps the same public version and creates a new store build number.

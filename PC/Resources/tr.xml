@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google Arama'ya izin ver</string>
     <string name="api_settings">API anahtarı</string>
     <string name="key_missing">Konuşma başlatmak için bir Gemini API anahtarı girin.</string>
-    <string name="key_field">Gemini API anahtarı</string>
+    <string name="key_field">API anahtarı (Gemini)</string>
     <string name="key_paste">Anahtarı panodan yapıştır</string>
     <string name="key_pasted">Anahtar yapıştırıldı. Saklamak için Kaydet tuşunu seçin.</string>
     <string name="key_clipboard_error">Panoda API anahtarı yok. Anahtarı Google AI Studio'den kopyalayın ve tekrar deneyin.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Ne var ne yok</string>
     <string name="whats_new_version">{0}'deki yenilikler</string>
     <string name="help_voice_examples">“Bu görüşmeyi bitir.”&#10;“Şimdi bir fotoğraf çek.”&#10;“Yüzümün tamamı kadraja girince fotoğraf çek.”&#10;“Ekran görüntüsü al.”&#10;“Ekran aydınlanınca bana haber ver.”&#10;“Buna benzer bir şeyi nereden alabileceğimi internette ara.”</string>
-    <string name="release_notes">Ayarlar artık Google Aramaya İzin Ver seçeneğini içeriyor. Bu seçeneği kapatmak, yeni görüşmelerde daha hızlı yanıt almanıza yardımcı olabilir.</string>
+    <string name="release_notes">Varsayılan model olarak Gemini 4 Live veya GPT-Live-1.2’yi seçin. İki API anahtarını da kaydedebilir ve 48 GPT-Live sesinin örneğini dinleyebilirsiniz.&#10;&#10;İki anahtar da kayıtlıysa görüşme sırasında model değiştirebilirsiniz. Kullanım sınırına ulaşıldığında Proactiview diğer modeli dener. Dışa aktarılan dosyaya iki anahtarı da ekleyebilirsiniz.</string>
     <string name="call_message">Gemini'ye mesaj</string>
     <string name="call_message_send">Göndermek</string>
     <string name="call_message_error">Mesaj gönderilemedi.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Modeli değiştir</string>
     <string name="model_switched">Model değiştirildi</string>
     <string name="allow_openai_search">OpenAI Arama'ya izin ver</string>
+    <string name="release_notes_windows">Ayarlar’daki düğmeleri Enter veya Boşluk tuşuyla etkinleştirin. Mikrofonun ve videonun önceki durumuna dönmesi için duraklatma kısayoluna yeniden basın.</string>
 </resources>

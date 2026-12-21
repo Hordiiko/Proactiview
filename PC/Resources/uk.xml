@@ -17,7 +17,7 @@
     <string name="allow_google_search">Дозволити пошук Google</string>
     <string name="api_settings">Ключ API</string>
     <string name="key_missing">Введіть ключ Gemini API, щоб почати розмову.</string>
-    <string name="key_field">Ключ Gemini API</string>
+    <string name="key_field">Ключ API (Gemini)</string>
     <string name="key_paste">Вставити ключ із буфера обміну</string>
     <string name="key_pasted">Ключ вклеєний. Виберіть Зберегти ключ, щоб зберегти його.</string>
     <string name="key_clipboard_error">У буфері обміну немає ключа API. Скопіюйте ключ із Google AI Studio і повторіть спробу.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Що нового</string>
     <string name="whats_new_version">Що нового в {0}</string>
     <string name="help_voice_examples">«Заверши дзвінок.»&#10;«Зроби фото зараз.»&#10;«Зроби фото, коли все моє обличчя буде в кадрі.»&#10;«Зроби знімок екрана.»&#10;«Дай знати, коли екран засвітиться.»&#10;«Знайди в інтернеті, де можна купити щось подібне.»</string>
-    <string name="release_notes">Налаштування тепер включають Дозволити пошук Google. Якщо вимкнути цю опцію, ви можете швидше отримувати відповіді в нових бесідах.</string>
+    <string name="release_notes">Виберіть Gemini 4 Live або GPT-Live-1.2 як модель за замовчуванням. Можна зберегти обидва ключі API та прослухати зразки 48 голосів GPT-Live.&#10;&#10;Якщо обидва ключі збережено, модель можна змінювати під час розмови. Коли досягнуто ліміту використання, Proactiview пробує іншу модель. До файлу експорту можна включити обидва ключі.</string>
     <string name="call_message">Повідомлення до Gemini</string>
     <string name="call_message_send">Надіслати</string>
     <string name="call_message_error">Не вдалося надіслати повідомлення.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Перемкнути модель</string>
     <string name="model_switched">Модель перемкнено</string>
     <string name="allow_openai_search">Дозволити пошук OpenAI</string>
+    <string name="release_notes_windows">Активуйте кнопки в налаштуваннях клавішею Enter або пробілом. Повторне натискання сполучення клавіш для паузи відновлює попередній стан мікрофона й відео.</string>
 </resources>

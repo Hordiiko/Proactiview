@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Gemini kaqwan rimay chaymanta uyariy willakuykunata cámara siq'ipi significativo tikraykunamanta.";
 "home.no_key" = "Ñawpaqta Gemini API llaveykita Ajustes nisqapi waqaychay.";
-"settings.api_key" = "Gemini API llave";
+"settings.api_key" = "API llave (Gemini)";
 "settings.save_key" = "Llave API waqaychay";
 "settings.key_saved" = "API llaveqa Keychain nisqapi allinta waqaychasqa karqan.";
 "history.empty" = "Manaraqmi ima waqaychasqa rimanakuykunapas kanchu.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API llave (OpenAI)";
 "settings.key_use" = "Kay kichanata llamk’achiy";
 "call.options" = "Aswan rimanakuy kamachiy";
+"release_notes" = "Gemini 4 Live utaq GPT-Live-1.2 ñawpaq llamk’anan modelota akllay. Iskay API kichanata waqaychayta, GPT-Live nisqapa 48 kunkanmanta rikch’anakunata uyariytapas atinki.\n\nIskay kichanata waqaychaspaqa rimachkaspayki modelota tikrayta atinki. Llamk’achiy sayayta aypaspa Proactiview huk modelota mallin. Iskay kichanata hurqusqa willañiqiman yapayta atinki.";
+"release_notes_apple" = "Kikin pachapi qillqaypa ñit’ina sutinkuna Android nisqapihina kanku. Churanakunapi churasqa laya rikukun.";

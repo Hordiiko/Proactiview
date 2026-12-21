@@ -13,7 +13,7 @@
     <string name="allow_google_search">Izinkan penelusuran Google</string>
     <string name="api_settings">Kunci API</string>
     <string name="key_missing">Masukkan kunci API Gemini untuk memulai percakapan.</string>
-    <string name="key_field">Kunci API Gemini</string>
+    <string name="key_field">Kunci API (Gemini)</string>
     <string name="key_paste">Tempel kunci dari papan klip</string>
     <string name="key_pasted">Kunci ditempel.</string>
     <string name="use_api_key">Gunakan kunci ini</string>

@@ -13,7 +13,7 @@
     <string name="allow_google_search">ጉግል ፍለጋን ፍቀድ</string>
     <string name="api_settings">API ቁልፍ</string>
     <string name="key_missing">ውይይት ለመጀመር የGemini API ቁልፍ አስገባ።</string>
-    <string name="key_field">Gemini API ቁልፍ</string>
+    <string name="key_field">API ቁልፍ (Gemini)</string>
     <string name="key_paste">ቁልፍን ከቅንጥብ ሰሌዳ ለጥፍ</string>
     <string name="key_pasted">ቁልፍ ተለጠፈ።</string>
     <string name="use_api_key">ይህን ቁልፍ ተጠቀም</string>

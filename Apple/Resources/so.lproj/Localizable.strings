@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Kala hadal Gemini oo maqal sharraxaadaha isbeddellada macnaha leh ee sawirka kamaradda.";
 "home.no_key" = "Ku keydi furahaaga Gemini API Settings marka hore.";
-"settings.api_key" = "Gemini API furaha";
+"settings.api_key" = "API furaha (Gemini)";
 "settings.save_key" = "Keydi furaha API";
 "settings.key_saved" = "Furaha API si ammaan ah ayaa loo keydiyay gudaha Keychain.";
 "history.empty" = "Weli ma aadan yeelan wax wada hadal ah oo keydsan.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API furaha (OpenAI)";
 "settings.key_use" = "Isticmaal furahan";
 "call.options" = "Koontaroolada wada hadalka oo badan";
+"release_notes" = "Dooro Gemini 4 Live ama GPT-Live-1.2 inuu noqdo moodeelka caadiga ah. Waxaad kaydin kartaa labada fure API, waxaadna dhageysan kartaa muunadaha 48 cod oo GPT-Live ah.\n\nMarka labada fure la kaydiyo, waad beddeli kartaa moodeelka adiga oo wada hadlaya. Marka xadka isticmaalka la gaaro, Proactiview wuxuu tijaabiyaa moodeelka kale. Labada fure waad ku dari kartaa faylka aad dhoofiso.";
+"release_notes_apple" = "Badhamada qoraalka tooska ah waxay leeyihiin magacyo la mid ah kuwa Android. Dejintu waxay muujisaa nooca la rakibay.";

@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google maskanapaq saqiy</string>
     <string name="api_settings">API llave</string>
     <string name="key_missing">Huk Gemini API llaveta qillqay rimayta qallarinapaq.</string>
-    <string name="key_field">Gemini API llave</string>
+    <string name="key_field">API llave (Gemini)</string>
     <string name="key_paste">Portapapeles nisqamanta llaveta k’askachiy</string>
     <string name="key_pasted">Llave pegado. Waqaychay llaveta akllay chayta waqaychanaykipaq.</string>
     <string name="key_clipboard_error">Portapapeles nisqapiqa manam API llaveqa kanchu. Google AI Studiomanta llaveta copiay hinaspa hukmanta kallpanchakuy.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Imataq musuq</string>
     <string name="whats_new_version">Imataq musuq kachkan {0} nisqapi</string>
     <string name="help_voice_examples">“Kay waqyakuyta tukuchiy”.&#10;“Kunanqa fotota horqoy”, nispa.&#10;“Lliw uyay marcopi kachkaptin fotota hurquy”.&#10;“Pantallapa fotonta hurquy.”&#10;“Pantalla k’anchariqtin willaway”, nispa.&#10;“Web nisqapi maskhay maymantachus kay hinata rantiyman chayta”.</string>
-    <string name="release_notes">Kunan churanakuna Google maskanata saqiy. Kay akllanata wañuchiyqa yanapasunkimanmi musuq rimanakuykunapi kutichiykunata aswan utqaylla chaskinaykipaq.</string>
+    <string name="release_notes">Gemini 4 Live utaq GPT-Live-1.2 ñawpaq llamk’anan modelota akllay. Iskay API kichanata waqaychayta, GPT-Live nisqapa 48 kunkanmanta rikch’anakunata uyariytapas atinki.&#10;&#10;Iskay kichanata waqaychaspaqa rimachkaspayki modelota tikrayta atinki. Llamk’achiy sayayta aypaspa Proactiview huk modelota mallin. Iskay kichanata hurqusqa willañiqiman yapayta atinki.</string>
     <string name="call_message">Gemini nisqaman willakuy</string>
     <string name="call_message_send">Apachiy</string>
     <string name="call_message_error">Chay willakuytaqa manam apachiyta atirqakuchu.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Modeluta tikray</string>
     <string name="model_switched">Modelu tikrasqa</string>
     <string name="allow_openai_search">OpenAI maskanapaq saqiy</string>
+    <string name="release_notes_windows">Churanakunapi ñit’inakunata Enter utaq Space ñit’ispa llamk’achiy. Sayachiy ñan uchuyta yapamanta ñit’iy mikrofonowan videowan ñawpaq kayninkuman kutinankupaq.</string>
 </resources>

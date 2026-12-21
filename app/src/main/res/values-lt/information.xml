@@ -11,7 +11,7 @@
     <string name="help_voice">Balso komandos pokalbio metu</string>
     <string name="help_voice_examples">„Baik skambutį.“\n„Nufotografuok dabar.“\n„Nufotografuok, kai kadre bus visas mano veidas.“\n„Padaryk ekrano nuotrauką.“\n„Pranešk, kai ekranas įsijungs.“\n„Paieškok internete, kur galėčiau nusipirkti ką nors panašaus.“</string>
     <string name="help_voice_light">„Įjunk žibintuvėlį.“\n„Išjunk žibintuvėlį.“</string>
-    <string name="release_notes">Pokalbio metu žibintuvėlis gali įsijungti automatiškai, kai galinės kameros vaizdas labai patamsėja.</string>
+    <string name="release_notes">Pasirinkite „Gemini 4 Live“ arba „GPT-Live-1.2“ kaip numatytąjį modelį. Galite išsaugoti abu API raktus ir pasiklausyti 48 „GPT-Live“ balsų pavyzdžių.\n\nIšsaugoję abu raktus galite pakeisti modelį pokalbio metu. Pasiekus naudojimo ribą, „Proactiview“ išbando kitą modelį. Į eksportuojamą failą galima įtraukti abu raktus.</string>
     <string name="call_message_open">Parašyk žinutę</string>
     <string name="call_message">Pranešimas Gemini</string>
     <string name="call_message_send">Siųsti</string>

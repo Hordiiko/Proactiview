@@ -13,7 +13,7 @@
     <string name="allow_google_search">Ҷустуҷӯи Google-ро иҷозат диҳед</string>
     <string name="api_settings">Калиди API</string>
     <string name="key_missing">Барои оғози сӯҳбат калиди Gemini API -ро ворид кунед.</string>
-    <string name="key_field">Калиди Gemini API</string>
+    <string name="key_field">Калиди API (Gemini)</string>
     <string name="key_paste">Калидро аз буфер часбонед</string>
     <string name="key_pasted">Калид часбонда шуд.</string>
     <string name="use_api_key">Ин калидро истифода баред</string>

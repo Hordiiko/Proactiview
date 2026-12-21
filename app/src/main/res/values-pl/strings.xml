@@ -13,7 +13,7 @@
     <string name="allow_google_search">Zezwalaj na wyszukiwanie w Google</string>
     <string name="api_settings">Klucz API</string>
     <string name="key_missing">Wprowadź klucz API Gemini, aby rozpocząć rozmowę.</string>
-    <string name="key_field">Klucz API Gemini</string>
+    <string name="key_field">Klucz API (Gemini)</string>
     <string name="key_paste">Wklej klucz ze schowka</string>
     <string name="key_pasted">Klucz został wklejony.</string>
     <string name="use_api_key">Użyj tego klucza</string>

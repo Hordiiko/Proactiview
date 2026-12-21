@@ -13,7 +13,7 @@
     <string name="allow_google_search">Google maskanapaq saqiy</string>
     <string name="api_settings">API llave</string>
     <string name="key_missing">Huk Gemini API llaveta qillqay rimayta qallarinapaq.</string>
-    <string name="key_field">Gemini API llave</string>
+    <string name="key_field">API llave (Gemini)</string>
     <string name="key_paste">Portapapeles nisqamanta llaveta k’askachiy</string>
     <string name="key_pasted">Kichana k’askachisqa.</string>
     <string name="use_api_key">Kay kichanata llamk’achiy</string>

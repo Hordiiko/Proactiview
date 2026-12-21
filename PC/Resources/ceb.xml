@@ -17,7 +17,7 @@
     <string name="allow_google_search">Tugoti ang Google Search</string>
     <string name="api_settings">API yawe</string>
     <string name="key_missing">Pagsulod ug Gemini API nga yawe aron makasugod ug panag-istoryahanay.</string>
-    <string name="key_field">Gemini API yawe</string>
+    <string name="key_field">API yawe (Gemini)</string>
     <string name="key_paste">Idikit ang yawe gikan sa clipboard</string>
     <string name="key_pasted">Gipapilit ang yawe. Pilia ang Save key aron matipigan kini.</string>
     <string name="key_clipboard_error">Walay API nga yawe sa clipboard. Kopyaha ang yawe gikan sa Google AI Studio ug sulayi pag-usab.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Unsa ang bag-o</string>
     <string name="whats_new_version">Unsa ang bag-o sa {0}</string>
     <string name="help_voice_examples">"Tapusa kini nga tawag."&#10;“Pagkuha ug litrato karon.”&#10;"Pagkuha og litrato kung ang akong tibuuk nga nawong naa sa frame."&#10;“Pagkuha ug screenshot.”&#10;“Sultihi ko kon mosiga na ang screen.”&#10;“Pangitaa sa web kon asa ko makapalit ug sama niini.”</string>
-    <string name="release_notes">Ang mga setting karon naglakip sa Allow Google Search. Ang pagpalong niini nga opsyon mahimong makatabang kanimo nga makadawat og mga tubag nga mas paspas sa bag-ong mga panag-istoryahanay.</string>
+    <string name="release_notes">Pilia ang Gemini 4 Live o GPT-Live-1.2 isip default nga modelo. Mahimo nimong tipigan ang duha ka API key ug paminawon ang mga sampol sa 48 ka tingog sa GPT-Live.&#10;&#10;Kon natipigan ang duha ka key, mahimo kang mag-ilis og modelo samtang nag-istorya. Kon maabot ang limitasyon sa paggamit, sulayan sa Proactiview ang laing modelo. Mahimong iapil ang duha ka key sa gi-export nga file.</string>
     <string name="call_message">Mensahe sa Gemini</string>
     <string name="call_message_send">Ipadala</string>
     <string name="call_message_error">Ang mensahe dili mapadala.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Ilisi ang modelo</string>
     <string name="model_switched">Nailisan ang modelo</string>
     <string name="allow_openai_search">Tugoti ang OpenAI Search</string>
+    <string name="release_notes_windows">Gamita ang Enter o Space sa mga buton sa Mga Setting. Pislita pag-usab ang shortcut sa paghunong kadiyot aron ibalik ang miaging kahimtang sa mikropono ug video.</string>
 </resources>

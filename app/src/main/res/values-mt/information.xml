@@ -11,7 +11,7 @@
     <string name="help_voice">Kmandi bil-vuċi waqt sejħa</string>
     <string name="help_voice_examples">\"Itemm din is-sejħa.\"\n\"Ħu ritratt issa.\"\n\"Ħu ritratt meta wiċċi kollu jkun fil-qafas.\"\n\"Ħu screenshot.\"\n\"Għidli meta l-iskrin jixgħel.\"\n\"Fittex fuq il-web fejn nista\' nixtri xi ħaġa bħal din.\"</string>
     <string name="help_voice_light">\"Ixgħel il-flashlight.\"\n\"Itfi l-flashlight.\"</string>
-    <string name="release_notes">It-torċa tista’ tinxtegħel awtomatikament waqt sejħa meta l-immaġni tal-kamera ta’ wara tiskura ħafna.</string>
+    <string name="release_notes">Agħżel Gemini 4 Live jew GPT-Live-1.2 bħala l-mudell predefinit. Tista’ tissejvja ż-żewġ ċwievet API u tisma’ kampjuni ta’ 48 vuċi ta’ GPT-Live.\n\nMeta ż-żewġ ċwievet ikunu ssejvjati, tista’ tibdel il-mudell waqt konverżazzjoni. Jekk jintlaħaq il-limitu tal-użu, Proactiview jipprova l-mudell l-ieħor. Tista’ tinkludi ż-żewġ ċwievet fil-fajl esportat.</string>
     <string name="call_message_open">Ikteb messaġġ</string>
     <string name="call_message">Messaġġ lil Gemini</string>
     <string name="call_message_send">Ibgħat</string>

@@ -17,7 +17,7 @@
     <string name="allow_google_search">Destûrê bide Lêgerîna Google</string>
     <string name="api_settings">API key</string>
     <string name="key_missing">Bişkojek Gemini API têkevin da ku danûstendinê dest pê bikin.</string>
-    <string name="key_field">Mifteya API ya Gemini</string>
+    <string name="key_field">API key (Gemini)</string>
     <string name="key_paste">Bişkojka ji clipboardê bixin</string>
     <string name="key_pasted">Kilîda pêçayî. Bişkojka tomarkirinê hilbijêrin da ku wê biparêzin.</string>
     <string name="key_clipboard_error">Di klîpboardê de mifteya API tune. Mifteya Google AI Studio kopî bikin û dîsa biceribînin.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Çi nû ye</string>
     <string name="whats_new_version">Di {0} de çi nû ye</string>
     <string name="help_voice_examples">"Dawî li vê bangê bînin."&#10;"Niha wêneyek bikişînin."&#10;"Gava ku tevahiya rûyê min di çarçoveyê de ye wêneyek bigire."&#10;"Screenshotek bikişîne."&#10;"Kengî ekran ronî bibe ji min re bêje."&#10;"Ji bo ku ez dikarim tiştek bi vî rengî bikirim li tevnê bigerim."</string>
-    <string name="release_notes">Mîhengan naha Destûrê bide Lêgerîna Google. Rakirina vê vebijarkê dibe ku ji we re bibe alîkar ku hûn di danûstendinên nû de zûtir bersivan bistînin.</string>
+    <string name="release_notes">Gemini 4 Live an GPT-Live-1.2 wekî modela bingehîn hilbijêre. Tu dikarî her du mifteyên API tomar bikî û nimûneyên 48 dengên GPT-Live bibihîzî.&#10;&#10;Ger her du mifte hatibin tomarkirin, tu dikarî di dema axaftinê de modelê biguherînî. Dema ku sînorê bikaranînê tije dibe, Proactiview modela din diceribîne. Tu dikarî her du mifteyan têxî pelê derxistinê.</string>
     <string name="call_message">Ji Gemini re peyam</string>
     <string name="call_message_send">Şandin</string>
     <string name="call_message_error">Peyam nehat şandin.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Modelê biguherîne</string>
     <string name="model_switched">Model hat guhertin</string>
     <string name="allow_openai_search">Destûrê bide Lêgerîna OpenAI</string>
+    <string name="release_notes_windows">Ji bo bişkokên Mîhengan Enter an Space bi kar bîne. Careke din li kurterêya rawestandinê bide da ku rewşa berê ya mîkrofon û vîdyoyê vegere.</string>
 </resources>

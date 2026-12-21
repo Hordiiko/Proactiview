@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Tosa við Gemini og hoyr lýsingar av týðandi broytingum í myndatólsmyndini.";
 "home.no_key" = "Goym tín Gemini API lykil í Innstillingum fyrst.";
-"settings.api_key" = "Gemini API lykil";
+"settings.api_key" = "API lykil (Gemini)";
 "settings.save_key" = "Goym API lykilin";
 "settings.key_saved" = "API lykilin varð trygt goymdur í Keychain.";
 "history.empty" = "Tú hevur ongar goymdar samrøður enn.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API lykil (OpenAI)";
 "settings.key_use" = "Brúka henda lykilin";
 "call.options" = "Fleiri samrøðustýringar";
+"release_notes" = "Vel Gemini 4 Live ella GPT-Live-1.2 sum sjálvgevið modell. Tú kanst goyma báðar API-lyklarnar og lurta eftir royndum av 48 GPT-Live-røddum.\n\nEru báðir lyklarnir goymdir, kanst tú skifta modell í eini samrøðu. Tá ið nýtslumarkið er rokkið, roynir Proactiview hitt modellið. Tú kanst taka báðar lyklarnar við í útfluttu fíluna.";
+"release_notes_apple" = "Knappanøvnini í beinleiðis avskriftini eru tey somu sum á Android. Stillingarnar vísa uppsettu útgávuna.";

@@ -17,7 +17,7 @@
     <string name="allow_google_search">Dozvolite Google pretragu</string>
     <string name="api_settings">Ključ API</string>
     <string name="key_missing">Unesite tipku Gemini API da započnete razgovor.</string>
-    <string name="key_field">Gemini API ključ</string>
+    <string name="key_field">Ključ API (Gemini)</string>
     <string name="key_paste">Zalijepi ključ iz međuspremnika</string>
     <string name="key_pasted">Ključ zalijepljen. Odaberite Sačuvaj ključ da ga zadržite.</string>
     <string name="key_clipboard_error">U međuspremniku nema ključa API. Kopirajte ključ iz Google AI Studio i pokušajte ponovo.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Šta ima novo</string>
     <string name="whats_new_version">Šta je novo u {0}</string>
     <string name="help_voice_examples">"Završi ovaj poziv."&#10;“Uslikaj sada.”&#10;“Fotografiraj kada mi je cijelo lice u kadru.”&#10;"Napravi snimak ekrana."&#10;"Reci mi kada se ekran upali."&#10;“Potražite na webu gdje mogu kupiti ovako nešto.”</string>
-    <string name="release_notes">Postavke sada uključuju Dozvoli Google pretraživanje. Isključivanje ove opcije može vam pomoći da brže primate odgovore u novim razgovorima.</string>
+    <string name="release_notes">Odaberite Gemini 4 Live ili GPT-Live-1.2 kao zadani model. Možete sačuvati oba API ključa i poslušati uzorke 48 glasova GPT-Live.&#10;&#10;Kada sačuvate oba ključa, možete promijeniti model tokom razgovora. Kada se dosegne ograničenje upotrebe, Proactiview pokušava koristiti drugi model. U izvezenu datoteku možete uključiti oba ključa.</string>
     <string name="call_message">Poruka za Gemini</string>
     <string name="call_message_send">Pošalji</string>
     <string name="call_message_error">Poruka nije mogla biti poslana.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Promijeni model</string>
     <string name="model_switched">Model je promijenjen</string>
     <string name="allow_openai_search">Dozvolite OpenAI pretragu</string>
+    <string name="release_notes_windows">Dugmad u postavkama možete aktivirati tipkama Enter i razmaknica. Ponovnim pritiskom prečice za pauzu vraćate prethodno stanje mikrofona i videa.</string>
 </resources>

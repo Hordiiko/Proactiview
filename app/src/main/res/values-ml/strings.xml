@@ -13,7 +13,7 @@
     <string name="allow_google_search">Google തിരയൽ അനുവദിക്കുക</string>
     <string name="api_settings">API കീ</string>
     <string name="key_missing">ഒരു സംഭാഷണം ആരംഭിക്കാൻ Gemini API കീ നൽകുക.</string>
-    <string name="key_field">Gemini API കീ</string>
+    <string name="key_field">API കീ (Gemini)</string>
     <string name="key_paste">ക്ലിപ്പ്ബോർഡിൽ നിന്ന് കീ ഒട്ടിക്കുക</string>
     <string name="key_pasted">കീ ഒട്ടിച്ചു.</string>
     <string name="use_api_key">ഈ കീ ഉപയോഗിക്കുക</string>

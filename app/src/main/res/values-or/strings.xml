@@ -13,7 +13,7 @@
     <string name="allow_google_search">ଗୁଗୁଲ୍ ସନ୍ଧାନକୁ ଅନୁମତି ଦିଅନ୍ତୁ |</string>
     <string name="api_settings">API କି</string>
     <string name="key_missing">ବାର୍ତ୍ତାଳାପ ଆରମ୍ଭ କରିବା ପାଇଁ ଏକ Gemini API କି ପ୍ରବେଶ କରନ୍ତୁ |</string>
-    <string name="key_field">Gemini API କି</string>
+    <string name="key_field">API କି (Gemini)</string>
     <string name="key_paste">କ୍ଲିପବୋର୍ଡରୁ ଚାବି ଲେପନ କରନ୍ତୁ |</string>
     <string name="key_pasted">କି ପେଷ୍ଟ କରାଯାଇଛି।</string>
     <string name="use_api_key">ଏହି କି ବ୍ୟବହାର କରନ୍ତୁ</string>

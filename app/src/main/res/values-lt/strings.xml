@@ -13,7 +13,7 @@
     <string name="allow_google_search">Leisti „Google“ paiešką</string>
     <string name="api_settings">API raktas</string>
     <string name="key_missing">Norėdami pradėti pokalbį, įveskite raktą Gemini API.</string>
-    <string name="key_field">Gemini API raktas</string>
+    <string name="key_field">API raktas (Gemini)</string>
     <string name="key_paste">Įklijuokite raktą iš mainų srities</string>
     <string name="key_pasted">Raktas įklijuotas.</string>
     <string name="use_api_key">Naudoti šį raktą</string>

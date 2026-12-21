@@ -11,7 +11,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Gemini سے بات کریں اور کیمرے کی تصویر میں ہونے والی اہم تبدیلیوں کی تفصیل سنیں۔";
 "home.no_key" = "گفتگو شروع کرنے کے لیے Gemini API کلید درج کریں۔";
-"settings.api_key" = "Gemini API کلید";
+"settings.api_key" = "API کلید (Gemini)";
 "settings.save_key" = "محفوظ کریں";
 "settings.key_saved" = "API کلید کو کی چین میں محفوظ کر دیا گیا۔";
 "history.empty" = "کوئی گفتگو محفوظ نہیں ہے۔";
@@ -190,3 +190,5 @@
 "openai_api_key" = "API کلید (OpenAI)";
 "settings.key_use" = "یہ کلید استعمال کریں";
 "call.options" = "گفتگو کے مزید اختیارات";
+"release_notes" = "Gemini 4 Live یا GPT-Live-1.2 کو ڈیفالٹ ماڈل منتخب کریں۔ آپ دونوں API کلیدیں محفوظ کر سکتے ہیں اور GPT-Live کی 48 آوازوں کے نمونے سن سکتے ہیں۔\n\nدونوں کلیدیں محفوظ ہوں تو گفتگو کے دوران ماڈل بدل سکتے ہیں۔ استعمال کی حد تک پہنچنے پر Proactiview دوسرا ماڈل آزماتا ہے۔ برآمد شدہ فائل میں دونوں کلیدیں شامل ہو سکتی ہیں۔";
+"release_notes_apple" = "لائیو نقل کے بٹنوں کے نام Android جیسے ہیں۔ ترتیبات میں نصب ورژن دکھائی دیتا ہے۔";

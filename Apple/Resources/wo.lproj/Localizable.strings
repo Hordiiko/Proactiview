@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Waxtaan ak Gemini te déglu ay leeral ci coppite yu am solo yi am ci nataalu kamera bi.";
 "home.no_key" = "Njëkkal nga denc sa caabi Gemini API ci Jekkal yi.";
-"settings.api_key" = "Gemini Caabi API";
+"settings.api_key" = "Caabi API (Gemini)";
 "settings.save_key" = "Sanc caabi API";
 "settings.key_saved" = "Caabi API denc nañu ko bu baax ci Keychain.";
 "history.empty" = "Ba leegi amaloo benn waxtaan buñ denc.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "Caabi API (OpenAI)";
 "settings.key_use" = "Jëfandikoo caabi bii";
 "call.options" = "Yeneen doxalinu waxtaan";
+"release_notes" = "Tànnal Gemini 4 Live walla GPT-Live-1.2 muy sa model bu ñu jagleel. Mën nga denc ñaari caabi API yi te déglu royukaayi 48 baati GPT-Live.\n\nBoo dencee ñaari caabi yi, mën nga soppi model bi bi ngay waxtaan. Boo agsee ci àpp jëfandikoo bi, Proactiview dina jéem beneen model bi. Mën nga dugal ñaari caabi yi ci dencukaay bi ngay génne.";
+"release_notes_apple" = "Turu butoŋi mbindum wax ji ci saa si ni lañu mel ci Android. Tëralin yi dañuy wone sumb bi ñu samp.";

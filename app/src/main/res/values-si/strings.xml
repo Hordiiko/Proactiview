@@ -13,7 +13,7 @@
     <string name="allow_google_search">Google සෙවීමට ඉඩ දෙන්න</string>
     <string name="api_settings">API යතුර</string>
     <string name="key_missing">සංවාදයක් ආරම්භ කිරීමට Gemini API යතුරක් ඇතුළු කරන්න.</string>
-    <string name="key_field">Gemini API යතුර</string>
+    <string name="key_field">API යතුර (Gemini)</string>
     <string name="key_paste">පසුරු පුවරුවෙන් යතුර අලවන්න</string>
     <string name="key_pasted">යතුර අලවා ඇත.</string>
     <string name="use_api_key">මෙම යතුර භාවිත කරන්න</string>

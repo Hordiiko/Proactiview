@@ -13,7 +13,7 @@
     <string name="allow_google_search">Google ਖੋਜ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ</string>
     <string name="api_settings">API ਕੁੰਜੀ</string>
     <string name="key_missing">ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਇੱਕ Gemini API ਕੁੰਜੀ ਦਰਜ ਕਰੋ।</string>
-    <string name="key_field">Gemini API ਕੁੰਜੀ</string>
+    <string name="key_field">API ਕੁੰਜੀ (Gemini)</string>
     <string name="key_paste">ਕਲਿੱਪਬੋਰਡ ਤੋਂ ਕੁੰਜੀ ਪੇਸਟ ਕਰੋ</string>
     <string name="key_pasted">ਕੁੰਜੀ ਪੇਸਟ ਕੀਤੀ ਗਈ।</string>
     <string name="use_api_key">ਇਹ ਕੁੰਜੀ ਵਰਤੋ</string>

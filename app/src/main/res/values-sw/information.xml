@@ -11,7 +11,7 @@
     <string name="help_voice">Amri za sauti wakati wa simu</string>
     <string name="help_voice_examples">“Katisha simu hii.”\n\"Piga picha sasa.\"\n\"Piga picha uso wangu wote ukiwa kwenye fremu.\"\n\"Piga picha ya skrini.\"\n\"Niambie wakati skrini inawaka.\"\n\"Tafuta kwenye wavuti mahali naweza kununua kitu kama hiki.\"</string>
     <string name="help_voice_light">\"Washa tochi.\"\n\"Zima tochi.\"</string>
-    <string name="release_notes">Tochi inaweza kuwaka kiotomatiki wakati wa simu ikiwa picha ya kamera ya nyuma inakuwa na giza sana.</string>
+    <string name="release_notes">Chagua Gemini 4 Live au GPT-Live-1.2 kama modeli chaguomsingi. Unaweza kuhifadhi funguo zote mbili za API na kusikiliza sampuli za sauti 48 za GPT-Live.\n\nUkiwa umehifadhi funguo zote mbili, unaweza kubadili modeli wakati wa mazungumzo. Ukifikia kikomo cha matumizi, Proactiview itajaribu modeli nyingine. Unaweza kujumuisha funguo zote mbili kwenye faili ya kuhamisha.</string>
     <string name="call_message_open">Andika ujumbe</string>
     <string name="call_message">Ujumbe kwa Gemini</string>
     <string name="call_message_send">Tuma</string>

@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Rääkige Gemini-ga ja kuulake kaamerapildi tähenduslike muutuste kirjeldusi.";
 "home.no_key" = "Salvestage esmalt seadetes oma Gemini API võti.";
-"settings.api_key" = "Võti Gemini API";
+"settings.api_key" = "API võti (Gemini)";
 "settings.save_key" = "Salvestage võti API";
 "settings.key_saved" = "Võti API salvestati turvaliselt kausta Keychain.";
 "history.empty" = "Teil pole veel ühtegi salvestatud vestlust.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API võti (OpenAI)";
 "settings.key_use" = "Kasuta seda võtit";
 "call.options" = "Rohkem vestluse juhtelemente";
+"release_notes" = "Vali vaikemudeliks Gemini 4 Live või GPT-Live-1.2. Saad salvestada mõlemad API-võtmed ja kuulata 48 GPT-Live’i hääle näidiseid.\n\nKui mõlemad võtmed on salvestatud, saad vestluse ajal mudelit vahetada. Kasutuspiirangu täitumisel proovib Proactiview teist mudelit. Ekspordifaili saab lisada mõlemad võtmed.";
+"release_notes_apple" = "Otsetranskriptsiooni nuppude nimed on samad mis Androidis. Seadetes kuvatakse paigaldatud versioon.";

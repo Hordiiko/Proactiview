@@ -17,7 +17,7 @@
     <string name="allow_google_search">Baimendu Google Bilaketa</string>
     <string name="api_settings">API tekla</string>
     <string name="key_missing">Sartu Gemini API tekla bat elkarrizketa hasteko.</string>
-    <string name="key_field">Gemini API giltza</string>
+    <string name="key_field">API tekla (Gemini)</string>
     <string name="key_paste">Itsatsi tekla arbeletik</string>
     <string name="key_pasted">Giltza itsatsi da. Hautatu Gorde tekla gordetzeko.</string>
     <string name="key_clipboard_error">Ez dago API gakorik arbelean. Kopiatu gakoa Google AI Studio-tik eta saiatu berriro.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Zer berri</string>
     <string name="whats_new_version">Zer berri dago {0}-n</string>
     <string name="help_voice_examples">"Amaitu dei hau".&#10;"Atera argazki bat orain".&#10;"Atera argazki bat nire aurpegi osoa markoan dagoenean".&#10;"Hartu pantaila-argazkia".&#10;"Esadazu pantaila noiz pizten den".&#10;"Bilatu sarean non erosi dezakedan horrelako zerbait".</string>
-    <string name="release_notes">Orain ezarpenak Onartu Google Bilaketa barne hartzen du. Aukera hau desaktibatzen baduzu, baliteke erantzunak azkarrago jasotzen elkarrizketa berrietan.</string>
+    <string name="release_notes">Aukeratu Gemini 4 Live edo GPT-Live-1.2 eredu lehenetsi gisa. Bi API gakoak gorde eta GPT-Live-ren 48 ahotsen laginak entzun ditzakezu.&#10;&#10;Bi gakoak gordeta badituzu, elkarrizketan zehar eredua alda dezakezu. Erabilera-mugara iristean, Proactiview-k beste eredua probatzen du. Esportazioan bi gakoak sar ditzakezu.</string>
     <string name="call_message">Gemini-ri mezua</string>
     <string name="call_message_send">Bidali</string>
     <string name="call_message_error">Ezin izan da mezua bidali.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Aldatu eredua</string>
     <string name="model_switched">Eredua aldatu da</string>
     <string name="allow_openai_search">Baimendu OpenAI Bilaketa</string>
+    <string name="release_notes_windows">Erabili Sartu edo Zuriunea ezarpenetako botoiak aktibatzeko. Sakatu berriro pausatzeko lasterbidea mikrofonoaren eta bideoaren aurreko egoera berrezartzeko.</string>
 </resources>

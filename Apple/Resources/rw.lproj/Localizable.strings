@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Vugana na Gemini hanyuma wumve ibisobanuro byimpinduka zifatika mumashusho ya kamera.";
 "home.no_key" = "Bika urufunguzo rwa Gemini API mbere.";
-"settings.api_key" = "Gemini API urufunguzo";
+"settings.api_key" = "Urufunguzo rwa API (Gemini)";
 "settings.save_key" = "Bika urufunguzo rwa API";
 "settings.key_saved" = "Urufunguzo rwa API rwabitswe neza muri Keychain.";
 "history.empty" = "Ntabwo ufite ikiganiro cyakijijwe kugeza ubu.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "Urufunguzo rwa API (OpenAI)";
 "settings.key_use" = "Koresha uru rufunguzo";
 "call.options" = "Ibiganiro byinshi bigenzura";
+"release_notes" = "Hitamo Gemini 4 Live cyangwa GPT-Live-1.2 nk'icyitegererezo gisanzwe. Ushobora kubika imfunguzo zombi za API no kumva ingero z'amajwi 48 ya GPT-Live.\n\nNiba wabitse imfunguzo zombi, ushobora guhindura icyitegererezo mu kiganiro. Iyo ugeze ku rugero ntarengwa rwo gukoresha, Proactiview igerageza ikindi cyitegererezo. Ushobora gushyira imfunguzo zombi muri dosiye wohereza hanze.";
+"release_notes_apple" = "Amazina ya buto z'inyandiko y'ikiganiro ako kanya ameze nk'ayo kuri Android. Igenamiterere ryerekana verisiyo yashyizweho.";

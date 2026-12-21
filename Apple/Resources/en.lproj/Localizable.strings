@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Talk with Gemini and hear descriptions of meaningful changes in the camera image.";
 "home.no_key" = "Save your Gemini API key in Settings first.";
-"settings.api_key" = "Gemini API key";
+"settings.api_key" = "API key (Gemini)";
 "settings.save_key" = "Save API key";
 "settings.key_saved" = "The API key was securely saved in Keychain.";
 "history.empty" = "You do not have any saved conversations yet.";
@@ -192,3 +192,5 @@
 "openai_api_key" = "API key (OpenAI)";
 "settings.key_use" = "Use this key";
 "call.options" = "More conversation controls";
+"release_notes" = "Choose Gemini 4 Live or GPT-Live-1.2 as your default model. You can save both API keys and listen to samples of 48 GPT-Live voices.\n\nWith both keys saved, you can switch models during a call. If you reach a usage limit, Proactiview tries the other model. Exports can include both keys.";
+"release_notes_apple" = "The live transcript controls use the same labels as on Android. Settings now displays the installed version.";

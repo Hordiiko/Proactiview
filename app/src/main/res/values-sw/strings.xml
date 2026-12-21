@@ -13,7 +13,7 @@
     <string name="allow_google_search">Ruhusu Utafutaji wa Google</string>
     <string name="api_settings">Kitufe cha API</string>
     <string name="key_missing">Ingiza ufunguo wa Gemini API ili kuanzisha mazungumzo.</string>
-    <string name="key_field">Kitufe cha Gemini API</string>
+    <string name="key_field">Kitufe cha API (Gemini)</string>
     <string name="key_paste">Bandika ufunguo kutoka kwenye ubao wa kunakili</string>
     <string name="key_pasted">Ufunguo umebandikwa.</string>
     <string name="use_api_key">Tumia ufunguo huu</string>

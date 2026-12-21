@@ -13,7 +13,7 @@
     <string name="allow_google_search">Ma kwan ma Google Hwehwɛ</string>
     <string name="api_settings">API safoa no</string>
     <string name="key_missing">Hyehyɛ Gemini API safoa bi na fi nkɔmmɔbɔ ase.</string>
-    <string name="key_field">Gemini API safoa no</string>
+    <string name="key_field">API safoa no (Gemini)</string>
     <string name="key_paste">Fa safoa no hyɛ clipboard so</string>
     <string name="key_pasted">Wɔde safoa ahyɛ mu.</string>
     <string name="use_api_key">Fa saa safoa yi di dwuma</string>

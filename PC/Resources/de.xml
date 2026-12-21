@@ -16,7 +16,7 @@
     <string name="allow_google_search">Google-Suche erlauben</string>
     <string name="api_settings">API-Schlüssel</string>
     <string name="key_missing">Gib einen Gemini-API-Schlüssel ein, um ein Gespräch zu starten.</string>
-    <string name="key_field">Gemini-API-Schlüssel</string>
+    <string name="key_field">API-Schlüssel (Gemini)</string>
     <string name="key_paste">Schlüssel aus der Zwischenablage einfügen</string>
     <string name="key_pasted">Schlüssel eingefügt. Wähle Schlüssel speichern, um ihn zu behalten.</string>
     <string name="key_clipboard_error">Die Zwischenablage enthält keinen API-Schlüssel. Kopiere den Schlüssel aus Google AI Studio und versuche es erneut.</string>
@@ -163,7 +163,7 @@
     <string name="whats_new">Neuigkeiten</string>
     <string name="whats_new_version">Neu in Version {0}</string>
     <string name="help_voice_examples">„Beende das Gespräch.“&#10;„Mach jetzt ein Foto.“&#10;„Mach ein Foto, sobald mein ganzes Gesicht im Bild ist.“&#10;„Mach einen Screenshot.“&#10;„Sag mir Bescheid, sobald der Bildschirm heller wird.“&#10;„Suche im Internet, wo ich so etwas kaufen kann.“</string>
-    <string name="release_notes">In den Einstellungen lässt sich jetzt die Google-Suche erlauben. Wenn Sie diese Option deaktivieren, erhalten Sie in neuen Gesprächen möglicherweise schneller Antworten.</string>
+    <string name="release_notes">Wähle Gemini 4 Live oder GPT-Live-1.2 als Standardmodell. Du kannst beide API-Schlüssel speichern und Hörproben von 48 GPT-Live-Stimmen anhören.&#10;&#10;Sind beide Schlüssel gespeichert, kannst du das Modell während eines Gesprächs wechseln. Beim Erreichen des Nutzungslimits versucht Proactiview, das andere Modell zu verwenden. Beim Export kannst du beide Schlüssel einschließen.</string>
     <string name="call_message">Nachricht an Gemini</string>
     <string name="call_message_send">Senden</string>
     <string name="call_message_error">Die Nachricht konnte nicht gesendet werden.</string>
@@ -182,4 +182,5 @@
     <string name="switch_model">Modell wechseln</string>
     <string name="model_switched">Modell gewechselt</string>
     <string name="allow_openai_search">OpenAI-Suche erlauben</string>
+    <string name="release_notes_windows">Aktiviere Schaltflächen in den Einstellungen mit der Eingabe- oder Leertaste. Drücke die Tastenkombination zum Pausieren erneut, um den vorherigen Mikrofon- und Videostatus wiederherzustellen.</string>
 </resources>

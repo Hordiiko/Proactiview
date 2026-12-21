@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Fale com Gemini e ouça descrições de alterações significativas na imagem da câmara.";
 "home.no_key" = "Guarde primeiro a sua chave Gemini API em Definições.";
-"settings.api_key" = "Chave Gemini API";
+"settings.api_key" = "Chave API (Gemini)";
 "settings.save_key" = "Guardar chave API";
 "settings.key_saved" = "A chave API foi guardada em segurança em Keychain.";
 "history.empty" = "Ainda não tem nenhuma conversa guardada.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "Chave API (OpenAI)";
 "settings.key_use" = "Utilizar esta chave";
 "call.options" = "Mais controlos de conversa";
+"release_notes" = "Escolha Gemini 4 Live ou GPT-Live-1.2 como modelo predefinido. Pode guardar as duas chaves de API e ouvir amostras de 48 vozes do GPT-Live.\n\nCom as duas chaves guardadas, pode trocar de modelo durante uma conversa. Ao atingir o limite de utilização, o Proactiview tenta usar o outro modelo. Pode incluir as duas chaves no ficheiro exportado.";
+"release_notes_apple" = "Os botões da transcrição em direto têm os mesmos nomes que no Android. As definições mostram a versão instalada.";

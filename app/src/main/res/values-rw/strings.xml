@@ -13,7 +13,7 @@
     <string name="allow_google_search">Emerera Gushakisha Google</string>
     <string name="api_settings">Urufunguzo rwa API</string>
     <string name="key_missing">Injira urufunguzo rwa Gemini API kugirango utangire ikiganiro.</string>
-    <string name="key_field">Gemini API urufunguzo</string>
+    <string name="key_field">Urufunguzo rwa API (Gemini)</string>
     <string name="key_paste">Shyira urufunguzo muri clip clip</string>
     <string name="key_pasted">Urufunguzo rwometse.</string>
     <string name="use_api_key">Koresha uru rufunguzo</string>

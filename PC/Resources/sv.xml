@@ -17,7 +17,7 @@
     <string name="allow_google_search">Tillåt Google Sök</string>
     <string name="api_settings">API nyckel</string>
     <string name="key_missing">Ange en Gemini API-nyckel för att starta en konversation.</string>
-    <string name="key_field">Gemini API nyckel</string>
+    <string name="key_field">API nyckel (Gemini)</string>
     <string name="key_paste">Klistra in nyckel från urklipp</string>
     <string name="key_pasted">Nyckel klistrad. Välj Spara nyckel för att behålla den.</string>
     <string name="key_clipboard_error">Det finns ingen API-nyckel i klippbordet. Kopiera nyckeln från Google AI Studio och försök igen.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Vad är nytt</string>
     <string name="whats_new_version">Vad är nytt i {0}</string>
     <string name="help_voice_examples">”Avsluta samtalet.”&#10;”Ta ett foto nu.”&#10;”Ta ett foto när hela mitt ansikte är med i bilden.”&#10;”Ta en skärmdump.”&#10;”Säg till när skärmen tänds.”&#10;”Sök på nätet efter var jag kan köpa något liknande.”</string>
-    <string name="release_notes">Inställningarna inkluderar nu Tillåt Google Sök. Om du stänger av det här alternativet kan du få svar snabbare i nya konversationer.</string>
+    <string name="release_notes">Välj Gemini 4 Live eller GPT-Live-1.2 som standardmodell. Du kan spara båda API-nycklarna och lyssna på prov av 48 GPT-Live-röster.&#10;&#10;När båda nycklarna är sparade kan du byta modell under ett samtal. Proactiview provar den andra modellen när användningsgränsen nås. Båda nycklarna kan ingå i exporten.</string>
     <string name="call_message">Meddelande till Gemini</string>
     <string name="call_message_send">Skicka</string>
     <string name="call_message_error">Meddelandet kunde inte skickas.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Byt modell</string>
     <string name="model_switched">Modellen har bytts</string>
     <string name="allow_openai_search">Tillåt OpenAI Sök</string>
+    <string name="release_notes_windows">Använd Enter eller mellanslag för att aktivera knappar i Inställningar. Tryck på kortkommandot för paus igen för att återställa mikrofonens och videons tidigare läge.</string>
 </resources>

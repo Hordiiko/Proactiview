@@ -17,7 +17,7 @@
     <string name="allow_google_search">Permet la cerca de Google</string>
     <string name="api_settings">Clau API</string>
     <string name="key_missing">Introduïu una clau Gemini API per iniciar una conversa.</string>
-    <string name="key_field">Clau Gemini API</string>
+    <string name="key_field">Clau API (Gemini)</string>
     <string name="key_paste">Enganxa la tecla del porta-retalls</string>
     <string name="key_pasted">Clau enganxada. Seleccioneu Desa la clau per conservar-la.</string>
     <string name="key_clipboard_error">No hi ha cap tecla API al porta-retalls. Copieu la clau de Google AI Studio i torneu-ho a provar.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Què hi ha de nou</string>
     <string name="whats_new_version">Novetats a {0}</string>
     <string name="help_voice_examples">«Acaba la trucada.»&#10;«Fes una foto ara.»&#10;«Fes una foto quan se’m vegi tota la cara a la imatge.»&#10;«Fes una captura de pantalla.»&#10;«Avisa’m quan s’encengui la pantalla.»&#10;«Busca a Internet on puc comprar una cosa semblant.»</string>
-    <string name="release_notes">La configuració ara inclou Permet la cerca de Google. Desactivar aquesta opció us pot ajudar a rebre respostes més ràpidament en converses noves.</string>
+    <string name="release_notes">Tria Gemini 4 Live o GPT-Live-1.2 com a model predeterminat. Pots desar totes dues claus API i escoltar mostres de 48 veus de GPT-Live.&#10;&#10;Amb totes dues claus desades, pots canviar de model durant una conversa. Quan s'arriba al límit d'ús, Proactiview prova l'altre model. Pots incloure les dues claus a l'exportació.</string>
     <string name="call_message">Missatge per a Gemini</string>
     <string name="call_message_send">Enviar</string>
     <string name="call_message_error">No s'ha pogut enviar el missatge.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Canvia de model</string>
     <string name="model_switched">S’ha canviat de model</string>
     <string name="allow_openai_search">Permet la cerca de OpenAI</string>
+    <string name="release_notes_windows">Activa els botons de Configuració amb Retorn o Espai. Prem de nou la drecera de pausa per recuperar l'estat anterior del micròfon i el vídeo.</string>
 </resources>

@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google gözlegine rugsat beriň</string>
     <string name="api_settings">API açary</string>
     <string name="key_missing">Söhbetdeşlige başlamak üçin Gemini API düwmesini giriziň.</string>
-    <string name="key_field">Gemini API açary</string>
+    <string name="key_field">API açary (Gemini)</string>
     <string name="key_paste">Düwmäni buferden goýuň</string>
     <string name="key_pasted">Açar Saklamak üçin Saklamak düwmesini saýlaň.</string>
     <string name="key_clipboard_error">Buferde API açary ýok. Açary Google AI Studio-den göçüriň we gaýtadan synanyşyň.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Täzelik</string>
     <string name="whats_new_version">{0}-de täzelik</string>
     <string name="help_voice_examples">"Bu jaňy bes ediň."&#10;"Indi surata düşüň"&#10;"Faceüzüm çarçuwada bolanda surata düşüň."&#10;"Skrinshot alyň."&#10;"Ekranyň ýakylanda aýdyň."&#10;"Şuňa meňzeş zady satyn alyp boljak ýerimi internetden gözläň."</string>
-    <string name="release_notes">Sazlamalar indi Google Gözlegine rugsat beriň. Bu opsiýany öçürmek, täze gepleşiklerde has çalt jogap almaga kömek edip biler.</string>
+    <string name="release_notes">Gemini 4 Live ýa-da GPT-Live-1.2 modelini deslapky model hökmünde saýlaň. Iki API açaryny hem saklap, GPT-Live-iň 48 sesiniň nusgasyny diňläp bilersiňiz.&#10;&#10;Iki açar hem saklanan bolsa, söhbetdeşlik wagtynda modeli çalşyp bilersiňiz. Ulanyş çägine ýetilende Proactiview beýleki modeli synap görýär. Eksport faýlyna iki açary hem goşup bolýar.</string>
     <string name="call_message">Gemini-e habar</string>
     <string name="call_message_send">Iber</string>
     <string name="call_message_error">Habar iberilip bilinmedi</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Modeli çalyş</string>
     <string name="model_switched">Model çalşyldy</string>
     <string name="allow_openai_search">OpenAI gözlegine rugsat beriň</string>
+    <string name="release_notes_windows">Sazlamalardaky düwmeleri Enter ýa-da Space bilen işlediň. Arakesme gysga ýoluny gaýtadan basyp, mikrofonyň we wideonyň öňki ýagdaýyny dikeldiň.</string>
 </resources>

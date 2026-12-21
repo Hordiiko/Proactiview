@@ -17,7 +17,7 @@
     <string name="allow_google_search">Gba ìwádìí Google láàyè</string>
     <string name="api_settings">API bọtini</string>
     <string name="key_missing">Tẹ bọtini Gemini API lati bẹrẹ ibaraẹnisọrọ kan.</string>
-    <string name="key_field">Gemini API bọtini</string>
+    <string name="key_field">API bọtini (Gemini)</string>
     <string name="key_paste">Lẹẹmọ bọtini lati agekuru agekuru</string>
     <string name="key_pasted">Bọtini lẹẹmọ. Yan Fipamọ bọtini lati tọju rẹ.</string>
     <string name="key_clipboard_error">Ko si bọtini API ninu agekuru agekuru. Da bọtini kọ lati Google AI Studio ki o tun gbiyanju lẹẹkansi.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Kini tuntun</string>
     <string name="whats_new_version">Kini tuntun ni {0}</string>
     <string name="help_voice_examples">"Pari ipe yii."&#10;"Ya fọto ni bayi."&#10;“Ya fọ́tò nígbà tí gbogbo ojú mi bá hàn nínú àwòrán.”&#10;"Ya sikirinifoto."&#10;"Sọ fun mi nigbati iboju ba tan."&#10;"Ṣawari aaye ayelujara fun ibiti mo ti le ra nkan bii eyi."</string>
-    <string name="release_notes">Eto ni bayi pẹlu Gba Google Wa laaye. Pipa aṣayan yii le ṣe iranlọwọ fun ọ lati gba awọn idahun yiyara ni awọn ibaraẹnisọrọ tuntun.</string>
+    <string name="release_notes">Yan Gemini 4 Live tàbí GPT-Live-1.2 gẹ́gẹ́ bí àwòṣe àkọ́kọ́. O lè fi àwọn kọ́kọ́rọ́ API méjèèjì pamọ́, kí o sì tẹ́tí sí àpẹẹrẹ ohùn GPT-Live 48.&#10;&#10;Tí o bá fi kọ́kọ́rọ́ méjèèjì pamọ́, o lè yí àwòṣe padà ní àárín ìjíròrò. Tí o bá dé ààlà ìlò, Proactiview yóò gbìyànjú àwòṣe kejì. O lè fi kọ́kọ́rọ́ méjèèjì sínú fáìlì tí o ń ṣàkójáde.</string>
     <string name="call_message">Ifiranṣẹ si Gemini</string>
     <string name="call_message_send">Firanṣẹ</string>
     <string name="call_message_error">A ko le fi ifiranṣẹ ranṣẹ.</string>
@@ -181,4 +181,5 @@
     <string name="switch_model">Yí àwòṣe padà</string>
     <string name="model_switched">A ti yí àwòṣe padà</string>
     <string name="allow_openai_search">Gba ìwádìí OpenAI láàyè</string>
+    <string name="release_notes_windows">Lo Enter tàbí Space láti mú àwọn bọ́tìnì Ètò ṣiṣẹ́. Tẹ ọ̀nà abuja ìdádúró lẹ́ẹ̀kan sí i láti dá gbohùngbohùn àti fídíò padà sí ipò wọn tẹ́lẹ̀.</string>
 </resources>

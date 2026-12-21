@@ -11,7 +11,7 @@
     <string name="help_voice">الأوامر الصوتية أثناء المكالمة</string>
     <string name="help_voice_examples">«أنهِ هذه المكالمة».\n«التقط صورة الآن».\n«التقط صورة عندما يظهر وجهي بالكامل».\n«التقط لقطة شاشة».\n«أخبرني عندما تضيء الشاشة».\n«ابحث في الإنترنت عن مكان شراء شيء كهذا».</string>
     <string name="help_voice_light">«شغّل المصباح».\n«أطفئ المصباح».</string>
-    <string name="release_notes">يمكن تشغيل المصباح تلقائيًا أثناء المكالمة عندما تصبح صورة الكاميرا الخلفية مظلمة جدًا.</string>
+    <string name="release_notes">اختر Gemini 4 Live أو GPT-Live-1.2 كنموذج افتراضي. يمكنك حفظ مفتاحَي API والاستماع إلى عينات من 48 صوتًا لـ GPT-Live.\n\nبعد حفظ المفتاحين، يمكنك تبديل النموذج أثناء المحادثة. يجرّب Proactiview النموذج الآخر عند بلوغ حد الاستخدام. يمكن تضمين المفتاحين في ملف التصدير.</string>
     <string name="call_message_open">كتابة رسالة</string>
     <string name="call_message">رسالة إلى Gemini</string>
     <string name="call_message_send">إرسال</string>

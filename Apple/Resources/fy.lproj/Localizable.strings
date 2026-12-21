@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Praat mei Gemini en hear beskriuwingen fan betsjuttingsfolle feroarings yn it kameraôfbylding.";
 "home.no_key" = "Bewarje jo Gemini API-kaai earst yn Ynstellings.";
-"settings.api_key" = "Gemini API kaai";
+"settings.api_key" = "API kaai (Gemini)";
 "settings.save_key" = "Bewarje API kaai";
 "settings.key_saved" = "De API-kaai waard feilich bewarre yn Keychain.";
 "history.empty" = "Jo hawwe noch gjin bewarre konversaasjes.";
@@ -171,3 +171,5 @@
 "openai_api_key" = "API kaai (OpenAI)";
 "settings.key_use" = "Brûk dizze kaai";
 "call.options" = "Mear konversaasjekontrôles";
+"release_notes" = "Kies Gemini 4 Live of GPT-Live-1.2 as standertmodel. Do kinst beide API-kaaien bewarje en foarbylden fan 48 GPT-Live-stimmen beharkje.\n\nMei beide kaaien bewarre kinst ûnder in petear fan model wikselje. By it berikken fan de gebrûkslimyt besiket Proactiview it oare model. By eksport kinst beide kaaien meinimme.";
+"release_notes_apple" = "De knoppen foar live transkripsje hawwe deselde nammen as op Android. Ynstellingen toant de ynstallearre ferzje.";
