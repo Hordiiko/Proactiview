@@ -94,9 +94,14 @@ jobs:
           MEDIA_ONLY: ${{ inputs.media_only }}
         run: |
           simulator_id="$(xcrun simctl list devices available --json | python3 -c 'import json, sys; data = json.load(sys.stdin)["devices"]; print(next(device["udid"] for runtime in data.values() for device in runtime if device["name"].startswith("iPhone")))')"
-          test_args=()
+          test_args=(
+            -parallel-testing-enabled NO
+            -test-timeouts-enabled YES
+            -default-test-execution-time-allowance 300
+            -maximum-test-execution-time-allowance 600
+          )
           if [[ "$MEDIA_ONLY" == true ]]; then
-            test_args=(-only-testing:Proactiview-iOSTests/LiveMediaTests -parallel-testing-enabled NO)
+            test_args+=(-only-testing:Proactiview-iOSTests/LiveMediaTests)
           fi
           xcodebuild -project Proactiview.xcodeproj \
             -scheme Proactiview-iOS \
