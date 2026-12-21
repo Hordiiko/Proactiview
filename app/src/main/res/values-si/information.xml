@@ -11,7 +11,7 @@
     <string name="help_voice">ඇමතුමක් අතරතුර හඬ විධාන</string>
     <string name="help_voice_examples">\"මෙම ඇමතුම අවසන් කරන්න.\"\n\"දැන් ඡායාරූපයක් ගන්න.\"\n\"මගේ මුළු මුහුණම රාමුවේ ඇති විට ඡායාරූපයක් ගන්න.\"\n\"තිර රුවක් ගන්න.\"\n\"තිරය දැල්වෙන විට මට කියන්න.\"\n\"මට මෙවැනි දෙයක් මිලදී ගත හැක්කේ කොහිදැයි වෙබයේ සොයන්න.\"</string>
     <string name="help_voice_light">\"ෆ්ලෑෂ් ලයිට් එක ඔන් කරන්න.\"\n\"ෆ්ලෑෂ් ලයිට් එක නිවා දමන්න.\"</string>
-    <string name="release_notes">යතුරු දෙකම සුරැකි විට සංවාදය අතරතුර ආකෘතිය මාරු කළ හැකිය.\n\nදැනට භාවිත කරන සැපයුම්කරුගේ API ශේෂය අවසන් වූ විට Proactiview ස්වයංක්‍රීයව අනෙක් ආකෘතියට මාරු වේ.</string>
+    <string name="release_notes">හඬ සහ කැමරාව සමඟ සජීවී සංවාද සඳහා Proactiview දැන් Gemini 4 Live සමඟම OpenAI හි GPT-Live-1.2 සඳහාත් සහාය දක්වයි.\n\nයතුරු දෙකම සුරැකි විට සංවාදය අතරතුර ආකෘතිය මාරු කළ හැකිය. දැනට භාවිත කරන සැපයුම්කරුගේ API ශේෂය අවසන් වූ විට Proactiview ස්වයංක්‍රීයව අනෙක් ආකෘතියට මාරු වේ.\n\nයෙදුමේ විවිධ කොටස්වල දෝෂ නිවැරදි කර ඇත.</string>
     <string name="call_message_open">පණිවිඩයක් ලියන්න</string>
     <string name="call_message">Gemini වෙත පණිවිඩයක්</string>
     <string name="call_message_send">යවන්න</string>

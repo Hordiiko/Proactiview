@@ -171,5 +171,5 @@
 "openai_api_key" = "API furaha (OpenAI)";
 "settings.key_use" = "Isticmaal furahan";
 "call.options" = "Koontaroolada wada hadalka oo badan";
-"release_notes" = "Marka labada fure la kaydiyo, waad beddeli kartaa moodeelka adiga oo wada hadlaya.\n\nMarka lacagta API ee adeeg bixiyaha hadda la isticmaalayo dhammaato, Proactiview si toos ah ayuu ugu wareegaa moodeelka kale.";
+"release_notes" = "Proactiview hadda wuxuu taageeraa GPT-Live-1.2 ee OpenAI iyo Gemini 4 Live si wada hadal toos ah loogu yeesho cod iyo kamarad.\n\nMarka labada fure la kaydiyo, waad beddeli kartaa moodeelka adiga oo wada hadlaya. Marka lacagta API ee adeeg bixiyaha hadda la isticmaalayo dhammaato, Proactiview si toos ah ayuu ugu wareegaa moodeelka kale.\n\nKhaladaadka qaybaha kala duwan ee abka waa la saxay.";
 "welcome.description" = "Si toos ah ula hadal Gemini 4 Live ama GPT-Live-1.2 oo dhegayso sharraxaadda waxa kamaraddu aragto.";

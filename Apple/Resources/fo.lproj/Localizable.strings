@@ -171,5 +171,5 @@
 "openai_api_key" = "API lykil (OpenAI)";
 "settings.key_use" = "Brúka henda lykilin";
 "call.options" = "Fleiri samrøðustýringar";
-"release_notes" = "Eru báðir lyklarnir goymdir, kanst tú skifta modell í eini samrøðu.\n\nTá ið API-inneistingin hjá veitara í brúk er uppi, skiftir Proactiview sjálvvirkandi til hitt modellið.";
+"release_notes" = "Proactiview stuðlar nú GPT-Live-1.2 frá OpenAI umframt Gemini 4 Live til beinleiðis samrøður við rødd og myndatóli.\n\nEru báðir lyklarnir goymdir, kanst tú skifta modell í eini samrøðu. Tá ið API-inneistingin hjá veitara í brúk er uppi, skiftir Proactiview sjálvvirkandi til hitt modellið.\n\nVillur ymsastaðni í appini eru rættaðar.";
 "welcome.description" = "Tosa beinleiðis við Gemini 4 Live ella GPT-Live-1.2 og hoyr lýsingar av tí, sum myndatólið sær.";

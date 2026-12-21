@@ -166,8 +166,8 @@
     <string name="whats_new">Ano ang bago</string>
     <string name="whats_new_version">Ano ang bago sa {0}</string>
     <string name="help_voice_examples">"Tapusin mo ang tawag na ito."&#10;"Kumuha ng litrato ngayon."&#10;"Kumuha ng larawan kapag ang buong mukha ko ay nasa frame."&#10;"Kumuha ng screenshot."&#10;"Sabihin mo sa akin kapag umilaw ang screen."&#10;"Hanapin sa web kung saan ako makakabili ng ganito."</string>
-    <string name="release_notes">Kapag naka-save ang parehong key, maaari kang magpalit ng modelo habang nakikipag-usap.&#10;&#10;Kapag naubos ang API credit ng aktibong provider, awtomatikong lilipat ang Proactiview sa kabilang modelo.</string>
-    <string name="call_message">Mensahe sa Gemini</string>
+    <string name="release_notes">Sinusuportahan na ngayon ng Proactiview ang GPT-Live-1.2 ng OpenAI at Gemini 4 Live para sa live na usapan gamit ang boses at camera.&#10;&#10;Kapag naka-save ang parehong key, maaari kang magpalit ng modelo habang nakikipag-usap. Kapag naubos ang API credit ng aktibong provider, awtomatikong lilipat ang Proactiview sa kabilang modelo.&#10;&#10;Mga pag-aayos ng bug sa iba’t ibang bahagi ng app.</string>
+    <string name="call_message">Mensahe</string>
     <string name="call_message_send">Ipadala</string>
     <string name="call_message_error">Hindi maipadala ang mensahe.</string>
     <string name="call_disable_media">I-off ang mikropono at video</string>

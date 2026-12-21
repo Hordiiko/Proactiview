@@ -11,7 +11,7 @@
     <string name="help_voice">Hangutasítások hívás közben</string>
     <string name="help_voice_examples">„Fejezd be a hívást.”\n„Most készíts egy fotót.”\n„Készíts fotót, amikor az egész arcom látszik a képen.”\n„Készíts képernyőképet.”\n„Szólj, amikor felvillan a képernyő.”\n„Keresd meg az interneten, hol vehetek ilyesmit.”</string>
     <string name="help_voice_light">– Kapcsolja be a zseblámpát.\n– Kapcsold le a zseblámpát.</string>
-    <string name="release_notes">Ha mindkét kulcsot elmentetted, beszélgetés közben is válthatsz modellt.\n\nHa az aktív szolgáltatónál elfogy az API-egyenleg, a Proactiview automatikusan átvált a másik modellre.</string>
+    <string name="release_notes">A Proactiview már az OpenAI GPT-Live-1.2 modelljét is támogatja a Gemini 4 Live mellett az élő, hanggal és kamerával zajló beszélgetésekhez.\n\nHa mindkét kulcsot elmentetted, beszélgetés közben is válthatsz modellt. Ha az aktív szolgáltatónál elfogy az API-egyenleg, a Proactiview automatikusan átvált a másik modellre.\n\nHibajavítások az alkalmazás különböző részein.</string>
     <string name="call_message_open">Írj üzenetet</string>
     <string name="call_message">Üzenet a Gemini címre</string>
     <string name="call_message_send">Elküld</string>

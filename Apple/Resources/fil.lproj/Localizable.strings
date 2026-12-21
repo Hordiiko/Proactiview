@@ -171,5 +171,5 @@
 "openai_api_key" = "API key (OpenAI)";
 "settings.key_use" = "Gamitin ang susi na ito";
 "call.options" = "Higit pang mga kontrol sa pag-uusap";
-"release_notes" = "Kapag naka-save ang parehong key, maaari kang magpalit ng modelo habang nakikipag-usap.\n\nKapag naubos ang API credit ng aktibong provider, awtomatikong lilipat ang Proactiview sa kabilang modelo.";
+"release_notes" = "Sinusuportahan na ngayon ng Proactiview ang GPT-Live-1.2 ng OpenAI at Gemini 4 Live para sa live na usapan gamit ang boses at camera.\n\nKapag naka-save ang parehong key, maaari kang magpalit ng modelo habang nakikipag-usap. Kapag naubos ang API credit ng aktibong provider, awtomatikong lilipat ang Proactiview sa kabilang modelo.\n\nMga pag-aayos ng bug sa iba’t ibang bahagi ng app.";
 "welcome.description" = "Makipag-usap nang live sa Gemini 4 Live o GPT-Live-1.2 at pakinggan ang paglalarawan ng nakikita ng camera.";

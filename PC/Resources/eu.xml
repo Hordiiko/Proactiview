@@ -166,8 +166,8 @@
     <string name="whats_new">Zer berri</string>
     <string name="whats_new_version">Zer berri dago {0}-n</string>
     <string name="help_voice_examples">"Amaitu dei hau".&#10;"Atera argazki bat orain".&#10;"Atera argazki bat nire aurpegi osoa markoan dagoenean".&#10;"Hartu pantaila-argazkia".&#10;"Esadazu pantaila noiz pizten den".&#10;"Bilatu sarean non erosi dezakedan horrelako zerbait".</string>
-    <string name="release_notes">Bi gakoak gordeta badituzu, elkarrizketan zehar eredua alda dezakezu.&#10;&#10;Uneko hornitzailearen API kreditua agortzen denean, Proactiview automatikoki aldatzen da beste eredura.</string>
-    <string name="call_message">Gemini-ri mezua</string>
+    <string name="release_notes">Proactiview-k orain OpenAIren GPT-Live-1.2 ere onartzen du, Gemini 4 Live-rekin batera, ahotsez eta kameraz zuzenean hitz egiteko.&#10;&#10;Bi gakoak gordeta badituzu, elkarrizketan zehar eredua alda dezakezu. Uneko hornitzailearen API kreditua agortzen denean, Proactiview automatikoki aldatzen da beste eredura.&#10;&#10;Aplikazioko hainbat akats konpondu dira.</string>
+    <string name="call_message">Mezua</string>
     <string name="call_message_send">Bidali</string>
     <string name="call_message_error">Ezin izan da mezua bidali.</string>
     <string name="call_disable_media">Itzali mikrofonoa eta bideoa</string>

@@ -166,8 +166,8 @@
     <string name="whats_new">Ce este nou</string>
     <string name="whats_new_version">Ce este nou în {0}</string>
     <string name="help_voice_examples">„Încheie apelul.”&#10;„Fă o fotografie acum.”&#10;„Fă o fotografie când toată fața mea este în cadru.”&#10;„Fă o captură de ecran.”&#10;„Spune-mi când se aprinde ecranul.”&#10;„Caută pe internet unde pot cumpăra ceva asemănător.”</string>
-    <string name="release_notes">După ce salvezi ambele chei, poți schimba modelul în timpul conversației.&#10;&#10;Când se epuizează creditul API la furnizorul activ, Proactiview trece automat la celălalt model.</string>
-    <string name="call_message">Mesaj pentru Gemini</string>
+    <string name="release_notes">Proactiview acceptă acum și GPT-Live-1.2 de la OpenAI, pe lângă Gemini 4 Live, pentru conversații în timp real cu voce și cameră.&#10;&#10;După ce salvezi ambele chei, poți schimba modelul în timpul conversației. Când se epuizează creditul API la furnizorul activ, Proactiview trece automat la celălalt model.&#10;&#10;Au fost corectate erori în mai multe părți ale aplicației.</string>
+    <string name="call_message">Mesaj</string>
     <string name="call_message_send">Trimite</string>
     <string name="call_message_error">Mesajul nu a putut fi trimis.</string>
     <string name="call_disable_media">Opriți microfonul și videoclipul</string>

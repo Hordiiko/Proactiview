@@ -166,8 +166,8 @@
     <string name="whats_new">什麼是新的</string>
     <string name="whats_new_version">{0} 的新功能</string>
     <string name="help_voice_examples">「結束通話。」&#10;「現在拍一張照片。」&#10;「等我的整張臉都入鏡時再拍照。」&#10;「擷取螢幕畫面。」&#10;「螢幕亮起時告訴我。」&#10;「上網查一下哪裡能買到類似的東西。」</string>
-    <string name="release_notes">儲存兩把金鑰後，可以在通話中切換模型。&#10;&#10;目前服務供應商的 API 額度用完後，Proactiview 會自動切換到另一個模型。</string>
-    <string name="call_message">給Gemini留言</string>
+    <string name="release_notes">Proactiview 目前除了支援 Gemini 4 Live，也支援 OpenAI 的 GPT-Live-1.2，可使用語音和相機進行即時對話。&#10;&#10;儲存兩把金鑰後，可以在通話中切換模型。 目前服務供應商的 API 額度用完後，Proactiview 會自動切換到另一個模型。&#10;&#10;修正了應用程式各處的問題。</string>
+    <string name="call_message">訊息</string>
     <string name="call_message_send">傳送</string>
     <string name="call_message_error">訊息無法發送。</string>
     <string name="call_disable_media">關閉麥克風和視頻</string>

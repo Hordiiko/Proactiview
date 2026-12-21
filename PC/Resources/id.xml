@@ -163,8 +163,8 @@
     <string name="whats_new">Yang baru</string>
     <string name="whats_new_version">Yang baru di versi {0}</string>
     <string name="help_voice_examples">“Akhiri panggilan ini.”&#10;“Ambil foto sekarang.”&#10;“Ambil foto saat seluruh wajah saya terlihat.”&#10;“Ambil tangkapan layar.”&#10;“Beri tahu saya saat layar menyala.”&#10;“Cari di internet tempat membeli barang seperti ini.”</string>
-    <string name="release_notes">Jika kedua kunci tersimpan, Anda dapat berganti model saat percakapan berlangsung.&#10;&#10;Saat kredit API penyedia aktif habis, Proactiview otomatis beralih ke model lain.</string>
-    <string name="call_message">Pesan untuk Gemini</string>
+    <string name="release_notes">Proactiview kini mendukung GPT-Live-1.2 dari OpenAI selain Gemini 4 Live untuk percakapan langsung dengan suara dan kamera.&#10;&#10;Jika kedua kunci tersimpan, Anda dapat berganti model saat percakapan berlangsung. Saat kredit API penyedia aktif habis, Proactiview otomatis beralih ke model lain.&#10;&#10;Perbaikan bug di berbagai bagian aplikasi.</string>
+    <string name="call_message">Pesan</string>
     <string name="call_message_send">Kirim</string>
     <string name="call_message_error">Pesan tidak dapat dikirim.</string>
     <string name="call_disable_media">Matikan mikrofon dan video</string>

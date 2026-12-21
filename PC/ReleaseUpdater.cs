@@ -83,6 +83,9 @@ internal static class ReleaseUpdater
     private static Version NumericVersion(string name)
     {
         var version = Version.Parse(name);
+        var parts = name.Split('.');
+        if (parts.Length == 2 && parts[1].Length > 1 && parts[1][0] == '0')
+            return new Version(version.Major, 0, version.Minor);
         return new Version(version.Major, version.Minor, Math.Max(0, version.Build));
     }
 

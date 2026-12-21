@@ -171,5 +171,5 @@
 "openai_api_key" = "API sleutel (OpenAI)";
 "settings.key_use" = "Gebruik hierdie sleutel";
 "call.options" = "Meer gesprekkontroles";
-"release_notes" = "Met albei sleutels kan jy tydens ’n gesprek van model verander.\n\nWanneer die aktiewe verskaffer se API-krediet opraak, skakel Proactiview outomaties na die ander model oor.";
+"release_notes" = "Proactiview ondersteun nou OpenAI se GPT-Live-1.2 naas Gemini 4 Live vir regstreekse gesprekke met stem en kamera.\n\nMet albei sleutels kan jy tydens ’n gesprek van model verander. Wanneer die aktiewe verskaffer se API-krediet opraak, skakel Proactiview outomaties na die ander model oor.\n\nFoutoplossings regdeur die toepassing.";
 "welcome.description" = "Gesels regstreeks met Gemini 4 Live of GPT-Live-1.2 en hoor beskrywings van wat die kamera sien.";

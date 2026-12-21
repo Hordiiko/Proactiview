@@ -166,8 +166,8 @@
     <string name="whats_new">Maaltu haaraa</string>
     <string name="whats_new_version">{0} keessatti maaltu haaraa ta’e</string>
     <string name="help_voice_examples">“Waamicha kana xumuraa.”&#10;“Amma suuraa kaasi.”&#10;“Fuulli koo guutuun suuraa keessatti yoo mul’ate, suuraa kaasi.”&#10;“Suuraa iskiriinii fudhadhu.”&#10;“Yommuu iskiriiniin ibsu natti himi.”&#10;“Eessaa akkan waan akkanaa bitachuu danda’u weebsaayitii irratti barbaadaa.”</string>
-    <string name="release_notes">Furtuuwwan lamaan yoo kuufaman, yeroo marii moodeela jijjiiruu dandeessa.&#10;&#10;Kireediitiin API dhiyeessaa ammaa yoo dhume, Proactiview ofumaan gara moodeela isa kaanii jijjiirama.</string>
-    <string name="call_message">Ergaa gara Gemini</string>
+    <string name="release_notes">Proactiview amma Gemini 4 Live waliin GPT-Live-1.2 kan OpenAI ni deeggara. Sagalee fi kaameraadhaan kallattiin haasa’uu dandeessa.&#10;&#10;Furtuuwwan lamaan yoo kuufaman, yeroo marii moodeela jijjiiruu dandeessa. Kireediitiin API dhiyeessaa ammaa yoo dhume, Proactiview ofumaan gara moodeela isa kaanii jijjiirama.&#10;&#10;Dogoggorri kutaalee appii gara garaa sirreeffameera.</string>
+    <string name="call_message">Ergaa</string>
     <string name="call_message_send">Erguu</string>
     <string name="call_message_error">Ergaan ergamuu hin dandeenye.</string>
     <string name="call_disable_media">Maaykiroofoonii fi viidiyoo dhaamsaa</string>

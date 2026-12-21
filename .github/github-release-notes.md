@@ -1,12 +1,13 @@
-## All platforms
+## GPT-Live voice and video conversations
 
-- Save both API keys to switch manually between Gemini 4 Live and GPT-Live-1.2 during a call.
-- If you run out of API credits with the active provider, Proactiview automatically tries the other model. The new session receives recent messages from the conversation.
-- The welcome screen introduces live conversations and spoken descriptions of what the camera sees. The API key fields use the same label format for both providers.
+Proactiview now supports OpenAI GPT-Live-1.2 alongside Gemini 4 Live. You can have a live voice conversation and ask the model about what the camera sees. Choose your default model and enter its provider’s API key on the welcome screen or in Settings.
 
-## Android and Windows
+- With a Gemini API key and an OpenAI API key saved, choose **Switch model** during a call to continue with the other model. The new session receives recent messages from the conversation.
+- If the active provider runs out of API credits or reports a quota limit, Proactiview automatically tries the other model.
 
-- The launcher or Start menu shortcut is now called **Start conversation**.
+## Fixes
+
+- Bug fixes across the app.
 
 ## iPhone, iPad and Mac
 

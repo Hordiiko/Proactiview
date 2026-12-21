@@ -166,8 +166,8 @@
     <string name="whats_new">มีอะไรใหม่</string>
     <string name="whats_new_version">มีอะไรใหม่ใน {0}</string>
     <string name="help_voice_examples">“วางสายนี้”&#10;“ถ่ายรูปตอนนี้เลย”&#10;“ถ่ายภาพโดยที่ใบหน้าของฉันอยู่ในกรอบทั้งหมด”&#10;“จับภาพหน้าจอ”&#10;“บอกฉันเมื่อหน้าจอสว่างขึ้น”&#10;“ค้นหาเว็บว่าฉันสามารถซื้อของแบบนี้ได้ที่ไหน”</string>
-    <string name="release_notes">เมื่อบันทึกคีย์ API ทั้งสองแล้ว คุณสามารถสลับโมเดลระหว่างสนทนาได้&#10;&#10;เมื่อเครดิต API ของผู้ให้บริการปัจจุบันหมด Proactiview จะสลับไปอีกโมเดลโดยอัตโนมัติ</string>
-    <string name="call_message">ข้อความถึง Gemini</string>
+    <string name="release_notes">ตอนนี้ Proactiview รองรับ GPT-Live-1.2 จาก OpenAI ควบคู่กับ Gemini 4 Live สำหรับการสนทนาสดด้วยเสียงและกล้อง&#10;&#10;เมื่อบันทึกคีย์ API ทั้งสองแล้ว คุณสามารถสลับโมเดลระหว่างสนทนาได้ เมื่อเครดิต API ของผู้ให้บริการปัจจุบันหมด Proactiview จะสลับไปอีกโมเดลโดยอัตโนมัติ&#10;&#10;แก้ไขข้อผิดพลาดในหลายส่วนของแอป</string>
+    <string name="call_message">ข้อความ</string>
     <string name="call_message_send">ส่ง</string>
     <string name="call_message_error">ไม่สามารถส่งข้อความได้</string>
     <string name="call_disable_media">ปิดไมโครโฟนและวิดีโอ</string>

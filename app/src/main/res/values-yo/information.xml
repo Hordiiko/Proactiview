@@ -11,7 +11,7 @@
     <string name="help_voice">Awọn pipaṣẹ ohun nigba ipe kan</string>
     <string name="help_voice_examples">\"Pari ipe yii.\"\n\"Ya fọto ni bayi.\"\n“Ya fọ́tò nígbà tí gbogbo ojú mi bá hàn nínú àwòrán.”\n\"Ya sikirinifoto.\"\n\"Sọ fun mi nigbati iboju ba tan.\"\n\"Ṣawari aaye ayelujara fun ibiti mo ti le ra nkan bii eyi.\"</string>
     <string name="help_voice_light">\"Tan flashlight.\"\n\"Pa ina filaṣi naa.\"</string>
-    <string name="release_notes">Tí o bá fi kọ́kọ́rọ́ méjèèjì pamọ́, o lè yí àwòṣe padà ní àárín ìjíròrò.\n\nNígbà tí owó API ọ̀dọ̀ olùpèsè tí o ń lò bá tán, Proactiview yóò yí padà sí àwòṣe kejì fúnra rẹ̀.</string>
+    <string name="release_notes">Proactiview ti ń ṣe àtìlẹ́yìn fún GPT-Live-1.2 ti OpenAI pẹ̀lú Gemini 4 Live fún ìjíròrò lójú ẹsẹ̀ pẹ̀lú ohùn àti kámẹ́rà.\n\nTí o bá fi kọ́kọ́rọ́ méjèèjì pamọ́, o lè yí àwòṣe padà ní àárín ìjíròrò. Nígbà tí owó API ọ̀dọ̀ olùpèsè tí o ń lò bá tán, Proactiview yóò yí padà sí àwòṣe kejì fúnra rẹ̀.\n\nA ti tún àṣìṣe ṣe ní oríṣiríṣi apá ohun èlò náà.</string>
     <string name="call_message_open">Kọ ifiranṣẹ kan</string>
     <string name="call_message">Ifiranṣẹ si Gemini</string>
     <string name="call_message_send">Firanṣẹ</string>

@@ -167,8 +167,8 @@
     <string name="whats_new">What’s new</string>
     <string name="whats_new_version">What’s new in {0}</string>
     <string name="help_voice_examples">“End this call.”&#10;“Take a photo now.”&#10;“Take a photo when my whole face is in the frame.”&#10;“Take a screenshot.”&#10;“Tell me when the screen lights up.”&#10;“Search the web for where I can buy something like this.”</string>
-    <string name="release_notes">With both API keys saved, you can switch between Gemini 4 Live and GPT-Live-1.2 manually during a call.&#10;&#10;When your API credits run out with the active provider, Proactiview automatically switches to the other model.</string>
-    <string name="call_message">Message to Gemini</string>
+    <string name="release_notes">Proactiview now supports OpenAI GPT-Live-1.2 alongside Gemini 4 Live. You can have a live voice conversation and ask about what the camera sees. Select GPT-Live and enter an OpenAI API key on the welcome screen or in Settings.&#10;&#10;Save a Gemini API key and an OpenAI API key to switch manually between models during a call. When your API credits run out with the active provider, Proactiview automatically switches to the other model.&#10;&#10;Bug fixes across the app.</string>
+    <string name="call_message">Message</string>
     <string name="call_message_send">Send</string>
     <string name="call_message_error">The message could not be sent.</string>
     <string name="call_disable_media">Turn off microphone and video</string>

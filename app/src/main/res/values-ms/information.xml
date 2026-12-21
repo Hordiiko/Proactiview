@@ -11,7 +11,7 @@
     <string name="help_voice">Arahan suara semasa panggilan</string>
     <string name="help_voice_examples">“Tamatkan panggilan ini.”\n“Ambil gambar sekarang.”\n\"Ambil gambar apabila seluruh wajah saya berada dalam bingkai.\"\n“Ambil tangkapan skrin.”\n\"Beritahu saya apabila skrin menyala.\"\n\"Cari di web untuk mengetahui tempat saya boleh membeli sesuatu seperti ini.\"</string>
     <string name="help_voice_light">\"Hidupkan lampu suluh.\"\n“Matikan lampu suluh.”</string>
-    <string name="release_notes">Apabila kedua-dua kunci disimpan, anda boleh menukar model semasa perbualan.\n\nApabila kredit API penyedia aktif habis, Proactiview bertukar secara automatik kepada model yang satu lagi.</string>
+    <string name="release_notes">Proactiview kini menyokong GPT-Live-1.2 daripada OpenAI selain Gemini 4 Live untuk perbualan langsung dengan suara dan kamera.\n\nApabila kedua-dua kunci disimpan, anda boleh menukar model semasa perbualan. Apabila kredit API penyedia aktif habis, Proactiview bertukar secara automatik kepada model yang satu lagi.\n\nPembetulan pepijat dalam pelbagai bahagian aplikasi.</string>
     <string name="call_message_open">Tulis mesej</string>
     <string name="call_message">Mesej kepada Gemini</string>
     <string name="call_message_send">Hantar</string>

@@ -11,7 +11,7 @@
     <string name="help_voice">Ɛnne ahyɛde bere a wɔrefrɛ no</string>
     <string name="help_voice_examples">“Fa ɔfrɛ yi ba awiei.”\n“Twa mfonini mprempren.”\n“Twa mfonini bere a m’anim nyinaa wɔ frame no mu no.”\n“Twa mfonini a ɛwɔ screen so.”\n“Ka kyerɛ me bere a screen no hyerɛn.”\n“Hwehwɛ baabi a metumi atɔ biribi te sɛ eyi wɔ wɛbsaet no so.”</string>
     <string name="help_voice_light">“Dan kanea a wɔde tow tow no.”\n“Dum kanea a wɔde tow tow no.”</string>
-    <string name="release_notes">Sɛ wowɔ nsafoa abien no a, wubetumi asesa model bere a worekasa.\n\nSɛ API sika a wode di dwuma no sa a, Proactiview ankasa sesa kɔ model foforo no so.</string>
+    <string name="release_notes">Proactiview de OpenAI GPT-Live-1.2 aka Gemini 4 Live ho ma nkɔmmɔ tẽẽ a ɛde nne ne mfoninitwa mfiri di dwuma.\n\nSɛ wowɔ nsafoa abien no a, wubetumi asesa model bere a worekasa. Sɛ API sika a wode di dwuma no sa a, Proactiview ankasa sesa kɔ model foforo no so.\n\nYɛasiesie mfomso ahorow wɔ app no mu.</string>
     <string name="call_message_open">Kyerɛw nkrasɛm bi</string>
     <string name="call_message">Nkrasɛm a wɔde kɔma Gemini</string>
     <string name="call_message_send">Mane</string>

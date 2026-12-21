@@ -11,7 +11,7 @@
     <string name="help_voice">Gorchmynion llais yn ystod galwad</string>
     <string name="help_voice_examples">“Dod â’r alwad hon i ben.”\n“Tynnwch lun nawr.”\n“Tynnwch lun pan fydd fy wyneb cyfan yn y ffrâm.”\n“Cymerwch sgrinlun.”\n“Dywedwch wrthyf pan fydd y sgrin yn goleuo.”\n“Chwiliwch ar y we am le alla i brynu rhywbeth fel hyn.”</string>
     <string name="help_voice_light">“Trowch y flashlight ymlaen.”\n“Trowch y flashlight i ffwrdd.”</string>
-    <string name="release_notes">Ar ôl cadw\'r ddwy allwedd, gallwch newid model yn ystod sgwrs.\n\nPan ddaw credyd API y darparwr presennol i ben, bydd Proactiview yn newid i\'r model arall yn awtomatig.</string>
+    <string name="release_notes">Mae Proactiview bellach yn cefnogi GPT-Live-1.2 OpenAI ochr yn ochr â Gemini 4 Live ar gyfer sgyrsiau byw gyda llais a chamera.\n\nAr ôl cadw\'r ddwy allwedd, gallwch newid model yn ystod sgwrs. Pan ddaw credyd API y darparwr presennol i ben, bydd Proactiview yn newid i\'r model arall yn awtomatig.\n\nTrwsiadau i wallau ledled yr ap.</string>
     <string name="call_message_open">Ysgrifennwch neges</string>
     <string name="call_message">Neges i Gemini</string>
     <string name="call_message_send">Anfon</string>

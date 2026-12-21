@@ -171,5 +171,5 @@
 "openai_api_key" = "Çelësi API (OpenAI)";
 "settings.key_use" = "Përdor këtë çelës";
 "call.options" = "Më shumë kontrolle bisedash";
-"release_notes" = "Kur të dy çelësat janë ruajtur, mund të ndërrosh model gjatë bisedës.\n\nKur mbaron krediti i API-së te ofruesi aktiv, Proactiview kalon automatikisht te modeli tjetër.";
+"release_notes" = "Proactiview tani mbështet edhe GPT-Live-1.2 të OpenAI, krahas Gemini 4 Live, për biseda në kohë reale me zë dhe kamerë.\n\nKur të dy çelësat janë ruajtur, mund të ndërrosh model gjatë bisedës. Kur mbaron krediti i API-së te ofruesi aktiv, Proactiview kalon automatikisht te modeli tjetër.\n\nU ndreqën gabime në pjesë të ndryshme të aplikacionit.";
 "welcome.description" = "Bisedo në kohë reale me Gemini 4 Live ose GPT-Live-1.2 dhe dëgjo përshkrime të asaj që sheh kamera.";

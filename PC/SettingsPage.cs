@@ -623,7 +623,7 @@ internal sealed partial class MainWindow
                     : await preview.PlayAsync(choice.Value, validKey ? key : "", sample, useDemo);
                 if (!played && !cancellation.IsCancellationRequested && sampleNumber == number) Report("key_missing");
             }
-            catch (Exception ex) when (ex is HttpRequestException or IOException or JsonException or
+            catch (Exception ex) when (ex is HttpRequestException or IOException or InvalidDataException or JsonException or
                 OperationCanceledException or NAudio.MmException or InvalidOperationException or FormatException
                 or System.Net.WebSockets.WebSocketException)
             {

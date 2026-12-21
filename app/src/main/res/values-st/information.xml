@@ -11,7 +11,7 @@
     <string name="help_voice">Litaelo tsa lentsoe nakong ea mohala</string>
     <string name="help_voice_examples">\"Khaola mohala ona.\"\n\"Nka senepe hona joale.\"\n\"Nka senepe ha sefahleho sa ka kaofela se le foreiming.\"\n\"Nka skrini.\"\n\"Mpolelle ha skrine e khantša.\"\n“Batla tepong moo nka rekang ntho e kang ena.”</string>
     <string name="help_voice_light">“Laeta toche.”\n“Tima toche.”</string>
-    <string name="release_notes">Ha linotlolo ka bobeli li bolokiloe, u ka fetola mofuta nakong ea moqoqo.\n\nHa mokitlane oa API ho mofani oa hona joale o fela, Proactiview e fetohela mofuteng o mong ka bo eona.</string>
+    <string name="release_notes">Proactiview joale e tšehetsa GPT-Live-1.2 ea OpenAI hammoho le Gemini 4 Live bakeng sa lipuisano tse tobileng ka lentsoe le khamera.\n\nHa linotlolo ka bobeli li bolokiloe, u ka fetola mofuta nakong ea moqoqo. Ha mokitlane oa API ho mofani oa hona joale o fela, Proactiview e fetohela mofuteng o mong ka bo eona.\n\nLiphoso likarolong tse fapaneng tsa app li lokisitsoe.</string>
     <string name="call_message_open">Ngola molaetsa</string>
     <string name="call_message">Molaetsa ho Gemini</string>
     <string name="call_message_send">Romela</string>

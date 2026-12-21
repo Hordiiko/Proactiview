@@ -171,5 +171,5 @@
 "openai_api_key" = "API kaliti (OpenAI)";
 "settings.key_use" = "Bu kalitdan foydalanish";
 "call.options" = "Koʻproq suhbat boshqaruvlari";
-"release_notes" = "Ikkala kalit saqlangan boʻlsa, suhbat davomida modelni almashtirishingiz mumkin.\n\nFaol provayderdagi API mablagʻi tugaganda, Proactiview avtomatik ravishda boshqa modelga oʻtadi.";
+"release_notes" = "Proactiview endi ovoz va kamera orqali jonli suhbat uchun Gemini 4 Live bilan birga OpenAI GPT-Live-1.2 modelini ham qoʻllab-quvvatlaydi.\n\nIkkala kalit saqlangan boʻlsa, suhbat davomida modelni almashtirishingiz mumkin. Faol provayderdagi API mablagʻi tugaganda, Proactiview avtomatik ravishda boshqa modelga oʻtadi.\n\nIlovaning turli qismlaridagi xatolar tuzatildi.";
 "welcome.description" = "Gemini 4 Live yoki GPT-Live-1.2 bilan jonli suhbatlashing va kamera koʻrayotgan narsalar tavsifini tinglang.";

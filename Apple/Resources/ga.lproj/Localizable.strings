@@ -171,5 +171,5 @@
 "openai_api_key" = "API eochair (OpenAI)";
 "settings.key_use" = "Úsáid an eochair seo";
 "call.options" = "Tuilleadh rialuithe comhrá";
-"release_notes" = "Má shábhálann tú an dá eochair, is féidir an tsamhail a athrú le linn comhrá.\n\nNuair a ídítear creidmheas API an tsoláthraí reatha, aistríonn Proactiview go huathoibríoch chuig an tsamhail eile.";
+"release_notes" = "Tacaíonn Proactiview anois le GPT-Live-1.2 ó OpenAI chomh maith le Gemini 4 Live do chomhráite beo le guth agus ceamara.\n\nMá shábhálann tú an dá eochair, is féidir an tsamhail a athrú le linn comhrá. Nuair a ídítear creidmheas API an tsoláthraí reatha, aistríonn Proactiview go huathoibríoch chuig an tsamhail eile.\n\nCeartaíodh fabhtanna ar fud an aip.";
 "welcome.description" = "Labhair beo le Gemini 4 Live nó GPT-Live-1.2 agus éist le cur síos ar a bhfeiceann an ceamara.";

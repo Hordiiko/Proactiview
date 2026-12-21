@@ -26,7 +26,7 @@ GPT-Live-1.2 is available on Android, Windows, iPhone, iPad, and Mac. It takes l
 
 With both keys saved, choose **Switch model** during a call. On Android, iPhone, iPad, and Mac, this is in **More conversation controls**. On Windows, it is a button on the call screen. If the current provider reports a quota limit, Proactiview tries the other model. The new session receives recent messages from the same conversation as context.
 
-Open the voice picker in **Settings** to choose from 48 GPT-Live voices and play a preview. GPT-Live previews use your OpenAI API key. The app remembers a voice and a web search setting for each provider. OpenAI web search starts off.
+Open the voice picker in **Settings** to choose a GPT-Live voice and play a preview. The app uses your OpenAI API key to generate previews. On Windows, it can also play OpenAI’s published recordings for Vesper, Ripple, Willow, Brise, Nira, and Harema. The app remembers a voice and a web search setting for each provider. OpenAI web search starts off.
 
 ## Conversation controls
 

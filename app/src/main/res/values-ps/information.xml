@@ -11,7 +11,7 @@
     <string name="help_voice">د زنګ وهلو پرمهال غږیز حکمونه</string>
     <string name="help_voice_examples">\"دا کال پای ته ورسوئ.\"\n\"اوس یو عکس واخلئ.\"\n\"کله چې زما ټول مخ په چوکاټ کې وي عکس واخلئ.\"\n\"یو سکرین شاټ واخلئ.\"\n\"ما ته ووایاست کله چې سکرین روښانه شي.\"\n\"د ویب پاڼې لټون وکړئ چیرې چې زه کولی شم داسې یو څه واخلم.\"</string>
     <string name="help_voice_light">\"فلش لائټ چالان کړئ.\"\n\"فلش لائټ بند کړئ.\"</string>
-    <string name="release_notes">که دواړه کیلي خوندي وي، د خبرو پر مهال ماډل بدلولای شئ.\n\nکله چې د اوسني چمتوکوونکي API اعتبار پای ته ورسېږي، Proactiview په خپله بل ماډل ته اوړي.</string>
+    <string name="release_notes">Proactiview اوس د Gemini 4 Live ترڅنګ د OpenAI GPT-Live-1.2 هم د غږ او کمرې له لارې د ژوندیو خبرو لپاره مني.\n\nکه دواړه کیلي خوندي وي، د خبرو پر مهال ماډل بدلولای شئ. کله چې د اوسني چمتوکوونکي API اعتبار پای ته ورسېږي، Proactiview په خپله بل ماډل ته اوړي.\n\nد اپلېکېشن په بېلابېلو برخو کې تېروتنې سمې شوې دي.</string>
     <string name="call_message_open">یو پیغام ولیکئ</string>
     <string name="call_message">Gemini ته پیغام</string>
     <string name="call_message_send">لیږل</string>

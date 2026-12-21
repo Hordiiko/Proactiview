@@ -166,8 +166,8 @@
     <string name="whats_new">નવું શું છે</string>
     <string name="whats_new_version">{0} માં નવું શું છે</string>
     <string name="help_voice_examples">"આ કૉલ સમાપ્ત કરો."&#10;"હવે એક ફોટો લો."&#10;"જ્યારે મારો આખો ચહેરો ફ્રેમમાં હોય ત્યારે ફોટો લો."&#10;"સ્ક્રીનશોટ લો."&#10;"જ્યારે સ્ક્રીન લાઇટ થાય ત્યારે મને કહો."&#10;"હું આના જેવું કંઈક ક્યાંથી ખરીદી શકું તે માટે વેબ પર શોધો."</string>
-    <string name="release_notes">બંને કી સાચવ્યા પછી વાતચીત દરમિયાન મોડલ બદલી શકો છો.&#10;&#10;હાલના પ્રદાતાની API ક્રેડિટ પૂરી થાય ત્યારે Proactiview આપમેળે બીજા મોડલ પર જાય છે.</string>
-    <string name="call_message">Gemini ને સંદેશ</string>
+    <string name="release_notes">Proactiview હવે Gemini 4 Live સાથે લાઇવ અવાજ અને કૅમેરા દ્વારા વાતચીત માટે OpenAIના GPT-Live-1.2ને પણ સપોર્ટ કરે છે.&#10;&#10;બંને કી સાચવ્યા પછી વાતચીત દરમિયાન મોડલ બદલી શકો છો. હાલના પ્રદાતાની API ક્રેડિટ પૂરી થાય ત્યારે Proactiview આપમેળે બીજા મોડલ પર જાય છે.&#10;&#10;ઍપના વિવિધ ભાગોમાં ભૂલો સુધારી છે.</string>
+    <string name="call_message">સંદેશ</string>
     <string name="call_message_send">મોકલો</string>
     <string name="call_message_error">સંદેશ મોકલી શકાયો નથી.</string>
     <string name="call_disable_media">માઇક્રોફોન અને વિડિયો બંધ કરો</string>

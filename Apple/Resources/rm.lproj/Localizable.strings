@@ -171,5 +171,5 @@
 "openai_api_key" = "Clav API (OpenAI)";
 "settings.key_use" = "Duvrar questa clav";
 "call.options" = "Elements supplementars per diriger il discurs";
-"release_notes" = "Cun omaduas clavs arcunadas pos ti midar il model durant ina conversaziun.\n\nCur ch'il credit API dal furnitur activ è consumà, mida Proactiview automaticamain a l'auter model.";
+"release_notes" = "Proactiview sustegna ussa GPT-Live-1.2 dad OpenAI sper Gemini 4 Live per conversaziuns directas cun vusch e camera.\n\nCun omaduas clavs arcunadas pos ti midar il model durant ina conversaziun. Cur ch'il credit API dal furnitur activ è consumà, mida Proactiview automaticamain a l'auter model.\n\nErrurs èn vegnids curregids en pliras parts da l’app.";
 "welcome.description" = "Discurra directamain cun Gemini 4 Live u GPT-Live-1.2 e ta lascha descriver quai che la camera vesa.";

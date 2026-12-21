@@ -166,8 +166,8 @@
     <string name="whats_new">Hvat er nýtt</string>
     <string name="whats_new_version">Hvat er nýtt í {0}</string>
     <string name="help_voice_examples">„Enda hetta samrøðuna.“&#10;„Tak eina mynd nú.“&#10;“Tak eina mynd, tá alt andlitið hjá mær er í rammuni.”&#10;„Tak eina skermmynd.“&#10;„Sig mær, tá skermurin tendrar.“&#10;“Leita á netinum eftir, hvar eg kann keypa okkurt sovorðið.”</string>
-    <string name="release_notes">Eru báðir lyklarnir goymdir, kanst tú skifta modell í eini samrøðu.&#10;&#10;Tá ið API-inneistingin hjá veitara í brúk er uppi, skiftir Proactiview sjálvvirkandi til hitt modellið.</string>
-    <string name="call_message">Boð til Gemini</string>
+    <string name="release_notes">Proactiview stuðlar nú GPT-Live-1.2 frá OpenAI umframt Gemini 4 Live til beinleiðis samrøður við rødd og myndatóli.&#10;&#10;Eru báðir lyklarnir goymdir, kanst tú skifta modell í eini samrøðu. Tá ið API-inneistingin hjá veitara í brúk er uppi, skiftir Proactiview sjálvvirkandi til hitt modellið.&#10;&#10;Villur ymsastaðni í appini eru rættaðar.</string>
+    <string name="call_message">Boð</string>
     <string name="call_message_send">Senda</string>
     <string name="call_message_error">Boðini kundu ikki sendast.</string>
     <string name="call_disable_media">Sløkk mikrofon og video</string>

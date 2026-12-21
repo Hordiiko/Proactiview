@@ -11,7 +11,7 @@
     <string name="help_voice">कॉल दरम्यान व्हॉइस कमांड</string>
     <string name="help_voice_examples">\"हा कॉल संपवा.\"\n\"आता एक फोटो काढा.\"\n\"जेव्हा माझा संपूर्ण चेहरा फ्रेममध्ये असेल तेव्हा एक फोटो घ्या.\"\n\"स्क्रीनशॉट घ्या.\"\n\"स्क्रीन उजळेल तेव्हा मला सांगा.\"\n\"मी असे काहीतरी कुठे खरेदी करू शकतो यासाठी वेबवर शोधा.\"</string>
     <string name="help_voice_light">\"फ्लॅशलाइट चालू करा.\"\n\"फ्लॅशलाइट बंद करा.\"</string>
-    <string name="release_notes">दोन्ही की जतन केल्यावर संभाषणादरम्यान मॉडेल बदलू शकता.\n\nसध्याच्या सेवा पुरवठादाराचे API क्रेडिट संपल्यावर Proactiview आपोआप दुसऱ्या मॉडेलवर जाते.</string>
+    <string name="release_notes">आवाज आणि कॅमेरा वापरून थेट संवादासाठी Proactiview आता Gemini 4 Live सोबत OpenAI च्या GPT-Live-1.2 ला देखील समर्थन देते.\n\nदोन्ही की जतन केल्यावर संभाषणादरम्यान मॉडेल बदलू शकता. सध्याच्या सेवा पुरवठादाराचे API क्रेडिट संपल्यावर Proactiview आपोआप दुसऱ्या मॉडेलवर जाते.\n\nॲपच्या विविध भागांतील त्रुटी दुरुस्त केल्या.</string>
     <string name="call_message_open">एक संदेश लिहा</string>
     <string name="call_message">Gemini ला संदेश</string>
     <string name="call_message_send">पाठवा</string>

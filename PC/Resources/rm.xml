@@ -166,8 +166,8 @@
     <string name="whats_new">Tge è nov?</string>
     <string name="whats_new_version">Tge è nov tar {0}?</string>
     <string name="help_voice_examples">«Terminescha quest discurs.»&#10;«Fa ussa ina fotografia.»&#10;«Fa ina fotografia cur che mia fatscha è dal tuttafatg visibla en il maletg.»&#10;«Fa in maletg dal visur.»&#10;«Di a mai cur ch’il visur s’envida.»&#10;«Tschertga en l’internet nua che jau poss cumprar insatge sumegliant.»</string>
-    <string name="release_notes">Cun omaduas clavs arcunadas pos ti midar il model durant ina conversaziun.&#10;&#10;Cur ch'il credit API dal furnitur activ è consumà, mida Proactiview automaticamain a l'auter model.</string>
-    <string name="call_message">Messadi tar Gemini</string>
+    <string name="release_notes">Proactiview sustegna ussa GPT-Live-1.2 dad OpenAI sper Gemini 4 Live per conversaziuns directas cun vusch e camera.&#10;&#10;Cun omaduas clavs arcunadas pos ti midar il model durant ina conversaziun. Cur ch'il credit API dal furnitur activ è consumà, mida Proactiview automaticamain a l'auter model.&#10;&#10;Errurs èn vegnids curregids en pliras parts da l’app.</string>
+    <string name="call_message">Messadi</string>
     <string name="call_message_send">Emissiuns</string>
     <string name="call_message_error">Il messadi n’è betg vegnì emess.</string>
     <string name="call_disable_media">Prender si microfons e camera.</string>

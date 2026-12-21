@@ -171,5 +171,5 @@
 "openai_api_key" = "API senotlolo (OpenAI)";
 "settings.key_use" = "Sebelisa senotlolo sena";
 "call.options" = "Litaolo tse ling tsa moqoqo";
-"release_notes" = "Ha linotlolo ka bobeli li bolokiloe, u ka fetola mofuta nakong ea moqoqo.\n\nHa mokitlane oa API ho mofani oa hona joale o fela, Proactiview e fetohela mofuteng o mong ka bo eona.";
+"release_notes" = "Proactiview joale e tšehetsa GPT-Live-1.2 ea OpenAI hammoho le Gemini 4 Live bakeng sa lipuisano tse tobileng ka lentsoe le khamera.\n\nHa linotlolo ka bobeli li bolokiloe, u ka fetola mofuta nakong ea moqoqo. Ha mokitlane oa API ho mofani oa hona joale o fela, Proactiview e fetohela mofuteng o mong ka bo eona.\n\nLiphoso likarolong tse fapaneng tsa app li lokisitsoe.";
 "welcome.description" = "Buisana ka kotloloho le Gemini 4 Live kapa GPT-Live-1.2, ebe u mamela tlhaloso ea seo khamera e se bonang.";

@@ -171,5 +171,5 @@
 "openai_api_key" = "API raktas (OpenAI)";
 "settings.key_use" = "Naudoti šį raktą";
 "call.options" = "Daugiau pokalbio valdiklių";
-"release_notes" = "Išsaugoję abu raktus galite pakeisti modelį pokalbio metu.\n\nPasibaigus aktyvaus teikėjo API kreditui, „Proactiview“ automatiškai perjungia į kitą modelį.";
+"release_notes" = "„Proactiview“ dabar palaiko ir „OpenAI“ GPT-Live-1.2, ir „Gemini 4 Live“ tiesioginiams pokalbiams balsu ir su kamera.\n\nIšsaugoję abu raktus galite pakeisti modelį pokalbio metu. Pasibaigus aktyvaus teikėjo API kreditui, „Proactiview“ automatiškai perjungia į kitą modelį.\n\nIštaisytos klaidos įvairiose programos dalyse.";
 "welcome.description" = "Tiesiogiai kalbėkitės su „Gemini 4 Live“ arba „GPT-Live-1.2“ ir klausykitės to, ką mato kamera, aprašymų.";

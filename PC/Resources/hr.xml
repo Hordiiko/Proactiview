@@ -166,8 +166,8 @@
     <string name="whats_new">Što je novo</string>
     <string name="whats_new_version">Što je novo u {0}</string>
     <string name="help_voice_examples">„Završi poziv.”&#10;„Fotografiraj sada.”&#10;„Fotografiraj kad mi cijelo lice bude u kadru.”&#10;„Napravi snimku zaslona.”&#10;„Javi mi kad se zaslon upali.”&#10;„Potraži na internetu gdje mogu kupiti nešto slično.”</string>
-    <string name="release_notes">Uz oba spremljena ključa možete promijeniti model tijekom razgovora.&#10;&#10;Kada se potroši saldo API-ja aktivnog pružatelja, Proactiview se automatski prebacuje na drugi model.</string>
-    <string name="call_message">Poruka za Gemini</string>
+    <string name="release_notes">Proactiview sada uz Gemini 4 Live podržava i OpenAI GPT-Live-1.2 za razgovore uživo s glasom i kamerom.&#10;&#10;Uz oba spremljena ključa možete promijeniti model tijekom razgovora. Kada se potroši saldo API-ja aktivnog pružatelja, Proactiview se automatski prebacuje na drugi model.&#10;&#10;Ispravljene su pogreške u raznim dijelovima aplikacije.</string>
+    <string name="call_message">Poruka</string>
     <string name="call_message_send">Poslati</string>
     <string name="call_message_error">Poruka nije mogla biti poslana.</string>
     <string name="call_disable_media">Isključite mikrofon i video</string>

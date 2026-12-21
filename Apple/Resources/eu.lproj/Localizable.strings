@@ -171,5 +171,5 @@
 "openai_api_key" = "API tekla (OpenAI)";
 "settings.key_use" = "Erabili gako hau";
 "call.options" = "Elkarrizketa-kontrol gehiago";
-"release_notes" = "Bi gakoak gordeta badituzu, elkarrizketan zehar eredua alda dezakezu.\n\nUneko hornitzailearen API kreditua agortzen denean, Proactiview automatikoki aldatzen da beste eredura.";
+"release_notes" = "Proactiview-k orain OpenAIren GPT-Live-1.2 ere onartzen du, Gemini 4 Live-rekin batera, ahotsez eta kameraz zuzenean hitz egiteko.\n\nBi gakoak gordeta badituzu, elkarrizketan zehar eredua alda dezakezu. Uneko hornitzailearen API kreditua agortzen denean, Proactiview automatikoki aldatzen da beste eredura.\n\nAplikazioko hainbat akats konpondu dira.";
 "welcome.description" = "Hitz egin zuzenean Gemini 4 Live edo GPT-Live-1.2-rekin eta entzun kamerak ikusten duenaren deskribapena.";

@@ -166,8 +166,8 @@
     <string name="whats_new">X'hemm ġdid</string>
     <string name="whats_new_version">X'hemm ġdid f'{0}</string>
     <string name="help_voice_examples">"Itemm din is-sejħa."&#10;"Ħu ritratt issa."&#10;"Ħu ritratt meta wiċċi kollu jkun fil-qafas."&#10;"Ħu screenshot."&#10;"Għidli meta l-iskrin jixgħel."&#10;"Fittex fuq il-web fejn nista' nixtri xi ħaġa bħal din."</string>
-    <string name="release_notes">Meta ż-żewġ ċwievet ikunu ssejvjati, tista’ tibdel il-mudell waqt konverżazzjoni.&#10;&#10;Meta jispiċċa l-kreditu API tal-fornitur attiv, Proactiview jaqleb awtomatikament għall-mudell l-ieħor.</string>
-    <string name="call_message">Messaġġ lil Gemini</string>
+    <string name="release_notes">Proactiview issa jappoġġa GPT-Live-1.2 ta’ OpenAI flimkien ma’ Gemini 4 Live għal konverżazzjonijiet diretti bil-vuċi u bil-kamera.&#10;&#10;Meta ż-żewġ ċwievet ikunu ssejvjati, tista’ tibdel il-mudell waqt konverżazzjoni. Meta jispiċċa l-kreditu API tal-fornitur attiv, Proactiview jaqleb awtomatikament għall-mudell l-ieħor.&#10;&#10;Ġew irranġati żbalji f’diversi partijiet tal-app.</string>
+    <string name="call_message">Messaġġ</string>
     <string name="call_message_send">Ibgħat</string>
     <string name="call_message_error">Il-messaġġ ma setax jintbagħat.</string>
     <string name="call_disable_media">Itfi l-mikrofonu u l-vidjo</string>

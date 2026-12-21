@@ -171,5 +171,5 @@
 "openai_api_key" = "Urufunguzo rwa API (OpenAI)";
 "settings.key_use" = "Koresha uru rufunguzo";
 "call.options" = "Ibiganiro byinshi bigenzura";
-"release_notes" = "Niba wabitse imfunguzo zombi, ushobora guhindura icyitegererezo mu kiganiro.\n\nIyo inguzanyo ya API y'utanga serivisi iri gukoreshwa irangiye, Proactiview ihita yimukira ku kindi cyitegererezo.";
+"release_notes" = "Proactiview ubu ishyigikira GPT-Live-1.2 ya OpenAI hiyongereyeho Gemini 4 Live mu biganiro ako kanya hakoreshejwe ijwi na kamera.\n\nNiba wabitse imfunguzo zombi, ushobora guhindura icyitegererezo mu kiganiro. Iyo inguzanyo ya API y'utanga serivisi iri gukoreshwa irangiye, Proactiview ihita yimukira ku kindi cyitegererezo.\n\nAmakosa mu bice bitandukanye bya porogaramu yakosowe.";
 "welcome.description" = "Ganira ako kanya na Gemini 4 Live cyangwa GPT-Live-1.2 maze wumve ibisobanuro by'ibyo kamera ibona.";

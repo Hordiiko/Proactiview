@@ -166,8 +166,8 @@
     <string name="whats_new">Wat is er nieuw</string>
     <string name="whats_new_version">Wat is er nieuw in de {0}</string>
     <string name="help_voice_examples">“Beëindig dit gesprek.”&#10;“Maak nu een foto.”&#10;“Maak een foto zodra mijn hele gezicht in beeld is.”&#10;“Maak een schermafbeelding.”&#10;“Laat het me weten als het scherm oplicht.”&#10;“Zoek op internet waar ik zoiets kan kopen.”</string>
-    <string name="release_notes">Als beide sleutels zijn opgeslagen, kun je tijdens een gesprek van model wisselen.&#10;&#10;Als het API-tegoed bij de actieve aanbieder op is, schakelt Proactiview automatisch over naar het andere model.</string>
-    <string name="call_message">Bericht aan Gemini</string>
+    <string name="release_notes">Proactiview ondersteunt nu naast Gemini 4 Live ook GPT-Live-1.2 van OpenAI voor livegesprekken met stem en camera.&#10;&#10;Als beide sleutels zijn opgeslagen, kun je tijdens een gesprek van model wisselen. Als het API-tegoed bij de actieve aanbieder op is, schakelt Proactiview automatisch over naar het andere model.&#10;&#10;Fouten in verschillende onderdelen van de app zijn opgelost.</string>
+    <string name="call_message">Bericht</string>
     <string name="call_message_send">Versturen</string>
     <string name="call_message_error">Het bericht kon niet worden verzonden.</string>
     <string name="call_disable_media">Schakel microfoon en video uit</string>

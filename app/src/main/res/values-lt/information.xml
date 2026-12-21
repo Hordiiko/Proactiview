@@ -11,7 +11,7 @@
     <string name="help_voice">Balso komandos pokalbio metu</string>
     <string name="help_voice_examples">„Baik skambutį.“\n„Nufotografuok dabar.“\n„Nufotografuok, kai kadre bus visas mano veidas.“\n„Padaryk ekrano nuotrauką.“\n„Pranešk, kai ekranas įsijungs.“\n„Paieškok internete, kur galėčiau nusipirkti ką nors panašaus.“</string>
     <string name="help_voice_light">„Įjunk žibintuvėlį.“\n„Išjunk žibintuvėlį.“</string>
-    <string name="release_notes">Išsaugoję abu raktus galite pakeisti modelį pokalbio metu.\n\nPasibaigus aktyvaus teikėjo API kreditui, „Proactiview“ automatiškai perjungia į kitą modelį.</string>
+    <string name="release_notes">„Proactiview“ dabar palaiko ir „OpenAI“ GPT-Live-1.2, ir „Gemini 4 Live“ tiesioginiams pokalbiams balsu ir su kamera.\n\nIšsaugoję abu raktus galite pakeisti modelį pokalbio metu. Pasibaigus aktyvaus teikėjo API kreditui, „Proactiview“ automatiškai perjungia į kitą modelį.\n\nIštaisytos klaidos įvairiose programos dalyse.</string>
     <string name="call_message_open">Parašyk žinutę</string>
     <string name="call_message">Pranešimas Gemini</string>
     <string name="call_message_send">Siųsti</string>

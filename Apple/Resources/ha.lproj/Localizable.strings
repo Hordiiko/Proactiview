@@ -171,5 +171,5 @@
 "openai_api_key" = "Maɓallin API (OpenAI)";
 "settings.key_use" = "Yi amfani da wannan maɓalli";
 "call.options" = "Ƙarin sarrafa tattaunawa";
-"release_notes" = "Idan ka adana maɓallan biyu, za ka iya canza samfuri yayin hira.\n\nIdan kuɗin API na mai bayar da sabis na yanzu ya ƙare, Proactiview zai koma ɗayan samfurin da kansa.";
+"release_notes" = "Yanzu Proactiview yana tallafa wa GPT-Live-1.2 na OpenAI tare da Gemini 4 Live don hira kai tsaye da murya da kyamara.\n\nIdan ka adana maɓallan biyu, za ka iya canza samfuri yayin hira. Idan kuɗin API na mai bayar da sabis na yanzu ya ƙare, Proactiview zai koma ɗayan samfurin da kansa.\n\nAn gyara kurakurai a sassa daban-daban na manhajar.";
 "welcome.description" = "Yi hira kai tsaye da Gemini 4 Live ko GPT-Live-1.2, ka saurari bayanin abin da kyamara take gani.";

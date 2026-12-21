@@ -413,7 +413,7 @@ internal sealed partial class MainWindow : Window
         var composer = Column();
         composer.Margin = new Thickness(0, 10, 0, 0);
         var message = new TextBox { MinHeight = 34, Padding = new Thickness(6), VerticalContentAlignment = VerticalAlignment.Center };
-        var messageLabel = strings.ForProvider("call_message", openAi);
+        var messageLabel = strings["call_message"];
         AutomationProperties.SetName(message, messageLabel);
         composer.Children.Add(FieldLabel(messageLabel, message));
         composer.Children.Add(message);

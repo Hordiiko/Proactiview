@@ -11,7 +11,7 @@
     <string name="help_voice">คำสั่งเสียงระหว่างการโทร</string>
     <string name="help_voice_examples">“วางสายนี้”\n“ถ่ายรูปตอนนี้เลย”\n“ถ่ายภาพโดยที่ใบหน้าของฉันอยู่ในกรอบทั้งหมด”\n“จับภาพหน้าจอ”\n“บอกฉันเมื่อหน้าจอสว่างขึ้น”\n“ค้นหาเว็บว่าฉันสามารถซื้อของแบบนี้ได้ที่ไหน”</string>
     <string name="help_voice_light">“เปิดไฟฉาย”\n“ปิดไฟฉาย”</string>
-    <string name="release_notes">เมื่อบันทึกคีย์ API ทั้งสองแล้ว คุณสามารถสลับโมเดลระหว่างสนทนาได้\n\nเมื่อเครดิต API ของผู้ให้บริการปัจจุบันหมด Proactiview จะสลับไปอีกโมเดลโดยอัตโนมัติ</string>
+    <string name="release_notes">ตอนนี้ Proactiview รองรับ GPT-Live-1.2 จาก OpenAI ควบคู่กับ Gemini 4 Live สำหรับการสนทนาสดด้วยเสียงและกล้อง\n\nเมื่อบันทึกคีย์ API ทั้งสองแล้ว คุณสามารถสลับโมเดลระหว่างสนทนาได้ เมื่อเครดิต API ของผู้ให้บริการปัจจุบันหมด Proactiview จะสลับไปอีกโมเดลโดยอัตโนมัติ\n\nแก้ไขข้อผิดพลาดในหลายส่วนของแอป</string>
     <string name="call_message_open">เขียนข้อความ</string>
     <string name="call_message">ข้อความถึง Gemini</string>
     <string name="call_message_send">ส่ง</string>

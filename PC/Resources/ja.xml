@@ -163,8 +163,8 @@
     <string name="whats_new">新機能</string>
     <string name="whats_new_version">バージョン {0} の新機能</string>
     <string name="help_voice_examples">「この通話を終了して」&#10;「今すぐ写真を撮って」&#10;「私の顔全体が画面に入ったら写真を撮って」&#10;「スクリーンショットを撮って」&#10;「画面が明るくなったら教えて」&#10;「インターネットでこれと似たものが買える場所を調べて」</string>
-    <string name="release_notes">両方のキーを保存すると、会話中にモデルを切り替えられます。&#10;&#10;使用中のサービスの API クレジットがなくなると、Proactiview は自動的にもう一方のモデルに切り替えます。</string>
-    <string name="call_message">Gemini へのメッセージ</string>
+    <string name="release_notes">Proactiview は Gemini 4 Live に加え、OpenAI の GPT-Live-1.2 に対応しました。音声とカメラを使ってリアルタイムで会話できます。&#10;&#10;両方のキーを保存すると、会話中にモデルを切り替えられます。 使用中のサービスの API クレジットがなくなると、Proactiview は自動的にもう一方のモデルに切り替えます。&#10;&#10;アプリ各部の不具合を修正しました。</string>
+    <string name="call_message">メッセージ</string>
     <string name="call_message_send">送信</string>
     <string name="call_message_error">メッセージを送信できませんでした。</string>
     <string name="call_disable_media">マイクと映像をオフにする</string>

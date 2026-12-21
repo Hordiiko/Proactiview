@@ -171,5 +171,5 @@
 "openai_api_key" = "Klíč API (OpenAI)";
 "settings.key_use" = "Použít tento klíč";
 "call.options" = "Více ovládacích prvků konverzace";
-"release_notes" = "Po uložení obou klíčů můžete během hovoru přepnout model.\n\nPo vyčerpání kreditu na API u aktuálního poskytovatele se Proactiview automaticky přepne na druhý model.";
+"release_notes" = "Proactiview nyní vedle Gemini 4 Live podporuje také GPT-Live-1.2 od OpenAI pro živé rozhovory s hlasem a kamerou.\n\nPo uložení obou klíčů můžete během hovoru přepnout model. Po vyčerpání kreditu na API u aktuálního poskytovatele se Proactiview automaticky přepne na druhý model.\n\nOpravy chyb v různých částech aplikace.";
 "welcome.description" = "Mluvte živě s Gemini 4 Live nebo GPT-Live-1.2 a poslechněte si popis toho, co vidí kamera.";

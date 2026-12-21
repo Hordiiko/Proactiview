@@ -171,5 +171,5 @@
 "openai_api_key" = "Kitufe cha API (OpenAI)";
 "settings.key_use" = "Tumia ufunguo huu";
 "call.options" = "Vidhibiti zaidi vya mazungumzo";
-"release_notes" = "Ukiwa umehifadhi funguo zote mbili, unaweza kubadili modeli wakati wa mazungumzo.\n\nSalio la API la mtoa huduma wa sasa likiisha, Proactiview hubadilisha kiotomatiki hadi modeli nyingine.";
+"release_notes" = "Proactiview sasa inatumia GPT-Live-1.2 ya OpenAI pamoja na Gemini 4 Live kwa mazungumzo ya moja kwa moja kwa sauti na kamera.\n\nUkiwa umehifadhi funguo zote mbili, unaweza kubadili modeli wakati wa mazungumzo. Salio la API la mtoa huduma wa sasa likiisha, Proactiview hubadilisha kiotomatiki hadi modeli nyingine.\n\nHitilafu katika sehemu mbalimbali za programu zimesahihishwa.";
 "welcome.description" = "Zungumza moja kwa moja na Gemini 4 Live au GPT-Live-1.2 na usikilize maelezo ya kile kamera inachoona.";

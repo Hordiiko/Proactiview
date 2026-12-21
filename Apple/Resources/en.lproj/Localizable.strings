@@ -192,5 +192,5 @@
 "openai_api_key" = "API key (OpenAI)";
 "settings.key_use" = "Use this key";
 "call.options" = "More conversation controls";
-"release_notes" = "With both API keys saved, you can switch between Gemini 4 Live and GPT-Live-1.2 manually during a call.\n\nWhen your API credits run out with the active provider, Proactiview automatically switches to the other model.";
+"release_notes" = "Proactiview now supports OpenAI GPT-Live-1.2 alongside Gemini 4 Live. You can have a live voice conversation and ask about what the camera sees. Select GPT-Live and enter an OpenAI API key on the welcome screen or in Settings.\n\nSave a Gemini API key and an OpenAI API key to switch manually between models during a call. When your API credits run out with the active provider, Proactiview automatically switches to the other model.\n\nBug fixes across the app.";
 "welcome.description" = "Talk live with Gemini 4 Live or GPT-Live-1.2 and hear descriptions of what the camera sees. With Proactive Video, Gemini can tell you when it notices a useful change, even before you ask.";

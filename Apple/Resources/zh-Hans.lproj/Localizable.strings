@@ -190,5 +190,5 @@
 "openai_api_key" = "API 密钥 (OpenAI)";
 "settings.key_use" = "使用此密钥";
 "call.options" = "更多对话控制";
-"release_notes" = "保存两把密钥后，可在通话中切换模型。\n\n当前服务商的 API 余额用完后，Proactiview 会自动切换到另一个模型。";
+"release_notes" = "Proactiview 现在除 Gemini 4 Live 外，还支持 OpenAI 的 GPT-Live-1.2，可使用语音和摄像头进行实时对话。\n\n保存两把密钥后，可在通话中切换模型。 当前服务商的 API 余额用完后，Proactiview 会自动切换到另一个模型。\n\n修复了应用各处的问题。";
 "welcome.description" = "与 Gemini 4 Live 或 GPT-Live-1.2 实时对话，并听取对摄像头所见内容的描述。";

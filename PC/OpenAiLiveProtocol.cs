@@ -82,8 +82,10 @@ internal static class OpenAiLiveProtocol
         {
             model = Model,
             store = false,
-            instructions = "This is a voice preview. Read the following sentence aloud exactly once in its original language, then stay silent: " + text,
+            instructions = "You are playing a voice preview. Say only the sample sentence in its original language, then wait silently.",
             audio = new { format = new { type = "audio/pcm", rate = 24_000 }, output = new { voice = Voice(voice) } },
+            input = new[] { Message("developer", "Begin speaking now. Read this sample exactly once and then stop: " + text) },
+            speech_eagerness = "high",
             delegation = new { type = "client" }
         }
     };

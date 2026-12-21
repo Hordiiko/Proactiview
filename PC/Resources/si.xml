@@ -166,8 +166,8 @@
     <string name="whats_new">මොනවද අළුත්</string>
     <string name="whats_new_version">{0} හි අලුත් දේ</string>
     <string name="help_voice_examples">"මෙම ඇමතුම අවසන් කරන්න."&#10;"දැන් ඡායාරූපයක් ගන්න."&#10;"මගේ මුළු මුහුණම රාමුවේ ඇති විට ඡායාරූපයක් ගන්න."&#10;"තිර රුවක් ගන්න."&#10;"තිරය දැල්වෙන විට මට කියන්න."&#10;"මට මෙවැනි දෙයක් මිලදී ගත හැක්කේ කොහිදැයි වෙබයේ සොයන්න."</string>
-    <string name="release_notes">යතුරු දෙකම සුරැකි විට සංවාදය අතරතුර ආකෘතිය මාරු කළ හැකිය.&#10;&#10;දැනට භාවිත කරන සැපයුම්කරුගේ API ශේෂය අවසන් වූ විට Proactiview ස්වයංක්‍රීයව අනෙක් ආකෘතියට මාරු වේ.</string>
-    <string name="call_message">Gemini වෙත පණිවිඩයක්</string>
+    <string name="release_notes">හඬ සහ කැමරාව සමඟ සජීවී සංවාද සඳහා Proactiview දැන් Gemini 4 Live සමඟම OpenAI හි GPT-Live-1.2 සඳහාත් සහාය දක්වයි.&#10;&#10;යතුරු දෙකම සුරැකි විට සංවාදය අතරතුර ආකෘතිය මාරු කළ හැකිය. දැනට භාවිත කරන සැපයුම්කරුගේ API ශේෂය අවසන් වූ විට Proactiview ස්වයංක්‍රීයව අනෙක් ආකෘතියට මාරු වේ.&#10;&#10;යෙදුමේ විවිධ කොටස්වල දෝෂ නිවැරදි කර ඇත.</string>
+    <string name="call_message">පණිවිඩය</string>
     <string name="call_message_send">යවන්න</string>
     <string name="call_message_error">පණිවිඩය යැවීමට නොහැකි විය.</string>
     <string name="call_disable_media">මයික්රොෆෝනය සහ වීඩියෝ අක්රිය කරන්න</string>

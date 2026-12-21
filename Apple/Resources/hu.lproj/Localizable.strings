@@ -171,5 +171,5 @@
 "openai_api_key" = "API kulcs (OpenAI)";
 "settings.key_use" = "Kulcs használata";
 "call.options" = "További beszélgetésvezérlők";
-"release_notes" = "Ha mindkét kulcsot elmentetted, beszélgetés közben is válthatsz modellt.\n\nHa az aktív szolgáltatónál elfogy az API-egyenleg, a Proactiview automatikusan átvált a másik modellre.";
+"release_notes" = "A Proactiview már az OpenAI GPT-Live-1.2 modelljét is támogatja a Gemini 4 Live mellett az élő, hanggal és kamerával zajló beszélgetésekhez.\n\nHa mindkét kulcsot elmentetted, beszélgetés közben is válthatsz modellt. Ha az aktív szolgáltatónál elfogy az API-egyenleg, a Proactiview automatikusan átvált a másik modellre.\n\nHibajavítások az alkalmazás különböző részein.";
 "welcome.description" = "Beszélgess élőben a Gemini 4 Live vagy a GPT-Live-1.2 modellel, és hallgasd meg, mit lát a kamera.";

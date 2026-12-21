@@ -171,5 +171,5 @@
 "openai_api_key" = "API key (OpenAI)";
 "settings.key_use" = "Vê kilîlê bi kar bîne";
 "call.options" = "Zêdetir kontrolên danûstendinê";
-"release_notes" = "Ger her du mifte hatibin tomarkirin, tu dikarî di dema axaftinê de modelê biguherînî.\n\nDema ku krediya API ya pêşkêşkarê heyî biqede, Proactiview bixwe derbasî modela din dibe.";
+"release_notes" = "Proactiview êdî ji bo axaftinên zindî bi deng û kamerayê, li kêleka Gemini 4 Live piştgirî dide GPT-Live-1.2 ya OpenAI.\n\nGer her du mifte hatibin tomarkirin, tu dikarî di dema axaftinê de modelê biguherînî. Dema ku krediya API ya pêşkêşkarê heyî biqede, Proactiview bixwe derbasî modela din dibe.\n\nŞaşiyên li beşên cuda yên sepanê hatin rastkirin.";
 "welcome.description" = "Bi Gemini 4 Live an GPT-Live-1.2 re zindî biaxive û guhdarî ravekirina tiştên ku kamera dibîne bike.";

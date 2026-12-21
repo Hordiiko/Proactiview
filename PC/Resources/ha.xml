@@ -166,8 +166,8 @@
     <string name="whats_new">Me ke faruwa</string>
     <string name="whats_new_version">Menene sabo a cikin {0}</string>
     <string name="help_voice_examples">"Karshen wannan kiran."&#10;"Dauki hoto yanzu."&#10;"Ɗauki hoto lokacin da gaba ɗaya fuskata ke cikin firam."&#10;"Dauki screenshot."&#10;"Fada min lokacin da allon ya haskaka."&#10;"Bincika gidan yanar gizon inda zan iya siyan wani abu kamar wannan."</string>
-    <string name="release_notes">Idan ka adana maɓallan biyu, za ka iya canza samfuri yayin hira.&#10;&#10;Idan kuɗin API na mai bayar da sabis na yanzu ya ƙare, Proactiview zai koma ɗayan samfurin da kansa.</string>
-    <string name="call_message">Sako zuwa Gemini</string>
+    <string name="release_notes">Yanzu Proactiview yana tallafa wa GPT-Live-1.2 na OpenAI tare da Gemini 4 Live don hira kai tsaye da murya da kyamara.&#10;&#10;Idan ka adana maɓallan biyu, za ka iya canza samfuri yayin hira. Idan kuɗin API na mai bayar da sabis na yanzu ya ƙare, Proactiview zai koma ɗayan samfurin da kansa.&#10;&#10;An gyara kurakurai a sassa daban-daban na manhajar.</string>
+    <string name="call_message">Saƙo</string>
     <string name="call_message_send">Aika</string>
     <string name="call_message_error">Ba a iya aika saƙon ba.</string>
     <string name="call_disable_media">Kashe makirufo da bidiyo</string>

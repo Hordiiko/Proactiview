@@ -171,5 +171,5 @@
 "openai_api_key" = "Furtuu API (OpenAI)";
 "settings.key_use" = "Furtuu kana fayyadami";
 "call.options" = "To’annoo haasawa dabalataa";
-"release_notes" = "Furtuuwwan lamaan yoo kuufaman, yeroo marii moodeela jijjiiruu dandeessa.\n\nKireediitiin API dhiyeessaa ammaa yoo dhume, Proactiview ofumaan gara moodeela isa kaanii jijjiirama.";
+"release_notes" = "Proactiview amma Gemini 4 Live waliin GPT-Live-1.2 kan OpenAI ni deeggara. Sagalee fi kaameraadhaan kallattiin haasa’uu dandeessa.\n\nFurtuuwwan lamaan yoo kuufaman, yeroo marii moodeela jijjiiruu dandeessa. Kireediitiin API dhiyeessaa ammaa yoo dhume, Proactiview ofumaan gara moodeela isa kaanii jijjiirama.\n\nDogoggorri kutaalee appii gara garaa sirreeffameera.";
 "welcome.description" = "Gemini 4 Live yookaan GPT-Live-1.2 waliin kallattiin haasa’i, ibsa waan kaameraan argus dhaggeeffadhu.";

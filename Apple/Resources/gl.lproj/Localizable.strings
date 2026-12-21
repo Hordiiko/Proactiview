@@ -171,5 +171,5 @@
 "openai_api_key" = "Chave API (OpenAI)";
 "settings.key_use" = "Usar esta chave";
 "call.options" = "Máis controis de conversa";
-"release_notes" = "Coas dúas chaves gardadas, podes cambiar de modelo durante unha conversa.\n\nCando se esgota o crédito da API do provedor activo, Proactiview cambia automaticamente ao outro modelo.";
+"release_notes" = "Proactiview admite agora GPT-Live-1.2 de OpenAI, ademais de Gemini 4 Live, para conversas en directo con voz e cámara.\n\nCoas dúas chaves gardadas, podes cambiar de modelo durante unha conversa. Cando se esgota o crédito da API do provedor activo, Proactiview cambia automaticamente ao outro modelo.\n\nCorrixíronse erros en distintas partes da aplicación.";
 "welcome.description" = "Fala en directo con Gemini 4 Live ou GPT-Live-1.2 e escoita descricións do que ve a cámara.";

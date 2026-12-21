@@ -171,5 +171,5 @@
 "openai_api_key" = "API lykill (OpenAI)";
 "settings.key_use" = "Nota þennan lykil";
 "call.options" = "Fleiri samtalsstýringar";
-"release_notes" = "Þegar báðir lyklarnir hafa verið vistaðir geturðu skipt um líkan í miðju samtali.\n\nÞegar API-inneign hjá virka þjónustuveitandanum klárast skiptir Proactiview sjálfkrafa yfir í hitt líkanið.";
+"release_notes" = "Proactiview styður nú GPT-Live-1.2 frá OpenAI auk Gemini 4 Live fyrir samtöl í beinni með rödd og myndavél.\n\nÞegar báðir lyklarnir hafa verið vistaðir geturðu skipt um líkan í miðju samtali. Þegar API-inneign hjá virka þjónustuveitandanum klárast skiptir Proactiview sjálfkrafa yfir í hitt líkanið.\n\nVilluleiðréttingar víða í forritinu.";
 "welcome.description" = "Talaðu í beinni við Gemini 4 Live eða GPT-Live-1.2 og fáðu lýsingar á því sem myndavélin sér.";

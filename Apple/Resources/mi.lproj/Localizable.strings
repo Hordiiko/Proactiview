@@ -171,5 +171,5 @@
 "openai_api_key" = "API kī (OpenAI)";
 "settings.key_use" = "Whakamahia tēnei kī";
 "call.options" = "He maha atu nga mana whakahaere korero";
-"release_notes" = "Ki te tiakina ngā kī e rua, ka taea te huri tauira i te wā e kōrero ana.\n\nKa pau te whiwhinga API a te kaiwhakarato o nāianei, ka huri aunoa a Proactiview ki tērā atu tauira.";
+"release_notes" = "Ka tautoko a Proactiview i a GPT-Live-1.2 nā OpenAI, me Gemini 4 Live, mō ngā kōrero mataora mā te reo me te kāmera.\n\nKi te tiakina ngā kī e rua, ka taea te huri tauira i te wā e kōrero ana. Ka pau te whiwhinga API a te kaiwhakarato o nāianei, ka huri aunoa a Proactiview ki tērā atu tauira.\n\nKua whakatikahia ngā hapa i ngā wāhanga rerekē o te taupānga.";
 "welcome.description" = "Kōrero mataora ki a Gemini 4 Live, ki a GPT-Live-1.2 rānei, ka whakarongo ki ngā whakamārama o tā te kāmera e kite ana.";

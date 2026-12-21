@@ -166,8 +166,8 @@
     <string name="whats_new">Imataq musuq</string>
     <string name="whats_new_version">Imataq musuq kachkan {0} nisqapi</string>
     <string name="help_voice_examples">“Kay waqyakuyta tukuchiy”.&#10;“Kunanqa fotota horqoy”, nispa.&#10;“Lliw uyay marcopi kachkaptin fotota hurquy”.&#10;“Pantallapa fotonta hurquy.”&#10;“Pantalla k’anchariqtin willaway”, nispa.&#10;“Web nisqapi maskhay maymantachus kay hinata rantiyman chayta”.</string>
-    <string name="release_notes">Iskay kichanata waqaychaspaqa rimachkaspayki modelota tikrayta atinki.&#10;&#10;Llamkachisqa quqpa API qullqin tukukuptin, Proactiview kikinmanta huk modeloman tikran.</string>
-    <string name="call_message">Gemini nisqaman willakuy</string>
+    <string name="release_notes">Proactiview kunan OpenAI nisqapa GPT-Live-1.2 modelontapas llamk’achin Gemini 4 Live nisqawan kuska, kunkawan camarawan kikin pachapi rimanapaq.&#10;&#10;Iskay kichanata waqaychaspaqa rimachkaspayki modelota tikrayta atinki. Llamkachisqa quqpa API qullqin tukukuptin, Proactiview kikinmanta huk modeloman tikran.&#10;&#10;App nisqapa imaymana pantayninkuna allinchakun.</string>
+    <string name="call_message">Willay</string>
     <string name="call_message_send">Apachiy</string>
     <string name="call_message_error">Chay willakuytaqa manam apachiyta atirqakuchu.</string>
     <string name="call_disable_media">Microfonota videotapas wañuchiy</string>

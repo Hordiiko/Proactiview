@@ -171,5 +171,5 @@
 "openai_api_key" = "API nyckel (OpenAI)";
 "settings.key_use" = "Använd den här nyckeln";
 "call.options" = "Fler konversationskontroller";
-"release_notes" = "När båda nycklarna är sparade kan du byta modell under ett samtal.\n\nNär API-saldot hos den aktiva leverantören tar slut växlar Proactiview automatiskt till den andra modellen.";
+"release_notes" = "Proactiview stöder nu GPT-Live-1.2 från OpenAI utöver Gemini 4 Live för samtal i realtid med röst och kamera.\n\nNär båda nycklarna är sparade kan du byta modell under ett samtal. När API-saldot hos den aktiva leverantören tar slut växlar Proactiview automatiskt till den andra modellen.\n\nFel har rättats i olika delar av appen.";
 "welcome.description" = "Prata i realtid med Gemini 4 Live eller GPT-Live-1.2 och hör beskrivningar av vad kameran ser.";

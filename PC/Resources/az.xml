@@ -166,8 +166,8 @@
     <string name="whats_new">Yeni nə var</string>
     <string name="whats_new_version">{0}-də yeniliklər</string>
     <string name="help_voice_examples">"Bu zəngi bitir."&#10;"İndi şəkil çəkdirin."&#10;“Üzümün hər yeri kadrda görünəndə şəkil çək.”&#10;"Skrinşot çəkin."&#10;"Ekran işıqlananda mənə deyin."&#10;"Belə bir şey ala biləcəyim yer üçün internetdə axtarın."</string>
-    <string name="release_notes">Hər iki açar saxlanılıbsa, söhbət zamanı modeli dəyişə bilərsiniz.&#10;&#10;Cari provayderdə API balansı bitdikdə Proactiview avtomatik olaraq digər modelə keçir.</string>
-    <string name="call_message">Gemini-ə mesaj</string>
+    <string name="release_notes">Proactiview indi canlı səsli və kameralı söhbətlər üçün Gemini 4 Live ilə yanaşı OpenAI-nin GPT-Live-1.2 modelini də dəstəkləyir.&#10;&#10;Hər iki açar saxlanılıbsa, söhbət zamanı modeli dəyişə bilərsiniz. Cari provayderdə API balansı bitdikdə Proactiview avtomatik olaraq digər modelə keçir.&#10;&#10;Tətbiqin müxtəlif hissələrində xətalar düzəldilib.</string>
+    <string name="call_message">Mesaj</string>
     <string name="call_message_send">Göndər</string>
     <string name="call_message_error">Mesaj göndərilə bilmədi.</string>
     <string name="call_disable_media">Mikrofonu və videonu söndürün</string>

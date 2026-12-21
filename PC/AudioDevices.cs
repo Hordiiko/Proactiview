@@ -175,9 +175,16 @@ internal sealed class VoicePreview : IDisposable
     }
 
     public Task<bool> PlayOpenAiAsync(string voice, string key, string text) =>
-        PlaySampleAsync($"sample:{OpenAiLiveProtocol.Model}:v3:{voice}\n{text}", key.Length != 0, async token =>
+        PlaySampleAsync($"sample:{OpenAiLiveProtocol.Model}:v4:{voice}\n{text}",
+            OpenAiVoiceSample.HasDemo(voice) || key.Length != 0, async token =>
         {
             await Task.Delay(350, token);
+            if (OpenAiVoiceSample.HasDemo(voice))
+            {
+                try { return await OpenAiVoiceSample.DownloadDemoAsync(voice, token); }
+                catch (Exception error) when (key.Length != 0 && !token.IsCancellationRequested &&
+                    error is HttpRequestException or IOException or InvalidDataException or OperationCanceledException or NAudio.MmException) { }
+            }
             return await OpenAiVoiceSample.DownloadAsync(key, voice, text, token);
         });
 

@@ -171,5 +171,5 @@
 "openai_api_key" = "API 키 (OpenAI)";
 "settings.key_use" = "이 키 사용";
 "call.options" = "더 많은 대화 제어 기능";
-"release_notes" = "두 키를 모두 저장하면 대화 중에 모델을 바꿀 수 있습니다.\n\n현재 사용 중인 제공업체의 API 크레딧이 소진되면 Proactiview가 자동으로 다른 모델로 전환합니다.";
+"release_notes" = "Proactiview에서 이제 Gemini 4 Live 외에도 OpenAI의 GPT-Live-1.2를 사용할 수 있습니다. 음성과 카메라로 실시간 대화를 나눌 수 있습니다.\n\n두 키를 모두 저장하면 대화 중에 모델을 바꿀 수 있습니다. 현재 사용 중인 제공업체의 API 크레딧이 소진되면 Proactiview가 자동으로 다른 모델로 전환합니다.\n\n앱 여러 부분의 오류를 수정했습니다.";
 "welcome.description" = "Gemini 4 Live 또는 GPT-Live-1.2와 실시간으로 대화하고 카메라에 보이는 장면에 대한 설명을 들어 보세요.";

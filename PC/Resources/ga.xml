@@ -166,8 +166,8 @@
     <string name="whats_new">Cad atá nua</string>
     <string name="whats_new_version">Cad atá nua i {0}</string>
     <string name="help_voice_examples">“Cuir deireadh leis an nglao seo.”&#10;“Glac grianghraf anois.”&#10;"Glac grianghraf nuair atá m'aghaidh iomlán sa fhráma."&#10;“Tóg seat scáileáin.”&#10;"Inis dom nuair a lasann an scáileán."&#10;“Cuardaigh an gréasán áit ar féidir liom rud éigin mar seo a cheannach.”</string>
-    <string name="release_notes">Má shábhálann tú an dá eochair, is féidir an tsamhail a athrú le linn comhrá.&#10;&#10;Nuair a ídítear creidmheas API an tsoláthraí reatha, aistríonn Proactiview go huathoibríoch chuig an tsamhail eile.</string>
-    <string name="call_message">Teachtaireacht chuig Gemini</string>
+    <string name="release_notes">Tacaíonn Proactiview anois le GPT-Live-1.2 ó OpenAI chomh maith le Gemini 4 Live do chomhráite beo le guth agus ceamara.&#10;&#10;Má shábhálann tú an dá eochair, is féidir an tsamhail a athrú le linn comhrá. Nuair a ídítear creidmheas API an tsoláthraí reatha, aistríonn Proactiview go huathoibríoch chuig an tsamhail eile.&#10;&#10;Ceartaíodh fabhtanna ar fud an aip.</string>
+    <string name="call_message">Teachtaireacht</string>
     <string name="call_message_send">Seol</string>
     <string name="call_message_error">Níorbh fhéidir an teachtaireacht a sheoladh.</string>
     <string name="call_disable_media">Múch an micreafón agus an físeán</string>

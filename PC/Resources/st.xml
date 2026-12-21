@@ -166,8 +166,8 @@
     <string name="whats_new">Tse ncha ke life</string>
     <string name="whats_new_version">Ke eng e ncha ho {0}</string>
     <string name="help_voice_examples">"Khaola mohala ona."&#10;"Nka senepe hona joale."&#10;"Nka senepe ha sefahleho sa ka kaofela se le foreiming."&#10;"Nka skrini."&#10;"Mpolelle ha skrine e khantša."&#10;“Batla tepong moo nka rekang ntho e kang ena.”</string>
-    <string name="release_notes">Ha linotlolo ka bobeli li bolokiloe, u ka fetola mofuta nakong ea moqoqo.&#10;&#10;Ha mokitlane oa API ho mofani oa hona joale o fela, Proactiview e fetohela mofuteng o mong ka bo eona.</string>
-    <string name="call_message">Molaetsa ho Gemini</string>
+    <string name="release_notes">Proactiview joale e tšehetsa GPT-Live-1.2 ea OpenAI hammoho le Gemini 4 Live bakeng sa lipuisano tse tobileng ka lentsoe le khamera.&#10;&#10;Ha linotlolo ka bobeli li bolokiloe, u ka fetola mofuta nakong ea moqoqo. Ha mokitlane oa API ho mofani oa hona joale o fela, Proactiview e fetohela mofuteng o mong ka bo eona.&#10;&#10;Liphoso likarolong tse fapaneng tsa app li lokisitsoe.</string>
+    <string name="call_message">Molaetsa</string>
     <string name="call_message_send">Romela</string>
     <string name="call_message_error">Molaetsa ha oa khona ho romelloa.</string>
     <string name="call_disable_media">Tima microphone le video</string>

@@ -166,8 +166,8 @@
     <string name="whats_new">नयाँ के छ</string>
     <string name="whats_new_version">{0} मा नयाँ के छ</string>
     <string name="help_voice_examples">"यो कल अन्त्य गर्नुहोस्।"&#10;"अहिले फोटो खिच्नुहोस्।"&#10;"मेरो पूरै अनुहार फ्रेममा हुँदा फोटो खिच्नुहोस्।"&#10;"स्क्रिनसट लिनुहोस्।"&#10;"स्क्रिन उज्यालो हुँदा मलाई भन्नुहोस्।"&#10;"वेबमा खोज्नुहोस् जहाँ म यस्तो चीज किन्न सक्छु।"</string>
-    <string name="release_notes">दुवै कुञ्जी सुरक्षित गरेपछि कुराकानीकै बीचमा मोडेल बदल्न सक्नुहुन्छ।&#10;&#10;हालको सेवा प्रदायकको API क्रेडिट सकिएपछि Proactiview स्वतः अर्को मोडेलमा सर्छ।</string>
-    <string name="call_message">Gemini लाई सन्देश</string>
+    <string name="release_notes">आवाज र क्यामेरासहित प्रत्यक्ष कुराकानी गर्न Proactiview ले अब Gemini 4 Live सँगै OpenAI को GPT-Live-1.2 पनि समर्थन गर्छ।&#10;&#10;दुवै कुञ्जी सुरक्षित गरेपछि कुराकानीकै बीचमा मोडेल बदल्न सक्नुहुन्छ। हालको सेवा प्रदायकको API क्रेडिट सकिएपछि Proactiview स्वतः अर्को मोडेलमा सर्छ।&#10;&#10;एपका विभिन्न भागका त्रुटि सच्याइएका छन्।</string>
+    <string name="call_message">सन्देश</string>
     <string name="call_message_send">पठाउनुहोस्</string>
     <string name="call_message_error">सन्देश पठाउन सकिएन।</string>
     <string name="call_disable_media">माइक्रोफोन र भिडियो बन्द गर्नुहोस्</string>
