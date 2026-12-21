@@ -636,10 +636,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
         settingsSwitch(R.string.echo_protection, ECHO_PROTECTION_PREFERENCE, false, 20);
         add(content, label(R.string.echo_protection_info, 15), 0);
-        if (openAi) {
-            Switch search = settingsSwitch(R.string.allow_google_search, OPEN_AI_SEARCH, false, 12);
-            search.setText(getString(R.string.allow_openai_search));
-        } else settingsSwitch(R.string.allow_google_search, ALLOW_GOOGLE_SEARCH, true, 12);
+        if (openAi) settingsSwitch(R.string.allow_openai_search, OPEN_AI_SEARCH, false, 12);
+        else settingsSwitch(R.string.allow_google_search, ALLOW_GOOGLE_SEARCH, true, 12);
 
         Switch shakeEnabled = settingsSwitch(R.string.shake_enabled, preferences.getBoolean(SHAKE_ENABLED, true), 20);
         shakeEnabled.setContentDescription(getString(R.string.shake_enabled) + ". " + getString(R.string.call_shake_hint));
@@ -1151,7 +1149,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             button.setEnabled(true);
             if (visible && !backupBusy && !leavingSettings) {
                 setNotice(R.string.voice_catalog_error);
-                showVoicePicker(button, apiKey, Collections.emptyList());
+                showVoicePicker(button, apiKey, Collections.emptyList(), false);
             } else if (notice.getText().equals(getText(R.string.voice_catalog_loading))) setNotice(0);
         });
     }

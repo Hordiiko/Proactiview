@@ -136,6 +136,7 @@ final class ActiveCall implements GeminiLive.Listener {
     void switchModel() {
         if (closed || alternative == null) return;
         onReconnecting();
+        restoreFlashlight |= flashlightOn();
         stopMicrophone();
         stopCamera();
         gemini.close();
@@ -500,24 +501,25 @@ final class ActiveCall implements GeminiLive.Listener {
     }
 
     private void startMicrophone() {
-        int token = microphoneToken = gemini.replaceMicrophone();
+        LiveSession session = gemini;
+        int token = microphoneToken = session.replaceMicrophone();
         CallAudio.Speaker playback = speaker;
         microphone = new CallAudio.Microphone(context, (pcm, length) ->
-                (!echoProtection || !playback.mayEcho()) && gemini.audio(token, pcm, length),
+                (!echoProtection || !playback.mayEcho()) && session.audio(token, pcm, length),
                 () -> main.post(() -> {
-                    if (closed || token != microphoneToken) return;
+                    if (closed || session != gemini || token != microphoneToken) return;
                     microphoneState = MediaState.ON;
                     if (microphoneEnableCue) sounds.play(CallSounds.Cue.ENABLE);
                     microphoneEnableCue = false;
                     listener.onStateChanged();
                 }),
                 () -> main.post(() -> {
-                    if (closed || token != microphoneToken) return;
+                    if (closed || session != gemini || token != microphoneToken) return;
                     microphoneStreaming = true;
                     playConnectionCueWhenReady();
                 }),
                 () -> main.post(() -> {
-                    if (closed || token != microphoneToken) return;
+                    if (closed || session != gemini || token != microphoneToken) return;
                     stopMicrophone();
                     microphoneState = MediaState.ERROR;
                     microphoneEnableCue = false;
@@ -542,9 +544,10 @@ final class ActiveCall implements GeminiLive.Listener {
     private void startCamera() {
         if (composingMessage) return;
         flashlight.releaseForCamera();
-        int token = cameraToken = gemini.replaceCamera();
+        LiveSession session = gemini;
+        int token = cameraToken = session.replaceCamera();
         Runnable unavailable = () -> {
-            if (closed || token != cameraToken) return;
+            if (closed || session != gemini || token != cameraToken) return;
             stopCamera();
             cameraState = MediaState.ERROR;
             cameraEnableCue = false;
@@ -553,7 +556,7 @@ final class ActiveCall implements GeminiLive.Listener {
         };
         CameraLowLight lowLight = new CameraLowLight();
         camera = new CameraFeed(context, frontCamera, frame -> {
-            if (closed || !connected || token != cameraToken) return;
+            if (closed || session != gemini || !connected || token != cameraToken) return;
             checkingLight = false;
             if (automaticLightAllowed && !frontCamera && camera.canSetLight() && !flashlightOn()) {
                 CameraLowLight.Decision decision = lowLight.observe(frame.dark(), frame.capturedAt());
@@ -565,9 +568,9 @@ final class ActiveCall implements GeminiLive.Listener {
                     return;
                 }
             }
-            gemini.video(token, frame.jpeg());
+            session.video(token, frame.jpeg());
         }, () -> {
-            if (closed || token != cameraToken) return;
+            if (closed || session != gemini || token != cameraToken) return;
             cameraState = MediaState.ON;
             if (cameraEnableCue) sounds.play(CallSounds.Cue.ENABLE);
             cameraEnableCue = false;
