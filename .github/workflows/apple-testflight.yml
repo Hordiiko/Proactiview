@@ -42,6 +42,22 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Select and verify Xcode 27
+        if: ${{ inputs.existing_build_number == '' }}
+        shell: bash
+        run: |
+          xcode_path="$(find /Applications -maxdepth 1 -type d -name 'Xcode_27*.app' -print | sort -V | tail -n 1)"
+          test -n "$xcode_path"
+          sudo xcode-select --switch "$xcode_path/Contents/Developer"
+          xcodebuild -version
+          sdk_version="$(xcrun --sdk iphoneos --show-sdk-version)"
+          sdk_major="${sdk_version%%.*}"
+          if [[ ! "$sdk_major" =~ ^[0-9]+$ ]] || (( sdk_major < 27 )); then
+            echo "Required iOS SDK 27 or later, found ${sdk_version}." >&2
+            exit 1
+          fi
+          echo "Using iOS SDK ${sdk_version}."
+
       - name: Install XcodeGen
         if: ${{ inputs.existing_build_number == '' }}
         run: brew install xcodegen
