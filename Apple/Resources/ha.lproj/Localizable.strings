@@ -44,8 +44,8 @@
 "call.photo_permission" = "Bada Proactiview don ƙara hotuna a Saituna.";
 "call.light_disable" = "Kashe fitilar tocila";
 "call.light_enable" = "Kunna walƙiya";
-"call.transcript_hide" = "Boye kwafin";
-"call.transcript_show" = "Nuna kwafi";
+"call.transcript_hide" = "Boye kwafin kai tsaye";
+"call.transcript_show" = "Nuna kwafi kai tsaye";
 "state.enabled_masculine" = "Kunna";
 "state.enabled_feminine" = "Kunna";
 "state.disabled_feminine" = "Kashe";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Data da madadin";
 "settings.import" = "Shigo da saituna da tattaunawa daga JSON";
 "settings.export" = "Fitar da saituna da tattaunawa zuwa JSON";
-"settings.export_api_key" = "Haɗa maɓallin API a cikin fitarwa";
+"settings.export_api_key" = "Haɗa maɓallan API";
 "settings.export_api_key_safe" = "Ba za a haɗa maɓallin API ba. Wannan shi ne amintaccen tsoho.";
 "settings.export_api_key_warning" = "Gargaɗi: Za a adana maɓallin API azaman rubutu bayyananne a cikin fayil ɗin JSON. Kare wannan fayil ɗin kuma kar a raba shi.";
 "settings.imported" = "An shigo da saituna da tattaunawa.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "An kasa buɗe ko canza babban fayil ɗin kama.";
 "capture.empty" = "Babu hotunan da aka ɗauka.";
 "whats_new.automatic_light" = "Fitila na iya kunnawa ta atomatik yayin kira idan hoton kyamarar baya ya yi duhu sosai.";
+"live_model" = "Samfurin tattaunawa kai tsaye";
+"switch_model" = "Canja samfuri";
+"model_switched" = "An canja samfurin";
+"allow_openai_search" = "Bada izinin Bincike na OpenAI";
+"settings.version" = "Kuna amfani da sigar %@.";
+"openai_api_key" = "Maɓallin API (OpenAI)";
+"settings.key_use" = "Yi amfani da wannan maɓalli";

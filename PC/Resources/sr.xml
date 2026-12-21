@@ -143,7 +143,7 @@
     <string name="key_punctuation">Тастер интерпункције</string>
     <string name="settings_unsaved">Сачувати промене подешавања?</string>
     <string name="settings_discard">Одбаци промене</string>
-    <string name="backup_include_api_key">Укључите кључ API</string>
+    <string name="backup_include_api_key">Укључи API кључеве</string>
     <string name="call_photo">Снимите фотографију</string>
     <string name="call_photo_failed">Није могуће снимити фотографију.</string>
     <string name="call_shortcut_photo_global">Дозволите пречицу за фотографије док је друга апликација активна</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Направио: {0}</string>
     <string name="settings_email_label">Емаил:</string>
     <string name="settings_email_error">Није могуће отворити апликацију за е-пошту.</string>
+    <string name="live_model">Модел за разговор уживо</string>
+    <string name="openai_runtime_required">Инсталирајте Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Промени модел</string>
+    <string name="model_switched">Модел је промењен</string>
+    <string name="allow_openai_search">Дозволи OpenAI претрагу</string>
 </resources>

@@ -44,8 +44,8 @@
 "call.photo_permission" = "ဆက်တင်များတွင် ဓာတ်ပုံများထည့်ရန် Proactiview အား ခွင့်ပြုပါ။";
 "call.light_disable" = "ဓာတ်မီးပိတ်ပါ။";
 "call.light_enable" = "ဓာတ်မီးဖွင့်ပါ။";
-"call.transcript_hide" = "စာသားမှတ်တမ်းကို ဝှက်ထားပါ။";
-"call.transcript_show" = "စာသားမှတ်တမ်းကို ပြပါ။";
+"call.transcript_hide" = "တိုက်ရိုက်မှတ်တမ်းကို ဝှက်ထားပါ။";
+"call.transcript_show" = "တိုက်ရိုက်စာသားကိုပြသပါ။";
 "state.enabled_masculine" = "ဂရန်";
 "state.enabled_feminine" = "ဂရန်";
 "state.disabled_feminine" = "ပိတ်သည်။";
@@ -114,7 +114,7 @@
 "settings.data_section" = "ဒေတာနှင့်အရန်ကူး";
 "settings.import" = "JSON မှ ဆက်တင်များနှင့် စကားဝိုင်းများကို တင်သွင်းပါ။";
 "settings.export" = "ဆက်တင်များနှင့် စကားဝိုင်းများကို JSON သို့ ထုတ်ယူပါ။";
-"settings.export_api_key" = "ထုတ်ယူမှုတွင် API သော့ကို ထည့်သွင်းပါ။";
+"settings.export_api_key" = "API သော့များ ထည့်သွင်းရန်";
 "settings.export_api_key_safe" = "API သော့ပါဝင်မည်မဟုတ်ပါ။ ဤသည်မှာ လုံခြုံသော ပုံသေဖြစ်သည်။";
 "settings.export_api_key_warning" = "သတိပေးချက်- API သော့ကို JSON ဖိုင်တွင် ရိုးရိုးစာသားအဖြစ် သိမ်းဆည်းထားမည်ဖြစ်သည်။ ဤဖိုင်ကို ကာကွယ်ပြီး ၎င်းကို မမျှဝေပါနှင့်။";
 "settings.imported" = "ဆက်တင်များနှင့် စကားဝိုင်းများကို ထည့်သွင်းခဲ့သည်။";
@@ -163,3 +163,10 @@
 "capture.open_error" = "ဖမ်းယူထားသည့်ဖိုင်တွဲကို ဖွင့်ခြင်း သို့မဟုတ် မပြောင်းလဲနိုင်ပါ။";
 "capture.empty" = "ရိုက်ကူးထားသော ပုံများ မရှိပါ။";
 "whats_new.automatic_light" = "ဖုန်းပြောနေစဉ် နောက်ကင်မရာမြင်ကွင်း အလွန်မှောင်လာပါက ဓာတ်မီး အလိုအလျောက် ပွင့်နိုင်သည်။";
+"live_model" = "တိုက်ရိုက် စကားပြောမော်ဒယ်";
+"switch_model" = "မော်ဒယ်ပြောင်းရန်";
+"model_switched" = "မော်ဒယ်ကို ပြောင်းပြီးပါပြီ";
+"allow_openai_search" = "OpenAI Search ကို ခွင့်ပြုပါ။";
+"settings.version" = "သင်သည် ဗားရှင်း %@ ကို အသုံးပြုနေပါသည်။";
+"openai_api_key" = "API သော့ (OpenAI)";
+"settings.key_use" = "ဤကီးကို အသုံးပြုပါ";

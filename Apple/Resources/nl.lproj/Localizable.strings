@@ -44,8 +44,8 @@
 "call.photo_permission" = "Sta Proactiview toe foto's toe te voegen in Instellingen.";
 "call.light_disable" = "Zaklamp uitschakelen";
 "call.light_enable" = "Zaklamp aanzetten";
-"call.transcript_hide" = "Transcriptie verbergen";
-"call.transcript_show" = "Transcriptie tonen";
+"call.transcript_hide" = "Live transcript verbergen";
+"call.transcript_show" = "Live transcriptie weergeven";
 "state.enabled_masculine" = "Op";
 "state.enabled_feminine" = "Op";
 "state.disabled_feminine" = "Uit";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Gegevens en back-up";
 "settings.import" = "Importeer instellingen en gesprekken uit JSON";
 "settings.export" = "Exporteer instellingen en gesprekken naar JSON";
-"settings.export_api_key" = "Neem de API-sleutel op in de export";
+"settings.export_api_key" = "API-sleutels opnemen";
 "settings.export_api_key_safe" = "De API sleutel wordt niet meegeleverd. Dit is de veilige standaard.";
 "settings.export_api_key_warning" = "Waarschuwing: de API-sleutel wordt als platte tekst opgeslagen in het JSON-bestand. Bescherm dit bestand en deel het niet.";
 "settings.imported" = "Instellingen en gesprekken zijn geïmporteerd.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Kan de opnamemap niet openen of wijzigen.";
 "capture.empty" = "Geen vastgelegde afbeeldingen.";
 "whats_new.automatic_light" = "De zaklamp kan tijdens een gesprek automatisch aangaan wanneer het beeld van de achtercamera erg donker wordt.";
+"live_model" = "Model voor livegesprekken";
+"switch_model" = "Wissel van model";
+"model_switched" = "Model gewisseld";
+"allow_openai_search" = "Sta OpenAI Zoeken toe";
+"settings.version" = "U gebruikt versie %@.";
+"openai_api_key" = "API-sleutel (OpenAI)";
+"settings.key_use" = "Deze sleutel gebruiken";

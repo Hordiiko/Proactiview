@@ -44,8 +44,8 @@
 "call.photo_permission" = "Dopustite Proactiview da doda fotografije u Postavkama.";
 "call.light_disable" = "Isključi svjetiljku";
 "call.light_enable" = "Uključi svjetiljku";
-"call.transcript_hide" = "Sakrij prijepis";
-"call.transcript_show" = "Prikaži transkript";
+"call.transcript_hide" = "Sakrij transkript uživo";
+"call.transcript_show" = "Prikaži transkript uživo";
 "state.enabled_masculine" = "Na";
 "state.enabled_feminine" = "Na";
 "state.disabled_feminine" = "Isključeno";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Podaci i sigurnosna kopija";
 "settings.import" = "Uvezite postavke i razgovore iz JSON";
 "settings.export" = "Izvezite postavke i razgovore u JSON";
-"settings.export_api_key" = "Uključite ključ API u izvoz";
+"settings.export_api_key" = "Uključi API ključeve";
 "settings.export_api_key_safe" = "Ključ API neće biti uključen. Ovo je sigurna zadana vrijednost.";
 "settings.export_api_key_warning" = "Upozorenje: ključ API bit će pohranjen kao običan tekst u datoteci JSON. Zaštitite ovu datoteku i nemojte je dijeliti.";
 "settings.imported" = "Postavke i razgovori su uvezeni.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Nije moguće otvoriti ili promijeniti mapu snimanja.";
 "capture.empty" = "Nema snimljenih slika.";
 "whats_new.automatic_light" = "Svjetiljka se tijekom razgovora može automatski uključiti kada slika sa stražnje kamere postane vrlo tamna.";
+"live_model" = "Model za razgovor uživo";
+"switch_model" = "Promijeni model";
+"model_switched" = "Model je promijenjen";
+"allow_openai_search" = "Dopusti OpenAI pretraživanje";
+"settings.version" = "Vi koristite verziju %@.";
+"openai_api_key" = "Ključ API (OpenAI)";
+"settings.key_use" = "Upotrijebi ovaj ključ";

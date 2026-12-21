@@ -112,7 +112,7 @@
 "settings.data_section" = "Datensicherung";
 "settings.import" = "Verlauf und Einstellungen importieren";
 "settings.export" = "Verlauf und Einstellungen exportieren";
-"settings.export_api_key" = "API-Schlüssel beim Export einschließen";
+"settings.export_api_key" = "API-Schlüssel einschließen";
 "settings.export_api_key_safe" = "Der API-Schlüssel wird nicht exportiert. Das ist die sichere Standardeinstellung.";
 "settings.export_api_key_warning" = "Achtung: Der API-Schlüssel wird im Klartext in der JSON-Datei gespeichert. Schütze die Datei und gib sie nicht weiter.";
 "settings.imported" = "Daten importiert.";
@@ -182,3 +182,10 @@
 "capture.open_error" = "Der Ordner konnte nicht geöffnet oder geändert werden.";
 "capture.empty" = "Keine aufgenommenen Bilder.";
 "whats_new.automatic_light" = "Die Taschenlampe kann sich während eines Gesprächs automatisch einschalten, wenn das Bild der Rückkamera sehr dunkel wird.";
+"live_model" = "Modell für Live-Gespräche";
+"switch_model" = "Modell wechseln";
+"model_switched" = "Modell gewechselt";
+"allow_openai_search" = "OpenAI-Suche erlauben";
+"settings.version" = "Du verwendest Version %@.";
+"openai_api_key" = "API-Schlüssel (OpenAI)";
+"settings.key_use" = "Diesen Schlüssel verwenden";

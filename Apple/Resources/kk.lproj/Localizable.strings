@@ -44,8 +44,8 @@
 "call.photo_permission" = "Proactiview қолданбасына \"Параметрлер\" бөлімінде фотосуреттер қосуға рұқсат беріңіз.";
 "call.light_disable" = "Шамды өшіріңіз";
 "call.light_enable" = "Шамды қосыңыз";
-"call.transcript_hide" = "Транскриптті жасыру";
-"call.transcript_show" = "Транскрипт көрсету";
+"call.transcript_hide" = "Тікелей транскриптті жасыру";
+"call.transcript_show" = "Тікелей транскриптті көрсету";
 "state.enabled_masculine" = "Қосулы";
 "state.enabled_feminine" = "Қосулы";
 "state.disabled_feminine" = "Өшірулі";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Деректер және сақтық көшірме";
 "settings.import" = "JSON ішінен параметрлер мен сөйлесулерді импорттау";
 "settings.export" = "Параметрлер мен сөйлесулерді JSON жүйесіне экспорттау";
-"settings.export_api_key" = "Экспортта API кілтін қосыңыз";
+"settings.export_api_key" = "API кілттерін қосу";
 "settings.export_api_key_safe" = "API кілті қосылмайды. Бұл қауіпсіз әдепкі.";
 "settings.export_api_key_warning" = "Ескерту: API кілті JSON файлында кәдімгі мәтін ретінде сақталады. Бұл файлды қорғаңыз және оны бөліспеңіз.";
 "settings.imported" = "Параметрлер мен сөйлесулер импортталды.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Түсіру қалтасын ашу немесе өзгерту мүмкін болмады.";
 "capture.empty" = "Түсірілген суреттер жоқ.";
 "whats_new.automatic_light" = "Қоңырау кезінде артқы камераның бейнесі тым күңгірт болса, шам автоматты түрде қосылуы мүмкін.";
+"live_model" = "Тікелей сөйлесу моделі";
+"switch_model" = "Модельді ауыстыру";
+"model_switched" = "Модель ауыстырылды";
+"allow_openai_search" = "OpenAI іздеуге рұқсат етіңіз";
+"settings.version" = "Сіз %@ нұсқасын пайдаланып жатырсыз.";
+"openai_api_key" = "API кілті (OpenAI)";
+"settings.key_use" = "Осы кілтті пайдалану";

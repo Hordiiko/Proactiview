@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Lágur</string>
     <string name="shake_sensitivity_standard">Støði</string>
     <string name="shake_sensitivity_high">Høgt</string>
-    <string name="backup_include_api_key">Hav API lykilin við</string>
+    <string name="backup_include_api_key">Tak API-lyklar við</string>
     <string name="shake_sensitivity_hide">Fjal ristingarviðkvæmi</string>
     <string name="open_conversation">Opin samrøða</string>
     <string name="call_photo">Tak mynd</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Frágreiðingin kundi ikki sendast. Kanna títt samband og royn aftur.</string>
     <string name="report_unavailable">Fráboðan er fyribils ikki tøk í hesi byggingini.</string>
     <string name="report_reason_required">Vel eina orsøk.</string>
+    <string name="live_model">Model til beinleiðis samrøður</string>
+    <string name="switch_model">Skift modell</string>
+    <string name="model_switched">Modellið er skift</string>
+    <string name="allow_openai_search">Loyv OpenAI leitan</string>
 </resources>

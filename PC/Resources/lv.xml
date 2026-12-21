@@ -143,7 +143,7 @@
     <string name="key_punctuation">Pieturzīmju taustiņš</string>
     <string name="settings_unsaved">Vai saglabāt iestatījumu izmaiņas?</string>
     <string name="settings_discard">Atmest izmaiņas</string>
-    <string name="backup_include_api_key">Iekļaujiet atslēgu API</string>
+    <string name="backup_include_api_key">Iekļaut API atslēgas</string>
     <string name="call_photo">Uzņemiet fotoattēlu</string>
     <string name="call_photo_failed">Nevarēja uzņemt fotoattēlu.</string>
     <string name="call_shortcut_photo_global">Atļaujiet fotoattēla saīsni, kamēr ir aktīva cita lietotne</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Izveidoja: {0}</string>
     <string name="settings_email_label">E-pasts:</string>
     <string name="settings_email_error">Nevarēja atvērt e-pasta lietotni.</string>
+    <string name="live_model">Tiešsaistes sarunas modelis</string>
+    <string name="openai_runtime_required">Instalējiet Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Mainīt modeli</string>
+    <string name="model_switched">Modelis nomainīts</string>
+    <string name="allow_openai_search">Atļaut OpenAI meklēšanu</string>
 </resources>

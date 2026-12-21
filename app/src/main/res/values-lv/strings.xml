@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Zems</string>
     <string name="shake_sensitivity_standard">Standarta</string>
     <string name="shake_sensitivity_high">Augsts</string>
-    <string name="backup_include_api_key">Iekļaujiet atslēgu API</string>
+    <string name="backup_include_api_key">Iekļaut API atslēgas</string>
     <string name="shake_sensitivity_hide">Paslēpt vibrācijas jutību</string>
     <string name="open_conversation">Atvērt sarunu</string>
     <string name="call_photo">Uzņemiet fotoattēlu</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Pārskatu nevarēja nosūtīt. Pārbaudiet savienojumu un mēģiniet vēlreiz.</string>
     <string name="report_unavailable">Šajā būvniecībā pārskatu sniegšana īslaicīgi nav pieejama.</string>
     <string name="report_reason_required">Izvēlieties iemeslu.</string>
+    <string name="live_model">Tiešsaistes sarunas modelis</string>
+    <string name="switch_model">Mainīt modeli</string>
+    <string name="model_switched">Modelis nomainīts</string>
+    <string name="allow_openai_search">Atļaut OpenAI meklēšanu</string>
 </resources>

@@ -163,7 +163,7 @@ enum GeminiVoiceService {
         }
     }
 
-    private static func wavData(fromPCM pcm: Data, sampleRate: UInt32) -> Data {
+    static func wavData(fromPCM pcm: Data, sampleRate: UInt32) -> Data {
         var result = Data("RIFF".utf8)
         append(UInt32(36 + pcm.count), to: &result)
         result.append(Data("WAVEfmt ".utf8))

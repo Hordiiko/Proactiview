@@ -143,7 +143,7 @@
     <string name="key_punctuation">ବିରାମଚିହ୍ନ ଚାବି |</string>
     <string name="settings_unsaved">ସେଟିଂସମୂହରେ ପରିବର୍ତ୍ତନ ସଞ୍ଚୟ କରିବେ କି?</string>
     <string name="settings_discard">ପରିବର୍ତ୍ତନଗୁଡିକ ପରିତ୍ୟାଗ କରନ୍ତୁ |</string>
-    <string name="backup_include_api_key">API କି ଅନ୍ତର୍ଭୂକ୍ତ କରନ୍ତୁ |</string>
+    <string name="backup_include_api_key">API କିଗୁଡ଼ିକ ଅନ୍ତର୍ଭୁକ୍ତ କରନ୍ତୁ</string>
     <string name="call_photo">ଫଟୋ ନିଅନ୍ତୁ |</string>
     <string name="call_photo_failed">ଫଟୋ ଉଠାଇ ପାରିଲା ନାହିଁ |</string>
     <string name="call_shortcut_photo_global">ଅନ୍ୟ ଏକ ଆପ୍ ସକ୍ରିୟ ଥିବାବେଳେ ଫଟୋ ସର୍ଟକଟ୍ କୁ ଅନୁମତି ଦିଅନ୍ତୁ |</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">ଦ୍ୱାରା ନିର୍ମିତ: {0} |</string>
     <string name="settings_email_label">ଇମେଲ୍:</string>
     <string name="settings_email_error">ଏକ ଇମେଲ୍ ଆପ୍ ଖୋଲିପାରିଲା ନାହିଁ |</string>
+    <string name="live_model">ଲାଇଭ୍ କଥାବାର୍ତ୍ତାର ମଡେଲ୍</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime ଇନଷ୍ଟଲ୍ କରନ୍ତୁ।</string>
+    <string name="switch_model">ମଡେଲ୍ ବଦଳାନ୍ତୁ</string>
+    <string name="model_switched">ମଡେଲ୍ ବଦଳିଛି</string>
+    <string name="allow_openai_search">OpenAI ସନ୍ଧାନକୁ ଅନୁମତି ଦିଅନ୍ତୁ |</string>
 </resources>

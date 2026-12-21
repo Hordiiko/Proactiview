@@ -143,7 +143,7 @@
     <string name="key_punctuation">Caabi ponksioŋ</string>
     <string name="settings_unsaved">Sanc coppite yi ci jekkal yi?</string>
     <string name="settings_discard">Sànni coppite yi</string>
-    <string name="backup_include_api_key">Boole ci caabi API</string>
+    <string name="backup_include_api_key">Dugal caabi API yi</string>
     <string name="call_photo">Defal nataal</string>
     <string name="call_photo_failed">Mënu ma jël nataal bi.</string>
     <string name="call_shortcut_photo_global">May gaawaayu nataal bi beneen aplikaasioŋ aktif</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Ki ko defar mooy: {0}</string>
     <string name="settings_email_label">Imeel:</string>
     <string name="settings_email_error">Mënu ma ubbi aplikaasioŋu imeel.</string>
+    <string name="live_model">Modelu waxtaan ci saa si</string>
+    <string name="openai_runtime_required">Sampal Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Soppi model bi</string>
+    <string name="model_switched">Model bi soppeeku na</string>
+    <string name="allow_openai_search">Nangu seetug OpenAI</string>
 </resources>

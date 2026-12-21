@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">අඩුයි</string>
     <string name="shake_sensitivity_standard">සම්මතය</string>
     <string name="shake_sensitivity_high">ඉහළ</string>
-    <string name="backup_include_api_key">API යතුර ඇතුළත් කරන්න</string>
+    <string name="backup_include_api_key">API යතුරු ඇතුළත් කරන්න</string>
     <string name="shake_sensitivity_hide">සෙලවීමේ සංවේදීතාව සඟවන්න</string>
     <string name="open_conversation">සංවාදය විවෘත කරන්න</string>
     <string name="call_photo">ඡායාරූපය ගන්න</string>
@@ -156,4 +156,8 @@
     <string name="report_error">වාර්තාව යැවීමට නොහැකි විය. ඔබගේ සම්බන්ධතාවය පරීක්ෂා කර නැවත උත්සාහ කරන්න.</string>
     <string name="report_unavailable">මෙම ගොඩනැගීමේ වාර්තා කිරීම තාවකාලිකව නොමැත.</string>
     <string name="report_reason_required">හේතුවක් තෝරන්න.</string>
+    <string name="live_model">සජීවී සංවාද ආකෘතිය</string>
+    <string name="switch_model">ආකෘතිය මාරු කරන්න</string>
+    <string name="model_switched">ආකෘතිය මාරු කෙරිණි</string>
+    <string name="allow_openai_search">OpenAI සෙවීමට ඉඩ දෙන්න</string>
 </resources>

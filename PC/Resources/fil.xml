@@ -143,7 +143,7 @@
     <string name="key_punctuation">Susi ng bantas</string>
     <string name="settings_unsaved">I-save ang mga pagbabago sa mga setting?</string>
     <string name="settings_discard">Itapon ang mga pagbabago</string>
-    <string name="backup_include_api_key">Isama ang API key</string>
+    <string name="backup_include_api_key">Isama ang mga API key</string>
     <string name="call_photo">Kumuha ng larawan</string>
     <string name="call_photo_failed">Hindi makuha ang litrato.</string>
     <string name="call_shortcut_photo_global">Payagan ang shortcut ng larawan habang aktibo ang isa pang app</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Nilikha ni: {0}</string>
     <string name="settings_email_label">Email:</string>
     <string name="settings_email_error">Hindi makapagbukas ng email app.</string>
+    <string name="live_model">Modelo para sa live na pag-uusap</string>
+    <string name="openai_runtime_required">I-install ang Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Palitan ang modelo</string>
+    <string name="model_switched">Pinalitan ang modelo</string>
+    <string name="allow_openai_search">Payagan ang OpenAI Search</string>
 </resources>

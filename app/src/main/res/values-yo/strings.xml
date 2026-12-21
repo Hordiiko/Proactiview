@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Kekere</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">Ga</string>
-    <string name="backup_include_api_key">Fi bọtini API kun</string>
+    <string name="backup_include_api_key">Fi àwọn kọ́kọ́rọ́ API kún un</string>
     <string name="shake_sensitivity_hide">Tọju ifamọ gbigbọn</string>
     <string name="open_conversation">Ṣii ibaraẹnisọrọ</string>
     <string name="call_photo">Ya fọto</string>
@@ -156,4 +156,8 @@
     <string name="report_error">A ko le fi ijabọ naa ranṣẹ. Ṣayẹwo asopọ rẹ ki o tun gbiyanju lẹẹkansi.</string>
     <string name="report_unavailable">Ijabọ ko si fun igba diẹ ninu kikọ yii.</string>
     <string name="report_reason_required">Yan idi kan.</string>
+    <string name="live_model">Àwòṣe ìjíròrò lójú ẹsẹ̀</string>
+    <string name="switch_model">Yí àwòṣe padà</string>
+    <string name="model_switched">A ti yí àwòṣe padà</string>
+    <string name="allow_openai_search">Gba ìwádìí OpenAI láàyè</string>
 </resources>

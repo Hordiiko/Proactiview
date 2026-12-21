@@ -44,8 +44,8 @@
 "call.photo_permission" = "Ба Proactiview иҷозат диҳед, ки дар Танзимот аксҳо илова кунад.";
 "call.light_disable" = "Дурахшро хомӯш кунед";
 "call.light_enable" = "Дурахшро фурӯзон кунед";
-"call.transcript_hide" = "Транскриптро пинҳон кунед";
-"call.transcript_show" = "Нишон додани транскрипт";
+"call.transcript_hide" = "Транскрипти зиндаро пинҳон кунед";
+"call.transcript_show" = "Транскрипти мустақимро нишон диҳед";
 "state.enabled_masculine" = "Фаъол";
 "state.enabled_feminine" = "Фаъол";
 "state.disabled_feminine" = "Хомӯш";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Маълумот ва нусхабардорӣ";
 "settings.import" = "Танзимотҳо ва сӯҳбатҳоро аз JSON ворид кунед";
 "settings.export" = "Танзимотҳо ва гуфтугӯҳоро ба JSON содир кунед";
-"settings.export_api_key" = "Калиди API -ро ба содирот дохил кунед";
+"settings.export_api_key" = "Калидҳои API-ро дохил кунед";
 "settings.export_api_key_safe" = "Калиди API дохил карда намешавад. Ин пешфарз бехатар аст.";
 "settings.export_api_key_warning" = "Огоҳӣ: калиди API ҳамчун матни оддӣ дар файли JSON нигоҳ дошта мешавад. Ин файлро муҳофизат кунед ва онро мубодила накунед.";
 "settings.imported" = "Танзимотҳо ва гуфтугӯҳо ворид карда шуданд.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Папкаи сабтро кушодан ё тағир додан муяссар нашуд.";
 "capture.empty" = "Тасвирҳои гирифташуда нестанд.";
 "whats_new.automatic_light" = "Ҳангоми занг, агар тасвири камераи қафо хеле торик шавад, чароғ метавонад худкор фурӯзон шавад.";
+"live_model" = "Модели гуфтугӯи зинда";
+"switch_model" = "Иваз кардани модел";
+"model_switched" = "Модел иваз шуд";
+"allow_openai_search" = "Ҷустуҷӯи OpenAI-ро иҷозат диҳед";
+"settings.version" = "Шумо версияи %@-ро истифода мебаред.";
+"openai_api_key" = "Калиди API (OpenAI)";
+"settings.key_use" = "Ин калидро истифода баред";

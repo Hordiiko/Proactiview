@@ -143,7 +143,7 @@
     <string name="key_punctuation">Furaha xarakaynta</string>
     <string name="settings_unsaved">Ku keydi isbedelada goobaha?</string>
     <string name="settings_discard">Iska tuur isbedelada</string>
-    <string name="backup_include_api_key">Ku dar furaha API</string>
+    <string name="backup_include_api_key">Ku dar furayaasha API</string>
     <string name="call_photo">Sawir qaad</string>
     <string name="call_photo_failed">Ma qaadi karin sawirka</string>
     <string name="call_shortcut_photo_global">Oggolow sawirka gaaban inta uu abka kale shaqaynayo</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Waxaa sameeyay: {0}</string>
     <string name="settings_email_label">Iimayl:</string>
     <string name="settings_email_error">Ma furi karo iimaylka abka</string>
+    <string name="live_model">Moodeelka wada hadalka tooska ah</string>
+    <string name="openai_runtime_required">Rakib Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Beddel moodeelka</string>
+    <string name="model_switched">Moodeelka waa la beddelay</string>
+    <string name="allow_openai_search">Oggolow raadinta OpenAI</string>
 </resources>

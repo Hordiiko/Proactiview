@@ -143,7 +143,7 @@
     <string name="key_punctuation">Kī tohu tohu</string>
     <string name="settings_unsaved">Tiakina nga huringa ki nga tautuhinga?</string>
     <string name="settings_discard">Makahia nga huringa</string>
-    <string name="backup_include_api_key">Whakaurua te kī API</string>
+    <string name="backup_include_api_key">Whakaurua ngā kī API</string>
     <string name="call_photo">Tango whakaahua</string>
     <string name="call_photo_failed">Kaore i taea te tango i te whakaahua.</string>
     <string name="call_shortcut_photo_global">Whakaaetia te pokatata whakaahua i te wa e hohe ana tetahi atu taupānga</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Na: {0}</string>
     <string name="settings_email_label">Īmēra:</string>
     <string name="settings_email_error">Kaore i taea te whakatuwhera i tetahi taupānga imeera.</string>
+    <string name="live_model">Tauira kōrerorero ā-wā tūturu</string>
+    <string name="openai_runtime_required">Tāutahia a Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Hurihia te tauira</string>
+    <string name="model_switched">Kua hurihia te tauira</string>
+    <string name="allow_openai_search">Whakaaetia a OpenAI Rapu</string>
 </resources>

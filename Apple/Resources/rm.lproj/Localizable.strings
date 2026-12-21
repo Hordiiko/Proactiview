@@ -44,8 +44,8 @@
 "call.photo_permission" = "Pussibilitai Proactiview d’agiuntar fotografias en ils parameters.";
 "call.light_disable" = "Stizzar las lampas da giaglioffa.\nL’ onn 1272. Stizzar il microfon.";
 "call.light_enable" = "Envidai la glisch da giaglioffa.";
-"call.transcript_hide" = "Zuppentar la transcripziun.";
-"call.transcript_show" = "Mussar la transcripziun.";
+"call.transcript_hide" = "Zuppentar la transcripziun live";
+"call.transcript_show" = "Mussar la transcripziun live.";
 "state.enabled_masculine" = "An";
 "state.enabled_feminine" = "An";
 "state.disabled_feminine" = "Messa ord funcziun.";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Datas e segirezza da datas";
 "settings.import" = "Importaziuns da parameters e conversaziuns da JSON.";
 "settings.export" = "Exportar parameters d’export e conversaziuns a JSON.";
-"settings.export_api_key" = "Agiuntai la clav API en l’export.";
+"settings.export_api_key" = "Includer las clavs API";
 "settings.export_api_key_safe" = "La clav API na vegn betg ad esser cuntegnida. Quai è la regulaziun segira dal standard.";
 "settings.export_api_key_warning" = "Attenziun: La clav API vegn memorisada sco text fitgà en la datoteca da JSON. Protegia questa datoteca e na la dat betg vinavant.";
 "settings.imported" = "Parameters e conversaziuns èn vegnidas importadas.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "L’ordinatur d’admissiun n’ha betg pudì vegnir avert u midà.";
 "capture.empty" = "Nagins maletgs registrads.";
 "whats_new.automatic_light" = "La glisch po s’envidar automaticamain durant in discurs sche il maletg da la camera davos vegn fitg stgir.";
+"live_model" = "Model per discurs en direct";
+"switch_model" = "Midar model";
+"model_switched" = "Model midà";
+"allow_openai_search" = "Permetter la tschertga da OpenAI";
+"settings.version" = "Ellas dovran la versiun %@.";
+"openai_api_key" = "Clav API (OpenAI)";
+"settings.key_use" = "Duvrar questa clav";

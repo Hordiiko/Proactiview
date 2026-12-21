@@ -143,7 +143,7 @@
     <string name="key_punctuation">Პუნქტუაციის გასაღები</string>
     <string name="settings_unsaved">Გსურთ ცვლილებების შენახვა პარამეტრებში?</string>
     <string name="settings_discard">Ცვლილებების გაუქმება</string>
-    <string name="backup_include_api_key">Ჩართეთ API გასაღები</string>
+    <string name="backup_include_api_key">API გასაღებების ჩართვა</string>
     <string name="call_photo">Ფოტოს გადაღება</string>
     <string name="call_photo_failed">Ფოტოს გადაღება ვერ მოხერხდა.</string>
     <string name="call_shortcut_photo_global">Დაუშვით ფოტო მალსახმობი, სანამ სხვა აპი აქტიურია</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Შემქმნელი: {0}</string>
     <string name="settings_email_label">Ელფოსტა:</string>
     <string name="settings_email_error">Ელფოსტის აპის გახსნა ვერ მოხერხდა.</string>
+    <string name="live_model">ცოცხალი საუბრის მოდელი</string>
+    <string name="openai_runtime_required">დააინსტალირეთ Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">მოდელის შეცვლა</string>
+    <string name="model_switched">მოდელი შეიცვალა</string>
+    <string name="allow_openai_search">OpenAI Search-ის დაშვება</string>
 </resources>

@@ -143,7 +143,7 @@
     <string name="key_punctuation">Interpunkčný kľúč</string>
     <string name="settings_unsaved">Chcete uložiť zmeny nastavení?</string>
     <string name="settings_discard">Zahoďte zmeny</string>
-    <string name="backup_include_api_key">Zahrňte kľúč API</string>
+    <string name="backup_include_api_key">Zahrnúť kľúče API</string>
     <string name="call_photo">Fotografujte</string>
     <string name="call_photo_failed">Fotku sa nepodarilo nasnímať.</string>
     <string name="call_shortcut_photo_global">Povoľte odkaz na fotografiu, kým je aktívna iná aplikácia</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Vytvoril: {0}</string>
     <string name="settings_email_label">Email:</string>
     <string name="settings_email_error">Nepodarilo sa otvoriť e-mailovú aplikáciu.</string>
+    <string name="live_model">Model pre živý rozhovor</string>
+    <string name="openai_runtime_required">Nainštalujte Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Prepnúť model</string>
+    <string name="model_switched">Model bol prepnutý</string>
+    <string name="allow_openai_search">Povoliť vyhľadávanie OpenAI</string>
 </resources>

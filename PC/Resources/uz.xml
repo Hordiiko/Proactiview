@@ -143,7 +143,7 @@
     <string name="key_punctuation">Tinish belgisi</string>
     <string name="settings_unsaved">Sozlamalarga kiritilgan oʻzgarishlar saqlansinmi?</string>
     <string name="settings_discard">O'zgarishlarni bekor qiling</string>
-    <string name="backup_include_api_key">API kalitini qo'shing</string>
+    <string name="backup_include_api_key">API kalitlarini qo‘shish</string>
     <string name="call_photo">Suratga olish</string>
     <string name="call_photo_failed">Suratga olinmadi.</string>
     <string name="call_shortcut_photo_global">Boshqa ilova faol boʻlsa, surat yorligʻiga ruxsat bering</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Muallif: {0}</string>
     <string name="settings_email_label">Email:</string>
     <string name="settings_email_error">Elektron pochta ilovasini ochib bo‘lmadi.</string>
+    <string name="live_model">Jonli suhbat modeli</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime’ni o‘rnating.</string>
+    <string name="switch_model">Modelni almashtirish</string>
+    <string name="model_switched">Model almashtirildi</string>
+    <string name="allow_openai_search">OpenAI qidiruviga ruxsat bering</string>
 </resources>

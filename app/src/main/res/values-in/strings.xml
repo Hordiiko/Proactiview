@@ -156,4 +156,8 @@
     <string name="report_error">Laporan tidak dapat dikirim. Periksa koneksi dan coba lagi.</string>
     <string name="report_unavailable">Pelaporan sementara tidak tersedia dalam versi ini.</string>
     <string name="report_reason_required">Pilih alasan.</string>
+    <string name="live_model">Model percakapan langsung</string>
+    <string name="switch_model">Ganti model</string>
+    <string name="model_switched">Model telah diganti</string>
+    <string name="allow_openai_search">Izinkan penelusuran OpenAI</string>
 </resources>

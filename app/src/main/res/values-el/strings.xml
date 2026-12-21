@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Χαμηλός</string>
     <string name="shake_sensitivity_standard">Πρότυπο</string>
     <string name="shake_sensitivity_high">Ψηλά</string>
-    <string name="backup_include_api_key">Συμπεριλάβετε το κλειδί API</string>
+    <string name="backup_include_api_key">Συμπερίληψη κλειδιών API</string>
     <string name="shake_sensitivity_hide">Απόκρυψη ευαισθησίας στο κούνημα</string>
     <string name="open_conversation">Ανοιχτή συνομιλία</string>
     <string name="call_photo">Τραβήξτε φωτογραφία</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Δεν ήταν δυνατή η αποστολή της αναφοράς. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά.</string>
     <string name="report_unavailable">Η αναφορά δεν είναι προσωρινά διαθέσιμη σε αυτήν την έκδοση.</string>
     <string name="report_reason_required">Επιλέξτε έναν λόγο.</string>
+    <string name="live_model">Μοντέλο ζωντανής συνομιλίας</string>
+    <string name="switch_model">Αλλαγή μοντέλου</string>
+    <string name="model_switched">Το μοντέλο άλλαξε</string>
+    <string name="allow_openai_search">Να επιτρέπεται η Αναζήτηση OpenAI</string>
 </resources>

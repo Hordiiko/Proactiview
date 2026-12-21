@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Rendah</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">Tinggi</string>
-    <string name="backup_include_api_key">Sertakan kekunci API</string>
+    <string name="backup_include_api_key">Sertakan kunci API</string>
     <string name="shake_sensitivity_hide">Sembunyikan sensitiviti goncangan</string>
     <string name="open_conversation">Buka perbualan</string>
     <string name="call_photo">Ambil gambar</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Laporan tidak dapat dihantar. Semak sambungan anda dan cuba lagi.</string>
     <string name="report_unavailable">Pelaporan tidak tersedia buat sementara waktu dalam binaan ini.</string>
     <string name="report_reason_required">Pilih sebab.</string>
+    <string name="live_model">Model perbualan langsung</string>
+    <string name="switch_model">Tukar model</string>
+    <string name="model_switched">Model telah ditukar</string>
+    <string name="allow_openai_search">Benarkan Carian OpenAI</string>
 </resources>

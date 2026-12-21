@@ -43,6 +43,13 @@ final class AccessibilityAuditTests: XCTestCase {
             "pl_PL"
         ]
         app.launch()
+        let welcome = app.textFields["Klucz API Gemini"]
+        if welcome.waitForExistence(timeout: 3) {
+            XCTAssertTrue(app.textFields["Klucz API (OpenAI)"].exists)
+            welcome.tap()
+            welcome.typeText("UITestPlaceholder")
+            app.buttons["Użyj tego klucza"].tap()
+        }
     }
 
     func testGlowneEkranyMajaDostepneKontrolki() throws {
@@ -60,6 +67,7 @@ final class AccessibilityAuditTests: XCTestCase {
 
         ustawienia.tap()
         XCTAssertTrue(app.textFields["Klucz API Gemini"].waitForExistence(timeout: 3))
+        XCTAssertTrue(app.textFields["Klucz API (OpenAI)"].exists)
 
         app.navigationBars.buttons.firstMatch.tap()
         dismissNotificationBannerIfNeeded()

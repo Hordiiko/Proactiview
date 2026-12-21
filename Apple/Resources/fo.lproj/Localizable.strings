@@ -44,8 +44,8 @@
 "call.photo_permission" = "Loyv Proactiview at leggja myndir til í Innstillingum.";
 "call.light_disable" = "Sløkk vasaljósið";
 "call.light_enable" = "Tendra snarljósið";
-"call.transcript_hide" = "Fjal upprit";
-"call.transcript_show" = "Vís upprit";
+"call.transcript_hide" = "Fjal beinleiðis upprit";
+"call.transcript_show" = "Vís beinleiðis upprit";
 "state.enabled_masculine" = "Á";
 "state.enabled_feminine" = "Á";
 "state.disabled_feminine" = "Fara";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Dátur og backup";
 "settings.import" = "Innflyt innstillingar og samrøður frá JSON";
 "settings.export" = "Útflyt innstillingar og samrøður til JSON .";
-"settings.export_api_key" = "Hav API lykilin við í útflutninginum";
+"settings.export_api_key" = "Tak API-lyklar við";
 "settings.export_api_key_safe" = "API lykilin verður ikki við. Hetta er trygga forsetta.";
 "settings.export_api_key_warning" = "Ávaring: API lykilin verður goymdur sum vanligur tekstur í JSON fíluni. Verja hesa fíluna og deil hana ikki.";
 "settings.imported" = "Innstillingar og samrøður vórðu innfluttar.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Kundi ikki opna ella broyta fangamappuna.";
 "capture.empty" = "Ongar tiknar myndir.";
 "whats_new.automatic_light" = "Lummalyktin kann tendra sjálvvirkandi undir eini samrøðu, tá ið myndin frá bakkameranum verður sera myrk.";
+"live_model" = "Model til beinleiðis samrøður";
+"switch_model" = "Skift modell";
+"model_switched" = "Modellið er skift";
+"allow_openai_search" = "Loyv OpenAI leitan";
+"settings.version" = "Tú brúkar útgávuna %@.";
+"openai_api_key" = "API lykil (OpenAI)";
+"settings.key_use" = "Brúka henda lykilin";

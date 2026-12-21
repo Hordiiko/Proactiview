@@ -143,7 +143,7 @@
     <string name="key_punctuation">ਵਿਰਾਮ ਚਿੰਨ੍ਹ ਕੁੰਜੀ</string>
     <string name="settings_unsaved">ਕੀ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਤਬਦੀਲੀਆਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰਨਾ ਹੈ?</string>
     <string name="settings_discard">ਤਬਦੀਲੀਆਂ ਨੂੰ ਰੱਦ ਕਰੋ</string>
-    <string name="backup_include_api_key">API ਕੁੰਜੀ ਸ਼ਾਮਲ ਕਰੋ</string>
+    <string name="backup_include_api_key">API ਕੁੰਜੀਆਂ ਸ਼ਾਮਲ ਕਰੋ</string>
     <string name="call_photo">ਫੋਟੋ ਖਿੱਚੋ</string>
     <string name="call_photo_failed">ਫੋਟੋ ਨਹੀਂ ਖਿੱਚ ਸਕਿਆ।</string>
     <string name="call_shortcut_photo_global">ਜਦੋਂ ਕੋਈ ਹੋਰ ਐਪ ਕਿਰਿਆਸ਼ੀਲ ਹੋਵੇ ਤਾਂ ਫ਼ੋਟੋ ਸ਼ਾਰਟਕੱਟ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">ਦੁਆਰਾ ਬਣਾਇਆ ਗਿਆ: {0}</string>
     <string name="settings_email_label">ਈਮੇਲ:</string>
     <string name="settings_email_error">ਇੱਕ ਈਮੇਲ ਐਪ ਖੋਲ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।</string>
+    <string name="live_model">ਲਾਈਵ ਗੱਲਬਾਤ ਦਾ ਮਾਡਲ</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime ਇੰਸਟਾਲ ਕਰੋ।</string>
+    <string name="switch_model">ਮਾਡਲ ਬਦਲੋ</string>
+    <string name="model_switched">ਮਾਡਲ ਬਦਲ ਦਿੱਤਾ ਗਿਆ</string>
+    <string name="allow_openai_search">OpenAI ਖੋਜ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ</string>
 </resources>

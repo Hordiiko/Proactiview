@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">ទាប</string>
     <string name="shake_sensitivity_standard">ស្តង់ដារ</string>
     <string name="shake_sensitivity_high">ខ្ពស់។</string>
-    <string name="backup_include_api_key">បញ្ចូលគ្រាប់ចុច API</string>
+    <string name="backup_include_api_key">រួមបញ្ចូលសោ API</string>
     <string name="shake_sensitivity_hide">លាក់ភាពរសើបនៃការញ័រ</string>
     <string name="open_conversation">បើកការសន្ទនា</string>
     <string name="call_photo">ថតរូប</string>
@@ -156,4 +156,8 @@
     <string name="report_error">របាយការណ៍នេះមិនអាចផ្ញើបានទេ។ ពិនិត្យការតភ្ជាប់របស់អ្នក ហើយព្យាយាមម្តងទៀត។</string>
     <string name="report_unavailable">ការរាយការណ៍គឺមិនមានជាបណ្ដោះអាសន្ននៅក្នុងការបង្កើតនេះ។</string>
     <string name="report_reason_required">ជ្រើសរើសហេតុផល។</string>
+    <string name="live_model">ម៉ូដែលសន្ទនាផ្ទាល់</string>
+    <string name="switch_model">ប្ដូរម៉ូដែល</string>
+    <string name="model_switched">បានប្ដូរម៉ូដែល</string>
+    <string name="allow_openai_search">អនុញ្ញាតឱ្យ OpenAI ស្វែងរក</string>
 </resources>

@@ -1,14 +1,15 @@
-## Android and iPhone
+## All platforms
 
-- The flashlight can turn on automatically whenever the rear-camera view becomes very dark during a call. Turning it off manually stops automatic lighting until the next call.
-- Gemini checks the flashlight state before offering to turn it on.
-- The link to get an API key is shown while the key field is empty. Android and iPhone use consistent switches for on/off options in Settings.
+- Choose Gemini 4 Live or GPT-Live-1.2 as your default model. The welcome screen and Settings accept keys for both providers.
+- Switch models during a call when both keys are saved. Proactiview tries the other model if the current provider reports a quota limit.
+- OpenAI voice selection includes 48 voices and voice previews. The key links disappear as soon as the corresponding field contains a key.
+- Restore the default system instruction when the current instruction differs. Export both API keys with **Include API keys**.
 
-## Android
+## Windows
 
-- The welcome screen uses **Use this key** to confirm the API key. Importing a backup is grouped under **Data backup**. The updated text is available in all supported interface languages.
-- The GitHub APK uses the same Android application ID as Google Play and its own signing certificate.
+- The pause shortcut restores the previous microphone and video state when pressed again.
+- Enter and Space activate focused Settings buttons, including the billing link.
 
 ## iPhone, iPad and Mac
 
-- The active call transcript starts collapsed, so conversation controls are easier to reach.
+- The live transcript controls use the same labels as Android. Settings displays the installed app version.

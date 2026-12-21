@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Baixo</string>
     <string name="shake_sensitivity_standard">Padrão</string>
     <string name="shake_sensitivity_high">Alto</string>
-    <string name="backup_include_api_key">Incluir a chave API</string>
+    <string name="backup_include_api_key">Incluir as chaves da API</string>
     <string name="shake_sensitivity_hide">Ocultar a sensibilidade ao tremor</string>
     <string name="open_conversation">Conversa aberta</string>
     <string name="call_photo">Tirar foto</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Não foi possível enviar o relatório. Verifique sua conexão e tente novamente.</string>
     <string name="report_unavailable">Os relatórios estão temporariamente indisponíveis nesta versão.</string>
     <string name="report_reason_required">Escolha um motivo.</string>
+    <string name="live_model">Modelo de conversação em direto</string>
+    <string name="switch_model">Mudar de modelo</string>
+    <string name="model_switched">Modelo alterado</string>
+    <string name="allow_openai_search">Permitir Pesquisa OpenAI</string>
 </resources>

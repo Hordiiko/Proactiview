@@ -143,7 +143,7 @@
     <string name="key_punctuation">Maɓallin rubutu</string>
     <string name="settings_unsaved">Ajiye canje-canje zuwa saitunan?</string>
     <string name="settings_discard">Yi watsi da canje-canje</string>
-    <string name="backup_include_api_key">Haɗa maɓallin API</string>
+    <string name="backup_include_api_key">Haɗa maɓallan API</string>
     <string name="call_photo">Ɗauki hoto</string>
     <string name="call_photo_failed">An kasa ɗaukar hoton.</string>
     <string name="call_shortcut_photo_global">Bada damar gajeriyar hanyar hoto yayin da wani app ke aiki</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Wanda ya kirkira: {0}</string>
     <string name="settings_email_label">Imel:</string>
     <string name="settings_email_error">An kasa buɗe app ɗin imel.</string>
+    <string name="live_model">Samfurin tattaunawa kai tsaye</string>
+    <string name="openai_runtime_required">Shigar da Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Canja samfuri</string>
+    <string name="model_switched">An canja samfurin</string>
+    <string name="allow_openai_search">Bada izinin Bincike na OpenAI</string>
 </resources>

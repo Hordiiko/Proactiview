@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">נָמוּך</string>
     <string name="shake_sensitivity_standard">תֶקֶן</string>
     <string name="shake_sensitivity_high">גָבוֹהַ</string>
-    <string name="backup_include_api_key">כלול את מפתח API</string>
+    <string name="backup_include_api_key">כלילת מפתחות API</string>
     <string name="shake_sensitivity_hide">הסתר רגישות לטלטול</string>
     <string name="open_conversation">שיחה פתוחה</string>
     <string name="call_photo">צלם תמונה</string>
@@ -156,4 +156,8 @@
     <string name="report_error">לא ניתן היה לשלוח את הדוח. בדוק את החיבור שלך ונסה שוב.</string>
     <string name="report_unavailable">דיווח אינו זמין באופן זמני בגירסה זו.</string>
     <string name="report_reason_required">בחר סיבה.</string>
+    <string name="live_model">מודל לשיחה בזמן אמת</string>
+    <string name="switch_model">החלפת מודל</string>
+    <string name="model_switched">המודל הוחלף</string>
+    <string name="allow_openai_search">אפשר חיפוש OpenAI</string>
 </resources>

@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Tlase</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">Phahameng</string>
-    <string name="backup_include_api_key">Kenyelletsa konopo ea API</string>
+    <string name="backup_include_api_key">Kenyelletsa linotlolo tsa API</string>
     <string name="shake_sensitivity_hide">Pata maikutlo a ho sisinyeha</string>
     <string name="open_conversation">Bula moqoqo</string>
     <string name="call_photo">Nka senepe</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Tlaleho ha e ea khona ho romelloa. Sheba khokahano ea hau \'me u leke hape.</string>
     <string name="report_unavailable">Tlaleho ha e fumanehe hajoale mohahong ona.</string>
     <string name="report_reason_required">Khetha lebaka.</string>
+    <string name="live_model">Moetso oa puisano e phelang</string>
+    <string name="switch_model">Fetola moetso</string>
+    <string name="model_switched">Moetso o fetotsoe</string>
+    <string name="allow_openai_search">Dumella OpenAI Search</string>
 </resources>

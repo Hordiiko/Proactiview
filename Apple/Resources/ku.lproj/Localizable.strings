@@ -44,8 +44,8 @@
 "call.photo_permission" = "Destûrê bide Proactiview ku wêneyan li Mîhengan zêde bike.";
 "call.light_disable" = "Fenerê vemirînin";
 "call.light_enable" = "Çirakê vekin";
-"call.transcript_hide" = "Transkrîptê veşêre";
-"call.transcript_show" = "Transkriptê nîşan bide";
+"call.transcript_hide" = "Veşartina zindî veşêre";
+"call.transcript_show" = "Veguheztina zindî nîşan bide";
 "state.enabled_masculine" = "Li";
 "state.enabled_feminine" = "Li";
 "state.disabled_feminine" = "Ji";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Dane û hilanînê";
 "settings.import" = "Mîheng û danûstendinên ji JSON derxînin";
 "settings.export" = "Mîheng û danûstandinan ji JSON re derxînin";
-"settings.export_api_key" = "Di îxracatê de mifteya API têxe";
+"settings.export_api_key" = "Mifteyên API tê de bike";
 "settings.export_api_key_safe" = "Bişkojka API dê nebe. Ev standarda ewledar e.";
 "settings.export_api_key_warning" = "Hişyarî: Bişkoka API dê di pelê JSON de wekî nivîsek sade were hilanîn. Vê pelê biparêzin û parve nekin.";
 "settings.imported" = "Mîheng û axaftin hatin îtxalkirin.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Nekarî peldanka girtinê veke an biguherîne.";
 "capture.empty" = "Wêneyên girtî tune ne.";
 "whats_new.automatic_light" = "Di dema bangê de, dema ku dîmena kameraya paşîn pir tarî bibe, çira dikare bixweber vêkeve.";
+"live_model" = "Modela axaftina zindî";
+"switch_model" = "Modelê biguherîne";
+"model_switched" = "Model hat guhertin";
+"allow_openai_search" = "Destûrê bide Lêgerîna OpenAI";
+"settings.version" = "Hûn guhertoya %@ bikar tînin.";
+"openai_api_key" = "API key (OpenAI)";
+"settings.key_use" = "Vê kilîlê bi kar bîne";

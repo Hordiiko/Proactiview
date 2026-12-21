@@ -143,7 +143,7 @@
     <string name="key_punctuation">ሥርዓተ-ነጥብ ቁልፍ</string>
     <string name="settings_unsaved">በቅንብሮች ላይ ለውጦች ይቀመጡ?</string>
     <string name="settings_discard">ለውጦችን አስወግድ</string>
-    <string name="backup_include_api_key">የAPI ቁልፍን ያካትቱ</string>
+    <string name="backup_include_api_key">የAPI ቁልፎችን አካትት</string>
     <string name="call_photo">ፎቶ አንሳ</string>
     <string name="call_photo_failed">ፎቶውን ማንሳት አልተቻለም።</string>
     <string name="call_shortcut_photo_global">ሌላ መተግበሪያ ንቁ ሲሆን የፎቶ አቋራጩን ፍቀድ</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">የተፈጠረው በ: {0}</string>
     <string name="settings_email_label">ኢሜይል፡-</string>
     <string name="settings_email_error">የኢሜይል መተግበሪያ መክፈት አልተቻለም።</string>
+    <string name="live_model">የቀጥታ ንግግር ሞዴል</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime ይጫኑ።</string>
+    <string name="switch_model">ሞዴል ቀይር</string>
+    <string name="model_switched">ሞዴሉ ተቀይሯል</string>
+    <string name="allow_openai_search">OpenAI ፍለጋን ፍቀድ</string>
 </resources>

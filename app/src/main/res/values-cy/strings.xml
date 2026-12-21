@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Isel</string>
     <string name="shake_sensitivity_standard">Safonol</string>
     <string name="shake_sensitivity_high">Uchel</string>
-    <string name="backup_include_api_key">Cynhwyswch yr allwedd API</string>
+    <string name="backup_include_api_key">Cynnwys allweddi API</string>
     <string name="shake_sensitivity_hide">Cuddio sensitifrwydd ysgwyd</string>
     <string name="open_conversation">Agor sgwrs</string>
     <string name="call_photo">Tynnwch lun</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Nid oedd modd anfon yr adroddiad. Gwiriwch eich cysylltiad a rhowch gynnig arall arni.</string>
     <string name="report_unavailable">Nid yw adrodd ar gael dros dro yn yr adeilad hwn.</string>
     <string name="report_reason_required">Dewiswch reswm.</string>
+    <string name="live_model">Model sgwrs fyw</string>
+    <string name="switch_model">Newid model</string>
+    <string name="model_switched">Newidiwyd y model</string>
+    <string name="allow_openai_search">Caniatáu OpenAI Search</string>
 </resources>

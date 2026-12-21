@@ -44,8 +44,8 @@
 "call.photo_permission" = "允許 Proactiview 在「設定」中新增照片。";
 "call.light_disable" = "關閉手電筒";
 "call.light_enable" = "打開手電筒";
-"call.transcript_hide" = "隱藏成績單";
-"call.transcript_show" = "顯示成績單";
+"call.transcript_hide" = "隱藏即時文字記錄";
+"call.transcript_show" = "顯示即時文字記錄";
 "state.enabled_masculine" = "在";
 "state.enabled_feminine" = "在";
 "state.disabled_feminine" = "離開";
@@ -114,7 +114,7 @@
 "settings.data_section" = "資料和備份";
 "settings.import" = "從 JSON 匯入設定和對話";
 "settings.export" = "將設定和對話匯出到 JSON";
-"settings.export_api_key" = "在匯出中包含 API 金鑰";
+"settings.export_api_key" = "包含 API 金鑰";
 "settings.export_api_key_safe" = "不包括 API 密鑰。這是安全的預設值。";
 "settings.export_api_key_warning" = "警告：API 金鑰將以純文字形式儲存在 JSON 檔案中。保護此文件，不要共用它。";
 "settings.imported" = "設定和對話已導入。";
@@ -163,3 +163,10 @@
 "capture.open_error" = "無法開啟或變更捕獲資料夾。";
 "capture.empty" = "沒有拍攝的影像。";
 "whats_new.automatic_light" = "通話期間，如果後置相機的畫面變得很暗，手電筒可以自動開啟。";
+"live_model" = "即時對話模型";
+"switch_model" = "切換模型";
+"model_switched" = "已切換模型";
+"allow_openai_search" = "允許 OpenAI 搜尋";
+"settings.version" = "您使用的是 %@ 版本。";
+"openai_api_key" = "API鑰匙 (OpenAI)";
+"settings.key_use" = "使用此金鑰";

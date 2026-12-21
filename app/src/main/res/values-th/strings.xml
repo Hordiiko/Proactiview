@@ -156,4 +156,8 @@
     <string name="report_error">ไม่สามารถส่งรายงานได้ ตรวจสอบการเชื่อมต่อของคุณแล้วลองอีกครั้ง</string>
     <string name="report_unavailable">การรายงานไม่พร้อมใช้งานชั่วคราวในรุ่นนี้</string>
     <string name="report_reason_required">เลือกเหตุผล</string>
+    <string name="live_model">โมเดลสนทนาแบบสด</string>
+    <string name="switch_model">สลับโมเดล</string>
+    <string name="model_switched">สลับโมเดลแล้ว</string>
+    <string name="allow_openai_search">อนุญาตการค้นหาของ OpenAI</string>
 </resources>

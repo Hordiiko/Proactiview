@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Ubos</string>
     <string name="shake_sensitivity_standard">Estandard</string>
     <string name="shake_sensitivity_high">Taas</string>
-    <string name="backup_include_api_key">Ilakip ang API nga yawe</string>
+    <string name="backup_include_api_key">Iapil ang mga API key</string>
     <string name="shake_sensitivity_hide">Itago ang pagkasensitibo sa pag-uyog</string>
     <string name="open_conversation">Bukas nga panag-istoryahanay</string>
     <string name="call_photo">Pagkuha og litrato</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Dili mapadala ang report. Susiha ang imong koneksyon ug sulayi pag-usab.</string>
     <string name="report_unavailable">Ang pagreport temporaryo nga dili magamit sa kini nga pagtukod.</string>
     <string name="report_reason_required">Pagpili og rason.</string>
+    <string name="live_model">Modelo sa live nga panag-istorya</string>
+    <string name="switch_model">Ilisi ang modelo</string>
+    <string name="model_switched">Nailisan ang modelo</string>
+    <string name="allow_openai_search">Tugoti ang OpenAI Search</string>
 </resources>

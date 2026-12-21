@@ -20,7 +20,14 @@ import java.util.UUID;
 
 record PortableBackup(String apiKey, String voice, boolean echoProtection, String language,
         String windowsCameraId, Map<String, String> prompts, List<SavedConversation> conversations,
-        Boolean friendlyCaptureNames, Boolean captureNameDateTime, Boolean allowGoogleSearch) {
+        Boolean friendlyCaptureNames, Boolean captureNameDateTime, Boolean allowGoogleSearch,
+        String openAiApiKey, String liveProvider, String openAiVoice, Boolean allowOpenAiSearch) {
+    PortableBackup(String apiKey, String voice, boolean echoProtection, String language,
+            String windowsCameraId, Map<String, String> prompts, List<SavedConversation> conversations,
+            Boolean friendlyCaptureNames, Boolean captureNameDateTime, Boolean allowGoogleSearch) {
+        this(apiKey, voice, echoProtection, language, windowsCameraId, prompts, conversations,
+                friendlyCaptureNames, captureNameDateTime, allowGoogleSearch, null, null, null, null);
+    }
     private static final String FORMAT = "Proactiview";
     private static final int MAX_BYTES = 32 * 1024 * 1024;
     private static final Set<String> LANGUAGES = Set.of(
@@ -41,6 +48,10 @@ record PortableBackup(String apiKey, String voice, boolean echoProtection, Strin
                 .put("language", language).put("windowsCameraId", windowsCameraId)
                 .put("prompts", new JSONObject(prompts));
         if (apiKey != null) settings.put("apiKey", apiKey);
+        if (openAiApiKey != null) settings.put("openAiApiKey", openAiApiKey);
+        if (liveProvider != null) settings.put("liveProvider", liveProvider);
+        if (openAiVoice != null) settings.put("openAiVoice", openAiVoice);
+        if (allowOpenAiSearch != null) settings.put("allowOpenAiSearch", allowOpenAiSearch);
         if (friendlyCaptureNames != null) settings.put("friendlyCaptureNames", friendlyCaptureNames);
         if (captureNameDateTime != null) settings.put("captureNameDateTime", captureNameDateTime);
         if (allowGoogleSearch != null) settings.put("allowGoogleSearch", allowGoogleSearch);
@@ -111,7 +122,11 @@ record PortableBackup(String apiKey, String voice, boolean echoProtection, Strin
                 bool(settings, "echoProtection"), language, string(settings, "windowsCameraId"), prompts, conversations,
                 settings.has("friendlyCaptureNames") ? bool(settings, "friendlyCaptureNames") : null,
                 settings.has("captureNameDateTime") ? bool(settings, "captureNameDateTime") : null,
-                settings.has("allowGoogleSearch") ? bool(settings, "allowGoogleSearch") : null);
+                settings.has("allowGoogleSearch") ? bool(settings, "allowGoogleSearch") : null,
+                settings.has("openAiApiKey") ? string(settings, "openAiApiKey") : null,
+                settings.has("liveProvider") ? string(settings, "liveProvider") : null,
+                settings.has("openAiVoice") ? string(settings, "openAiVoice") : null,
+                settings.has("allowOpenAiSearch") ? bool(settings, "allowOpenAiSearch") : null);
     }
 
     static boolean supportsLanguage(String language) {

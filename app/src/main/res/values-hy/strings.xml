@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Ցածր</string>
     <string name="shake_sensitivity_standard">Ստանդարտ</string>
     <string name="shake_sensitivity_high">Բարձր</string>
-    <string name="backup_include_api_key">Ներառեք API ստեղնը</string>
+    <string name="backup_include_api_key">Ներառել API բանալիները</string>
     <string name="shake_sensitivity_hide">Թաքցնել ցնցումների զգայունությունը</string>
     <string name="open_conversation">Բաց խոսակցություն</string>
     <string name="call_photo">Լուսանկարեք</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Զեկույցը չհաջողվեց ուղարկել: Ստուգեք ձեր կապը և նորից փորձեք:</string>
     <string name="report_unavailable">Այս նախագծում հաշվետվությունը ժամանակավորապես անհասանելի է:</string>
     <string name="report_reason_required">Պատճառ ընտրեք։</string>
+    <string name="live_model">Ուղիղ զրույցի մոդել</string>
+    <string name="switch_model">Փոխել մոդելը</string>
+    <string name="model_switched">Մոդելը փոխվել է</string>
+    <string name="allow_openai_search">Թույլատրել OpenAI Որոնումը</string>
 </resources>

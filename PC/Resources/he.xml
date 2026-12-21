@@ -143,7 +143,7 @@
     <string name="key_punctuation">מפתח פיסוק</string>
     <string name="settings_unsaved">האם לשמור שינויים בהגדרות?</string>
     <string name="settings_discard">בטל שינויים</string>
-    <string name="backup_include_api_key">כלול את מפתח API</string>
+    <string name="backup_include_api_key">כלילת מפתחות API</string>
     <string name="call_photo">צלם תמונה</string>
     <string name="call_photo_failed">לא ניתן היה לצלם את התמונה.</string>
     <string name="call_shortcut_photo_global">אפשר את קיצור הדרך לתמונה בזמן שאפליקציה אחרת פעילה</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">נוצר על ידי: {0}</string>
     <string name="settings_email_label">דוא"ל:</string>
     <string name="settings_email_error">לא ניתן היה לפתוח אפליקציית אימייל.</string>
+    <string name="live_model">מודל לשיחה בזמן אמת</string>
+    <string name="openai_runtime_required">יש להתקין את Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">החלפת מודל</string>
+    <string name="model_switched">המודל הוחלף</string>
+    <string name="allow_openai_search">אפשר חיפוש OpenAI</string>
 </resources>

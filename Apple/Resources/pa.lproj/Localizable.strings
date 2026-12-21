@@ -44,8 +44,8 @@
 "call.photo_permission" = "Proactiview ਨੂੰ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਫ਼ੋਟੋਆਂ ਸ਼ਾਮਲ ਕਰਨ ਦਿਓ।";
 "call.light_disable" = "ਫਲੈਸ਼ਲਾਈਟ ਬੰਦ ਕਰੋ";
 "call.light_enable" = "ਫਲੈਸ਼ਲਾਈਟ ਚਾਲੂ ਕਰੋ";
-"call.transcript_hide" = "ਪ੍ਰਤੀਲਿਪੀ ਲੁਕਾਓ";
-"call.transcript_show" = "ਪ੍ਰਤੀਲਿਪੀ ਦਿਖਾਓ";
+"call.transcript_hide" = "ਲਾਈਵ ਪ੍ਰਤੀਲਿਪੀ ਲੁਕਾਓ";
+"call.transcript_show" = "ਲਾਈਵ ਪ੍ਰਤੀਲਿਪੀ ਦਿਖਾਓ";
 "state.enabled_masculine" = "'ਤੇ";
 "state.enabled_feminine" = "'ਤੇ";
 "state.disabled_feminine" = "ਬੰਦ";
@@ -114,7 +114,7 @@
 "settings.data_section" = "ਡਾਟਾ ਅਤੇ ਬੈਕਅੱਪ";
 "settings.import" = "JSON ਤੋਂ ਸੈਟਿੰਗਾਂ ਅਤੇ ਗੱਲਬਾਤ ਆਯਾਤ ਕਰੋ";
 "settings.export" = "ਸੈਟਿੰਗਾਂ ਅਤੇ ਗੱਲਬਾਤ ਨੂੰ JSON ਵਿੱਚ ਨਿਰਯਾਤ ਕਰੋ";
-"settings.export_api_key" = "ਨਿਰਯਾਤ ਵਿੱਚ API ਕੁੰਜੀ ਸ਼ਾਮਲ ਕਰੋ";
+"settings.export_api_key" = "API ਕੁੰਜੀਆਂ ਸ਼ਾਮਲ ਕਰੋ";
 "settings.export_api_key_safe" = "API ਕੁੰਜੀ ਸ਼ਾਮਲ ਨਹੀਂ ਕੀਤੀ ਜਾਵੇਗੀ। ਇਹ ਸੁਰੱਖਿਅਤ ਡਿਫੌਲਟ ਹੈ।";
 "settings.export_api_key_warning" = "ਚੇਤਾਵਨੀ: API ਕੁੰਜੀ ਨੂੰ JSON ਫ਼ਾਈਲ ਵਿੱਚ ਪਲੇਨ ਟੈਕਸਟ ਵਜੋਂ ਸਟੋਰ ਕੀਤਾ ਜਾਵੇਗਾ। ਇਸ ਫਾਈਲ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰੋ ਅਤੇ ਇਸਨੂੰ ਸਾਂਝਾ ਨਾ ਕਰੋ।";
 "settings.imported" = "ਸੈਟਿੰਗਾਂ ਅਤੇ ਗੱਲਬਾਤ ਆਯਾਤ ਕੀਤੀਆਂ ਗਈਆਂ ਸਨ।";
@@ -163,3 +163,10 @@
 "capture.open_error" = "ਕੈਪਚਰ ਫੋਲਡਰ ਨੂੰ ਖੋਲ੍ਹਿਆ ਜਾਂ ਬਦਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।";
 "capture.empty" = "ਕੋਈ ਤਸਵੀਰ ਨਹੀਂ ਖਿੱਚੀ ਗਈ।";
 "whats_new.automatic_light" = "ਕਾਲ ਦੌਰਾਨ ਜਦੋਂ ਪਿਛਲੇ ਕੈਮਰੇ ਦਾ ਦ੍ਰਿਸ਼ ਬਹੁਤ ਹਨੇਰਾ ਹੋ ਜਾਵੇ ਤਾਂ ਟਾਰਚ ਆਪਣੇ ਆਪ ਚਾਲੂ ਹੋ ਸਕਦੀ ਹੈ।";
+"live_model" = "ਲਾਈਵ ਗੱਲਬਾਤ ਦਾ ਮਾਡਲ";
+"switch_model" = "ਮਾਡਲ ਬਦਲੋ";
+"model_switched" = "ਮਾਡਲ ਬਦਲ ਦਿੱਤਾ ਗਿਆ";
+"allow_openai_search" = "OpenAI ਖੋਜ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ";
+"settings.version" = "ਤੁਸੀਂ %@ ਵਰਜਨ ਵਰਤ ਰਹੇ ਹੋ।";
+"openai_api_key" = "API ਕੁੰਜੀ (OpenAI)";
+"settings.key_use" = "ਇਹ ਕੁੰਜੀ ਵਰਤੋ";

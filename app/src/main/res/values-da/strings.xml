@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Lav</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">Høj</string>
-    <string name="backup_include_api_key">Medtag API-nøglen</string>
+    <string name="backup_include_api_key">Medtag API-nøgler</string>
     <string name="shake_sensitivity_hide">Skjul rystefølsomhed</string>
     <string name="open_conversation">Åben samtale</string>
     <string name="call_photo">Tag billede</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Rapporten kunne ikke sendes. Tjek din forbindelse, og prøv igen.</string>
     <string name="report_unavailable">Rapportering er midlertidigt utilgængelig i denne build.</string>
     <string name="report_reason_required">Vælg en årsag.</string>
+    <string name="live_model">Model til livesamtaler</string>
+    <string name="switch_model">Skift model</string>
+    <string name="model_switched">Modellen er skiftet</string>
+    <string name="allow_openai_search">Tillad OpenAI-søgning</string>
 </resources>

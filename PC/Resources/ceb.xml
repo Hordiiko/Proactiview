@@ -143,7 +143,7 @@
     <string name="key_punctuation">Yawe sa punctuation</string>
     <string name="settings_unsaved">I-save ang mga pagbag-o sa mga setting?</string>
     <string name="settings_discard">Isalikway ang mga pagbag-o</string>
-    <string name="backup_include_api_key">Ilakip ang API nga yawe</string>
+    <string name="backup_include_api_key">Iapil ang mga API key</string>
     <string name="call_photo">Pagkuha og litrato</string>
     <string name="call_photo_failed">Dili makuha ang litrato.</string>
     <string name="call_shortcut_photo_global">Tugoti ang shortcut sa litrato samtang aktibo ang laing app</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Gihimo ni: {0}</string>
     <string name="settings_email_label">Email:</string>
     <string name="settings_email_error">Dili makaabli ug email app.</string>
+    <string name="live_model">Modelo sa live nga panag-istorya</string>
+    <string name="openai_runtime_required">I-install ang Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Ilisi ang modelo</string>
+    <string name="model_switched">Nailisan ang modelo</string>
+    <string name="allow_openai_search">Tugoti ang OpenAI Search</string>
 </resources>

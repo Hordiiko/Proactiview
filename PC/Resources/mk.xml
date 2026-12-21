@@ -143,7 +143,7 @@
     <string name="key_punctuation">Интерпункциски клуч</string>
     <string name="settings_unsaved">Да се ​​зачуваат промените во поставките?</string>
     <string name="settings_discard">Отфрли ги промените</string>
-    <string name="backup_include_api_key">Вклучете го клучот API</string>
+    <string name="backup_include_api_key">Вклучи ги клучевите за API</string>
     <string name="call_photo">Фотографирајте</string>
     <string name="call_photo_failed">Не можев да ја направам фотографијата.</string>
     <string name="call_shortcut_photo_global">Дозволете ја кратенката за фотографии додека е активна друга апликација</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Создадено од: {0}</string>
     <string name="settings_email_label">Е-пошта:</string>
     <string name="settings_email_error">Не може да се отвори апликација за е-пошта.</string>
+    <string name="live_model">Модел за разговор во живо</string>
+    <string name="openai_runtime_required">Инсталирајте Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Смени модел</string>
+    <string name="model_switched">Моделот е сменет</string>
+    <string name="allow_openai_search">Дозволи „Пребарување на OpenAI“.</string>
 </resources>

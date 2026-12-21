@@ -112,7 +112,7 @@
 "settings.data_section" = "数据备份";
 "settings.import" = "导入历史记录和设置";
 "settings.export" = "导出历史记录和设置";
-"settings.export_api_key" = "导出时包含 API 密钥";
+"settings.export_api_key" = "包含 API 密钥";
 "settings.export_api_key_safe" = "导出文件不包含 API 密钥。这是安全的默认设置。";
 "settings.export_api_key_warning" = "注意：API 密钥将以明文保存在 JSON 文件中。请妥善保管该文件，切勿分享。";
 "settings.imported" = "已导入数据。";
@@ -182,3 +182,10 @@
 "capture.open_error" = "无法打开或更改图片文件夹。";
 "capture.empty" = "没有拍摄的图像。";
 "whats_new.automatic_light" = "通话期间，如果后置摄像头画面变得很暗，手电筒可以自动开启。";
+"live_model" = "实时对话模型";
+"switch_model" = "切换模型";
+"model_switched" = "已切换模型";
+"allow_openai_search" = "允许使用 OpenAI 搜索";
+"settings.version" = "你正在使用 %@ 版。";
+"openai_api_key" = "API 密钥 (OpenAI)";
+"settings.key_use" = "使用此密钥";

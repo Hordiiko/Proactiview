@@ -44,8 +44,8 @@
 "call.photo_permission" = "Дазвольце Proactiview дадаваць фатаграфіі ў наладах.";
 "call.light_disable" = "Выключыць ліхтарык";
 "call.light_enable" = "Уключыце ліхтарык";
-"call.transcript_hide" = "Схаваць стэнаграму";
-"call.transcript_show" = "Паказаць стэнаграму";
+"call.transcript_hide" = "Схаваць жывую стэнаграму";
+"call.transcript_show" = "Паказваць жывую стэнаграму";
 "state.enabled_masculine" = "Укл";
 "state.enabled_feminine" = "Укл";
 "state.disabled_feminine" = "Выкл";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Дадзеныя і рэзервовае капіраванне";
 "settings.import" = "Імпарт налад і размоў з JSON";
 "settings.export" = "Экспарт налад і размоў у JSON";
-"settings.export_api_key" = "Уключыце ключ API у экспарт";
+"settings.export_api_key" = "Уключыць ключы API";
 "settings.export_api_key_safe" = "Ключ API не будзе ўключаны. Гэта бяспечнае па змаўчанні.";
 "settings.export_api_key_warning" = "Увага: ключ API будзе захаваны ў выглядзе звычайнага тэксту ў файле JSON. Абараніце гэты файл і не абагульвайце яго.";
 "settings.imported" = "Налады і размовы былі імпартаваныя.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Немагчыма адкрыць або змяніць папку запісу.";
 "capture.empty" = "Няма зробленых здымкаў.";
 "whats_new.automatic_light" = "Калі падчас размовы выява з задняй камеры становіцца вельмі цёмнай, ліхтарык можа ўключыцца аўтаматычна.";
+"live_model" = "Мадэль жывой размовы";
+"switch_model" = "Змяніць мадэль";
+"model_switched" = "Мадэль зменена";
+"allow_openai_search" = "Дазволіць пошук OpenAI";
+"settings.version" = "Вы выкарыстоўваеце версію %@.";
+"openai_api_key" = "Ключ API (OpenAI)";
+"settings.key_use" = "Выкарыстаць гэты ключ";

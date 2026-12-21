@@ -44,8 +44,8 @@
 "call.photo_permission" = "Ħalli lil Proactiview iżid ritratti fis-Settings.";
 "call.light_disable" = "Itfi l-flashlight";
 "call.light_enable" = "Ixgħel il-flashlight";
-"call.transcript_hide" = "Aħbi traskrizzjoni";
-"call.transcript_show" = "Uri traskrizzjoni";
+"call.transcript_hide" = "Aħbi traskrizzjoni diretta";
+"call.transcript_show" = "Uri traskrizzjoni diretta";
 "state.enabled_masculine" = "Fuq";
 "state.enabled_feminine" = "Fuq";
 "state.disabled_feminine" = "Mitfi";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Dejta u backup";
 "settings.import" = "Importa settings u konversazzjonijiet minn JSON";
 "settings.export" = "Esporta settings u konversazzjonijiet lejn JSON";
-"settings.export_api_key" = "Inkludi ċ-ċavetta API fl-esportazzjoni";
+"settings.export_api_key" = "Inkludi ċ-ċwievet tal-API";
 "settings.export_api_key_safe" = "Iċ-ċavetta API mhux se tkun inkluża. Din hija l-inadempjenza sikura.";
 "settings.export_api_key_warning" = "Twissija: iċ-ċavetta API se tinħażen bħala test sempliċi fil-fajl JSON. Ipproteġi dan il-fajl u taqsamx.";
 "settings.imported" = "Settings u konversazzjonijiet ġew importati.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Ma setgħetx tiftaħ jew tibdel il-folder tal-qbid.";
 "capture.empty" = "Ma hemmx immaġnijiet maqbuda.";
 "whats_new.automatic_light" = "It-torċa tista’ tinxtegħel awtomatikament waqt sejħa meta l-immaġni tal-kamera ta’ wara tiskura ħafna.";
+"live_model" = "Mudell għal konverżazzjoni diretta";
+"switch_model" = "Ibdel il-mudell";
+"model_switched" = "Il-mudell inbidel";
+"allow_openai_search" = "Ħalli OpenAI Search";
+"settings.version" = "Qed tuża l-verżjoni %@.";
+"openai_api_key" = "Ċavetta API (OpenAI)";
+"settings.key_use" = "Uża din iċ-ċavetta";

@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Nízka</string>
     <string name="shake_sensitivity_standard">Štandardné</string>
     <string name="shake_sensitivity_high">Vysoká</string>
-    <string name="backup_include_api_key">Zahrňte kľúč API</string>
+    <string name="backup_include_api_key">Zahrnúť kľúče API</string>
     <string name="shake_sensitivity_hide">Skryť citlivosť na trasenie</string>
     <string name="open_conversation">Otvorte konverzáciu</string>
     <string name="call_photo">Fotografujte</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Hlásenie sa nepodarilo odoslať. Skontrolujte pripojenie a skúste to znova.</string>
     <string name="report_unavailable">Prehľady sú v tejto zostave dočasne nedostupné.</string>
     <string name="report_reason_required">Vyberte dôvod.</string>
+    <string name="live_model">Model pre živý rozhovor</string>
+    <string name="switch_model">Prepnúť model</string>
+    <string name="model_switched">Model bol prepnutý</string>
+    <string name="allow_openai_search">Povoliť vyhľadávanie OpenAI</string>
 </resources>

@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Laag</string>
     <string name="shake_sensitivity_standard">Standaard</string>
     <string name="shake_sensitivity_high">Hoog</string>
-    <string name="backup_include_api_key">Sluit die API-sleutel in</string>
+    <string name="backup_include_api_key">Sluit API-sleutels in</string>
     <string name="shake_sensitivity_hide">Versteek skudsensitiwiteit</string>
     <string name="open_conversation">Oop gesprek</string>
     <string name="call_photo">Neem foto</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Die verslag kon nie gestuur word nie. Gaan jou verbinding na en probeer weer.</string>
     <string name="report_unavailable">Verslaggewing is tydelik onbeskikbaar in hierdie gebou.</string>
     <string name="report_reason_required">Kies \'n rede.</string>
+    <string name="live_model">Regstreekse model</string>
+    <string name="switch_model">Verander model</string>
+    <string name="model_switched">Model verander</string>
+    <string name="allow_openai_search">Laat OpenAI Search toe</string>
 </resources>

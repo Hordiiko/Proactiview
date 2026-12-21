@@ -156,4 +156,8 @@
     <string name="report_error">अहवाल पाठवता आला नाही. तुमचे कनेक्शन तपासा आणि पुन्हा प्रयत्न करा.</string>
     <string name="report_unavailable">या बिल्डमध्ये अहवाल देणे तात्पुरते अनुपलब्ध आहे.</string>
     <string name="report_reason_required">एक कारण निवडा.</string>
+    <string name="live_model">लाइव्ह संभाषणाचे मॉडेल</string>
+    <string name="switch_model">मॉडेल बदला</string>
+    <string name="model_switched">मॉडेल बदलले</string>
+    <string name="allow_openai_search">OpenAI शोध ला अनुमती द्या</string>
 </resources>

@@ -44,8 +44,8 @@
 "call.photo_permission" = "Ļaujiet Proactiview pievienot fotoattēlus sadaļā Iestatījumi.";
 "call.light_disable" = "Izslēdziet lukturīti";
 "call.light_enable" = "Ieslēdziet lukturīti";
-"call.transcript_hide" = "Slēpt atšifrējumu";
-"call.transcript_show" = "Rādīt atšifrējumu";
+"call.transcript_hide" = "Slēpt reāllaika transkriptu";
+"call.transcript_show" = "Rādīt tiešraides atšifrējumu";
 "state.enabled_masculine" = "Ieslēgts";
 "state.enabled_feminine" = "Ieslēgts";
 "state.disabled_feminine" = "Izslēgts";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Dati un dublējums";
 "settings.import" = "Importējiet iestatījumus un sarunas no JSON";
 "settings.export" = "Eksportējiet iestatījumus un sarunas uz JSON";
-"settings.export_api_key" = "Eksportēšanā iekļaujiet atslēgu API";
+"settings.export_api_key" = "Iekļaut API atslēgas";
 "settings.export_api_key_safe" = "API atslēga netiks iekļauta. Šis ir drošais noklusējuma iestatījums.";
 "settings.export_api_key_warning" = "Brīdinājums: atslēga API tiks saglabāta kā vienkāršs teksts failā JSON. Aizsargājiet šo failu un nekoplietojiet to.";
 "settings.imported" = "Iestatījumi un sarunas tika importētas.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Nevarēja atvērt vai mainīt uzņemšanas mapi.";
 "capture.empty" = "Nav uzņemtu attēlu.";
 "whats_new.automatic_light" = "Zibspuldze sarunas laikā var automātiski ieslēgties, ja aizmugurējās kameras attēls kļūst ļoti tumšs.";
+"live_model" = "Tiešsaistes sarunas modelis";
+"switch_model" = "Mainīt modeli";
+"model_switched" = "Modelis nomainīts";
+"allow_openai_search" = "Atļaut OpenAI meklēšanu";
+"settings.version" = "Jūs izmantojat versiju %@.";
+"openai_api_key" = "API atslēga (OpenAI)";
+"settings.key_use" = "Izmantot šo atslēgu";

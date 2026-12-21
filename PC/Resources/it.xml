@@ -143,7 +143,7 @@
     <string name="key_punctuation">Tasto di punteggiatura</string>
     <string name="settings_unsaved">Vuoi salvare le modifiche alle impostazioni?</string>
     <string name="settings_discard">Annulla modifiche</string>
-    <string name="backup_include_api_key">Includere la chiave API</string>
+    <string name="backup_include_api_key">Includi le chiavi API</string>
     <string name="call_photo">Scatta una foto</string>
     <string name="call_photo_failed">Impossibile scattare la foto.</string>
     <string name="call_shortcut_photo_global">Consenti il ​​collegamento alla foto mentre è attiva un'altra app</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Creato da: {0}</string>
     <string name="settings_email_label">E-mail:</string>
     <string name="settings_email_error">Impossibile aprire un'app di posta elettronica.</string>
+    <string name="live_model">Modello di conversazione in tempo reale</string>
+    <string name="openai_runtime_required">Installa Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Cambia modello</string>
+    <string name="model_switched">Modello cambiato</string>
+    <string name="allow_openai_search">Consenti Ricerca OpenAI</string>
 </resources>

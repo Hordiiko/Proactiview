@@ -143,7 +143,7 @@
     <string name="key_punctuation">Ключ да пунктуацыі</string>
     <string name="settings_unsaved">Захаваць змены ў наладах?</string>
     <string name="settings_discard">Адмяніць змены</string>
-    <string name="backup_include_api_key">Уключыце ключ API</string>
+    <string name="backup_include_api_key">Уключыць ключы API</string>
     <string name="call_photo">Сфатаграфаваць</string>
     <string name="call_photo_failed">Не атрымалася зрабіць фота.</string>
     <string name="call_shortcut_photo_global">Дазволіць ярлык фота, калі іншая праграма актыўная</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Стварыў: {0}</string>
     <string name="settings_email_label">Электронная пошта:</string>
     <string name="settings_email_error">Немагчыма адкрыць праграму электроннай пошты.</string>
+    <string name="live_model">Мадэль жывой размовы</string>
+    <string name="openai_runtime_required">Усталюйце Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Змяніць мадэль</string>
+    <string name="model_switched">Мадэль зменена</string>
+    <string name="allow_openai_search">Дазволіць пошук OpenAI</string>
 </resources>

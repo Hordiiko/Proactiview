@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Žemas</string>
     <string name="shake_sensitivity_standard">Standartinis</string>
     <string name="shake_sensitivity_high">Aukštas</string>
-    <string name="backup_include_api_key">Įtraukite API raktą</string>
+    <string name="backup_include_api_key">Įtraukti API raktus</string>
     <string name="shake_sensitivity_hide">Slėpti drebėjimo jautrumą</string>
     <string name="open_conversation">Atidaryti pokalbį</string>
     <string name="call_photo">Fotografuoti</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Ataskaitos išsiųsti nepavyko. Patikrinkite ryšį ir bandykite dar kartą.</string>
     <string name="report_unavailable">Šioje versijoje ataskaitų teikimas laikinai nepasiekiamas.</string>
     <string name="report_reason_required">Pasirinkite priežastį.</string>
+    <string name="live_model">Pokalbių tiesiogiai modelis</string>
+    <string name="switch_model">Keisti modelį</string>
+    <string name="model_switched">Modelis pakeistas</string>
+    <string name="allow_openai_search">Leisti „OpenAI“ paiešką</string>
 </resources>

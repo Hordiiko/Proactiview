@@ -44,8 +44,8 @@
 "call.photo_permission" = "Tillåt Proactiview att lägga till foton i Inställningar.";
 "call.light_disable" = "Stäng av ficklampan";
 "call.light_enable" = "Slå på ficklampan";
-"call.transcript_hide" = "Dölj avskrift";
-"call.transcript_show" = "Visa utskrift";
+"call.transcript_hide" = "Dölj levande avskrift";
+"call.transcript_show" = "Visa direktavskrift";
 "state.enabled_masculine" = "På";
 "state.enabled_feminine" = "På";
 "state.disabled_feminine" = "Av";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Data och backup";
 "settings.import" = "Importera inställningar och konversationer från JSON";
 "settings.export" = "Exportera inställningar och konversationer till JSON";
-"settings.export_api_key" = "Inkludera API-nyckeln i exporten";
+"settings.export_api_key" = "Inkludera API-nycklar";
 "settings.export_api_key_safe" = "API-nyckeln kommer inte att inkluderas. Detta är den säkra standarden.";
 "settings.export_api_key_warning" = "Varning: API-nyckeln kommer att lagras som vanlig text i JSON-filen. Skydda den här filen och dela den inte.";
 "settings.imported" = "Inställningar och konversationer importerades.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Det gick inte att öppna eller ändra inspelningsmappen.";
 "capture.empty" = "Inga bilder har tagits.";
 "whats_new.automatic_light" = "Ficklampan kan tändas automatiskt under ett samtal när bilden från den bakre kameran blir mycket mörk.";
+"live_model" = "Modell för livesamtal";
+"switch_model" = "Byt modell";
+"model_switched" = "Modellen har bytts";
+"allow_openai_search" = "Tillåt OpenAI Sök";
+"settings.version" = "Du använder version %@.";
+"openai_api_key" = "API nyckel (OpenAI)";
+"settings.key_use" = "Använd den här nyckeln";

@@ -143,7 +143,7 @@
     <string name="key_punctuation">Ключ за пунктуация</string>
     <string name="settings_unsaved">Запазване на промените в настройките?</string>
     <string name="settings_discard">Отхвърляне на промените</string>
-    <string name="backup_include_api_key">Включете ключа API</string>
+    <string name="backup_include_api_key">Включи ключовете за API</string>
     <string name="call_photo">Направете снимка</string>
     <string name="call_photo_failed">Не можах да направя снимката.</string>
     <string name="call_shortcut_photo_global">Разрешете прекия път за снимка, докато друго приложение е активно</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Създаден от: {0}</string>
     <string name="settings_email_label">Имейл:</string>
     <string name="settings_email_error">Не можа да се отвори приложение за имейл.</string>
+    <string name="live_model">Модел за разговор на живо</string>
+    <string name="openai_runtime_required">Инсталирайте Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Смени модела</string>
+    <string name="model_switched">Моделът е сменен</string>
+    <string name="allow_openai_search">Разрешете OpenAI Търсене</string>
 </resources>

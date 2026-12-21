@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Thấp</string>
     <string name="shake_sensitivity_standard">Tiêu chuẩn</string>
     <string name="shake_sensitivity_high">Cao</string>
-    <string name="backup_include_api_key">Bao gồm khóa API</string>
+    <string name="backup_include_api_key">Bao gồm các khóa API</string>
     <string name="shake_sensitivity_hide">Ẩn độ nhạy rung</string>
     <string name="open_conversation">Cuộc trò chuyện mở</string>
     <string name="call_photo">Chụp ảnh</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Không thể gửi báo cáo. Hãy kiểm tra kết nối của bạn và thử lại.</string>
     <string name="report_unavailable">Báo cáo tạm thời không có sẵn trong bản dựng này.</string>
     <string name="report_reason_required">Chọn một lý do.</string>
+    <string name="live_model">Mô hình trò chuyện trực tiếp</string>
+    <string name="switch_model">Chuyển mô hình</string>
+    <string name="model_switched">Đã chuyển mô hình</string>
+    <string name="allow_openai_search">Cho phép OpenAI Tìm kiếm</string>
 </resources>

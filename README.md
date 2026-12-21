@@ -1,6 +1,6 @@
 # Proactiview
 
-Proactiview is an Android, Windows, iPhone, iPad, and Mac app for live voice conversations with Gemini 4 Live. It is designed for blind and low-vision users. With Proactive Video, Gemini can speak when it notices a useful change in the camera view. It can describe where something is and suggest how to reposition the camera when it needs a clearer view. [Gemini Live API documentation](https://aistudio.google.com/docs/live-api/capabilities#proactive-video)
+Proactiview is an Android, Windows, iPhone, iPad, and Mac app for live voice conversations with Gemini 4 Live and GPT-Live-1.2. It is designed for blind and low-vision users. With Proactive Video, Gemini can speak when it notices a useful change in the camera view. It can describe where something is and suggest how to reposition the camera when it needs a clearer view. [Gemini Live API documentation](https://aistudio.google.com/docs/live-api/capabilities#proactive-video) · [GPT-Live-1.2](https://developers.openai.com/api/docs/models/gpt-live-1.2)
 
 ## Download
 
@@ -13,11 +13,11 @@ The Windows GitHub build checks for updates at startup. It downloads a newer rel
 
 ## Start a conversation
 
-1. Enter a Gemini API key on the Android welcome screen and select **Use this key**. On Windows, select **Save**. You can also import a Proactiview data file. [Get a Gemini API key from Google AI Studio](https://aistudio.google.com/apikey)
+1. Choose a default model and enter its API key. You can keep keys for both providers or import a Proactiview data file. [Gemini API keys](https://aistudio.google.com/apikey) · [OpenAI API keys](https://platform.openai.com/api-keys)
 2. Select **Start conversation** and allow access to the microphone and camera. Both are on at the start of a call. Proactiview selects a rear camera when one is available and no other camera has been selected.
 3. Wait for the connection sound. You can mute the microphone, turn the camera off, or switch cameras during the call. Open the live transcript to read the conversation as it happens. To hang up by voice, say “End this call.”
 
-Open a saved conversation and select **Continue conversation** to give Gemini the latest portion of its transcript. New turns are added to the same entry. You can rename conversations, mark favorites, and select multiple entries to manage them together.
+Open a saved conversation and select **Continue conversation** to give the selected model the latest portion of its transcript. New turns are added to the same entry. If you have both keys, use **Switch model** during the call, or let Proactiview switch automatically when the current model runs out of quota. The replacement model receives recent messages as context.
 
 On Android and Windows, **Share conversation** sends the saved transcript as plain text to the system share sheet. **Help** on the home screen lists voice commands. On Android it also includes tips for TalkBack and the shake gesture. The app shows **What’s new** after you install an update.
 
@@ -60,9 +60,9 @@ A sound confirms that the image was saved. On Android and Windows, photo filenam
 
 ## Move data between devices
 
-Use **Export history and settings** and **Import history and settings** in Settings. The **Include the API key** checkbox above the export button is selected by default. Clear it to create a copy without the key. Importing that copy preserves the API key saved on the destination device. On Windows, you can also copy `settings.json` from beside `Proactiview.exe` and import it directly on Android. Import replaces the settings included in the file and adds conversations that are missing on the device. Conversations with matching IDs keep their local content.
+Use **Export history and settings** and **Import history and settings** in Settings. Select **Include API keys** to put both keys in the export. Clear it to create a copy without keys. Importing that copy preserves the keys saved on the destination device. Import replaces the settings included in the file and adds conversations that are missing on the device. Conversations with matching IDs keep their local content.
 
-During a call, the app sends microphone audio and frames from the active video source to Gemini. The app keeps conversation transcripts locally. Exports contain readable transcripts. They also contain a readable API key if you include it. The Windows data file contains both.
+During a call, the app sends microphone audio and frames from the active video source to the selected provider. The app keeps conversation transcripts locally. Exports contain readable transcripts and can include readable API keys.
 
 The data file is UTF-8 JSON, up to 32 MiB. Its top-level fields are `format` (`"Proactiview"`), `version` (`1`), `settings`, and `conversations`.
 

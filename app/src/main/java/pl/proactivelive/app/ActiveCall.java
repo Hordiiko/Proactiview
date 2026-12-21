@@ -52,7 +52,12 @@ final class ActiveCall implements GeminiLive.Listener {
     private final ExecutorService storage;
     private final Listener listener;
     private final Handler main = new Handler(Looper.getMainLooper());
-    private final GeminiLive gemini;
+    record Model(boolean openAi, String key, String voice, boolean webSearch) {}
+    private volatile LiveSession gemini;
+    private final String instruction;
+    private Model model;
+    private Model alternative;
+    private boolean fallbackUsed;
     private final CallSounds sounds;
     private final PhoneFlashlight flashlight;
     private final boolean echoProtection;
@@ -94,27 +99,54 @@ final class ActiveCall implements GeminiLive.Listener {
     private boolean checkingLight;
     private boolean savingPhoto;
 
-    ActiveCall(Context context, ExecutorService storage, String instruction, String voiceName,
-               boolean echoProtection, boolean allowGoogleSearch, boolean microphoneAllowed,
+    ActiveCall(Context context, ExecutorService storage, String instruction, Model model, Model alternative,
+               boolean echoProtection, boolean microphoneAllowed,
                boolean cameraAllowed, HistoryStore.Conversation conversation,
                List<HistoryStore.Entry> history, Listener listener) {
         this.context = context;
         this.storage = storage;
         this.listener = listener;
         this.echoProtection = echoProtection;
+        this.instruction = instruction;
+        this.model = model;
+        this.alternative = alternative;
         id = conversation == null ? UUID.randomUUID().toString() : conversation.id();
         startedAt = conversation == null ? System.currentTimeMillis() : conversation.startedAt();
         transcript = new ArrayList<>(history);
         microphoneState = microphoneAllowed ? MediaState.STARTING : MediaState.OFF;
         cameraState = cameraAllowed ? MediaState.STARTING : MediaState.OFF;
-        gemini = new GeminiLive(instruction, voiceName, history, allowGoogleSearch, this);
+        gemini = transport();
         sounds = CallSounds.get(context);
         flashlight = new PhoneFlashlight(context, main, listener::onStateChanged);
     }
 
-    void start(String key) {
-        apiKey = key;
-        gemini.start(key);
+    private LiveSession transport() {
+        return model.openAi
+                ? new OpenAiLive(context, instruction, model.voice, transcript, model.webSearch, this)
+                : new GeminiLive(instruction, model.voice, transcript, model.webSearch, this);
+    }
+
+    void start() {
+        apiKey = model.openAi ? "" : model.key;
+        gemini.start(model.key);
+    }
+
+    boolean canSwitchModel() { return alternative != null; }
+
+    void switchModel() {
+        if (closed || alternative == null) return;
+        onReconnecting();
+        stopMicrophone();
+        stopCamera();
+        gemini.close();
+        Model previous = model;
+        model = alternative;
+        alternative = previous;
+        gemini = transport();
+        connectionCuePlayed = false;
+        if (screenFeed != null) screenToken = gemini.replaceCamera();
+        listener.onMediaNotice(R.string.model_switched);
+        start();
     }
 
     boolean wantsMicrophone() {
@@ -653,6 +685,11 @@ final class ActiveCall implements GeminiLive.Listener {
 
     @Override
     public void onEnded(int status) {
+        if (status == R.string.call_quota_error && !fallbackUsed && canSwitchModel()) {
+            fallbackUsed = true;
+            switchModel();
+            return;
+        }
         listener.onCallEnded(status);
     }
 

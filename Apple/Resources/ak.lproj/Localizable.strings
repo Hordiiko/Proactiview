@@ -44,8 +44,8 @@
 "call.photo_permission" = "Ma Proactiview kwan ma ɔmfa mfonini nka Nsiesiei mu.";
 "call.light_disable" = "Dum kanea a wɔde tow tow";
 "call.light_enable" = "Dane kanea a wɔde tow tow";
-"call.transcript_hide" = "Fa nkyerɛwee a wɔakyerɛw no sie";
-"call.transcript_show" = "Kyerɛw nsɛm a wɔakyerɛw no";
+"call.transcript_hide" = "Fa live transcript sie";
+"call.transcript_show" = "Kyerɛw nsɛm a wɔakyerɛw no tee";
 "state.enabled_masculine" = "So";
 "state.enabled_feminine" = "So";
 "state.disabled_feminine" = "Adum";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Data ne backup a wɔde yɛ adwuma";
 "settings.import" = "Fa nhyehyɛe ne nkɔmmɔbɔ fi JSON mu ba";
 "settings.export" = "Fa nhyehyɛe ne nkɔmmɔbɔ kɔ JSON";
-"settings.export_api_key" = "Fa API safoa no ka ho wɔ export no mu";
+"settings.export_api_key" = "Fa API safoa ahorow ka ho";
 "settings.export_api_key_safe" = "API safoa no renka ho. Eyi ne default a ahobammɔ wom.";
 "settings.export_api_key_warning" = "Kɔkɔbɔ: wɔbɛkora API safoa no sɛ nsɛm a ɛnyɛ den wɔ JSON fael no mu. Bɔ fael yi ho ban na nkyɛ.";
 "settings.imported" = "Wɔde nhyehyɛe ne nkɔmmɔbɔ ahorow bae.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Entumi mmue anaasɛ ɛnsesa capture folda no.";
 "capture.empty" = "Mfonini biara nni hɔ.";
 "whats_new.automatic_light" = "Sɛ akyi kamɛra mfonini no yɛ sum kɛse wɔ nkɔmmɔ mu a, kanea no betumi asɔ ankasa.";
+"live_model" = "Nkɔmmɔbɔ mfonini";
+"switch_model" = "Sesa mfonini";
+"model_switched" = "Wɔasesa mfonini no";
+"allow_openai_search" = "Ma kwan ma OpenAI Hwehwɛ";
+"settings.version" = "Wo de version %@ redi dwuma.";
+"openai_api_key" = "API safoa no (OpenAI)";
+"settings.key_use" = "Fa saa safoa yi di dwuma";

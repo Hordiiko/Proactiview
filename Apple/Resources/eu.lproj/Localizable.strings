@@ -44,8 +44,8 @@
 "call.photo_permission" = "Baimendu Proactiview-i argazkiak gehitzeko ezarpenetan.";
 "call.light_disable" = "Itzali linterna";
 "call.light_enable" = "Piztu linterna";
-"call.transcript_hide" = "Ezkutatu transkripzioa";
-"call.transcript_show" = "Erakutsi transkripzioa";
+"call.transcript_hide" = "Ezkutatu zuzeneko transkripzioa";
+"call.transcript_show" = "Erakutsi zuzeneko transkripzioa";
 "state.enabled_masculine" = "On";
 "state.enabled_feminine" = "On";
 "state.disabled_feminine" = "Desaktibatuta";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Datuak eta babeskopia";
 "settings.import" = "Inportatu ezarpenak eta elkarrizketak JSON-tik";
 "settings.export" = "Esportatu ezarpenak eta elkarrizketak JSON-ra";
-"settings.export_api_key" = "Sartu API gakoa esportazioan";
+"settings.export_api_key" = "Sartu API gakoak";
 "settings.export_api_key_safe" = "API gakoa ez da sartuko. Hau da lehenetsi segurua.";
 "settings.export_api_key_warning" = "Abisua: API gakoa testu arrunt gisa gordeko da JSON fitxategian. Babestu fitxategi hau eta ez partekatu.";
 "settings.imported" = "Ezarpenak eta elkarrizketak inportatu dira.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Ezin izan da ateratze-karpeta ireki edo aldatu.";
 "capture.empty" = "Ez dago hartutako irudirik.";
 "whats_new.automatic_light" = "Linterna automatikoki piztu daiteke deian zehar, atzeko kameraren irudia oso ilun bihurtzen denean.";
+"live_model" = "Zuzeneko elkarrizketarako eredua";
+"switch_model" = "Aldatu eredua";
+"model_switched" = "Eredua aldatu da";
+"allow_openai_search" = "Baimendu OpenAI Bilaketa";
+"settings.version" = "%@ bertsioa erabiltzen ari zara.";
+"openai_api_key" = "API tekla (OpenAI)";
+"settings.key_use" = "Erabili gako hau";

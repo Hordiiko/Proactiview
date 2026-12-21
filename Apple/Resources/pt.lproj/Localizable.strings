@@ -112,7 +112,7 @@
 "settings.data_section" = "Backup de dados";
 "settings.import" = "Importar histórico e configurações";
 "settings.export" = "Exportar histórico e configurações";
-"settings.export_api_key" = "Incluir a chave da API na exportação";
+"settings.export_api_key" = "Incluir as chaves de API";
 "settings.export_api_key_safe" = "A chave da API ficará de fora da exportação. Essa é a configuração padrão segura.";
 "settings.export_api_key_warning" = "Atenção: a chave da API será salva em texto simples no arquivo JSON. Proteja o arquivo e evite compartilhá-lo.";
 "settings.imported" = "Dados importados.";
@@ -182,3 +182,10 @@
 "capture.open_error" = "Não foi possível abrir ou alterar a pasta.";
 "capture.empty" = "Nenhuma imagem capturada.";
 "whats_new.automatic_light" = "A lanterna pode acender automaticamente durante uma chamada quando a imagem da câmera traseira fica muito escura.";
+"live_model" = "Modelo de conversa ao vivo";
+"switch_model" = "Trocar de modelo";
+"model_switched" = "Modelo trocado";
+"allow_openai_search" = "Permitir pesquisas no OpenAI";
+"settings.version" = "Você está usando a versão %@.";
+"openai_api_key" = "Chave de API (OpenAI)";
+"settings.key_use" = "Usar esta chave";

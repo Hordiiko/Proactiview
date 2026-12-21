@@ -143,7 +143,7 @@
     <string name="key_punctuation">పంక్చుయేషన్ కీ</string>
     <string name="settings_unsaved">మార్పులను సెట్టింగ్‌లకు సేవ్ చేయాలా?</string>
     <string name="settings_discard">మార్పులను విస్మరించండి</string>
-    <string name="backup_include_api_key">API కీని చేర్చండి</string>
+    <string name="backup_include_api_key">API కీలను చేర్చండి</string>
     <string name="call_photo">ఫోటో తీయండి</string>
     <string name="call_photo_failed">ఫోటో తీయలేకపోయారు.</string>
     <string name="call_shortcut_photo_global">మరొక యాప్ సక్రియంగా ఉన్నప్పుడు ఫోటో షార్ట్‌కట్‌ను అనుమతించండి</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">సృష్టించినది: {0}</string>
     <string name="settings_email_label">ఇమెయిల్:</string>
     <string name="settings_email_error">ఇమెయిల్ యాప్‌ను తెరవడం సాధ్యపడలేదు.</string>
+    <string name="live_model">ప్రత్యక్ష సంభాషణ మోడల్</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtimeను ఇన్‌స్టాల్ చేయండి.</string>
+    <string name="switch_model">మోడల్‌ను మార్చండి</string>
+    <string name="model_switched">మోడల్ మారింది</string>
+    <string name="allow_openai_search">OpenAI శోధనను అనుమతించండి</string>
 </resources>

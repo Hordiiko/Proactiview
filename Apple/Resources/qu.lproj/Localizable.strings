@@ -44,8 +44,8 @@
 "call.photo_permission" = "Proactiview fotokunata Ajustes nisqapi yapananpaq saqiy.";
 "call.light_disable" = "Linternata wañuchiy";
 "call.light_enable" = "Linternata llank’achiy";
-"call.transcript_hide" = "Transcripción nisqa pakay";
-"call.transcript_show" = "Transcripción nisqa qhaway";
+"call.transcript_hide" = "Kawsaq qillqasqata pakay";
+"call.transcript_show" = "Kawsaq qillqasqata qawachiy";
 "state.enabled_masculine" = "On";
 "state.enabled_feminine" = "On";
 "state.disabled_feminine" = "Wañuchisqa";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Datos y copia de seguridad";
 "settings.import" = "JSON kaqmanta churanakuna chaymanta rimanakuykuna hawaman apamuy";
 "settings.export" = "JSON kaqman churanakunata chaymanta rimanakuykunata hawaman apachiy";
-"settings.export_api_key" = "API llaveta hawaman apachiypi churay";
+"settings.export_api_key" = "API kichanakunata yapay";
 "settings.export_api_key_safe" = "API llaveqa manam churasqachu kanqa. Kayqa seguro default nisqa.";
 "settings.export_api_key_warning" = "Willakuy: API llaveqa JSON willañiqipi llañu qillqa hina waqaychasqa kanqa. Kay willañiqita amachay, amataq rakinakuychu.";
 "settings.imported" = "Ajustes chaymanta rimanakuykuna hawamanta apamusqa karqan.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Hap'ina qillqana mayt'uta mana kichayta icha tikrayta atirqanchu.";
 "capture.empty" = "Mana hap’isqa rikch’aykuna kanchu.";
 "whats_new.automatic_light" = "Rimay pachapi qhipa kamarapa rikch’aynin ancha tutayaqtin, k’anchana kikinmanta rawrayta atin.";
+"live_model" = "Kikin pacha rimanakuy modelu";
+"switch_model" = "Modeluta tikray";
+"model_switched" = "Modelu tikrasqa";
+"allow_openai_search" = "OpenAI maskanapaq saqiy";
+"settings.version" = "%@ nisqa laya llamk’achkanki.";
+"openai_api_key" = "API llave (OpenAI)";
+"settings.key_use" = "Kay kichanata llamk’achiy";

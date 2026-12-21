@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Mababa</string>
     <string name="shake_sensitivity_standard">Pamantayan</string>
     <string name="shake_sensitivity_high">Mataas</string>
-    <string name="backup_include_api_key">Isama ang API key</string>
+    <string name="backup_include_api_key">Isama ang mga API key</string>
     <string name="shake_sensitivity_hide">Itago ang sensitivity ng shake</string>
     <string name="open_conversation">Buksan ang pag-uusap</string>
     <string name="call_photo">Kumuha ng larawan</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Hindi maipadala ang ulat. Suriin ang iyong koneksyon at subukang muli.</string>
     <string name="report_unavailable">Pansamantalang hindi available ang pag-uulat sa build na ito.</string>
     <string name="report_reason_required">Pumili ng dahilan.</string>
+    <string name="live_model">Modelo para sa live na pag-uusap</string>
+    <string name="switch_model">Palitan ang modelo</string>
+    <string name="model_switched">Pinalitan ang modelo</string>
+    <string name="allow_openai_search">Payagan ang OpenAI Search</string>
 </resources>

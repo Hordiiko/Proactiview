@@ -143,7 +143,7 @@
     <string name="key_punctuation">বিৰাম চিহ্নৰ চাবি</string>
     <string name="settings_unsaved">পৰিবৰ্তনসমূহ ছেটিংছত সংৰক্ষণ কৰক?</string>
     <string name="settings_discard">পৰিৱৰ্তনসমূহ বাতিল কৰক</string>
-    <string name="backup_include_api_key">API কি' অন্তৰ্ভুক্ত কৰক</string>
+    <string name="backup_include_api_key">API কীসমূহ অন্তৰ্ভুক্ত কৰক</string>
     <string name="call_photo">ফটো তুলি লওক</string>
     <string name="call_photo_failed">ফটোখন তুলিব পৰা নাই।</string>
     <string name="call_shortcut_photo_global">আন এটা এপ সক্ৰিয় হৈ থকাৰ সময়ত ফটো চৰ্টকাটৰ অনুমতি দিয়ক</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">সৃষ্টি কৰিছে: {0}</string>
     <string name="settings_email_label">ইমেইল:</string>
     <string name="settings_email_error">ইমেইল এপ খোলিব পৰা নগ'ল।</string>
+    <string name="live_model">লাইভ কথোপকথনৰ মডেল</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime ইনষ্টল কৰক।</string>
+    <string name="switch_model">মডেল সলনি কৰক</string>
+    <string name="model_switched">মডেল সলনি কৰা হৈছে</string>
+    <string name="allow_openai_search">OpenAI সন্ধানৰ অনুমতি দিয়ক</string>
 </resources>

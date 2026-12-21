@@ -112,7 +112,7 @@
 "settings.data_section" = "ڈیٹا کا بیک اپ";
 "settings.import" = "سرگزشت اور ترتیبات درآمد کریں";
 "settings.export" = "سرگزشت اور ترتیبات برآمد کریں";
-"settings.export_api_key" = "برآمد میں API کلید شامل کریں";
+"settings.export_api_key" = "API کلیدیں شامل کریں";
 "settings.export_api_key_safe" = "API کلید شامل نہیں ہوگی۔ یہ محفوظ طے شدہ ترتیب ہے۔";
 "settings.export_api_key_warning" = "انتباہ: API کلید JSON فائل میں سادہ متن کی صورت میں محفوظ ہوگی۔ فائل کو محفوظ رکھیں اور اسے کسی سے شیئر نہ کریں۔";
 "settings.imported" = "ڈیٹا درآمد ہو گیا۔";
@@ -182,3 +182,10 @@
 "capture.open_error" = "فولڈر کھولا یا تبدیل نہیں کیا جا سکا۔";
 "capture.empty" = "کوئی تصویر نہیں لی گئی۔";
 "whats_new.automatic_light" = "کال کے دوران جب پچھلے کیمرے کا منظر بہت تاریک ہو جائے تو ٹارچ خود بخود روشن ہو سکتی ہے۔";
+"live_model" = "لائیو گفتگو کا ماڈل";
+"switch_model" = "ماڈل تبدیل کریں";
+"model_switched" = "ماڈل تبدیل ہو گیا";
+"allow_openai_search" = "OpenAI پر تلاش کی اجازت دیں";
+"settings.version" = "آپ ورژن %@ استعمال کر رہے ہیں۔";
+"openai_api_key" = "API کلید (OpenAI)";
+"settings.key_use" = "یہ کلید استعمال کریں";

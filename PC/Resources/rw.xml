@@ -143,7 +143,7 @@
     <string name="key_punctuation">Urufunguzo rwo kuruhuka</string>
     <string name="settings_unsaved">Bika impinduka kumiterere?</string>
     <string name="settings_discard">Hagarika impinduka</string>
-    <string name="backup_include_api_key">Shyiramo urufunguzo rwa API</string>
+    <string name="backup_include_api_key">Shyiramo imfunguzo za API</string>
     <string name="call_photo">Fata ifoto</string>
     <string name="call_photo_failed">Ntushobora gufata ifoto.</string>
     <string name="call_shortcut_photo_global">Emera ifoto ihinnye mugihe indi porogaramu ikora</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Byakozwe na: {0}</string>
     <string name="settings_email_label">Imeri:</string>
     <string name="settings_email_error">Ntushobora gufungura porogaramu imeri.</string>
+    <string name="live_model">Moderi y'ikiganiro ako kanya</string>
+    <string name="openai_runtime_required">Shyiramo Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Hindura modeli</string>
+    <string name="model_switched">Modeli yahinduwe</string>
+    <string name="allow_openai_search">Emerera Gushakisha OpenAI</string>
 </resources>

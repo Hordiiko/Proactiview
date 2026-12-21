@@ -143,7 +143,7 @@
     <string name="key_punctuation">Цэг таслал товч</string>
     <string name="settings_unsaved">Өөрчлөлтүүдийг тохиргоонд хадгалах уу?</string>
     <string name="settings_discard">Өөрчлөлтүүдийг цуцлах</string>
-    <string name="backup_include_api_key">API түлхүүрийг оруулна уу</string>
+    <string name="backup_include_api_key">API түлхүүрүүдийг оруулах</string>
     <string name="call_photo">Зураг авах</string>
     <string name="call_photo_failed">Зураг авч чадсангүй.</string>
     <string name="call_shortcut_photo_global">Өөр апп идэвхтэй байхад зургийн товчлолыг зөвшөөрнө үү</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Зохиогч: {0}</string>
     <string name="settings_email_label">Имэйл:</string>
     <string name="settings_email_error">Имэйл програмыг нээж чадсангүй.</string>
+    <string name="live_model">Шууд ярианы загвар</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime-г суулгана уу.</string>
+    <string name="switch_model">Загвар солих</string>
+    <string name="model_switched">Загварыг сольсон</string>
+    <string name="allow_openai_search">OpenAI хайлтыг зөвшөөрөх</string>
 </resources>

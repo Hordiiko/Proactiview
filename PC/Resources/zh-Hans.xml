@@ -177,4 +177,9 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="speaker_gemini">Gemini</string>
     <string name="call_shortcut_binding">{0} ({1})</string>
+    <string name="live_model">实时对话模型</string>
+    <string name="openai_runtime_required">请安装 Microsoft Edge WebView2 Runtime。</string>
+    <string name="switch_model">切换模型</string>
+    <string name="model_switched">已切换模型</string>
+    <string name="allow_openai_search">允许使用 OpenAI 搜索</string>
 </resources>

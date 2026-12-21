@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Alacsony</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">Magas</string>
-    <string name="backup_include_api_key">Tartalmazza a API kulcsot</string>
+    <string name="backup_include_api_key">API-kulcsok felvétele</string>
     <string name="shake_sensitivity_hide">Remegés érzékenység elrejtése</string>
     <string name="open_conversation">Nyissa meg a beszélgetést</string>
     <string name="call_photo">Fotózni</string>
@@ -156,4 +156,8 @@
     <string name="report_error">A jelentést nem sikerült elküldeni. Ellenőrizze a kapcsolatot, és próbálja újra.</string>
     <string name="report_unavailable">Reporting is temporarily unavailable in this build.</string>
     <string name="report_reason_required">Válassz egy okot.</string>
+    <string name="live_model">Élő beszélgetési modell</string>
+    <string name="switch_model">Modellváltás</string>
+    <string name="model_switched">Modellváltás megtörtént</string>
+    <string name="allow_openai_search">OpenAI Keresés engedélyezése</string>
 </resources>

@@ -44,8 +44,8 @@
 "call.photo_permission" = "Laat Proactiview toe om foto's in Instellings by te voeg.";
 "call.light_disable" = "Skakel flitslig af";
 "call.light_enable" = "Skakel die flitslig aan";
-"call.transcript_hide" = "Versteek transkripsie";
-"call.transcript_show" = "Wys transkripsie";
+"call.transcript_hide" = "Versteek regstreekse transkripsie";
+"call.transcript_show" = "Wys regstreekse transkripsie";
 "state.enabled_masculine" = "Aan";
 "state.enabled_feminine" = "Aan";
 "state.disabled_feminine" = "Af";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Data en rugsteun";
 "settings.import" = "Voer instellings en gesprekke vanaf JSON in";
 "settings.export" = "Voer instellings en gesprekke uit na JSON";
-"settings.export_api_key" = "Sluit die API-sleutel by die uitvoer in";
+"settings.export_api_key" = "Sluit API-sleutels in";
 "settings.export_api_key_safe" = "Die API-sleutel sal nie ingesluit word nie. Dit is die veilige verstek.";
 "settings.export_api_key_warning" = "Waarskuwing: die API-sleutel sal as gewone teks in die JSON-lêer gestoor word. Beskerm hierdie lêer en moenie dit deel nie.";
 "settings.imported" = "Instellings en gesprekke is ingevoer.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Kon nie die opname-vouer oopmaak of verander nie.";
 "capture.empty" = "Geen opnames nie.";
 "whats_new.automatic_light" = "Die flitslig kan tydens ’n oproep outomaties aanskakel wanneer die agterkamera se beeld baie donker word.";
+"live_model" = "Regstreekse model";
+"switch_model" = "Verander model";
+"model_switched" = "Model verander";
+"allow_openai_search" = "Laat OpenAI Search toe";
+"settings.version" = "Jy gebruik weergawe %@.";
+"openai_api_key" = "API sleutel (OpenAI)";
+"settings.key_use" = "Gebruik hierdie sleutel";

@@ -143,7 +143,7 @@
     <string name="key_punctuation">Taster interpunkcije</string>
     <string name="settings_unsaved">Sačuvati promjene postavki?</string>
     <string name="settings_discard">Odbaci promjene</string>
-    <string name="backup_include_api_key">Uključite ključ API</string>
+    <string name="backup_include_api_key">Uključi API ključeve</string>
     <string name="call_photo">Fotografiraj</string>
     <string name="call_photo_failed">Nije moguće snimiti fotografiju.</string>
     <string name="call_shortcut_photo_global">Dozvolite prečicu za fotografije dok je druga aplikacija aktivna</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Kreirao: {0}</string>
     <string name="settings_email_label">Email:</string>
     <string name="settings_email_error">Nije moguće otvoriti aplikaciju za e-poštu.</string>
+    <string name="live_model">Model za razgovor uživo</string>
+    <string name="openai_runtime_required">Instalirajte Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Promijeni model</string>
+    <string name="model_switched">Model je promijenjen</string>
+    <string name="allow_openai_search">Dozvolite OpenAI pretragu</string>
 </resources>

@@ -9,7 +9,7 @@ def uploadKeyPassword = System.getenv('PROACTIVIEW_UPLOAD_KEY_PASSWORD')
 def hasUploadSigning = uploadStoreFile && uploadStorePassword && uploadKeyAlias && uploadKeyPassword
 def contentReportEndpoint = System.getenv('PROACTIVIEW_REPORT_ENDPOINT') ?: ''
 def proactiviewVersionCode = (project.findProperty('proactiviewVersionCode') ?: '29').toInteger()
-def proactiviewVersionName = project.findProperty('proactiviewVersionName') ?: '4.5'
+def proactiviewVersionName = project.findProperty('proactiviewVersionName') ?: '5.0'
 
 android {
     namespace 'pl.proactivelive.app'
@@ -30,6 +30,7 @@ android {
 
     sourceSets {
         main.assets.srcDir rootProject.file('sounds')
+        main.assets.srcDir rootProject.file('LiveMedia')
     }
 
     signingConfigs {

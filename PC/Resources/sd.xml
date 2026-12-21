@@ -143,7 +143,7 @@
     <string name="key_punctuation">اوقاف جي چاٻي</string>
     <string name="settings_unsaved">سيٽنگون ۾ تبديليون محفوظ ڪريو؟</string>
     <string name="settings_discard">تبديلين کي رد ڪريو</string>
-    <string name="backup_include_api_key">API چاٻي شامل ڪريو</string>
+    <string name="backup_include_api_key">API جون ڪنجيون شامل ڪريو</string>
     <string name="call_photo">فوٽو ڪڍو</string>
     <string name="call_photo_failed">فوٽو ڪڍي نه سگهيو.</string>
     <string name="call_shortcut_photo_global">فوٽو شارٽ ڪٽ کي اجازت ڏيو جڏهن ٻي ايپ فعال هجي</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">ٺاهيل: {0}</string>
     <string name="settings_email_label">اي ميل:</string>
     <string name="settings_email_error">هڪ اي ميل ايپ کوليو نه سگهيو.</string>
+    <string name="live_model">سڌي ڳالهه ٻولهه جو ماڊل</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime انسٽال ڪريو.</string>
+    <string name="switch_model">ماڊل مٽايو</string>
+    <string name="model_switched">ماڊل مٽجي ويو</string>
+    <string name="allow_openai_search">OpenAI سرچ جي اجازت ڏيو</string>
 </resources>

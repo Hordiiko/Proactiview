@@ -44,8 +44,8 @@
 "call.photo_permission" = "Proactiview suuraawwan Sajoo keessatti akka dabalu hayyami.";
 "call.light_disable" = "Ifa harkaa dhaamsaa";
 "call.light_enable" = "Ifa harkaa qabsiisi";
-"call.transcript_hide" = "Tiraanskriiptii dhoksi";
-"call.transcript_show" = "Tiraanskriiptii agarsiisi";
+"call.transcript_hide" = "Tiraanskriiptii kallattiin dhoksi";
+"call.transcript_show" = "Tiraanskriiptii kallattiin agarsiisi";
 "state.enabled_masculine" = "Irra";
 "state.enabled_feminine" = "Irra";
 "state.disabled_feminine" = "Dhaamsuu";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Daataa fi duwwaa";
 "settings.import" = "Sajoo fi haasawa JSON irraa galchi";
 "settings.export" = "Sajoo fi haasawa gara JSON tti ergi";
-"settings.export_api_key" = "Furtuu API al-ergii keessatti hammachiisi";
+"settings.export_api_key" = "Furtuuwwan API dabali";
 "settings.export_api_key_safe" = "Furtuu API hin dabalamu. Kun durtii nageenya qabuudha.";
 "settings.export_api_key_warning" = "Akeekkachiisa: furtuun API akka barruu ifa ta'etti faayilii JSON keessatti ni kuufama. Faayila kana eegaa malee hin qoodinaa.";
 "settings.imported" = "Sajoo fi haasawa galfaman.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Galfata qabachuu banuu ykn jijjiiruu hin dandeenye.";
 "capture.empty" = "Suuraan kaafame hin jiru.";
 "whats_new.automatic_light" = "Yeroo bilbilaa suuraan kaameraa duubaa baay’ee yoo dukkanne, ibsaan ofumaan banamuu danda’a.";
+"live_model" = "Moodeela haasawa kallattii";
+"switch_model" = "Moodeela jijjiiri";
+"model_switched" = "Moodeelli jijjiirame";
+"allow_openai_search" = "OpenAI Search hayyamaa";
+"settings.version" = "Version %@ fayyadamaa jirta.";
+"openai_api_key" = "Furtuu API (OpenAI)";
+"settings.key_use" = "Furtuu kana fayyadami";

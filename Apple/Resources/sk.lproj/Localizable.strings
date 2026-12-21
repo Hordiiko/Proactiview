@@ -44,8 +44,8 @@
 "call.photo_permission" = "Povoľte Proactiview pridávať fotografie v Nastaveniach.";
 "call.light_disable" = "Vypnite baterku";
 "call.light_enable" = "Zapnite baterku";
-"call.transcript_hide" = "Skryť prepis";
-"call.transcript_show" = "Zobraziť prepis";
+"call.transcript_hide" = "Skryť živý prepis";
+"call.transcript_show" = "Zobraziť živý prepis";
 "state.enabled_masculine" = "Zapnuté";
 "state.enabled_feminine" = "Zapnuté";
 "state.disabled_feminine" = "Vypnuté";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Dáta a zálohovanie";
 "settings.import" = "Importujte nastavenia a konverzácie zo JSON";
 "settings.export" = "Export nastavení a konverzácií do JSON";
-"settings.export_api_key" = "Do exportu zahrňte kľúč API";
+"settings.export_api_key" = "Zahrnúť kľúče API";
 "settings.export_api_key_safe" = "Kľúč API nebude súčasťou balenia. Toto je bezpečné predvolené nastavenie.";
 "settings.export_api_key_warning" = "Upozornenie: Kľúč API bude uložený ako čistý text v súbore JSON. Chráňte tento súbor a nezdieľajte ho.";
 "settings.imported" = "Nastavenia a konverzácie boli importované.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Nepodarilo sa otvoriť alebo zmeniť priečinok so záznamom.";
 "capture.empty" = "Žiadne zachytené snímky.";
 "whats_new.automatic_light" = "Svietidlo sa môže počas hovoru automaticky zapnúť, keď je obraz zo zadnej kamery príliš tmavý.";
+"live_model" = "Model pre živý rozhovor";
+"switch_model" = "Prepnúť model";
+"model_switched" = "Model bol prepnutý";
+"allow_openai_search" = "Povoliť vyhľadávanie OpenAI";
+"settings.version" = "Používate verziu %@.";
+"openai_api_key" = "Kľúč API (OpenAI)";
+"settings.key_use" = "Použiť tento kľúč";

@@ -143,7 +143,7 @@
     <string name="key_punctuation">کلید نقطه گذاری</string>
     <string name="settings_unsaved">تغییرات در تنظیمات ذخیره شود؟</string>
     <string name="settings_discard">تغییرات را کنار بگذارید</string>
-    <string name="backup_include_api_key">کلید API را وارد کنید</string>
+    <string name="backup_include_api_key">گنجاندن کلیدهای API</string>
     <string name="call_photo">عکس بگیرید</string>
     <string name="call_photo_failed">نتونستم عکس بگیرم</string>
     <string name="call_shortcut_photo_global">وقتی برنامه دیگری فعال است، میانبر عکس را مجاز کنید</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">ایجاد شده توسط: {0}</string>
     <string name="settings_email_label">ایمیل:</string>
     <string name="settings_email_error">برنامه ایمیل باز نشد.</string>
+    <string name="live_model">مدل گفت‌وگوی زنده</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime را نصب کنید.</string>
+    <string name="switch_model">تغییر مدل</string>
+    <string name="model_switched">مدل تغییر کرد</string>
+    <string name="allow_openai_search">جستجوی OpenAI مجاز است</string>
 </resources>

@@ -143,7 +143,7 @@
     <string name="key_punctuation">សញ្ញាវណ្ណយុត្តិ</string>
     <string name="settings_unsaved">រក្សាទុកការផ្លាស់ប្តូរទៅការកំណត់?</string>
     <string name="settings_discard">បោះបង់ការផ្លាស់ប្តូរ</string>
-    <string name="backup_include_api_key">បញ្ចូលគ្រាប់ចុច API</string>
+    <string name="backup_include_api_key">រួមបញ្ចូលសោ API</string>
     <string name="call_photo">ថតរូប</string>
     <string name="call_photo_failed">មិនអាចថតរូបបានទេ។</string>
     <string name="call_shortcut_photo_global">អនុញ្ញាតឱ្យផ្លូវកាត់រូបថតខណៈពេលដែលកម្មវិធីផ្សេងទៀតសកម្ម</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">បង្កើតឡើងដោយ៖ {0}</string>
     <string name="settings_email_label">អ៊ីមែល៖</string>
     <string name="settings_email_error">មិនអាចបើកកម្មវិធីអ៊ីមែលបានទេ។</string>
+    <string name="live_model">ម៉ូដែលសន្ទនាផ្ទាល់</string>
+    <string name="openai_runtime_required">ដំឡើង Microsoft Edge WebView2 Runtime។</string>
+    <string name="switch_model">ប្ដូរម៉ូដែល</string>
+    <string name="model_switched">បានប្ដូរម៉ូដែល</string>
+    <string name="allow_openai_search">អនុញ្ញាតឱ្យ OpenAI ស្វែងរក</string>
 </resources>

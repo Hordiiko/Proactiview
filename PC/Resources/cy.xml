@@ -143,7 +143,7 @@
     <string name="key_punctuation">Allwedd atalnodi</string>
     <string name="settings_unsaved">Cadw newidiadau i osodiadau?</string>
     <string name="settings_discard">Gwaredu newidiadau</string>
-    <string name="backup_include_api_key">Cynhwyswch yr allwedd API</string>
+    <string name="backup_include_api_key">Cynnwys allweddi API</string>
     <string name="call_photo">Tynnwch lun</string>
     <string name="call_photo_failed">Methu tynnu'r llun.</string>
     <string name="call_shortcut_photo_global">Caniatewch y llwybr byr llun tra bod app arall yn weithredol</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Crëwyd gan: {0}</string>
     <string name="settings_email_label">Ebost:</string>
     <string name="settings_email_error">Methu agor ap e-bost.</string>
+    <string name="live_model">Model sgwrs fyw</string>
+    <string name="openai_runtime_required">Gosodwch Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Newid model</string>
+    <string name="model_switched">Newidiwyd y model</string>
+    <string name="allow_openai_search">Caniatáu OpenAI Search</string>
 </resources>

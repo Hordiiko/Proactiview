@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">低的</string>
     <string name="shake_sensitivity_standard">標準</string>
     <string name="shake_sensitivity_high">高的</string>
-    <string name="backup_include_api_key">包括 API 金鑰</string>
+    <string name="backup_include_api_key">包含 API 金鑰</string>
     <string name="shake_sensitivity_hide">隱藏震動靈敏度</string>
     <string name="open_conversation">開放對話</string>
     <string name="call_photo">拍照</string>
@@ -156,4 +156,8 @@
     <string name="report_error">無法發送報告。檢查您的連線並重試。</string>
     <string name="report_unavailable">報告在此版本中暫時無法使用。</string>
     <string name="report_reason_required">選擇一個理由。</string>
+    <string name="live_model">即時對話模型</string>
+    <string name="switch_model">切換模型</string>
+    <string name="model_switched">已切換模型</string>
+    <string name="allow_openai_search">允許 OpenAI 搜尋</string>
 </resources>

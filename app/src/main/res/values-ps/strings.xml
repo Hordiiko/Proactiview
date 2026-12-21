@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">ټیټ</string>
     <string name="shake_sensitivity_standard">معیاري</string>
     <string name="shake_sensitivity_high">لوړ</string>
-    <string name="backup_include_api_key">د API کیلي شامل کړئ</string>
+    <string name="backup_include_api_key">د API کیلي شاملې کړئ</string>
     <string name="shake_sensitivity_hide">د شاک حساسیت پټ کړئ</string>
     <string name="open_conversation">خلاصې خبرې اترې</string>
     <string name="call_photo">عکس واخلئ</string>
@@ -156,4 +156,8 @@
     <string name="report_error">راپور نشي لیږلی. خپل پیوستون وګورئ او بیا هڅه وکړئ.</string>
     <string name="report_unavailable">راپور ورکول په لنډمهاله توګه په دې جوړښت کې شتون نلري.</string>
     <string name="report_reason_required">یو دلیل وټاکئ.</string>
+    <string name="live_model">د ژوندۍ خبرې ماډل</string>
+    <string name="switch_model">ماډل بدل کړئ</string>
+    <string name="model_switched">ماډل بدل شو</string>
+    <string name="allow_openai_search">د OpenAI لټون ته اجازه ورکړئ</string>
 </resources>

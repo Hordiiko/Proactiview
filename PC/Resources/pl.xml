@@ -83,7 +83,7 @@
     <string name="speaker_user">Ty</string>
     <string name="transcript_line">{0}: {1}</string>
     <string name="prompt_language">pl</string>
-    <string name="system_prompt">Instrukcja systemowa Gemini</string>
+    <string name="system_prompt">Instrukcja systemowa</string>
     <string name="edit_system_prompt">Edytuj instrukcję systemową</string>
     <string name="reset_system_prompt">Przywróć domyślną</string>
     <string name="system_prompt_saved">Instrukcja systemowa została zapisana dla tego języka.</string>
@@ -140,7 +140,7 @@
     <string name="key_punctuation">Klawisz znaku interpunkcyjnego</string>
     <string name="settings_unsaved">Czy zapisać zmiany w ustawieniach?</string>
     <string name="settings_discard">Odrzuć zmiany</string>
-    <string name="backup_include_api_key">Dołącz klucz API</string>
+    <string name="backup_include_api_key">Dołącz klucze API</string>
     <string name="call_photo">Zrób zdjęcie</string>
     <string name="call_photo_failed">Nie udało się zrobić zdjęcia.</string>
     <string name="call_shortcut_photo_global">Skrót robienia zdjęcia działa także w innych aplikacjach</string>
@@ -177,4 +177,9 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="speaker_gemini">Gemini</string>
     <string name="call_shortcut_binding">{0} ({1})</string>
+    <string name="live_model">Model rozmowy na żywo</string>
+    <string name="openai_runtime_required">Zainstaluj Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Przełącz model</string>
+    <string name="model_switched">Przełączono model</string>
+    <string name="allow_openai_search">Zezwalaj OpenAI na wyszukiwanie w internecie</string>
 </resources>

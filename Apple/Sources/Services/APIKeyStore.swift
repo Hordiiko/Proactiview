@@ -3,7 +3,9 @@ import Security
 
 struct APIKeyStore: Sendable {
     private let service = "pl.proactivelive.app"
-    private let account = "gemini-api-key"
+    private let account: String
+
+    init(openAi: Bool = false) { account = openAi ? "openai-api-key" : "gemini-api-key" }
 
     func read() throws -> String? {
         let query: [String: Any] = [

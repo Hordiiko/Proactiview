@@ -143,7 +143,7 @@
     <string name="key_punctuation">Llave de puntuación</string>
     <string name="settings_unsaved">¿Ajustekunapi tikraykunata waqaychay?</string>
     <string name="settings_discard">Cambiokunata wikch’uy</string>
-    <string name="backup_include_api_key">API llaveta churay</string>
+    <string name="backup_include_api_key">API kichanakunata yapay</string>
     <string name="call_photo">Fotota hurquy</string>
     <string name="call_photo_failed">Mana fotota hurquyta atirqanichu.</string>
     <string name="call_shortcut_photo_global">Huk app llamk'achkaptin foto llalliq ñanta saqiy</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Paqarisqa: {0}</string>
     <string name="settings_email_label">Correo electrónico:</string>
     <string name="settings_email_error">Mana huk correo electrónico app kichayta atirqanchu.</string>
+    <string name="live_model">Kikin pacha rimanakuy modelu</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime nisqata churay.</string>
+    <string name="switch_model">Modeluta tikray</string>
+    <string name="model_switched">Modelu tikrasqa</string>
+    <string name="allow_openai_search">OpenAI maskanapaq saqiy</string>
 </resources>

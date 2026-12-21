@@ -112,7 +112,7 @@
 "settings.data_section" = "نسخة احتياطية";
 "settings.import" = "استيراد سجل المحادثات والإعدادات";
 "settings.export" = "تصدير سجل المحادثات والإعدادات";
-"settings.export_api_key" = "تضمين مفتاح API في التصدير";
+"settings.export_api_key" = "تضمين مفاتيح API";
 "settings.export_api_key_safe" = "لن يُضمَّن مفتاح API. هذا هو الإعداد الافتراضي الآمن.";
 "settings.export_api_key_warning" = "تنبيه: سيُحفظ مفتاح API كنص عادي في ملف JSON. احمِ الملف ولا تشاركه.";
 "settings.imported" = "تم استيراد البيانات.";
@@ -182,3 +182,10 @@
 "capture.open_error" = "تعذّر فتح مجلد الصور أو تغييره.";
 "capture.empty" = "لا توجد صور ملتقطة.";
 "whats_new.automatic_light" = "يمكن تشغيل المصباح تلقائيًا أثناء المكالمة عندما تصبح صورة الكاميرا الخلفية مظلمة جدًا.";
+"live_model" = "نموذج المحادثة المباشرة";
+"switch_model" = "تبديل النموذج";
+"model_switched" = "تم تبديل النموذج";
+"allow_openai_search" = "السماح بالبحث في OpenAI";
+"settings.version" = "أنت تستخدم الإصدار %@.";
+"openai_api_key" = "مفتاح واجهة برمجة التطبيقات (OpenAI)";
+"settings.key_use" = "استخدم هذا المفتاح";

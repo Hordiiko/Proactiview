@@ -176,4 +176,9 @@
     <string name="settings_author">สร้างโดย: {0}</string>
     <string name="settings_email_label">อีเมล:</string>
     <string name="settings_email_error">ไม่สามารถเปิดแอปอีเมลได้</string>
+    <string name="live_model">โมเดลสนทนาแบบสด</string>
+    <string name="openai_runtime_required">ติดตั้ง Microsoft Edge WebView2 Runtime</string>
+    <string name="switch_model">สลับโมเดล</string>
+    <string name="model_switched">สลับโมเดลแล้ว</string>
+    <string name="allow_openai_search">อนุญาตการค้นหาของ OpenAI</string>
 </resources>

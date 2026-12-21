@@ -44,8 +44,8 @@
 "call.photo_permission" = "Lubage Proactiview-l seadetes fotosid lisada.";
 "call.light_disable" = "Lülitage taskulamp välja";
 "call.light_enable" = "Lülitage taskulamp sisse";
-"call.transcript_hide" = "Peida ärakiri";
-"call.transcript_show" = "Näita ärakirja";
+"call.transcript_hide" = "Peida reaalajas transkriptsioon";
+"call.transcript_show" = "Kuva reaalajas transkriptsioon";
 "state.enabled_masculine" = "Sees";
 "state.enabled_feminine" = "Sees";
 "state.disabled_feminine" = "Väljas";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Andmed ja varundamine";
 "settings.import" = "Importige seaded ja vestlused rakendusest JSON";
 "settings.export" = "Ekspordi seaded ja vestlused JSON-sse";
-"settings.export_api_key" = "Kaasake eksportimisel võti API";
+"settings.export_api_key" = "Kaasa API võtmed";
 "settings.export_api_key_safe" = "Võti API ei kuulu komplekti. See on turvaline vaikeseade.";
 "settings.export_api_key_warning" = "Hoiatus: võti API salvestatakse lihttekstina faili JSON. Kaitske seda faili ja ärge jagage seda.";
 "settings.imported" = "Seaded ja vestlused imporditi.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Jäädvustamiskausta ei saanud avada ega muuta.";
 "capture.empty" = "Jäädvustatud pilte pole.";
 "whats_new.automatic_light" = "Taskulamp võib kõne ajal automaatselt sisse lülituda, kui tagakaamera pilt muutub väga tumedaks.";
+"live_model" = "Reaalajas vestluse mudel";
+"switch_model" = "Vaheta mudelit";
+"model_switched" = "Mudel vahetatud";
+"allow_openai_search" = "Luba OpenAI'i otsing";
+"settings.version" = "Kasutate versiooni %@.";
+"openai_api_key" = "API võti (OpenAI)";
+"settings.key_use" = "Kasuta seda võtit";

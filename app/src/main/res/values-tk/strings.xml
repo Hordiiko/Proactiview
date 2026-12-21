@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Pes</string>
     <string name="shake_sensitivity_standard">Standart</string>
     <string name="shake_sensitivity_high">Beýik</string>
-    <string name="backup_include_api_key">API düwmesini goşuň</string>
+    <string name="backup_include_api_key">API açarlaryny goş</string>
     <string name="shake_sensitivity_hide">Sarsmak duýgurlygyny gizläň</string>
     <string name="open_conversation">Açyk söhbetdeşlik</string>
     <string name="call_photo">Surata alyň</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Hasabat iberilip bilinmedi. Baglanyşygyňyzy barlaň we gaýtadan synanyşyň.</string>
     <string name="report_unavailable">Bu binada hasabat bermek wagtlaýynça elýeterli däl.</string>
     <string name="report_reason_required">Sebäbini saýlaň.</string>
+    <string name="live_model">Göni söhbetdeşlik modeli</string>
+    <string name="switch_model">Modeli çalyş</string>
+    <string name="model_switched">Model çalşyldy</string>
+    <string name="allow_openai_search">OpenAI gözlegine rugsat beriň</string>
 </resources>

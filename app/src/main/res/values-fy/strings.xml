@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Leech</string>
     <string name="shake_sensitivity_standard">Standert</string>
     <string name="shake_sensitivity_high">Heech</string>
-    <string name="backup_include_api_key">Meitsje de API-kaai yn</string>
+    <string name="backup_include_api_key">API-kaaien opnimme</string>
     <string name="shake_sensitivity_hide">Ferbergje shake gefoelichheid</string>
     <string name="open_conversation">Iepenje petear</string>
     <string name="call_photo">Nim foto</string>
@@ -156,4 +156,8 @@
     <string name="report_error">It rapport koe net ferstjoerd wurde. Kontrolearje jo ferbining en besykje it nochris.</string>
     <string name="report_unavailable">Rapportaazje is tydlik net beskikber yn dizze build.</string>
     <string name="report_reason_required">Kies in reden.</string>
+    <string name="live_model">Model foar livepetearen</string>
+    <string name="switch_model">Wikselje fan model</string>
+    <string name="model_switched">Model wiksele</string>
+    <string name="allow_openai_search">OpenAI Search tastean</string>
 </resources>

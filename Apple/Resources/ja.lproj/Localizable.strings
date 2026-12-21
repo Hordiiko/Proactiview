@@ -112,7 +112,7 @@
 "settings.data_section" = "データのバックアップ";
 "settings.import" = "履歴と設定をインポート";
 "settings.export" = "履歴と設定をエクスポート";
-"settings.export_api_key" = "エクスポートに API キーを含める";
+"settings.export_api_key" = "API キーを含める";
 "settings.export_api_key_safe" = "API キーは含まれません。これは安全な既定の設定です。";
 "settings.export_api_key_warning" = "注意：API キーは JSON ファイルに平文で保存されます。このファイルは安全に保管し、共有しないでください。";
 "settings.imported" = "データをインポートしました。";
@@ -182,3 +182,10 @@
 "capture.open_error" = "フォルダを開くか変更することができませんでした。";
 "capture.empty" = "撮影した画像はありません。";
 "whats_new.automatic_light" = "通話中に背面カメラの映像が非常に暗くなると、ライトが自動で点灯することがあります。";
+"live_model" = "ライブ会話モデル";
+"switch_model" = "モデルを切り替える";
+"model_switched" = "モデルを切り替えました";
+"allow_openai_search" = "OpenAI 検索を許可する";
+"settings.version" = "バージョン %@ を使用しています。";
+"openai_api_key" = "API キー (OpenAI)";
+"settings.key_use" = "このキーを使用";

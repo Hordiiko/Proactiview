@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Gadi bu\'aa</string>
     <string name="shake_sensitivity_standard">Sadarkaa</string>
     <string name="shake_sensitivity_high">Ol aanaa</string>
-    <string name="backup_include_api_key">Furtuu API dabalatee</string>
+    <string name="backup_include_api_key">Furtuuwwan API dabali</string>
     <string name="shake_sensitivity_hide">Miira raafamuu dhoksuu</string>
     <string name="open_conversation">Haasawa banaa</string>
     <string name="call_photo">Suuraa ka\'aa</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Gabaasni ergamuu hin dandeenye. Walitti hidhamiinsa kee ilaalii irra deebi\'ii yaali.</string>
     <string name="report_unavailable">Ijaarsa kana keessatti yeroodhaaf gabaasni hin argamu.</string>
     <string name="report_reason_required">Sababa filadhu.</string>
+    <string name="live_model">Moodeela haasawa kallattii</string>
+    <string name="switch_model">Moodeela jijjiiri</string>
+    <string name="model_switched">Moodeelli jijjiirame</string>
+    <string name="allow_openai_search">OpenAI Search hayyamaa</string>
 </resources>

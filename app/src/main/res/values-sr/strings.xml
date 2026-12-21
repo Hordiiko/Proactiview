@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Ниско</string>
     <string name="shake_sensitivity_standard">Стандард</string>
     <string name="shake_sensitivity_high">Високо</string>
-    <string name="backup_include_api_key">Укључите кључ API</string>
+    <string name="backup_include_api_key">Укључи API кључеве</string>
     <string name="shake_sensitivity_hide">Сакриј осетљивост на подрхтавање</string>
     <string name="open_conversation">Отвори разговор</string>
     <string name="call_photo">Снимите фотографију</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Извештај није могао да се пошаље. Проверите везу и покушајте поново.</string>
     <string name="report_unavailable">Извештавање је привремено недоступно у овој верзији.</string>
     <string name="report_reason_required">Изаберите разлог.</string>
+    <string name="live_model">Модел за разговор уживо</string>
+    <string name="switch_model">Промени модел</string>
+    <string name="model_switched">Модел је промењен</string>
+    <string name="allow_openai_search">Дозволи OpenAI претрагу</string>
 </resources>

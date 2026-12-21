@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">कम</string>
     <string name="shake_sensitivity_standard">मानक</string>
     <string name="shake_sensitivity_high">उच्च</string>
-    <string name="backup_include_api_key">API कुञ्जी समावेश गर्नुहोस्</string>
+    <string name="backup_include_api_key">API कुञ्जीहरू समावेश गर्नुहोस्</string>
     <string name="shake_sensitivity_hide">शेक संवेदनशीलता लुकाउनुहोस्</string>
     <string name="open_conversation">कुराकानी खोल्नुहोस्</string>
     <string name="call_photo">फोटो खिच्नुहोस्</string>
@@ -156,4 +156,8 @@
     <string name="report_error">प्रतिवेदन पठाउन सकिएन। आफ्नो जडान जाँच गर्नुहोस् र फेरि प्रयास गर्नुहोस्।</string>
     <string name="report_unavailable">यस निर्माणमा रिपोर्टिङ अस्थायी रूपमा अनुपलब्ध छ।</string>
     <string name="report_reason_required">कारण छान्नुहोस्।</string>
+    <string name="live_model">प्रत्यक्ष कुराकानीको मोडेल</string>
+    <string name="switch_model">मोडेल बदल्नुहोस्</string>
+    <string name="model_switched">मोडेल बदलियो</string>
+    <string name="allow_openai_search">OpenAI खोजलाई अनुमति दिनुहोस्</string>
 </resources>

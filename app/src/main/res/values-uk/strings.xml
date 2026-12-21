@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Низький</string>
     <string name="shake_sensitivity_standard">Стандартний</string>
     <string name="shake_sensitivity_high">Високий</string>
-    <string name="backup_include_api_key">Додайте ключ API</string>
+    <string name="backup_include_api_key">Додати ключі API</string>
     <string name="shake_sensitivity_hide">Приховати чутливість до тремтіння</string>
     <string name="open_conversation">Відкрита розмова</string>
     <string name="call_photo">Зробіть фото</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Не вдалося надіслати звіт. Перевірте підключення та повторіть спробу.</string>
     <string name="report_unavailable">Звітування тимчасово недоступне в цій збірці.</string>
     <string name="report_reason_required">Виберіть причину.</string>
+    <string name="live_model">Модель для розмови наживо</string>
+    <string name="switch_model">Перемкнути модель</string>
+    <string name="model_switched">Модель перемкнено</string>
+    <string name="allow_openai_search">Дозволити пошук OpenAI</string>
 </resources>

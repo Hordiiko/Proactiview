@@ -143,7 +143,7 @@
     <string name="key_punctuation">විරාම ලකුණු යතුර</string>
     <string name="settings_unsaved">සැකසීම් වෙත වෙනස්කම් සුරකින්නද?</string>
     <string name="settings_discard">වෙනස්කම් ඉවතලන්න</string>
-    <string name="backup_include_api_key">API යතුර ඇතුළත් කරන්න</string>
+    <string name="backup_include_api_key">API යතුරු ඇතුළත් කරන්න</string>
     <string name="call_photo">ඡායාරූපය ගන්න</string>
     <string name="call_photo_failed">ෆොටෝ එක ගන්න බැරි උනා.</string>
     <string name="call_shortcut_photo_global">වෙනත් යෙදුමක් සක්‍රිය විට ඡායාරූප කෙටිමඟට ඉඩ දෙන්න</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">නිර්මාණය කළේ: {0}</string>
     <string name="settings_email_label">විද්‍යුත් තැපෑල:</string>
     <string name="settings_email_error">ඊමේල් යෙදුමක් විවෘත කිරීමට නොහැකි විය.</string>
+    <string name="live_model">සජීවී සංවාද ආකෘතිය</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime ස්ථාපනය කරන්න.</string>
+    <string name="switch_model">ආකෘතිය මාරු කරන්න</string>
+    <string name="model_switched">ආකෘතිය මාරු කෙරිණි</string>
+    <string name="allow_openai_search">OpenAI සෙවීමට ඉඩ දෙන්න</string>
 </resources>

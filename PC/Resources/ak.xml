@@ -143,7 +143,7 @@
     <string name="key_punctuation">Nkyerɛwde nkyerɛwde safe</string>
     <string name="settings_unsaved">Fa nsakrae ahorow sie nhyehyɛe ahorow mu?</string>
     <string name="settings_discard">Tow nsakrae ahorow gu</string>
-    <string name="backup_include_api_key">Fa API safoa no ka ho</string>
+    <string name="backup_include_api_key">Fa API safoa ahorow ka ho</string>
     <string name="call_photo">Twa mfonini</string>
     <string name="call_photo_failed">Antumi antwa mfonini no.</string>
     <string name="call_shortcut_photo_global">Ma kwan ma mfonini no kwan tiawa bere a app foforo reyɛ adwuma no</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Ɔbɔɔ no: {0}</string>
     <string name="settings_email_label">Email:</string>
     <string name="settings_email_error">Entumi mmue email app biara.</string>
+    <string name="live_model">Nkɔmmɔbɔ mfonini</string>
+    <string name="openai_runtime_required">Fa Microsoft Edge WebView2 Runtime hyɛ wo kɔmputa no so.</string>
+    <string name="switch_model">Sesa mfonini</string>
+    <string name="model_switched">Wɔasesa mfonini no</string>
+    <string name="allow_openai_search">Ma kwan ma OpenAI Hwehwɛ</string>
 </resources>

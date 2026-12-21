@@ -143,7 +143,7 @@
     <string name="key_punctuation">Puntuazio tekla</string>
     <string name="settings_unsaved">Ezarpenetan aldaketak gorde nahi dituzu?</string>
     <string name="settings_discard">Baztertu aldaketak</string>
-    <string name="backup_include_api_key">Sartu API gakoa</string>
+    <string name="backup_include_api_key">Sartu API gakoak</string>
     <string name="call_photo">Atera argazkia</string>
     <string name="call_photo_failed">Ezin izan da argazkia atera.</string>
     <string name="call_shortcut_photo_global">Baimendu argazki-lasterbidea beste aplikazio bat aktibo dagoen bitartean</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Sortzailea: {0}</string>
     <string name="settings_email_label">Posta elektronikoa:</string>
     <string name="settings_email_error">Ezin izan da posta elektronikoko aplikazio bat ireki.</string>
+    <string name="live_model">Zuzeneko elkarrizketarako eredua</string>
+    <string name="openai_runtime_required">Instalatu Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Aldatu eredua</string>
+    <string name="model_switched">Eredua aldatu da</string>
+    <string name="allow_openai_search">Baimendu OpenAI Bilaketa</string>
 </resources>

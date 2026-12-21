@@ -143,7 +143,7 @@
     <string name="key_punctuation">標點符號鍵</string>
     <string name="settings_unsaved">儲存對設定的變更？</string>
     <string name="settings_discard">放棄更改</string>
-    <string name="backup_include_api_key">包括 API 金鑰</string>
+    <string name="backup_include_api_key">包含 API 金鑰</string>
     <string name="call_photo">拍照</string>
     <string name="call_photo_failed">無法拍照。</string>
     <string name="call_shortcut_photo_global">當另一個應用程式處於活動狀態時允許照片快捷方式</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">創建者： {0}</string>
     <string name="settings_email_label">電子郵件：</string>
     <string name="settings_email_error">無法開啟電子郵件應用程式。</string>
+    <string name="live_model">即時對話模型</string>
+    <string name="openai_runtime_required">請安裝 Microsoft Edge WebView2 Runtime。</string>
+    <string name="switch_model">切換模型</string>
+    <string name="model_switched">已切換模型</string>
+    <string name="allow_openai_search">允許 OpenAI 搜尋</string>
 </resources>

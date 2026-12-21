@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Madal</string>
     <string name="shake_sensitivity_standard">Standardne</string>
     <string name="shake_sensitivity_high">Kõrge</string>
-    <string name="backup_include_api_key">Kaasake võti API</string>
+    <string name="backup_include_api_key">Kaasa API võtmed</string>
     <string name="shake_sensitivity_hide">Peida värinatundlikkus</string>
     <string name="open_conversation">Ava vestlus</string>
     <string name="call_photo">Pildistage</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Aruannet ei saanud saata. Kontrollige ühendust ja proovige uuesti.</string>
     <string name="report_unavailable">Aruandlus pole selles järgus ajutiselt saadaval.</string>
     <string name="report_reason_required">Valige põhjus.</string>
+    <string name="live_model">Reaalajas vestluse mudel</string>
+    <string name="switch_model">Vaheta mudelit</string>
+    <string name="model_switched">Mudel vahetatud</string>
+    <string name="allow_openai_search">Luba OpenAI\'i otsing</string>
 </resources>

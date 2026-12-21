@@ -44,8 +44,8 @@
 "call.photo_permission" = "Proactiview ಅನ್ನು ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಫೋಟೋಗಳನ್ನು ಸೇರಿಸಲು ಅನುಮತಿಸಿ.";
 "call.light_disable" = "ಬ್ಯಾಟರಿ ದೀಪವನ್ನು ಆಫ್ ಮಾಡಿ";
 "call.light_enable" = "ಬ್ಯಾಟರಿ ದೀಪವನ್ನು ಆನ್ ಮಾಡಿ";
-"call.transcript_hide" = "ಪ್ರತಿಲೇಖನವನ್ನು ಮರೆಮಾಡಿ";
-"call.transcript_show" = "ಪ್ರತಿಲೇಖನವನ್ನು ತೋರಿಸಿ";
+"call.transcript_hide" = "ಲೈವ್ ಪ್ರತಿಲೇಖನವನ್ನು ಮರೆಮಾಡಿ";
+"call.transcript_show" = "ಲೈವ್ ಪ್ರತಿಲೇಖನವನ್ನು ತೋರಿಸಿ";
 "state.enabled_masculine" = "ಆನ್";
 "state.enabled_feminine" = "ಆನ್";
 "state.disabled_feminine" = "ಆಫ್";
@@ -114,7 +114,7 @@
 "settings.data_section" = "ಡೇಟಾ ಮತ್ತು ಬ್ಯಾಕಪ್";
 "settings.import" = "JSON ನಿಂದ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ಸಂಭಾಷಣೆಗಳನ್ನು ಆಮದು ಮಾಡಿ";
 "settings.export" = "JSON ಗೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ಸಂಭಾಷಣೆಗಳನ್ನು ರಫ್ತು ಮಾಡಿ";
-"settings.export_api_key" = "ರಫ್ತಿನಲ್ಲಿ API ಕೀಯನ್ನು ಸೇರಿಸಿ";
+"settings.export_api_key" = "API ಕೀಲಿಗಳನ್ನು ಸೇರಿಸಿ";
 "settings.export_api_key_safe" = "API ಕೀಯನ್ನು ಸೇರಿಸಲಾಗುವುದಿಲ್ಲ. ಇದು ಸುರಕ್ಷಿತ ಡೀಫಾಲ್ಟ್ ಆಗಿದೆ.";
 "settings.export_api_key_warning" = "ಎಚ್ಚರಿಕೆ: API ಕೀಲಿಯನ್ನು JSON ಫೈಲ್‌ನಲ್ಲಿ ಸರಳ ಪಠ್ಯವಾಗಿ ಸಂಗ್ರಹಿಸಲಾಗುತ್ತದೆ. ಈ ಫೈಲ್ ಅನ್ನು ರಕ್ಷಿಸಿ ಮತ್ತು ಅದನ್ನು ಹಂಚಿಕೊಳ್ಳಬೇಡಿ.";
 "settings.imported" = "ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ಸಂಭಾಷಣೆಗಳನ್ನು ಆಮದು ಮಾಡಿಕೊಳ್ಳಲಾಗಿದೆ.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "ಕ್ಯಾಪ್ಚರ್ ಫೋಲ್ಡರ್ ಅನ್ನು ತೆರೆಯಲು ಅಥವಾ ಬದಲಾಯಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.";
 "capture.empty" = "ಯಾವುದೇ ಚಿತ್ರಗಳನ್ನು ಸೆರೆಹಿಡಿದಿಲ್ಲ.";
 "whats_new.automatic_light" = "ಕರೆ ನಡೆಯುವಾಗ ಹಿಂದಿನ ಕ್ಯಾಮೆರಾದ ದೃಶ್ಯ ತುಂಬಾ ಕತ್ತಲಾದರೆ ಟಾರ್ಚ್ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಆನ್ ಆಗಬಹುದು.";
+"live_model" = "ನೇರ ಸಂಭಾಷಣೆಯ ಮಾದರಿ";
+"switch_model" = "ಮಾದರಿಯನ್ನು ಬದಲಿಸಿ";
+"model_switched" = "ಮಾದರಿಯನ್ನು ಬದಲಿಸಲಾಗಿದೆ";
+"allow_openai_search" = "OpenAI ಹುಡುಕಾಟವನ್ನು ಅನುಮತಿಸಿ";
+"settings.version" = "ನೀವು %@ ಆವೃತ್ತಿಯನ್ನು ಬಳಸುತ್ತಿರುವಿರಿ.";
+"openai_api_key" = "API ಕೀ (OpenAI)";
+"settings.key_use" = "ಈ ಕೀಲಿಯನ್ನು ಬಳಸಿ";

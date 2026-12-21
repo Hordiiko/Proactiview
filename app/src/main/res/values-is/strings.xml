@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Lágt</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">Hátt</string>
-    <string name="backup_include_api_key">Láttu API lykilinn fylgja með</string>
+    <string name="backup_include_api_key">Hafa API-lykla með</string>
     <string name="shake_sensitivity_hide">Fela hristingsnæmi</string>
     <string name="open_conversation">Opið samtal</string>
     <string name="call_photo">Taktu mynd</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Ekki tókst að senda skýrsluna. Athugaðu tenginguna þína og reyndu aftur.</string>
     <string name="report_unavailable">Skýrslugerð er tímabundið ekki tiltæk í þessari byggingu.</string>
     <string name="report_reason_required">Veldu ástæðu.</string>
+    <string name="live_model">Líkan fyrir samtöl í rauntíma</string>
+    <string name="switch_model">Skipta um líkan</string>
+    <string name="model_switched">Skipt var um líkan</string>
+    <string name="allow_openai_search">Leyfa OpenAI leit</string>
 </resources>

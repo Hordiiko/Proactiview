@@ -143,7 +143,7 @@
     <string name="key_punctuation">Mifteya xalbendiyê</string>
     <string name="settings_unsaved">Guhertinên li mîhengan tomar bike?</string>
     <string name="settings_discard">Guhertinan berdin</string>
-    <string name="backup_include_api_key">Bişkojka API vekin</string>
+    <string name="backup_include_api_key">Mifteyên API tê de bike</string>
     <string name="call_photo">Wêne bigirin</string>
     <string name="call_photo_failed">Nekarî wêne bikişîne.</string>
     <string name="call_shortcut_photo_global">Dema ku sepanek din çalak e destûr bide kurtebirra wêneyê</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Ji hêla: {0} ve hatî afirandin</string>
     <string name="settings_email_label">Email:</string>
     <string name="settings_email_error">Nekarî sepanek e-nameyê veke.</string>
+    <string name="live_model">Modela axaftina zindî</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime saz bike.</string>
+    <string name="switch_model">Modelê biguherîne</string>
+    <string name="model_switched">Model hat guhertin</string>
+    <string name="allow_openai_search">Destûrê bide Lêgerîna OpenAI</string>
 </resources>

@@ -143,7 +143,7 @@
     <string name="key_punctuation">Stekningarlykil</string>
     <string name="settings_unsaved">Goym broytingar í innstillingum?</string>
     <string name="settings_discard">Koyr broytingar burtur</string>
-    <string name="backup_include_api_key">Hav API lykilin við</string>
+    <string name="backup_include_api_key">Tak API-lyklar við</string>
     <string name="call_photo">Tak mynd</string>
     <string name="call_photo_failed">Kundi ikki taka myndina.</string>
     <string name="call_shortcut_photo_global">Loyv myndasnarvegnum, meðan ein onnur app er virkin</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Stovnað av: {0}</string>
     <string name="settings_email_label">Teldupostur:</string>
     <string name="settings_email_error">Kundi ikki opna eina teldupost app.</string>
+    <string name="live_model">Model til beinleiðis samrøður</string>
+    <string name="openai_runtime_required">Set upp Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Skift modell</string>
+    <string name="model_switched">Modellið er skift</string>
+    <string name="allow_openai_search">Loyv OpenAI leitan</string>
 </resources>

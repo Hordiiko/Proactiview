@@ -176,4 +176,9 @@
     <string name="settings_author">제작자: {0}</string>
     <string name="settings_email_label">이메일:</string>
     <string name="settings_email_error">이메일 앱을 열 수 없습니다.</string>
+    <string name="live_model">실시간 대화 모델</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime을 설치하세요.</string>
+    <string name="switch_model">모델 전환</string>
+    <string name="model_switched">모델이 전환되었습니다</string>
+    <string name="allow_openai_search">OpenAI 검색 허용</string>
 </resources>

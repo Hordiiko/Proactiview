@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Íseal</string>
     <string name="shake_sensitivity_standard">Caighdeán</string>
     <string name="shake_sensitivity_high">Ard</string>
-    <string name="backup_include_api_key">Cuir an eochair API san áireamh</string>
+    <string name="backup_include_api_key">Cuir na heochracha API san áireamh</string>
     <string name="shake_sensitivity_hide">Folaigh íogaireacht shake</string>
     <string name="open_conversation">Oscail comhrá</string>
     <string name="call_photo">Tóg grianghraf</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Níorbh fhéidir an tuairisc a sheoladh. Seiceáil do cheangal agus bain triail eile as.</string>
     <string name="report_unavailable">Níl fáil ar thuairisciú go sealadach sa leagan seo.</string>
     <string name="report_reason_required">Roghnaigh cúis.</string>
+    <string name="live_model">Samhail chomhrá bheo</string>
+    <string name="switch_model">Athraigh an tsamhail</string>
+    <string name="model_switched">Athraíodh an tsamhail</string>
+    <string name="allow_openai_search">Ceadaigh Cuardach OpenAI</string>
 </resources>

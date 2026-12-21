@@ -143,7 +143,7 @@
     <string name="key_punctuation">நிறுத்தற்குறி விசை</string>
     <string name="settings_unsaved">அமைப்புகளில் மாற்றங்களைச் சேமிக்கவா?</string>
     <string name="settings_discard">மாற்றங்களை நிராகரிக்கவும்</string>
-    <string name="backup_include_api_key">API விசையைச் சேர்க்கவும்</string>
+    <string name="backup_include_api_key">API விசைகளைச் சேர்</string>
     <string name="call_photo">புகைப்படம் எடு</string>
     <string name="call_photo_failed">புகைப்படம் எடுக்க முடியவில்லை.</string>
     <string name="call_shortcut_photo_global">மற்றொரு பயன்பாடு செயலில் இருக்கும்போது படக் குறுக்குவழியை அனுமதிக்கவும்</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">உருவாக்கியவர்: {0}</string>
     <string name="settings_email_label">மின்னஞ்சல்:</string>
     <string name="settings_email_error">மின்னஞ்சல் பயன்பாட்டைத் திறக்க முடியவில்லை.</string>
+    <string name="live_model">நேரலை உரையாடல் மாதிரி</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime ஐ நிறுவவும்.</string>
+    <string name="switch_model">மாதிரியை மாற்று</string>
+    <string name="model_switched">மாதிரி மாற்றப்பட்டது</string>
+    <string name="allow_openai_search">OpenAI தேடலை அனுமதிக்கவும்</string>
 </resources>

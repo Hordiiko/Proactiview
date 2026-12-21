@@ -143,7 +143,7 @@
     <string name="key_punctuation">Legenda tar ils segns d’annunzia</string>
     <string name="settings_unsaved">Memorisar midadas dals parameters?</string>
     <string name="settings_discard">Sbittar midadas.</string>
-    <string name="backup_include_api_key">Agiuntai la clav API.</string>
+    <string name="backup_include_api_key">Includer las clavs API</string>
     <string name="call_photo">Fotografias.</string>
     <string name="call_photo_failed">La fotografia n’ha betg pudì vegnir registrada.</string>
     <string name="call_shortcut_photo_global">Permettai d’utilisar la funcziun svelta da la fotografia, er sch’ina autra app è activa.</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Creà da: {0}</string>
     <string name="settings_email_label">E-mail:&#10;Activar il microfon.</string>
     <string name="settings_email_error">L’applicaziun dad e-mail n’ha betg pudì vegnir averta.</string>
+    <string name="live_model">Model per discurs en direct</string>
+    <string name="openai_runtime_required">Installescha Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Midar model</string>
+    <string name="model_switched">Model midà</string>
+    <string name="allow_openai_search">Permetter la tschertga da OpenAI</string>
 </resources>

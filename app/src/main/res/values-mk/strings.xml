@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Ниско</string>
     <string name="shake_sensitivity_standard">Стандарден</string>
     <string name="shake_sensitivity_high">Високо</string>
-    <string name="backup_include_api_key">Вклучете го клучот API</string>
+    <string name="backup_include_api_key">Вклучи ги клучевите за API</string>
     <string name="shake_sensitivity_hide">Сокриј ја чувствителноста на тресење</string>
     <string name="open_conversation">Отворете го разговорот</string>
     <string name="call_photo">Фотографирајте</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Извештајот не можеше да се испрати. Проверете ја врската и обидете се повторно.</string>
     <string name="report_unavailable">Известувањето е привремено недостапно во оваа верзија.</string>
     <string name="report_reason_required">Изберете причина.</string>
+    <string name="live_model">Модел за разговор во живо</string>
+    <string name="switch_model">Смени модел</string>
+    <string name="model_switched">Моделот е сменет</string>
+    <string name="allow_openai_search">Дозволи „Пребарување на OpenAI“.</string>
 </resources>

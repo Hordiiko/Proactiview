@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">နိမ့်သည်။</string>
     <string name="shake_sensitivity_standard">စံ</string>
     <string name="shake_sensitivity_high">မြင့်သည်။</string>
-    <string name="backup_include_api_key">API သော့ကို ထည့်သွင်းပါ။</string>
+    <string name="backup_include_api_key">API သော့များ ထည့်သွင်းရန်</string>
     <string name="shake_sensitivity_hide">လှုပ်လှုပ်ရွရွ ဖျောက်ပါ။</string>
     <string name="open_conversation">စကားဝိုင်းကိုဖွင့်ပါ။</string>
     <string name="call_photo">ဓာတ်ပုံရိုက်ပါ။</string>
@@ -156,4 +156,8 @@
     <string name="report_error">အစီရင်ခံစာ မပို့နိုင်ခဲ့ပါ။ သင့်ချိတ်ဆက်မှုကို စစ်ဆေးပြီး ထပ်စမ်းကြည့်ပါ။</string>
     <string name="report_unavailable">အစီရင်ခံခြင်းအား ဤတည်ဆောက်မှုတွင် ခေတ္တမရနိုင်ပါ။</string>
     <string name="report_reason_required">အကြောင်းပြချက်ကို ရွေးပါ။</string>
+    <string name="live_model">တိုက်ရိုက် စကားပြောမော်ဒယ်</string>
+    <string name="switch_model">မော်ဒယ်ပြောင်းရန်</string>
+    <string name="model_switched">မော်ဒယ်ကို ပြောင်းပြီးပါပြီ</string>
+    <string name="allow_openai_search">OpenAI Search ကို ခွင့်ပြုပါ။</string>
 </resources>

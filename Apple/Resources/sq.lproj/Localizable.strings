@@ -44,8 +44,8 @@
 "call.photo_permission" = "Lejo Proactiview të shtojë fotografi te \"Cilësimet\".";
 "call.light_disable" = "Fik elektrik dore";
 "call.light_enable" = "Ndiz elektrik dore";
-"call.transcript_hide" = "Fshih transkriptin";
-"call.transcript_show" = "Shfaq transkriptin";
+"call.transcript_hide" = "Fshih transkriptin e drejtpërdrejtë";
+"call.transcript_show" = "Shfaq transkriptin e drejtpërdrejtë";
 "state.enabled_masculine" = "Aktiv";
 "state.enabled_feminine" = "Aktiv";
 "state.disabled_feminine" = "Joaktiv";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Të dhëna dhe kopje rezervë";
 "settings.import" = "Importo cilësimet dhe bisedat nga JSON";
 "settings.export" = "Eksporto cilësimet dhe bisedat në JSON";
-"settings.export_api_key" = "Përfshi çelësin API në eksport";
+"settings.export_api_key" = "Përfshi çelësat API";
 "settings.export_api_key_safe" = "Çelësi API nuk do të përfshihet. Ky është parazgjedhja e sigurt.";
 "settings.export_api_key_warning" = "Paralajmërim: çelësi API do të ruhet si tekst i thjeshtë në skedarin JSON. Mbroni këtë skedar dhe mos e shpërndani atë.";
 "settings.imported" = "Cilësimet dhe bisedat u importuan.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Dosja e fotografimit nuk mund të hapej ose ndryshohej.";
 "capture.empty" = "Nuk ka imazhe të kapura.";
 "whats_new.automatic_light" = "Elektriku mund të ndizet automatikisht gjatë një telefonate kur pamja nga kamera e pasme errësohet shumë.";
+"live_model" = "Modeli i bisedës në kohë reale";
+"switch_model" = "Ndërro modelin";
+"model_switched" = "Modeli u ndërrua";
+"allow_openai_search" = "Lejo Kërkimin në OpenAI";
+"settings.version" = "Po përdorni versionin %@.";
+"openai_api_key" = "Çelësi API (OpenAI)";
+"settings.key_use" = "Përdor këtë çelës";

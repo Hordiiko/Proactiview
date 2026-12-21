@@ -143,7 +143,7 @@
     <string name="key_punctuation">Ċavetta tal-punteġġjatura</string>
     <string name="settings_unsaved">Tissejvja l-bidliet fis-settings?</string>
     <string name="settings_discard">Armi l-bidliet</string>
-    <string name="backup_include_api_key">Inkludi ċ-ċavetta API</string>
+    <string name="backup_include_api_key">Inkludi ċ-ċwievet tal-API</string>
     <string name="call_photo">Ħu ritratt</string>
     <string name="call_photo_failed">Ma setgħetx tieħu r-ritratt.</string>
     <string name="call_shortcut_photo_global">Ħalli s-shortcut tar-ritratti waqt li app oħra tkun attiva</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Maħluq minn: {0}</string>
     <string name="settings_email_label">Email:</string>
     <string name="settings_email_error">Ma setgħetx tiftaħ app tal-email.</string>
+    <string name="live_model">Mudell għal konverżazzjoni diretta</string>
+    <string name="openai_runtime_required">Installa Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Ibdel il-mudell</string>
+    <string name="model_switched">Il-mudell inbidel</string>
+    <string name="allow_openai_search">Ħalli OpenAI Search</string>
 </resources>

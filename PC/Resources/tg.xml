@@ -143,7 +143,7 @@
     <string name="key_punctuation">Калиди пунктуатсия</string>
     <string name="settings_unsaved">Тағиротро дар танзимот захира кунед?</string>
     <string name="settings_discard">Тағиротро партоед</string>
-    <string name="backup_include_api_key">Калиди API -ро дохил кунед</string>
+    <string name="backup_include_api_key">Калидҳои API-ро дохил кунед</string>
     <string name="call_photo">Сурат гиред</string>
     <string name="call_photo_failed">Акс гирифта натавонистам.</string>
     <string name="call_shortcut_photo_global">Ҳангоми фаъол будани як барномаи дигар ба миёнабури акс иҷозат диҳед</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Муаллиф: {0}</string>
     <string name="settings_email_label">Почтаи электронӣ:</string>
     <string name="settings_email_error">Барномаи почтаи электрониро кушода натавонист.</string>
+    <string name="live_model">Модели гуфтугӯи зинда</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime-ро насб кунед.</string>
+    <string name="switch_model">Иваз кардани модел</string>
+    <string name="model_switched">Модел иваз шуд</string>
+    <string name="allow_openai_search">Ҷустуҷӯи OpenAI-ро иҷозат диҳед</string>
 </resources>

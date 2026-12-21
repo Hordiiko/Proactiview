@@ -143,7 +143,7 @@
     <string name="key_punctuation">Kitufe cha uakifishaji</string>
     <string name="settings_unsaved">Ungependa kuhifadhi mabadiliko kwenye mipangilio?</string>
     <string name="settings_discard">Tupa mabadiliko</string>
-    <string name="backup_include_api_key">Jumuisha ufunguo wa API</string>
+    <string name="backup_include_api_key">Jumuisha funguo za API</string>
     <string name="call_photo">Piga picha</string>
     <string name="call_photo_failed">Haikuweza kupiga picha.</string>
     <string name="call_shortcut_photo_global">Ruhusu njia ya mkato ya picha wakati programu nyingine inatumika</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Imeundwa na: {0}</string>
     <string name="settings_email_label">Barua pepe:</string>
     <string name="settings_email_error">Haikuweza kufungua programu ya barua pepe.</string>
+    <string name="live_model">Muundo wa mazungumzo ya moja kwa moja</string>
+    <string name="openai_runtime_required">Sakinisha Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Badilisha modeli</string>
+    <string name="model_switched">Modeli imebadilishwa</string>
+    <string name="allow_openai_search">Ruhusu Utafutaji wa OpenAI</string>
 </resources>

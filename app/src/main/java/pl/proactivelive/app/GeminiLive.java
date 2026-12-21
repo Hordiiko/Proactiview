@@ -22,7 +22,7 @@ import okhttp3.WebSocket;
 import okhttp3.WebSocketListener;
 import okio.ByteString;
 
-final class GeminiLive {
+final class GeminiLive extends LiveSession {
     private static final String ENDPOINT = "https://generativelanguage.googleapis.com/ws/"
             + "google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContent";
     private static final int HISTORY_CHAR_LIMIT = 48_000;

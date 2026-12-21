@@ -216,7 +216,7 @@ internal sealed partial class MainWindow
         if (item.Transcript.Count == 0) return;
         var title = item.Title(strings);
         var lines = item.Transcript.Select(line =>
-            strings.Format("transcript_line", strings[line.Gemini ? "speaker_gemini" : "speaker_user"], line.Text));
+            strings.Format("transcript_line", line.Speaker(strings), line.Text));
         var text = title + "\r\n\r\n" + string.Join("\r\n\r\n", lines);
         try
         {

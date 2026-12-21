@@ -44,8 +44,8 @@
 "call.photo_permission" = "Leyfa Proactiview að bæta við myndum í stillingum.";
 "call.light_disable" = "Slökktu á vasaljósinu";
 "call.light_enable" = "Kveiktu á vasaljósi";
-"call.transcript_hide" = "Fela afrit";
-"call.transcript_show" = "Sýna afrit";
+"call.transcript_hide" = "Fela lifandi afrit";
+"call.transcript_show" = "Sýna afrit í beinni";
 "state.enabled_masculine" = "Á";
 "state.enabled_feminine" = "Á";
 "state.disabled_feminine" = "Slökkt";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Gögn og öryggisafrit";
 "settings.import" = "Flytja inn stillingar og samtöl frá JSON";
 "settings.export" = "Flytja út stillingar og samtöl til JSON";
-"settings.export_api_key" = "Láttu API lykilinn fylgja með í útflutningnum";
+"settings.export_api_key" = "Hafa API-lykla með";
 "settings.export_api_key_safe" = "API lykillinn verður ekki innifalinn. Þetta er öruggt sjálfgefið.";
 "settings.export_api_key_warning" = "Viðvörun: API lykillinn verður geymdur sem venjulegur texti í JSON skránni. Verndaðu þessa skrá og ekki deila henni.";
 "settings.imported" = "Stillingar og samtöl voru flutt inn.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Gat ekki opnað eða breytt myndatökumöppunni.";
 "capture.empty" = "Engar myndir hafa verið teknar.";
 "whats_new.automatic_light" = "Vasaljósið getur kviknað sjálfkrafa í símtali þegar myndin úr bakmyndavélinni verður mjög dökk.";
+"live_model" = "Líkan fyrir samtöl í rauntíma";
+"switch_model" = "Skipta um líkan";
+"model_switched" = "Skipt var um líkan";
+"allow_openai_search" = "Leyfa OpenAI leit";
+"settings.version" = "Þú ert að nota útgáfu %@.";
+"openai_api_key" = "API lykill (OpenAI)";
+"settings.key_use" = "Nota þennan lykil";

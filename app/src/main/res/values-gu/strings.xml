@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">નીચું</string>
     <string name="shake_sensitivity_standard">ધોરણ</string>
     <string name="shake_sensitivity_high">ઉચ્ચ</string>
-    <string name="backup_include_api_key">API કી શામેલ કરો</string>
+    <string name="backup_include_api_key">API કી સામેલ કરો</string>
     <string name="shake_sensitivity_hide">શેકની સંવેદનશીલતા છુપાવો</string>
     <string name="open_conversation">વાતચીત ખોલો</string>
     <string name="call_photo">ફોટો લો</string>
@@ -156,4 +156,8 @@
     <string name="report_error">રિપોર્ટ મોકલી શકાયો નથી. તમારું કનેક્શન તપાસો અને ફરી પ્રયાસ કરો.</string>
     <string name="report_unavailable">આ બિલ્ડમાં રિપોર્ટિંગ અસ્થાયી રૂપે અનુપલબ્ધ છે.</string>
     <string name="report_reason_required">એક કારણ પસંદ કરો.</string>
+    <string name="live_model">લાઇવ વાતચીતનું મોડેલ</string>
+    <string name="switch_model">મોડેલ બદલો</string>
+    <string name="model_switched">મોડેલ બદલાયું</string>
+    <string name="allow_openai_search">OpenAI શોધને મંજૂરી આપો</string>
 </resources>

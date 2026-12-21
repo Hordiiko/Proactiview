@@ -12,34 +12,42 @@ internal sealed partial class MainWindow
         var content = Column();
         var heading = Heading(strings["welcome_title"]);
         heading.Focusable = true;
-        AutomationProperties.SetName(heading, $"{strings["welcome_title"]}. {strings["welcome_description"]}");
         content.Children.Add(heading);
-        content.Children.Add(new TextBlock
-        {
-            Text = strings["welcome_description"], TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 0, 0, 12)
-        });
-        var key = KeyEditor();
-        content.Children.Add(FieldLabel(strings["key_field"], key));
-        content.Children.Add(key);
+        var provider = ProviderPicker();
+        content.Children.Add(FieldLabel(strings["live_model"], provider));
+        content.Children.Add(provider);
+        var originalOpenAiKey = settings.KeyFor(true);
+        var gemini = AddProviderKey(content, false, settings.ApiKey);
+        var openAi = AddProviderKey(content, true, originalOpenAiKey);
         var save = Button("save", () =>
         {
-            var value = NormalizeKey(key.Text);
-            if (value.Length == 0 || !IsKeyFormat(value))
+            var useOpenAi = (string)provider.SelectedValue == OpenAiLiveProtocol.Provider;
+            var geminiKey = NormalizeKey(gemini.Text);
+            var openAiKey = NormalizeKey(openAi.Text);
+            var primary = useOpenAi ? openAiKey : geminiKey;
+            if (primary.Length == 0 || !IsKeyFormat(geminiKey) || !IsKeyFormat(openAiKey))
             {
-                Announce(value.Length == 0 ? "key_missing" : "key_invalid");
-                key.Focus();
+                var invalidOpenAi = primary.Length == 0 ? useOpenAi : IsKeyFormat(geminiKey);
+                SetStatus(strings.ForProvider(primary.Length == 0 ? "key_missing" : "key_invalid", invalidOpenAi));
+                (invalidOpenAi ? openAi : gemini).Focus();
                 return;
             }
-            if (!SaveSettings(settings with { ApiKey = value, WelcomeCompleted = true })) return;
+            var draft = settings with
+            {
+                ApiKey = geminiKey,
+                WindowsLiveProvider = useOpenAi ? OpenAiLiveProtocol.Provider : null,
+                WelcomeCompleted = true
+            };
+            if (!SaveCredentials(draft, openAiKey, originalOpenAiKey)) return;
             ShowHome();
             if (startAfterSave) StartConversation();
         });
         var actions = new WrapPanel();
         actions.Children.Add(save);
-        actions.Children.Add(Button("get_api_key", () => OpenUrl("https://aistudio.google.com/apikey")));
         content.Children.Add(actions);
         AddBackupActions(content, welcome: true);
-        Display(Scroll(content), startAfterSave ? key : heading, null);
+        Display(Scroll(content), startAfterSave ? provider : heading, null);
+
     }
 
     private void AddBackupActions(StackPanel content, bool welcome, HashSet<Button>? enterActions = null)
@@ -57,7 +65,7 @@ internal sealed partial class MainWindow
             Content = strings["backup_include_api_key"], IsChecked = true, MinHeight = 32,
             VerticalContentAlignment = VerticalAlignment.Center
         };
-        AutomationProperties.SetName(includeKey, strings["backup_include_api_key"]);
+        AutomationProperties.SetName(includeKey, (string)includeKey.Content);
         content.Children.Add(includeKey);
         var export = Button("backup_export", () =>
             _ = TransferBackupAsync(export: true, welcome: false, includeApiKey: includeKey.IsChecked == true));

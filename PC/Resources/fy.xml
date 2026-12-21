@@ -143,7 +143,7 @@
     <string name="key_punctuation">Learpunksje kaai</string>
     <string name="settings_unsaved">Feroarings yn ynstellings bewarje?</string>
     <string name="settings_discard">Ferwiderje feroarings</string>
-    <string name="backup_include_api_key">Meitsje de API-kaai yn</string>
+    <string name="backup_include_api_key">API-kaaien opnimme</string>
     <string name="call_photo">Nim foto</string>
     <string name="call_photo_failed">Koe de foto net nimme.</string>
     <string name="call_shortcut_photo_global">Tastean de foto fluchtoets wylst in oare app is aktyf</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Makke troch: {0}</string>
     <string name="settings_email_label">E-post:</string>
     <string name="settings_email_error">Koe gjin e-postapp iepenje.</string>
+    <string name="live_model">Model foar livepetearen</string>
+    <string name="openai_runtime_required">Ynstallearje Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Wikselje fan model</string>
+    <string name="model_switched">Model wiksele</string>
+    <string name="allow_openai_search">OpenAI Search tastean</string>
 </resources>

@@ -44,8 +44,8 @@
 "call.photo_permission" = "Дозволите Proactiview да додаје фотографије у подешавањима.";
 "call.light_disable" = "Искључите батеријску лампу";
 "call.light_enable" = "Укључите батеријску лампу";
-"call.transcript_hide" = "Сакриј транскрипт";
-"call.transcript_show" = "Прикажи транскрипт";
+"call.transcript_hide" = "Сакриј транскрипт уживо";
+"call.transcript_show" = "Прикажи транскрипт уживо";
 "state.enabled_masculine" = "Он";
 "state.enabled_feminine" = "Он";
 "state.disabled_feminine" = "Офф";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Подаци и резервна копија";
 "settings.import" = "Увезите подешавања и разговоре са JSON";
 "settings.export" = "Извезите подешавања и разговоре у JSON";
-"settings.export_api_key" = "Укључите кључ API у извоз";
+"settings.export_api_key" = "Укључи API кључеве";
 "settings.export_api_key_safe" = "Кључ API неће бити укључен. Ово је сигурно подразумевано.";
 "settings.export_api_key_warning" = "Упозорење: кључ API ће бити сачуван као обичан текст у датотеци JSON. Заштитите ову датотеку и немојте је делити.";
 "settings.imported" = "Подешавања и разговори су увезени.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Није могуће отворити или променити фасциклу за снимање.";
 "capture.empty" = "Нема снимљених слика.";
 "whats_new.automatic_light" = "Батеријска лампа може аутоматски да се укључи током разговора када слика са задње камере постане веома тамна.";
+"live_model" = "Модел за разговор уживо";
+"switch_model" = "Промени модел";
+"model_switched" = "Модел је промењен";
+"allow_openai_search" = "Дозволи OpenAI претрагу";
+"settings.version" = "Користите верзију %@.";
+"openai_api_key" = "Кључ API (OpenAI)";
+"settings.key_use" = "Користи овај кључ";

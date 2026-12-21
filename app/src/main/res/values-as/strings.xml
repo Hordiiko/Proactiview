@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">নিম্ন</string>
     <string name="shake_sensitivity_standard">মানদণ্ড</string>
     <string name="shake_sensitivity_high">ওখ</string>
-    <string name="backup_include_api_key">API কি\' অন্তৰ্ভুক্ত কৰক</string>
+    <string name="backup_include_api_key">API কীসমূহ অন্তৰ্ভুক্ত কৰক</string>
     <string name="shake_sensitivity_hide">শ্বেক সংবেদনশীলতা লুকুৱাওক</string>
     <string name="open_conversation">মুকলি কথা-বতৰা</string>
     <string name="call_photo">ফটো তুলি লওক</string>
@@ -156,4 +156,8 @@
     <string name="report_error">প্রতিবেদন প্রেৰণ কৰিব পৰা নগ’ল৷ আপোনাৰ সংযোগ পৰীক্ষা কৰক আৰু পুনৰ চেষ্টা কৰক।</string>
     <string name="report_unavailable">এই বিল্ডত প্ৰতিবেদন সাময়িকভাৱে উপলব্ধ নহয়।</string>
     <string name="report_reason_required">এটা কাৰণ বাছি লওক।</string>
+    <string name="live_model">লাইভ কথোপকথনৰ মডেল</string>
+    <string name="switch_model">মডেল সলনি কৰক</string>
+    <string name="model_switched">মডেল সলনি কৰা হৈছে</string>
+    <string name="allow_openai_search">OpenAI সন্ধানৰ অনুমতি দিয়ক</string>
 </resources>

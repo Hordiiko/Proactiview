@@ -143,7 +143,7 @@
     <string name="key_punctuation">Senotlolo sa matshwao a puiso</string>
     <string name="settings_unsaved">Boloka diphetogo mo diseting?</string>
     <string name="settings_discard">Latlha diphetogo</string>
-    <string name="backup_include_api_key">Akaretsa senotlolo sa API</string>
+    <string name="backup_include_api_key">Akaretsa dilotlolo tsa API</string>
     <string name="call_photo">Tsaya senepe</string>
     <string name="call_photo_failed">Ga ke a kgona go tsaya senepe.</string>
     <string name="call_shortcut_photo_global">Letla tlhabanyetso ya senepe fa tiriswa e nngwe e ntse e dira</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">E tlhamilwe ke: {0}</string>
     <string name="settings_email_label">Imeile:</string>
     <string name="settings_email_error">Ga e kgone go bula tiriswa ya imeile.</string>
+    <string name="live_model">Sekao sa puisano ya ka tlhamalalo</string>
+    <string name="openai_runtime_required">Tsenya Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Fetola sekao</string>
+    <string name="model_switched">Sekao se fetotswe</string>
+    <string name="allow_openai_search">Letla Patlo ya OpenAI</string>
 </resources>

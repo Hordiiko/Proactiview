@@ -44,8 +44,8 @@
 "call.photo_permission" = "អនុញ្ញាតឱ្យ Proactiview បន្ថែមរូបថតនៅក្នុងការកំណត់។";
 "call.light_disable" = "បិទពិល";
 "call.light_enable" = "បើកពិល";
-"call.transcript_hide" = "លាក់ប្រតិចារិក";
-"call.transcript_show" = "បង្ហាញប្រតិចារិក";
+"call.transcript_hide" = "លាក់ប្រតិចារិកផ្ទាល់";
+"call.transcript_show" = "បង្ហាញប្រតិចារិកផ្ទាល់";
 "state.enabled_masculine" = "បើក";
 "state.enabled_feminine" = "បើក";
 "state.disabled_feminine" = "បិទ";
@@ -114,7 +114,7 @@
 "settings.data_section" = "ទិន្នន័យ និងការបម្រុងទុក";
 "settings.import" = "នាំចូលការកំណត់ និងការសន្ទនាពី JSON";
 "settings.export" = "នាំចេញការកំណត់ និងការសន្ទនាទៅ JSON";
-"settings.export_api_key" = "រួមបញ្ចូលគ្រាប់ចុច API នៅក្នុងការនាំចេញ";
+"settings.export_api_key" = "រួមបញ្ចូលសោ API";
 "settings.export_api_key_safe" = "គ្រាប់ចុច API នឹងមិនត្រូវបានរួមបញ្ចូលទេ។ នេះគឺជាលំនាំដើមសុវត្ថិភាព។";
 "settings.export_api_key_warning" = "ការព្រមាន៖ គ្រាប់ចុច API នឹងត្រូវបានរក្សាទុកជាអត្ថបទធម្មតានៅក្នុងឯកសារ JSON ។ ការពារឯកសារនេះ ហើយកុំចែករំលែកវា។";
 "settings.imported" = "ការកំណត់ និងការសន្ទនាត្រូវបាននាំចូល។";
@@ -163,3 +163,10 @@
 "capture.open_error" = "មិន​អាច​បើក ឬ​ផ្លាស់ប្ដូរ​ថត​ថត​បាន​ទេ។";
 "capture.empty" = "មិនមានរូបភាពដែលបានថតទេ។";
 "whats_new.automatic_light" = "ពិលអាចបើកដោយស្វ័យប្រវត្តិក្នុងពេលហៅទូរសព្ទ នៅពេលរូបភាពពីកាមេរ៉ាខាងក្រោយងងឹតខ្លាំង។";
+"live_model" = "ម៉ូដែលសន្ទនាផ្ទាល់";
+"switch_model" = "ប្ដូរម៉ូដែល";
+"model_switched" = "បានប្ដូរម៉ូដែល";
+"allow_openai_search" = "អនុញ្ញាតឱ្យ OpenAI ស្វែងរក";
+"settings.version" = "អ្នកកំពុងប្រើកំណែ %@ ។";
+"openai_api_key" = "គ្រាប់ចុច API (OpenAI)";
+"settings.key_use" = "ប្រើសោនេះ";

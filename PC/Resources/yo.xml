@@ -143,7 +143,7 @@
     <string name="key_punctuation">Bọtini ifamisi</string>
     <string name="settings_unsaved">Fi awọn ayipada pamọ si eto?</string>
     <string name="settings_discard">Jabọ awọn ayipada</string>
-    <string name="backup_include_api_key">Fi bọtini API kun</string>
+    <string name="backup_include_api_key">Fi àwọn kọ́kọ́rọ́ API kún un</string>
     <string name="call_photo">Ya fọto</string>
     <string name="call_photo_failed">Ko le ya fọto naa.</string>
     <string name="call_shortcut_photo_global">Gba ọna abuja fọto laaye nigba ti ohun elo miiran nṣiṣẹ</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Ti a ṣẹda nipasẹ: {0}</string>
     <string name="settings_email_label">Imeeli:</string>
     <string name="settings_email_error">Ko le ṣii ohun elo imeeli kan.</string>
+    <string name="live_model">Àwòṣe ìjíròrò lójú ẹsẹ̀</string>
+    <string name="openai_runtime_required">Fi Microsoft Edge WebView2 Runtime sí i.</string>
+    <string name="switch_model">Yí àwòṣe padà</string>
+    <string name="model_switched">A ti yí àwòṣe padà</string>
+    <string name="allow_openai_search">Gba ìwádìí OpenAI láàyè</string>
 </resources>

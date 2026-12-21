@@ -140,7 +140,7 @@
     <string name="key_punctuation">رموز اوقاف کی کلید</string>
     <string name="settings_unsaved">ترتیبات کی تبدیلیاں محفوظ کریں؟</string>
     <string name="settings_discard">تبدیلیاں رد کریں</string>
-    <string name="backup_include_api_key">API کلید شامل کریں</string>
+    <string name="backup_include_api_key">API کلیدیں شامل کریں</string>
     <string name="call_photo">تصویر لیں</string>
     <string name="call_photo_failed">تصویر نہیں لی جا سکی۔</string>
     <string name="call_shortcut_photo_global">دوسری ایپ استعمال کرتے ہوئے بھی تصویر کا شارٹ کٹ فعال رکھیں</string>
@@ -177,4 +177,9 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="speaker_gemini">Gemini</string>
     <string name="call_shortcut_binding">{0} ({1})‎</string>
+    <string name="live_model">لائیو گفتگو کا ماڈل</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime انسٹال کریں۔</string>
+    <string name="switch_model">ماڈل تبدیل کریں</string>
+    <string name="model_switched">ماڈل تبدیل ہو گیا</string>
+    <string name="allow_openai_search">OpenAI پر تلاش کی اجازت دیں</string>
 </resources>

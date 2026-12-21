@@ -143,7 +143,7 @@
     <string name="key_punctuation">വിരാമചിഹ്ന കീ</string>
     <string name="settings_unsaved">ക്രമീകരണങ്ങളിൽ മാറ്റങ്ങൾ സംരക്ഷിക്കണോ?</string>
     <string name="settings_discard">മാറ്റങ്ങൾ നിരസിക്കുക</string>
-    <string name="backup_include_api_key">API കീ ഉൾപ്പെടുത്തുക</string>
+    <string name="backup_include_api_key">API കീകൾ ഉൾപ്പെടുത്തുക</string>
     <string name="call_photo">ഫോട്ടോ എടുക്കുക</string>
     <string name="call_photo_failed">ഫോട്ടോ എടുക്കാൻ കഴിഞ്ഞില്ല.</string>
     <string name="call_shortcut_photo_global">മറ്റൊരു ആപ്പ് സജീവമായിരിക്കുമ്പോൾ ഫോട്ടോ കുറുക്കുവഴി അനുവദിക്കുക</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">സൃഷ്ടിച്ചത്: {0}</string>
     <string name="settings_email_label">ഇമെയിൽ:</string>
     <string name="settings_email_error">ഒരു ഇമെയിൽ ആപ്പ് തുറക്കാൻ കഴിഞ്ഞില്ല.</string>
+    <string name="live_model">തത്സമയ സംഭാഷണ മോഡൽ</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime ഇൻസ്റ്റാൾ ചെയ്യുക.</string>
+    <string name="switch_model">മോഡൽ മാറ്റുക</string>
+    <string name="model_switched">മോഡൽ മാറ്റി</string>
+    <string name="allow_openai_search">OpenAI തിരയൽ അനുവദിക്കുക</string>
 </resources>

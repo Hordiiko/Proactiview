@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">తక్కువ</string>
     <string name="shake_sensitivity_standard">ప్రామాణికం</string>
     <string name="shake_sensitivity_high">అధిక</string>
-    <string name="backup_include_api_key">API కీని చేర్చండి</string>
+    <string name="backup_include_api_key">API కీలను చేర్చండి</string>
     <string name="shake_sensitivity_hide">షేక్ సెన్సిటివిటీని దాచండి</string>
     <string name="open_conversation">సంభాషణను తెరవండి</string>
     <string name="call_photo">ఫోటో తీయండి</string>
@@ -156,4 +156,8 @@
     <string name="report_error">నివేదిక పంపడం సాధ్యం కాలేదు. మీ కనెక్షన్‌ని తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి.</string>
     <string name="report_unavailable">ఈ బిల్డ్‌లో రిపోర్టింగ్ తాత్కాలికంగా అందుబాటులో లేదు.</string>
     <string name="report_reason_required">ఒక కారణాన్ని ఎంచుకోండి.</string>
+    <string name="live_model">ప్రత్యక్ష సంభాషణ మోడల్</string>
+    <string name="switch_model">మోడల్‌ను మార్చండి</string>
+    <string name="model_switched">మోడల్ మారింది</string>
+    <string name="allow_openai_search">OpenAI శోధనను అనుమతించండి</string>
 </resources>

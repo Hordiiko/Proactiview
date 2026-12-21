@@ -156,4 +156,8 @@
     <string name="report_error">Die Meldung konnte nicht gesendet werden. Prüfe die Verbindung und versuche es erneut.</string>
     <string name="report_unavailable">Meldungen sind in dieser Version vorübergehend nicht verfügbar.</string>
     <string name="report_reason_required">Wähle einen Grund.</string>
+    <string name="live_model">Modell für Live-Gespräche</string>
+    <string name="switch_model">Modell wechseln</string>
+    <string name="model_switched">Modell gewechselt</string>
+    <string name="allow_openai_search">OpenAI-Suche erlauben</string>
 </resources>

@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">ಕಡಿಮೆ</string>
     <string name="shake_sensitivity_standard">ಪ್ರಮಾಣಿತ</string>
     <string name="shake_sensitivity_high">ಹೆಚ್ಚು</string>
-    <string name="backup_include_api_key">API ಕೀಯನ್ನು ಸೇರಿಸಿ</string>
+    <string name="backup_include_api_key">API ಕೀಲಿಗಳನ್ನು ಸೇರಿಸಿ</string>
     <string name="shake_sensitivity_hide">ಶೇಕ್ ಸೂಕ್ಷ್ಮತೆಯನ್ನು ಮರೆಮಾಡಿ</string>
     <string name="open_conversation">ಸಂಭಾಷಣೆಯನ್ನು ತೆರೆಯಿರಿ</string>
     <string name="call_photo">ಫೋಟೋ ತೆಗೆಯಿರಿ</string>
@@ -156,4 +156,8 @@
     <string name="report_error">ವರದಿ ಕಳುಹಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ ಹಾಗೂ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
     <string name="report_unavailable">ಈ ನಿರ್ಮಾಣದಲ್ಲಿ ವರದಿ ಮಾಡುವಿಕೆಯು ತಾತ್ಕಾಲಿಕವಾಗಿ ಲಭ್ಯವಿಲ್ಲ.</string>
     <string name="report_reason_required">ಒಂದು ಕಾರಣವನ್ನು ಆರಿಸಿ.</string>
+    <string name="live_model">ನೇರ ಸಂಭಾಷಣೆಯ ಮಾದರಿ</string>
+    <string name="switch_model">ಮಾದರಿಯನ್ನು ಬದಲಿಸಿ</string>
+    <string name="model_switched">ಮಾದರಿಯನ್ನು ಬದಲಿಸಲಾಗಿದೆ</string>
+    <string name="allow_openai_search">OpenAI ಹುಡುಕಾಟವನ್ನು ಅನುಮತಿಸಿ</string>
 </resources>

@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">ዝቅተኛ</string>
     <string name="shake_sensitivity_standard">መደበኛ</string>
     <string name="shake_sensitivity_high">ከፍተኛ</string>
-    <string name="backup_include_api_key">የAPI ቁልፍን ያካትቱ</string>
+    <string name="backup_include_api_key">የAPI ቁልፎችን አካትት</string>
     <string name="shake_sensitivity_hide">የመንቀጥቀጥ ስሜትን ደብቅ</string>
     <string name="open_conversation">ውይይት ክፈት</string>
     <string name="call_photo">ፎቶ አንሳ</string>
@@ -156,4 +156,8 @@
     <string name="report_error">ሪፖርቱ መላክ አልተቻለም። ግንኙነትዎን ይፈትሹ እና እንደገና ይሞክሩ።</string>
     <string name="report_unavailable">በዚህ ግንባታ ውስጥ ሪፖርት ማድረግ ለጊዜው አይገኝም።</string>
     <string name="report_reason_required">ምክንያት ምረጥ።</string>
+    <string name="live_model">የቀጥታ ንግግር ሞዴል</string>
+    <string name="switch_model">ሞዴል ቀይር</string>
+    <string name="model_switched">ሞዴሉ ተቀይሯል</string>
+    <string name="allow_openai_search">OpenAI ፍለጋን ፍቀድ</string>
 </resources>

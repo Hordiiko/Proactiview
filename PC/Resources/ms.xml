@@ -143,7 +143,7 @@
     <string name="key_punctuation">Kekunci tanda baca</string>
     <string name="settings_unsaved">Simpan perubahan pada tetapan?</string>
     <string name="settings_discard">Buang perubahan</string>
-    <string name="backup_include_api_key">Sertakan kekunci API</string>
+    <string name="backup_include_api_key">Sertakan kunci API</string>
     <string name="call_photo">Ambil gambar</string>
     <string name="call_photo_failed">Tidak dapat mengambil gambar.</string>
     <string name="call_shortcut_photo_global">Benarkan pintasan foto semasa apl lain aktif</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Dicipta oleh: {0}</string>
     <string name="settings_email_label">E-mel:</string>
     <string name="settings_email_error">Tidak dapat membuka apl e-mel.</string>
+    <string name="live_model">Model perbualan langsung</string>
+    <string name="openai_runtime_required">Pasang Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Tukar model</string>
+    <string name="model_switched">Model telah ditukar</string>
+    <string name="allow_openai_search">Benarkan Carian OpenAI</string>
 </resources>

@@ -143,7 +143,7 @@
     <string name="key_punctuation">Furtuu mallattoolee addaan kutuu</string>
     <string name="settings_unsaved">Jijjiirama gara qindaa'inootaatti saaguu?</string>
     <string name="settings_discard">Jijjiirama gataa</string>
-    <string name="backup_include_api_key">Furtuu API dabalatee</string>
+    <string name="backup_include_api_key">Furtuuwwan API dabali</string>
     <string name="call_photo">Suuraa ka'aa</string>
     <string name="call_photo_failed">Suuraa kaasuu hin dandeenye.</string>
     <string name="call_shortcut_photo_global">Yeroo appiin biraa socho'u karaa gabaabaa suuraa hayyamaa</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Kan uume: {0}</string>
     <string name="settings_email_label">Imeelii:</string>
     <string name="settings_email_error">Appii email banachuu hin dandeenye.</string>
+    <string name="live_model">Moodeela haasawa kallattii</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime fe'i.</string>
+    <string name="switch_model">Moodeela jijjiiri</string>
+    <string name="model_switched">Moodeelli jijjiirame</string>
+    <string name="allow_openai_search">OpenAI Search hayyamaa</string>
 </resources>

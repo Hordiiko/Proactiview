@@ -143,7 +143,7 @@
     <string name="key_punctuation">Skyrybos klavišas</string>
     <string name="settings_unsaved">Išsaugoti nustatymų pakeitimus?</string>
     <string name="settings_discard">Atmesti pakeitimus</string>
-    <string name="backup_include_api_key">Įtraukite API raktą</string>
+    <string name="backup_include_api_key">Įtraukti API raktus</string>
     <string name="call_photo">Fotografuoti</string>
     <string name="call_photo_failed">Nepavyko padaryti nuotraukos.</string>
     <string name="call_shortcut_photo_global">Leiskite nuotraukos nuorodą, kai aktyvi kita programa</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Sukūrė: {0}</string>
     <string name="settings_email_label">El. paštas:</string>
     <string name="settings_email_error">Nepavyko atidaryti el. pašto programos.</string>
+    <string name="live_model">Pokalbių tiesiogiai modelis</string>
+    <string name="openai_runtime_required">Įdiekite „Microsoft Edge WebView2 Runtime“.</string>
+    <string name="switch_model">Keisti modelį</string>
+    <string name="model_switched">Modelis pakeistas</string>
+    <string name="allow_openai_search">Leisti „OpenAI“ paiešką</string>
 </resources>

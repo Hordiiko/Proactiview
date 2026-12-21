@@ -44,8 +44,8 @@
 "call.photo_permission" = "Tillad Proactiview at tilføje billeder i Indstillinger.";
 "call.light_disable" = "Sluk lommelygten";
 "call.light_enable" = "Tænd lommelygten";
-"call.transcript_hide" = "Skjul transskription";
-"call.transcript_show" = "Vis udskrift";
+"call.transcript_hide" = "Skjul levende transskription";
+"call.transcript_show" = "Vis direkte transskription";
 "state.enabled_masculine" = "På";
 "state.enabled_feminine" = "På";
 "state.disabled_feminine" = "Slukket";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Data og backup";
 "settings.import" = "Importer indstillinger og samtaler fra JSON";
 "settings.export" = "Eksporter indstillinger og samtaler til JSON";
-"settings.export_api_key" = "Inkluder nøglen API i eksporten";
+"settings.export_api_key" = "Medtag API-nøgler";
 "settings.export_api_key_safe" = "API-nøglen medfølger ikke. Dette er den sikre standard.";
 "settings.export_api_key_warning" = "Advarsel: API-nøglen vil blive gemt som almindelig tekst i JSON-filen. Beskyt denne fil og del den ikke.";
 "settings.imported" = "Indstillinger og samtaler blev importeret.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Kunne ikke åbne eller ændre optagelsesmappen.";
 "capture.empty" = "Ingen optagede billeder.";
 "whats_new.automatic_light" = "Lommelygten kan tænde automatisk under et opkald, når billedet fra bagkameraet bliver meget mørkt.";
+"live_model" = "Model til livesamtaler";
+"switch_model" = "Skift model";
+"model_switched" = "Modellen er skiftet";
+"allow_openai_search" = "Tillad OpenAI-søgning";
+"settings.version" = "Du bruger version %@.";
+"openai_api_key" = "API nøgle (OpenAI)";
+"settings.key_use" = "Brug denne nøgle";

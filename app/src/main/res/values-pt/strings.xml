@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Baixa</string>
     <string name="shake_sensitivity_standard">Padrão</string>
     <string name="shake_sensitivity_high">Alta</string>
-    <string name="backup_include_api_key">Incluir a chave da API</string>
+    <string name="backup_include_api_key">Incluir as chaves de API</string>
     <string name="shake_sensitivity_hide">Ocultar a sensibilidade ao agitar</string>
     <string name="open_conversation">Abrir conversa</string>
     <string name="call_photo">Tirar foto</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Não foi possível enviar a denúncia. Verifique a ligação e tente novamente.</string>
     <string name="report_unavailable">As denúncias estão temporariamente indisponíveis nesta versão.</string>
     <string name="report_reason_required">Escolha um motivo.</string>
+    <string name="live_model">Modelo de conversa ao vivo</string>
+    <string name="switch_model">Trocar de modelo</string>
+    <string name="model_switched">Modelo trocado</string>
+    <string name="allow_openai_search">Permitir pesquisas no OpenAI</string>
 </resources>

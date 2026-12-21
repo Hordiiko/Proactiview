@@ -144,7 +144,7 @@
     <string name="key_punctuation">Punctuation key</string>
     <string name="settings_unsaved">Save changes to settings?</string>
     <string name="settings_discard">Discard changes</string>
-    <string name="backup_include_api_key">Include the API key</string>
+    <string name="backup_include_api_key">Include API keys</string>
     <string name="call_photo">Take photo</string>
     <string name="call_photo_failed">Could not take the photo.</string>
     <string name="call_shortcut_photo_global">Allow the photo shortcut while another app is active</string>
@@ -177,4 +177,9 @@
     <string name="settings_author">Created by: {0}</string>
     <string name="settings_email_label">Email:</string>
     <string name="settings_email_error">Could not open an email app.</string>
+    <string name="live_model">Live conversation model</string>
+    <string name="openai_runtime_required">Install Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Switch model</string>
+    <string name="model_switched">Model switched</string>
+    <string name="allow_openai_search">Allow OpenAI web search</string>
 </resources>

@@ -44,8 +44,8 @@
 "call.photo_permission" = "Permiteți lui Proactiview să adauge fotografii în Setări.";
 "call.light_disable" = "Oprește lanterna";
 "call.light_enable" = "Porniți lanterna";
-"call.transcript_hide" = "Ascunde transcrierea";
-"call.transcript_show" = "Arată transcrierea";
+"call.transcript_hide" = "Ascunde transcrierea live";
+"call.transcript_show" = "Afișează transcrierea live";
 "state.enabled_masculine" = "Pe";
 "state.enabled_feminine" = "Pe";
 "state.disabled_feminine" = "Oprit";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Date și backup";
 "settings.import" = "Importă setări și conversații din JSON";
 "settings.export" = "Exportați setările și conversațiile în JSON";
-"settings.export_api_key" = "Includeți cheia API în export";
+"settings.export_api_key" = "Include cheile API";
 "settings.export_api_key_safe" = "Cheia API nu va fi inclusă. Aceasta este implicită sigură.";
 "settings.export_api_key_warning" = "Atenție: cheia API va fi stocată ca text simplu în fișierul JSON. Protejați acest fișier și nu îl partajați.";
 "settings.imported" = "Setările și conversațiile au fost importate.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Nu s-a putut deschide sau modifica folderul de captură.";
 "capture.empty" = "Nu există imagini capturate.";
 "whats_new.automatic_light" = "Lanterna se poate aprinde automat în timpul unui apel când imaginea de la camera din spate devine foarte întunecată.";
+"live_model" = "Model pentru conversații în direct";
+"switch_model" = "Schimbă modelul";
+"model_switched" = "Modelul a fost schimbat";
+"allow_openai_search" = "Permite căutarea OpenAI";
+"settings.version" = "Utilizați versiunea %@.";
+"openai_api_key" = "Cheie API (OpenAI)";
+"settings.key_use" = "Folosește această cheie";

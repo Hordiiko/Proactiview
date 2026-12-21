@@ -44,8 +44,8 @@
 "call.photo_permission" = "Zezwól Proactiview na dodawanie zdjęć w Ustawieniach.";
 "call.light_disable" = "Wyłącz latarkę";
 "call.light_enable" = "Włącz latarkę";
-"call.transcript_hide" = "Ukryj transkrypt";
-"call.transcript_show" = "Pokaż transkrypt";
+"call.transcript_hide" = "Ukryj transkrypcję na żywo";
+"call.transcript_show" = "Pokaż transkrypcję na żywo";
 "state.enabled_masculine" = "Włączony";
 "state.enabled_feminine" = "Włączona";
 "state.disabled_feminine" = "Wyłączona";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Dane i kopia zapasowa";
 "settings.import" = "Importuj ustawienia i rozmowy z JSON";
 "settings.export" = "Eksportuj ustawienia i rozmowy do JSON";
-"settings.export_api_key" = "Dołącz klucz API do eksportu";
+"settings.export_api_key" = "Dołącz klucze API";
 "settings.export_api_key_safe" = "Klucz API nie zostanie dołączony. To bezpieczne ustawienie domyślne.";
 "settings.export_api_key_warning" = "Uwaga: klucz API zostanie zapisany w pliku JSON jako jawny tekst. Chroń ten plik i nikomu go nie udostępniaj.";
 "settings.imported" = "Zaimportowano ustawienia i rozmowy.";
@@ -184,3 +184,10 @@
 "capture.open_error" = "Nie udało się otworzyć lub zmienić folderu.";
 "capture.empty" = "Brak zapisanych zdjęć i zrzutów.";
 "whats_new.automatic_light" = "Latarka może się włączyć automatycznie w trakcie rozmowy, gdy obraz z tylnego aparatu stanie się bardzo ciemny.";
+"live_model" = "Model rozmowy na żywo";
+"switch_model" = "Przełącz model";
+"model_switched" = "Przełączono model";
+"allow_openai_search" = "Zezwalaj OpenAI na wyszukiwanie w internecie";
+"settings.version" = "Używasz wersji %@.";
+"openai_api_key" = "Klucz API (OpenAI)";
+"settings.key_use" = "Użyj tego klucza";

@@ -156,4 +156,8 @@
     <string name="report_error">報告を送信できませんでした。接続を確認して再試行してください。</string>
     <string name="report_unavailable">このバージョンでは報告機能を一時的に利用できません。</string>
     <string name="report_reason_required">理由を選択してください。</string>
+    <string name="live_model">ライブ会話モデル</string>
+    <string name="switch_model">モデルを切り替える</string>
+    <string name="model_switched">モデルを切り替えました</string>
+    <string name="allow_openai_search">OpenAI 検索を許可する</string>
 </resources>

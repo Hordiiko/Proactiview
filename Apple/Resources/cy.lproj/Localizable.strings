@@ -44,8 +44,8 @@
 "call.photo_permission" = "Caniatáu i Proactiview ychwanegu lluniau yn y Gosodiadau.";
 "call.light_disable" = "Diffoddwch y fflachlamp";
 "call.light_enable" = "Trowch y flashlight ymlaen";
-"call.transcript_hide" = "Cuddio'r trawsgrifiad";
-"call.transcript_show" = "Dangos trawsgrifiad";
+"call.transcript_hide" = "Cuddio trawsgrifiad byw";
+"call.transcript_show" = "Dangos trawsgrifiad byw";
 "state.enabled_masculine" = "Ar";
 "state.enabled_feminine" = "Ar";
 "state.disabled_feminine" = "I ffwrdd";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Data a gwneud copi wrth gefn";
 "settings.import" = "Mewnforio gosodiadau a sgyrsiau o JSON";
 "settings.export" = "Allforio gosodiadau a sgyrsiau i JSON";
-"settings.export_api_key" = "Cynhwyswch yr allwedd API yn yr allforyn";
+"settings.export_api_key" = "Cynnwys allweddi API";
 "settings.export_api_key_safe" = "Ni fydd yr allwedd API yn cael ei gynnwys. Dyma'r rhagosodiad diogel.";
 "settings.export_api_key_warning" = "Rhybudd: bydd yr allwedd API yn cael ei storio fel testun plaen yn y ffeil JSON. Diogelwch y ffeil hon a pheidiwch â'i rhannu.";
 "settings.imported" = "Mewnforiwyd gosodiadau a sgyrsiau.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Methu agor na newid y ffolder dal.";
 "capture.empty" = "Does dim delweddau wedi’u cipio.";
 "whats_new.automatic_light" = "Gall y dortsh droi ymlaen yn awtomatig yn ystod galwad pan fydd delwedd y camera cefn yn mynd yn dywyll iawn.";
+"live_model" = "Model sgwrs fyw";
+"switch_model" = "Newid model";
+"model_switched" = "Newidiwyd y model";
+"allow_openai_search" = "Caniatáu OpenAI Search";
+"settings.version" = "Rydych chi'n defnyddio fersiwn %@.";
+"openai_api_key" = "Allwedd API (OpenAI)";
+"settings.key_use" = "Defnyddio’r allwedd hon";

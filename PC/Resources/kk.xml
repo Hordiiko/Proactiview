@@ -143,7 +143,7 @@
     <string name="key_punctuation">Тыныс белгісі</string>
     <string name="settings_unsaved">Параметрлерге өзгертулер сақталсын ба?</string>
     <string name="settings_discard">Өзгерістерді алып тастаңыз</string>
-    <string name="backup_include_api_key">API кілтін қосыңыз</string>
+    <string name="backup_include_api_key">API кілттерін қосу</string>
     <string name="call_photo">Фотоға түсіру</string>
     <string name="call_photo_failed">Фотоға түсіру мүмкін болмады.</string>
     <string name="call_shortcut_photo_global">Басқа қолданба белсенді болған кезде фотосурет таңбашасына рұқсат беріңіз</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Жасаған: {0}</string>
     <string name="settings_email_label">Электрондық пошта:</string>
     <string name="settings_email_error">Электрондық пошта қолданбасын ашу мүмкін болмады.</string>
+    <string name="live_model">Тікелей сөйлесу моделі</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime бағдарламасын орнатыңыз.</string>
+    <string name="switch_model">Модельді ауыстыру</string>
+    <string name="model_switched">Модель ауыстырылды</string>
+    <string name="allow_openai_search">OpenAI іздеуге рұқсат етіңіз</string>
 </resources>

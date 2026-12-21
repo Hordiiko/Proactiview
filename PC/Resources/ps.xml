@@ -143,7 +143,7 @@
     <string name="key_punctuation">د ټکي ټکي</string>
     <string name="settings_unsaved">په ترتیباتو کې بدلونونه خوندي کړئ؟</string>
     <string name="settings_discard">بدلونونه پریږدئ</string>
-    <string name="backup_include_api_key">د API کیلي شامل کړئ</string>
+    <string name="backup_include_api_key">د API کیلي شاملې کړئ</string>
     <string name="call_photo">عکس واخلئ</string>
     <string name="call_photo_failed">عکس نشي اخیستلی.</string>
     <string name="call_shortcut_photo_global">د عکس شارټ کټ ته اجازه ورکړئ پداسې حال کې چې بل اپلیکیشن فعال وي</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">لخوا جوړ شوی: {0}</string>
     <string name="settings_email_label">بریښنالیک:</string>
     <string name="settings_email_error">د بریښنالیک اپلیکیشن خلاص نشو.</string>
+    <string name="live_model">د ژوندۍ خبرې ماډل</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime نصب کړئ.</string>
+    <string name="switch_model">ماډل بدل کړئ</string>
+    <string name="model_switched">ماډل بدل شو</string>
+    <string name="allow_openai_search">د OpenAI لټون ته اجازه ورکړئ</string>
 </resources>

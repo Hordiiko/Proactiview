@@ -4,6 +4,14 @@ Proactiview connects blind and low-vision users to Gemini 4 Live. With Proactive
 
 [Download the latest Windows x64 release](https://github.com/paoscripts/Proactiview/releases/latest/download/Proactiview-Windows-x64.zip)
 
+## GPT-Live-1.2
+
+Select **GPT-Live-1.2** in **Live conversation model** on the welcome screen or in **Settings**. Enter an OpenAI Platform API key for a project that can use Live sessions, then select **Save**. Use **Voice** in Settings to hear a sample and choose from the 48 built-in voices. Sample generation uses the OpenAI API. [OpenAI Platform API keys](https://platform.openai.com/api-keys) · [GPT-Live-1.2](https://developers.openai.com/api/docs/models/gpt-live-1.2)
+
+GPT-Live audio, camera and screen sharing use Microsoft Edge WebView2 Runtime. Each provider has its own API key, selected voice and web search setting. OpenAI web search starts off. [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)
+
+The OpenAI key is encrypted for the current Windows user. Portable exports include both keys when **Include API keys** is selected. When both keys are saved, you can switch models during a call. Proactiview can also switch automatically when a provider reports that you have reached your quota.
+
 ## Get started
 
 1. Extract the ZIP to a writable folder and run `Proactiview.exe`. The package includes .NET.
@@ -22,7 +30,7 @@ Proactiview checks GitHub at startup and downloads verified updates. **Open upda
 ## Use the keyboard
 
 - **Tab** and **Shift+Tab** move between controls. **Alt+Left Arrow** returns to the previous view.
-- During a call, **Ctrl+Shift+M** toggles the microphone, **Ctrl+Shift+O** the camera, **Ctrl+Shift+P** takes a photo, **Ctrl+Shift+S** toggles screen sharing, **Ctrl+Shift+A** turns off the microphone and the active video source, and **Ctrl+Shift+H** ends the call.
+- During a call, **Ctrl+Shift+M** toggles the microphone, **Ctrl+Shift+O** the camera, **Ctrl+Shift+P** takes a photo, and **Ctrl+Shift+S** toggles screen sharing. **Ctrl+Shift+A** pauses the microphone and active video source and restores them on the next press. **Ctrl+Shift+H** ends the call.
 - In history, **Enter** opens the selected conversation and **Delete** deletes it after confirmation. In Favorites, **Delete** removes it from Favorites. **Shift+F10** opens conversation actions. When selecting multiple entries, **Delete** acts on the checked entries.
 - In a transcript, **Up/Down** moves by line. **Ctrl+Up/Down** moves between messages and announces the message to a screen reader. **Ctrl+Left/Right** moves by word. **Ctrl+Home/End** goes to the start or end. In a saved conversation, **Tab** goes directly from the transcript to **Continue conversation**. Expand **Live transcript** to read the current call.
 - Select **Continue conversation** below a saved transcript to provide Gemini with the latest portion as context. New turns appear in the same history entry.
@@ -41,7 +49,7 @@ Proactiview checks GitHub at startup and downloads verified updates. **Open upda
 
 `settings.json` next to `Proactiview.exe` stores settings, the API key, and conversation history. You can copy it to a phone and choose **Import history and settings** in Proactiview on Android. The file contains the key and transcripts in readable form. Store it securely.
 
-Use **Export history and settings** for a portable copy. The **Include the API key** checkbox above the export button is selected by default. Clear it to export without the key. Importing that copy preserves the destination device's key.
+Use **Export history and settings** for a portable copy. The **Include API keys** checkbox above the export button is selected by default. Clear it to export without keys. Importing that copy preserves the destination device's keys.
 
 On upgrade, the app reads earlier settings from beside the executable or from `%LOCALAPPDATA%\Proactiview\settings.json` and copies history from `%LOCALAPPDATA%\Proactiview\History` into the combined file.
 

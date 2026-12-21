@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Baxua</string>
     <string name="shake_sensitivity_standard">Estandarra</string>
     <string name="shake_sensitivity_high">Alta</string>
-    <string name="backup_include_api_key">Sartu API gakoa</string>
+    <string name="backup_include_api_key">Sartu API gakoak</string>
     <string name="shake_sensitivity_hide">Ezkutatu astinduaren sentsibilitatea</string>
     <string name="open_conversation">Elkarrizketa irekia</string>
     <string name="call_photo">Atera argazkia</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Ezin izan da txostena bidali. Egiaztatu konexioa eta saiatu berriro.</string>
     <string name="report_unavailable">Txostenak ez daude erabilgarri aldi baterako konpilazio honetan.</string>
     <string name="report_reason_required">Aukeratu arrazoi bat.</string>
+    <string name="live_model">Zuzeneko elkarrizketarako eredua</string>
+    <string name="switch_model">Aldatu eredua</string>
+    <string name="model_switched">Eredua aldatu da</string>
+    <string name="allow_openai_search">Baimendu OpenAI Bilaketa</string>
 </resources>

@@ -44,8 +44,8 @@
 "call.photo_permission" = "Consenti a Proactiview di aggiungere foto nelle Impostazioni.";
 "call.light_disable" = "Spegni la torcia";
 "call.light_enable" = "Accendi la torcia";
-"call.transcript_hide" = "Nascondi trascrizione";
-"call.transcript_show" = "Mostra la trascrizione";
+"call.transcript_hide" = "Nascondi la trascrizione live";
+"call.transcript_show" = "Mostra la trascrizione in tempo reale";
 "state.enabled_masculine" = "SU";
 "state.enabled_feminine" = "SU";
 "state.disabled_feminine" = "Spento";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Dati e backup";
 "settings.import" = "Importa impostazioni e conversazioni da JSON";
 "settings.export" = "Esporta impostazioni e conversazioni su JSON";
-"settings.export_api_key" = "Includere la chiave API nell'esportazione";
+"settings.export_api_key" = "Includi le chiavi API";
 "settings.export_api_key_safe" = "La chiave API non sarà inclusa. Questa è l'impostazione predefinita sicura.";
 "settings.export_api_key_warning" = "Attenzione: la chiave API verrà memorizzata come testo normale nel file JSON. Proteggi questo file e non condividerlo.";
 "settings.imported" = "Le impostazioni e le conversazioni sono state importate.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Impossibile aprire o modificare la cartella di acquisizione.";
 "capture.empty" = "Nessuna immagine acquisita.";
 "whats_new.automatic_light" = "La torcia può accendersi automaticamente durante una chiamata quando l’immagine della fotocamera posteriore diventa molto scura.";
+"live_model" = "Modello di conversazione in tempo reale";
+"switch_model" = "Cambia modello";
+"model_switched" = "Modello cambiato";
+"allow_openai_search" = "Consenti Ricerca OpenAI";
+"settings.version" = "Stai utilizzando la versione %@.";
+"openai_api_key" = "Chiave API (OpenAI)";
+"settings.key_use" = "Usa questa chiave";

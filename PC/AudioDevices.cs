@@ -165,21 +165,33 @@ internal sealed class VoicePreview : IDisposable
     public static readonly string[] Voices = ["", "Aoede", "Charon", "Fenrir", "Kore", "Leda", "Orus", "Puck", "Zephyr"];
     private CancellationTokenSource? active;
 
-    public async Task<bool> PlayAsync(string voice, string key, string text, bool useDemo)
+    public Task<bool> PlayAsync(string voice, string key, string text, bool useDemo)
+    {
+        var file = voice switch { "" => "zephyr", "Aoede" => "aoeda", _ => voice.ToLowerInvariant() };
+        var url = $"https://firebase.google.com/static/docs/ai-logic/audio/voices/chirp3-hd-{file}.wav";
+        var identity = useDemo ? "sample:demo:" + url : $"sample:gemini-3.8-flash-lite-tts:{voice}\n{text}";
+        return PlaySampleAsync(identity, useDemo || key.Length != 0,
+            token => useDemo ? Http.GetByteArrayAsync(url, token) : GeminiVoices.SampleAsync(key, voice, text, token));
+    }
+
+    public Task<bool> PlayOpenAiAsync(string voice, string key, string text) =>
+        PlaySampleAsync($"sample:{OpenAiLiveProtocol.Model}:v2:{voice}\n{text}", key.Length != 0, async token =>
+        {
+            await Task.Delay(350, token);
+            return await OpenAiVoiceSample.DownloadAsync(key, voice, text, token);
+        });
+
+    private async Task<bool> PlaySampleAsync(string identity, bool canDownload, Func<CancellationToken, Task<byte[]>> retrieve)
     {
         Stop();
         using var request = new CancellationTokenSource();
         active = request;
         try
         {
-            var file = voice switch { "" => "zephyr", "Aoede" => "aoeda", _ => voice.ToLowerInvariant() };
-            var url = $"https://firebase.google.com/static/docs/ai-logic/audio/voices/chirp3-hd-{file}.wav";
-            var identity = useDemo ? "sample:demo:" + url : $"sample:gemini-3.8-flash-lite-tts:{voice}\n{text}";
             var bytes = await Task.Run(() => VoiceCache.Default.Read(identity), request.Token);
             var download = bytes is null;
-            if (download && !useDemo && key.Length == 0) return false;
-            bytes ??= useDemo ? await Http.GetByteArrayAsync(url, request.Token)
-                : await GeminiVoices.SampleAsync(key, voice, text, request.Token);
+            if (download && !canDownload) return false;
+            bytes ??= await retrieve(request.Token);
             request.Token.ThrowIfCancellationRequested();
             using var stream = new MemoryStream(bytes, writable: false);
             using var wave = new WaveFileReader(stream);

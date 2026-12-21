@@ -143,7 +143,7 @@
     <string name="key_punctuation">विराम चिह्न कुञ्जी</string>
     <string name="settings_unsaved">सेटिङ्हरूमा परिवर्तनहरू सुरक्षित गर्ने हो?</string>
     <string name="settings_discard">परिवर्तनहरू खारेज गर्नुहोस्</string>
-    <string name="backup_include_api_key">API कुञ्जी समावेश गर्नुहोस्</string>
+    <string name="backup_include_api_key">API कुञ्जीहरू समावेश गर्नुहोस्</string>
     <string name="call_photo">फोटो खिच्नुहोस्</string>
     <string name="call_photo_failed">फोटो खिच्न सकेन।</string>
     <string name="call_shortcut_photo_global">अर्को एप सक्रिय हुँदा फोटो सर्टकटलाई अनुमति दिनुहोस्</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">द्वारा सिर्जना गरिएको: {0}</string>
     <string name="settings_email_label">इमेल:</string>
     <string name="settings_email_error">इमेल एप खोल्न सकिएन।</string>
+    <string name="live_model">प्रत्यक्ष कुराकानीको मोडेल</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime स्थापना गर्नुहोस्।</string>
+    <string name="switch_model">मोडेल बदल्नुहोस्</string>
+    <string name="model_switched">मोडेल बदलियो</string>
+    <string name="allow_openai_search">OpenAI खोजलाई अनुमति दिनुहोस्</string>
 </resources>

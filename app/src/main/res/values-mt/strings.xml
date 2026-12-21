@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Baxx</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">Għoli</string>
-    <string name="backup_include_api_key">Inkludi ċ-ċavetta API</string>
+    <string name="backup_include_api_key">Inkludi ċ-ċwievet tal-API</string>
     <string name="shake_sensitivity_hide">Aħbi sensittività ħawwad</string>
     <string name="open_conversation">Konverżazzjoni miftuħa</string>
     <string name="call_photo">Ħu ritratt</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Ir-rapport ma setax jintbagħat. Iċċekkja l-konnessjoni tiegħek u erġa\' pprova.</string>
     <string name="report_unavailable">Ir-rappurtar huwa temporanjament mhux disponibbli f\'din il-bini.</string>
     <string name="report_reason_required">Agħżel raġuni.</string>
+    <string name="live_model">Mudell għal konverżazzjoni diretta</string>
+    <string name="switch_model">Ibdel il-mudell</string>
+    <string name="model_switched">Il-mudell inbidel</string>
+    <string name="allow_openai_search">Ħalli OpenAI Search</string>
 </resources>

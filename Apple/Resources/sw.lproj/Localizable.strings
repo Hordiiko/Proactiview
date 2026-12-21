@@ -44,8 +44,8 @@
 "call.photo_permission" = "Ruhusu Proactiview kuongeza picha katika Mipangilio.";
 "call.light_disable" = "Zima tochi";
 "call.light_enable" = "Washa tochi";
-"call.transcript_hide" = "Ficha manukuu";
-"call.transcript_show" = "Onyesha manukuu";
+"call.transcript_hide" = "Ficha manukuu ya moja kwa moja";
+"call.transcript_show" = "Onyesha manukuu ya moja kwa moja";
 "state.enabled_masculine" = "Washa";
 "state.enabled_feminine" = "Washa";
 "state.disabled_feminine" = "Imezimwa";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Data na chelezo";
 "settings.import" = "Ingiza mipangilio na mazungumzo kutoka JSON";
 "settings.export" = "Hamisha mipangilio na mazungumzo kwa JSON";
-"settings.export_api_key" = "Jumuisha kitufe cha API katika usafirishaji";
+"settings.export_api_key" = "Jumuisha funguo za API";
 "settings.export_api_key_safe" = "Kitufe cha API hakitajumuishwa. Hii ndiyo chaguo-msingi salama.";
 "settings.export_api_key_warning" = "Onyo: kitufe cha API kitahifadhiwa kama maandishi wazi katika faili ya JSON. Linda faili hii na usiishiriki.";
 "settings.imported" = "Mipangilio na mazungumzo yaliletwa.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Haikuweza kufungua au kubadilisha folda ya kunasa.";
 "capture.empty" = "Hakuna picha zilizopigwa.";
 "whats_new.automatic_light" = "Tochi inaweza kuwaka kiotomatiki wakati wa simu ikiwa picha ya kamera ya nyuma inakuwa na giza sana.";
+"live_model" = "Muundo wa mazungumzo ya moja kwa moja";
+"switch_model" = "Badilisha modeli";
+"model_switched" = "Modeli imebadilishwa";
+"allow_openai_search" = "Ruhusu Utafutaji wa OpenAI";
+"settings.version" = "Unatumia toleo la %@.";
+"openai_api_key" = "Kitufe cha API (OpenAI)";
+"settings.key_use" = "Tumia ufunguo huu";

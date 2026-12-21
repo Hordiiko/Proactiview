@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Hoose</string>
     <string name="shake_sensitivity_standard">Heerka</string>
     <string name="shake_sensitivity_high">Sare</string>
-    <string name="backup_include_api_key">Ku dar furaha API</string>
+    <string name="backup_include_api_key">Ku dar furayaasha API</string>
     <string name="shake_sensitivity_hide">Qari dareenka ruxay</string>
     <string name="open_conversation">Wada hadal furan</string>
     <string name="call_photo">Sawir qaad</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Warbixinta waa la diri waayay Hubi xidhiidhkaaga oo isku day mar kale.</string>
     <string name="report_unavailable">Ka warbixinta si ku meel gaar ah ayaan looga heli karin dhismahan.</string>
     <string name="report_reason_required">Dooro sabab.</string>
+    <string name="live_model">Moodeelka wada hadalka tooska ah</string>
+    <string name="switch_model">Beddel moodeelka</string>
+    <string name="model_switched">Moodeelka waa la beddelay</string>
+    <string name="allow_openai_search">Oggolow raadinta OpenAI</string>
 </resources>

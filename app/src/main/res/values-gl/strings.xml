@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Baixo</string>
     <string name="shake_sensitivity_standard">Estándar</string>
     <string name="shake_sensitivity_high">Alto</string>
-    <string name="backup_include_api_key">Inclúa a chave API</string>
+    <string name="backup_include_api_key">Incluír as claves da API</string>
     <string name="shake_sensitivity_hide">Ocultar a sensibilidade ao axitación</string>
     <string name="open_conversation">Conversa aberta</string>
     <string name="call_photo">Fai unha foto</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Non se puido enviar o informe. Comproba a túa conexión e téntao de novo.</string>
     <string name="report_unavailable">Os informes non están dispoñibles temporalmente nesta compilación.</string>
     <string name="report_reason_required">Escolle un motivo.</string>
+    <string name="live_model">Modelo de conversa en directo</string>
+    <string name="switch_model">Cambiar de modelo</string>
+    <string name="model_switched">Cambiouse o modelo</string>
+    <string name="allow_openai_search">Permitir a Busca de OpenAI</string>
 </resources>

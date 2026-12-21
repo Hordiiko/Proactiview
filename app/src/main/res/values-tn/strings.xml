@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Kwa tlase</string>
     <string name="shake_sensitivity_standard">Mokgele</string>
     <string name="shake_sensitivity_high">Kwa godimo</string>
-    <string name="backup_include_api_key">Akaretsa senotlolo sa API</string>
+    <string name="backup_include_api_key">Akaretsa dilotlolo tsa API</string>
     <string name="shake_sensitivity_hide">Fitlha bosisi jwa go roroma</string>
     <string name="open_conversation">Go simolola motlotlo</string>
     <string name="call_photo">Tsaya senepe</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Pegelo ga e a kgona go romelwa. Tlhola kgolagano ya gago o bo o leka gape.</string>
     <string name="report_unavailable">Go bega ga go yo ka nakwana mo kagong eno.</string>
     <string name="report_reason_required">Tlhopha lebaka.</string>
+    <string name="live_model">Sekao sa puisano ya ka tlhamalalo</string>
+    <string name="switch_model">Fetola sekao</string>
+    <string name="model_switched">Sekao se fetotswe</string>
+    <string name="allow_openai_search">Letla Patlo ya OpenAI</string>
 </resources>

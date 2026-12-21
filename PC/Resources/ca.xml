@@ -143,7 +143,7 @@
     <string name="key_punctuation">Tecla de puntuació</string>
     <string name="settings_unsaved">Vols desar els canvis a la configuració?</string>
     <string name="settings_discard">Descartar els canvis</string>
-    <string name="backup_include_api_key">Incloeu la clau API</string>
+    <string name="backup_include_api_key">Inclou les claus d’API</string>
     <string name="call_photo">Fes una foto</string>
     <string name="call_photo_failed">No s'ha pogut fer la foto.</string>
     <string name="call_shortcut_photo_global">Permet la drecera de la foto mentre una altra aplicació està activa</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Creat per: {0}</string>
     <string name="settings_email_label">Correu electrònic:</string>
     <string name="settings_email_error">No s'ha pogut obrir una aplicació de correu electrònic.</string>
+    <string name="live_model">Model de conversa en directe</string>
+    <string name="openai_runtime_required">Instal·la Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Canvia de model</string>
+    <string name="model_switched">S’ha canviat de model</string>
+    <string name="allow_openai_search">Permet la cerca de OpenAI</string>
 </resources>

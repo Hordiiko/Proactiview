@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Hasi</string>
     <string name="shake_sensitivity_standard">Bisanzwe</string>
     <string name="shake_sensitivity_high">Hejuru</string>
-    <string name="backup_include_api_key">Shyiramo urufunguzo rwa API</string>
+    <string name="backup_include_api_key">Shyiramo imfunguzo za API</string>
     <string name="shake_sensitivity_hide">Hisha ibyiyumvo bya shake</string>
     <string name="open_conversation">Fungura ikiganiro</string>
     <string name="call_photo">Fata ifoto</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Raporo ntishobora koherezwa. Reba aho uhurira hanyuma ugerageze.</string>
     <string name="report_unavailable">Raporo ntishobora kuboneka byigihe gito muriyi nyubako.</string>
     <string name="report_reason_required">Hitamo impamvu.</string>
+    <string name="live_model">Moderi y\'ikiganiro ako kanya</string>
+    <string name="switch_model">Hindura modeli</string>
+    <string name="model_switched">Modeli yahinduwe</string>
+    <string name="allow_openai_search">Emerera Gushakisha OpenAI</string>
 </resources>

@@ -140,7 +140,7 @@
     <string name="key_punctuation">বিরামচিহ্নের কী</string>
     <string name="settings_unsaved">সেটিংসের পরিবর্তন সেভ করবেন?</string>
     <string name="settings_discard">পরিবর্তন বাতিল করুন</string>
-    <string name="backup_include_api_key">API কী অন্তর্ভুক্ত করুন</string>
+    <string name="backup_include_api_key">API কীগুলো অন্তর্ভুক্ত করুন</string>
     <string name="call_photo">ছবি তুলুন</string>
     <string name="call_photo_failed">ছবি তোলা যায়নি।</string>
     <string name="call_shortcut_photo_global">অন্য অ্যাপ ব্যবহারের সময় ছবি তোলার শর্টকাট চালু রাখুন</string>
@@ -177,4 +177,9 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="speaker_gemini">Gemini</string>
     <string name="call_shortcut_binding">{0} ({1})</string>
+    <string name="live_model">লাইভ কথোপকথনের মডেল</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime ইনস্টল করুন।</string>
+    <string name="switch_model">মডেল বদলান</string>
+    <string name="model_switched">মডেল বদলানো হয়েছে</string>
+    <string name="allow_openai_search">OpenAI সার্চের অনুমতি দিন</string>
 </resources>

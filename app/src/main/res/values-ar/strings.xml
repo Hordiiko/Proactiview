@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">منخفضة</string>
     <string name="shake_sensitivity_standard">عادية</string>
     <string name="shake_sensitivity_high">عالية</string>
-    <string name="backup_include_api_key">تضمين مفتاح API</string>
+    <string name="backup_include_api_key">تضمين مفاتيح API</string>
     <string name="shake_sensitivity_hide">إخفاء حساسية الاهتزاز</string>
     <string name="open_conversation">فتح المحادثة</string>
     <string name="call_photo">التقاط صورة</string>
@@ -156,4 +156,8 @@
     <string name="report_error">تعذر إرسال البلاغ. تحقق من الاتصال وحاول مرة أخرى.</string>
     <string name="report_unavailable">الإبلاغ غير متاح مؤقتًا في هذا الإصدار.</string>
     <string name="report_reason_required">اختر سببًا.</string>
+    <string name="live_model">نموذج المحادثة المباشرة</string>
+    <string name="switch_model">تبديل النموذج</string>
+    <string name="model_switched">تم تبديل النموذج</string>
+    <string name="allow_openai_search">السماح بالبحث في OpenAI</string>
 </resources>

@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Ƙananan</string>
     <string name="shake_sensitivity_standard">Daidaitawa</string>
     <string name="shake_sensitivity_high">Babban</string>
-    <string name="backup_include_api_key">Haɗa maɓallin API</string>
+    <string name="backup_include_api_key">Haɗa maɓallan API</string>
     <string name="shake_sensitivity_hide">Boye ji na girgiza</string>
     <string name="open_conversation">Bude tattaunawa</string>
     <string name="call_photo">Ɗauki hoto</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Ba a iya aika rahoton ba. Duba haɗin ku kuma sake gwadawa.</string>
     <string name="report_unavailable">Babu rahoto na ɗan lokaci a cikin wannan ginin.</string>
     <string name="report_reason_required">Zabi dalili.</string>
+    <string name="live_model">Samfurin tattaunawa kai tsaye</string>
+    <string name="switch_model">Canja samfuri</string>
+    <string name="model_switched">An canja samfurin</string>
+    <string name="allow_openai_search">Bada izinin Bincike na OpenAI</string>
 </resources>

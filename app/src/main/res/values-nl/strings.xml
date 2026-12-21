@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Laag</string>
     <string name="shake_sensitivity_standard">Standaard</string>
     <string name="shake_sensitivity_high">Hoog</string>
-    <string name="backup_include_api_key">Voeg de API-sleutel toe</string>
+    <string name="backup_include_api_key">API-sleutels opnemen</string>
     <string name="shake_sensitivity_hide">Schudgevoeligheid verbergen</string>
     <string name="open_conversation">Open gesprek</string>
     <string name="call_photo">Maak een foto</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Het rapport kon niet worden verzonden. Controleer uw verbinding en probeer het opnieuw.</string>
     <string name="report_unavailable">Rapportage is tijdelijk niet beschikbaar in deze build.</string>
     <string name="report_reason_required">Kies een reden.</string>
+    <string name="live_model">Model voor livegesprekken</string>
+    <string name="switch_model">Wissel van model</string>
+    <string name="model_switched">Model gewisseld</string>
+    <string name="allow_openai_search">Sta OpenAI Zoeken toe</string>
 </resources>

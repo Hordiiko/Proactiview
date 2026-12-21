@@ -143,7 +143,7 @@
     <string name="key_punctuation">Կետադրական բանալի</string>
     <string name="settings_unsaved">Պահե՞լ փոփոխությունները կարգավորումներում:</string>
     <string name="settings_discard">Չեղարկել փոփոխությունները</string>
-    <string name="backup_include_api_key">Ներառեք API ստեղնը</string>
+    <string name="backup_include_api_key">Ներառել API բանալիները</string>
     <string name="call_photo">Լուսանկարեք</string>
     <string name="call_photo_failed">Չհաջողվեց լուսանկարել:</string>
     <string name="call_shortcut_photo_global">Թույլատրել լուսանկարի դյուրանցումը, քանի դեռ մեկ այլ հավելված ակտիվ է</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Ստեղծվել է {0}-ի կողմից</string>
     <string name="settings_email_label">Էլ.</string>
     <string name="settings_email_error">Չհաջողվեց բացել էլփոստի հավելված:</string>
+    <string name="live_model">Ուղիղ զրույցի մոդել</string>
+    <string name="openai_runtime_required">Տեղադրեք Microsoft Edge WebView2 Runtime-ը։</string>
+    <string name="switch_model">Փոխել մոդելը</string>
+    <string name="model_switched">Մոդելը փոխվել է</string>
+    <string name="allow_openai_search">Թույլատրել OpenAI Որոնումը</string>
 </resources>

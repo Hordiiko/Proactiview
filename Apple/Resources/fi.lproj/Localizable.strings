@@ -44,8 +44,8 @@
 "call.photo_permission" = "Salli Proactiview:n lisätä valokuvia asetuksissa.";
 "call.light_disable" = "Sammuta taskulamppu";
 "call.light_enable" = "Kytke taskulamppu päälle";
-"call.transcript_hide" = "Piilota transkriptio";
-"call.transcript_show" = "Näytä transkriptio";
+"call.transcript_hide" = "Piilota live-transkriptio";
+"call.transcript_show" = "Näytä suora transkriptio";
 "state.enabled_masculine" = "Päällä";
 "state.enabled_feminine" = "Päällä";
 "state.disabled_feminine" = "Pois";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Tiedot ja varmuuskopiointi";
 "settings.import" = "Tuo asetukset ja keskustelut JSON:stä";
 "settings.export" = "Vie asetukset ja keskustelut JSON:hen";
-"settings.export_api_key" = "Sisällytä vientiin API-avain";
+"settings.export_api_key" = "Sisällytä API-avaimet";
 "settings.export_api_key_safe" = "API-avain ei sisälly toimitukseen. Tämä on turvallinen oletus.";
 "settings.export_api_key_warning" = "Varoitus: API-avain tallennetaan pelkkänä tekstinä JSON-tiedostoon. Suojaa tämä tiedosto äläkä jaa sitä.";
 "settings.imported" = "Asetukset ja keskustelut tuotiin.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Sieppauskansiota ei voitu avata tai muuttaa.";
 "capture.empty" = "Ei otettuja kuvia.";
 "whats_new.automatic_light" = "Taskulamppu voi syttyä automaattisesti puhelun aikana, kun takakameran kuva pimenee voimakkaasti.";
+"live_model" = "Reaaliaikaisen keskustelun malli";
+"switch_model" = "Vaihda mallia";
+"model_switched" = "Malli vaihdettu";
+"allow_openai_search" = "Salli OpenAI-haku";
+"settings.version" = "Käytät versiota %@.";
+"openai_api_key" = "API avain (OpenAI)";
+"settings.key_use" = "Käytä tätä avainta";

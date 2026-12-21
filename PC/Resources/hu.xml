@@ -143,7 +143,7 @@
     <string name="key_punctuation">Írásjelek kulcsa</string>
     <string name="settings_unsaved">Menti a beállítások módosításait?</string>
     <string name="settings_discard">A változtatások elvetése</string>
-    <string name="backup_include_api_key">Tartalmazza a API kulcsot</string>
+    <string name="backup_include_api_key">API-kulcsok felvétele</string>
     <string name="call_photo">Fotózni</string>
     <string name="call_photo_failed">Nem sikerült elkészíteni a fényképet.</string>
     <string name="call_shortcut_photo_global">Engedélyezze a fotó parancsikont, amíg egy másik alkalmazás aktív</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Készítette: {0}</string>
     <string name="settings_email_label">Email:</string>
     <string name="settings_email_error">Nem sikerült megnyitni az e-mail alkalmazást.</string>
+    <string name="live_model">Élő beszélgetési modell</string>
+    <string name="openai_runtime_required">Telepítse a Microsoft Edge WebView2 Runtime összetevőt.</string>
+    <string name="switch_model">Modellváltás</string>
+    <string name="model_switched">Modellváltás megtörtént</string>
+    <string name="allow_openai_search">OpenAI Keresés engedélyezése</string>
 </resources>

@@ -140,7 +140,7 @@
     <string name="key_punctuation">مفتاح علامات الترقيم</string>
     <string name="settings_unsaved">هل تريد حفظ تغييرات الإعدادات؟</string>
     <string name="settings_discard">تجاهل التغييرات</string>
-    <string name="backup_include_api_key">تضمين مفتاح API</string>
+    <string name="backup_include_api_key">تضمين مفاتيح API</string>
     <string name="call_photo">التقاط صورة</string>
     <string name="call_photo_failed">تعذّر التقاط الصورة.</string>
     <string name="call_shortcut_photo_global">السماح باختصار التقاط الصورة أثناء استخدام تطبيق آخر</string>
@@ -177,4 +177,9 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="speaker_gemini">Gemini</string>
     <string name="call_shortcut_binding">{0} ({1})</string>
+    <string name="live_model">نموذج المحادثة المباشرة</string>
+    <string name="openai_runtime_required">ثبّت Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">تبديل النموذج</string>
+    <string name="model_switched">تم تبديل النموذج</string>
+    <string name="allow_openai_search">السماح بالبحث في OpenAI</string>
 </resources>

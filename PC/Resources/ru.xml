@@ -140,7 +140,7 @@
     <string name="key_punctuation">Клавиша знака препинания</string>
     <string name="settings_unsaved">Сохранить изменения настроек?</string>
     <string name="settings_discard">Отменить изменения</string>
-    <string name="backup_include_api_key">Включить ключ API</string>
+    <string name="backup_include_api_key">Включить ключи API</string>
     <string name="call_photo">Сделать фото</string>
     <string name="call_photo_failed">Не удалось сделать фото.</string>
     <string name="call_shortcut_photo_global">Разрешить сочетание клавиш для фото в других приложениях</string>
@@ -177,4 +177,9 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="speaker_gemini">Gemini</string>
     <string name="call_shortcut_binding">{0} ({1})</string>
+    <string name="live_model">Модель для разговора в реальном времени</string>
+    <string name="openai_runtime_required">Установите Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Переключить модель</string>
+    <string name="model_switched">Модель переключена</string>
+    <string name="allow_openai_search">Разрешить поиск в OpenAI</string>
 </resources>

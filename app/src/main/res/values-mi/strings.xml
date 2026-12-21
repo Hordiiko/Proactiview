@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Iti</string>
     <string name="shake_sensitivity_standard">Paerewa</string>
     <string name="shake_sensitivity_high">Teitei</string>
-    <string name="backup_include_api_key">Whakaurua te kī API</string>
+    <string name="backup_include_api_key">Whakaurua ngā kī API</string>
     <string name="shake_sensitivity_hide">Hunahia te wiriwiri</string>
     <string name="open_conversation">Tuwhera korero</string>
     <string name="call_photo">Tango whakaahua</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Kāore i taea te tuku te pūrongo. Tirohia to hononga ka ngana ano.</string>
     <string name="report_unavailable">Karekau i te watea te purongo i tenei hangahanga.</string>
     <string name="report_reason_required">Kōwhiria he take.</string>
+    <string name="live_model">Tauira kōrerorero ā-wā tūturu</string>
+    <string name="switch_model">Hurihia te tauira</string>
+    <string name="model_switched">Kua hurihia te tauira</string>
+    <string name="allow_openai_search">Whakaaetia a OpenAI Rapu</string>
 </resources>

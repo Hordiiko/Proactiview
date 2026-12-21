@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Gàtt</string>
     <string name="shake_sensitivity_standard">Tolluwaay bu jaar yoon</string>
     <string name="shake_sensitivity_high">Kawe</string>
-    <string name="backup_include_api_key">Boole ci caabi API</string>
+    <string name="backup_include_api_key">Dugal caabi API yi</string>
     <string name="shake_sensitivity_hide">Nëbb yëg-yëgu yëngal</string>
     <string name="open_conversation">Ubbi waxtaan</string>
     <string name="call_photo">Defal nataal</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Mënu ñu yónnee rapoor bi. Saytu sa lëkkaloo te jéemaat.</string>
     <string name="report_unavailable">Raporting bi amul ci tabax bii ci diir bu gàtt.</string>
     <string name="report_reason_required">Tannal sabab.</string>
+    <string name="live_model">Modelu waxtaan ci saa si</string>
+    <string name="switch_model">Soppi model bi</string>
+    <string name="model_switched">Model bi soppeeku na</string>
+    <string name="allow_openai_search">Nangu seetug OpenAI</string>
 </resources>

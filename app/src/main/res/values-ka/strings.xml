@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Დაბალი</string>
     <string name="shake_sensitivity_standard">Სტანდარტული</string>
     <string name="shake_sensitivity_high">Მაღალი</string>
-    <string name="backup_include_api_key">Ჩართეთ API გასაღები</string>
+    <string name="backup_include_api_key">API გასაღებების ჩართვა</string>
     <string name="shake_sensitivity_hide">Შერყევის მგრძნობელობის დამალვა</string>
     <string name="open_conversation">Გახსენით საუბარი</string>
     <string name="call_photo">Ფოტოს გადაღება</string>
@@ -156,4 +156,8 @@
     <string name="report_error">ანგარიშის გაგზავნა ვერ მოხერხდა. შეამოწმეთ თქვენი კავშირი და სცადეთ ხელახლა.</string>
     <string name="report_unavailable">მოხსენება დროებით მიუწვდომელია ამ build-ში.</string>
     <string name="report_reason_required">აირჩიეთ მიზეზი.</string>
+    <string name="live_model">ცოცხალი საუბრის მოდელი</string>
+    <string name="switch_model">მოდელის შეცვლა</string>
+    <string name="model_switched">მოდელი შეიცვალა</string>
+    <string name="allow_openai_search">OpenAI Search-ის დაშვება</string>
 </resources>

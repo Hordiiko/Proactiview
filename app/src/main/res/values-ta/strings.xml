@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">குறைந்த</string>
     <string name="shake_sensitivity_standard">தரநிலை</string>
     <string name="shake_sensitivity_high">உயர்</string>
-    <string name="backup_include_api_key">API விசையைச் சேர்க்கவும்</string>
+    <string name="backup_include_api_key">API விசைகளைச் சேர்</string>
     <string name="shake_sensitivity_hide">குலுக்கல் உணர்திறனை மறை</string>
     <string name="open_conversation">உரையாடலைத் திறக்கவும்</string>
     <string name="call_photo">புகைப்படம் எடு</string>
@@ -156,4 +156,8 @@
     <string name="report_error">அறிக்கையை அனுப்ப முடியவில்லை. உங்கள் இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.</string>
     <string name="report_unavailable">இந்த கட்டமைப்பில் அறிக்கையிடல் தற்காலிகமாக கிடைக்கவில்லை.</string>
     <string name="report_reason_required">ஒரு காரணத்தைத் தேர்ந்தெடுங்கள்.</string>
+    <string name="live_model">நேரலை உரையாடல் மாதிரி</string>
+    <string name="switch_model">மாதிரியை மாற்று</string>
+    <string name="model_switched">மாதிரி மாற்றப்பட்டது</string>
+    <string name="allow_openai_search">OpenAI தேடலை அனுமதிக்கவும்</string>
 </resources>

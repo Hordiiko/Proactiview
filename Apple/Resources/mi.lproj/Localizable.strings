@@ -44,8 +44,8 @@
 "call.photo_permission" = "Tukua a Proactiview ki te taapiri whakaahua ki nga Tautuhinga.";
 "call.light_disable" = "Whakawetohia te rama rama";
 "call.light_enable" = "Whakakāhia te rama rama";
-"call.transcript_hide" = "Huna tuhinga";
-"call.transcript_show" = "Whakaatu tuhinga";
+"call.transcript_hide" = "Hunahia te tuhinga ora";
+"call.transcript_show" = "Whakaatuhia te tuhinga ora";
 "state.enabled_masculine" = "Kei runga";
 "state.enabled_feminine" = "Kei runga";
 "state.disabled_feminine" = "Wehe";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Raraunga me te taapiri";
 "settings.import" = "Kawemai i nga tautuhinga me nga korerorero mai i te JSON";
 "settings.export" = "Kaweake i nga tautuhinga me nga korerorero ki JSON";
-"settings.export_api_key" = "Whakaurua te kī API ki te kaweake";
+"settings.export_api_key" = "Whakaurua ngā kī API";
 "settings.export_api_key_safe" = "Ko te kī API e kore e whakauruhia. Koinei te taunoa haumaru.";
 "settings.export_api_key_warning" = "Whakatūpato: ka penapenahia te kī API hei tuhinga noa ki te konae JSON. Tiakina tenei kōnae, kaua hoki e tiritiri.";
 "settings.imported" = "I kawemai nga tautuhinga me nga korerorero.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Kaore i taea te whakatuwhera, te huri ranei i te kōpaki hopu.";
 "capture.empty" = "Kāore he atahanga i hopukina.";
 "whats_new.automatic_light" = "Ka taea te rama te kā aunoa i te wā e waea ana ina tino pōuri te whakaahua a te kāmera o muri.";
+"live_model" = "Tauira kōrerorero ā-wā tūturu";
+"switch_model" = "Hurihia te tauira";
+"model_switched" = "Kua hurihia te tauira";
+"allow_openai_search" = "Whakaaetia a OpenAI Rapu";
+"settings.version" = "Kei te whakamahi koe i te putanga %@.";
+"openai_api_key" = "API kī (OpenAI)";
+"settings.key_use" = "Whakamahia tēnei kī";

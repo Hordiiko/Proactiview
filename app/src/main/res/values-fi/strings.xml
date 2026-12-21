@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Matala</string>
     <string name="shake_sensitivity_standard">Vakio</string>
     <string name="shake_sensitivity_high">Korkea</string>
-    <string name="backup_include_api_key">Mukana API-avain</string>
+    <string name="backup_include_api_key">Sisällytä API-avaimet</string>
     <string name="shake_sensitivity_hide">Piilota tärinän herkkyys</string>
     <string name="open_conversation">Avaa keskustelu</string>
     <string name="call_photo">Ota valokuva</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Raporttia ei voitu lähettää. Tarkista yhteys ja yritä uudelleen.</string>
     <string name="report_unavailable">Raportointi ei ole tilapäisesti käytettävissä tässä koontiversiossa.</string>
     <string name="report_reason_required">Valitse syy.</string>
+    <string name="live_model">Reaaliaikaisen keskustelun malli</string>
+    <string name="switch_model">Vaihda mallia</string>
+    <string name="model_switched">Malli vaihdettu</string>
+    <string name="allow_openai_search">Salli OpenAI-haku</string>
 </resources>

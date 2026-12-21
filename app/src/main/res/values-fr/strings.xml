@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Faible</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">Élevée</string>
-    <string name="backup_include_api_key">Inclure la clé API</string>
+    <string name="backup_include_api_key">Inclure les clés API</string>
     <string name="shake_sensitivity_hide">Masquer la sensibilité de la secousse</string>
     <string name="open_conversation">Ouvrir la conversation</string>
     <string name="call_photo">Prendre une photo</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Le signalement n’a pas pu être envoyé. Vérifiez la connexion et réessayez.</string>
     <string name="report_unavailable">Le signalement est temporairement indisponible dans cette version.</string>
     <string name="report_reason_required">Choisissez un motif.</string>
+    <string name="live_model">Modèle de conversation en direct</string>
+    <string name="switch_model">Changer de modèle</string>
+    <string name="model_switched">Modèle changé</string>
+    <string name="allow_openai_search">Autoriser la recherche OpenAI</string>
 </resources>

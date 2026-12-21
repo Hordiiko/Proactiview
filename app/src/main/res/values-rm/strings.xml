@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Bass</string>
     <string name="shake_sensitivity_standard">Standard.\nCun in telefon (1231) Cumenzar cun quel.</string>
     <string name="shake_sensitivity_high">Aut</string>
-    <string name="backup_include_api_key">Agiuntai la clav API.</string>
+    <string name="backup_include_api_key">Includer las clavs API</string>
     <string name="shake_sensitivity_hide">Deactivar la sensibladad da vibraziun.</string>
     <string name="open_conversation">Discurs avert</string>
     <string name="call_photo">Fotografias.</string>
@@ -156,4 +156,8 @@
     <string name="report_error">L\'annunzia n\'ha betg pudì vegnir tramessa. Controllai Vossa connexiun ed empruvai anc ina giada.</string>
     <string name="report_unavailable">La funcziun d\'annunzia n\'è temporarmain betg disponibla en questa versiun.</string>
     <string name="report_reason_required">Tscherner in motiv.</string>
+    <string name="live_model">Model per discurs en direct</string>
+    <string name="switch_model">Midar model</string>
+    <string name="model_switched">Model midà</string>
+    <string name="allow_openai_search">Permetter la tschertga da OpenAI</string>
 </resources>

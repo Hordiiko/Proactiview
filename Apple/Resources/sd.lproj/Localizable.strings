@@ -44,8 +44,8 @@
 "call.photo_permission" = "Proactiview کي سيٽنگون ۾ تصويرون شامل ڪرڻ جي اجازت ڏيو.";
 "call.light_disable" = "ٽارچ بند ڪريو";
 "call.light_enable" = "ٽارچ آن ڪريو";
-"call.transcript_hide" = "نقل لڪايو";
-"call.transcript_show" = "نقل ڏيکاريو";
+"call.transcript_hide" = "لائيو ٽرانسڪرپٽ لڪايو";
+"call.transcript_show" = "لائيو ٽرانسڪرپٽ ڏيکاريو";
 "state.enabled_masculine" = "تي";
 "state.enabled_feminine" = "تي";
 "state.disabled_feminine" = "بند";
@@ -114,7 +114,7 @@
 "settings.data_section" = "ڊيٽا ۽ بيڪ اپ";
 "settings.import" = "JSON کان سيٽنگون ۽ گفتگو درآمد ڪريو";
 "settings.export" = "JSON ڏانهن سيٽنگون ۽ گفتگو برآمد ڪريو";
-"settings.export_api_key" = "ايڪسپورٽ ۾ API چاٻي شامل ڪريو";
+"settings.export_api_key" = "API جون ڪنجيون شامل ڪريو";
 "settings.export_api_key_safe" = "API چيڪ شامل نه ڪيو ويندو. هي محفوظ ڊفالٽ آهي.";
 "settings.export_api_key_warning" = "خبردار: API چاٻي کي JSON فائل ۾ سادي متن جي طور تي ذخيرو ڪيو ويندو. هن فائل کي محفوظ ڪريو ۽ ان کي حصيداري نه ڪريو.";
 "settings.imported" = "سيٽنگون ۽ ڳالهيون درآمد ڪيون ويون.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "ڪيپچر فولڊر کوليو يا تبديل نه ٿي سگھيو.";
 "capture.empty" = "ڪا به تصوير نه ورتي وئي آهي.";
 "whats_new.automatic_light" = "ڪال دوران پوئين ڪئميرا جو ڏيک تمام اونداهو ٿيڻ تي ٽارچ پاڻمرادو ٻري سگهي ٿي.";
+"live_model" = "سڌي ڳالهه ٻولهه جو ماڊل";
+"switch_model" = "ماڊل مٽايو";
+"model_switched" = "ماڊل مٽجي ويو";
+"allow_openai_search" = "OpenAI سرچ جي اجازت ڏيو";
+"settings.version" = "توھان استعمال ڪري رھيا آھيو نسخو %@.";
+"openai_api_key" = "API چاٻي (OpenAI)";
+"settings.key_use" = "هيءَ چاٻي استعمال ڪريو";

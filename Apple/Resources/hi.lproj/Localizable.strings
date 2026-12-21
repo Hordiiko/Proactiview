@@ -112,7 +112,7 @@
 "settings.data_section" = "डेटा बैकअप";
 "settings.import" = "इतिहास और सेटिंग इंपोर्ट करें";
 "settings.export" = "इतिहास और सेटिंग एक्सपोर्ट करें";
-"settings.export_api_key" = "निर्यात में API कुंजी शामिल करें";
+"settings.export_api_key" = "API कुंजियाँ शामिल करें";
 "settings.export_api_key_safe" = "API कुंजी शामिल नहीं होगी। यह सुरक्षित डिफ़ॉल्ट सेटिंग है।";
 "settings.export_api_key_warning" = "सावधान: API कुंजी JSON फ़ाइल में सादे टेक्स्ट के रूप में सहेजी जाएगी। फ़ाइल सुरक्षित रखें और उसे साझा न करें।";
 "settings.imported" = "डेटा इंपोर्ट हो गया।";
@@ -182,3 +182,10 @@
 "capture.open_error" = "फ़ोल्डर खोला या बदला नहीं जा सका।";
 "capture.empty" = "कोई तस्वीर नहीं ली गई है।";
 "whats_new.automatic_light" = "बातचीत के दौरान पीछे वाले कैमरे की तस्वीर बहुत अंधेरी होने पर टॉर्च अपने आप चालू हो सकती है।";
+"live_model" = "लाइव बातचीत का मॉडल";
+"switch_model" = "मॉडल बदलें";
+"model_switched" = "मॉडल बदल गया";
+"allow_openai_search" = "OpenAI पर खोजने की अनुमति दें";
+"settings.version" = "आप संस्करण %@ इस्तेमाल कर रहे हैं।";
+"openai_api_key" = "API कुंजी (OpenAI)";
+"settings.key_use" = "इस कुंजी का इस्तेमाल करें";

@@ -44,8 +44,8 @@
 "call.photo_permission" = "May Proactiview mu yokk ay nataal ci Jekkal yi.";
 "call.light_disable" = "Fatt làmp-tors";
 "call.light_enable" = "Taalal làmp-tors";
-"call.transcript_hide" = "Nëbb transkripsioŋ";
-"call.transcript_show" = "Waneel transkripsioŋ";
+"call.transcript_hide" = "Nëbb transkripsioŋ bi ci saasi";
+"call.transcript_show" = "Waneel transkripsioŋ bi ci saasi";
 "state.enabled_masculine" = "Ci kaw";
 "state.enabled_feminine" = "Ci kaw";
 "state.disabled_feminine" = "Dinaa";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Done ak sauvegarde";
 "settings.import" = "Yobbu ay jekkal ak waxtaan ci JSON";
 "settings.export" = "Export jekkal ak waxtaan yi ci JSON";
-"settings.export_api_key" = "Booleel caabi API ci génne gi";
+"settings.export_api_key" = "Dugal caabi API yi";
 "settings.export_api_key_safe" = "Caabi API duñu ci boole. Lii mooy default bi wóor.";
 "settings.export_api_key_warning" = "Àrtu: caabi API dinañu ko denc ni mbind bu leer ci biir dosiye JSON. Aar fichier bii te bul ko séddoo.";
 "settings.imported" = "Dañu indi jekkal ak waxtaan yi.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Mënu ñu ubbi wala soppi dosiye biñ jàpp.";
 "capture.empty" = "Amul nataal bu ñu jël.";
 "whats_new.automatic_light" = "Leer bi mën na tàkkal boppam ci biir woote bi bu nataalu kamera ginnaaw bi lëndëmee lool.";
+"live_model" = "Modelu waxtaan ci saa si";
+"switch_model" = "Soppi model bi";
+"model_switched" = "Model bi soppeeku na";
+"allow_openai_search" = "Nangu seetug OpenAI";
+"settings.version" = "Yaa ngi jëfandikoo xeetu %@.";
+"openai_api_key" = "Caabi API (OpenAI)";
+"settings.key_use" = "Jëfandikoo caabi bii";

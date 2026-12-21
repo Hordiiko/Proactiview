@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">ନିମ୍ନ</string>
     <string name="shake_sensitivity_standard">ମାନକ</string>
     <string name="shake_sensitivity_high">ଉଚ୍ଚ</string>
-    <string name="backup_include_api_key">API କି ଅନ୍ତର୍ଭୂକ୍ତ କରନ୍ତୁ |</string>
+    <string name="backup_include_api_key">API କିଗୁଡ଼ିକ ଅନ୍ତର୍ଭୁକ୍ତ କରନ୍ତୁ</string>
     <string name="shake_sensitivity_hide">କମ୍ପନ ସମ୍ବେଦନଶୀଳତା ଲୁଚାନ୍ତୁ |</string>
     <string name="open_conversation">ଖୋଲା ବାର୍ତ୍ତାଳାପ |</string>
     <string name="call_photo">ଫଟୋ ନିଅନ୍ତୁ |</string>
@@ -156,4 +156,8 @@
     <string name="report_error">ରିପୋର୍ଟ ପଠାଯାଇ ପାରିଲା ନାହିଁ | ଆପଣଙ୍କର ସଂଯୋଗ ଯାଞ୍ଚ କରନ୍ତୁ ଏବଂ ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ |</string>
     <string name="report_unavailable">ଏହି ବିଲ୍ଡରେ ରିପୋର୍ଟ କରିବା ସାମୟିକ ଭାବରେ ଉପଲବ୍ଧ ନାହିଁ |</string>
     <string name="report_reason_required">ଏକ କାରଣ ବାଛନ୍ତୁ |</string>
+    <string name="live_model">ଲାଇଭ୍ କଥାବାର୍ତ୍ତାର ମଡେଲ୍</string>
+    <string name="switch_model">ମଡେଲ୍ ବଦଳାନ୍ତୁ</string>
+    <string name="model_switched">ମଡେଲ୍ ବଦଳିଛି</string>
+    <string name="allow_openai_search">OpenAI ସନ୍ଧାନକୁ ଅନୁମତି ଦିଅନ୍ତୁ |</string>
 </resources>

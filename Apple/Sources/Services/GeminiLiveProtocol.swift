@@ -12,6 +12,7 @@ struct GeminiLiveConfiguration: Sendable {
     var screenSharingAvailable: Bool = false
     var photoCaptureAvailable: Bool = false
     var allowGoogleSearch: Bool = false
+    var useOpenAi: Bool = false
 
     func setupMessage(resumptionHandle: String? = nil) throws -> Data {
         var generation: [String: Any] = ["responseModalities": ["AUDIO"]]

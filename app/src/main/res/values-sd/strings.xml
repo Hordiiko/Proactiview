@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">گھٽ</string>
     <string name="shake_sensitivity_standard">معياري</string>
     <string name="shake_sensitivity_high">هاءِ</string>
-    <string name="backup_include_api_key">API چاٻي شامل ڪريو</string>
+    <string name="backup_include_api_key">API جون ڪنجيون شامل ڪريو</string>
     <string name="shake_sensitivity_hide">ڇڪڻ جي حساسيت کي لڪايو</string>
     <string name="open_conversation">کليل گفتگو</string>
     <string name="call_photo">فوٽو ڪڍو</string>
@@ -156,4 +156,8 @@
     <string name="report_error">رپورٽ نه اچي سگهي آهي. پنهنجو ڪنيڪشن چيڪ ڪريو ۽ ٻيهر ڪوشش ڪريو.</string>
     <string name="report_unavailable">رپورٽنگ هن تعمير ۾ عارضي طور تي دستياب ناهي.</string>
     <string name="report_reason_required">ھڪڙو سبب چونڊيو.</string>
+    <string name="live_model">سڌي ڳالهه ٻولهه جو ماڊل</string>
+    <string name="switch_model">ماڊل مٽايو</string>
+    <string name="model_switched">ماڊل مٽجي ويو</string>
+    <string name="allow_openai_search">OpenAI سرچ جي اجازت ڏيو</string>
 </resources>

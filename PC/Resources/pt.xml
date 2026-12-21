@@ -140,7 +140,7 @@
     <string name="key_punctuation">Tecla de pontuação</string>
     <string name="settings_unsaved">Salvar as alterações nas configurações?</string>
     <string name="settings_discard">Descartar alterações</string>
-    <string name="backup_include_api_key">Incluir a chave da API</string>
+    <string name="backup_include_api_key">Incluir as chaves de API</string>
     <string name="call_photo">Tirar foto</string>
     <string name="call_photo_failed">Não foi possível tirar a foto.</string>
     <string name="call_shortcut_photo_global">Permitir o atalho para tirar foto em outros aplicativos</string>
@@ -177,4 +177,9 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="speaker_gemini">Gemini</string>
     <string name="call_shortcut_binding">{0} ({1})</string>
+    <string name="live_model">Modelo de conversa ao vivo</string>
+    <string name="openai_runtime_required">Instale o Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Trocar de modelo</string>
+    <string name="model_switched">Modelo trocado</string>
+    <string name="allow_openai_search">Permitir pesquisas no OpenAI</string>
 </resources>

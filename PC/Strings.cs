@@ -50,6 +50,22 @@ internal sealed class Strings
 
     public string Format(string key, params object?[] values) => string.Format(Culture, this[key], values);
 
+    public string ForProvider(string key, bool openAi)
+    {
+        if (!openAi) return this[key];
+        if (key == "key_field") return this["api_settings"] + " (OpenAI)";
+        if (key == "allow_google_search")
+            return this[key].Replace("Google", "OpenAI").Replace("ګوګل", "OpenAI")
+                .Replace("ଗୁଗୁଲ୍", "OpenAI").Replace("گوگل", "OpenAI").Replace("Гоогле", "OpenAI")
+                .Replace("ጉግል", "OpenAI").Replace("গুগল", "OpenAI");
+        return this[key].Replace(this["model_name"], OpenAiLiveProtocol.Name, StringComparison.OrdinalIgnoreCase)
+            .Replace("Gemini 4 Live", OpenAiLiveProtocol.Name, StringComparison.OrdinalIgnoreCase)
+            .Replace("Google AI Studio", "OpenAI Platform", StringComparison.OrdinalIgnoreCase)
+            .Replace("Gemini", "OpenAI", StringComparison.OrdinalIgnoreCase)
+            .Replace("جيميني", "OpenAI").Replace("جمنای", "OpenAI")
+            .Replace("ジェミニ", "OpenAI").Replace("제미나이", "OpenAI");
+    }
+
     private static Dictionary<string, string> Read(string language)
     {
         using var stream = typeof(Strings).Assembly.GetManifestResourceStream($"Proactiview.Resources.{language}.xml")

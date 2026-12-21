@@ -44,8 +44,8 @@
 "call.photo_permission" = "Emerera Proactiview kongeramo amafoto muri Igenamiterere.";
 "call.light_disable" = "Zimya itara";
 "call.light_enable" = "Cana itara";
-"call.transcript_hide" = "Hisha inyandiko-mvugo";
-"call.transcript_show" = "Erekana inyandiko-mvugo";
+"call.transcript_hide" = "Hisha inyandiko mvugo nzima";
+"call.transcript_show" = "Erekana inyandiko mvugo";
 "state.enabled_masculine" = "Kuri";
 "state.enabled_feminine" = "Kuri";
 "state.disabled_feminine" = "Hanze";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Ibyatanzwe na backup";
 "settings.import" = "Kuzana igenamiterere n'ibiganiro kuva JSON";
 "settings.export" = "Kohereza ibicuruzwa hamwe n'ibiganiro kuri JSON";
-"settings.export_api_key" = "Shyiramo urufunguzo rwa API mubyohereza hanze";
+"settings.export_api_key" = "Shyiramo imfunguzo za API";
 "settings.export_api_key_safe" = "Urufunguzo rwa API ntiruzaba rurimo. Nibisanzwe bifite umutekano.";
 "settings.export_api_key_warning" = "Icyitonderwa: urufunguzo rwa API ruzabikwa nk'inyandiko isanzwe muri dosiye ya JSON. Rinda iyi dosiye kandi ntuyisangire.";
 "settings.imported" = "Igenamiterere n'ibiganiro byatumijwe mu mahanga.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Ntushobora gufungura cyangwa guhindura ububiko bwo gufata.";
 "capture.empty" = "Nta mashusho yafashwe.";
 "whats_new.automatic_light" = "Itara rishobora kwaka ryikora mu gihe cyo guhamagara iyo ishusho ya kamera y’inyuma yijimye cyane.";
+"live_model" = "Moderi y'ikiganiro ako kanya";
+"switch_model" = "Hindura modeli";
+"model_switched" = "Modeli yahinduwe";
+"allow_openai_search" = "Emerera Gushakisha OpenAI";
+"settings.version" = "Ukoresha verisiyo %@.";
+"openai_api_key" = "Urufunguzo rwa API (OpenAI)";
+"settings.key_use" = "Koresha uru rufunguzo";

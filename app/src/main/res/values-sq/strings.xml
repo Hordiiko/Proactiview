@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">E ulët</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">Lartë</string>
-    <string name="backup_include_api_key">Përfshini çelësin API</string>
+    <string name="backup_include_api_key">Përfshi çelësat API</string>
     <string name="shake_sensitivity_hide">Fshih ndjeshmërinë ndaj tundjes</string>
     <string name="open_conversation">Hap bisedën</string>
     <string name="call_photo">Bëj foto</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Raporti nuk mund të dërgohej. Kontrollo lidhjen tënde dhe provo sërish.</string>
     <string name="report_unavailable">Raportimi është përkohësisht i padisponueshëm në këtë version.</string>
     <string name="report_reason_required">Zgjidhni një arsye.</string>
+    <string name="live_model">Modeli i bisedës në kohë reale</string>
+    <string name="switch_model">Ndërro modelin</string>
+    <string name="model_switched">Modeli u ndërrua</string>
+    <string name="allow_openai_search">Lejo Kërkimin në OpenAI</string>
 </resources>

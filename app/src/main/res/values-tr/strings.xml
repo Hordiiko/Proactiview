@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Düşük</string>
     <string name="shake_sensitivity_standard">Standart</string>
     <string name="shake_sensitivity_high">Yüksek</string>
-    <string name="backup_include_api_key">API anahtarını ekleyin</string>
+    <string name="backup_include_api_key">API anahtarlarını dahil et</string>
     <string name="shake_sensitivity_hide">Sarsıntı hassasiyetini gizle</string>
     <string name="open_conversation">Konuşmayı aç</string>
     <string name="call_photo">Fotoğraf çek</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Rapor gönderilemedi. Bağlantınızı kontrol edip tekrar deneyin.</string>
     <string name="report_unavailable">Bu yapıda raporlama geçici olarak kullanılamıyor.</string>
     <string name="report_reason_required">Bir neden seçin.</string>
+    <string name="live_model">Canlı görüşme modeli</string>
+    <string name="switch_model">Modeli değiştir</string>
+    <string name="model_switched">Model değiştirildi</string>
+    <string name="allow_openai_search">OpenAI Arama\'ya izin ver</string>
 </resources>

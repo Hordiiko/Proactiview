@@ -112,7 +112,7 @@
 "settings.data_section" = "Cadangan data";
 "settings.import" = "Impor riwayat dan setelan";
 "settings.export" = "Ekspor riwayat dan setelan";
-"settings.export_api_key" = "Sertakan kunci API saat mengekspor";
+"settings.export_api_key" = "Sertakan kunci API";
 "settings.export_api_key_safe" = "Kunci API tidak akan disertakan. Ini adalah pengaturan bawaan yang aman.";
 "settings.export_api_key_warning" = "Peringatan: kunci API akan disimpan sebagai teks biasa di file JSON. Lindungi file ini dan jangan bagikan.";
 "settings.imported" = "Data diimpor.";
@@ -182,3 +182,10 @@
 "capture.open_error" = "Folder tidak dapat dibuka atau diubah.";
 "capture.empty" = "Belum ada gambar yang diambil.";
 "whats_new.automatic_light" = "Senter dapat menyala secara otomatis selama panggilan saat gambar dari kamera belakang menjadi sangat gelap.";
+"live_model" = "Model percakapan langsung";
+"switch_model" = "Ganti model";
+"model_switched" = "Model telah diganti";
+"allow_openai_search" = "Izinkan penelusuran OpenAI";
+"settings.version" = "Anda menggunakan versi %@.";
+"openai_api_key" = "Kunci API (OpenAI)";
+"settings.key_use" = "Gunakan kunci ini";

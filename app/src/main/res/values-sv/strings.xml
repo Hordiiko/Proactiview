@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Låg</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">Hög</string>
-    <string name="backup_include_api_key">Inkludera API-nyckeln</string>
+    <string name="backup_include_api_key">Inkludera API-nycklar</string>
     <string name="shake_sensitivity_hide">Dölj skakkänslighet</string>
     <string name="open_conversation">Öppna konversation</string>
     <string name="call_photo">Ta foto</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Rapporten kunde inte skickas. Kontrollera din anslutning och försök igen.</string>
     <string name="report_unavailable">Rapportering är tillfälligt otillgänglig i den här versionen.</string>
     <string name="report_reason_required">Välj en anledning.</string>
+    <string name="live_model">Modell för livesamtal</string>
+    <string name="switch_model">Byt modell</string>
+    <string name="model_switched">Modellen har bytts</string>
+    <string name="allow_openai_search">Tillåt OpenAI Sök</string>
 </resources>

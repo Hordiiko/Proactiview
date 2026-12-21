@@ -44,8 +44,8 @@
 "call.photo_permission" = "Benarkan Proactiview menambah foto dalam Tetapan.";
 "call.light_disable" = "Matikan lampu suluh";
 "call.light_enable" = "Hidupkan lampu suluh";
-"call.transcript_hide" = "Sembunyikan transkrip";
-"call.transcript_show" = "Tunjukkan transkrip";
+"call.transcript_hide" = "Sembunyikan transkrip langsung";
+"call.transcript_show" = "Tunjukkan transkrip langsung";
 "state.enabled_masculine" = "Hidup";
 "state.enabled_feminine" = "Hidup";
 "state.disabled_feminine" = "Mati";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Data dan sandaran";
 "settings.import" = "Import tetapan dan perbualan daripada JSON";
 "settings.export" = "Eksport tetapan dan perbualan ke JSON";
-"settings.export_api_key" = "Sertakan kunci API dalam eksport";
+"settings.export_api_key" = "Sertakan kunci API";
 "settings.export_api_key_safe" = "Kunci API tidak akan disertakan. Ini adalah lalai yang selamat.";
 "settings.export_api_key_warning" = "Amaran: kekunci API akan disimpan sebagai teks biasa dalam fail JSON. Lindungi fail ini dan jangan kongsikannya.";
 "settings.imported" = "Tetapan dan perbualan telah diimport.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Tidak dapat membuka atau menukar folder tangkapan.";
 "capture.empty" = "Tiada imej yang dirakam.";
 "whats_new.automatic_light" = "Lampu suluh boleh menyala secara automatik semasa panggilan apabila imej kamera belakang menjadi sangat gelap.";
+"live_model" = "Model perbualan langsung";
+"switch_model" = "Tukar model";
+"model_switched" = "Model telah ditukar";
+"allow_openai_search" = "Benarkan Carian OpenAI";
+"settings.version" = "Anda menggunakan versi %@.";
+"openai_api_key" = "Kunci API (OpenAI)";
+"settings.key_use" = "Gunakan kunci ini";

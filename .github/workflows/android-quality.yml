@@ -5,6 +5,7 @@ on:
   pull_request:
     paths:
       - "app/**"
+      - "LiveMedia/**"
       - "sounds/**"
       - "build.gradle"
       - "settings.gradle"
@@ -21,6 +22,7 @@ on:
     branches: [main]
     paths:
       - "app/**"
+      - "LiveMedia/**"
       - "sounds/**"
       - "build.gradle"
       - "settings.gradle"

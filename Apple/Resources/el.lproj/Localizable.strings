@@ -44,8 +44,8 @@
 "call.photo_permission" = "Επιτρέψτε στο Proactiview να προσθέτει φωτογραφίες στις Ρυθμίσεις.";
 "call.light_disable" = "Απενεργοποιήστε τον φακό";
 "call.light_enable" = "Ενεργοποιήστε τον φακό";
-"call.transcript_hide" = "Απόκρυψη μεταγραφής";
-"call.transcript_show" = "Εμφάνιση μεταγραφής";
+"call.transcript_hide" = "Απόκρυψη ζωντανής μεταγραφής";
+"call.transcript_show" = "Εμφάνιση ζωντανής μεταγραφής";
 "state.enabled_masculine" = "Επί";
 "state.enabled_feminine" = "Επί";
 "state.disabled_feminine" = "Μακριά από";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Δεδομένα και αντίγραφα ασφαλείας";
 "settings.import" = "Εισαγάγετε ρυθμίσεις και συνομιλίες από το JSON";
 "settings.export" = "Εξαγωγή ρυθμίσεων και συνομιλιών στο JSON";
-"settings.export_api_key" = "Συμπεριλάβετε το κλειδί API στην εξαγωγή";
+"settings.export_api_key" = "Συμπερίληψη κλειδιών API";
 "settings.export_api_key_safe" = "Το κλειδί API δεν θα συμπεριληφθεί. Αυτή είναι η ασφαλής προεπιλογή.";
 "settings.export_api_key_warning" = "Προειδοποίηση: το κλειδί API θα αποθηκευτεί ως απλό κείμενο στο αρχείο JSON. Προστατέψτε αυτό το αρχείο και μην το κοινοποιήσετε.";
 "settings.imported" = "Οι ρυθμίσεις και οι συνομιλίες εισήχθησαν.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Δεν ήταν δυνατό το άνοιγμα ή η αλλαγή του φακέλου λήψης.";
 "capture.empty" = "Δεν υπάρχουν εικόνες που έχουν ληφθεί.";
 "whats_new.automatic_light" = "Ο φακός μπορεί να ανάψει αυτόματα κατά τη διάρκεια μιας κλήσης όταν η εικόνα της πίσω κάμερας σκοτεινιάσει πολύ.";
+"live_model" = "Μοντέλο ζωντανής συνομιλίας";
+"switch_model" = "Αλλαγή μοντέλου";
+"model_switched" = "Το μοντέλο άλλαξε";
+"allow_openai_search" = "Να επιτρέπεται η Αναζήτηση OpenAI";
+"settings.version" = "Χρησιμοποιείτε την έκδοση %@.";
+"openai_api_key" = "Κλειδί API (OpenAI)";
+"settings.key_use" = "Χρήση αυτού του κλειδιού";

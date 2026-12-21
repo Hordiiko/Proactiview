@@ -1,7 +1,1 @@
-Prosimy sprawdzić:
-
-- na iPhonie: automatyczne włączanie latarki, gdy obraz z tylnego aparatu staje się ciemny w trakcie rozmowy;
-- reakcję Gemini po automatycznym włączeniu latarki oraz zachowanie po jej ręcznym wyłączeniu;
-- ukrywanie linku do uzyskania klucza API po wypełnieniu pola oraz spójność przełączników w ustawieniach;
-- domyślnie zwinięty transkrypt aktywnej rozmowy;
-- poruszanie się po ekranie rozmowy i ustawieniach z VoiceOver.
+Wybierz domyślny model Gemini 4 Live lub GPT-Live-1.2. Możesz zapisać oba klucze API na ekranie powitalnym i w ustawieniach. Gdy oba klucze są zapisane, możesz przełączyć model w trakcie rozmowy. Po wyczerpaniu limitu aplikacja spróbuje użyć drugiego modelu. Sprawdź próbki głosów GPT-Live, przycisk transkrypcji i numer wersji w ustawieniach.

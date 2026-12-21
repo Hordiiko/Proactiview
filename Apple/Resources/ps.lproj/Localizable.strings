@@ -44,8 +44,8 @@
 "call.photo_permission" = "Proactiview ته اجازه ورکړئ چې په ترتیباتو کې عکسونه اضافه کړي.";
 "call.light_disable" = "فلش لائټ بند کړئ";
 "call.light_enable" = "فلش لائټ چالان کړئ";
-"call.transcript_hide" = "نقل پټ کړئ";
-"call.transcript_show" = "نقل وښایاست";
+"call.transcript_hide" = "ژوندی لیک پټ کړئ";
+"call.transcript_show" = "ژوندی لیکنه وښایاست";
 "state.enabled_masculine" = "پر";
 "state.enabled_feminine" = "پر";
 "state.disabled_feminine" = "بند";
@@ -114,7 +114,7 @@
 "settings.data_section" = "ډاټا او بیک اپ";
 "settings.import" = "د JSON څخه ترتیبات او خبرې وارد کړئ";
 "settings.export" = "JSON ته ترتیبات او خبرې صادر کړئ";
-"settings.export_api_key" = "په صادراتو کې د API کیلي شامل کړئ";
+"settings.export_api_key" = "د API کیلي شاملې کړئ";
 "settings.export_api_key_safe" = "د API کیلي به شامل نه وي. دا خوندي ډیفالټ دی.";
 "settings.export_api_key_warning" = "خبرداری: د API کیلي به د JSON فایل کې د ساده متن په توګه زیرمه شي. دا فایل خوندي کړئ او شریک یې مه کوئ.";
 "settings.imported" = "ترتیبات او خبرې اترې وارد شوي.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "د کیپچر فولډر خلاص یا بدل نشو.";
 "capture.empty" = "هېڅ انځور نه دی اخیستل شوی.";
 "whats_new.automatic_light" = "د زنګ پر مهال که د شا کمرې انځور ډېر تیاره شي، څراغ په اوتومات ډول بلېدای شي.";
+"live_model" = "د ژوندۍ خبرې ماډل";
+"switch_model" = "ماډل بدل کړئ";
+"model_switched" = "ماډل بدل شو";
+"allow_openai_search" = "د OpenAI لټون ته اجازه ورکړئ";
+"settings.version" = "تاسو د %@ نسخه کاروئ.";
+"openai_api_key" = "API کیلي (OpenAI)";
+"settings.key_use" = "دا کیلي وکاروئ";

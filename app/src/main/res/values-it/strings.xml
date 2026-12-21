@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Basso</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">Alto</string>
-    <string name="backup_include_api_key">Includere la chiave API</string>
+    <string name="backup_include_api_key">Includi le chiavi API</string>
     <string name="shake_sensitivity_hide">Nascondi la sensibilità alle vibrazioni</string>
     <string name="open_conversation">Conversazione aperta</string>
     <string name="call_photo">Scatta una foto</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Impossibile inviare il rapporto. Controlla la connessione e riprova.</string>
     <string name="report_unavailable">I rapporti non sono temporaneamente disponibili in questa build.</string>
     <string name="report_reason_required">Scegli un motivo.</string>
+    <string name="live_model">Modello di conversazione in tempo reale</string>
+    <string name="switch_model">Cambia modello</string>
+    <string name="model_switched">Modello cambiato</string>
+    <string name="allow_openai_search">Consenti Ricerca OpenAI</string>
 </resources>

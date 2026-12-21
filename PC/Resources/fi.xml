@@ -143,7 +143,7 @@
     <string name="key_punctuation">Välimerkit</string>
     <string name="settings_unsaved">Tallennetaanko asetusten muutokset?</string>
     <string name="settings_discard">Hylkää muutokset</string>
-    <string name="backup_include_api_key">Mukana API-avain</string>
+    <string name="backup_include_api_key">Sisällytä API-avaimet</string>
     <string name="call_photo">Ota valokuva</string>
     <string name="call_photo_failed">Kuvaa ei voitu ottaa.</string>
     <string name="call_shortcut_photo_global">Salli valokuvapikakuvake, kun toinen sovellus on aktiivinen</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Luonut: {0}</string>
     <string name="settings_email_label">Sähköposti:</string>
     <string name="settings_email_error">Sähköpostisovellusta ei voitu avata.</string>
+    <string name="live_model">Reaaliaikaisen keskustelun malli</string>
+    <string name="openai_runtime_required">Asenna Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Vaihda mallia</string>
+    <string name="model_switched">Malli vaihdettu</string>
+    <string name="allow_openai_search">Salli OpenAI-haku</string>
 </resources>

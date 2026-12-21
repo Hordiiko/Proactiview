@@ -143,7 +143,7 @@
     <string name="key_punctuation">Розділовий ключ</string>
     <string name="settings_unsaved">Зберегти зміни в налаштуваннях?</string>
     <string name="settings_discard">Скасувати зміни</string>
-    <string name="backup_include_api_key">Додайте ключ API</string>
+    <string name="backup_include_api_key">Додати ключі API</string>
     <string name="call_photo">Зробіть фото</string>
     <string name="call_photo_failed">Не вдалося зробити фото.</string>
     <string name="call_shortcut_photo_global">Дозволити ярлик фотографії, коли інша програма активна</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Автор: {0}</string>
     <string name="settings_email_label">Електронна пошта:</string>
     <string name="settings_email_error">Не вдалося відкрити програму електронної пошти.</string>
+    <string name="live_model">Модель для розмови наживо</string>
+    <string name="openai_runtime_required">Установіть Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Перемкнути модель</string>
+    <string name="model_switched">Модель перемкнено</string>
+    <string name="allow_openai_search">Дозволити пошук OpenAI</string>
 </resources>

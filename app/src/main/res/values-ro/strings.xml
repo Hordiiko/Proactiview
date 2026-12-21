@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Scăzut</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">Ridicat</string>
-    <string name="backup_include_api_key">Includeți cheia API</string>
+    <string name="backup_include_api_key">Include cheile API</string>
     <string name="shake_sensitivity_hide">Ascundeți sensibilitatea la agitare</string>
     <string name="open_conversation">Deschide conversația</string>
     <string name="call_photo">Faceți o fotografie</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Raportul nu a putut fi trimis. Verificați conexiunea și încercați din nou.</string>
     <string name="report_unavailable">Raportarea este temporar indisponibilă în această versiune.</string>
     <string name="report_reason_required">Alege un motiv.</string>
+    <string name="live_model">Model pentru conversații în direct</string>
+    <string name="switch_model">Schimbă modelul</string>
+    <string name="model_switched">Modelul a fost schimbat</string>
+    <string name="allow_openai_search">Permite căutarea OpenAI</string>
 </resources>

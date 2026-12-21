@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">कम</string>
     <string name="shake_sensitivity_standard">सामान्य</string>
     <string name="shake_sensitivity_high">ज़्यादा</string>
-    <string name="backup_include_api_key">API कुंजी शामिल करें</string>
+    <string name="backup_include_api_key">API कुंजियाँ शामिल करें</string>
     <string name="shake_sensitivity_hide">फ़ोन हिलाने की संवेदनशीलता छिपाएँ</string>
     <string name="open_conversation">बातचीत खोलें</string>
     <string name="call_photo">फ़ोटो लें</string>
@@ -156,4 +156,8 @@
     <string name="report_error">रिपोर्ट नहीं भेजी जा सकी। कनेक्शन जाँचें और फिर कोशिश करें।</string>
     <string name="report_unavailable">इस संस्करण में रिपोर्टिंग अस्थायी रूप से उपलब्ध नहीं है।</string>
     <string name="report_reason_required">कारण चुनें।</string>
+    <string name="live_model">लाइव बातचीत का मॉडल</string>
+    <string name="switch_model">मॉडल बदलें</string>
+    <string name="model_switched">मॉडल बदल गया</string>
+    <string name="allow_openai_search">OpenAI पर खोजने की अनुमति दें</string>
 </resources>

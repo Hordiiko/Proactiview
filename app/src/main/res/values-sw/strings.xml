@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Chini</string>
     <string name="shake_sensitivity_standard">Kawaida</string>
     <string name="shake_sensitivity_high">Juu</string>
-    <string name="backup_include_api_key">Jumuisha ufunguo wa API</string>
+    <string name="backup_include_api_key">Jumuisha funguo za API</string>
     <string name="shake_sensitivity_hide">Ficha unyeti wa kutikisa</string>
     <string name="open_conversation">Fungua mazungumzo</string>
     <string name="call_photo">Piga picha</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Ripoti haikuweza kutumwa. Angalia muunganisho wako na ujaribu tena.</string>
     <string name="report_unavailable">Kuripoti hakupatikani kwa muda katika muundo huu.</string>
     <string name="report_reason_required">Chagua sababu.</string>
+    <string name="live_model">Muundo wa mazungumzo ya moja kwa moja</string>
+    <string name="switch_model">Badilisha modeli</string>
+    <string name="model_switched">Modeli imebadilishwa</string>
+    <string name="allow_openai_search">Ruhusu Utafutaji wa OpenAI</string>
 </resources>

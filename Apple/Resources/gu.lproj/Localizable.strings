@@ -44,8 +44,8 @@
 "call.photo_permission" = "Proactiview ને સેટિંગ્સમાં ફોટા ઉમેરવાની મંજૂરી આપો.";
 "call.light_disable" = "ફ્લેશલાઇટ બંધ કરો";
 "call.light_enable" = "ફ્લેશલાઇટ ચાલુ કરો";
-"call.transcript_hide" = "ટ્રાન્સક્રિપ્ટ છુપાવો";
-"call.transcript_show" = "ટ્રાન્સક્રિપ્ટ બતાવો";
+"call.transcript_hide" = "લાઇવ ટ્રાન્સક્રિપ્ટ છુપાવો";
+"call.transcript_show" = "લાઇવ ટ્રાન્સક્રિપ્ટ બતાવો";
 "state.enabled_masculine" = "ચાલુ";
 "state.enabled_feminine" = "ચાલુ";
 "state.disabled_feminine" = "બંધ";
@@ -114,7 +114,7 @@
 "settings.data_section" = "ડેટા અને બેકઅપ";
 "settings.import" = "JSON થી સેટિંગ્સ અને વાર્તાલાપ આયાત કરો";
 "settings.export" = "JSON માં સેટિંગ્સ અને વાર્તાલાપ નિકાસ કરો";
-"settings.export_api_key" = "નિકાસમાં API કીનો સમાવેશ કરો";
+"settings.export_api_key" = "API કી સામેલ કરો";
 "settings.export_api_key_safe" = "API કી શામેલ કરવામાં આવશે નહીં. આ સલામત ડિફોલ્ટ છે.";
 "settings.export_api_key_warning" = "ચેતવણી: API કી JSON ફાઇલમાં સાદા ટેક્સ્ટ તરીકે સંગ્રહિત કરવામાં આવશે. આ ફાઇલને સુરક્ષિત કરો અને તેને શેર કરશો નહીં.";
 "settings.imported" = "સેટિંગ્સ અને વાતચીત આયાત કરવામાં આવી હતી.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "કેપ્ચર ફોલ્ડર ખોલી અથવા બદલી શકાયું નથી.";
 "capture.empty" = "કોઈ છબી લેવામાં આવી નથી.";
 "whats_new.automatic_light" = "કૉલ દરમિયાન પાછળના કૅમેરાનું દૃશ્ય ખૂબ અંધારું થાય ત્યારે ટૉર્ચ આપમેળે ચાલુ થઈ શકે છે.";
+"live_model" = "લાઇવ વાતચીતનું મોડેલ";
+"switch_model" = "મોડેલ બદલો";
+"model_switched" = "મોડેલ બદલાયું";
+"allow_openai_search" = "OpenAI શોધને મંજૂરી આપો";
+"settings.version" = "તમે %@ સંસ્કરણનો ઉપયોગ કરી રહ્યાં છો.";
+"openai_api_key" = "API કી (OpenAI)";
+"settings.key_use" = "આ કીનો ઉપયોગ કરો";

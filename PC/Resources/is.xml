@@ -143,7 +143,7 @@
     <string name="key_punctuation">Greinarmerki</string>
     <string name="settings_unsaved">Vista breytingar á stillingum?</string>
     <string name="settings_discard">Fleygðu breytingum</string>
-    <string name="backup_include_api_key">Láttu API lykilinn fylgja með</string>
+    <string name="backup_include_api_key">Hafa API-lykla með</string>
     <string name="call_photo">Taktu mynd</string>
     <string name="call_photo_failed">Gat ekki tekið myndina.</string>
     <string name="call_shortcut_photo_global">Leyfðu flýtileið myndarinnar á meðan annað forrit er virkt</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Búið til af: {0}</string>
     <string name="settings_email_label">Netfang:</string>
     <string name="settings_email_error">Gat ekki opnað tölvupóstforrit.</string>
+    <string name="live_model">Líkan fyrir samtöl í rauntíma</string>
+    <string name="openai_runtime_required">Settu upp Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Skipta um líkan</string>
+    <string name="model_switched">Skipt var um líkan</string>
+    <string name="allow_openai_search">Leyfa OpenAI leit</string>
 </resources>

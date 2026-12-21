@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Бага</string>
     <string name="shake_sensitivity_standard">Стандарт</string>
     <string name="shake_sensitivity_high">Өндөр</string>
-    <string name="backup_include_api_key">API түлхүүрийг оруулна уу</string>
+    <string name="backup_include_api_key">API түлхүүрүүдийг оруулах</string>
     <string name="shake_sensitivity_hide">Сэгсрэх мэдрэмжийг нуух</string>
     <string name="open_conversation">Нээлттэй харилцан яриа</string>
     <string name="call_photo">Зураг авах</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Тайланг илгээх боломжгүй байна. Холболтоо шалгаад дахин оролдоно уу.</string>
     <string name="report_unavailable">Энэ бүтээцэд тайлагнах нь түр хугацаанд боломжгүй байна.</string>
     <string name="report_reason_required">Шалтгааныг сонгоно уу.</string>
+    <string name="live_model">Шууд ярианы загвар</string>
+    <string name="switch_model">Загвар солих</string>
+    <string name="model_switched">Загварыг сольсон</string>
+    <string name="allow_openai_search">OpenAI хайлтыг зөвшөөрөх</string>
 </resources>

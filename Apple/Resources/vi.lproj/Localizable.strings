@@ -44,8 +44,8 @@
 "call.photo_permission" = "Cho phép Proactiview thêm ảnh trong Cài đặt.";
 "call.light_disable" = "Tắt đèn pin";
 "call.light_enable" = "Bật đèn pin";
-"call.transcript_hide" = "Ẩn bản ghi";
-"call.transcript_show" = "Hiển thị bản ghi";
+"call.transcript_hide" = "Ẩn bản ghi trực tiếp";
+"call.transcript_show" = "Hiển thị bản ghi trực tiếp";
 "state.enabled_masculine" = "TRÊN";
 "state.enabled_feminine" = "TRÊN";
 "state.disabled_feminine" = "Tắt";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Dữ liệu và sao lưu";
 "settings.import" = "Nhập cài đặt và cuộc hội thoại từ JSON";
 "settings.export" = "Xuất cài đặt và cuộc hội thoại sang JSON";
-"settings.export_api_key" = "Bao gồm khóa API khi xuất";
+"settings.export_api_key" = "Bao gồm các khóa API";
 "settings.export_api_key_safe" = "Khóa API sẽ không được bao gồm. Đây là mặc định an toàn.";
 "settings.export_api_key_warning" = "Cảnh báo: khóa API sẽ được lưu trữ dưới dạng văn bản thuần túy trong tệp JSON. Bảo vệ tập tin này và không chia sẻ nó.";
 "settings.imported" = "Cài đặt và cuộc hội thoại đã được nhập.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "Không thể mở hoặc thay đổi thư mục chụp.";
 "capture.empty" = "Chưa có ảnh nào được chụp.";
 "whats_new.automatic_light" = "Đèn pin có thể tự bật trong cuộc gọi khi hình ảnh từ camera sau trở nên rất tối.";
+"live_model" = "Mô hình trò chuyện trực tiếp";
+"switch_model" = "Chuyển mô hình";
+"model_switched" = "Đã chuyển mô hình";
+"allow_openai_search" = "Cho phép OpenAI Tìm kiếm";
+"settings.version" = "Bạn đang sử dụng phiên bản %@.";
+"openai_api_key" = "Phím API (OpenAI)";
+"settings.key_use" = "Dùng khóa này";

@@ -44,8 +44,8 @@
 "call.photo_permission" = "సెట్టింగ్‌లలో ఫోటోలను జోడించడానికి Proactiviewని అనుమతించండి.";
 "call.light_disable" = "ఫ్లాష్‌లైట్‌ని ఆఫ్ చేయండి";
 "call.light_enable" = "ఫ్లాష్‌లైట్‌ని ఆన్ చేయండి";
-"call.transcript_hide" = "లిప్యంతరీకరణను దాచండి";
-"call.transcript_show" = "ట్రాన్స్క్రిప్ట్ చూపించు";
+"call.transcript_hide" = "ప్రత్యక్ష లిప్యంతరీకరణను దాచండి";
+"call.transcript_show" = "ప్రత్యక్ష లిప్యంతరీకరణను చూపించు";
 "state.enabled_masculine" = "ఆన్";
 "state.enabled_feminine" = "ఆన్";
 "state.disabled_feminine" = "ఆఫ్";
@@ -114,7 +114,7 @@
 "settings.data_section" = "డేటా మరియు బ్యాకప్";
 "settings.import" = "JSON నుండి సెట్టింగ్‌లు మరియు సంభాషణలను దిగుమతి చేయండి";
 "settings.export" = "JSONకి సెట్టింగ్‌లు మరియు సంభాషణలను ఎగుమతి చేయండి";
-"settings.export_api_key" = "ఎగుమతిలో API కీని చేర్చండి";
+"settings.export_api_key" = "API కీలను చేర్చండి";
 "settings.export_api_key_safe" = "API కీ చేర్చబడదు. ఇది సురక్షితమైన డిఫాల్ట్.";
 "settings.export_api_key_warning" = "హెచ్చరిక: API కీ JSON ఫైల్‌లో సాదా వచనంగా నిల్వ చేయబడుతుంది. ఈ ఫైల్‌ను రక్షించండి మరియు దీన్ని భాగస్వామ్యం చేయవద్దు.";
 "settings.imported" = "సెట్టింగ్‌లు మరియు సంభాషణలు దిగుమతి చేయబడ్డాయి.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "క్యాప్చర్ ఫోల్డర్‌ను తెరవడం లేదా మార్చడం సాధ్యపడలేదు.";
 "capture.empty" = "ఎటువంటి చిత్రాలు తీయబడలేదు.";
 "whats_new.automatic_light" = "కాల్ సమయంలో వెనుక కెమెరా దృశ్యం చాలా చీకటిగా మారితే టార్చ్ స్వయంచాలకంగా వెలగవచ్చు.";
+"live_model" = "ప్రత్యక్ష సంభాషణ మోడల్";
+"switch_model" = "మోడల్‌ను మార్చండి";
+"model_switched" = "మోడల్ మారింది";
+"allow_openai_search" = "OpenAI శోధనను అనుమతించండి";
+"settings.version" = "మీరు %@ వెర్షన్‌ని ఉపయోగిస్తున్నారు.";
+"openai_api_key" = "API కీ (OpenAI)";
+"settings.key_use" = "ఈ కీని ఉపయోగించండి";

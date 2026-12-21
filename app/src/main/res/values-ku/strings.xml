@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Nizm</string>
     <string name="shake_sensitivity_standard">Rêzan</string>
     <string name="shake_sensitivity_high">Bilind</string>
-    <string name="backup_include_api_key">Bişkojka API vekin</string>
+    <string name="backup_include_api_key">Mifteyên API tê de bike</string>
     <string name="shake_sensitivity_hide">Hesasiya hejandinê veşêre</string>
     <string name="open_conversation">Axaftinek vekin</string>
     <string name="call_photo">Wêne bigirin</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Rapor nehat şandin. Têkiliya xwe kontrol bikin û dîsa biceribînin.</string>
     <string name="report_unavailable">Di vê çêkirinê de rapor bi demkî ne berdest e.</string>
     <string name="report_reason_required">Sedemek hilbijêrin.</string>
+    <string name="live_model">Modela axaftina zindî</string>
+    <string name="switch_model">Modelê biguherîne</string>
+    <string name="model_switched">Model hat guhertin</string>
+    <string name="allow_openai_search">Destûrê bide Lêgerîna OpenAI</string>
 </resources>

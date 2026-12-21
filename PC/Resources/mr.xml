@@ -176,4 +176,9 @@
     <string name="settings_author">द्वारे निर्मित: {0}</string>
     <string name="settings_email_label">ईमेल:</string>
     <string name="settings_email_error">ईमेल ॲप उघडू शकलो नाही.</string>
+    <string name="live_model">लाइव्ह संभाषणाचे मॉडेल</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime इंस्टॉल करा.</string>
+    <string name="switch_model">मॉडेल बदला</string>
+    <string name="model_switched">मॉडेल बदलले</string>
+    <string name="allow_openai_search">OpenAI शोध ला अनुमती द्या</string>
 </resources>

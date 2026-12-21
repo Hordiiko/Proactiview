@@ -75,7 +75,7 @@
     <string name="speaker_user">Ty</string>
     <string name="transcript_line">%1$s: %2$s</string>
     <string name="prompt_language">pl</string>
-    <string name="system_prompt">Instrukcja systemowa Gemini</string>
+    <string name="system_prompt">Instrukcja systemowa</string>
     <string name="reset_system_prompt">Przywróć domyślną</string>
     <string name="assistant_instruction">Jesteś rzeczowym, przyjaznym asystentem wizualnym osoby niewidomej lub słabowidzącej. Mów w języku użytkownika. Jeśli użytkownik jeszcze się nie odezwał, mów po polsku. Gdy otrzymujesz obraz z kamery, z własnej inicjatywy wspominaj o istotnych zmianach związanych z tym, co użytkownik robi lub o co pyta. Gdy to przydatne, krótko opisuj położenie względem użytkownika lub kadru. Gdy szczegóły są niepewne, powiedz o tym i podaj krótką, konkretną wskazówkę, jak przesunąć lub obrócić aparat albo przedmiot, żeby w kadrze było widać więcej. Unikaj powtarzania opisu sceny, która się nie zmieniła.</string>
     <string name="settings_saved">Ustawienia zapisane.</string>
@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Niska</string>
     <string name="shake_sensitivity_standard">Standardowa</string>
     <string name="shake_sensitivity_high">Wysoka</string>
-    <string name="backup_include_api_key">Dołącz klucz API</string>
+    <string name="backup_include_api_key">Dołącz klucze API</string>
     <string name="shake_sensitivity_hide">Ukryj ustawienie czułości potrząśnięcia</string>
     <string name="open_conversation">Otwórz rozmowę</string>
     <string name="call_photo">Zrób zdjęcie</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Nie udało się wysłać zgłoszenia. Sprawdź połączenie i spróbuj ponownie.</string>
     <string name="report_unavailable">Zgłaszanie jest tymczasowo niedostępne w tej wersji.</string>
     <string name="report_reason_required">Wybierz powód.</string>
+    <string name="live_model">Model rozmowy na żywo</string>
+    <string name="switch_model">Przełącz model</string>
+    <string name="model_switched">Przełączono model</string>
+    <string name="allow_openai_search">Zezwalaj OpenAI na wyszukiwanie w internecie</string>
 </resources>

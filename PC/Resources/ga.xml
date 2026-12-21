@@ -143,7 +143,7 @@
     <string name="key_punctuation">Eochair poncaíochta</string>
     <string name="settings_unsaved">Sábháil na hathruithe ar na socruithe?</string>
     <string name="settings_discard">Scrios na hathruithe</string>
-    <string name="backup_include_api_key">Cuir an eochair API san áireamh</string>
+    <string name="backup_include_api_key">Cuir na heochracha API san áireamh</string>
     <string name="call_photo">Tóg grianghraf</string>
     <string name="call_photo_failed">Níorbh fhéidir an grianghraf a thógáil.</string>
     <string name="call_shortcut_photo_global">Ceadaigh an t-aicearra grianghraf fad is atá aip eile gníomhach</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Cruthaithe ag: {0}</string>
     <string name="settings_email_label">Ríomhphost:</string>
     <string name="settings_email_error">Níorbh fhéidir aip ríomhphoist a oscailt.</string>
+    <string name="live_model">Samhail chomhrá bheo</string>
+    <string name="openai_runtime_required">Suiteáil Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Athraigh an tsamhail</string>
+    <string name="model_switched">Athraíodh an tsamhail</string>
+    <string name="allow_openai_search">Ceadaigh Cuardach OpenAI</string>
 </resources>

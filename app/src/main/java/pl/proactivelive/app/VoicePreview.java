@@ -33,6 +33,7 @@ final class VoicePreview {
     private final Executor worker;
     private MediaPlayer player;
     private Call download;
+    private OpenAiVoiceSample openAiSample;
     private IntConsumer onFinished;
 
     VoicePreview(VoiceCache cache, Executor worker) {
@@ -40,7 +41,7 @@ final class VoicePreview {
         this.worker = worker;
     }
 
-    void play(String voice, String key, String sampleText, boolean useDemo, IntConsumer finished) {
+    void play(String voice, String key, String sampleText, boolean useDemo, boolean openAi, IntConsumer finished) {
         stop();
         MediaPlayer next = new MediaPlayer();
         player = next;
@@ -56,8 +57,9 @@ final class VoicePreview {
             if (player == failed) finish(R.string.voice_preview_error);
             return true;
         });
-        String demo = useDemo ? demoUrl(voice) : null;
-        String identity = demo != null ? "sample:demo:" + demo : "sample:gemini-3.8-flash-lite-tts:" + voice + "\n" + sampleText;
+        String demo = useDemo && !openAi ? demoUrl(voice) : null;
+        String model = openAi ? OpenAiLive.MODEL : "gemini-3.8-flash-lite-tts";
+        String identity = demo != null ? "sample:demo:" + demo : "sample:" + model + ":" + voice + "\n" + sampleText;
         main.postDelayed(timeout, 25_000);
         worker.execute(() -> {
             byte[] cached = cache.read(identity);
@@ -65,6 +67,12 @@ final class VoicePreview {
                 if (player != next) return;
                 if (cached != null) prepareSample(next, cached, null);
                 else if (demo == null && key.isEmpty()) finish(R.string.key_missing);
+                else if (openAi) openAiSample = new OpenAiVoiceSample(main, key, voice, sampleText, audio -> {
+                    if (player != next) return;
+                    openAiSample = null;
+                    if (audio == null) finish(R.string.voice_preview_error);
+                    else prepareSample(next, audio, identity);
+                });
                 else {
                     try {
                         download = demo != null ? HTTP.newCall(new Request.Builder().url(demo).build())
@@ -151,6 +159,10 @@ final class VoicePreview {
 
     private void finish(int notice) {
         main.removeCallbacks(timeout);
+        if (openAiSample != null) {
+            openAiSample.cancel();
+            openAiSample = null;
+        }
         if (download != null) {
             download.cancel();
             download = null;

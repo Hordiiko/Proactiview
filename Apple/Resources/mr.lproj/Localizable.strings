@@ -44,8 +44,8 @@
 "call.photo_permission" = "Proactiview ला सेटिंग्जमध्ये फोटो जोडण्याची अनुमती द्या.";
 "call.light_disable" = "फ्लॅशलाइट बंद करा";
 "call.light_enable" = "फ्लॅशलाइट चालू करा";
-"call.transcript_hide" = "उतारा लपवा";
-"call.transcript_show" = "उतारा दाखवा";
+"call.transcript_hide" = "थेट प्रतिलेख लपवा";
+"call.transcript_show" = "थेट उतारा दाखवा";
 "state.enabled_masculine" = "चालू";
 "state.enabled_feminine" = "चालू";
 "state.disabled_feminine" = "बंद";
@@ -114,7 +114,7 @@
 "settings.data_section" = "डेटा आणि बॅकअप";
 "settings.import" = "JSON वरून सेटिंग्ज आणि संभाषणे आयात करा";
 "settings.export" = "JSON वर सेटिंग्ज आणि संभाषणे निर्यात करा";
-"settings.export_api_key" = "निर्यातीत API की समाविष्ट करा";
+"settings.export_api_key" = "API की समाविष्ट करा";
 "settings.export_api_key_safe" = "API की समाविष्ट केली जाणार नाही. हे सुरक्षित डीफॉल्ट आहे.";
 "settings.export_api_key_warning" = "चेतावणी: API की JSON फाइलमध्ये साधा मजकूर म्हणून संग्रहित केली जाईल. ही फाईल संरक्षित करा आणि ती सामायिक करू नका.";
 "settings.imported" = "सेटिंग्ज आणि संभाषणे आयात केली गेली.";
@@ -163,3 +163,10 @@
 "capture.open_error" = "कॅप्चर फोल्डर उघडणे किंवा बदलणे शक्य नाही.";
 "capture.empty" = "कोणतीही प्रतिमा घेतलेली नाही.";
 "whats_new.automatic_light" = "कॉलदरम्यान मागील कॅमेऱ्याचे दृश्य खूप अंधारले तर टॉर्च आपोआप चालू होऊ शकतो.";
+"live_model" = "लाइव्ह संभाषणाचे मॉडेल";
+"switch_model" = "मॉडेल बदला";
+"model_switched" = "मॉडेल बदलले";
+"allow_openai_search" = "OpenAI शोध ला अनुमती द्या";
+"settings.version" = "तुम्ही %@ आवृत्ती वापरत आहात.";
+"openai_api_key" = "API की (OpenAI)";
+"settings.key_use" = "ही की वापरा";

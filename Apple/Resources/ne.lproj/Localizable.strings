@@ -44,8 +44,8 @@
 "call.photo_permission" = "Proactiview लाई सेटिङहरूमा फोटोहरू थप्न अनुमति दिनुहोस्।";
 "call.light_disable" = "फ्ल्यासलाइट बन्द गर्नुहोस्";
 "call.light_enable" = "फ्ल्यासलाइट खोल्नुहोस्";
-"call.transcript_hide" = "ट्रान्सक्रिप्ट लुकाउनुहोस्";
-"call.transcript_show" = "ट्रान्सक्रिप्ट देखाउनुहोस्";
+"call.transcript_hide" = "लाइभ ट्रान्सक्रिप्ट लुकाउनुहोस्";
+"call.transcript_show" = "प्रत्यक्ष ट्रान्सक्रिप्ट देखाउनुहोस्";
 "state.enabled_masculine" = "अन";
 "state.enabled_feminine" = "अन";
 "state.disabled_feminine" = "बन्द";
@@ -114,7 +114,7 @@
 "settings.data_section" = "डाटा र ब्याकअप";
 "settings.import" = "JSON बाट सेटिङहरू र कुराकानीहरू आयात गर्नुहोस्";
 "settings.export" = "JSON मा सेटिङहरू र कुराकानीहरू निर्यात गर्नुहोस्";
-"settings.export_api_key" = "निर्यातमा API कुञ्जी समावेश गर्नुहोस्";
+"settings.export_api_key" = "API कुञ्जीहरू समावेश गर्नुहोस्";
 "settings.export_api_key_safe" = "API कुञ्जी समावेश गरिने छैन। यो सुरक्षित पूर्वनिर्धारित हो।";
 "settings.export_api_key_warning" = "चेतावनी: API कुञ्जी JSON फाइलमा सादा पाठको रूपमा भण्डारण गरिनेछ। यो फाइल सुरक्षित गर्नुहोस् र यसलाई साझेदारी नगर्नुहोस्।";
 "settings.imported" = "सेटिङहरू र कुराकानीहरू आयात गरियो।";
@@ -163,3 +163,10 @@
 "capture.open_error" = "क्याप्चर फोल्डर खोल्न वा परिवर्तन गर्न सकिएन।";
 "capture.empty" = "कुनै तस्बिर खिचिएको छैन।";
 "whats_new.automatic_light" = "कुराकानीका क्रममा पछाडिको क्यामेराको दृश्य धेरै अँध्यारो भएमा टर्च स्वतः बल्न सक्छ।";
+"live_model" = "प्रत्यक्ष कुराकानीको मोडेल";
+"switch_model" = "मोडेल बदल्नुहोस्";
+"model_switched" = "मोडेल बदलियो";
+"allow_openai_search" = "OpenAI खोजलाई अनुमति दिनुहोस्";
+"settings.version" = "तपाइँ संस्करण %@ प्रयोग गर्दै हुनुहुन्छ।";
+"openai_api_key" = "API कुञ्जी (OpenAI)";
+"settings.key_use" = "यो कुञ्जी प्रयोग गर्नुहोस्";

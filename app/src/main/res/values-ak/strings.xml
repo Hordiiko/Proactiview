@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">Fam</string>
     <string name="shake_sensitivity_standard">Susudua</string>
     <string name="shake_sensitivity_high">Soro</string>
-    <string name="backup_include_api_key">Fa API safoa no ka ho</string>
+    <string name="backup_include_api_key">Fa API safoa ahorow ka ho</string>
     <string name="shake_sensitivity_hide">Hide wosow nkate a ɛwɔ hɔ no</string>
     <string name="open_conversation">Nkɔmmɔbɔ a wobue ano</string>
     <string name="call_photo">Twa mfonini</string>
@@ -156,4 +156,8 @@
     <string name="report_error">Wɔantumi ankɔma amanneɛbɔ no. Hwɛ wo nkitahodi no na sɔ hwɛ bio.</string>
     <string name="report_unavailable">Amanneɛbɔ nni hɔ bere tiaa bi wɔ saa ɔdansi yi mu.</string>
     <string name="report_reason_required">Paw nea enti a ɛte saa.</string>
+    <string name="live_model">Nkɔmmɔbɔ mfonini</string>
+    <string name="switch_model">Sesa mfonini</string>
+    <string name="model_switched">Wɔasesa mfonini no</string>
+    <string name="allow_openai_search">Ma kwan ma OpenAI Hwehwɛ</string>
 </resources>

@@ -111,7 +111,7 @@
     <string name="shake_sensitivity_low">کم</string>
     <string name="shake_sensitivity_standard">استاندارد</string>
     <string name="shake_sensitivity_high">بالا</string>
-    <string name="backup_include_api_key">کلید API را وارد کنید</string>
+    <string name="backup_include_api_key">گنجاندن کلیدهای API</string>
     <string name="shake_sensitivity_hide">حساسیت لرزش را پنهان کنید</string>
     <string name="open_conversation">گفتگو را باز کنید</string>
     <string name="call_photo">عکس بگیرید</string>
@@ -156,4 +156,8 @@
     <string name="report_error">گزارش ارسال نشد. اتصال خود را بررسی کنید و دوباره امتحان کنید.</string>
     <string name="report_unavailable">گزارش به طور موقت در این ساخت در دسترس نیست.</string>
     <string name="report_reason_required">دلیلی انتخاب کنید</string>
+    <string name="live_model">مدل گفت‌وگوی زنده</string>
+    <string name="switch_model">تغییر مدل</string>
+    <string name="model_switched">مدل تغییر کرد</string>
+    <string name="allow_openai_search">جستجوی OpenAI مجاز است</string>
 </resources>

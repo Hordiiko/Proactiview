@@ -86,6 +86,9 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private static final String SHORTCUT_EXTRA = "pl.proactivelive.app.shortcut";
     private static final String SHORTCUT_TOKEN = UUID.randomUUID().toString();
     private static final String VOICE_PREFERENCE = "voice";
+    private static final String OPEN_AI_VOICE = "openAiVoice";
+    private static final String LIVE_PROVIDER = "liveProvider";
+    private static final String OPEN_AI_SEARCH = "allowOpenAiSearch";
     private static final String ECHO_PROTECTION_PREFERENCE = "echo_protection";
     private static final String ALLOW_GOOGLE_SEARCH = "allow_google_search";
     private static final String SETTINGS_MIGRATED = "app_settings_migrated";
@@ -135,6 +138,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private final Set<String> selectedConversations = new LinkedHashSet<>();
 
     private ApiKeyStore keys;
+    private ApiKeyStore openAiKeys;
     private SharedPreferences preferences;
     private HistoryStore history;
     private Screen screen;
@@ -191,7 +195,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private boolean historyBusy;
     private boolean backupBusy;
     private Runnable flushSettingsKey;
-    private Runnable delayedKeySave;
+    private final Map<EditText, Runnable> delayedKeySaves = new LinkedHashMap<>();
     private boolean leavingSettings;
     private boolean settingsKeySaveFailed;
     private Dialog voicePicker;
@@ -222,6 +226,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     protected void onCreate(Bundle state) {
         super.onCreate(state);
         keys = new ApiKeyStore(this);
+        openAiKeys = new ApiKeyStore(this, true);
         voiceCache = new VoiceCache(new File(getCacheDir(), "voices"));
         voicePreview = new VoicePreview(voiceCache, voiceRequests);
         contentReports = new ContentReportClient(main);
@@ -420,7 +425,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         }
         HistoryStore.Conversation selected = startAfterKey ? pendingConversation : null;
         // Read after any queued credential write so Home and the shortcut see the saved key.
-        load(keys::hasKey, hasKey -> {
+        load(() -> keys.hasKey() || openAiKeys.hasKey(), hasKey -> {
             boolean failed = settingsKeySaveFailed;
             int message = failed ? R.string.settings_save_error : beginCall && !hasKey ? R.string.key_missing : 0;
             showHome(message);
@@ -430,7 +435,39 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     }
 
     private boolean needsWelcome() {
-        return !keys.hasKey() && !preferences.getBoolean(WELCOME_COMPLETE, false);
+        return !keys.hasKey() && !openAiKeys.hasKey() && !preferences.getBoolean(WELCOME_COMPLETE, false);
+    }
+
+    private boolean prefersOpenAi() { return "openai".equals(preferences.getString(LIVE_PROVIDER, "gemini")); }
+
+    private boolean validOptionalKey(String value) { return value.isEmpty() || KEY_FORMAT.matcher(value).matches(); }
+
+    private RadioGroup addProviderPicker(Consumer<Boolean> selected) {
+        add(content, heading(R.string.live_model, 20), 8);
+        RadioGroup providers = new RadioGroup(this);
+        RadioButton gemini = lens(R.string.model_name);
+        RadioButton openAi = lens(R.string.model_name);
+        openAi.setText(OpenAiLive.NAME);
+        openAi.setTag(true);
+        providers.addView(gemini);
+        providers.addView(openAi);
+        providers.check(prefersOpenAi() ? openAi.getId() : gemini.getId());
+        providers.setOnCheckedChangeListener((group, id) -> selected.accept(id == openAi.getId()));
+        add(content, providers, 4);
+        return providers;
+    }
+
+    private EditText openAiKeyEditor() {
+        EditText key = keyEditor();
+        key.setHint(getString(R.string.api_settings) + " (OpenAI)");
+        return key;
+    }
+
+    private EditText addOpenAiEditor() {
+        EditText key = openAiKeyEditor();
+        add(content, key, 12);
+        addKeyActions(key, button(R.string.key_paste, ButtonStyle.SECONDARY, () -> pasteKey(key)), true);
+        return key;
     }
 
     private void showInitialPage(int message) {
@@ -443,23 +480,30 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         startAfterKey = continueToCall;
         screen(Screen.WELCOME, R.string.welcome_title, false);
         if (message != 0) setNotice(message);
-        add(content, label(R.string.welcome_description, 17), 0);
+        RadioGroup providers = addProviderPicker(ignored -> {});
         EditText key = keyEditor();
         add(content, key, 18);
         addKeyActions(key, button(R.string.key_paste, ButtonStyle.SECONDARY, () -> pasteKey(key)));
+        EditText openAiKey = addOpenAiEditor();
         Button useKey = button(R.string.use_api_key, ButtonStyle.PRIMARY, null);
         useKey.setOnClickListener(view -> {
             if (backupBusy) return;
             String value = normalizeKey(key.getText());
-            if (!KEY_FORMAT.matcher(value).matches()) {
-                key.setError(getText(value.isEmpty() ? R.string.key_missing : R.string.key_invalid));
-                key.requestFocus();
+            String valueOpenAi = normalizeKey(openAiKey.getText());
+            boolean useOpenAi = Boolean.TRUE.equals(providers.findViewById(providers.getCheckedRadioButtonId()).getTag());
+            EditText invalid = !validOptionalKey(value) ? key : !validOptionalKey(valueOpenAi) ? openAiKey
+                    : useOpenAi && valueOpenAi.isEmpty() ? openAiKey : !useOpenAi && value.isEmpty() ? key : null;
+            if (invalid != null) {
+                invalid.setError(getText(invalid.length() == 0 ? R.string.key_missing : R.string.key_invalid));
+                invalid.requestFocus();
                 return;
             }
             useKey.setEnabled(false);
             load(() -> {
                 SharedPreferences.Editor editor = preferences.edit().putBoolean(WELCOME_COMPLETE, true);
+                editor.putString(LIVE_PROVIDER, useOpenAi ? "openai" : "gemini");
                 keys.update(editor, value);
+                openAiKeys.update(editor, valueOpenAi);
                 if (!editor.commit()) throw new IOException("Could not save credentials");
                 return null;
             }, ignored -> {
@@ -511,7 +555,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         homeNotice = message;
         screen(Screen.HOME, R.string.app_name, false);
         if (message != 0) setNotice(message);
-        if (keys.hasKey()) add(content, button(R.string.start_call, ButtonStyle.PRIMARY, this::requestCall), 22);
+        if (keys.hasKey() || openAiKeys.hasKey()) add(content, button(R.string.start_call, ButtonStyle.PRIMARY, this::requestCall), 22);
         add(content, button(R.string.history, ButtonStyle.SECONDARY, () -> showHistory(false, 0)), 10);
         add(content, button(R.string.favorites, ButtonStyle.SECONDARY, () -> showHistory(true, 0)), 10);
         add(content, button(R.string.settings, ButtonStyle.SECONDARY, () -> showSettings(false, 0)), 10);
@@ -526,7 +570,12 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         screen(Screen.SETTINGS, R.string.settings, true);
         if (message != 0) setNotice(message);
 
-        add(content, heading(R.string.api_settings, 20), 8);
+        addProviderPicker(openAi -> {
+            if (flushSettingsKey != null) flushSettingsKey.run();
+            preferences.edit().putString(LIVE_PROVIDER, openAi ? "openai" : "gemini").apply();
+            showSettings(continueToCall, 0);
+        });
+        boolean openAi = prefersOpenAi();
         EditText key = keyEditor();
         add(content, key, 4);
         Button paste = button(R.string.key_paste, ButtonStyle.SECONDARY, () -> pasteKey(key));
@@ -534,6 +583,13 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         Button remove = button(R.string.key_remove, ButtonStyle.SECONDARY, null);
         add(content, remove, 4);
         remove.setVisibility(keys.hasKey() ? View.VISIBLE : View.GONE);
+        EditText openAiKey = openAiKeyEditor();
+        add(content, openAiKey, 12);
+        Button openAiPaste = button(R.string.key_paste, ButtonStyle.SECONDARY, () -> pasteKey(openAiKey));
+        addKeyActions(openAiKey, openAiPaste, true);
+        Button removeOpenAi = button(R.string.key_remove, ButtonStyle.SECONDARY, null);
+        add(content, removeOpenAi, 4);
+        removeOpenAi.setVisibility(openAiKeys.hasKey() ? View.VISIBLE : View.GONE);
         if (continueToCall) {
             add(content, button(R.string.start_call, ButtonStyle.PRIMARY, () -> leaveSettings(true)), 8);
         }
@@ -562,18 +618,28 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         promptHeading.setLabelFor(prompt.getId());
         add(content, promptHeading, 20);
         add(content, prompt, 4);
-        add(content, button(R.string.reset_system_prompt, ButtonStyle.SECONDARY,
-                () -> prompt.setText(defaultPrompt)), 4);
+        Button reset = button(R.string.reset_system_prompt, ButtonStyle.SECONDARY, () -> prompt.setText(defaultPrompt));
+        Runnable updateReset = () -> reset.setVisibility(prompt.getText().toString().trim().equals(defaultPrompt.trim())
+                ? View.GONE : View.VISIBLE);
+        watchText(prompt, updateReset);
+        updateReset.run();
+        add(content, reset, 4);
 
         add(content, heading(R.string.voice_heading, 20), 20);
         Button voice = button(0, ButtonStyle.SECONDARY, null);
-        setVoiceChoice(voice, preferences.getString(VOICE_PREFERENCE, ""));
-        voice.setOnClickListener(view -> chooseVoice(voice, normalizeKey(key.getText())));
+        setVoiceChoice(voice, preferences.getString(openAi ? OPEN_AI_VOICE : VOICE_PREFERENCE, openAi ? "marin" : ""));
+        voice.setOnClickListener(view -> {
+            if (openAi) showVoicePicker(voice, normalizeKey(openAiKey.getText()), List.of(), true);
+            else chooseVoice(voice, normalizeKey(key.getText()));
+        });
         add(content, voice, 4);
 
         settingsSwitch(R.string.echo_protection, ECHO_PROTECTION_PREFERENCE, false, 20);
         add(content, label(R.string.echo_protection_info, 15), 0);
-        settingsSwitch(R.string.allow_google_search, ALLOW_GOOGLE_SEARCH, true, 12);
+        if (openAi) {
+            Switch search = settingsSwitch(R.string.allow_google_search, OPEN_AI_SEARCH, false, 12);
+            search.setText(getString(R.string.allow_openai_search));
+        } else settingsSwitch(R.string.allow_google_search, ALLOW_GOOGLE_SEARCH, true, 12);
 
         Switch shakeEnabled = settingsSwitch(R.string.shake_enabled, preferences.getBoolean(SHAKE_ENABLED, true), 20);
         shakeEnabled.setContentDescription(getString(R.string.shake_enabled) + ". " + getString(R.string.call_shake_hint));
@@ -613,8 +679,11 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             }
         });
 
-        add(content, button(R.string.open_billing, ButtonStyle.SECONDARY,
-                () -> openInBrowser("https://aistudio.google.com/billing")), 20);
+        Button billing = button(R.string.open_billing, ButtonStyle.SECONDARY,
+                () -> openInBrowser(openAi ? "https://platform.openai.com/settings/organization/billing/overview"
+                        : "https://aistudio.google.com/billing"));
+        if (openAi) billing.setText(getString(R.string.open_billing).replace("Google AI Studio", "OpenAI Platform"));
+        add(content, billing, 20);
         add(content, button(R.string.shortcut_pin, ButtonStyle.SECONDARY, this::pinConversationShortcut), 8);
         settingsSwitch(R.string.capture_friendly_names, CallPhoto.FRIENDLY_PREFERENCE, true, 16);
         settingsSwitch(R.string.capture_date_name, CallPhoto.DATE_PREFERENCE, true, 4);
@@ -634,13 +703,14 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         version.setText(getString(R.string.settings_version, installedVersion));
         add(content, version, 20);
         add(content, authorContact(), 4);
-        bindSettingsKey(key, paste, remove, voice);
+        bindSettingsKey(key, paste, remove, voice, keys);
+        bindSettingsKey(openAiKey, openAiPaste, removeOpenAi, voice, openAiKeys);
     }
 
-    private void bindSettingsKey(EditText key, Button paste, Button remove, Button voice) {
+    private void bindSettingsKey(EditText key, Button paste, Button remove, Button voice, ApiKeyStore store) {
         Consumer<Boolean> save = forceRemove -> {
-            if (delayedKeySave != null) main.removeCallbacks(delayedKeySave);
-            delayedKeySave = null;
+            Runnable delayed = delayedKeySaves.remove(key);
+            if (delayed != null) main.removeCallbacks(delayed);
             if (!key.isEnabled()) return;
             String value = normalizeKey(key.getText());
             if (!value.isEmpty() && !KEY_FORMAT.matcher(value).matches()) {
@@ -653,12 +723,12 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             load(() -> {
                 SharedPreferences.Editor editor = preferences.edit();
                 if (!value.isEmpty()) editor.putBoolean(WELCOME_COMPLETE, true);
-                keys.update(editor, value);
+                store.update(editor, value);
                 if (!editor.commit()) throw new IOException("Could not save credentials");
                 return null;
             }, ignored -> {
                 settingsKeySaveFailed = false;
-                remove.setVisibility(keys.hasKey() ? View.VISIBLE : View.GONE);
+                remove.setVisibility(store.hasKey() ? View.VISIBLE : View.GONE);
             }, () -> {
                 settingsKeySaveFailed = true;
                 if (value.equals(key.getTag())) key.setTag(previous);
@@ -666,7 +736,11 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             });
         };
         Runnable queueSave = () -> save.accept(false);
-        flushSettingsKey = queueSave;
+        Runnable previousFlush = flushSettingsKey;
+        flushSettingsKey = () -> {
+            if (previousFlush != null) previousFlush.run();
+            queueSave.run();
+        };
         remove.setOnClickListener(view -> {
             key.setText("");
             key.setError(null);
@@ -676,14 +750,14 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         watchText(key, () -> {
             if (!key.isEnabled()) return;
             key.setError(null);
-            if (delayedKeySave != null) main.removeCallbacks(delayedKeySave);
-            delayedKeySave = null;
+            Runnable delayed = delayedKeySaves.remove(key);
+            if (delayed != null) main.removeCallbacks(delayed);
             String value = normalizeKey(key.getText());
             if (!value.isEmpty() && !KEY_FORMAT.matcher(value).matches()) {
                 key.setError(getText(R.string.key_invalid));
             } else if (!value.isEmpty()) {
-                delayedKeySave = queueSave;
-                main.postDelayed(delayedKeySave, 400);
+                delayedKeySaves.put(key, queueSave);
+                main.postDelayed(queueSave, 400);
             }
         });
         key.setOnFocusChangeListener((view, focused) -> {
@@ -706,14 +780,14 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             voice.setEnabled(true);
             remove.setEnabled(true);
         };
-        load(keys::read, value -> {
+        load(store::read, value -> {
             key.setTag(value);
             key.setText(value);
             key.setSelection(key.length());
-            remove.setVisibility(keys.hasKey() ? View.VISIBLE : View.GONE);
+            remove.setVisibility(store.hasKey() ? View.VISIBLE : View.GONE);
             enableKeyControls.run();
         }, () -> {
-            remove.setVisibility(keys.hasKey() ? View.VISIBLE : View.GONE);
+            remove.setVisibility(store.hasKey() ? View.VISIBLE : View.GONE);
             setNotice(R.string.key_error);
             enableKeyControls.run();
         });
@@ -743,11 +817,15 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     }
 
     private void addKeyActions(EditText key, Button paste) {
+        addKeyActions(key, paste, false);
+    }
+
+    private void addKeyActions(EditText key, Button paste, boolean openAi) {
         LinearLayout row = new LinearLayout(this);
         row.setLayoutDirection(View.LAYOUT_DIRECTION_LTR);
         row.setBaselineAligned(false);
         Button getKey = button(R.string.get_api_key, ButtonStyle.SECONDARY,
-                () -> openInBrowser("https://aistudio.google.com/apikey"));
+                () -> openInBrowser(openAi ? "https://platform.openai.com/api-keys" : "https://aistudio.google.com/apikey"));
         LinearLayout.LayoutParams left = new LinearLayout.LayoutParams(0, -2, 1);
         left.rightMargin = dp(8);
         row.addView(paste, left);
@@ -996,11 +1074,15 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 preferences.getBoolean(ECHO_PROTECTION_PREFERENCE, false), language,
                 preferences.getString(WINDOWS_CAMERA, ""), prompts, conversations,
                 preferences.getBoolean(CallPhoto.FRIENDLY_PREFERENCE, true), preferences.getBoolean(CallPhoto.DATE_PREFERENCE, true),
-                preferences.getBoolean(ALLOW_GOOGLE_SEARCH, true));
+                preferences.getBoolean(ALLOW_GOOGLE_SEARCH, true), includeApiKey ? openAiKeys.read() : null,
+                prefersOpenAi() ? "openai" : "gemini", preferences.getString(OPEN_AI_VOICE, "marin"),
+                preferences.getBoolean(OPEN_AI_SEARCH, false));
     }
 
     private void importBackup(PortableBackup backup) throws Exception {
         String key = backup.apiKey();
+        String openAiKey = backup.openAiApiKey();
+        if (openAiKey != null && !validOptionalKey(openAiKey)) throw new IOException("Invalid key");
         if ((key != null && !key.isEmpty() && !KEY_FORMAT.matcher(key).matches())
                 || !GeminiVoices.validVoiceId(backup.voice())) throw new IOException("Invalid settings");
         SharedPreferences.Editor editor = preferences.edit()
@@ -1013,12 +1095,19 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         }
         if (backup.captureNameDateTime() != null) editor.putBoolean(CallPhoto.DATE_PREFERENCE, backup.captureNameDateTime());
         if (backup.allowGoogleSearch() != null) editor.putBoolean(ALLOW_GOOGLE_SEARCH, backup.allowGoogleSearch());
-        if (keys.hasKey() || (key != null && !key.isEmpty())) editor.putBoolean(WELCOME_COMPLETE, true);
+        if (backup.allowOpenAiSearch() != null) editor.putBoolean(OPEN_AI_SEARCH, backup.allowOpenAiSearch());
+        if ("openai".equals(backup.liveProvider()) || "gemini".equals(backup.liveProvider()))
+            editor.putString(LIVE_PROVIDER, backup.liveProvider());
+        if (java.util.Arrays.asList(OpenAiLive.VOICES).contains(backup.openAiVoice()))
+            editor.putString(OPEN_AI_VOICE, backup.openAiVoice());
+        if (keys.hasKey() || openAiKeys.hasKey() || (key != null && !key.isEmpty())
+                || (openAiKey != null && !openAiKey.isEmpty())) editor.putBoolean(WELCOME_COMPLETE, true);
         for (String name : preferences.getAll().keySet()) {
             if (name.startsWith(PROMPT_PREFERENCE_PREFIX)) editor.remove(name);
         }
         backup.prompts().forEach((language, value) -> editor.putString(PROMPT_PREFERENCE_PREFIX + language, value));
         if (key != null) keys.update(editor, key);
+        if (openAiKey != null) openAiKeys.update(editor, openAiKey);
         history.importConversations(backup.conversations());
         if (!editor.commit()) throw new IOException("Could not import settings");
     }
@@ -1056,7 +1145,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             button.setEnabled(true);
             if (visible && !backupBusy && !leavingSettings) {
                 setNotice(!apiKey.isEmpty() && voices.isEmpty() ? R.string.voice_catalog_empty : 0);
-                showVoicePicker(button, apiKey, voices);
+                showVoicePicker(button, apiKey, voices, false);
             } else if (notice.getText().equals(getText(R.string.voice_catalog_loading))) setNotice(0);
         }, () -> {
             button.setEnabled(true);
@@ -1067,13 +1156,16 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         });
     }
 
-    private void showVoicePicker(Button button, String key, List<GeminiVoices.Voice> voices) {
+    private void showVoicePicker(Button button, String key, List<GeminiVoices.Voice> voices, boolean openAi) {
         String current = (String) button.getTag();
         Map<String, String> options = new LinkedHashMap<>();
-        options.put("", getString(R.string.voice_default));
-        if (voices.isEmpty()) {
+        if (openAi) {
+            for (String id : OpenAiLive.VOICES) options.put(id, voiceLabel(id));
+        } else if (voices.isEmpty()) {
+            options.put("", getString(R.string.voice_default));
             for (String id : VOICE_DEMOS) options.put(id, voiceLabel(id));
         } else {
+            options.put("", getString(R.string.voice_default));
             for (GeminiVoices.Voice voice : voices) options.put(voice.id(), voice.label());
         }
         options.putIfAbsent(current, voiceLabel(current));
@@ -1101,11 +1193,11 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         list.setOnItemClickListener((parent, row, index, itemId) -> {
             String id = ids.get(index);
             setVoiceChoice(button, id, choices.get(index));
-            preferences.edit().putString(VOICE_PREFERENCE, id).apply();
+            preferences.edit().putString(openAi ? OPEN_AI_VOICE : VOICE_PREFERENCE, id).apply();
             voicePreview.stop();
             boolean useDemo = id.isEmpty() || (voices.isEmpty() && VOICE_DEMOS.contains(id));
             stop.setEnabled(true);
-            voicePreview.play(id, key, getString(R.string.voice_sample_text), useDemo, message -> {
+            voicePreview.play(id, key, getString(R.string.voice_sample_text), useDemo, openAi, message -> {
                 stop.setEnabled(false);
                 if (message != 0) Toast.makeText(this, message, Toast.LENGTH_LONG).show();
             });
@@ -1154,7 +1246,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             return;
         }
         pendingConversation = conversation;
-        if (!keys.hasKey()) {
+        if (!keys.hasKey() && !openAiKeys.hasKey()) {
             if (needsWelcome()) showWelcome(true, R.string.key_missing);
             else showSettings(true, R.string.key_missing);
             return;
@@ -1194,12 +1286,22 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             return;
         }
         HistoryStore.Conversation conversation = pendingConversation;
-        load(keys::read, key -> {
+        load(() -> {
+            String gemini = keys.read();
+            String openAi = openAiKeys.read();
+            ActiveCall.Model google = gemini == null ? null : new ActiveCall.Model(false, gemini,
+                    preferences.getString(VOICE_PREFERENCE, ""), preferences.getBoolean(ALLOW_GOOGLE_SEARCH, true));
+            ActiveCall.Model gpt = openAi == null ? null : new ActiveCall.Model(true, openAi,
+                    preferences.getString(OPEN_AI_VOICE, "marin"), preferences.getBoolean(OPEN_AI_SEARCH, false));
+            return prefersOpenAi() && gpt != null || google == null
+                    ? new ActiveCall.Model[]{gpt, google} : new ActiveCall.Model[]{google, gpt};
+        }, models -> {
             if (!visible || !starting) return;
-            if (key == null) {
+            if (models[0] == null) {
+                starting = false;
                 showSettings(true, R.string.key_missing);
             } else if (conversation == null) {
-                startCall(key, null, Collections.emptyList());
+                startCall(models, null, Collections.emptyList());
             } else {
                 load(() -> history.entries(conversation.id()), entries -> {
                     if (!visible || !starting) return;
@@ -1207,7 +1309,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                         starting = false;
                         setNotice(R.string.history_error);
                     } else {
-                        startCall(key, conversation, entries);
+                        startCall(models, conversation, entries);
                     }
                 }, () -> {
                     starting = false;
@@ -1220,14 +1322,12 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         });
     }
 
-    private void startCall(String key, HistoryStore.Conversation conversation, List<HistoryStore.Entry> entries) {
+    private void startCall(ActiveCall.Model[] models, HistoryStore.Conversation conversation, List<HistoryStore.Entry> entries) {
         pendingConversation = null;
-        String voiceName = preferences.getString(VOICE_PREFERENCE, "");
         boolean echoProtection = preferences.getBoolean(ECHO_PROTECTION_PREFERENCE, false);
-        boolean allowGoogleSearch = preferences.getBoolean(ALLOW_GOOGLE_SEARCH, true);
         String instruction = preferences.getString(systemPromptKey(), getString(R.string.assistant_instruction));
         call = callService == null ? null
-                : callService.begin(key, instruction, voiceName, echoProtection, allowGoogleSearch, conversation, entries);
+                : callService.begin(models[0], models[1], instruction, echoProtection, conversation, entries);
         if (call == null) {
             starting = false;
             setNotice(R.string.call_background_error);
@@ -1319,7 +1419,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             @Override
             public boolean performAccessibilityAction(View host, int action, Bundle arguments) {
                 if (action == R.id.call_option_photo || action == R.id.call_option_flashlight
-                        || action == R.id.call_option_screen || action == R.id.call_option_message) {
+                        || action == R.id.call_option_screen || action == R.id.call_option_message
+                        || action == R.id.call_option_model) {
                     ActiveCall source = call;
                     host.post(() -> {
                         if (host.isAttachedToWindow()) runCallOption(source, action);
@@ -1343,7 +1444,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
     private List<CallOption> callOptions() {
         boolean available = !call.isMediaPaused();
-        return List.of(
+        List<CallOption> options = new ArrayList<>(List.of(
                 new CallOption(R.id.call_option_photo, R.string.call_photo, R.string.call_photo, call.canTakePhoto(), call::takePhoto),
                 new CallOption(R.id.call_option_flashlight, R.string.flashlight_toggle,
                         call.flashlightOn() ? R.string.flashlight_disable : R.string.flashlight_enable,
@@ -1352,7 +1453,13 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                         call.isSharingScreen() ? R.string.screen_share_stop : R.string.screen_share_start,
                         available && (call.isSharingScreen() || call.canShareScreen()), this::toggleScreenSharing),
                 new CallOption(R.id.call_option_message, R.string.call_message_open, R.string.call_message_open,
-                        true, () -> showMessageComposer(null)));
+                        true, () -> showMessageComposer(null))));
+        if (call.canSwitchModel()) options.add(new CallOption(R.id.call_option_model, R.string.switch_model,
+                R.string.switch_model, true, () -> {
+                    if (callControlsMenu != null) callControlsMenu.dismiss();
+                    call.switchModel();
+                }));
+        return options;
     }
 
     private void showCallOptions() {
@@ -1972,8 +2079,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
     private void screen(Screen destination, int title, boolean back) {
         if (voicePicker != null) voicePicker.dismiss();
-        if (delayedKeySave != null) main.removeCallbacks(delayedKeySave);
-        delayedKeySave = null;
+        delayedKeySaves.values().forEach(main::removeCallbacks);
+        delayedKeySaves.clear();
         flushSettingsKey = null;
         leavingSettings = false;
         settingsKeySaveFailed = false;
