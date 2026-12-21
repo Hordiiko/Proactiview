@@ -260,7 +260,7 @@ private var installedAppVersion: String {
 private struct HomeNavigationLabel: View {
     let title: String
     let systemImage: String
-    var alignment: HorizontalAlignment = .leading
+    var alignment: Alignment = .leading
 
     var body: some View {
         Text(title)
