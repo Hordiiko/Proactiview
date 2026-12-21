@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini ҷавоби беэътибор баргардонд.";
 "call.disconnected" = "Gemini ҷудо карда шудааст.";
 "call.gemini_error" = "Хатои Gemini %1$@: %2$@";
+"call.quota_error" = "Ба квота Gemini API расид. Маҳдудиятҳои лоиҳаи худро дар Google AI Studio санҷед.";
 "settings.voice_request_error" = "Овозҳо ё намунаи овозро аз Gemini гирифта натавонистам.";
 "settings.voice_sample_no_audio" = "Gemini барои намунаи овоз ягон аудио барнагардонид.";
 "call.microphone_unavailable" = "Микрофон дастрас нест.";

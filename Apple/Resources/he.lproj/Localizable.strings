@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini החזיר תגובה לא חוקית.";
 "call.disconnected" = "Gemini מנותק.";
 "call.gemini_error" = "שגיאת Gemini %1$@: %2$@";
+"call.quota_error" = "הושגה מכסת Gemini API. בדוק את המגבלות עבור הפרויקט שלך ב-Google AI Studio.";
 "settings.voice_request_error" = "לא ניתן היה לקבל את הקולות או דגימת קול מ-Gemini.";
 "settings.voice_sample_no_audio" = "Gemini לא החזיר אודיו עבור דגימת הקול.";
 "call.microphone_unavailable" = "המיקרופון אינו זמין.";

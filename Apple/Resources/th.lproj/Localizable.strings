@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini ส่งคืนการตอบกลับที่ไม่ถูกต้อง";
 "call.disconnected" = "Gemini ถูกตัดการเชื่อมต่อ";
 "call.gemini_error" = "ข้อผิดพลาด Gemini %1$@: %2$@";
+"call.quota_error" = "ถึงโควต้า Gemini API แล้ว ตรวจสอบขีดจำกัดสำหรับโปรเจ็กต์ของคุณใน Google AI Studio";
 "settings.voice_request_error" = "ไม่สามารถรับเสียงหรือตัวอย่างเสียงจาก Gemini";
 "settings.voice_sample_no_audio" = "Gemini ไม่ส่งคืนเสียงสำหรับตัวอย่างเสียง";
 "call.microphone_unavailable" = "ไมโครโฟนไม่พร้อมใช้งาน";

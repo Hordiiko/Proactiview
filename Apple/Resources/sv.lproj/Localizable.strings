@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini returnerade ett ogiltigt svar.";
 "call.disconnected" = "Gemini frånkopplad.";
 "call.gemini_error" = "Gemini-fel %1$@: %2$@";
+"call.quota_error" = "Gemini API-kvoten nåddes. Kontrollera gränserna för ditt projekt i Google AI Studio.";
 "settings.voice_request_error" = "Kunde inte hämta rösterna eller ett röstprov från Gemini.";
 "settings.voice_sample_no_audio" = "Gemini returnerade inget ljud för röstprovet.";
 "call.microphone_unavailable" = "Mikrofonen är inte tillgänglig.";

@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini буруу хариултыг буцаасан.";
 "call.disconnected" = "Gemini салгагдсан.";
 "call.gemini_error" = "Gemini алдаа %1$@: %2$@";
+"call.quota_error" = "Gemini API квотод хүрсэн. Google AI Studio дээрх төслийн хязгаарыг шалгана уу.";
 "settings.voice_request_error" = "Gemini-с дуу хоолой эсвэл дууны дээж авч чадсангүй.";
 "settings.voice_sample_no_audio" = "Gemini дуу хоолойны жишээнд ямар ч аудио буцаагаагүй.";
 "call.microphone_unavailable" = "Микрофон ашиглах боломжгүй байна.";

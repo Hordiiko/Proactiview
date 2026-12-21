@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini mana allin kutichiyta kutichirqan.";
 "call.disconnected" = "Gemini t'inkisqa.";
 "call.gemini_error" = "Gemini pantasqa %1$@: %2$@";
+"call.quota_error" = "Gemini API cuota nisqamanmi chayarqaku. Google AI Studio nisqapi proyectoykipaq límites nisqakunata qhaway.";
 "settings.voice_request_error" = "Mana Geminimanta kunkakunata nitaq kunka muestratapas chaskiyta atirqanchu.";
 "settings.voice_sample_no_audio" = "Gemini mana uyariyta kutichirqachu kunka muestrapaq.";
 "call.microphone_unavailable" = "Microfonoqa manan kanchu.";

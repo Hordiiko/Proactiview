@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini geçersiz bir yanıt döndürdü.";
 "call.disconnected" = "Gemini'nin bağlantısı kesildi.";
 "call.gemini_error" = "Gemini hatası %1$@: %2$@";
+"call.quota_error" = "Gemini API kotasına ulaşıldı. Google AI Studio'de projenizin sınırlarını kontrol edin.";
 "settings.voice_request_error" = "Gemini'den sesler veya ses örneği alınamadı.";
 "settings.voice_sample_no_audio" = "Gemini, ses örneği için ses döndürmedi.";
 "call.microphone_unavailable" = "Mikrofon kullanılamıyor.";

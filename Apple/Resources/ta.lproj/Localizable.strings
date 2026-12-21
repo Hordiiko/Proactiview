@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini தவறான பதிலை அளித்துள்ளது.";
 "call.disconnected" = "Gemini துண்டிக்கப்பட்டது.";
 "call.gemini_error" = "Gemini பிழை %1$@: %2$@";
+"call.quota_error" = "Gemini API ஒதுக்கீட்டை அடைந்தது. Google AI Studio இல் உங்கள் திட்டத்திற்கான வரம்புகளைச் சரிபார்க்கவும்.";
 "settings.voice_request_error" = "Gemini இலிருந்து குரல்கள் அல்லது குரல் மாதிரியைப் பெற முடியவில்லை.";
 "settings.voice_sample_no_audio" = "Gemini குரல் மாதிரிக்கு எந்த ஆடியோவையும் வழங்கவில்லை.";
 "call.microphone_unavailable" = "மைக்ரோஃபோன் கிடைக்கவில்லை.";

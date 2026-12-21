@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini върна невалиден отговор.";
 "call.disconnected" = "Gemini е изключен.";
 "call.gemini_error" = "Gemini грешка %1$@: %2$@";
+"call.quota_error" = "Квотата Gemini API беше достигната. Проверете ограниченията за вашия проект в Google AI Studio.";
 "settings.voice_request_error" = "Не можах да получа гласовете или гласовата проба от Gemini.";
 "settings.voice_sample_no_audio" = "Gemini не върна звук за гласовата проба.";
 "call.microphone_unavailable" = "Микрофонът е недостъпен.";

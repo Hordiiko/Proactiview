@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini ត្រឡប់ការឆ្លើយតបមិនត្រឹមត្រូវ។";
 "call.disconnected" = "Gemini ត្រូវបានផ្តាច់។";
 "call.gemini_error" = "កំហុស Gemini %1$@៖ %2$@";
+"call.quota_error" = "កូតា Gemini API ត្រូវបានឈានដល់។ ពិនិត្យមើលដែនកំណត់សម្រាប់គម្រោងរបស់អ្នកនៅក្នុង Google AI Studio ។";
 "settings.voice_request_error" = "មិនអាចទទួលបានសំឡេង ឬគំរូសំឡេងពី Gemini បានទេ។";
 "settings.voice_sample_no_audio" = "Gemini ត្រឡប់គ្មានសំឡេងសម្រាប់គំរូសំឡេងទេ។";
 "call.microphone_unavailable" = "មីក្រូហ្វូនមិនអាចប្រើបានទេ។";

@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini tagastas kehtetu vastuse.";
 "call.disconnected" = "Gemini on lahti ühendatud.";
 "call.gemini_error" = "Gemini viga %1$@: %2$@";
+"call.quota_error" = "Gemini API kvoot on täis. Kontrollige oma projekti piire Google AI Studio-s.";
 "settings.voice_request_error" = "Gemini-lt ei õnnestunud hääli ega häälenäidist hankida.";
 "settings.voice_sample_no_audio" = "Gemini ei tagastanud häälenäidise heli.";
 "call.microphone_unavailable" = "Mikrofon pole saadaval.";

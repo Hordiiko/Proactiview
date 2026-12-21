@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini trả về phản hồi không hợp lệ.";
 "call.disconnected" = "Gemini bị ngắt kết nối.";
 "call.gemini_error" = "Lỗi Gemini %1$@: %2$@";
+"call.quota_error" = "Đã đạt đến hạn ngạch Gemini API. Kiểm tra giới hạn cho dự án của bạn trong Google AI Studio.";
 "settings.voice_request_error" = "Không thể lấy giọng nói hoặc mẫu giọng nói từ Gemini.";
 "settings.voice_sample_no_audio" = "Gemini không trả lại âm thanh cho mẫu giọng nói.";
 "call.microphone_unavailable" = "Micrô không khả dụng.";

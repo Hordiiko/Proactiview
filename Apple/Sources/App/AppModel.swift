@@ -943,8 +943,8 @@ final class AppModel: ObservableObject {
     }
 
     private func finishWithError(_ error: Error) async {
-        if let failure = error as? GeminiLiveError, case let .service(code, status, _) = failure,
-           (code == 429 || code == 402 || status == "RESOURCE_EXHAUSTED"), !fallbackUsed, canSwitchModel, !switchingModel {
+        if let failure = error as? GeminiLiveError, failure.isQuotaOrBillingError,
+           !fallbackUsed, canSwitchModel, !switchingModel {
             await switchModel(automatic: true)
             return
         }

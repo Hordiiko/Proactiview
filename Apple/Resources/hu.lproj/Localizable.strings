@@ -149,6 +149,7 @@
 "call.invalid_response" = "A Gemini érvénytelen választ adott vissza.";
 "call.disconnected" = "Gemini leválasztva.";
 "call.gemini_error" = "Gemini hiba %1$@: %2$@";
+"call.quota_error" = "Elérte a Gemini API kvótát. Ellenőrizze a projekt korlátait a Google AI Studio-ben.";
 "settings.voice_request_error" = "Nem sikerült lekérni a hangokat vagy a hangmintát a Gemini-től.";
 "settings.voice_sample_no_audio" = "A Gemini nem adott vissza hangot a hangmintához.";
 "call.microphone_unavailable" = "A mikrofon nem elérhető.";

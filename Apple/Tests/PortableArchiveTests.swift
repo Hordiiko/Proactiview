@@ -2,6 +2,20 @@ import XCTest
 @testable import Proactiview
 
 final class PortableArchiveTests: XCTestCase {
+    func testWyczerpaneKredytySaRozpoznawaneJakoBladRozliczen() {
+        let error = GeminiLiveError.service(
+            code: 1011,
+            status: "WebSocket",
+            message: "Your prepayment credits are depleted."
+        )
+        XCTAssertTrue(error.isQuotaOrBillingError)
+    }
+
+    func testNieprawidlowyKluczNieJestBledemRozliczen() {
+        let error = GeminiLiveError.service(code: 1008, status: "PERMISSION_DENIED", message: "Invalid API key")
+        XCTAssertFalse(error.isQuotaOrBillingError)
+    }
+
     func testImportujeFormatProactiviewWersjaPierwsza() throws {
         let json = #"""
         {

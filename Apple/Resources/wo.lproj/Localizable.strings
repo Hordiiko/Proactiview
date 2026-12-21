@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini delloo na tontu bu baaxul.";
 "call.disconnected" = "Gemini dafa tass.";
 "call.gemini_error" = "Gemini njuumte %1$@: %2$@";
+"call.quota_error" = "Quota Gemini API yegsi nañu ko. Saytu àppu sa projet ci Google AI Studio.";
 "settings.voice_request_error" = "Mënu ma am baat yi wala misaalu baat ci Gemini.";
 "settings.voice_sample_no_audio" = "Gemini delloowul benn audio ngir misaalu baat bi.";
 "call.microphone_unavailable" = "Mikro bi amul.";

@@ -149,6 +149,7 @@
 "call.invalid_response" = "Thug Gemini freagra neamhbhailí ar ais.";
 "call.disconnected" = "Gemini dícheangailte.";
 "call.gemini_error" = "Earráid Gemini %1$@: %2$@";
+"call.quota_error" = "Baineadh amach cuóta Gemini API. Seiceáil na teorainneacha do do thionscadal i Google AI Studio.";
 "settings.voice_request_error" = "Níorbh fhéidir na guthanna nó sampla gutha a fháil ó Gemini.";
 "settings.voice_sample_no_audio" = "Níor chuir Gemini aon fhuaim ar ais don sampla gutha.";
 "call.microphone_unavailable" = "Níl an micreafón ar fáil.";

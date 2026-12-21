@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini skilaði ógildu svari.";
 "call.disconnected" = "Gemini aftengdur.";
 "call.gemini_error" = "Gemini villa %1$@: %2$@";
+"call.quota_error" = "Gemini API kvótanum var náð. Athugaðu takmörk fyrir verkefnið þitt í Google AI Studio.";
 "settings.voice_request_error" = "Ekki tókst að ná í raddirnar eða raddsýni frá Gemini.";
 "settings.voice_sample_no_audio" = "Gemini skilaði engu hljóði fyrir raddsýnishornið.";
 "call.microphone_unavailable" = "Hljóðneminn er ekki tiltækur.";

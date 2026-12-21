@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini-მა დააბრუნა არასწორი პასუხი.";
 "call.disconnected" = "Gemini გათიშულია.";
 "call.gemini_error" = "Gemini შეცდომა %1$@: %2$@";
+"call.quota_error" = "Gemini API კვოტა მიღწეულია. შეამოწმეთ თქვენი პროექტის ლიმიტები Google AI Studio-ში.";
 "settings.voice_request_error" = "ვერ მივიღე ხმები ან ხმის ნიმუში Gemini-დან.";
 "settings.voice_sample_no_audio" = "Gemini არ დააბრუნა აუდიო ხმის ნიმუშისთვის.";
 "call.microphone_unavailable" = "მიკროფონი მიუწვდომელია.";

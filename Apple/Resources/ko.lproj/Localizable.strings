@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini가 잘못된 응답을 반환했습니다.";
 "call.disconnected" = "Gemini 연결이 끊어졌습니다.";
 "call.gemini_error" = "Gemini 오류 %1$@: %2$@";
+"call.quota_error" = "Gemini API 할당량에 도달했습니다. Google AI Studio에서 프로젝트의 제한을 확인하세요.";
 "settings.voice_request_error" = "Gemini에서 음성이나 음성 샘플을 가져올 수 없습니다.";
 "settings.voice_sample_no_audio" = "Gemini는 음성 샘플에 대해 오디오를 반환하지 않았습니다.";
 "call.microphone_unavailable" = "마이크를 사용할 수 없습니다.";

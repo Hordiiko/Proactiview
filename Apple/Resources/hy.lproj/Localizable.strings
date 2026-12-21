@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini-ը վերադարձրեց անվավեր պատասխան:";
 "call.disconnected" = "Gemini-ն անջատված է:";
 "call.gemini_error" = "Gemini սխալ %1$@: %2$@";
+"call.quota_error" = "Gemini API քվոտան հասել է: Ստուգեք ձեր նախագծի սահմանները Google AI Studio-ում:";
 "settings.voice_request_error" = "Չհաջողվեց ստանալ ձայները կամ ձայնի նմուշը Gemini-ից:";
 "settings.voice_sample_no_audio" = "Gemini-ը ձայնային նմուշի համար ձայն չի վերադարձրել:";
 "call.microphone_unavailable" = "Խոսափողն անհասանելի է:";

@@ -351,9 +351,12 @@ final class GeminiLive extends LiveSession {
         }
     }
 
-    private int serviceStatus(int code, String message) {
+    static int serviceStatus(int code, String message) {
         String normalized = message.toLowerCase(Locale.ROOT);
-        if (code == 429 || normalized.contains("quota") || normalized.contains("resource_exhausted")) {
+        if (code == 429 || normalized.contains("quota") || normalized.contains("resource_exhausted")
+                || normalized.contains("insufficient_quota")
+                || normalized.contains("prepayment credits")
+                || normalized.contains("credits are depleted")) {
             return R.string.call_quota_error;
         }
         if (code == 1007 || code == 1008 || (code >= 400 && code < 500)) {

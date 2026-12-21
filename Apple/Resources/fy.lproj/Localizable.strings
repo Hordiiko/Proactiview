@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini joech in ûnjildich antwurd werom.";
 "call.disconnected" = "Gemini loskeppele.";
 "call.gemini_error" = "Gemini flater %1$@: %2$@";
+"call.quota_error" = "It Gemini API-kwota waard berikt. Kontrolearje de grinzen foar jo projekt yn Google AI Studio.";
 "settings.voice_request_error" = "Koe de stimmen of in stimmonster net krije fan Gemini.";
 "settings.voice_sample_no_audio" = "Gemini joech gjin audio werom foar it stimmonster.";
 "call.microphone_unavailable" = "De mikrofoan is net beskikber.";

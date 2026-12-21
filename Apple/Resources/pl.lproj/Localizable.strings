@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini zwróciło nieprawidłową odpowiedź.";
 "call.disconnected" = "Połączenie z Gemini zostało zakończone.";
 "call.gemini_error" = "Błąd Gemini %1$@: %2$@";
+"call.quota_error" = "Brak dostępnych środków API lub osiągnięto limit użycia. Sprawdź saldo, rozliczenia i limity projektu u wybranego dostawcy, a następnie spróbuj ponownie.";
 "settings.voice_request_error" = "Nie udało się pobrać głosów lub próbki z Gemini.";
 "settings.voice_sample_no_audio" = "Gemini nie zwróciło dźwięku próbki.";
 "call.microphone_unavailable" = "Mikrofon jest niedostępny.";

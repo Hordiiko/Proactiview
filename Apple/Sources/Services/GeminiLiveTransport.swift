@@ -188,7 +188,13 @@ actor GeminiLiveTransport {
         } catch is CancellationError {
             return
         } catch {
-            await recoverOrFinish(error)
+            let closeReason = task.closeReason.flatMap { String(data: $0, encoding: .utf8) } ?? ""
+            let closeCode = Int(task.closeCode.rawValue)
+            if closeCode != 0, closeCode != 1000, !closeReason.isEmpty {
+                await recoverOrFinish(GeminiLiveError.service(code: closeCode, status: "WebSocket", message: closeReason))
+            } else {
+                await recoverOrFinish(error)
+            }
         }
     }
 

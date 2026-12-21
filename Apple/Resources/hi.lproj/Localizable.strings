@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini ने एक अमान्य प्रतिक्रिया दी।";
 "call.disconnected" = "Gemini डिस्कनेक्ट हो गया।";
 "call.gemini_error" = "Gemini त्रुटि %1$@: %2$@";
+"call.quota_error" = "Gemini API की कोटा सीमा पूरी हो गई। Google AI Studio में अपने प्रोजेक्ट की सीमाएँ देखें।";
 "settings.voice_request_error" = "Gemini से आवाजें या आवाज का नमूना नहीं मिल सका।";
 "settings.voice_sample_no_audio" = "Gemini ने ध्वनि नमूने के लिए कोई ऑडियो नहीं लौटाया।";
 "call.microphone_unavailable" = "माइक्रोफ़ोन अनुपलब्ध है.";

@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini pateikė neteisingą atsakymą.";
 "call.disconnected" = "Gemini atjungtas.";
 "call.gemini_error" = "Gemini klaida %1$@: %2$@";
+"call.quota_error" = "Pasiekta Gemini API kvota. Patikrinkite savo projekto ribas Google AI Studio.";
 "settings.voice_request_error" = "Nepavyko gauti balsų arba balso pavyzdžio iš Gemini.";
 "settings.voice_sample_no_audio" = "Gemini nepateikė balso pavyzdžio garso.";
 "call.microphone_unavailable" = "Mikrofonas nepasiekiamas.";

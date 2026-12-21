@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini bersivek nederbasdar vegerand.";
 "call.disconnected" = "Gemini veqetandî.";
 "call.gemini_error" = "Gemini xelet %1$@: %2$@";
+"call.quota_error" = "Kotaya Gemini API gihîşt. Di Google AI Studio de sînorên projeya xwe kontrol bikin.";
 "settings.voice_request_error" = "Nekarî dengan an nimûneyek dengek ji Gemini bistîne.";
 "settings.voice_sample_no_audio" = "Gemini ji bo nimûneya deng dengek venegerand.";
 "call.microphone_unavailable" = "Mîkrofon ne berdest e.";

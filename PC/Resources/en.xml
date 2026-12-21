@@ -63,7 +63,7 @@
     <string name="call_closed">Gemini closed the conversation.</string>
     <string name="call_network_error">Could not stay connected to Gemini. Check your internet connection and try again.</string>
     <string name="call_api_error">Gemini rejected the connection. Check your API key and its access to Gemini 4 Live.</string>
-    <string name="call_quota_error">The Gemini API quota was reached. Check the limits for your project in Google AI Studio.</string>
+    <string name="call_quota_error">No API credits remain or a usage limit was reached. Check your balance, billing, and project limits with the selected provider, then try again.</string>
     <string name="call_audio_error">Audio playback is unavailable on this device.</string>
     <string name="call_timeout">Gemini did not respond in time. Try again.</string>
     <string name="mic_mute">Mute microphone</string>

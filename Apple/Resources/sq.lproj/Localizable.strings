@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini ktheu një përgjigje të pavlefshme.";
 "call.disconnected" = "Gemini u shkëput.";
 "call.gemini_error" = "Gabim Gemini %1$@: %2$@";
+"call.quota_error" = "U arrit kuota Gemini API. Kontrolloni kufijtë për projektin tuaj në Google AI Studio.";
 "settings.voice_request_error" = "Nuk mund të merrja zërat ose një mostër zëri nga Gemini.";
 "settings.voice_sample_no_audio" = "Gemini nuk ktheu audio për mostrën e zërit.";
 "call.microphone_unavailable" = "Mikrofoni nuk disponohet.";

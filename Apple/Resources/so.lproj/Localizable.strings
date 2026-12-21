@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini waxay soo celisay jawaab aan sax ahayn.";
 "call.disconnected" = "Gemini waa go'ay.";
 "call.gemini_error" = "Gemini qalad %1$@: %2$@";
+"call.quota_error" = "Kootada Gemini API waa la gaarey. Ka hubi xadka mashruucaaga Google AI Studio.";
 "settings.voice_request_error" = "Lagama heli karo codadka ama muunada codka Gemini.";
 "settings.voice_sample_no_audio" = "Gemini wax cod ah uma soo celin muunadda codka.";
 "call.microphone_unavailable" = "Makarafoonka lama heli karo";

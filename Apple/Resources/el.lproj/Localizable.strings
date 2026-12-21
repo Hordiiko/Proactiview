@@ -149,6 +149,7 @@
 "call.invalid_response" = "Το Gemini επέστρεψε μια μη έγκυρη απάντηση.";
 "call.disconnected" = "Το Gemini αποσυνδέθηκε.";
 "call.gemini_error" = "Σφάλμα Gemini %1$@: %2$@";
+"call.quota_error" = "Συμπληρώθηκε το όριο Gemini API. Ελέγξτε τα όρια για το έργο σας στο Google AI Studio.";
 "settings.voice_request_error" = "Δεν ήταν δυνατή η λήψη των φωνών ή ενός δείγματος φωνής από το Gemini.";
 "settings.voice_sample_no_audio" = "Το Gemini δεν επέστρεψε κανένα ήχο για το δείγμα φωνής.";
 "call.microphone_unavailable" = "Το μικρόφωνο δεν είναι διαθέσιμο.";

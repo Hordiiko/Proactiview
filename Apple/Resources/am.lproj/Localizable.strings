@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini ልክ ያልሆነ ምላሽ መለሰ።";
 "call.disconnected" = "Gemini ተቋርጧል።";
 "call.gemini_error" = "Gemini ስህተት %1$@: %2$@";
+"call.quota_error" = "የGemini API ኮታ ላይ ደርሷል። በGoogle AI Studio ውስጥ የፕሮጀክትዎን ገደቦች ያረጋግጡ።";
 "settings.voice_request_error" = "ድምጾቹን ወይም የድምጽ ናሙናን ከGemini ማግኘት አልተቻለም።";
 "settings.voice_sample_no_audio" = "Gemini ለድምጽ ናሙና ምንም ኦዲዮ አልመለሰም።";
 "call.microphone_unavailable" = "ማይክሮፎኑ አይገኝም።";

@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini yaroqsiz javob qaytardi.";
 "call.disconnected" = "Gemini uzildi.";
 "call.gemini_error" = "Gemini xatosi %1$@: %2$@";
+"call.quota_error" = "Gemini API kvotasiga erishildi. Google AI Studio da loyihangiz uchun cheklovlarni tekshiring.";
 "settings.voice_request_error" = "Gemini dan ovozlar yoki ovoz namunasi olinmadi.";
 "settings.voice_sample_no_audio" = "Gemini ovoz namunasi uchun hech qanday audioni qaytarmadi.";
 "call.microphone_unavailable" = "Mikrofon mavjud emas.";

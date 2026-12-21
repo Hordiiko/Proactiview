@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini-k erantzun baliogabea itzuli du.";
 "call.disconnected" = "Gemini deskonektatu da.";
 "call.gemini_error" = "Gemini errorea %1$@: %2$@";
+"call.quota_error" = "Gemini API kuota iritsi da. Egiaztatu zure proiektuaren mugak Google AI Studion.";
 "settings.voice_request_error" = "Ezin izan dira lortu ahotsak edo ahots lagin bat Gemini-tik.";
 "settings.voice_sample_no_audio" = "Gemini-k ez du audiorik itzuli ahots-laginarentzat.";
 "call.microphone_unavailable" = "Mikrofonoa ez dago erabilgarri.";

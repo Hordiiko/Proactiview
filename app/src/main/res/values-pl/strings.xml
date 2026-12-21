@@ -57,7 +57,7 @@
     <string name="call_closed">Gemini zakończyło rozmowę.</string>
     <string name="call_network_error">Utracono połączenie z Gemini. Sprawdź połączenie z internetem i spróbuj ponownie.</string>
     <string name="call_api_error">Gemini odrzuciło połączenie. Sprawdź klucz API i jego dostęp do Gemini 4 Live.</string>
-    <string name="call_quota_error">Wyczerpano limit żądań Gemini API. Sprawdź limity projektu w Google AI Studio.</string>
+    <string name="call_quota_error">Brak dostępnych środków API lub osiągnięto limit użycia. Sprawdź saldo, rozliczenia i limity projektu u wybranego dostawcy, a następnie spróbuj ponownie.</string>
     <string name="call_audio_error">Odtwarzanie dźwięku jest niedostępne na tym urządzeniu.</string>
     <string name="call_timeout">Gemini nie odpowiedziało na czas. Spróbuj ponownie.</string>
     <string name="mic_mute">Wycisz mikrofon</string>

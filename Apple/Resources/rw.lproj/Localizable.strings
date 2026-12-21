@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini yasubije igisubizo kitemewe.";
 "call.disconnected" = "Gemini yaciwe.";
 "call.gemini_error" = "Gemini ikosa %1$@: %2$@";
+"call.quota_error" = "Igipimo cya Gemini API cyageze. Reba imipaka kumushinga wawe muri Google AI Studio.";
 "settings.voice_request_error" = "Ntushobora kubona amajwi cyangwa icyitegererezo cyijwi kuva Gemini.";
 "settings.voice_sample_no_audio" = "Gemini yagarutse nta majwi yerekana amajwi.";
 "call.microphone_unavailable" = "Mikoro ntishobora kuboneka.";

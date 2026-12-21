@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini ha returnà ina resposta nunvalaivla.";
 "call.disconnected" = "Gemini è vegnì separà.";
 "call.gemini_error" = "Gemini-Fehler %1$@: %2$@";
+"call.quota_error" = "Il contingent da Gemini API è vegnì cuntanschì. Controllar las limitas per Voss project cun Google AI Studio.";
 "settings.voice_request_error" = "I n’è betg stà pussaivel da mantegnair registraziuns linguisticas u in’emprova linguistica da Gemini.";
 "settings.voice_sample_no_audio" = "Gemini n’ha betg returnà datas d’audio per emprova linguistica.";
 "call.microphone_unavailable" = "Il microfon na stat betg a disposiziun.";

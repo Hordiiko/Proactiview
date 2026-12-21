@@ -149,6 +149,7 @@
 "call.invalid_response" = "I whakahokia mai e Gemini he whakautu muhu.";
 "call.disconnected" = "Gemini kua momotu.";
 "call.gemini_error" = "Gemini hapa %1$@: %2$@";
+"call.quota_error" = "Kua eke te motunga Gemini API. Tirohia nga rohe mo to kaupapa i Google AI Studio.";
 "settings.voice_request_error" = "Kāore i taea ngā reo, tauira reo rānei mai i te Gemini.";
 "settings.voice_sample_no_audio" = "Karekau a Gemini i whakahoki oro mo te tauira reo.";
 "call.microphone_unavailable" = "Kaore i te waatea te hopuoro.";

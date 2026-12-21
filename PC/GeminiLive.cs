@@ -548,7 +548,9 @@ internal sealed class GeminiLive(string apiKey, string instruction, string voice
     private static string ServiceStatus(int code, string? reason)
     {
         if (code == 429 || reason?.Contains("quota", StringComparison.OrdinalIgnoreCase) == true
-            || reason?.Contains("RESOURCE_EXHAUSTED", StringComparison.OrdinalIgnoreCase) == true)
+            || reason?.Contains("RESOURCE_EXHAUSTED", StringComparison.OrdinalIgnoreCase) == true
+            || reason?.Contains("prepayment credits", StringComparison.OrdinalIgnoreCase) == true
+            || reason?.Contains("credits are depleted", StringComparison.OrdinalIgnoreCase) == true)
             return "call_quota_error";
         return code is 1007 or 1008 or (>= 400 and < 500) ? "call_api_error" : "call_closed";
     }

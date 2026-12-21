@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini ଏକ ଅବ alid ଧ ପ୍ରତିକ୍ରିୟା ଫେରସ୍ତ କଲା |";
 "call.disconnected" = "Gemini ବିଚ୍ଛିନ୍ନ ହୋଇଛି |";
 "call.gemini_error" = "Gemini ତ୍ରୁଟି %1$@: %2$@ |";
+"call.quota_error" = "Gemini API କୋଟା ପହଞ୍ଚିଗଲା | Google AI Studio ରେ ଆପଣଙ୍କର ପ୍ରକଳ୍ପ ପାଇଁ ସୀମା ଯାଞ୍ଚ କରନ୍ତୁ |";
 "settings.voice_request_error" = "Gemini ରୁ ସ୍ୱର କିମ୍ବା ଭଏସ୍ ନମୁନା ପାଇପାରିଲା ନାହିଁ |";
 "settings.voice_sample_no_audio" = "ଭଏସ୍ ନମୁନା ପାଇଁ Gemini କ audio ଣସି ଅଡିଓ ଫେରସ୍ତ କଲା ନାହିଁ |";
 "call.microphone_unavailable" = "ମାଇକ୍ରୋଫୋନ୍ ଉପଲବ୍ଧ ନାହିଁ |";

@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini deebii sirrii hin taane deebiseera.";
 "call.disconnected" = "Gemini addaan cite.";
 "call.gemini_error" = "Dogoggora Gemini %1$@: %2$@";
+"call.quota_error" = "Kootaan Gemini API irra ga'ameera. Daangaa pirojektii keetii Google AI Studio keessatti ilaali.";
 "settings.voice_request_error" = "Sagaleewwan ykn sample sagalee Gemini irraa argachuu hin dandeenye.";
 "settings.voice_sample_no_audio" = "Gemini sample sagaleedhaaf sagalee tokkollee hin deebisne.";
 "call.microphone_unavailable" = "Maaykiroofooniin hin jiru.";

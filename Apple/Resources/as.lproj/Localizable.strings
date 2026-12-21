@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini এ এটা অবৈধ সঁহাৰি ঘূৰাই দিলে।";
 "call.disconnected" = "Gemini সংযোগ বিচ্ছিন্ন কৰা হৈছে।";
 "call.gemini_error" = "Gemini ত্ৰুটি %1$@: %2$@";
+"call.quota_error" = "Gemini API কোটাত উপনীত হ’ল। Google AI Studio ত আপোনাৰ প্ৰকল্পৰ বাবে সীমা পৰীক্ষা কৰক।";
 "settings.voice_request_error" = "Gemini ৰ পৰা কণ্ঠ বা কণ্ঠৰ নমুনা পাব পৰা নগ'ল।";
 "settings.voice_sample_no_audio" = "Gemini এ ভয়েচ নমুনাৰ বাবে কোনো অডিঅ' ঘূৰাই নিদিলে।";
 "call.microphone_unavailable" = "মাইক্ৰ’ফোনটো উপলব্ধ নহয়।";

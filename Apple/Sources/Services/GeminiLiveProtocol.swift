@@ -286,13 +286,26 @@ enum GeminiLiveError: LocalizedError, Sendable, Equatable {
     case disconnected
     case service(code: Int, status: String, message: String)
 
+    var isQuotaOrBillingError: Bool {
+        guard case let .service(code, status, message) = self else { return false }
+        let details = "\(status) \(message)".lowercased()
+        return code == 402 || code == 429
+            || details.contains("quota")
+            || details.contains("resource_exhausted")
+            || details.contains("prepayment credits")
+            || details.contains("credits are depleted")
+    }
+
     var errorDescription: String? {
         switch self {
         case .missingAPIKey: "Brakuje klucza API Gemini."
         case .invalidResponse: L("call.invalid_response")
         case .disconnected: L("call.disconnected")
         case let .service(code, status, message):
-            String(format: L("call.gemini_error"), String(code), [status, message].filter { !$0.isEmpty }.joined(separator: ": "))
+            if isQuotaOrBillingError { L("call.quota_error") }
+            else {
+                String(format: L("call.gemini_error"), String(code), [status, message].filter { !$0.isEmpty }.joined(separator: ": "))
+            }
         }
     }
 }

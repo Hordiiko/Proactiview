@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini သည် မမှန်ကန်သော တုံ့ပြန်မှုကို ပြန်ပေးခဲ့သည်။";
 "call.disconnected" = "Gemini အဆက်အသွယ်ဖြတ်ထားသည်။";
 "call.gemini_error" = "Gemini အမှား %1$@: %2$@";
+"call.quota_error" = "Gemini API ခွဲတမ်းကို ရောက်ပါပြီ။ Google AI Studio တွင် သင့်ပရောဂျက်အတွက် ကန့်သတ်ချက်များကို စစ်ဆေးပါ။";
 "settings.voice_request_error" = "Gemini မှ အသံများ သို့မဟုတ် အသံနမူနာကို ရယူ၍မရပါ။";
 "settings.voice_sample_no_audio" = "Gemini အသံနမူနာအတွက် အသံမပြပါ။";
 "call.microphone_unavailable" = "မိုက်ခရိုဖုန်းကို မရနိုင်ပါ။";

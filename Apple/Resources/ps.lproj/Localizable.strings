@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini یو ناسم ځواب بیرته ورکړ.";
 "call.disconnected" = "Gemini منحل شو.";
 "call.gemini_error" = "Gemini تېروتنه %1$@: %2$@";
+"call.quota_error" = "د Gemini API کوټې ته رسیدلی. په Google AI Studio کې د خپلې پروژې لپاره حدود چیک کړئ.";
 "settings.voice_request_error" = "د Gemini څخه غږونه یا د غږ نمونه نشي ترلاسه کولی.";
 "settings.voice_sample_no_audio" = "Gemini د غږ نمونې لپاره هیڅ آډیو بیرته نه دی راغلی.";
 "call.microphone_unavailable" = "مایکروفون شتون نلري.";

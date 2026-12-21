@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini ಅಮಾನ್ಯ ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು ಹಿಂತಿರುಗಿಸಿದೆ.";
 "call.disconnected" = "Gemini ಸಂಪರ್ಕ ಕಡಿತಗೊಂಡಿದೆ.";
 "call.gemini_error" = "Gemini ದೋಷ %1$@: %2$@";
+"call.quota_error" = "Gemini API ಕೋಟಾವನ್ನು ತಲುಪಲಾಗಿದೆ. Google AI Studio ನಲ್ಲಿ ನಿಮ್ಮ ಪ್ರಾಜೆಕ್ಟ್‌ಗೆ ಮಿತಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.";
 "settings.voice_request_error" = "Gemini ನಿಂದ ಧ್ವನಿಗಳು ಅಥವಾ ಧ್ವನಿ ಮಾದರಿಯನ್ನು ಪಡೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.";
 "settings.voice_sample_no_audio" = "Gemini ಧ್ವನಿ ಮಾದರಿಗಾಗಿ ಯಾವುದೇ ಆಡಿಯೊವನ್ನು ಹಿಂತಿರುಗಿಸಿಲ್ಲ.";
 "call.microphone_unavailable" = "ಮೈಕ್ರೊಫೋನ್ ಲಭ್ಯವಿಲ್ಲ.";

@@ -149,6 +149,7 @@
 "call.invalid_response" = "Ang Gemini mibalik ug dili balido nga tubag.";
 "call.disconnected" = "Gemini nadiskonekta.";
 "call.gemini_error" = "Gemini sayop %1$@: %2$@";
+"call.quota_error" = "Ang Gemini API nga quota naabot. Susiha ang mga limitasyon sa imong proyekto sa Google AI Studio.";
 "settings.voice_request_error" = "Dili makuha ang mga tingog o sample sa tingog gikan sa Gemini.";
 "settings.voice_sample_no_audio" = "Wala’y gibalik nga audio ang Gemini alang sa sample sa tingog.";
 "call.microphone_unavailable" = "Ang mikropono dili magamit.";

@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini je vrnil neveljaven odgovor.";
 "call.disconnected" = "Gemini odklopljen.";
 "call.gemini_error" = "Gemini napaka %1$@: %2$@";
+"call.quota_error" = "Kvota Gemini API je bila dosežena. Preverite omejitve za svoj projekt v Google AI Studio.";
 "settings.voice_request_error" = "Ni bilo mogoče pridobiti glasov ali glasovnega vzorca od Gemini.";
 "settings.voice_sample_no_audio" = "Gemini ni vrnil zvoka za glasovni vzorec.";
 "call.microphone_unavailable" = "Mikrofon ni na voljo.";

@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini hat eine ungültige Antwort zurückgegeben.";
 "call.disconnected" = "Gemini getrennt.";
 "call.gemini_error" = "Gemini-Fehler %1$@: %2$@";
+"call.quota_error" = "Das Kontingent der Gemini API ist ausgeschöpft. Prüfe die Limits deines Projekts in Google AI Studio.";
 "settings.voice_request_error" = "Die Stimmen oder ein Sprachbeispiel von Gemini konnten nicht abgerufen werden.";
 "settings.voice_sample_no_audio" = "Gemini hat für das Sprachbeispiel kein Audio zurückgegeben.";
 "call.microphone_unavailable" = "Das Mikrofon ist nicht verfügbar.";

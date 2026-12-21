@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini e khutlisitse karabo e fosahetseng.";
 "call.disconnected" = "Gemini e khaotsoe.";
 "call.gemini_error" = "Gemini phoso %1$@: %2$@";
+"call.quota_error" = "Karolo ea Gemini API e fihlile. Sheba meeli ea morero oa hau ho Google AI Studio.";
 "settings.voice_request_error" = "Ha e khone ho fumana mantsoe kapa sampole ea lentsoe ho tsoa ho Gemini.";
 "settings.voice_sample_no_audio" = "Gemini ha ea ka ea khutlisa molumo bakeng sa sampole ea lentsoe.";
 "call.microphone_unavailable" = "Maekerofounu ha e fumanehe.";

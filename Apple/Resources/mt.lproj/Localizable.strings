@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini irritorna tweġiba invalida.";
 "call.disconnected" = "Gemini skonnettjat.";
 "call.gemini_error" = "Żball Gemini %1$@: %2$@";
+"call.quota_error" = "Il-kwota Gemini API intlaħqet. Iċċekkja l-limiti għall-proġett tiegħek f'Google AI Studio.";
 "settings.voice_request_error" = "Ma setgħetx tikseb il-vuċijiet jew kampjun tal-vuċi minn Gemini.";
 "settings.voice_sample_no_audio" = "Gemini ma rritorna l-ebda awdjo għall-kampjun tal-vuċi.";
 "call.microphone_unavailable" = "Il-mikrofonu mhux disponibbli.";

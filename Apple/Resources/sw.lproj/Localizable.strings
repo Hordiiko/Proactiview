@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini ilileta jibu lisilo sahihi.";
 "call.disconnected" = "Gemini imetenganishwa.";
 "call.gemini_error" = "kosa la Gemini %1$@: %2$@";
+"call.quota_error" = "Kiwango cha Gemini API kilifikiwa. Angalia mipaka ya mradi wako katika Google AI Studio.";
 "settings.voice_request_error" = "Haikuweza kupata sauti au sampuli ya sauti kutoka Gemini.";
 "settings.voice_sample_no_audio" = "Gemini haikurejesha sauti kwa sampuli ya sauti.";
 "call.microphone_unavailable" = "Maikrofoni haipatikani.";

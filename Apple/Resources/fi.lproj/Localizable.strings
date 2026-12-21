@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini palautti virheellisen vastauksen.";
 "call.disconnected" = "Gemini irrotettu.";
 "call.gemini_error" = "Gemini-virhe %1$@: %2$@";
+"call.quota_error" = "Gemini API -kiintiö saavutettiin. Tarkista projektisi rajat Google AI Studio:ssä.";
 "settings.voice_request_error" = "Ääniä tai ääninäytettä ei voitu saada Gemini:stä.";
 "settings.voice_sample_no_audio" = "Gemini ei palauttanut ääntä ääninäytteelle.";
 "call.microphone_unavailable" = "Mikrofoni ei ole käytettävissä.";

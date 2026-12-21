@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini gav eitt ógyldugt svar aftur.";
 "call.disconnected" = "Gemini er slitið.";
 "call.gemini_error" = "Gemini feilur %1$@: %2$@";
+"call.quota_error" = "Gemini API kvotan varð nádd. Kanna mørkini fyri tína verkætlan í Google AI Studio.";
 "settings.voice_request_error" = "Kundi ikki fáa røddirnar ella eitt røddarsýni frá Gemini.";
 "settings.voice_sample_no_audio" = "Gemini gav einki ljóð aftur fyri røddarsýnið.";
 "call.microphone_unavailable" = "Mikrofonin er ikki tøk.";

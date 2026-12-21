@@ -149,6 +149,7 @@
 "call.invalid_response" = "Dychwelodd Gemini ymateb annilys.";
 "call.disconnected" = "Gemini datgysylltu.";
 "call.gemini_error" = "Gwall Gemini %1$@: %2$@";
+"call.quota_error" = "Cyrhaeddwyd y cwota Gemini API. Gwiriwch y terfynau ar gyfer eich prosiect yn Google AI Studio.";
 "settings.voice_request_error" = "Methu â chael y lleisiau neu sampl llais o Gemini.";
 "settings.voice_sample_no_audio" = "Ni ddychwelodd Gemini unrhyw sain ar gyfer y sampl llais.";
 "call.microphone_unavailable" = "Nid yw'r meicroffon ar gael.";

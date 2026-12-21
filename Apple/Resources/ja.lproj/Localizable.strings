@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini が無効な応答を返しました。";
 "call.disconnected" = "Geminiが切断されました。";
 "call.gemini_error" = "Gemini エラー %1$@: %2$@";
+"call.quota_error" = "Gemini API の割り当て上限に達しました。Google AI Studio でプロジェクトの上限を確認してください。";
 "settings.voice_request_error" = "Gemini から音声または音声サンプルを取得できませんでした。";
 "settings.voice_sample_no_audio" = "Gemini は音声サンプルの音声を返しませんでした。";
 "call.microphone_unavailable" = "マイクが使用できません。";

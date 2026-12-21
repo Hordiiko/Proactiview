@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini 傳回無效回應。";
 "call.disconnected" = "Gemini 已斷開。";
 "call.gemini_error" = "Gemini 錯誤 %1$@: %2$@";
+"call.quota_error" = "Gemini API 配額已達到。檢查 Google AI Studio 中項目的限制。";
 "settings.voice_request_error" = "無法從 Gemini 取得語音或語音樣本。";
 "settings.voice_sample_no_audio" = "Gemini 未回傳語音樣本的音訊。";
 "call.microphone_unavailable" = "麥克風不可用。";

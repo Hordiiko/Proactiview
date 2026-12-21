@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini చెల్లని ప్రతిస్పందనను అందించింది.";
 "call.disconnected" = "Gemini డిస్‌కనెక్ట్ చేయబడింది.";
 "call.gemini_error" = "Gemini లోపం %1$@: %2$@";
+"call.quota_error" = "Gemini API కోటా చేరుకుంది. Google AI Studioలో మీ ప్రాజెక్ట్ కోసం పరిమితులను తనిఖీ చేయండి.";
 "settings.voice_request_error" = "Gemini నుండి వాయిస్‌లు లేదా వాయిస్ నమూనాను పొందడం సాధ్యపడలేదు.";
 "settings.voice_sample_no_audio" = "Gemini వాయిస్ నమూనా కోసం ఏ ఆడియోను అందించలేదు.";
 "call.microphone_unavailable" = "మైక్రోఫోన్ అందుబాటులో లేదు.";

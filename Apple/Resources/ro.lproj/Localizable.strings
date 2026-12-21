@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini a returnat un răspuns nevalid.";
 "call.disconnected" = "Gemini deconectat.";
 "call.gemini_error" = "Eroare Gemini %1$@: %2$@";
+"call.quota_error" = "Cota Gemini API a fost atinsă. Verificați limitele pentru proiectul dvs. în Google AI Studio.";
 "settings.voice_request_error" = "Nu s-au putut obține vocile sau o mostră de voce de la Gemini.";
 "settings.voice_sample_no_audio" = "Gemini nu a returnat niciun sunet pentru proba de voce.";
 "call.microphone_unavailable" = "Microfonul este indisponibil.";

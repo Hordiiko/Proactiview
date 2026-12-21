@@ -149,6 +149,7 @@
 "call.invalid_response" = "Gemini je vratio nevažeći odgovor.";
 "call.disconnected" = "Gemini isključen.";
 "call.gemini_error" = "Gemini greška %1$@: %2$@";
+"call.quota_error" = "Kvota Gemini API je dostignuta. Provjerite ograničenja za svoj projekt u Google AI Studio.";
 "settings.voice_request_error" = "Nije moguće dobiti glasove ili uzorak glasa sa Gemini.";
 "settings.voice_sample_no_audio" = "Gemini nije vratio nikakav zvuk za glasovni uzorak.";
 "call.microphone_unavailable" = "Mikrofon je nedostupan.";
