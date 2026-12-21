@@ -8,7 +8,7 @@ def uploadKeyAlias = System.getenv('PROACTIVIEW_UPLOAD_KEY_ALIAS')
 def uploadKeyPassword = System.getenv('PROACTIVIEW_UPLOAD_KEY_PASSWORD')
 def hasUploadSigning = uploadStoreFile && uploadStorePassword && uploadKeyAlias && uploadKeyPassword
 def contentReportEndpoint = System.getenv('PROACTIVIEW_REPORT_ENDPOINT') ?: ''
-def proactiviewVersionCode = (project.findProperty('proactiviewVersionCode') ?: '29').toInteger()
+def proactiviewVersionCode = (project.findProperty('proactiviewVersionCode') ?: '30').toInteger()
 def proactiviewVersionName = project.findProperty('proactiviewVersionName') ?: '5.0'
 
 android {

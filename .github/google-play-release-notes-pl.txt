@@ -1,4 +1,1 @@
-- Latarka może włączyć się automatycznie, gdy obraz z tylnego aparatu ściemnieje w trakcie rozmowy. Gemini sprawdza jej stan przed zaproponowaniem włączenia.
-- Gdy pole klucza API jest wypełnione, link do uzyskania klucza znika.
-- Opcje włącz/wyłącz w ustawieniach są przełącznikami.
-- Na ekranie powitalnym „Użyj tego klucza” zatwierdza klucz API. Import jest w sekcji „Kopia danych”.
+Proactiview obsługuje Gemini 4 Live i GPT-Live-1.2. Dodaj oba klucze API i wybierz domyślny model. Przełącz model w trakcie rozmowy lub pozwól aplikacji zmienić go po wyczerpaniu limitu. W ustawieniach znajdziesz wybór głosu z próbkami oraz eksport obu kluczy.

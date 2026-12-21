@@ -15,6 +15,11 @@ on:
         description: Explicit build number for a new upload
         required: false
         default: ""
+      runner:
+        description: Apple build runner
+        type: choice
+        options: [xcode-27, macos-26]
+        default: xcode-27
   push:
     tags:
       - "v*"
@@ -28,7 +33,7 @@ concurrency:
 
 jobs:
   publish:
-    runs-on: ${{ inputs.existing_build_number == '' && 'xcode-27' || 'ubuntu-latest' }}
+    runs-on: ${{ inputs.existing_build_number == '' && (inputs.runner || 'xcode-27') || 'ubuntu-latest' }}
     timeout-minutes: 60
     environment: app-store-testflight
     steps:

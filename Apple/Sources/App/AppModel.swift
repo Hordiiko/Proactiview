@@ -372,7 +372,7 @@ final class AppModel: ObservableObject {
         let id = UUID()
         callID = id
         let other = !usesOpenAi
-        var saved = conversations.first { $0.id == continuedConversationID } ?? Conversation()
+        var saved = conversations.first { $0.id == continuedConversationID } ?? Conversation(name: "")
         saved.transcript = liveTranscript
         callState = .connecting
         eventTask?.cancel()
