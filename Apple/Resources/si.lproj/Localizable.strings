@@ -170,3 +170,4 @@
 "settings.version" = "ඔබ %@ අනුවාදය භාවිතා කරයි.";
 "openai_api_key" = "API යතුර (OpenAI)";
 "settings.key_use" = "මෙම යතුර භාවිත කරන්න";
+"call.options" = "තවත් සංවාද පාලන";

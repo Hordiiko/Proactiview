@@ -170,3 +170,4 @@
 "settings.version" = "توھان استعمال ڪري رھيا آھيو نسخو %@.";
 "openai_api_key" = "API چاٻي (OpenAI)";
 "settings.key_use" = "هيءَ چاٻي استعمال ڪريو";
+"call.options" = "وڌيڪ گفتگو ڪنٽرول";

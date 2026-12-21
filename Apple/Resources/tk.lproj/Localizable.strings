@@ -170,3 +170,4 @@
 "settings.version" = "%@ wersiýasyny ulanýarsyňyz.";
 "openai_api_key" = "API açary (OpenAI)";
 "settings.key_use" = "Şu açary ulan";
+"call.options" = "Has köp gepleşik dolandyryşlary";

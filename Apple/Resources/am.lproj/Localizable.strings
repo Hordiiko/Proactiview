@@ -170,3 +170,4 @@
 "settings.version" = "ስሪት %@ እየተጠቀሙ ነው።";
 "openai_api_key" = "API ቁልፍ (OpenAI)";
 "settings.key_use" = "ይህን ቁልፍ ተጠቀም";
+"call.options" = "ተጨማሪ የውይይት መቆጣጠሪያዎች";

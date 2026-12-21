@@ -170,3 +170,4 @@
 "settings.version" = "Თქვენ იყენებთ ვერსიას %@.";
 "openai_api_key" = "API გასაღები (OpenAI)";
 "settings.key_use" = "ამ გასაღების გამოყენება";
+"call.options" = "Მეტი საუბრის კონტროლი";

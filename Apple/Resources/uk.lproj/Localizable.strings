@@ -170,3 +170,4 @@
 "settings.version" = "Ви використовуєте версію %@.";
 "openai_api_key" = "Ключ API (OpenAI)";
 "settings.key_use" = "Використати цей ключ";
+"call.options" = "Більше елементів керування розмовами";

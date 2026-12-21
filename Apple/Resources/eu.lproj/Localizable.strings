@@ -170,3 +170,4 @@
 "settings.version" = "%@ bertsioa erabiltzen ari zara.";
 "openai_api_key" = "API tekla (OpenAI)";
 "settings.key_use" = "Erabili gako hau";
+"call.options" = "Elkarrizketa-kontrol gehiago";

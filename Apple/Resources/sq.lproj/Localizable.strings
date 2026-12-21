@@ -170,3 +170,4 @@
 "settings.version" = "Po përdorni versionin %@.";
 "openai_api_key" = "Çelësi API (OpenAI)";
 "settings.key_use" = "Përdor këtë çelës";
+"call.options" = "Më shumë kontrolle bisedash";

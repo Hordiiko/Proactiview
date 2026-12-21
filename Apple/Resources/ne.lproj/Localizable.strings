@@ -170,3 +170,4 @@
 "settings.version" = "तपाइँ संस्करण %@ प्रयोग गर्दै हुनुहुन्छ।";
 "openai_api_key" = "API कुञ्जी (OpenAI)";
 "settings.key_use" = "यो कुञ्जी प्रयोग गर्नुहोस्";
+"call.options" = "थप कुराकानी नियन्त्रणहरू";

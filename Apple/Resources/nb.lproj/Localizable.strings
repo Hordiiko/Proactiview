@@ -170,3 +170,4 @@
 "settings.version" = "Du bruker versjon %@.";
 "openai_api_key" = "API nøkkel (OpenAI)";
 "settings.key_use" = "Bruk denne nøkkelen";
+"call.options" = "Flere samtalekontroller";

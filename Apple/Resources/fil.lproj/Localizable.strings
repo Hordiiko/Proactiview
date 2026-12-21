@@ -170,3 +170,4 @@
 "settings.version" = "Gumagamit ka ng bersyon %@.";
 "openai_api_key" = "API key (OpenAI)";
 "settings.key_use" = "Gamitin ang susi na ito";
+"call.options" = "Higit pang mga kontrol sa pag-uusap";

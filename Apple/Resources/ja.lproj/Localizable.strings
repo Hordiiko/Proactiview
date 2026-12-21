@@ -189,3 +189,4 @@
 "settings.version" = "バージョン %@ を使用しています。";
 "openai_api_key" = "API キー (OpenAI)";
 "settings.key_use" = "このキーを使用";
+"call.options" = "その他の会話操作";

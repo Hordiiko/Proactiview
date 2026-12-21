@@ -170,3 +170,4 @@
 "settings.version" = "Rydych chi'n defnyddio fersiwn %@.";
 "openai_api_key" = "Allwedd API (OpenAI)";
 "settings.key_use" = "Defnyddio’r allwedd hon";
+"call.options" = "Mwy o reolaethau sgwrs";

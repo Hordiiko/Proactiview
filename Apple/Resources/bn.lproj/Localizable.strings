@@ -189,3 +189,4 @@
 "settings.version" = "আপনি %@ সংস্করণ ব্যবহার করছেন।";
 "openai_api_key" = "API কী (OpenAI)";
 "settings.key_use" = "এই কী ব্যবহার করুন";
+"call.options" = "কথোপকথন নিয়ন্ত্রণের আরও বিকল্প";

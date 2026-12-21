@@ -170,3 +170,4 @@
 "settings.version" = "Utilizați versiunea %@.";
 "openai_api_key" = "Cheie API (OpenAI)";
 "settings.key_use" = "Folosește această cheie";
+"call.options" = "Mai multe controale pentru conversație";

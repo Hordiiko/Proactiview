@@ -170,3 +170,4 @@
 "settings.version" = "Qed tuża l-verżjoni %@.";
 "openai_api_key" = "Ċavetta API (OpenAI)";
 "settings.key_use" = "Uża din iċ-ċavetta";
+"call.options" = "Aktar kontrolli tal-konversazzjoni";

@@ -170,3 +170,4 @@
 "settings.version" = "%@ sürümünü kullanıyorsunuz.";
 "openai_api_key" = "API anahtarı (OpenAI)";
 "settings.key_use" = "Bu anahtarı kullan";
+"call.options" = "Daha fazla konuşma kontrolü";

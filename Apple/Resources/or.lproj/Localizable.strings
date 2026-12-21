@@ -170,3 +170,4 @@
 "settings.version" = "ଆପଣ %@ ସଂସ୍କରଣ ବ୍ୟବହାର କରୁଛନ୍ତି |";
 "openai_api_key" = "API କି (OpenAI)";
 "settings.key_use" = "ଏହି କି ବ୍ୟବହାର କରନ୍ତୁ";
+"call.options" = "ଅଧିକ ବାର୍ତ୍ତାଳାପ ନିୟନ୍ତ୍ରଣ |";

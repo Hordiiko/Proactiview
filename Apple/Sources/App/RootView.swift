@@ -11,10 +11,25 @@ struct RootView: View {
 
     var body: some View {
         NavigationStack {
-            if model.didLoad && !model.hasCredentials && !isCallActive {
+            if model.didLoad && !model.hasCredentials && !model.settings.welcomeCompleted
+                && model.conversations.isEmpty && !isCallActive {
                 WelcomeView()
             } else {
-            List {
+                homeList
+            }
+        }
+        .alert(L("common.error"), isPresented: Binding(
+            get: { model.presentedError != nil },
+            set: { if !$0 { model.presentedError = nil } }
+        )) {
+            Button("OK", role: .cancel) {}
+        } message: {
+            Text(model.presentedError ?? "")
+        }
+    }
+
+    private var homeList: some View {
+        List {
                 Section {
                     VStack(alignment: .leading, spacing: 8) {
                         Text(L("app.name"))
@@ -112,17 +127,7 @@ struct RootView: View {
                     }
                 }
             }
-            .navigationTitle("")
-            }
-            .alert(L("common.error"), isPresented: Binding(
-                get: { model.presentedError != nil },
-                set: { if !$0 { model.presentedError = nil } }
-            )) {
-                Button("OK", role: .cancel) {}
-            } message: {
-                Text(model.presentedError ?? "")
-            }
-        }
+        .navigationTitle("")
     }
 
     private var isCallActive: Bool {
@@ -177,6 +182,7 @@ private struct WelcomeView: View {
             if !gpt.isEmpty { try model.openAiKeyStore.save(gpt) }
             var settings = model.settings
             settings.liveProvider = provider
+            settings.welcomeCompleted = true
             Task {
                 await model.saveSettings(settings)
                 model.refreshKeys()
@@ -391,6 +397,16 @@ private struct CallView: View {
     }
 
     private var controls: some View {
+        VStack(spacing: 8) {
+            primaryControls
+            DisclosureGroup(L("call.options")) {
+                moreControls
+            }
+        }
+        .buttonStyle(.bordered)
+    }
+
+    private var primaryControls: some View {
         LazyVGrid(columns: [GridItem(.adaptive(minimum: 135), spacing: 8)], spacing: 8) {
             Button {
                 model.toggleMicrophone()
@@ -442,6 +458,18 @@ private struct CallView: View {
                 : L("call.camera_back"))
 
             Button {
+                model.isTranscriptVisible.toggle()
+            } label: {
+                Label(model.isTranscriptVisible ? L("call.transcript_hide") : L("call.transcript_show"),
+                      systemImage: "captions.bubble")
+                    .frame(maxWidth: .infinity, minHeight: 44)
+            }
+        }
+    }
+
+    private var moreControls: some View {
+        LazyVGrid(columns: [GridItem(.adaptive(minimum: 135), spacing: 8)], spacing: 8) {
+            Button {
                 Task { await model.takePhoto() }
             } label: {
                 Label(L("call.photo"), systemImage: "camera.shutter.button")
@@ -476,18 +504,6 @@ private struct CallView: View {
             .disabled(!model.isCameraEnabled)
 
             Button {
-                model.isTranscriptVisible.toggle()
-            } label: {
-                Label(
-                    model.isTranscriptVisible
-                        ? L("call.transcript_hide")
-                        : L("call.transcript_show"),
-                    systemImage: "captions.bubble"
-                )
-                .frame(maxWidth: .infinity, minHeight: 44)
-            }
-
-            Button {
                 showsMessageComposer = true
             } label: {
                 Label(L("call.message_open"), systemImage: "keyboard")
@@ -503,7 +519,6 @@ private struct CallView: View {
                 }
             }
         }
-        .buttonStyle(.bordered)
     }
 }
 

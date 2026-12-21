@@ -170,3 +170,4 @@
 "settings.version" = "Сіз %@ нұсқасын пайдаланып жатырсыз.";
 "openai_api_key" = "API кілті (OpenAI)";
 "settings.key_use" = "Осы кілтті пайдалану";
+"call.options" = "Қосымша сөйлесуді басқару элементтері";

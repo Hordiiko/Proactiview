@@ -170,3 +170,4 @@
 "settings.version" = "O dirisa mofuta wa %@.";
 "openai_api_key" = "Senotlolo sa API (OpenAI)";
 "settings.key_use" = "Dirisa senotlolo seno";
+"call.options" = "Ditaolo tse dingwe tsa motlotlo";

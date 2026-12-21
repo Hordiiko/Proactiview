@@ -170,3 +170,4 @@
 "settings.version" = "您使用的是 %@ 版本。";
 "openai_api_key" = "API鑰匙 (OpenAI)";
 "settings.key_use" = "使用此金鑰";
+"call.options" = "更多對話控制";

@@ -170,3 +170,4 @@
 "settings.version" = "Jo brûke ferzje %@.";
 "openai_api_key" = "API kaai (OpenAI)";
 "settings.key_use" = "Brûk dizze kaai";
+"call.options" = "Mear konversaasjekontrôles";

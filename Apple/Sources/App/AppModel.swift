@@ -117,6 +117,7 @@ final class AppModel: ObservableObject {
             if let key = archive.settings.apiKey, !key.isEmpty { try keyStore.save(key) }
             if let key = archive.settings.openAiApiKey, !key.isEmpty { try openAiKeyStore.save(key) }
             var importedSettings = settings
+            importedSettings.welcomeCompleted = true
             importedSettings.voiceName = archive.settings.voice ?? ""
             if let provider = archive.settings.liveProvider, ["openai", "gemini"].contains(provider) {
                 importedSettings.liveProvider = provider
@@ -197,11 +198,15 @@ final class AppModel: ObservableObject {
             }
         }
         do {
-            let key = try draftKey ?? (useOpenAi ? openAiKeyStore.read() : keyStore.read()) ?? ""
+            let credentialStore = useOpenAi ? openAiKeyStore : keyStore
+            let key = try draftKey ?? credentialStore.read() ?? ""
             let sample = L("settings.voice_sample_text")
-            let data = try await (useOpenAi
-                ? OpenAiVoiceSample.download(key: key, voice: voice.id, text: sample)
-                : GeminiVoiceService.preview(voice: voice, apiKey: key, sampleText: sample))
+            let data: Data
+            if useOpenAi {
+                data = try await OpenAiVoiceSample.download(key: key, voice: voice.id, text: sample)
+            } else {
+                data = try await GeminiVoiceService.preview(voice: voice, apiKey: key, sampleText: sample)
+            }
             guard voicePreviewGeneration == generation else { return }
             let player = try AVAudioPlayer(data: data)
 #if os(iOS)

@@ -170,3 +170,4 @@
 "settings.version" = "Ön a %@ verziót használja.";
 "openai_api_key" = "API kulcs (OpenAI)";
 "settings.key_use" = "Kulcs használata";
+"call.options" = "További beszélgetésvezérlők";

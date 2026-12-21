@@ -170,3 +170,4 @@
 "settings.version" = "Դուք օգտագործում եք %@ տարբերակը:";
 "openai_api_key" = "API բանալի (OpenAI)";
 "settings.key_use" = "Օգտագործել այս բանալին";
+"call.options" = "Ավելի շատ խոսակցությունների կառավարում";

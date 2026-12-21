@@ -170,3 +170,4 @@
 "settings.version" = "Tá leagan %@ á úsáid agat.";
 "openai_api_key" = "API eochair (OpenAI)";
 "settings.key_use" = "Úsáid an eochair seo";
+"call.options" = "Tuilleadh rialuithe comhrá";

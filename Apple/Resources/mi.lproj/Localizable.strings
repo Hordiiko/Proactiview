@@ -170,3 +170,4 @@
 "settings.version" = "Kei te whakamahi koe i te putanga %@.";
 "openai_api_key" = "API kī (OpenAI)";
 "settings.key_use" = "Whakamahia tēnei kī";
+"call.options" = "He maha atu nga mana whakahaere korero";

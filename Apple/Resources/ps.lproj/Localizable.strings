@@ -170,3 +170,4 @@
 "settings.version" = "تاسو د %@ نسخه کاروئ.";
 "openai_api_key" = "API کیلي (OpenAI)";
 "settings.key_use" = "دا کیلي وکاروئ";
+"call.options" = "د خبرو اترو نور کنټرولونه";

@@ -170,3 +170,4 @@
 "settings.version" = "អ្នកកំពុងប្រើកំណែ %@ ។";
 "openai_api_key" = "គ្រាប់ចុច API (OpenAI)";
 "settings.key_use" = "ប្រើសោនេះ";
+"call.options" = "ការគ្រប់គ្រងការសន្ទនាច្រើនទៀត";

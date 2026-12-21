@@ -170,3 +170,4 @@
 "settings.version" = "Tú brúkar útgávuna %@.";
 "openai_api_key" = "API lykil (OpenAI)";
 "settings.key_use" = "Brúka henda lykilin";
+"call.options" = "Fleiri samrøðustýringar";

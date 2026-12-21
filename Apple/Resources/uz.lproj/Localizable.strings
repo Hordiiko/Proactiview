@@ -170,3 +170,4 @@
 "settings.version" = "Siz %@ versiyasidan foydalanyapsiz.";
 "openai_api_key" = "API kaliti (OpenAI)";
 "settings.key_use" = "Bu kalitdan foydalanish";
+"call.options" = "Koʻproq suhbat boshqaruvlari";

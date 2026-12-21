@@ -170,3 +170,4 @@
 "settings.version" = "%@ 버전을 사용하고 있습니다.";
 "openai_api_key" = "API 키 (OpenAI)";
 "settings.key_use" = "이 키 사용";
+"call.options" = "더 많은 대화 제어 기능";

@@ -170,3 +170,4 @@
 "settings.version" = "Käytät versiota %@.";
 "openai_api_key" = "API avain (OpenAI)";
 "settings.key_use" = "Käytä tätä avainta";
+"call.options" = "Lisää keskustelun ohjausta";

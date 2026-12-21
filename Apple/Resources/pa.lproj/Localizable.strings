@@ -170,3 +170,4 @@
 "settings.version" = "ਤੁਸੀਂ %@ ਵਰਜਨ ਵਰਤ ਰਹੇ ਹੋ।";
 "openai_api_key" = "API ਕੁੰਜੀ (OpenAI)";
 "settings.key_use" = "ਇਹ ਕੁੰਜੀ ਵਰਤੋ";
+"call.options" = "ਹੋਰ ਗੱਲਬਾਤ ਕੰਟਰੋਲ";

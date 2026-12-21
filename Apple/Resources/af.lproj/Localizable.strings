@@ -170,3 +170,4 @@
 "settings.version" = "Jy gebruik weergawe %@.";
 "openai_api_key" = "API sleutel (OpenAI)";
 "settings.key_use" = "Gebruik hierdie sleutel";
+"call.options" = "Meer gesprekkontroles";

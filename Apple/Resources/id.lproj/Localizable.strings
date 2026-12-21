@@ -189,3 +189,4 @@
 "settings.version" = "Anda menggunakan versi %@.";
 "openai_api_key" = "Kunci API (OpenAI)";
 "settings.key_use" = "Gunakan kunci ini";
+"call.options" = "Kontrol percakapan lainnya";

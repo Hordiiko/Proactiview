@@ -170,3 +170,4 @@
 "settings.version" = "Þú ert að nota útgáfu %@.";
 "openai_api_key" = "API lykill (OpenAI)";
 "settings.key_use" = "Nota þennan lykil";
+"call.options" = "Fleiri samtalsstýringar";

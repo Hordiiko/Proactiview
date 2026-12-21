@@ -189,3 +189,4 @@
 "settings.version" = "آپ ورژن %@ استعمال کر رہے ہیں۔";
 "openai_api_key" = "API کلید (OpenAI)";
 "settings.key_use" = "یہ کلید استعمال کریں";
+"call.options" = "گفتگو کے مزید اختیارات";

@@ -189,3 +189,4 @@
 "settings.version" = "आप संस्करण %@ इस्तेमाल कर रहे हैं।";
 "openai_api_key" = "API कुंजी (OpenAI)";
 "settings.key_use" = "इस कुंजी का इस्तेमाल करें";
+"call.options" = "बातचीत के और नियंत्रण";

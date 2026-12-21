@@ -170,3 +170,4 @@
 "settings.version" = "Користите верзију %@.";
 "openai_api_key" = "Кључ API (OpenAI)";
 "settings.key_use" = "Користи овај кључ";
+"call.options" = "Више контрола разговора";

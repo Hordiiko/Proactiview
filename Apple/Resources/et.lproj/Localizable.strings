@@ -170,3 +170,4 @@
 "settings.version" = "Kasutate versiooni %@.";
 "openai_api_key" = "API võti (OpenAI)";
 "settings.key_use" = "Kasuta seda võtit";
+"call.options" = "Rohkem vestluse juhtelemente";

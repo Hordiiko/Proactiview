@@ -170,3 +170,4 @@
 "settings.version" = "আপুনি সংস্কৰণ %@ ব্যৱহাৰ কৰিছে৷";
 "openai_api_key" = "API কি' (OpenAI)";
 "settings.key_use" = "এই চাবিটো ব্যৱহাৰ কৰক";
+"call.options" = "অধিক কথোপকথন নিয়ন্ত্ৰণ";

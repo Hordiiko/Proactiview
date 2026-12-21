@@ -170,3 +170,4 @@
 "settings.version" = "Χρησιμοποιείτε την έκδοση %@.";
 "openai_api_key" = "Κλειδί API (OpenAI)";
 "settings.key_use" = "Χρήση αυτού του κλειδιού";
+"call.options" = "Περισσότερα στοιχεία ελέγχου συνομιλίας";

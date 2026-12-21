@@ -170,3 +170,4 @@
 "settings.version" = "Naudojate %@ versiją.";
 "openai_api_key" = "API raktas (OpenAI)";
 "settings.key_use" = "Naudoti šį raktą";
+"call.options" = "Daugiau pokalbio valdiklių";

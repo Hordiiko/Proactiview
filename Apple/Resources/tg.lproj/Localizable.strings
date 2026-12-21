@@ -170,3 +170,4 @@
 "settings.version" = "Шумо версияи %@-ро истифода мебаред.";
 "openai_api_key" = "Калиди API (OpenAI)";
 "settings.key_use" = "Ин калидро истифода баред";
+"call.options" = "Назорати бештари сӯҳбат";

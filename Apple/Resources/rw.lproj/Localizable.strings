@@ -170,3 +170,4 @@
 "settings.version" = "Ukoresha verisiyo %@.";
 "openai_api_key" = "Urufunguzo rwa API (OpenAI)";
 "settings.key_use" = "Koresha uru rufunguzo";
+"call.options" = "Ibiganiro byinshi bigenzura";

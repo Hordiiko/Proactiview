@@ -170,3 +170,4 @@
 "settings.version" = "Jūs izmantojat versiju %@.";
 "openai_api_key" = "API atslēga (OpenAI)";
 "settings.key_use" = "Izmantot šo atslēgu";
+"call.options" = "Vairāk sarunu vadīklu";

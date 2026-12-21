@@ -170,3 +170,4 @@
 "settings.version" = "Stai utilizzando la versione %@.";
 "openai_api_key" = "Chiave API (OpenAI)";
 "settings.key_use" = "Usa questa chiave";
+"call.options" = "Più controlli di conversazione";

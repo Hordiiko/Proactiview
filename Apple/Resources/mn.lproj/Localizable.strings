@@ -170,3 +170,4 @@
 "settings.version" = "Та %@ хувилбарыг ашиглаж байна.";
 "openai_api_key" = "API түлхүүр (OpenAI)";
 "settings.key_use" = "Энэ түлхүүрийг ашиглах";
+"call.options" = "Илүү олон харилцан ярианы хяналт";

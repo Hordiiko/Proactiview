@@ -170,3 +170,4 @@
 "settings.version" = "Gigamit nimo ang bersyon %@.";
 "openai_api_key" = "API yawe (OpenAI)";
 "settings.key_use" = "Gamita kini nga yawe";
+"call.options" = "Dugang nga kontrol sa panag-istoryahanay";

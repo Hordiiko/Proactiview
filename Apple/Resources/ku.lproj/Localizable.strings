@@ -170,3 +170,4 @@
 "settings.version" = "Hûn guhertoya %@ bikar tînin.";
 "openai_api_key" = "API key (OpenAI)";
 "settings.key_use" = "Vê kilîlê bi kar bîne";
+"call.options" = "Zêdetir kontrolên danûstendinê";

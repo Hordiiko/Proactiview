@@ -170,3 +170,4 @@
 "settings.version" = "Ellas dovran la versiun %@.";
 "openai_api_key" = "Clav API (OpenAI)";
 "settings.key_use" = "Duvrar questa clav";
+"call.options" = "Elements supplementars per diriger il discurs";

@@ -170,3 +170,4 @@
 "settings.version" = "Bạn đang sử dụng phiên bản %@.";
 "openai_api_key" = "Phím API (OpenAI)";
 "settings.key_use" = "Dùng khóa này";
+"call.options" = "Nhiều điều khiển cuộc trò chuyện hơn";

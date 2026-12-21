@@ -170,3 +170,4 @@
 "settings.version" = "Používáte verzi %@.";
 "openai_api_key" = "Klíč API (OpenAI)";
 "settings.key_use" = "Použít tento klíč";
+"call.options" = "Více ovládacích prvků konverzace";
