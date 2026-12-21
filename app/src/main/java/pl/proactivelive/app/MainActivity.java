@@ -684,13 +684,13 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         boolean openAi = prefersOpenAi();
         EditText key = keyEditor();
         add(content, key, 4);
-        addKeyActions(key, false);
+        Button paste = addKeyActions(key, false);
         Button remove = button(R.string.key_remove, ButtonStyle.SECONDARY, null);
         add(content, remove, 4);
         remove.setVisibility(keys.hasKey() ? View.VISIBLE : View.GONE);
         EditText openAiKey = openAiKeyEditor();
         add(content, openAiKey, 12);
-        addKeyActions(openAiKey, true);
+        Button openAiPaste = addKeyActions(openAiKey, true);
         Button removeOpenAi = button(R.string.key_remove, ButtonStyle.SECONDARY, null);
         add(content, removeOpenAi, 4);
         removeOpenAi.setVisibility(openAiKeys.hasKey() ? View.VISIBLE : View.GONE);
@@ -915,7 +915,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 ShakeGesture.Sensitivity.STANDARD.ordinal()));
     }
 
-    private void addKeyActions(EditText key, boolean openAi) {
+    private Button addKeyActions(EditText key, boolean openAi) {
         LinearLayout row = new LinearLayout(this);
         row.setLayoutDirection(View.LAYOUT_DIRECTION_LTR);
         row.setBaselineAligned(false);
@@ -942,6 +942,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         watchText(key, updateKeyLink);
         add(content, row, 4);
         add(content, billing, 4);
+        return paste;
     }
 
     private void addVolumeShortcutSettings(boolean volumeUp) {
