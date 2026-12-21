@@ -27,6 +27,8 @@ internal sealed record Settings
     [JsonIgnore] public bool UsesOpenAi => WindowsLiveProvider == OpenAiLiveProtocol.Provider;
     [JsonIgnore] public string CallKey => KeyFor(UsesOpenAi);
     [JsonIgnore] public bool HasBothKeys => ApiKey.Length != 0 && KeyFor(true).Length != 0;
+    [JsonIgnore] public bool HasAnyKey => ApiKey.Length != 0 || KeyFor(true).Length != 0;
+    [JsonIgnore] public bool AvailableModelIsOpenAi => (UsesOpenAi || ApiKey.Length == 0) && KeyFor(true).Length != 0;
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? OpenAiApiKey { get; init; }
     public string KeyFor(bool openAi) => openAi ? OpenAiCredential.Read(ProtectedOpenAiKey) : ApiKey;
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? CaptureFolder { get; init; }

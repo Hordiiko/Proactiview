@@ -333,7 +333,7 @@ internal sealed partial class MainWindow
             var favorites = pendingFavorites;
             ShowHome();
             Announce("settings_saved");
-            if (focusKey && settings.CallKey.Length != 0) StartConversation(conversation, favorites);
+            if (focusKey && settings.HasAnyKey) StartConversation(conversation, favorites);
         }
 
         void Leave()

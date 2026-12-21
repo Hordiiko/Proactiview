@@ -241,8 +241,9 @@ internal sealed partial class MainWindow : Window
         pendingConversation = null;
         var content = Column();
         var heading = Heading("");
-        var model = settings.UsesOpenAi ? OpenAiLiveProtocol.Name : strings["model_name"];
-        var description = strings.ForProvider("home_description", settings.UsesOpenAi);
+        var openAi = settings.AvailableModelIsOpenAi;
+        var model = openAi ? OpenAiLiveProtocol.Name : strings["model_name"];
+        var description = strings.ForProvider("home_description", openAi);
         heading.Inlines.Add(new Run("Proactiview") { FontSize = 32 });
         heading.Inlines.Add(new LineBreak());
         heading.Inlines.Add(new Run(model) { FontSize = 21 });
@@ -252,7 +253,7 @@ internal sealed partial class MainWindow : Window
         content.Children.Add(heading);
         var start = Button("start_call", () => StartConversation());
         var settingsButton = Button("settings", () => ShowSettings());
-        var hasKey = settings.CallKey.Length != 0;
+        var hasKey = settings.HasAnyKey;
         if (hasKey) content.Children.Add(start);
         content.Children.Add(Button("history", () => ShowHistory(false)));
         content.Children.Add(Button("favorites", () => ShowHistory(true)));
@@ -312,7 +313,7 @@ internal sealed partial class MainWindow : Window
         Display(layout, body, goBack, goBack);
     }
 
-    private bool NeedsWelcome => !settings.WelcomeCompleted && settings.CallKey.Length == 0;
+    private bool NeedsWelcome => !settings.WelcomeCompleted && !settings.HasAnyKey;
 
     private void ShowInitialPage()
     {
@@ -324,9 +325,9 @@ internal sealed partial class MainWindow : Window
         LiveCall.MediaState? media = null, bool allowFallback = true, bool? continuing = null)
     {
         if (activeCall is not null) return;
-        var callSettings = useOpenAi is null ? settings : settings with
+        var callSettings = settings with
         {
-            WindowsLiveProvider = useOpenAi.Value ? OpenAiLiveProtocol.Provider : null
+            WindowsLiveProvider = (useOpenAi ?? settings.AvailableModelIsOpenAi) ? OpenAiLiveProtocol.Provider : null
         };
         var key = callSettings.CallKey;
         if (key.Length == 0)

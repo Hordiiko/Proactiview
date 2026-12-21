@@ -61,7 +61,7 @@ actor GeminiLiveTransport {
     func connect(apiKey: String, configuration: GeminiLiveConfiguration) async throws {
         let normalizedKey = apiKey.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !normalizedKey.isEmpty else { throw GeminiLiveError.missingAPIKey }
-        await closeSocketOnly()
+        closeSocketOnly()
         self.apiKey = normalizedKey
         self.configuration = configuration
         resumptionHandle = nil
@@ -145,9 +145,9 @@ actor GeminiLiveTransport {
         closed = true
         ready = false
         clearMediaQueue()
-        if let openAi { await openAi.close() }
+        let previousOpenAi = openAi
         openAi = nil
-        await closeSocketOnly()
+        closeSocketOnly()
         continuation?.yield(.ended)
         continuation?.finish()
         continuation = nil
@@ -155,6 +155,7 @@ actor GeminiLiveTransport {
         apiKey = nil
         configuration = nil
         resumptionHandle = nil
+        if let previousOpenAi { await previousOpenAi.close() }
     }
 
     private func openSocket() async throws {
@@ -227,7 +228,7 @@ actor GeminiLiveTransport {
     private func resumeSession() async {
         guard !closed, resumptionHandle != nil else { return }
         continuation?.yield(.reconnecting)
-        await closeSocketOnly()
+        closeSocketOnly()
         do {
             try await openSocket()
         } catch {
@@ -241,7 +242,7 @@ actor GeminiLiveTransport {
             reconnectAttempts += 1
             continuation?.yield(.reconnecting)
             if reconnectAttempts > 1 { try? await Task.sleep(for: .seconds(1)) }
-            await closeSocketOnly()
+            closeSocketOnly()
             do {
                 try await openSocket()
                 return
@@ -252,7 +253,7 @@ actor GeminiLiveTransport {
         }
         continuation?.finish(throwing: error)
         continuation = nil
-        await closeSocketOnly()
+        closeSocketOnly()
     }
 
     private func send(_ data: Data) async throws {
@@ -335,7 +336,7 @@ actor GeminiLiveTransport {
         drainingMedia = false
     }
 
-    private func closeSocketOnly() async {
+    private func closeSocketOnly() {
         ready = false
         clearMediaQueue()
         receiveTask?.cancel()

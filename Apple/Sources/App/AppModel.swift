@@ -375,7 +375,8 @@ final class AppModel: ObservableObject {
         var saved = conversations.first { $0.id == continuedConversationID } ?? Conversation(name: "")
         saved.transcript = liveTranscript
         callState = .connecting
-        eventTask?.cancel()
+        if !automatic { eventTask?.cancel() }
+        eventTask = nil
         audio.stop()
         camera.stop()
         isCameraEnabled = false
