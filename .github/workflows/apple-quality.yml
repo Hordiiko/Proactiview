@@ -8,6 +8,10 @@ on:
         type: choice
         options: [xcode-27, macos-26]
         default: xcode-27
+      media_only:
+        description: Run the focused WebKit transport test
+        type: boolean
+        default: false
   pull_request:
     paths:
       - "Apple/**"
@@ -86,12 +90,19 @@ jobs:
 
       - name: Run iOS unit and accessibility tests
         working-directory: Apple
+        env:
+          MEDIA_ONLY: ${{ inputs.media_only }}
         run: |
           simulator_id="$(xcrun simctl list devices available --json | python3 -c 'import json, sys; data = json.load(sys.stdin)["devices"]; print(next(device["udid"] for runtime in data.values() for device in runtime if device["name"].startswith("iPhone")))')"
+          test_args=()
+          if [[ "$MEDIA_ONLY" == true ]]; then
+            test_args=(-only-testing:Proactiview-iOSTests/LiveMediaTests -parallel-testing-enabled NO)
+          fi
           xcodebuild -project Proactiview.xcodeproj \
             -scheme Proactiview-iOS \
             -destination "platform=iOS Simulator,id=${simulator_id}" \
             -resultBundlePath "$RUNNER_TEMP/AppleTests.xcresult" \
+            "${test_args[@]}" \
             test
 
       - name: Upload Apple test report after a failure

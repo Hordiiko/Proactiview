@@ -1,5 +1,10 @@
 import Foundation
 import WebKit
+#if os(iOS)
+import UIKit
+#elseif os(macOS)
+import AppKit
+#endif
 
 @MainActor
 final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationDelegate {
@@ -45,14 +50,30 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
         config.allowsInlineMediaPlayback = true
 #endif
         config.userContentController.add(self, name: "liveMedia")
-        let view = WKWebView(frame: .zero, configuration: config)
+        let view = WKWebView(frame: CGRect(x: 0, y: 0, width: 1, height: 1), configuration: config)
         view.navigationDelegate = self
+        Self.attachMediaView(view)
         web = view
         view.loadHTMLString(try String(contentsOf: resource, encoding: .utf8), baseURL: Self.page)
         timeout = Task { [weak self] in
             try? await Task.sleep(for: .seconds(30))
             if !Task.isCancelled { self?.fail(GeminiLiveError.disconnected) }
         }
+    }
+
+    static func attachMediaView(_ view: WKWebView) {
+#if os(iOS)
+        let window = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
+            .flatMap(\.windows).first { $0.isKeyWindow }
+        view.alpha = 0.01
+        view.isUserInteractionEnabled = false
+        view.accessibilityElementsHidden = true
+        window?.insertSubview(view, at: 0)
+#elseif os(macOS)
+        view.alphaValue = 0.01
+        view.setAccessibilityElement(false)
+        (NSApp.keyWindow ?? NSApp.mainWindow)?.contentView?.addSubview(view, positioned: .below, relativeTo: nil)
+#endif
     }
 
     func webView(_ webView: WKWebView, decidePolicyFor action: WKNavigationAction,
@@ -251,6 +272,7 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
             try? await Task.sleep(for: .milliseconds(500))
             view.configuration.userContentController.removeScriptMessageHandler(forName: "liveMedia")
             view.stopLoading()
+            view.removeFromSuperview()
         }
     }
 }

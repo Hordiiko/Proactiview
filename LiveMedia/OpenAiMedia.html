@@ -16,6 +16,7 @@ const host = globalThis.chrome?.webview ?? {
 const tell = (kind, fields = {}) => host.postMessage({ kind, ...fields });
 let peer, channel, context, microphone, micBus, micSender, video, canvas, picture, videoTrack;
 let reporter, remoteAudio, remotePlayback;
+let outputModule;
 let audioToken = 0, videoToken = 0;
 let nextAudioAt = 0, microphoneAttached = true, videoAttached = false;
 let ready = false, closing = false, disposed = false, painting = false, pendingFrame = null;
@@ -42,12 +43,14 @@ const outputProcessor = [
 ].join("\n");
 
 async function open() {
+    globalThis.liveMediaPhase = "audio context";
     context = new AudioContext({ sampleRate: 24000, latencyHint: "interactive", sinkId: { type: "none" } });
-    const moduleUrl = URL.createObjectURL(new Blob([outputProcessor], { type: "application/javascript" }));
-    try { await context.audioWorklet.addModule(moduleUrl); }
-    finally { URL.revokeObjectURL(moduleUrl); }
-    await context.resume();
+    outputModule = loadOutputProcessor();
+    // On Apple devices the native audio session may start after the SDP exchange.
+    // WebKit can leave resume() pending until that session is active.
+    context.resume().catch(() => {});
 
+    globalThis.liveMediaPhase = "peer";
     peer = new RTCPeerConnection();
     microphone = context.createMediaStreamDestination();
     micBus = context.createGain();
@@ -69,7 +72,7 @@ async function open() {
         videoTrack = canvas.captureStream(5).getVideoTracks()[0];
     }
 
-    peer.addEventListener("track", event => {
+    peer.addEventListener("track", async event => {
         if (event.track.kind !== "audio") return;
         const stream = new MediaStream([event.track]);
         // Chromium needs a playing media element to deliver a remote track to Web Audio.
@@ -79,11 +82,10 @@ async function open() {
         remotePlayback.play().catch(() => { if (!closing) tell("failed"); });
         remoteAudio?.disconnect();
         reporter?.disconnect();
+        await outputModule;
+        if (closing) return;
         remoteAudio = context.createMediaStreamSource(stream);
-        reporter = new AudioWorkletNode(context, "proactiview-output-pcm");
-        reporter.port.onmessage = event => {
-            if (!closing) tell("audio", { data: btoa(String.fromCharCode(...new Uint8Array(event.data))) });
-        };
+        reporter = buildOutputProcessor();
         // The worklet leaves its own output silent. Windows plays the PCM alongside its normal call cues.
         remoteAudio.connect(reporter).connect(context.destination);
     });
@@ -109,6 +111,7 @@ async function open() {
         if (!closing) tell("failed");
     });
 
+    globalThis.liveMediaPhase = "offer";
     await peer.setLocalDescription(await peer.createOffer());
     if (peer.iceGatheringState !== "complete") {
         await new Promise((resolve, reject) => {
@@ -127,6 +130,39 @@ async function open() {
         });
     }
     tell("offer", { sdp: peer.localDescription.sdp });
+    globalThis.liveMediaPhase = "offer sent";
+}
+
+async function loadOutputProcessor() {
+    if (!context.audioWorklet) return false;
+    const url = URL.createObjectURL(new Blob([outputProcessor], { type: "application/javascript" }));
+    try {
+        return await Promise.race([
+            context.audioWorklet.addModule(url).then(() => true, () => false),
+            new Promise(resolve => setTimeout(() => resolve(false), 2500))
+        ]);
+    } finally { URL.revokeObjectURL(url); }
+}
+
+function emitAudio(buffer) {
+    if (!closing) tell("audio", { data: btoa(String.fromCharCode(...new Uint8Array(buffer))) });
+}
+
+function buildOutputProcessor() {
+    try {
+        const node = new AudioWorkletNode(context, "proactiview-output-pcm");
+        node.port.onmessage = event => emitAudio(event.data);
+        return node;
+    } catch {
+        const node = context.createScriptProcessor(1024, 1, 1);
+        node.onaudioprocess = event => {
+            const samples = event.inputBuffer.getChannelData(0);
+            if (!samples.some(value => Math.abs(value) > 0.0005)) return;
+            const pcm = Int16Array.from(samples, value => Math.max(-32768, Math.min(32767, Math.round(value * 32768))));
+            emitAudio(pcm.buffer);
+        };
+        return node;
+    }
 }
 
 function sendEvent(event) {
@@ -151,6 +187,7 @@ function resetAudio(token) {
 
 function pushAudio(token, data) {
     if (token !== audioToken || !ready || closing || !data.length) return;
+    if (context.state !== "running") context.resume().catch(() => {});
     const bytes = Uint8Array.from(atob(data), c => c.charCodeAt(0));
     const pcm = new Int16Array(bytes.buffer);
     if (!pcm.length || nextAudioAt > context.currentTime + 0.24) return;
