@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Bua le Gemini \'me u e lumelle ho hlalosa liphetoho tse molemo ponong ea khamera.</string>
     <string name="start_call">Qala moqoqo</string>
-    <string name="shortcut_short">Bua le Gemini</string>
+    <string name="shortcut_short">Qala moqoqo</string>
     <string name="settings">Litlhophiso</string>
     <string name="voice_heading">Mothusi oa lentsoe</string>
     <string name="voice_button">Khetha lentsoe (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Dumella Google Search</string>
     <string name="api_settings">API senotlolo</string>
     <string name="key_missing">Kenya konopo ea Gemini API ho qala moqoqo.</string>
-    <string name="key_field">Gemini API senotlolo</string>
+    <string name="key_field">API senotlolo (Gemini)</string>
     <string name="key_paste">Beha senotlolo ho clipboard</string>
-    <string name="key_pasted">Senotlolo se peisitsoe. Kgetha konopo ya Boloka ho e boloka.</string>
+    <string name="key_pasted">Senotlolo se peisitsoe.</string>
+    <string name="use_api_key">Sebelisa senotlolo sena</string>
     <string name="key_clipboard_error">Ha ho na senotlolo sa API ka har\'a clipboard. Kopitsa senotlolo ho Google AI Studio ebe o leka hape.</string>
     <string name="key_remove">Tlosa senotlolo se bolokiloeng</string>
     <string name="key_invalid">Kenya konopo e nepahetseng ea Gemini API ntle le libaka.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Litlhophiso li bolokiloe.</string>
     <string name="settings_save_error">Ha e khone ho boloka litlhophiso.</string>
     <string name="welcome_title">Rea u amohela ho Proactiview</string>
-    <string name="welcome_description">Proactiview e o hokahanya le Gemini 4 Live. Ka Video ea Proactive, Gemini e ka bua ha e hlokomela phetoho e molemo ponong ea khamera le haeba o sa botsa potso. Kenya senotlolo sa hau sa Gemini API ho qala.</string>
+    <string name="welcome_description">Buisana ka kotloloho le Gemini 4 Live kapa GPT-Live-1.2, ebe u mamela tlhaloso ea seo khamera e se bonang.</string>
     <string name="backup_heading">Backup ya data</string>
     <string name="backup_notice">O ka kenya le ho romella faele e nang le nalane ea moqoqo oa hau le litlhophiso tsa app.</string>
     <string name="backup_import">Kenya nalane le litlhophiso</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Tlase</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">Phahameng</string>
-    <string name="backup_include_api_key">Kenyelletsa konopo ea API</string>
+    <string name="backup_include_api_key">Kenyelletsa linotlolo tsa API</string>
     <string name="shake_sensitivity_hide">Pata maikutlo a ho sisinyeha</string>
     <string name="open_conversation">Bula moqoqo</string>
     <string name="call_photo">Nka senepe</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Tlaleho ha e ea khona ho romelloa. Sheba khokahano ea hau \'me u leke hape.</string>
     <string name="report_unavailable">Tlaleho ha e fumanehe hajoale mohahong ona.</string>
     <string name="report_reason_required">Khetha lebaka.</string>
+    <string name="live_model">Moetso oa puisano e phelang</string>
+    <string name="switch_model">Fetola moetso</string>
+    <string name="model_switched">Moetso o fetotsoe</string>
+    <string name="allow_openai_search">Dumella OpenAI Search</string>
 </resources>

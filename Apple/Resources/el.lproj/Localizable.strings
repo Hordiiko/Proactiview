@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Μιλήστε με τον Gemini και ακούστε περιγραφές σημαντικών αλλαγών στην εικόνα της κάμερας.";
 "home.no_key" = "Αποθηκεύστε πρώτα το κλειδί Gemini API στις Ρυθμίσεις.";
-"settings.api_key" = "Gemini API κλειδί";
+"settings.api_key" = "Κλειδί API (Gemini)";
 "settings.save_key" = "Αποθήκευση κλειδιού API";
 "settings.key_saved" = "Το κλειδί API αποθηκεύτηκε με ασφάλεια στο Keychain.";
 "history.empty" = "Δεν έχετε ακόμη αποθηκευμένες συνομιλίες.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Επιτρέψτε στο Proactiview να προσθέτει φωτογραφίες στις Ρυθμίσεις.";
 "call.light_disable" = "Απενεργοποιήστε τον φακό";
 "call.light_enable" = "Ενεργοποιήστε τον φακό";
-"call.transcript_hide" = "Απόκρυψη μεταγραφής";
-"call.transcript_show" = "Εμφάνιση μεταγραφής";
+"call.transcript_hide" = "Απόκρυψη ζωντανής μεταγραφής";
+"call.transcript_show" = "Εμφάνιση ζωντανής μεταγραφής";
 "state.enabled_masculine" = "Επί";
 "state.enabled_feminine" = "Επί";
 "state.disabled_feminine" = "Μακριά από";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Δεδομένα και αντίγραφα ασφαλείας";
 "settings.import" = "Εισαγάγετε ρυθμίσεις και συνομιλίες από το JSON";
 "settings.export" = "Εξαγωγή ρυθμίσεων και συνομιλιών στο JSON";
-"settings.export_api_key" = "Συμπεριλάβετε το κλειδί API στην εξαγωγή";
+"settings.export_api_key" = "Συμπερίληψη κλειδιών API";
 "settings.export_api_key_safe" = "Το κλειδί API δεν θα συμπεριληφθεί. Αυτή είναι η ασφαλής προεπιλογή.";
 "settings.export_api_key_warning" = "Προειδοποίηση: το κλειδί API θα αποθηκευτεί ως απλό κείμενο στο αρχείο JSON. Προστατέψτε αυτό το αρχείο και μην το κοινοποιήσετε.";
 "settings.imported" = "Οι ρυθμίσεις και οι συνομιλίες εισήχθησαν.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Ανοίξτε τις εικόνες που τραβήξατε";
 "capture.open_error" = "Δεν ήταν δυνατό το άνοιγμα ή η αλλαγή του φακέλου λήψης.";
 "capture.empty" = "Δεν υπάρχουν εικόνες που έχουν ληφθεί.";
+"whats_new.automatic_light" = "Ο φακός μπορεί να ανάψει αυτόματα κατά τη διάρκεια μιας κλήσης όταν η εικόνα της πίσω κάμερας σκοτεινιάσει πολύ.";
+"live_model" = "Μοντέλο ζωντανής συνομιλίας";
+"switch_model" = "Αλλαγή μοντέλου";
+"model_switched" = "Το μοντέλο άλλαξε";
+"allow_openai_search" = "Να επιτρέπεται η Αναζήτηση OpenAI";
+"settings.version" = "Χρησιμοποιείτε την έκδοση %@.";
+"openai_api_key" = "Κλειδί API (OpenAI)";
+"settings.key_use" = "Χρήση αυτού του κλειδιού";
+"call.options" = "Περισσότερα στοιχεία ελέγχου συνομιλίας";
+"release_notes" = "Το Proactiview υποστηρίζει τώρα το GPT-Live-1.2 της OpenAI μαζί με το Gemini 4 Live για ζωντανές συνομιλίες με φωνή και κάμερα.\n\nΑφού αποθηκεύσετε και τα δύο κλειδιά, μπορείτε να αλλάζετε μοντέλο κατά τη συνομιλία. Όταν εξαντληθεί το υπόλοιπο API του ενεργού παρόχου, το Proactiview μεταβαίνει αυτόματα στο άλλο μοντέλο.\n\nΔιορθώσεις σφαλμάτων σε όλη την εφαρμογή.";
+"welcome.description" = "Μιλήστε ζωντανά με το Gemini 4 Live ή το GPT-Live-1.2 και ακούστε περιγραφές για όσα βλέπει η κάμερα.";

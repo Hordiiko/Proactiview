@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini kaqwan rimay chaymanta saqiy allin tikraykunata cámara qhawaypi willananpaq.</string>
     <string name="start_call">Rimayta qallariy</string>
-    <string name="shortcut_short">Geminiwan rimay</string>
+    <string name="shortcut_short">Rimayta qallariy</string>
     <string name="settings">Ajustes nisqa</string>
     <string name="voice_heading">Yanapakuq kunka</string>
     <string name="voice_button">Kunka akllay (%1$s) .</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Google maskanapaq saqiy</string>
     <string name="api_settings">API llave</string>
     <string name="key_missing">Huk Gemini API llaveta qillqay rimayta qallarinapaq.</string>
-    <string name="key_field">Gemini API llave</string>
+    <string name="key_field">API llave (Gemini)</string>
     <string name="key_paste">Portapapeles nisqamanta llaveta k’askachiy</string>
-    <string name="key_pasted">Llave pegado. Waqaychay llaveta akllay chayta waqaychanaykipaq.</string>
+    <string name="key_pasted">Kichana k’askachisqa.</string>
+    <string name="use_api_key">Kay kichanata llamk’achiy</string>
     <string name="key_clipboard_error">Portapapeles nisqapiqa manam API llaveqa kanchu. Google AI Studiomanta llaveta copiay hinaspa hukmanta kallpanchakuy.</string>
     <string name="key_remove">Waqaychasqa llaveta hurquy</string>
     <string name="key_invalid">Huk allin Gemini API llaveta mana ch\'usaqyuqta qillqay.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Waqaychasqa churasqakuna.</string>
     <string name="settings_save_error">Mana atirqanchu churaykunata waqaychayta.</string>
     <string name="welcome_title">Allin hamusqayki Proactiview nisqaman</string>
-    <string name="welcome_description">Proactiview Gemini 4 Live kaqwan tinkisunki. Video Proactivo kaqwan, Gemini rimayta atin mayk\'aq huk allin tikrayta cámara qhawaypi reparan mana tapuyta ruwankichu chaypas. Gemini API llaveykita qillqay qallariypaq.</string>
+    <string name="welcome_description">Gemini 4 Live utaq GPT-Live-1.2 nisqawan kikin pachapi rimay, hinaspa imatachus cámara rikun chaypa willakuyninta uyariy.</string>
     <string name="backup_heading">Willayta waqaychay</string>
     <string name="backup_notice">Huk willakuyta hawaman apamuyta chaymanta hawaman apachiyta atikunki mayqinchus rimanakuy historiayki chaymanta ruwana churanakunayuq kachkan.</string>
     <string name="backup_import">Historia chaymanta churanakuna hawamanta apamuy</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Pisi</string>
     <string name="shake_sensitivity_standard">Kaqlla</string>
     <string name="shake_sensitivity_high">Hatun</string>
-    <string name="backup_include_api_key">API llaveta churay</string>
+    <string name="backup_include_api_key">API kichanakunata yapay</string>
     <string name="shake_sensitivity_hide">Pakakuy shake sensibilidad nisqa</string>
     <string name="open_conversation">Kichasqa rimanakuy</string>
     <string name="call_photo">Fotota hurquy</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Chay willakuytaqa manam apachiyta atirqakuchu. T\'inkisqaykita qhaway hinaspa wakmanta kallpachakuy.</string>
     <string name="report_unavailable">Willakuyqa huk pachapaq mana kay ruwaypi kanchu.</string>
     <string name="report_reason_required">Huk razonta akllay.</string>
+    <string name="live_model">Kikin pacha rimanakuy modelu</string>
+    <string name="switch_model">Modeluta tikray</string>
+    <string name="model_switched">Modelu tikrasqa</string>
+    <string name="allow_openai_search">OpenAI maskanapaq saqiy</string>
 </resources>

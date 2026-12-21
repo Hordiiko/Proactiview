@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Fale com Gemini e ouça descrições de alterações significativas na imagem da câmara.";
 "home.no_key" = "Guarde primeiro a sua chave Gemini API em Definições.";
-"settings.api_key" = "Chave Gemini API";
+"settings.api_key" = "Chave API (Gemini)";
 "settings.save_key" = "Guardar chave API";
 "settings.key_saved" = "A chave API foi guardada em segurança em Keychain.";
 "history.empty" = "Ainda não tem nenhuma conversa guardada.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Permitir que Proactiview adicione fotografias em Definições.";
 "call.light_disable" = "Desligue a lanterna";
 "call.light_enable" = "Ligue a lanterna";
-"call.transcript_hide" = "Ocultar transcrição";
-"call.transcript_show" = "Mostrar transcrição";
+"call.transcript_hide" = "Ocultar transcrição ao vivo";
+"call.transcript_show" = "Mostrar transcrição ao vivo";
 "state.enabled_masculine" = "Em";
 "state.enabled_feminine" = "Em";
 "state.disabled_feminine" = "Desligado";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Dados e backup";
 "settings.import" = "Importe as definições e conversas do JSON";
 "settings.export" = "Exporte as definições e conversas para JSON";
-"settings.export_api_key" = "Incluir a chave API na exportação";
+"settings.export_api_key" = "Incluir as chaves da API";
 "settings.export_api_key_safe" = "A chave API não será incluída. Este é o padrão seguro.";
 "settings.export_api_key_warning" = "Atenção: a chave API será guardada como texto simples no ficheiro JSON. Proteja este ficheiro e não o partilhe.";
 "settings.imported" = "As definições e conversas foram importadas.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Abrir imagens captadas";
 "capture.open_error" = "Não foi possível abrir ou alterar a pasta de captura.";
 "capture.empty" = "Não há imagens captadas.";
+"whats_new.automatic_light" = "A lanterna pode ligar-se automaticamente durante uma chamada quando a imagem da câmara traseira fica muito escura.";
+"live_model" = "Modelo de conversação em direto";
+"switch_model" = "Mudar de modelo";
+"model_switched" = "Modelo alterado";
+"allow_openai_search" = "Permitir Pesquisa OpenAI";
+"settings.version" = "Está a usar a versão %@.";
+"openai_api_key" = "Chave API (OpenAI)";
+"settings.key_use" = "Utilizar esta chave";
+"call.options" = "Mais controlos de conversa";
+"release_notes" = "O Proactiview agora inclui GPT-Live-1.2 da OpenAI, além de Gemini 4 Live, para conversas em direto com voz e câmara.\n\nCom as duas chaves guardadas, pode trocar de modelo durante uma conversa. Quando o saldo da API do fornecedor ativo se esgota, o Proactiview muda automaticamente para o outro modelo.\n\nCorreções de erros em várias partes da aplicação.";
+"welcome.description" = "Converse em direto com Gemini 4 Live ou GPT-Live-1.2 e ouça descrições do que a câmara vê.";

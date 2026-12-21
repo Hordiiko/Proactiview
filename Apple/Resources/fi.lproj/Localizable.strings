@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Keskustele Gemini:n kanssa ja kuule kuvauksia merkittävistä muutoksista kamerakuvassa.";
 "home.no_key" = "Tallenna Gemini API -avain ensin asetuksiin.";
-"settings.api_key" = "Gemini API avain";
+"settings.api_key" = "API avain (Gemini)";
 "settings.save_key" = "Tallenna API-avain";
 "settings.key_saved" = "API-avain on tallennettu turvallisesti Keychain-kansioon.";
 "history.empty" = "Sinulla ei ole vielä tallennettuja keskusteluja.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Salli Proactiview:n lisätä valokuvia asetuksissa.";
 "call.light_disable" = "Sammuta taskulamppu";
 "call.light_enable" = "Kytke taskulamppu päälle";
-"call.transcript_hide" = "Piilota transkriptio";
-"call.transcript_show" = "Näytä transkriptio";
+"call.transcript_hide" = "Piilota live-transkriptio";
+"call.transcript_show" = "Näytä suora transkriptio";
 "state.enabled_masculine" = "Päällä";
 "state.enabled_feminine" = "Päällä";
 "state.disabled_feminine" = "Pois";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Tiedot ja varmuuskopiointi";
 "settings.import" = "Tuo asetukset ja keskustelut JSON:stä";
 "settings.export" = "Vie asetukset ja keskustelut JSON:hen";
-"settings.export_api_key" = "Sisällytä vientiin API-avain";
+"settings.export_api_key" = "Sisällytä API-avaimet";
 "settings.export_api_key_safe" = "API-avain ei sisälly toimitukseen. Tämä on turvallinen oletus.";
 "settings.export_api_key_warning" = "Varoitus: API-avain tallennetaan pelkkänä tekstinä JSON-tiedostoon. Suojaa tämä tiedosto äläkä jaa sitä.";
 "settings.imported" = "Asetukset ja keskustelut tuotiin.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Avaa otetut kuvat";
 "capture.open_error" = "Sieppauskansiota ei voitu avata tai muuttaa.";
 "capture.empty" = "Ei otettuja kuvia.";
+"whats_new.automatic_light" = "Taskulamppu voi syttyä automaattisesti puhelun aikana, kun takakameran kuva pimenee voimakkaasti.";
+"live_model" = "Reaaliaikaisen keskustelun malli";
+"switch_model" = "Vaihda mallia";
+"model_switched" = "Malli vaihdettu";
+"allow_openai_search" = "Salli OpenAI-haku";
+"settings.version" = "Käytät versiota %@.";
+"openai_api_key" = "API avain (OpenAI)";
+"settings.key_use" = "Käytä tätä avainta";
+"call.options" = "Lisää keskustelun ohjausta";
+"release_notes" = "Proactiview tukee nyt Gemini 4 Liven lisäksi OpenAI:n GPT-Live-1.2:ta reaaliaikaisissa ääni- ja kamerakeskusteluissa.\n\nKun molemmat avaimet on tallennettu, voit vaihtaa mallia kesken puhelun. Kun nykyisen palveluntarjoajan API-saldo loppuu, Proactiview vaihtaa automaattisesti toiseen malliin.\n\nVirhekorjauksia sovelluksen eri osiin.";
+"welcome.description" = "Keskustele reaaliajassa Gemini 4 Liven tai GPT-Live-1.2:n kanssa ja kuuntele kuvauksia siitä, mitä kamera näkee.";

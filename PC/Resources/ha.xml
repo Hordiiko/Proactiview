@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Yi magana da Gemini kuma bari ya bayyana canje-canje masu amfani a kallon kyamara.</string>
     <string name="start_call">Fara tattaunawa</string>
-    <string name="shortcut_short">Yi magana da Gemini</string>
+    <string name="shortcut_short">Fara tattaunawa</string>
     <string name="settings">Saituna</string>
     <string name="voice_heading">Muryar mataimaka</string>
     <string name="voice_button">Zaɓi murya ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Bada izinin Bincike na Google</string>
     <string name="api_settings">Maɓallin API</string>
     <string name="key_missing">Shigar da maɓallin Gemini API don fara magana.</string>
-    <string name="key_field">Maɓallin Gemini API</string>
+    <string name="key_field">Maɓallin API (Gemini)</string>
     <string name="key_paste">Manna maɓalli daga allo</string>
     <string name="key_pasted">Maɓalli ya liƙa. Zaɓi Ajiye maɓalli don kiyaye shi.</string>
     <string name="key_clipboard_error">Babu maɓallin API a cikin allo. Kwafi maɓallin daga Google AI Studio kuma a sake gwadawa.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">An ajiye muryar mataimakin.</string>
     <string name="settings_saved">Ajiye saituna.</string>
     <string name="welcome_title">Barka da zuwa Proactiview</string>
-    <string name="welcome_description">Proactiview yana haɗa ku zuwa Gemini 4 Live. Tare da Bidiyo mai Tsara, Gemini na iya yin magana lokacin da ya lura da canji mai amfani a kallon kamara ko da ba ku yi tambaya ba. Shigar da maɓallin Gemini API don farawa.</string>
+    <string name="welcome_description">Yi hira kai tsaye da Gemini 4 Live ko GPT-Live-1.2, ka saurari bayanin abin da kyamara take gani.</string>
     <string name="backup_heading">Ajiyayyen bayanai</string>
     <string name="backup_notice">Kuna iya shigo da fitar da fayil mai ɗauke da tarihin tattaunawar ku da saitunan app.</string>
     <string name="backup_import">Shigo tarihi da saituna</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Maɓallin rubutu</string>
     <string name="settings_unsaved">Ajiye canje-canje zuwa saitunan?</string>
     <string name="settings_discard">Yi watsi da canje-canje</string>
-    <string name="backup_include_api_key">Haɗa maɓallin API</string>
+    <string name="backup_include_api_key">Haɗa maɓallan API</string>
     <string name="call_photo">Ɗauki hoto</string>
     <string name="call_photo_failed">An kasa ɗaukar hoton.</string>
     <string name="call_shortcut_photo_global">Bada damar gajeriyar hanyar hoto yayin da wani app ke aiki</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Me ke faruwa</string>
     <string name="whats_new_version">Menene sabo a cikin {0}</string>
     <string name="help_voice_examples">"Karshen wannan kiran."&#10;"Dauki hoto yanzu."&#10;"Ɗauki hoto lokacin da gaba ɗaya fuskata ke cikin firam."&#10;"Dauki screenshot."&#10;"Fada min lokacin da allon ya haskaka."&#10;"Bincika gidan yanar gizon inda zan iya siyan wani abu kamar wannan."</string>
-    <string name="release_notes">Saituna yanzu sun haɗa da Bada izinin Bincike na Google. Kashe wannan zaɓi na iya taimaka muku karɓar amsoshi cikin sauri a cikin sabbin tattaunawa.</string>
-    <string name="call_message">Sako zuwa Gemini</string>
+    <string name="release_notes">Yanzu Proactiview yana tallafa wa GPT-Live-1.2 na OpenAI tare da Gemini 4 Live don hira kai tsaye da murya da kyamara.&#10;&#10;Idan ka adana maɓallan biyu, za ka iya canza samfuri yayin hira. Idan kuɗin API na mai bayar da sabis na yanzu ya ƙare, Proactiview zai koma ɗayan samfurin da kansa.&#10;&#10;An gyara kurakurai a sassa daban-daban na manhajar.</string>
+    <string name="call_message">Saƙo</string>
     <string name="call_message_send">Aika</string>
     <string name="call_message_error">Ba a iya aika saƙon ba.</string>
     <string name="call_disable_media">Kashe makirufo da bidiyo</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Wanda ya kirkira: {0}</string>
     <string name="settings_email_label">Imel:</string>
     <string name="settings_email_error">An kasa buɗe app ɗin imel.</string>
+    <string name="live_model">Samfurin tattaunawa kai tsaye</string>
+    <string name="openai_runtime_required">Shigar da Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Canja samfuri</string>
+    <string name="model_switched">An canja samfurin</string>
+    <string name="allow_openai_search">Bada izinin Bincike na OpenAI</string>
 </resources>

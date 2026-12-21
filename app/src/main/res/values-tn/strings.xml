@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Bua le Gemini mme o e letle go tlhalosa diphetogo tse di mosola mo ponong ya khamera.</string>
     <string name="start_call">Simolola motlotlo</string>
-    <string name="shortcut_short">Bua le Gemini</string>
+    <string name="shortcut_short">Simolola motlotlo</string>
     <string name="settings">Diseting</string>
     <string name="voice_heading">Lentswe la mothusi</string>
     <string name="voice_button">Tlhopha lentswe (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Letla Patlo ya Google</string>
     <string name="api_settings">Senotlolo sa API</string>
     <string name="key_missing">Tsenya konopo ya Gemini API go simolola motlotlo.</string>
-    <string name="key_field">Senotlolo sa Gemini API</string>
+    <string name="key_field">Senotlolo sa API (Gemini)</string>
     <string name="key_paste">Kgomaretsa senotlolo go tswa mo lebokosong la peeletso</string>
-    <string name="key_pasted">Senotlolo se kgomareditswe. Tlhopha konopo ya Boloka go e boloka.</string>
+    <string name="key_pasted">Senotlolo se kgomareditswe.</string>
+    <string name="use_api_key">Dirisa senotlolo seno</string>
     <string name="key_clipboard_error">Ga go na selotlolo sa API mo lebokosong la go tshwara. Kopolola senotlolo go tswa mo Google AI Studio mme o leke gape.</string>
     <string name="key_remove">Tlosa senotlolo se se bolokilweng</string>
     <string name="key_invalid">Tsenya senotlolo sa Gemini API se se dirang kwantle ga diphatlha.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Diseting di bolokilwe.</string>
     <string name="settings_save_error">Ga e kgone go boloka diseting.</string>
     <string name="welcome_title">O amogetswe mo Proactiview</string>
-    <string name="welcome_description">Proactiview e go golaganya le Gemini 4 Tshela. Ka Proactive Video, Gemini e ka bua fa e lemoga phetogo e e mosola mo ponong ya khamera le fa o sa botsa potso. Tsenya senotlolo sa gago sa Gemini API go simolola.</string>
+    <string name="welcome_description">Bua ka tlhamalalo le Gemini 4 Live kgotsa GPT-Live-1.2 mme o reetse tlhaloso ya se khamera e se bonang.</string>
     <string name="backup_heading">Bekapo ya tshedimosetso</string>
     <string name="backup_notice">O ka reka le go romela ntle faele e e nang le hisitori ya motlotlo wa gago le diseting tsa tiriswa.</string>
     <string name="backup_import">Hisitori ya thomeloteng le diseting</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Kwa tlase</string>
     <string name="shake_sensitivity_standard">Mokgele</string>
     <string name="shake_sensitivity_high">Kwa godimo</string>
-    <string name="backup_include_api_key">Akaretsa senotlolo sa API</string>
+    <string name="backup_include_api_key">Akaretsa dilotlolo tsa API</string>
     <string name="shake_sensitivity_hide">Fitlha bosisi jwa go roroma</string>
     <string name="open_conversation">Go simolola motlotlo</string>
     <string name="call_photo">Tsaya senepe</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Pegelo ga e a kgona go romelwa. Tlhola kgolagano ya gago o bo o leka gape.</string>
     <string name="report_unavailable">Go bega ga go yo ka nakwana mo kagong eno.</string>
     <string name="report_reason_required">Tlhopha lebaka.</string>
+    <string name="live_model">Sekao sa puisano ya ka tlhamalalo</string>
+    <string name="switch_model">Fetola sekao</string>
+    <string name="model_switched">Sekao se fetotswe</string>
+    <string name="allow_openai_search">Letla Patlo ya OpenAI</string>
 </resources>

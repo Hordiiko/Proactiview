@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Gemini bilen gürleşiň we kamera şekilindäki manyly üýtgeşmeleriň beýanyny diňläň.";
 "home.no_key" = "Gemini API açaryňyzy ilki Sazlamalarda ýazdyryň.";
-"settings.api_key" = "Gemini API açary";
+"settings.api_key" = "API açary (Gemini)";
 "settings.save_key" = "API düwmesini ýazdyryň";
 "settings.key_saved" = "API açary Keychain-de ygtybarly saklandy.";
 "history.empty" = "Entek ýatda saklanan gepleşikleriňiz ýok.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Proactiview-a Sazlamalara suratlar goşmaga rugsat beriň.";
 "call.light_disable" = "Elçyrany öçüriň";
 "call.light_enable" = "Elçyrany ýakyň";
-"call.transcript_hide" = "Transkripsiýany gizläň";
-"call.transcript_show" = "Transkripsiýany görkez";
+"call.transcript_hide" = "Göni ýazgylary gizläň";
+"call.transcript_show" = "Göni transkripsiýany görkez";
 "state.enabled_masculine" = "Işlediň";
 "state.enabled_feminine" = "Işlediň";
 "state.disabled_feminine" = "Öçürilen";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Maglumatlar we ätiýaçlyk nusga";
 "settings.import" = "JSON-den sazlamalary we gepleşikleri import ediň";
 "settings.export" = "Sazlamalary we gepleşikleri JSON-a eksport ediň";
-"settings.export_api_key" = "Eksportda API açaryny goşuň";
+"settings.export_api_key" = "API açarlaryny goş";
 "settings.export_api_key_safe" = "API açary goşulmaz. Bu ygtybarly başlangyç.";
 "settings.export_api_key_warning" = "Duýduryş: API açary JSON faýlynda açyk tekst hökmünde saklanar. Bu faýly goraň we paýlaşmaň.";
 "settings.imported" = "Sazlamalar we gepleşikler import edildi.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Surata alnan suratlary açyň";
 "capture.open_error" = "Surata almak bukjasyny açyp ýa-da üýtgedip bolmady.";
 "capture.empty" = "Surata düşürilen şekil ýok.";
+"whats_new.automatic_light" = "Jaň wagty yzky kameranyň şekili gaty garaňky bolsa, çyra awtomatik ýanyp biler.";
+"live_model" = "Göni söhbetdeşlik modeli";
+"switch_model" = "Modeli çalyş";
+"model_switched" = "Model çalşyldy";
+"allow_openai_search" = "OpenAI gözlegine rugsat beriň";
+"settings.version" = "%@ wersiýasyny ulanýarsyňyz.";
+"openai_api_key" = "API açary (OpenAI)";
+"settings.key_use" = "Şu açary ulan";
+"call.options" = "Has köp gepleşik dolandyryşlary";
+"release_notes" = "Proactiview indi ses we kamera arkaly göni söhbetdeşlik üçin Gemini 4 Live bilen birlikde OpenAI-iň GPT-Live-1.2 modelini hem goldaýar.\n\nIki açar hem saklanan bolsa, söhbetdeşlik wagtynda modeli çalşyp bilersiňiz. Häzirki üpjün edijiniň API karzy gutaranda, Proactiview awtomatik usulda beýleki modele geçýär.\n\nProgrammanyň dürli böleklerindäki ýalňyşlar düzedildi.";
+"welcome.description" = "Gemini 4 Live ýa-da GPT-Live-1.2 bilen göni gürleşiň we kameranyň görýän zatlarynyň düşündirişini diňläň.";

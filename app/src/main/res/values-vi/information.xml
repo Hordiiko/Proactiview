@@ -11,7 +11,7 @@
     <string name="help_voice">Lệnh thoại trong khi gọi</string>
     <string name="help_voice_examples">“Kết thúc cuộc gọi này.”\n“Chụp ảnh ngay bây giờ.”\n“Chụp ảnh khi cả khuôn mặt tôi nằm trong khung hình.”\n“Chụp ảnh màn hình.”\n“Báo cho tôi khi màn hình sáng lên.”\n“Tìm trên mạng xem tôi có thể mua đồ tương tự ở đâu.”</string>
     <string name="help_voice_light">“Bật đèn pin lên.”\n“Tắt đèn pin đi.”</string>
-    <string name="release_notes">Cài đặt được lưu tự động. Mở ảnh đã chụp từ màn hình chính.</string>
+    <string name="release_notes">Proactiview hiện hỗ trợ GPT-Live-1.2 của OpenAI bên cạnh Gemini 4 Live để trò chuyện trực tiếp bằng giọng nói và camera.\n\nSau khi lưu cả hai khóa, bạn có thể đổi mô hình giữa cuộc trò chuyện. Khi hết số dư API ở nhà cung cấp đang dùng, Proactiview sẽ tự động chuyển sang mô hình còn lại.\n\nĐã sửa lỗi ở nhiều phần của ứng dụng.</string>
     <string name="call_message_open">Viết tin nhắn</string>
     <string name="call_message">Tin nhắn tới Gemini</string>
     <string name="call_message_send">Gửi</string>

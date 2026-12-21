@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Discutați cu Gemini și auziți descrieri ale modificărilor semnificative ale imaginii camerei.";
 "home.no_key" = "Salvați mai întâi cheia Gemini API în Setări.";
-"settings.api_key" = "Gemini API cheie";
+"settings.api_key" = "Cheie API (Gemini)";
 "settings.save_key" = "Salvați cheia API";
 "settings.key_saved" = "Cheia API a fost salvată în siguranță în Keychain.";
 "history.empty" = "Nu aveți încă conversații salvate.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Permiteți lui Proactiview să adauge fotografii în Setări.";
 "call.light_disable" = "Oprește lanterna";
 "call.light_enable" = "Porniți lanterna";
-"call.transcript_hide" = "Ascunde transcrierea";
-"call.transcript_show" = "Arată transcrierea";
+"call.transcript_hide" = "Ascunde transcrierea live";
+"call.transcript_show" = "Afișează transcrierea live";
 "state.enabled_masculine" = "Pe";
 "state.enabled_feminine" = "Pe";
 "state.disabled_feminine" = "Oprit";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Date și backup";
 "settings.import" = "Importă setări și conversații din JSON";
 "settings.export" = "Exportați setările și conversațiile în JSON";
-"settings.export_api_key" = "Includeți cheia API în export";
+"settings.export_api_key" = "Include cheile API";
 "settings.export_api_key_safe" = "Cheia API nu va fi inclusă. Aceasta este implicită sigură.";
 "settings.export_api_key_warning" = "Atenție: cheia API va fi stocată ca text simplu în fișierul JSON. Protejați acest fișier și nu îl partajați.";
 "settings.imported" = "Setările și conversațiile au fost importate.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Deschideți imaginile capturate";
 "capture.open_error" = "Nu s-a putut deschide sau modifica folderul de captură.";
 "capture.empty" = "Nu există imagini capturate.";
+"whats_new.automatic_light" = "Lanterna se poate aprinde automat în timpul unui apel când imaginea de la camera din spate devine foarte întunecată.";
+"live_model" = "Model pentru conversații în direct";
+"switch_model" = "Schimbă modelul";
+"model_switched" = "Modelul a fost schimbat";
+"allow_openai_search" = "Permite căutarea OpenAI";
+"settings.version" = "Utilizați versiunea %@.";
+"openai_api_key" = "Cheie API (OpenAI)";
+"settings.key_use" = "Folosește această cheie";
+"call.options" = "Mai multe controale pentru conversație";
+"release_notes" = "Proactiview acceptă acum și GPT-Live-1.2 de la OpenAI, pe lângă Gemini 4 Live, pentru conversații în timp real cu voce și cameră.\n\nDupă ce salvezi ambele chei, poți schimba modelul în timpul conversației. Când se epuizează creditul API la furnizorul activ, Proactiview trece automat la celălalt model.\n\nAu fost corectate erori în mai multe părți ale aplicației.";
+"welcome.description" = "Vorbește în timp real cu Gemini 4 Live sau GPT-Live-1.2 și ascultă descrieri ale lucrurilor pe care le vede camera.";

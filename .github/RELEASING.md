@@ -9,24 +9,28 @@ Production store releases remain manual. A version tag distributes test builds, 
 3. Create and push one annotated tag:
 
    ```text
-   git tag -a v4.4 -m "Release 4.4"
-   git push origin v4.4
+   git tag -a v4.5 -m "Release 4.5"
+   git push origin v4.5
    ```
 
 4. Monitor `Publish Android internal test`, `Publish Apple TestFlight`, `Create GitHub release`, and the platform quality workflows.
-5. Download the unsigned `Proactiview-Android-GitHub-unsigned` artifact from the release workflow and sign it with the existing GitHub APK signing key. Verify that its package is `pl.proactivelive.app.github`, that its version code is newer than the previous GitHub APK, and that its signing certificate matches the previous GitHub testing release. Attach it as `Proactiview-Android-GitHub.apk`.
+5. Download the `Proactiview-Android-unsigned` artifact from the GitHub release workflow and sign it with the original GitHub APK signing key. Verify its package `pl.proactivelive.app`, version, and signing certificate against a release from the same signing channel, such as the GitHub APK in 4.4. Attach it as `Proactiview-Android.apk`.
 6. Verify that the draft contains the signed APK, the portable Windows ZIP, and the Windows installer. Publish the release and mark it as latest.
 7. Test the delivered Android, iOS, macOS, and Windows builds.
 8. Promote builds to production only after a separate manual approval in each store.
 
 The tag supplies the shared public version and release notes. Build numbers remain unique per workflow run.
 
-The GitHub APK is a separate testing application named `Proactiview – wersja testowa`. It can be installed alongside the Google Play application and must never use the Google Play package name or replace a store installation.
+GitHub and Google Play use `pl.proactivelive.app` with separate signing certificates. Android allows one installation of this package. Moving between APKs with different signing certificates requires exporting app data and reinstalling.
+
+## Apple releases
+
+`Publish Apple TestFlight` archives the shared iPhone and iPad app and the separate macOS app. The workflow uploads both builds to App Store Connect and assigns them to the configured TestFlight groups after processing. External testing follows Apple’s beta review process. Track the upload and build number in the workflow summary. [Apple’s TestFlight guidance](https://developer.apple.com/testflight/) · [TestFlight publishing workflow](https://github.com/paoscripts/Proactiview/actions/workflows/apple-testflight.yml)
 
 ## Recovery
 
 - Re-running a tagged workflow keeps the same public version and creates a new store build number.
-- The GitHub Release workflow updates an existing release and replaces its Windows downloads. To rebuild Windows packaging from an existing tag using the current workflow, run it manually with that tag and select Windows only.
+- Run the GitHub Release workflow manually with an existing tag and select Android only to build the unsigned APK. Select Windows only to rebuild and replace the Windows downloads.
 - Failed workflows create one deduplicated GitHub issue. A later successful run closes it automatically.
 - Do not delete and recreate a public version tag after customers or testers have received it. Create a patch version instead.
 

@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Gemini-നോട് സംസാരിക്കുകയും ക്യാമറ കാഴ്ചയിലെ ഉപയോഗപ്രദമായ മാറ്റങ്ങൾ വിവരിക്കാൻ അനുവദിക്കുകയും ചെയ്യുക.</string>
     <string name="start_call">സംഭാഷണം ആരംഭിക്കുക</string>
-    <string name="shortcut_short">Gemini-നോട് സംസാരിക്കുക</string>
+    <string name="shortcut_short">സംഭാഷണം ആരംഭിക്കുക</string>
     <string name="settings">ക്രമീകരണങ്ങൾ</string>
     <string name="voice_heading">അസിസ്റ്റൻ്റ് ശബ്ദം</string>
     <string name="voice_button">ശബ്ദം തിരഞ്ഞെടുക്കുക ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google തിരയൽ അനുവദിക്കുക</string>
     <string name="api_settings">API കീ</string>
     <string name="key_missing">ഒരു സംഭാഷണം ആരംഭിക്കാൻ Gemini API കീ നൽകുക.</string>
-    <string name="key_field">Gemini API കീ</string>
+    <string name="key_field">API കീ (Gemini)</string>
     <string name="key_paste">ക്ലിപ്പ്ബോർഡിൽ നിന്ന് കീ ഒട്ടിക്കുക</string>
     <string name="key_pasted">കീ ഒട്ടിച്ചു. സൂക്ഷിക്കാൻ സംരക്ഷിക്കുക കീ തിരഞ്ഞെടുക്കുക.</string>
     <string name="key_clipboard_error">ക്ലിപ്പ്ബോർഡിൽ API കീ ഇല്ല. Google AI Studio-ൽ നിന്ന് കീ പകർത്തി വീണ്ടും ശ്രമിക്കുക.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">അസിസ്റ്റൻ്റ് ശബ്ദം സംരക്ഷിച്ചു.</string>
     <string name="settings_saved">ക്രമീകരണങ്ങൾ സംരക്ഷിച്ചു.</string>
     <string name="welcome_title">Proactiview-ലേക്ക് സ്വാഗതം</string>
-    <string name="welcome_description">Proactiview നിങ്ങളെ Gemini 4 ലൈവിലേക്ക് ബന്ധിപ്പിക്കുന്നു. പ്രോആക്ടീവ് വീഡിയോ ഉപയോഗിച്ച്, നിങ്ങൾ ഒരു ചോദ്യം ചോദിച്ചില്ലെങ്കിലും ക്യാമറ കാഴ്ചയിൽ ഉപയോഗപ്രദമായ മാറ്റം കാണുമ്പോൾ Gemini-ന് സംസാരിക്കാനാകും. ആരംഭിക്കുന്നതിന് നിങ്ങളുടെ Gemini API കീ നൽകുക.</string>
+    <string name="welcome_description">Gemini 4 Live അല്ലെങ്കിൽ GPT-Live-1.2-മായി തത്സമയം സംസാരിക്കുകയും ക്യാമറ കാണുന്നതിന്റെ വിവരണം കേൾക്കുകയും ചെയ്യൂ.</string>
     <string name="backup_heading">ഡാറ്റ ബാക്കപ്പ്</string>
     <string name="backup_notice">നിങ്ങളുടെ സംഭാഷണ ചരിത്രവും ആപ്പ് ക്രമീകരണങ്ങളും അടങ്ങിയ ഒരു ഫയൽ നിങ്ങൾക്ക് ഇറക്കുമതി ചെയ്യാനും കയറ്റുമതി ചെയ്യാനും കഴിയും.</string>
     <string name="backup_import">ചരിത്രവും ക്രമീകരണങ്ങളും ഇറക്കുമതി ചെയ്യുക</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">വിരാമചിഹ്ന കീ</string>
     <string name="settings_unsaved">ക്രമീകരണങ്ങളിൽ മാറ്റങ്ങൾ സംരക്ഷിക്കണോ?</string>
     <string name="settings_discard">മാറ്റങ്ങൾ നിരസിക്കുക</string>
-    <string name="backup_include_api_key">API കീ ഉൾപ്പെടുത്തുക</string>
+    <string name="backup_include_api_key">API കീകൾ ഉൾപ്പെടുത്തുക</string>
     <string name="call_photo">ഫോട്ടോ എടുക്കുക</string>
     <string name="call_photo_failed">ഫോട്ടോ എടുക്കാൻ കഴിഞ്ഞില്ല.</string>
     <string name="call_shortcut_photo_global">മറ്റൊരു ആപ്പ് സജീവമായിരിക്കുമ്പോൾ ഫോട്ടോ കുറുക്കുവഴി അനുവദിക്കുക</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">പുതിയതെന്താണ്</string>
     <string name="whats_new_version">{0}-ൽ എന്താണ് പുതിയത്</string>
     <string name="help_voice_examples">"ഈ കോൾ അവസാനിപ്പിക്കുക."&#10;"ഇപ്പോൾ ഒരു ഫോട്ടോ എടുക്കൂ."&#10;"എൻ്റെ മുഖം മുഴുവൻ ഫ്രെയിമിൽ ആയിരിക്കുമ്പോൾ ഒരു ഫോട്ടോ എടുക്കുക."&#10;"ഒരു സ്ക്രീൻഷോട്ട് എടുക്കുക."&#10;"സ്ക്രീൻ പ്രകാശിക്കുമ്പോൾ എന്നോട് പറയൂ."&#10;"ഇതുപോലുള്ള എന്തെങ്കിലും എനിക്ക് എവിടെ നിന്ന് വാങ്ങാൻ കഴിയുമെന്ന് വെബിൽ തിരയുക."</string>
-    <string name="release_notes">ക്രമീകരണങ്ങളിൽ ഇപ്പോൾ Google തിരയൽ അനുവദിക്കുക ഉൾപ്പെടുന്നു. ഈ ഓപ്‌ഷൻ ഓഫാക്കുന്നത് പുതിയ സംഭാഷണങ്ങളിൽ മറുപടികൾ വേഗത്തിൽ സ്വീകരിക്കാൻ നിങ്ങളെ സഹായിച്ചേക്കാം.</string>
-    <string name="call_message">Gemini എന്നതിലേക്കുള്ള സന്ദേശം</string>
+    <string name="release_notes">ശബ്ദവും ക്യാമറയും ഉപയോഗിച്ചുള്ള തത്സമയ സംഭാഷണങ്ങൾക്കായി Proactiview ഇപ്പോൾ Gemini 4 Live-നൊപ്പം OpenAI-യുടെ GPT-Live-1.2-ഉം പിന്തുണയ്ക്കുന്നു.&#10;&#10;രണ്ട് കീകളും സംരക്ഷിച്ചാൽ സംഭാഷണത്തിനിടെ മോഡൽ മാറ്റാം. നിലവിലെ ദാതാവിന്റെ API ക്രെഡിറ്റ് തീർന്നാൽ Proactiview സ്വയമേവ മറ്റേ മോഡലിലേക്ക് മാറും.&#10;&#10;ആപ്പിന്റെ വിവിധ ഭാഗങ്ങളിലെ പിഴവുകൾ പരിഹരിച്ചു.</string>
+    <string name="call_message">സന്ദേശം</string>
     <string name="call_message_send">അയക്കുക</string>
     <string name="call_message_error">സന്ദേശം അയയ്ക്കാൻ കഴിഞ്ഞില്ല.</string>
     <string name="call_disable_media">മൈക്രോഫോണും വീഡിയോയും ഓഫാക്കുക</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">സൃഷ്ടിച്ചത്: {0}</string>
     <string name="settings_email_label">ഇമെയിൽ:</string>
     <string name="settings_email_error">ഒരു ഇമെയിൽ ആപ്പ് തുറക്കാൻ കഴിഞ്ഞില്ല.</string>
+    <string name="live_model">തത്സമയ സംഭാഷണ മോഡൽ</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime ഇൻസ്റ്റാൾ ചെയ്യുക.</string>
+    <string name="switch_model">മോഡൽ മാറ്റുക</string>
+    <string name="model_switched">മോഡൽ മാറ്റി</string>
+    <string name="allow_openai_search">OpenAI തിരയൽ അനുവദിക്കുക</string>
 </resources>

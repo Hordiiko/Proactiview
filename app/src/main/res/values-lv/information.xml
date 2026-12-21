@@ -11,7 +11,7 @@
     <string name="help_voice">Balss komandas sarunas laikā</string>
     <string name="help_voice_examples">“Pabeidz zvanu.”\n“Nofotografē tagad.”\n“Nofotografē, kad visa mana seja būs kadrā.”\n“Uzņem ekrānuzņēmumu.”\n“Pasaki, kad ekrāns iedegsies.”\n“Sameklē internetā, kur es varu nopirkt kaut ko līdzīgu.”</string>
     <string name="help_voice_light">“Ieslēdz lukturīti.”\n“Izslēdz lukturīti.”</string>
-    <string name="release_notes">Iestatījumi tiek saglabāti automātiski. Atveriet uzņemtos attēlus sākuma ekrānā.</string>
+    <string name="release_notes">Proactiview tagad līdzās Gemini 4 Live atbalsta arī OpenAI GPT-Live-1.2 tiešām sarunām ar balsi un kameru.\n\nKad abas atslēgas ir saglabātas, vari sarunas laikā pārslēgt modeli. Kad beidzas aktīvā pakalpojuma sniedzēja API kredīts, Proactiview automātiski pārslēdzas uz otru modeli.\n\nIzlabotas kļūdas dažādās lietotnes daļās.</string>
     <string name="call_message_open">Uzrakstiet ziņu</string>
     <string name="call_message">Ziņojums Gemini</string>
     <string name="call_message_send">Sūtīt</string>

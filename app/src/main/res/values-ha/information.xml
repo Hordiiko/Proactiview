@@ -11,7 +11,7 @@
     <string name="help_voice">Umarnin murya yayin kira</string>
     <string name="help_voice_examples">\"Karshen wannan kiran.\"\n\"Dauki hoto yanzu.\"\n\"Ɗauki hoto lokacin da gaba ɗaya fuskata ke cikin firam.\"\n\"Dauki screenshot.\"\n\"Fada min lokacin da allon ya haskaka.\"\n\"Bincika gidan yanar gizon inda zan iya siyan wani abu kamar wannan.\"</string>
     <string name="help_voice_light">\"Kuna walƙiya.\"\n\"A kashe tocila.\"</string>
-    <string name="release_notes">Ana adana saituna ta atomatik. Buɗe hotunan da aka ɗauka daga babban allo.</string>
+    <string name="release_notes">Yanzu Proactiview yana tallafa wa GPT-Live-1.2 na OpenAI tare da Gemini 4 Live don hira kai tsaye da murya da kyamara.\n\nIdan ka adana maɓallan biyu, za ka iya canza samfuri yayin hira. Idan kuɗin API na mai bayar da sabis na yanzu ya ƙare, Proactiview zai koma ɗayan samfurin da kansa.\n\nAn gyara kurakurai a sassa daban-daban na manhajar.</string>
     <string name="call_message_open">Rubuta sako</string>
     <string name="call_message">Sako zuwa Gemini</string>
     <string name="call_message_send">Aika</string>

@@ -11,7 +11,7 @@
     <string name="help_voice">Гласовне команде током позива</string>
     <string name="help_voice_examples">„Заврши позив.“\n„Сликај сада.“\n„Сликај кад ми цело лице буде у кадру.“\n„Направи снимак екрана.“\n„Јави ми кад се екран упали.“\n„Потражи на интернету где могу да купим нешто слично.“</string>
     <string name="help_voice_light">„Укључите батеријску лампу.“\n„Искључи батеријску лампу.“</string>
-    <string name="release_notes">Подешавања се чувају аутоматски. Отворите снимљене слике са почетног екрана.</string>
+    <string name="release_notes">Proactiview сада подржава и GPT-Live-1.2 компаније OpenAI, поред Gemini 4 Live, за разговоре уживо гласом и камером.\n\nАко су оба кључа сачувана, можете да промените модел усред разговора. Када се потроши API кредит тренутног пружаоца услуге, Proactiview аутоматски прелази на други модел.\n\nИсправљене су грешке у разним деловима апликације.</string>
     <string name="call_message_open">Напишите поруку</string>
     <string name="call_message">Порука за Gemini</string>
     <string name="call_message_send">Пошаљи</string>

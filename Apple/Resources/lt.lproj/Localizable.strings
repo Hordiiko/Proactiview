@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Kalbėkite su Gemini ir išgirskite reikšmingų fotoaparato vaizdo pokyčių aprašymus.";
 "home.no_key" = "Pirmiausia išsaugokite savo Gemini API raktą nustatymuose.";
-"settings.api_key" = "Gemini API raktas";
+"settings.api_key" = "API raktas (Gemini)";
 "settings.save_key" = "Išsaugokite API raktą";
 "settings.key_saved" = "Raktas API buvo saugiai išsaugotas Keychain.";
 "history.empty" = "Dar neturite išsaugotų pokalbių.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Leiskite Proactiview pridėti nuotraukų nustatymuose.";
 "call.light_disable" = "Išjunkite žibintuvėlį";
 "call.light_enable" = "Įjunkite žibintuvėlį";
-"call.transcript_hide" = "Slėpti nuorašą";
-"call.transcript_show" = "Rodyti stenogramą";
+"call.transcript_hide" = "Slėpti tiesioginę nuorašą";
+"call.transcript_show" = "Rodyti tiesioginį stenogramą";
 "state.enabled_masculine" = "Įjungta";
 "state.enabled_feminine" = "Įjungta";
 "state.disabled_feminine" = "Išjungta";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Duomenys ir atsarginė kopija";
 "settings.import" = "Importuokite nustatymus ir pokalbius iš JSON";
 "settings.export" = "Eksportuokite nustatymus ir pokalbius į JSON";
-"settings.export_api_key" = "Eksportuodami įtraukite API raktą";
+"settings.export_api_key" = "Įtraukti API raktus";
 "settings.export_api_key_safe" = "Raktas API nebus įtrauktas. Tai yra saugus numatytasis nustatymas.";
 "settings.export_api_key_warning" = "Įspėjimas: API raktas bus išsaugotas kaip paprastas tekstas JSON faile. Apsaugokite šį failą ir nesidalykite juo.";
 "settings.imported" = "Nustatymai ir pokalbiai buvo importuoti.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Atidarykite užfiksuotus vaizdus";
 "capture.open_error" = "Nepavyko atidaryti arba pakeisti fiksavimo aplanko.";
 "capture.empty" = "Nėra užfiksuotų vaizdų.";
+"whats_new.automatic_light" = "Pokalbio metu žibintuvėlis gali įsijungti automatiškai, kai galinės kameros vaizdas labai patamsėja.";
+"live_model" = "Pokalbių tiesiogiai modelis";
+"switch_model" = "Keisti modelį";
+"model_switched" = "Modelis pakeistas";
+"allow_openai_search" = "Leisti „OpenAI“ paiešką";
+"settings.version" = "Naudojate %@ versiją.";
+"openai_api_key" = "API raktas (OpenAI)";
+"settings.key_use" = "Naudoti šį raktą";
+"call.options" = "Daugiau pokalbio valdiklių";
+"release_notes" = "„Proactiview“ dabar palaiko ir „OpenAI“ GPT-Live-1.2, ir „Gemini 4 Live“ tiesioginiams pokalbiams balsu ir su kamera.\n\nIšsaugoję abu raktus galite pakeisti modelį pokalbio metu. Pasibaigus aktyvaus teikėjo API kreditui, „Proactiview“ automatiškai perjungia į kitą modelį.\n\nIštaisytos klaidos įvairiose programos dalyse.";
+"welcome.description" = "Tiesiogiai kalbėkitės su „Gemini 4 Live“ arba „GPT-Live-1.2“ ir klausykitės to, ką mato kamera, aprašymų.";

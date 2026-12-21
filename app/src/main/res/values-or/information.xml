@@ -11,7 +11,7 @@
     <string name="help_voice">କଲ୍ ସମୟରେ ଭଏସ୍ କମାଣ୍ଡ୍ |</string>
     <string name="help_voice_examples">ଏହି କଲ୍ ଶେଷ କର। ”\nବର୍ତ୍ତମାନ ଏକ ଫଟୋ ନିଅ। ”\nମୋର ପୁରା ଚେହେରା ଫ୍ରେମରେ ଥିବାବେଳେ ଏକ ଫଟୋ ନିଅ। ”\nଏକ ସ୍କ୍ରିନସଟ୍ ନିଅ। ”\nସ୍କ୍ରିନ୍ ଲାଇଟ୍ ହେବାବେଳେ ମୋତେ କୁହ। ”\nଯେଉଁଠାରେ ମୁଁ ଏହିପରି କିଛି କିଣି ପାରିବି ସେଥିପାଇଁ ୱେବକୁ ଖୋଜ। ”</string>
     <string name="help_voice_light">ଫ୍ଲାସ୍ ଲାଇଟ୍ ଟର୍ନ୍ ଅନ୍ କରନ୍ତୁ। ”\nଫ୍ଲାସ୍ ଲାଇଟ୍ ବନ୍ଦ କର। ”</string>
-    <string name="release_notes">ସେଟିଂସ୍ ସ୍ୱୟଂଚାଳିତ ଭାବେ ସେଭ୍ ହୁଏ। ଉଠାଯାଇଥିବା ଛବିଗୁଡ଼ିକୁ ହୋମ୍ ସ୍କ୍ରିନ୍‌ରୁ ଖୋଲନ୍ତୁ।</string>
+    <string name="release_notes">ସ୍ୱର ଓ କ୍ୟାମେରା ଜରିଆରେ ସିଧାସଳଖ କଥାବାର୍ତ୍ତା ପାଇଁ Proactiview ଏବେ Gemini 4 Live ସହିତ OpenAIର GPT-Live-1.2କୁ ମଧ୍ୟ ସମର୍ଥନ କରେ।\n\nଉଭୟ କି ସେଭ୍ ହୋଇଥିଲେ କଥାବାର୍ତ୍ତା ବେଳେ ମଡେଲ୍ ବଦଳାଇପାରିବେ। ବର୍ତ୍ତମାନର ସେବାଦାତାଙ୍କ API କ୍ରେଡିଟ୍ ସରିଗଲେ Proactiview ସ୍ୱୟଂଚାଳିତ ଭାବେ ଅନ୍ୟ ମଡେଲ୍‌କୁ ବଦଳେ।\n\nଆପ୍‌ର ବିଭିନ୍ନ ଅଂଶର ତ୍ରୁଟି ସୁଧାରାଯାଇଛି।</string>
     <string name="call_message_open">ଏକ ବାର୍ତ୍ତା ଲେଖନ୍ତୁ |</string>
     <string name="call_message">Gemini କୁ ବାର୍ତ୍ତା |</string>
     <string name="call_message_send">ପଠାନ୍ତୁ |</string>

@@ -3,7 +3,7 @@
     <string name="model_name" translatable="false">Gemini 4 Live</string>
     <string name="home_description">Talk to Gemini and let it describe useful changes in the camera view.</string>
     <string name="start_call">Start conversation</string>
-    <string name="shortcut_short">Talk to Gemini</string>
+    <string name="shortcut_short">Start conversation</string>
     <string name="settings">Settings</string>
     <string name="voice_heading">Assistant voice</string>
     <string name="voice_button">Choose voice (%1$s)</string>
@@ -15,9 +15,10 @@
     <string name="allow_google_search">Allow Google Search</string>
     <string name="api_settings">API key</string>
     <string name="key_missing">Enter a Gemini API key to start a conversation.</string>
-    <string name="key_field">Gemini API key</string>
+    <string name="key_field">API key (Gemini)</string>
     <string name="key_paste">Paste key from clipboard</string>
-    <string name="key_pasted">Key pasted. Select Save key to keep it.</string>
+    <string name="key_pasted">Key pasted.</string>
+    <string name="use_api_key">Use this key</string>
     <string name="key_clipboard_error">There is no API key in the clipboard. Copy the key from Google AI Studio and try again.</string>
     <string name="key_remove">Remove saved key</string>
     <string name="key_invalid">Enter a valid Gemini API key without spaces.</string>
@@ -83,7 +84,7 @@
     <string name="settings_saved">Settings saved.</string>
     <string name="settings_save_error">Could not save settings.</string>
     <string name="welcome_title">Welcome to Proactiview</string>
-    <string name="welcome_description">Proactiview connects you to Gemini 4 Live. With Proactive Video, Gemini can speak when it notices a useful change in the camera view even if you have not asked a question. Enter your Gemini API key to get started.</string>
+    <string name="welcome_description">Talk live with Gemini 4 Live or GPT-Live-1.2 and hear descriptions of what the camera sees. With Proactive Video, Gemini can tell you when it notices a useful change, even before you ask.</string>
     <string name="backup_heading">Data backup</string>
     <string name="backup_notice">You can import and export a file containing your conversation history and app settings.</string>
     <string name="backup_import">Import history and settings</string>
@@ -113,7 +114,7 @@
     <string name="shake_sensitivity_low">Low</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">High</string>
-    <string name="backup_include_api_key">Include the API key</string>
+    <string name="backup_include_api_key">Include API keys</string>
     <string name="shake_sensitivity_hide">Hide shake sensitivity</string>
     <string name="open_conversation">Open conversation</string>
     <string name="call_photo">Take photo</string>
@@ -158,4 +159,8 @@
     <string name="report_error">The report could not be sent. Check your connection and try again.</string>
     <string name="report_unavailable">Reporting is temporarily unavailable in this build.</string>
     <string name="report_reason_required">Choose a reason.</string>
+    <string name="live_model">Live conversation model</string>
+    <string name="switch_model">Switch model</string>
+    <string name="model_switched">Model switched</string>
+    <string name="allow_openai_search">Allow OpenAI web search</string>
 </resources>

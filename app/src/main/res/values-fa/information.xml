@@ -11,7 +11,7 @@
     <string name="help_voice">دستورات صوتی در حین تماس</string>
     <string name="help_voice_examples">«این تماس را تمام کن.»\n«الان عکس بگیر.»\n«وقتی تمام صورتم در کادر بود، عکس بگیر.»\n«از صفحه عکس بگیر.»\n«وقتی صفحه روشن شد، به من خبر بده.»\n«در اینترنت بگرد و ببین از کجا می‌توانم چیزی شبیه این بخرم.»</string>
     <string name="help_voice_light">\"چراغ قوه را روشن کنید.\"\n\"چراغ قوه را خاموش کن.\"</string>
-    <string name="release_notes">تنظیمات به‌طور خودکار ذخیره می‌شوند. تصاویر گرفته‌شده را از صفحه اصلی باز کنید.</string>
+    <string name="release_notes">Proactiview اکنون علاوه بر Gemini 4 Live از GPT-Live-1.2 شرکت OpenAI برای گفت‌وگوی زنده با صدا و دوربین پشتیبانی می‌کند.\n\nبا ذخیرهٔ هر دو کلید می‌توانید در حین مکالمه مدل را تغییر دهید. وقتی اعتبار API ارائه‌دهندهٔ فعلی تمام شود، Proactiview خودکار به مدل دیگر می‌رود.\n\nرفع خطاها در بخش‌های مختلف برنامه.</string>
     <string name="call_message_open">پیام بنویس</string>
     <string name="call_message">به Gemini پیام دهید</string>
     <string name="call_message_send">ارسال کنید</string>

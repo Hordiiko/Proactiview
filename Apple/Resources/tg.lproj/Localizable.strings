@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Бо Gemini сӯҳбат кунед ва тавсифи тағироти пурмазмунро дар тасвири камера бишнавед.";
 "home.no_key" = "Аввал калиди Gemini API-и худро дар Танзимот захира кунед.";
-"settings.api_key" = "Калиди Gemini API";
+"settings.api_key" = "Калиди API (Gemini)";
 "settings.save_key" = "Калиди API-ро захира кунед";
 "settings.key_saved" = "Калиди API дар Keychain бехатар захира карда шуд.";
 "history.empty" = "Шумо ҳоло ягон сӯҳбати захирашуда надоред.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Ба Proactiview иҷозат диҳед, ки дар Танзимот аксҳо илова кунад.";
 "call.light_disable" = "Дурахшро хомӯш кунед";
 "call.light_enable" = "Дурахшро фурӯзон кунед";
-"call.transcript_hide" = "Транскриптро пинҳон кунед";
-"call.transcript_show" = "Нишон додани транскрипт";
+"call.transcript_hide" = "Транскрипти зиндаро пинҳон кунед";
+"call.transcript_show" = "Транскрипти мустақимро нишон диҳед";
 "state.enabled_masculine" = "Фаъол";
 "state.enabled_feminine" = "Фаъол";
 "state.disabled_feminine" = "Хомӯш";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Маълумот ва нусхабардорӣ";
 "settings.import" = "Танзимотҳо ва сӯҳбатҳоро аз JSON ворид кунед";
 "settings.export" = "Танзимотҳо ва гуфтугӯҳоро ба JSON содир кунед";
-"settings.export_api_key" = "Калиди API -ро ба содирот дохил кунед";
+"settings.export_api_key" = "Калидҳои API-ро дохил кунед";
 "settings.export_api_key_safe" = "Калиди API дохил карда намешавад. Ин пешфарз бехатар аст.";
 "settings.export_api_key_warning" = "Огоҳӣ: калиди API ҳамчун матни оддӣ дар файли JSON нигоҳ дошта мешавад. Ин файлро муҳофизат кунед ва онро мубодила накунед.";
 "settings.imported" = "Танзимотҳо ва гуфтугӯҳо ворид карда шуданд.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Тасвирҳои гирифташударо кушоед";
 "capture.open_error" = "Папкаи сабтро кушодан ё тағир додан муяссар нашуд.";
 "capture.empty" = "Тасвирҳои гирифташуда нестанд.";
+"whats_new.automatic_light" = "Ҳангоми занг, агар тасвири камераи қафо хеле торик шавад, чароғ метавонад худкор фурӯзон шавад.";
+"live_model" = "Модели гуфтугӯи зинда";
+"switch_model" = "Иваз кардани модел";
+"model_switched" = "Модел иваз шуд";
+"allow_openai_search" = "Ҷустуҷӯи OpenAI-ро иҷозат диҳед";
+"settings.version" = "Шумо версияи %@-ро истифода мебаред.";
+"openai_api_key" = "Калиди API (OpenAI)";
+"settings.key_use" = "Ин калидро истифода баред";
+"call.options" = "Назорати бештари сӯҳбат";
+"release_notes" = "Proactiview ҳоло дар баробари Gemini 4 Live модели GPT-Live-1.2-и OpenAI-ро барои суҳбати мустақим бо овозу камера дастгирӣ мекунад.\n\nАгар ҳар ду калид захира шаванд, метавонед ҳангоми суҳбат моделро иваз кунед. Вақте қарзи API-и провайдери фаъол тамом мешавад, Proactiview худкор ба модели дигар мегузарад.\n\nХатоҳо дар бахшҳои гуногуни барнома ислоҳ шуданд.";
+"welcome.description" = "Бо Gemini 4 Live ё GPT-Live-1.2 мустақим суҳбат кунед ва шарҳи он чизеро, ки камера мебинад, гӯш кунед.";

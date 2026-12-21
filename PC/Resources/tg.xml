@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Бо Gemini сӯҳбат кунед ва бигзор он тағироти муфидро дар намуди камера тавсиф кунад.</string>
     <string name="start_call">Сӯҳбатро оғоз кунед</string>
-    <string name="shortcut_short">Бо Gemini сӯҳбат кунед</string>
+    <string name="shortcut_short">Сӯҳбатро оғоз кунед</string>
     <string name="settings">Танзимотҳо</string>
     <string name="voice_heading">Овози ёрдамчӣ</string>
     <string name="voice_button">Овозро интихоб кунед ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Ҷустуҷӯи Google-ро иҷозат диҳед</string>
     <string name="api_settings">Калиди API</string>
     <string name="key_missing">Барои оғози сӯҳбат калиди Gemini API -ро ворид кунед.</string>
-    <string name="key_field">Калиди Gemini API</string>
+    <string name="key_field">Калиди API (Gemini)</string>
     <string name="key_paste">Калидро аз буфер часбонед</string>
     <string name="key_pasted">Калид часбонда шуд. Барои нигоҳ доштани он калиди Захира -ро интихоб кунед.</string>
     <string name="key_clipboard_error">Дар буфер калиди API нест. Калидро аз Google AI Studio нусхабардорӣ кунед ва дубора кӯшиш кунед.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Овози ассистент захира карда шуд.</string>
     <string name="settings_saved">Танзимотҳо захира карда шуданд.</string>
     <string name="welcome_title">Хуш омадед ба Proactiview</string>
-    <string name="welcome_description">Proactiview шуморо ба Gemini 4 Live мепайвандад. Бо Video Proactive, Gemini метавонад ҳангоми пайхас кардани тағйироти муфид дар намуди камера ҳатто агар шумо саволе надиҳед, сухан гӯяд. Барои оғоз кардан калиди Gemini API-и худро ворид кунед.</string>
+    <string name="welcome_description">Бо Gemini 4 Live ё GPT-Live-1.2 мустақим суҳбат кунед ва шарҳи он чизеро, ки камера мебинад, гӯш кунед.</string>
     <string name="backup_heading">Нусхаи эҳтиётии маълумот</string>
     <string name="backup_notice">Шумо метавонед файлеро, ки таърихи сӯҳбат ва танзимоти барномаро дар бар мегирад, ворид ва содир кунед.</string>
     <string name="backup_import">Таърих ва танзимоти воридотӣ</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Калиди пунктуатсия</string>
     <string name="settings_unsaved">Тағиротро дар танзимот захира кунед?</string>
     <string name="settings_discard">Тағиротро партоед</string>
-    <string name="backup_include_api_key">Калиди API -ро дохил кунед</string>
+    <string name="backup_include_api_key">Калидҳои API-ро дохил кунед</string>
     <string name="call_photo">Сурат гиред</string>
     <string name="call_photo_failed">Акс гирифта натавонистам.</string>
     <string name="call_shortcut_photo_global">Ҳангоми фаъол будани як барномаи дигар ба миёнабури акс иҷозат диҳед</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Чӣ чизи нав</string>
     <string name="whats_new_version">Дар {0} чӣ нав аст</string>
     <string name="help_voice_examples">"Ин зангро хотима диҳед."&#10;"Ҳозир акс гиред."&#10;"Вақте ки тамоми чеҳраи ман дар чаҳорчӯба аст, акс гиред."&#10;"Скриншот гиред."&#10;"Ба ман бигӯед, ки экран кай фурӯзон мешавад."&#10;"Дар веб ҷустуҷӯ кунед, ки аз куҷо ман метавонам чунин чизе бихарам."</string>
-    <string name="release_notes">Танзимот ҳоло дар бар мегирад, ки Иҷозат ба Ҷустуҷӯи Google. Хомӯш кардани ин хосият метавонад ба шумо дар сӯҳбатҳои нав зудтар гирифтани ҷавобҳо кӯмак кунад.</string>
-    <string name="call_message">Паём ба Gemini</string>
+    <string name="release_notes">Proactiview ҳоло дар баробари Gemini 4 Live модели GPT-Live-1.2-и OpenAI-ро барои суҳбати мустақим бо овозу камера дастгирӣ мекунад.&#10;&#10;Агар ҳар ду калид захира шаванд, метавонед ҳангоми суҳбат моделро иваз кунед. Вақте қарзи API-и провайдери фаъол тамом мешавад, Proactiview худкор ба модели дигар мегузарад.&#10;&#10;Хатоҳо дар бахшҳои гуногуни барнома ислоҳ шуданд.</string>
+    <string name="call_message">Паём</string>
     <string name="call_message_send">Ирсол</string>
     <string name="call_message_error">Паём фиристода нашуд.</string>
     <string name="call_disable_media">Микрофон ва видеоро хомӯш кунед</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Муаллиф: {0}</string>
     <string name="settings_email_label">Почтаи электронӣ:</string>
     <string name="settings_email_error">Барномаи почтаи электрониро кушода натавонист.</string>
+    <string name="live_model">Модели гуфтугӯи зинда</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime-ро насб кунед.</string>
+    <string name="switch_model">Иваз кардани модел</string>
+    <string name="model_switched">Модел иваз шуд</string>
+    <string name="allow_openai_search">Ҷустуҷӯи OpenAI-ро иҷозат диҳед</string>
 </resources>

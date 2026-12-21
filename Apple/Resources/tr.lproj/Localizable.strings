@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Gemini ile konuşun ve kamera görüntüsündeki anlamlı değişikliklerin açıklamalarını dinleyin.";
 "home.no_key" = "Gemini API anahtarınızı önce Ayarlar'a kaydedin.";
-"settings.api_key" = "Gemini API anahtarı";
+"settings.api_key" = "API anahtarı (Gemini)";
 "settings.save_key" = "API anahtarını kaydet";
 "settings.key_saved" = "API anahtarı güvenli bir şekilde Keychain'ye kaydedildi.";
 "history.empty" = "Henüz kayıtlı görüşmeniz yok.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Proactiview'nin Ayarlar'da fotoğraf eklemesine izin verin.";
 "call.light_disable" = "El fenerini kapat";
 "call.light_enable" = "El fenerini aç";
-"call.transcript_hide" = "Metni gizle";
-"call.transcript_show" = "Konuşma metnini göster";
+"call.transcript_hide" = "Canlı transkripti gizle";
+"call.transcript_show" = "Canlı transkripti göster";
 "state.enabled_masculine" = "Açık";
 "state.enabled_feminine" = "Açık";
 "state.disabled_feminine" = "Kapalı";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Veri ve yedekleme";
 "settings.import" = "Ayarları ve konuşmaları JSON'den içe aktarın";
 "settings.export" = "Ayarları ve konuşmaları JSON'ye aktarın";
-"settings.export_api_key" = "Dışa aktarma işlemine API anahtarını dahil edin";
+"settings.export_api_key" = "API anahtarlarını dahil et";
 "settings.export_api_key_safe" = "API anahtarı dahil edilmeyecektir. Bu güvenli varsayılandır.";
 "settings.export_api_key_warning" = "Uyarı: API anahtarı, JSON dosyasında düz metin olarak saklanacaktır. Bu dosyayı koruyun ve paylaşmayın.";
 "settings.imported" = "Ayarlar ve konuşmalar içe aktarıldı.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Yakalanan görüntüleri aç";
 "capture.open_error" = "Yakalama klasörü açılamadı veya değiştirilemedi.";
 "capture.empty" = "Çekilmiş görüntü yok.";
+"whats_new.automatic_light" = "Arka kamera görüntüsü çok karardığında el feneri görüşme sırasında otomatik olarak açılabilir.";
+"live_model" = "Canlı görüşme modeli";
+"switch_model" = "Modeli değiştir";
+"model_switched" = "Model değiştirildi";
+"allow_openai_search" = "OpenAI Arama'ya izin ver";
+"settings.version" = "%@ sürümünü kullanıyorsunuz.";
+"openai_api_key" = "API anahtarı (OpenAI)";
+"settings.key_use" = "Bu anahtarı kullan";
+"call.options" = "Daha fazla konuşma kontrolü";
+"release_notes" = "Proactiview artık ses ve kamerayla canlı görüşmeler için Gemini 4 Live’ın yanı sıra OpenAI GPT-Live-1.2 modelini de destekliyor.\n\nİki anahtar da kayıtlıysa görüşme sırasında model değiştirebilirsiniz. Etkin sağlayıcıdaki API bakiyesi bittiğinde Proactiview diğer modele otomatik olarak geçer.\n\nUygulamanın çeşitli bölümlerindeki hatalar düzeltildi.";
+"welcome.description" = "Gemini 4 Live veya GPT-Live-1.2 ile canlı konuşun ve kameranın gördüklerinin açıklamasını dinleyin.";

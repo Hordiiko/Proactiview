@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini ৰ সৈতে কথা পাতক আৰু ইয়াক কেমেৰা দৃশ্যত উপযোগী পৰিবৰ্তনসমূহ বৰ্ণনা কৰিবলৈ দিয়ক।</string>
     <string name="start_call">কথা-বতৰা আৰম্ভ কৰক</string>
-    <string name="shortcut_short">Gemini ৰ সৈতে কথা পাতক</string>
+    <string name="shortcut_short">কথা-বতৰা আৰম্ভ কৰক</string>
     <string name="settings">ছেটিংছ</string>
     <string name="voice_heading">সহকাৰী কণ্ঠ</string>
     <string name="voice_button">কণ্ঠ বাছক (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">গুগল সন্ধানৰ অনুমতি দিয়ক</string>
     <string name="api_settings">API কি\'</string>
     <string name="key_missing">এটা কথোপকথন আৰম্ভ কৰিবলে এটা Gemini API কি\' সুমুৱাওক।</string>
-    <string name="key_field">Gemini API কি\'</string>
+    <string name="key_field">API কি\' (Gemini)</string>
     <string name="key_paste">ক্লিপবৰ্ডৰ পৰা কি\' পেষ্ট কৰক</string>
-    <string name="key_pasted">চাবি পেষ্ট কৰা হৈছে। ইয়াক ৰাখিবলৈ সংৰক্ষণ চাবি নিৰ্ব্বাচন কৰক।</string>
+    <string name="key_pasted">চাবি পেষ্ট কৰা হৈছে।</string>
+    <string name="use_api_key">এই চাবিটো ব্যৱহাৰ কৰক</string>
     <string name="key_clipboard_error">ক্লিপবৰ্ডত কোনো API কি নাই। Google AI Studio ৰ পৰা কি\' কপি কৰক আৰু পুনৰায় চেষ্টা কৰক।</string>
     <string name="key_remove">সংৰক্ষিত কি\' আঁতৰাওক</string>
     <string name="key_invalid">এটা বৈধ Gemini API চাবি খালী ঠাই অবিহনে সুমুৱাওক।</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">ছেটিংছ সংৰক্ষণ কৰা হৈছে।</string>
     <string name="settings_save_error">ছেটিংছ সংৰক্ষণ কৰিব পৰা নগ\'ল।</string>
     <string name="welcome_title">Proactiview লৈ আপোনাক স্বাগতম</string>
-    <string name="welcome_description">Proactiview এ আপোনাক Gemini 4 Live ৰ সৈতে সংযোগ কৰে। Proactive Video ৰ সৈতে, Gemini এ কথা ক’ব পাৰে যেতিয়া ই কেমেৰাৰ দৃশ্যত এটা উপযোগী পৰিৱৰ্তন লক্ষ্য কৰে যদিও আপুনি কোনো প্ৰশ্ন কৰা নাই। আৰম্ভ কৰিবলে আপোনাৰ Gemini API কি\' সুমুৱাওক।</string>
+    <string name="welcome_description">Gemini 4 Live বা GPT-Live-1.2ৰ সৈতে পোনপটীয়াকৈ কথা পাতক আৰু কেমেৰাই দেখা বস্তুৰ বৰ্ণনা শুনক।</string>
     <string name="backup_heading">ডাটা বেকআপ</string>
     <string name="backup_notice">আপুনি আপোনাৰ কথোপকথনৰ ইতিহাস আৰু এপ ছেটিংছ থকা এটা ফাইল আমদানি আৰু ৰপ্তানি কৰিব পাৰে।</string>
     <string name="backup_import">ইতিহাস আৰু সংহতিসমূহ আমদানি কৰক</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">নিম্ন</string>
     <string name="shake_sensitivity_standard">মানদণ্ড</string>
     <string name="shake_sensitivity_high">ওখ</string>
-    <string name="backup_include_api_key">API কি\' অন্তৰ্ভুক্ত কৰক</string>
+    <string name="backup_include_api_key">API কীসমূহ অন্তৰ্ভুক্ত কৰক</string>
     <string name="shake_sensitivity_hide">শ্বেক সংবেদনশীলতা লুকুৱাওক</string>
     <string name="open_conversation">মুকলি কথা-বতৰা</string>
     <string name="call_photo">ফটো তুলি লওক</string>
@@ -155,4 +156,8 @@
     <string name="report_error">প্রতিবেদন প্রেৰণ কৰিব পৰা নগ’ল৷ আপোনাৰ সংযোগ পৰীক্ষা কৰক আৰু পুনৰ চেষ্টা কৰক।</string>
     <string name="report_unavailable">এই বিল্ডত প্ৰতিবেদন সাময়িকভাৱে উপলব্ধ নহয়।</string>
     <string name="report_reason_required">এটা কাৰণ বাছি লওক।</string>
+    <string name="live_model">লাইভ কথোপকথনৰ মডেল</string>
+    <string name="switch_model">মডেল সলনি কৰক</string>
+    <string name="model_switched">মডেল সলনি কৰা হৈছে</string>
+    <string name="allow_openai_search">OpenAI সন্ধানৰ অনুমতি দিয়ক</string>
 </resources>

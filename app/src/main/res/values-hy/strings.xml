@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Խոսեք Gemini-ի հետ և թույլ տվեք նկարագրել տեսախցիկի տեսարանի օգտակար փոփոխությունները:</string>
     <string name="start_call">Սկսել խոսակցությունը</string>
-    <string name="shortcut_short">Խոսեք Gemini-ի հետ</string>
+    <string name="shortcut_short">Սկսել խոսակցությունը</string>
     <string name="settings">Կարգավորումներ</string>
     <string name="voice_heading">Օգնական ձայն</string>
     <string name="voice_button">Ընտրեք ձայնը (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Թույլատրել Google Որոնումը</string>
     <string name="api_settings">API բանալի</string>
     <string name="key_missing">Զրույց սկսելու համար մուտքագրեք Gemini API ստեղնը:</string>
-    <string name="key_field">Gemini API բանալի</string>
+    <string name="key_field">API բանալի (Gemini)</string>
     <string name="key_paste">Տեղադրեք ստեղնը clipboard-ից</string>
-    <string name="key_pasted">Բանալին փակցված է: Ընտրեք Պահպանել ստեղնը՝ այն պահելու համար:</string>
+    <string name="key_pasted">Բանալին փակցված է:</string>
+    <string name="use_api_key">Օգտագործել այս բանալին</string>
     <string name="key_clipboard_error">Clipboard-ում API բանալի չկա: Պատճենեք բանալին Google AI Studio-ից և նորից փորձեք:</string>
     <string name="key_remove">Հեռացնել պահված բանալին</string>
     <string name="key_invalid">Մուտքագրեք վավեր Gemini API բանալի առանց բացատների:</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Կարգավորումները պահված են:</string>
     <string name="settings_save_error">Չհաջողվեց պահել կարգավորումները:</string>
     <string name="welcome_title">Բարի գալուստ Proactiview</string>
-    <string name="welcome_description">Proactiview-ը ձեզ միացնում է Gemini 4 Live-ին: Proactive Video-ի միջոցով Gemini-ը կարող է խոսել, երբ նկատում է տեսախցիկի տեսարանի օգտակար փոփոխություն, նույնիսկ եթե դուք հարց չեք տվել: Սկսելու համար մուտքագրեք ձեր Gemini API բանալին:</string>
+    <string name="welcome_description">Ուղիղ զրուցեք Gemini 4 Live-ի կամ GPT-Live-1.2-ի հետ և լսեք, թե ինչ է տեսնում տեսախցիկը։</string>
     <string name="backup_heading">Տվյալների կրկնօրինակում</string>
     <string name="backup_notice">Դուք կարող եք ներմուծել և արտահանել ձեր խոսակցության պատմությունը և հավելվածի կարգավորումները պարունակող ֆայլ:</string>
     <string name="backup_import">Ներմուծեք պատմությունը և կարգավորումները</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Ցածր</string>
     <string name="shake_sensitivity_standard">Ստանդարտ</string>
     <string name="shake_sensitivity_high">Բարձր</string>
-    <string name="backup_include_api_key">Ներառեք API ստեղնը</string>
+    <string name="backup_include_api_key">Ներառել API բանալիները</string>
     <string name="shake_sensitivity_hide">Թաքցնել ցնցումների զգայունությունը</string>
     <string name="open_conversation">Բաց խոսակցություն</string>
     <string name="call_photo">Լուսանկարեք</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Զեկույցը չհաջողվեց ուղարկել: Ստուգեք ձեր կապը և նորից փորձեք:</string>
     <string name="report_unavailable">Այս նախագծում հաշվետվությունը ժամանակավորապես անհասանելի է:</string>
     <string name="report_reason_required">Պատճառ ընտրեք։</string>
+    <string name="live_model">Ուղիղ զրույցի մոդել</string>
+    <string name="switch_model">Փոխել մոդելը</string>
+    <string name="model_switched">Մոդելը փոխվել է</string>
+    <string name="allow_openai_search">Թույլատրել OpenAI Որոնումը</string>
 </resources>

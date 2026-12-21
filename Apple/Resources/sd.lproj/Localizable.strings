@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Gemini سان ڳالهايو ۽ ڪئميرا جي تصوير ۾ بامعني تبديلين جا تفصيل ٻڌو.";
 "home.no_key" = "محفوظ ڪريو پنھنجي Gemini API کي پهرين سيٽنگن ۾.";
-"settings.api_key" = "Gemini API چاٻي";
+"settings.api_key" = "API چاٻي (Gemini)";
 "settings.save_key" = "محفوظ ڪريو API چيڪ";
 "settings.key_saved" = "API چيڪ محفوظ طور تي Keychain ۾ محفوظ ڪيو ويو.";
 "history.empty" = "توهان وٽ اڃا تائين ڪا به محفوظ ٿيل ڳالهه ٻولهه نه آهي.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Proactiview کي سيٽنگون ۾ تصويرون شامل ڪرڻ جي اجازت ڏيو.";
 "call.light_disable" = "ٽارچ بند ڪريو";
 "call.light_enable" = "ٽارچ آن ڪريو";
-"call.transcript_hide" = "نقل لڪايو";
-"call.transcript_show" = "نقل ڏيکاريو";
+"call.transcript_hide" = "لائيو ٽرانسڪرپٽ لڪايو";
+"call.transcript_show" = "لائيو ٽرانسڪرپٽ ڏيکاريو";
 "state.enabled_masculine" = "تي";
 "state.enabled_feminine" = "تي";
 "state.disabled_feminine" = "بند";
@@ -114,7 +114,7 @@
 "settings.data_section" = "ڊيٽا ۽ بيڪ اپ";
 "settings.import" = "JSON کان سيٽنگون ۽ گفتگو درآمد ڪريو";
 "settings.export" = "JSON ڏانهن سيٽنگون ۽ گفتگو برآمد ڪريو";
-"settings.export_api_key" = "ايڪسپورٽ ۾ API چاٻي شامل ڪريو";
+"settings.export_api_key" = "API جون ڪنجيون شامل ڪريو";
 "settings.export_api_key_safe" = "API چيڪ شامل نه ڪيو ويندو. هي محفوظ ڊفالٽ آهي.";
 "settings.export_api_key_warning" = "خبردار: API چاٻي کي JSON فائل ۾ سادي متن جي طور تي ذخيرو ڪيو ويندو. هن فائل کي محفوظ ڪريو ۽ ان کي حصيداري نه ڪريو.";
 "settings.imported" = "سيٽنگون ۽ ڳالهيون درآمد ڪيون ويون.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "قبضو ڪيل تصويرون کوليو";
 "capture.open_error" = "ڪيپچر فولڊر کوليو يا تبديل نه ٿي سگھيو.";
 "capture.empty" = "ڪا به تصوير نه ورتي وئي آهي.";
+"whats_new.automatic_light" = "ڪال دوران پوئين ڪئميرا جو ڏيک تمام اونداهو ٿيڻ تي ٽارچ پاڻمرادو ٻري سگهي ٿي.";
+"live_model" = "سڌي ڳالهه ٻولهه جو ماڊل";
+"switch_model" = "ماڊل مٽايو";
+"model_switched" = "ماڊل مٽجي ويو";
+"allow_openai_search" = "OpenAI سرچ جي اجازت ڏيو";
+"settings.version" = "توھان استعمال ڪري رھيا آھيو نسخو %@.";
+"openai_api_key" = "API چاٻي (OpenAI)";
+"settings.key_use" = "هيءَ چاٻي استعمال ڪريو";
+"call.options" = "وڌيڪ گفتگو ڪنٽرول";
+"release_notes" = "Proactiview هاڻي آواز ۽ ڪئميرا سان سڌي ڳالهه ٻولهه لاءِ Gemini 4 Live سان گڏ OpenAI جي GPT-Live-1.2 کي به سپورٽ ڪري ٿو.\n\nجيڪڏهن ٻئي ڪنجيون محفوظ آهن، ته ڳالهه ٻولهه دوران ماڊل مٽائي سگهو ٿا. جڏهن موجوده فراهم ڪندڙ جو API ڪريڊٽ ختم ٿئي ٿو، Proactiview پاڻمرادو ٻئي ماڊل ڏانهن مٽجي ٿو.\n\nايپ جي مختلف حصن ۾ غلطيون درست ڪيون ويون آهن.";
+"welcome.description" = "Gemini 4 Live يا GPT-Live-1.2 سان سڌي ڳالهه ٻولهه ڪريو ۽ ڪئميرا جيڪو ڏسي ٿي ان جو بيان ٻڌو.";

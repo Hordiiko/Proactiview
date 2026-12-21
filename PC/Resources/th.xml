@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">พูดคุยกับ Gemini และปล่อยให้มันอธิบายการเปลี่ยนแปลงที่เป็นประโยชน์ในมุมมองกล้อง</string>
     <string name="start_call">เริ่มการสนทนา</string>
-    <string name="shortcut_short">คุยกับ Gemini</string>
+    <string name="shortcut_short">เริ่มการสนทนา</string>
     <string name="settings">การตั้งค่า</string>
     <string name="voice_heading">เสียงผู้ช่วย</string>
     <string name="voice_button">เลือกเสียง ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">อนุญาตการค้นหาของ Google</string>
     <string name="api_settings">กุญแจ API</string>
     <string name="key_missing">ป้อนคีย์ Gemini API เพื่อเริ่มการสนทนา</string>
-    <string name="key_field">คีย์ Gemini API</string>
+    <string name="key_field">กุญแจ API (Gemini)</string>
     <string name="key_paste">วางคีย์จากคลิปบอร์ด</string>
     <string name="key_pasted">วางคีย์แล้ว เลือกบันทึกคีย์เพื่อเก็บไว้</string>
     <string name="key_clipboard_error">ไม่มีคีย์ API ในคลิปบอร์ด คัดลอกคีย์จาก Google AI Studio แล้วลองอีกครั้ง</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">บันทึกเสียงของผู้ช่วยแล้ว</string>
     <string name="settings_saved">บันทึกการตั้งค่าแล้ว</string>
     <string name="welcome_title">ยินดีต้อนรับสู่ Proactiview</string>
-    <string name="welcome_description">Proactiview เชื่อมต่อคุณกับ Gemini 4 Live ด้วย Proactive Video ทำให้ Gemini สามารถพูดได้เมื่อสังเกตเห็นการเปลี่ยนแปลงที่เป็นประโยชน์ในมุมมองกล้อง แม้ว่าคุณจะไม่ได้ถามคำถามก็ตาม ป้อนรหัส Gemini API ของคุณเพื่อเริ่มต้น</string>
+    <string name="welcome_description">สนทนาสดกับ Gemini 4 Live หรือ GPT-Live-1.2 และฟังคำบรรยายสิ่งที่กล้องมองเห็น</string>
     <string name="backup_heading">การสำรองข้อมูล</string>
     <string name="backup_notice">คุณสามารถนำเข้าและส่งออกไฟล์ที่มีประวัติการสนทนาและการตั้งค่าแอปของคุณได้</string>
     <string name="backup_import">ประวัติการนำเข้าและการตั้งค่า</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">มีอะไรใหม่</string>
     <string name="whats_new_version">มีอะไรใหม่ใน {0}</string>
     <string name="help_voice_examples">“วางสายนี้”&#10;“ถ่ายรูปตอนนี้เลย”&#10;“ถ่ายภาพโดยที่ใบหน้าของฉันอยู่ในกรอบทั้งหมด”&#10;“จับภาพหน้าจอ”&#10;“บอกฉันเมื่อหน้าจอสว่างขึ้น”&#10;“ค้นหาเว็บว่าฉันสามารถซื้อของแบบนี้ได้ที่ไหน”</string>
-    <string name="release_notes">ขณะนี้การตั้งค่ารวมอนุญาตการค้นหาโดย Google แล้ว การปิดตัวเลือกนี้อาจช่วยให้คุณได้รับการตอบกลับเร็วขึ้นในการสนทนาใหม่</string>
-    <string name="call_message">ข้อความถึง Gemini</string>
+    <string name="release_notes">ตอนนี้ Proactiview รองรับ GPT-Live-1.2 จาก OpenAI ควบคู่กับ Gemini 4 Live สำหรับการสนทนาสดด้วยเสียงและกล้อง&#10;&#10;เมื่อบันทึกคีย์ API ทั้งสองแล้ว คุณสามารถสลับโมเดลระหว่างสนทนาได้ เมื่อเครดิต API ของผู้ให้บริการปัจจุบันหมด Proactiview จะสลับไปอีกโมเดลโดยอัตโนมัติ&#10;&#10;แก้ไขข้อผิดพลาดในหลายส่วนของแอป</string>
+    <string name="call_message">ข้อความ</string>
     <string name="call_message_send">ส่ง</string>
     <string name="call_message_error">ไม่สามารถส่งข้อความได้</string>
     <string name="call_disable_media">ปิดไมโครโฟนและวิดีโอ</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">สร้างโดย: {0}</string>
     <string name="settings_email_label">อีเมล:</string>
     <string name="settings_email_error">ไม่สามารถเปิดแอปอีเมลได้</string>
+    <string name="live_model">โมเดลสนทนาแบบสด</string>
+    <string name="openai_runtime_required">ติดตั้ง Microsoft Edge WebView2 Runtime</string>
+    <string name="switch_model">สลับโมเดล</string>
+    <string name="model_switched">สลับโมเดลแล้ว</string>
+    <string name="allow_openai_search">อนุญาตการค้นหาของ OpenAI</string>
 </resources>

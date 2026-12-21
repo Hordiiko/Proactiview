@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Gemini සමඟ කතා කර කැමරා රූපයේ අර්ථවත් වෙනස්කම් පිළිබඳ විස්තර අසන්න.";
 "home.no_key" = "ඔබගේ Gemini API යතුර පළමුව සැකසීම් තුළ සුරකින්න.";
-"settings.api_key" = "Gemini API යතුර";
+"settings.api_key" = "API යතුර (Gemini)";
 "settings.save_key" = "API යතුර සුරකින්න";
 "settings.key_saved" = "API යතුර Keychain හි ආරක්ෂිතව සුරකින ලදී.";
 "history.empty" = "ඔබට තවමත් සුරැකි සංවාද කිසිවක් නොමැත.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Proactiview හට සැකසීම් තුළ ඡායාරූප එක් කිරීමට ඉඩ දෙන්න.";
 "call.light_disable" = "ෆ්ලෑෂ් ලයිට් අක්රිය කරන්න";
 "call.light_enable" = "ෆ්ලෑෂ් ලයිට් සක්රිය කරන්න";
-"call.transcript_hide" = "පිටපත සඟවන්න";
-"call.transcript_show" = "පිටපත පෙන්වන්න";
+"call.transcript_hide" = "සජීවී පිටපත සඟවන්න";
+"call.transcript_show" = "සජීවී පිටපත පෙන්වන්න";
 "state.enabled_masculine" = "ක්‍රියාත්මකයි";
 "state.enabled_feminine" = "ක්‍රියාත්මකයි";
 "state.disabled_feminine" = "අක්රියයි";
@@ -114,7 +114,7 @@
 "settings.data_section" = "දත්ත සහ උපස්ථ";
 "settings.import" = "JSON වෙතින් සැකසුම් සහ සංවාද ආයාත කරන්න";
 "settings.export" = "JSON වෙත සැකසුම් සහ සංවාද අපනයනය කරන්න";
-"settings.export_api_key" = "අපනයනයේ API යතුර ඇතුළත් කරන්න";
+"settings.export_api_key" = "API යතුරු ඇතුළත් කරන්න";
 "settings.export_api_key_safe" = "API යතුර ඇතුළත් නොවේ. මෙය ආරක්ෂිත පෙරනිමියයි.";
 "settings.export_api_key_warning" = "අවවාදයයි: API යතුර JSON ගොනුවේ සරල පෙළ ලෙස ගබඩා කෙරේ. මෙම ගොනුව ආරක්ෂා කර එය බෙදා නොගන්න.";
 "settings.imported" = "සැකසීම් සහ සංවාද ආයාත කරන ලදී.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "අල්ලා ගත් පින්තූර විවෘත කරන්න";
 "capture.open_error" = "ග්‍රහණ ෆෝල්ඩරය විවෘත කිරීමට හෝ වෙනස් කිරීමට නොහැකි විය.";
 "capture.empty" = "ගත් රූප කිසිවක් නැත.";
+"whats_new.automatic_light" = "ඇමතුම අතරතුර පසුපස කැමරා දසුන ඉතා අඳුරු වුවහොත් විදුලි පහන ස්වයංක්‍රීයව දැල්විය හැක.";
+"live_model" = "සජීවී සංවාද ආකෘතිය";
+"switch_model" = "ආකෘතිය මාරු කරන්න";
+"model_switched" = "ආකෘතිය මාරු කෙරිණි";
+"allow_openai_search" = "OpenAI සෙවීමට ඉඩ දෙන්න";
+"settings.version" = "ඔබ %@ අනුවාදය භාවිතා කරයි.";
+"openai_api_key" = "API යතුර (OpenAI)";
+"settings.key_use" = "මෙම යතුර භාවිත කරන්න";
+"call.options" = "තවත් සංවාද පාලන";
+"release_notes" = "හඬ සහ කැමරාව සමඟ සජීවී සංවාද සඳහා Proactiview දැන් Gemini 4 Live සමඟම OpenAI හි GPT-Live-1.2 සඳහාත් සහාය දක්වයි.\n\nයතුරු දෙකම සුරැකි විට සංවාදය අතරතුර ආකෘතිය මාරු කළ හැකිය. දැනට භාවිත කරන සැපයුම්කරුගේ API ශේෂය අවසන් වූ විට Proactiview ස්වයංක්‍රීයව අනෙක් ආකෘතියට මාරු වේ.\n\nයෙදුමේ විවිධ කොටස්වල දෝෂ නිවැරදි කර ඇත.";
+"welcome.description" = "Gemini 4 Live හෝ GPT-Live-1.2 සමඟ සජීවීව කතා කර කැමරාවට පෙනෙන දේ පිළිබඳ විස්තර අසන්න.";

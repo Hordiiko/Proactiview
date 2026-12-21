@@ -2,7 +2,7 @@
 <resources>
     <string name="home_description">Parlez à Gemini et laissez-le décrire les changements utiles dans le champ de la caméra.</string>
     <string name="start_call">Démarrer une conversation</string>
-    <string name="shortcut_short">Parler à Gemini</string>
+    <string name="shortcut_short">Démarrer une conversation</string>
     <string name="settings">Paramètres</string>
     <string name="voice_heading">Voix de l’assistant</string>
     <string name="voice_button">Choisir la voix ({0})</string>
@@ -16,7 +16,7 @@
     <string name="allow_google_search">Autoriser la recherche Google</string>
     <string name="api_settings">Clé API</string>
     <string name="key_missing">Saisissez une clé API Gemini pour démarrer une conversation.</string>
-    <string name="key_field">Clé API Gemini</string>
+    <string name="key_field">Clé API (Gemini)</string>
     <string name="key_paste">Coller la clé depuis le presse-papiers</string>
     <string name="key_pasted">Clé collée. Sélectionnez Enregistrer la clé pour la conserver.</string>
     <string name="key_clipboard_error">Le presse-papiers ne contient pas de clé API. Copiez la clé depuis Google AI Studio et réessayez.</string>
@@ -100,7 +100,7 @@
     <string name="voice_saved">Voix de l’assistant enregistrée.</string>
     <string name="settings_saved">Paramètres enregistrés.</string>
     <string name="welcome_title">Bienvenue dans Proactiview</string>
-    <string name="welcome_description">Proactiview vous connecte à Gemini 4 Live. Avec Proactive Video, Gemini peut décrire spontanément un changement utile dans la vue de la caméra, même sans question. Saisissez votre clé API Gemini pour commencer.</string>
+    <string name="welcome_description">Discutez en direct avec Gemini 4 Live ou GPT-Live-1.2 et écoutez la description de ce que voit la caméra.</string>
     <string name="backup_heading">Sauvegarde des données</string>
     <string name="backup_notice">Vous pouvez importer et exporter un fichier contenant l’historique des conversations et les paramètres de l’application.</string>
     <string name="backup_import">Importer l’historique et les paramètres</string>
@@ -140,7 +140,7 @@
     <string name="key_punctuation">Touche de ponctuation</string>
     <string name="settings_unsaved">Enregistrer les modifications des paramètres ?</string>
     <string name="settings_discard">Ignorer les modifications</string>
-    <string name="backup_include_api_key">Inclure la clé API</string>
+    <string name="backup_include_api_key">Inclure les clés API</string>
     <string name="call_photo">Prendre une photo</string>
     <string name="call_photo_failed">Impossible de prendre la photo.</string>
     <string name="call_shortcut_photo_global">Autoriser le raccourci photo dans les autres applications</string>
@@ -163,8 +163,8 @@
     <string name="whats_new">Nouveautés</string>
     <string name="whats_new_version">Nouveautés de la version {0}</string>
     <string name="help_voice_examples">« Termine cet appel. »&#10;« Prends une photo maintenant. »&#10;« Prends une photo quand tout mon visage est dans le cadre. »&#10;« Fais une capture d’écran. »&#10;« Préviens-moi quand l’écran s’allume. »&#10;« Cherche sur Internet où je peux acheter quelque chose comme ça. »</string>
-    <string name="release_notes">Vous pouvez désormais autoriser la recherche Google dans les paramètres. Désactiver cette option peut réduire le délai de réponse dans les nouvelles conversations.</string>
-    <string name="call_message">Message à Gemini</string>
+    <string name="release_notes">Proactiview prend désormais en charge GPT-Live-1.2 d’OpenAI en plus de Gemini 4 Live pour les conversations en direct avec la voix et la caméra.&#10;&#10;Lorsque les deux clés sont enregistrées, vous pouvez changer de modèle pendant une conversation. Lorsque le crédit API du fournisseur actif est épuisé, Proactiview passe automatiquement à l’autre modèle.&#10;&#10;Correction de bugs dans différentes parties de l’application.</string>
+    <string name="call_message">Message</string>
     <string name="call_message_send">Envoyer</string>
     <string name="call_message_error">Impossible d’envoyer le message.</string>
     <string name="call_disable_media">Couper le micro et la vidéo</string>
@@ -177,4 +177,9 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="speaker_gemini">Gemini</string>
     <string name="call_shortcut_binding">{0} ({1})</string>
+    <string name="live_model">Modèle de conversation en direct</string>
+    <string name="openai_runtime_required">Installez Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Changer de modèle</string>
+    <string name="model_switched">Modèle changé</string>
+    <string name="allow_openai_search">Autoriser la recherche OpenAI</string>
 </resources>

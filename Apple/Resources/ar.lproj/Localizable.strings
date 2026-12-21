@@ -11,7 +11,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "تحدّث مع Gemini ودعه يصف التغييرات المهمة التي تظهر في صورة الكاميرا.";
 "home.no_key" = "أدخل مفتاح Gemini API لبدء محادثة.";
-"settings.api_key" = "مفتاح Gemini API";
+"settings.api_key" = "مفتاح واجهة برمجة التطبيقات (Gemini)";
 "settings.save_key" = "حفظ";
 "settings.key_saved" = "حُفظ مفتاح API بأمان في سلسلة المفاتيح.";
 "history.empty" = "لا توجد محادثات محفوظة.";
@@ -112,7 +112,7 @@
 "settings.data_section" = "نسخة احتياطية";
 "settings.import" = "استيراد سجل المحادثات والإعدادات";
 "settings.export" = "تصدير سجل المحادثات والإعدادات";
-"settings.export_api_key" = "تضمين مفتاح API في التصدير";
+"settings.export_api_key" = "تضمين مفاتيح API";
 "settings.export_api_key_safe" = "لن يُضمَّن مفتاح API. هذا هو الإعداد الافتراضي الآمن.";
 "settings.export_api_key_warning" = "تنبيه: سيُحفظ مفتاح API كنص عادي في ملف JSON. احمِ الملف ولا تشاركه.";
 "settings.imported" = "تم استيراد البيانات.";
@@ -181,3 +181,14 @@
 "home.capture_open" = "فتح الصور المحفوظة";
 "capture.open_error" = "تعذّر فتح مجلد الصور أو تغييره.";
 "capture.empty" = "لا توجد صور ملتقطة.";
+"whats_new.automatic_light" = "يمكن تشغيل المصباح تلقائيًا أثناء المكالمة عندما تصبح صورة الكاميرا الخلفية مظلمة جدًا.";
+"live_model" = "نموذج المحادثة المباشرة";
+"switch_model" = "تبديل النموذج";
+"model_switched" = "تم تبديل النموذج";
+"allow_openai_search" = "السماح بالبحث في OpenAI";
+"settings.version" = "أنت تستخدم الإصدار %@.";
+"openai_api_key" = "مفتاح واجهة برمجة التطبيقات (OpenAI)";
+"settings.key_use" = "استخدم هذا المفتاح";
+"call.options" = "المزيد من أدوات التحكم في المحادثة";
+"release_notes" = "يدعم Proactiview الآن نموذج GPT-Live-1.2 من OpenAI إلى جانب Gemini 4 Live للمحادثات المباشرة بالصوت والكاميرا.\n\nبعد حفظ المفتاحين، يمكنك تبديل النموذج أثناء المحادثة. عندما ينفد رصيد API لدى المزوّد الحالي، ينتقل Proactiview تلقائيًا إلى النموذج الآخر.\n\nإصلاحات للأخطاء في مختلف أجزاء التطبيق.";
+"welcome.description" = "تحدّث مباشرة مع Gemini 4 Live أو GPT-Live-1.2 واستمع إلى وصف ما تلتقطه الكاميرا.";

@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Fale con Gemini e deixe que describa os cambios útiles na vista da cámara.</string>
     <string name="start_call">Iniciar conversa</string>
-    <string name="shortcut_short">Fale con Gemini</string>
+    <string name="shortcut_short">Iniciar conversa</string>
     <string name="settings">Configuración</string>
     <string name="voice_heading">Voz do asistente</string>
     <string name="voice_button">Escoller voz (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Permitir a Busca de Google</string>
     <string name="api_settings">Chave API</string>
     <string name="key_missing">Introduza unha clave Gemini API para iniciar unha conversa.</string>
-    <string name="key_field">Chave Gemini API</string>
+    <string name="key_field">Chave API (Gemini)</string>
     <string name="key_paste">Pegar a tecla do portapapeis</string>
-    <string name="key_pasted">Chave pegada. Seleccione Gardar clave para conservala.</string>
+    <string name="key_pasted">Chave pegada.</string>
+    <string name="use_api_key">Usar esta chave</string>
     <string name="key_clipboard_error">Non hai ningunha tecla API no portapapeis. Copia a clave de Google AI Studio e téntao de novo.</string>
     <string name="key_remove">Eliminar a chave gardada</string>
     <string name="key_invalid">Introduza unha clave Gemini API válida sen espazos.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Configuración gardada.</string>
     <string name="settings_save_error">Non se puido gardar a configuración.</string>
     <string name="welcome_title">Benvido ao Proactiview</string>
-    <string name="welcome_description">Proactiview conéctache a Gemini 4 Live. Con Proactive Video, Gemini pode falar cando observa un cambio útil na vista da cámara aínda que non fixeches ningunha pregunta. Introduce a túa clave Gemini API para comezar.</string>
+    <string name="welcome_description">Fala en directo con Gemini 4 Live ou GPT-Live-1.2 e escoita descricións do que ve a cámara.</string>
     <string name="backup_heading">Copia de seguridade de datos</string>
     <string name="backup_notice">Podes importar e exportar un ficheiro que conteña o teu historial de conversas e a configuración da aplicación.</string>
     <string name="backup_import">Importar o historial e a configuración</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Baixo</string>
     <string name="shake_sensitivity_standard">Estándar</string>
     <string name="shake_sensitivity_high">Alto</string>
-    <string name="backup_include_api_key">Inclúa a chave API</string>
+    <string name="backup_include_api_key">Incluír as claves da API</string>
     <string name="shake_sensitivity_hide">Ocultar a sensibilidade ao axitación</string>
     <string name="open_conversation">Conversa aberta</string>
     <string name="call_photo">Fai unha foto</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Non se puido enviar o informe. Comproba a túa conexión e téntao de novo.</string>
     <string name="report_unavailable">Os informes non están dispoñibles temporalmente nesta compilación.</string>
     <string name="report_reason_required">Escolle un motivo.</string>
+    <string name="live_model">Modelo de conversa en directo</string>
+    <string name="switch_model">Cambiar de modelo</string>
+    <string name="model_switched">Cambiouse o modelo</string>
+    <string name="allow_openai_search">Permitir a Busca de OpenAI</string>
 </resources>

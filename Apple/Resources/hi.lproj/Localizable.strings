@@ -11,7 +11,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Gemini से बात करें और कैमरे के दृश्य में होने वाले ज़रूरी बदलावों का वर्णन सुनें।";
 "home.no_key" = "बातचीत शुरू करने के लिए Gemini API कुंजी डालें।";
-"settings.api_key" = "Gemini API कुंजी";
+"settings.api_key" = "API कुंजी (Gemini)";
 "settings.save_key" = "सहेजें";
 "settings.key_saved" = "API कुंजी सुरक्षित रूप से कीचेन में सहेजी गई।";
 "history.empty" = "कोई सहेजी गई बातचीत नहीं है।";
@@ -112,7 +112,7 @@
 "settings.data_section" = "डेटा बैकअप";
 "settings.import" = "इतिहास और सेटिंग इंपोर्ट करें";
 "settings.export" = "इतिहास और सेटिंग एक्सपोर्ट करें";
-"settings.export_api_key" = "निर्यात में API कुंजी शामिल करें";
+"settings.export_api_key" = "API कुंजियाँ शामिल करें";
 "settings.export_api_key_safe" = "API कुंजी शामिल नहीं होगी। यह सुरक्षित डिफ़ॉल्ट सेटिंग है।";
 "settings.export_api_key_warning" = "सावधान: API कुंजी JSON फ़ाइल में सादे टेक्स्ट के रूप में सहेजी जाएगी। फ़ाइल सुरक्षित रखें और उसे साझा न करें।";
 "settings.imported" = "डेटा इंपोर्ट हो गया।";
@@ -181,3 +181,14 @@
 "home.capture_open" = "सेव की गई तस्वीरें खोलें";
 "capture.open_error" = "फ़ोल्डर खोला या बदला नहीं जा सका।";
 "capture.empty" = "कोई तस्वीर नहीं ली गई है।";
+"whats_new.automatic_light" = "बातचीत के दौरान पीछे वाले कैमरे की तस्वीर बहुत अंधेरी होने पर टॉर्च अपने आप चालू हो सकती है।";
+"live_model" = "लाइव बातचीत का मॉडल";
+"switch_model" = "मॉडल बदलें";
+"model_switched" = "मॉडल बदल गया";
+"allow_openai_search" = "OpenAI पर खोजने की अनुमति दें";
+"settings.version" = "आप संस्करण %@ इस्तेमाल कर रहे हैं।";
+"openai_api_key" = "API कुंजी (OpenAI)";
+"settings.key_use" = "इस कुंजी का इस्तेमाल करें";
+"call.options" = "बातचीत के और नियंत्रण";
+"release_notes" = "Proactiview अब आवाज़ और कैमरे के साथ लाइव बातचीत के लिए Gemini 4 Live के साथ OpenAI के GPT-Live-1.2 को भी सपोर्ट करता है।\n\nदोनों कुंजियाँ सहेजने पर आप बातचीत के दौरान मॉडल बदल सकते हैं। मौजूदा सेवा के API क्रेडिट खत्म होने पर Proactiview अपने आप दूसरे मॉडल पर चला जाता है।\n\nऐप के अलग-अलग हिस्सों में गड़बड़ियाँ ठीक की गई हैं।";
+"welcome.description" = "Gemini 4 Live या GPT-Live-1.2 से लाइव बात करें और सुनें कि कैमरे में क्या दिख रहा है।";

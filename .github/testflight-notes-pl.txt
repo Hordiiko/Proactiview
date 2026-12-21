@@ -1,10 +1,1 @@
-Prosimy sprawdzić:
-
-- przeglądanie zdjęć wykonanych podczas rozmowy bezpośrednio z ekranu głównego;
-- poprawny, polski komunikat dostępu do biblioteki zdjęć;
-- poprawność etykiet i czynności VoiceOver w ustawieniach;
-- ukrywanie przycisku „Usuń klucz API”, gdy klucz nie jest zapisany;
-- prawidłowy powrót do trwającej rozmowy;
-- domyślnie zwinięty transkrypt aktywnej rozmowy, ułatwiający nawigację po elementach sterujących;
-- stabilność rozmów głosowych z Gemini;
-- na macOS: udostępnianie ekranu i globalne skróty klawiaturowe.
+Proactiview obsługuje teraz GPT-Live-1.2 od OpenAI. Tak jak z Gemini 4 Live, możesz rozmawiać na żywo i pytać o to, co widzi kamera. Zapisz klucze Gemini i OpenAI, aby ręcznie przełączać model podczas rozmowy. Gdy aktywnemu dostawcy skończą się środki API, aplikacja automatycznie spróbuje użyć drugiego modelu. Poprawki błędów w całej aplikacji.

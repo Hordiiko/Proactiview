@@ -11,7 +11,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Gemini と話しながら、カメラに映る変化を説明してもらえます。";
 "home.no_key" = "会話を始めるには Gemini API キーを入力してください。";
-"settings.api_key" = "Gemini API キー";
+"settings.api_key" = "API キー (Gemini)";
 "settings.save_key" = "保存";
 "settings.key_saved" = "API キーをキーチェーンに安全に保存しました。";
 "history.empty" = "保存された会話はありません。";
@@ -112,7 +112,7 @@
 "settings.data_section" = "データのバックアップ";
 "settings.import" = "履歴と設定をインポート";
 "settings.export" = "履歴と設定をエクスポート";
-"settings.export_api_key" = "エクスポートに API キーを含める";
+"settings.export_api_key" = "API キーを含める";
 "settings.export_api_key_safe" = "API キーは含まれません。これは安全な既定の設定です。";
 "settings.export_api_key_warning" = "注意：API キーは JSON ファイルに平文で保存されます。このファイルは安全に保管し、共有しないでください。";
 "settings.imported" = "データをインポートしました。";
@@ -181,3 +181,14 @@
 "home.capture_open" = "保存した画像を開く";
 "capture.open_error" = "フォルダを開くか変更することができませんでした。";
 "capture.empty" = "撮影した画像はありません。";
+"whats_new.automatic_light" = "通話中に背面カメラの映像が非常に暗くなると、ライトが自動で点灯することがあります。";
+"live_model" = "ライブ会話モデル";
+"switch_model" = "モデルを切り替える";
+"model_switched" = "モデルを切り替えました";
+"allow_openai_search" = "OpenAI 検索を許可する";
+"settings.version" = "バージョン %@ を使用しています。";
+"openai_api_key" = "API キー (OpenAI)";
+"settings.key_use" = "このキーを使用";
+"call.options" = "その他の会話操作";
+"release_notes" = "Proactiview は Gemini 4 Live に加え、OpenAI の GPT-Live-1.2 に対応しました。音声とカメラを使ってリアルタイムで会話できます。\n\n両方のキーを保存すると、会話中にモデルを切り替えられます。 使用中のサービスの API クレジットがなくなると、Proactiview は自動的にもう一方のモデルに切り替えます。\n\nアプリ各部の不具合を修正しました。";
+"welcome.description" = "Gemini 4 Live または GPT-Live-1.2 とリアルタイムで会話し、カメラに映っているものの説明を音声で聞けます。";

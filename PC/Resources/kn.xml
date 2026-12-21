@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Gemini ಗೆ ಮಾತನಾಡಿ ಮತ್ತು ಕ್ಯಾಮರಾ ವೀಕ್ಷಣೆಯಲ್ಲಿ ಉಪಯುಕ್ತ ಬದಲಾವಣೆಗಳನ್ನು ವಿವರಿಸಲು ಅವಕಾಶ ಮಾಡಿಕೊಡಿ.</string>
     <string name="start_call">ಸಂಭಾಷಣೆಯನ್ನು ಪ್ರಾರಂಭಿಸಿ</string>
-    <string name="shortcut_short">Gemini ಗೆ ಮಾತನಾಡಿ</string>
+    <string name="shortcut_short">ಸಂಭಾಷಣೆಯನ್ನು ಪ್ರಾರಂಭಿಸಿ</string>
     <string name="settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
     <string name="voice_heading">ಸಹಾಯಕ ಧ್ವನಿ</string>
     <string name="voice_button">ಧ್ವನಿಯನ್ನು ಆರಿಸಿ ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google ಹುಡುಕಾಟವನ್ನು ಅನುಮತಿಸಿ</string>
     <string name="api_settings">API ಕೀ</string>
     <string name="key_missing">ಸಂಭಾಷಣೆಯನ್ನು ಪ್ರಾರಂಭಿಸಲು Gemini API ಕೀಯನ್ನು ನಮೂದಿಸಿ.</string>
-    <string name="key_field">Gemini API ಕೀ</string>
+    <string name="key_field">API ಕೀ (Gemini)</string>
     <string name="key_paste">ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ನಿಂದ ಕೀಲಿಯನ್ನು ಅಂಟಿಸಿ</string>
     <string name="key_pasted">ಕೀ ಅಂಟಿಸಲಾಗಿದೆ. ಅದನ್ನು ಇರಿಸಿಕೊಳ್ಳಲು ಉಳಿಸು ಕೀಲಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.</string>
     <string name="key_clipboard_error">ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ನಲ್ಲಿ API ಕೀ ಇಲ್ಲ. Google AI Studio ನಿಂದ ಕೀಲಿಯನ್ನು ನಕಲಿಸಿ ಮತ್ತು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">ಸಹಾಯಕ ಧ್ವನಿಯನ್ನು ಉಳಿಸಲಾಗಿದೆ.</string>
     <string name="settings_saved">ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಉಳಿಸಲಾಗಿದೆ.</string>
     <string name="welcome_title">Proactiview ಗೆ ಸುಸ್ವಾಗತ</string>
-    <string name="welcome_description">Proactiview ನಿಮ್ಮನ್ನು Gemini 4 ಲೈವ್‌ಗೆ ಸಂಪರ್ಕಿಸುತ್ತದೆ. ಪ್ರೊಆಕ್ಟಿವ್ ವೀಡಿಯೊದೊಂದಿಗೆ, Gemini ನೀವು ಪ್ರಶ್ನೆಯನ್ನು ಕೇಳದಿದ್ದರೂ ಸಹ ಕ್ಯಾಮರಾ ವೀಕ್ಷಣೆಯಲ್ಲಿ ಉಪಯುಕ್ತ ಬದಲಾವಣೆಯನ್ನು ಗಮನಿಸಿದಾಗ ಮಾತನಾಡಬಹುದು. ಪ್ರಾರಂಭಿಸಲು ನಿಮ್ಮ Gemini API ಕೀಯನ್ನು ನಮೂದಿಸಿ.</string>
+    <string name="welcome_description">Gemini 4 Live ಅಥವಾ GPT-Live-1.2 ಜೊತೆಗೆ ನೇರವಾಗಿ ಮಾತನಾಡಿ ಮತ್ತು ಕ್ಯಾಮೆರಾ ನೋಡುತ್ತಿರುವುದರ ವಿವರಣೆಗಳನ್ನು ಕೇಳಿ.</string>
     <string name="backup_heading">ಡೇಟಾ ಬ್ಯಾಕಪ್</string>
     <string name="backup_notice">ನಿಮ್ಮ ಸಂಭಾಷಣೆ ಇತಿಹಾಸ ಮತ್ತು ಅಪ್ಲಿಕೇಶನ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಹೊಂದಿರುವ ಫೈಲ್ ಅನ್ನು ನೀವು ಆಮದು ಮಾಡಿಕೊಳ್ಳಬಹುದು ಮತ್ತು ರಫ್ತು ಮಾಡಬಹುದು.</string>
     <string name="backup_import">ಇತಿಹಾಸ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಆಮದು ಮಾಡಿ</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">ವಿರಾಮಚಿಹ್ನೆ ಕೀ</string>
     <string name="settings_unsaved">ಬದಲಾವಣೆಗಳನ್ನು ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗೆ ಉಳಿಸುವುದೇ?</string>
     <string name="settings_discard">ಬದಲಾವಣೆಗಳನ್ನು ತ್ಯಜಿಸಿ</string>
-    <string name="backup_include_api_key">API ಕೀಯನ್ನು ಸೇರಿಸಿ</string>
+    <string name="backup_include_api_key">API ಕೀಲಿಗಳನ್ನು ಸೇರಿಸಿ</string>
     <string name="call_photo">ಫೋಟೋ ತೆಗೆಯಿರಿ</string>
     <string name="call_photo_failed">ಫೋಟೋ ತೆಗೆಯಲಾಗಲಿಲ್ಲ.</string>
     <string name="call_shortcut_photo_global">ಮತ್ತೊಂದು ಅಪ್ಲಿಕೇಶನ್ ಸಕ್ರಿಯವಾಗಿರುವಾಗ ಫೋಟೋ ಶಾರ್ಟ್‌ಕಟ್ ಅನ್ನು ಅನುಮತಿಸಿ</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">ಹೊಸತೇನಿದೆ</string>
     <string name="whats_new_version">{0} ನಲ್ಲಿ ಹೊಸದೇನಿದೆ</string>
     <string name="help_voice_examples">"ಈ ಕರೆಯನ್ನು ಕೊನೆಗೊಳಿಸಿ."&#10;"ಈಗ ಫೋಟೋ ತೆಗೆಯಿರಿ."&#10;"ನನ್ನ ಸಂಪೂರ್ಣ ಮುಖವು ಚೌಕಟ್ಟಿನಲ್ಲಿದ್ದಾಗ ಫೋಟೋ ತೆಗೆದುಕೊಳ್ಳಿ."&#10;"ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ತೆಗೆದುಕೊಳ್ಳಿ."&#10;"ಸ್ಕ್ರೀನ್ ಯಾವಾಗ ಬೆಳಗುತ್ತದೆ ಎಂದು ಹೇಳಿ."&#10;"ನಾನು ಅಂತಹದನ್ನು ಎಲ್ಲಿ ಖರೀದಿಸಬಹುದು ಎಂದು ವೆಬ್‌ನಲ್ಲಿ ಹುಡುಕಿ."</string>
-    <string name="release_notes">ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಈಗ Google ಹುಡುಕಾಟವನ್ನು ಅನುಮತಿಸುವುದನ್ನು ಒಳಗೊಂಡಿವೆ. ಈ ಆಯ್ಕೆಯನ್ನು ಆಫ್ ಮಾಡುವುದರಿಂದ ಹೊಸ ಸಂಭಾಷಣೆಗಳಲ್ಲಿ ಪ್ರತ್ಯುತ್ತರಗಳನ್ನು ವೇಗವಾಗಿ ಸ್ವೀಕರಿಸಲು ನಿಮಗೆ ಸಹಾಯ ಮಾಡಬಹುದು.</string>
-    <string name="call_message">Gemini ಗೆ ಸಂದೇಶ</string>
+    <string name="release_notes">ಧ್ವನಿ ಮತ್ತು ಕ್ಯಾಮೆರಾ ಮೂಲಕ ನೇರ ಸಂಭಾಷಣೆಗಾಗಿ Proactiview ಈಗ Gemini 4 Live ಜೊತೆಗೆ OpenAI ನ GPT-Live-1.2 ಅನ್ನು ಬೆಂಬಲಿಸುತ್ತದೆ.&#10;&#10;ಎರಡೂ ಕೀಲಿಗಳನ್ನು ಉಳಿಸಿದ್ದರೆ ಸಂಭಾಷಣೆಯ ನಡುವೆ ಮಾದರಿಯನ್ನು ಬದಲಾಯಿಸಬಹುದು. ಪ್ರಸ್ತುತ ಪೂರೈಕೆದಾರರ API ಕ್ರೆಡಿಟ್ ಮುಗಿದಾಗ Proactiview ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಇನ್ನೊಂದು ಮಾದರಿಗೆ ಬದಲಾಗುತ್ತದೆ.&#10;&#10;ಆ್ಯಪ್‌ನ ವಿವಿಧ ಭಾಗಗಳಲ್ಲಿನ ದೋಷಗಳನ್ನು ಸರಿಪಡಿಸಲಾಗಿದೆ.</string>
+    <string name="call_message">ಸಂದೇಶ</string>
     <string name="call_message_send">ಕಳುಹಿಸು</string>
     <string name="call_message_error">ಸಂದೇಶವನ್ನು ಕಳುಹಿಸಲಾಗಲಿಲ್ಲ.</string>
     <string name="call_disable_media">ಮೈಕ್ರೊಫೋನ್ ಮತ್ತು ವೀಡಿಯೊವನ್ನು ಆಫ್ ಮಾಡಿ</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">ಇವರಿಂದ ರಚಿಸಲಾಗಿದೆ: {0}</string>
     <string name="settings_email_label">ಇಮೇಲ್:</string>
     <string name="settings_email_error">ಇಮೇಲ್ ಅಪ್ಲಿಕೇಶನ್ ತೆರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</string>
+    <string name="live_model">ನೇರ ಸಂಭಾಷಣೆಯ ಮಾದರಿ</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime ಅನ್ನು ಸ್ಥಾಪಿಸಿ.</string>
+    <string name="switch_model">ಮಾದರಿಯನ್ನು ಬದಲಿಸಿ</string>
+    <string name="model_switched">ಮಾದರಿಯನ್ನು ಬದಲಿಸಲಾಗಿದೆ</string>
+    <string name="allow_openai_search">OpenAI ಹುಡುಕಾಟವನ್ನು ಅನುಮತಿಸಿ</string>
 </resources>

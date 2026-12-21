@@ -35,6 +35,10 @@ struct AppSettings: Codable, Equatable, Sendable {
     var languageCode: String
     var systemInstruction: String
     var voiceName = ""
+    var liveProvider = "gemini"
+    var openAiVoice = "marin"
+    var allowOpenAiSearch = false
+    var welcomeCompleted = false
     var echoProtection = false
     var allowGoogleSearch = true
     var shakeEnabled = true
@@ -55,6 +59,7 @@ struct AppSettings: Codable, Equatable, Sendable {
         case globalMicrophoneShortcut, globalCameraShortcut, globalScreenShortcut, globalDisableMediaShortcut
         case globalHangUpShortcut
         case globalPhotoShortcut
+        case liveProvider, openAiVoice, allowOpenAiSearch, welcomeCompleted
     }
 
     init() {
@@ -73,6 +78,10 @@ struct AppSettings: Codable, Equatable, Sendable {
             ? Self.defaultSystemInstruction(for: languageCode)
             : decodedInstruction
         voiceName = try values.decodeIfPresent(String.self, forKey: .voiceName) ?? ""
+        liveProvider = try values.decodeIfPresent(String.self, forKey: .liveProvider) ?? "gemini"
+        openAiVoice = try values.decodeIfPresent(String.self, forKey: .openAiVoice) ?? "marin"
+        allowOpenAiSearch = try values.decodeIfPresent(Bool.self, forKey: .allowOpenAiSearch) ?? false
+        welcomeCompleted = try values.decodeIfPresent(Bool.self, forKey: .welcomeCompleted) ?? false
         echoProtection = try values.decodeIfPresent(Bool.self, forKey: .echoProtection) ?? false
         allowGoogleSearch = try values.decodeIfPresent(Bool.self, forKey: .allowGoogleSearch) ?? true
         shakeEnabled = try values.decodeIfPresent(Bool.self, forKey: .shakeEnabled) ?? true

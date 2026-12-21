@@ -70,7 +70,7 @@ public final class CallService extends Service implements ActiveCall.Listener {
         if (observer == listener) observer = null;
     }
 
-    ActiveCall begin(String key, String instruction, String voice, boolean echoProtection, boolean allowGoogleSearch,
+    ActiveCall begin(ActiveCall.Model model, ActiveCall.Model alternative, String instruction, boolean echoProtection,
                      HistoryStore.Conversation conversation, List<HistoryStore.Entry> entries) {
         if (call != null) return call;
         boolean microphone = hasPermission(Manifest.permission.RECORD_AUDIO);
@@ -83,9 +83,9 @@ public final class CallService extends Service implements ActiveCall.Listener {
             stopSelf();
             return null;
         }
-        call = new ActiveCall(this, ((ProactiviewApp) getApplication()).captures, instruction, voice,
-                echoProtection, allowGoogleSearch, microphone, camera, conversation, entries, this);
-        call.start(key);
+        call = new ActiveCall(this, ((ProactiviewApp) getApplication()).captures, instruction, model, alternative,
+                echoProtection, microphone, camera, conversation, entries, this);
+        call.start();
         return call;
     }
 

@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Keskustele Gemini:n kanssa ja anna sen kuvata hyödyllisiä muutoksia kameranäkymään.</string>
     <string name="start_call">Aloita keskustelu</string>
-    <string name="shortcut_short">Puhu Gemini:lle</string>
+    <string name="shortcut_short">Aloita keskustelu</string>
     <string name="settings">Asetukset</string>
     <string name="voice_heading">Assistentin ääni</string>
     <string name="voice_button">Valitse ääni (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Salli Google-haku</string>
     <string name="api_settings">API avain</string>
     <string name="key_missing">Aloita keskustelu antamalla Gemini API-avain.</string>
-    <string name="key_field">Gemini API avain</string>
+    <string name="key_field">API avain (Gemini)</string>
     <string name="key_paste">Liitä avain leikepöydältä</string>
-    <string name="key_pasted">Avain liitetty. Valitse Tallenna avain säilyttääksesi sen.</string>
+    <string name="key_pasted">Avain liitetty.</string>
+    <string name="use_api_key">Käytä tätä avainta</string>
     <string name="key_clipboard_error">Leikepöydällä ei ole API-näppäintä. Kopioi avain tiedostosta Google AI Studio ja yritä uudelleen.</string>
     <string name="key_remove">Poista tallennettu avain</string>
     <string name="key_invalid">Anna kelvollinen Gemini API-avain ilman välilyöntejä.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Asetukset tallennettu.</string>
     <string name="settings_save_error">Asetuksia ei voitu tallentaa.</string>
     <string name="welcome_title">Tervetuloa Proactiview:ään</string>
-    <string name="welcome_description">Proactiview yhdistää sinut Gemini 4 Liveen. Proaktiivisen videon avulla Gemini voi puhua, kun se havaitsee hyödyllisen muutoksen kameranäkymässä, vaikka et olisi esittänyt kysymystä. Aloita kirjoittamalla Gemini API-avain.</string>
+    <string name="welcome_description">Keskustele reaaliajassa Gemini 4 Liven tai GPT-Live-1.2:n kanssa ja kuuntele kuvauksia siitä, mitä kamera näkee.</string>
     <string name="backup_heading">Tietojen varmuuskopiointi</string>
     <string name="backup_notice">Voit tuoda ja viedä tiedoston, joka sisältää keskusteluhistoriasi ja sovellusasetukset.</string>
     <string name="backup_import">Tuo historia ja asetukset</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Matala</string>
     <string name="shake_sensitivity_standard">Vakio</string>
     <string name="shake_sensitivity_high">Korkea</string>
-    <string name="backup_include_api_key">Mukana API-avain</string>
+    <string name="backup_include_api_key">Sisällytä API-avaimet</string>
     <string name="shake_sensitivity_hide">Piilota tärinän herkkyys</string>
     <string name="open_conversation">Avaa keskustelu</string>
     <string name="call_photo">Ota valokuva</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Raporttia ei voitu lähettää. Tarkista yhteys ja yritä uudelleen.</string>
     <string name="report_unavailable">Raportointi ei ole tilapäisesti käytettävissä tässä koontiversiossa.</string>
     <string name="report_reason_required">Valitse syy.</string>
+    <string name="live_model">Reaaliaikaisen keskustelun malli</string>
+    <string name="switch_model">Vaihda mallia</string>
+    <string name="model_switched">Malli vaihdettu</string>
+    <string name="allow_openai_search">Salli OpenAI-haku</string>
 </resources>

@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Snakk med Gemini og la den beskrive nyttige endringer i kameravisningen.</string>
     <string name="start_call">Start samtale</string>
-    <string name="shortcut_short">Snakk med Gemini</string>
+    <string name="shortcut_short">Start samtale</string>
     <string name="settings">Innstillinger</string>
     <string name="voice_heading">Assistentstemme</string>
     <string name="voice_button">Velg stemme (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Tillat Google Søk</string>
     <string name="api_settings">API nøkkel</string>
     <string name="key_missing">Skriv inn en Gemini API-tast for å starte en samtale.</string>
-    <string name="key_field">Gemini API nøkkel</string>
+    <string name="key_field">API nøkkel (Gemini)</string>
     <string name="key_paste">Lim inn nøkkel fra utklippstavlen</string>
-    <string name="key_pasted">Nøkkel limt inn. Velg Lagre nøkkel for å beholde den.</string>
+    <string name="key_pasted">Nøkkel limt inn.</string>
+    <string name="use_api_key">Bruk denne nøkkelen</string>
     <string name="key_clipboard_error">Det er ingen API-nøkkel i utklippstavlen. Kopier nøkkelen fra Google AI Studio og prøv igjen.</string>
     <string name="key_remove">Fjern lagret nøkkel</string>
     <string name="key_invalid">Skriv inn en gyldig Gemini API-nøkkel uten mellomrom.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Innstillinger lagret.</string>
     <string name="settings_save_error">Kunne ikke lagre innstillingene.</string>
     <string name="welcome_title">Velkommen til Proactiview</string>
-    <string name="welcome_description">Proactiview kobler deg til Gemini 4 Live. Med Proactive Video kan Gemini snakke når den merker en nyttig endring i kameravisningen selv om du ikke har stilt et spørsmål. Skriv inn Gemini API-nøkkelen for å komme i gang.</string>
+    <string name="welcome_description">Snakk direkte med Gemini 4 Live eller GPT-Live-1.2, og hør beskrivelser av det kameraet ser.</string>
     <string name="backup_heading">Sikkerhetskopiering av data</string>
     <string name="backup_notice">Du kan importere og eksportere en fil som inneholder samtaleloggen og appinnstillingene.</string>
     <string name="backup_import">Importer historikk og innstillinger</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Lav</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">Høy</string>
-    <string name="backup_include_api_key">Ta med API-nøkkelen</string>
+    <string name="backup_include_api_key">Inkluder API-nøkler</string>
     <string name="shake_sensitivity_hide">Skjul ristefølsomhet</string>
     <string name="open_conversation">Åpen samtale</string>
     <string name="call_photo">Ta bilde</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Rapporten kunne ikke sendes. Sjekk tilkoblingen og prøv igjen.</string>
     <string name="report_unavailable">Rapportering er midlertidig utilgjengelig i denne versjonen.</string>
     <string name="report_reason_required">Velg en grunn.</string>
+    <string name="live_model">Modell for direktesamtaler</string>
+    <string name="switch_model">Bytt modell</string>
+    <string name="model_switched">Modellen er byttet</string>
+    <string name="allow_openai_search">Tillat OpenAI Søk</string>
 </resources>

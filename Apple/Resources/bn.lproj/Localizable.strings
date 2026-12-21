@@ -11,7 +11,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Gemini-এর সঙ্গে কথা বলুন এবং ক্যামেরার ছবিতে গুরুত্বপূর্ণ পরিবর্তনের বর্ণনা শুনুন।";
 "home.no_key" = "কথোপকথন শুরু করতে একটি Gemini API কী লিখুন।";
-"settings.api_key" = "Gemini API কী";
+"settings.api_key" = "API কী (Gemini)";
 "settings.save_key" = "সংরক্ষণ করুন";
 "settings.key_saved" = "API কী নিরাপদে কীচেইনে সংরক্ষণ করা হয়েছে।";
 "history.empty" = "সংরক্ষিত কথোপকথন নেই।";
@@ -112,7 +112,7 @@
 "settings.data_section" = "ডেটার ব্যাকআপ";
 "settings.import" = "ইতিহাস ও সেটিংস ইমপোর্ট করুন";
 "settings.export" = "ইতিহাস ও সেটিংস এক্সপোর্ট করুন";
-"settings.export_api_key" = "রপ্তানিতে API কী অন্তর্ভুক্ত করুন";
+"settings.export_api_key" = "API কীগুলো অন্তর্ভুক্ত করুন";
 "settings.export_api_key_safe" = "API কী অন্তর্ভুক্ত হবে না। এটি নিরাপদ ডিফল্ট সেটিং।";
 "settings.export_api_key_warning" = "সতর্কতা: JSON ফাইলে API কী সাধারণ লেখায় রাখা হবে। ফাইলটি সুরক্ষিত রাখুন এবং শেয়ার করবেন না।";
 "settings.imported" = "ডেটা ইমপোর্ট হয়েছে।";
@@ -181,3 +181,14 @@
 "home.capture_open" = "সংরক্ষিত ছবি খুলুন";
 "capture.open_error" = "ফোল্ডার খোলা বা বদলানো যায়নি।";
 "capture.empty" = "কোনো ছবি তোলা হয়নি।";
+"whats_new.automatic_light" = "কথোপকথনের সময় পেছনের ক্যামেরার ছবি খুব অন্ধকার হলে টর্চ স্বয়ংক্রিয়ভাবে জ্বলে উঠতে পারে।";
+"live_model" = "লাইভ কথোপকথনের মডেল";
+"switch_model" = "মডেল বদলান";
+"model_switched" = "মডেল বদলানো হয়েছে";
+"allow_openai_search" = "OpenAI সার্চের অনুমতি দিন";
+"settings.version" = "আপনি %@ সংস্করণ ব্যবহার করছেন।";
+"openai_api_key" = "API কী (OpenAI)";
+"settings.key_use" = "এই কী ব্যবহার করুন";
+"call.options" = "কথোপকথন নিয়ন্ত্রণের আরও বিকল্প";
+"release_notes" = "সরাসরি কণ্ঠ ও ক্যামেরাসহ কথোপকথনের জন্য Proactiview এখন Gemini 4 Live-এর পাশাপাশি OpenAI-এর GPT-Live-1.2 সমর্থন করে।\n\nদুটি কী সংরক্ষণ করা থাকলে কথোপকথনের মাঝেই মডেল বদলানো যায়। বর্তমান পরিষেবার API ক্রেডিট শেষ হলে Proactiview নিজে থেকেই অন্য মডেলে চলে যাবে।\n\nঅ্যাপের বিভিন্ন অংশের ত্রুটি সংশোধন করা হয়েছে।";
+"welcome.description" = "Gemini 4 Live বা GPT-Live-1.2-এর সঙ্গে সরাসরি কথা বলুন এবং ক্যামেরায় যা দেখা যাচ্ছে তার বর্ণনা শুনুন।";

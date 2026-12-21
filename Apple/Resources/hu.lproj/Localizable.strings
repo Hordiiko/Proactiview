@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Beszéljen a Gemini-vel, és hallgassa meg a kamerakép jelentős változásainak leírását.";
 "home.no_key" = "Először mentse el a Gemini API kulcsot a Beállításokban.";
-"settings.api_key" = "Gemini API kulcs";
+"settings.api_key" = "API kulcs (Gemini)";
 "settings.save_key" = "Mentse el a API kulcsot";
 "settings.key_saved" = "A API kulcs biztonságosan el lett mentve a Keychain mappába.";
 "history.empty" = "Még nincsenek mentett beszélgetései.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Engedélyezze a Proactiview számára, hogy fényképeket adjon hozzá a Beállításokban.";
 "call.light_disable" = "Kapcsolja ki a zseblámpát";
 "call.light_enable" = "Kapcsolja be a zseblámpát";
-"call.transcript_hide" = "Átirat elrejtése";
-"call.transcript_show" = "Átirat megjelenítése";
+"call.transcript_hide" = "Élő átirat elrejtése";
+"call.transcript_show" = "Élő átirat megjelenítése";
 "state.enabled_masculine" = "On";
 "state.enabled_feminine" = "On";
 "state.disabled_feminine" = "Le";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Adatok és biztonsági mentés";
 "settings.import" = "Beállítások és beszélgetések importálása a JSON-ből";
 "settings.export" = "A beállítások és a beszélgetések exportálása a JSON formátumba";
-"settings.export_api_key" = "Szerelje be a API kulcsot az exportálásba";
+"settings.export_api_key" = "API-kulcsok felvétele";
 "settings.export_api_key_safe" = "A API kulcs nem lesz mellékelve. Ez a biztonságos alapértelmezett.";
 "settings.export_api_key_warning" = "Figyelmeztetés: a API kulcs egyszerű szövegként kerül tárolásra a JSON fájlban. Védje meg ezt a fájlt, és ne ossza meg.";
 "settings.imported" = "A beállítások és a beszélgetések importálva.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Nyissa meg a rögzített képeket";
 "capture.open_error" = "Nem sikerült megnyitni vagy módosítani a rögzítési mappát.";
 "capture.empty" = "Nincsenek rögzített képek.";
+"whats_new.automatic_light" = "A zseblámpa hívás közben automatikusan bekapcsolhat, ha a hátsó kamera képe nagyon elsötétül.";
+"live_model" = "Élő beszélgetési modell";
+"switch_model" = "Modellváltás";
+"model_switched" = "Modellváltás megtörtént";
+"allow_openai_search" = "OpenAI Keresés engedélyezése";
+"settings.version" = "Ön a %@ verziót használja.";
+"openai_api_key" = "API kulcs (OpenAI)";
+"settings.key_use" = "Kulcs használata";
+"call.options" = "További beszélgetésvezérlők";
+"release_notes" = "A Proactiview már az OpenAI GPT-Live-1.2 modelljét is támogatja a Gemini 4 Live mellett az élő, hanggal és kamerával zajló beszélgetésekhez.\n\nHa mindkét kulcsot elmentetted, beszélgetés közben is válthatsz modellt. Ha az aktív szolgáltatónál elfogy az API-egyenleg, a Proactiview automatikusan átvált a másik modellre.\n\nHibajavítások az alkalmazás különböző részein.";
+"welcome.description" = "Beszélgess élőben a Gemini 4 Live vagy a GPT-Live-1.2 modellel, és hallgasd meg, mit lát a kamera.";

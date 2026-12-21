@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Խոսեք Gemini-ի հետ և թույլ տվեք նկարագրել տեսախցիկի տեսարանի օգտակար փոփոխությունները:</string>
     <string name="start_call">Սկսել խոսակցությունը</string>
-    <string name="shortcut_short">Խոսեք Gemini-ի հետ</string>
+    <string name="shortcut_short">Սկսել խոսակցությունը</string>
     <string name="settings">Կարգավորումներ</string>
     <string name="voice_heading">Օգնական ձայն</string>
     <string name="voice_button">Ընտրեք ձայնը ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Թույլատրել Google Որոնումը</string>
     <string name="api_settings">API բանալի</string>
     <string name="key_missing">Զրույց սկսելու համար մուտքագրեք Gemini API ստեղնը:</string>
-    <string name="key_field">Gemini API բանալի</string>
+    <string name="key_field">API բանալի (Gemini)</string>
     <string name="key_paste">Տեղադրեք ստեղնը clipboard-ից</string>
     <string name="key_pasted">Բանալին փակցված է: Ընտրեք Պահպանել ստեղնը՝ այն պահելու համար:</string>
     <string name="key_clipboard_error">Clipboard-ում API բանալի չկա: Պատճենեք բանալին Google AI Studio-ից և նորից փորձեք:</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Օգնականի ձայնը պահվեց:</string>
     <string name="settings_saved">Կարգավորումները պահված են:</string>
     <string name="welcome_title">Բարի գալուստ Proactiview</string>
-    <string name="welcome_description">Proactiview-ը ձեզ միացնում է Gemini 4 Live-ին: Proactive Video-ի միջոցով Gemini-ը կարող է խոսել, երբ նկատում է տեսախցիկի տեսարանի օգտակար փոփոխություն, նույնիսկ եթե դուք հարց չեք տվել: Սկսելու համար մուտքագրեք ձեր Gemini API բանալին:</string>
+    <string name="welcome_description">Ուղիղ զրուցեք Gemini 4 Live-ի կամ GPT-Live-1.2-ի հետ և լսեք, թե ինչ է տեսնում տեսախցիկը։</string>
     <string name="backup_heading">Տվյալների կրկնօրինակում</string>
     <string name="backup_notice">Դուք կարող եք ներմուծել և արտահանել ձեր խոսակցության պատմությունը և հավելվածի կարգավորումները պարունակող ֆայլ:</string>
     <string name="backup_import">Ներմուծեք պատմությունը և կարգավորումները</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Կետադրական բանալի</string>
     <string name="settings_unsaved">Պահե՞լ փոփոխությունները կարգավորումներում:</string>
     <string name="settings_discard">Չեղարկել փոփոխությունները</string>
-    <string name="backup_include_api_key">Ներառեք API ստեղնը</string>
+    <string name="backup_include_api_key">Ներառել API բանալիները</string>
     <string name="call_photo">Լուսանկարեք</string>
     <string name="call_photo_failed">Չհաջողվեց լուսանկարել:</string>
     <string name="call_shortcut_photo_global">Թույլատրել լուսանկարի դյուրանցումը, քանի դեռ մեկ այլ հավելված ակտիվ է</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Ինչ նորություն կա</string>
     <string name="whats_new_version">Ինչ նորություն կա {0}-ում</string>
     <string name="help_voice_examples">«Վերջացրեք այս զանգը»:&#10;«Հիմա լուսանկարիր»:&#10;«Լուսանկարիր, երբ ամբողջ դեմքս կադրում է»:&#10;«Վերցրեք սքրինշոթ»:&#10;«Ասա ինձ, երբ էկրանը լուսավորվի»:&#10;«Որոնեք համացանցում, որտեղ կարող եմ նման բան գնել»:</string>
-    <string name="release_notes">Կարգավորումներն այժմ ներառում են Թույլատրել Google որոնումը: Այս ընտրանքն անջատելը կարող է օգնել ձեզ ավելի արագ պատասխաններ ստանալ նոր խոսակցություններում:</string>
-    <string name="call_message">Հաղորդագրություն Gemini-ին</string>
+    <string name="release_notes">Proactiview-ն այժմ Gemini 4 Live-ի հետ մեկտեղ աջակցում է նաև OpenAI-ի GPT-Live-1.2 մոդելը՝ ձայնով ու տեսախցիկով ուղիղ զրույցների համար։&#10;&#10;Երկու բանալիները պահելու դեպքում կարող եք փոխել մոդելը զրույցի ընթացքում։ Երբ ընթացիկ մատակարարի API վարկերը սպառվում են, Proactiview-ն ինքնաբերաբար անցնում է մյուս մոդելին։&#10;&#10;Ուղղվել են հավելվածի տարբեր մասերի սխալներ։</string>
+    <string name="call_message">Հաղորդագրություն</string>
     <string name="call_message_send">Ուղարկել</string>
     <string name="call_message_error">Հաղորդագրությունը չհաջողվեց ուղարկել:</string>
     <string name="call_disable_media">Անջատեք խոսափողը և տեսանյութը</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Ստեղծվել է {0}-ի կողմից</string>
     <string name="settings_email_label">Էլ.</string>
     <string name="settings_email_error">Չհաջողվեց բացել էլփոստի հավելված:</string>
+    <string name="live_model">Ուղիղ զրույցի մոդել</string>
+    <string name="openai_runtime_required">Տեղադրեք Microsoft Edge WebView2 Runtime-ը։</string>
+    <string name="switch_model">Փոխել մոդելը</string>
+    <string name="model_switched">Մոդելը փոխվել է</string>
+    <string name="allow_openai_search">Թույլատրել OpenAI Որոնումը</string>
 </resources>

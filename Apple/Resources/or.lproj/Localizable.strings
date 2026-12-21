@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Gemini ସହିତ କଥାବାର୍ତ୍ତା କରନ୍ତୁ ଏବଂ କ୍ୟାମେରା ପ୍ରତିଛବିରେ ଅର୍ଥପୂର୍ଣ୍ଣ ପରିବର୍ତ୍ତନଗୁଡ଼ିକର ବର୍ଣ୍ଣନା ଶୁଣନ୍ତୁ |";
 "home.no_key" = "ପ୍ରଥମେ ଆପଣଙ୍କର Gemini API କି କୁ ସେଟିଙ୍ଗରେ ସେଭ୍ କରନ୍ତୁ |";
-"settings.api_key" = "Gemini API କି";
+"settings.api_key" = "API କି (Gemini)";
 "settings.save_key" = "API କି ସଞ୍ଚୟ କରନ୍ତୁ |";
 "settings.key_saved" = "API କି ସୁରକ୍ଷିତ ଭାବରେ Keychain ରେ ସଞ୍ଚୟ କରାଯାଇଥିଲା |";
 "history.empty" = "ଆପଣଙ୍କର ଏପର୍ଯ୍ୟନ୍ତ କ saved ଣସି ସଞ୍ଚିତ ବାର୍ତ୍ତାଳାପ ନାହିଁ |";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "ସେଟିଂସମୂହରେ ଫଟୋ ଯୋଡିବାକୁ Proactiview କୁ ଅନୁମତି ଦିଅନ୍ତୁ |";
 "call.light_disable" = "ଫ୍ଲାସ୍ ଲାଇଟ୍ ବନ୍ଦ କରନ୍ତୁ |";
 "call.light_enable" = "ଫ୍ଲାସ୍ ଲାଇଟ୍ ଟର୍ନ୍ ଅନ୍ କରନ୍ତୁ |";
-"call.transcript_hide" = "ଟ୍ରାନ୍ସକ୍ରିପ୍ଟ ଲୁଚାନ୍ତୁ |";
-"call.transcript_show" = "ଟ୍ରାନ୍ସକ୍ରିପ୍ଟ ଦେଖାନ୍ତୁ |";
+"call.transcript_hide" = "ଲାଇଭ୍ ଟ୍ରାନ୍ସକ୍ରିପ୍ଟ ଲୁଚାନ୍ତୁ |";
+"call.transcript_show" = "ଲାଇଭ୍ ଟ୍ରାନ୍ସକ୍ରିପ୍ଟ ଦେଖାନ୍ତୁ |";
 "state.enabled_masculine" = "ଅନ୍";
 "state.enabled_feminine" = "ଅନ୍";
 "state.disabled_feminine" = "ବନ୍ଦ";
@@ -114,7 +114,7 @@
 "settings.data_section" = "ଡାଟା ଏବଂ ବ୍ୟାକଅପ୍ |";
 "settings.import" = "JSON ରୁ ସେଟିଂ ଏବଂ ବାର୍ତ୍ତାଳାପ ଆମଦାନୀ କରନ୍ତୁ |";
 "settings.export" = "JSON କୁ ସେଟିଂ ଏବଂ ବାର୍ତ୍ତାଳାପ ରପ୍ତାନି କରନ୍ତୁ |";
-"settings.export_api_key" = "ରପ୍ତାନିରେ API କି ଅନ୍ତର୍ଭୂକ୍ତ କରନ୍ତୁ |";
+"settings.export_api_key" = "API କିଗୁଡ଼ିକ ଅନ୍ତର୍ଭୁକ୍ତ କରନ୍ତୁ";
 "settings.export_api_key_safe" = "API କି ଅନ୍ତର୍ଭୂକ୍ତ ହେବ ନାହିଁ | ଏହା ହେଉଛି ସୁରକ୍ଷିତ ଡିଫଲ୍ଟ |";
 "settings.export_api_key_warning" = "ଚେତାବନୀ: API କି JSON ଫାଇଲରେ ସାଧା ପାଠ୍ୟ ଭାବରେ ଗଚ୍ଛିତ ହେବ | ଏହି ଫାଇଲକୁ ସୁରକ୍ଷିତ କରନ୍ତୁ ଏବଂ ଏହାକୁ ଅଂଶୀଦାର କରନ୍ତୁ ନାହିଁ |";
 "settings.imported" = "ସେଟିଂ ଏବଂ ବାର୍ତ୍ତାଳାପ ଆମଦାନୀ ହୋଇଥିଲା |";
@@ -162,3 +162,14 @@
 "home.capture_open" = "କଏଦ ହୋଇଥିବା ପ୍ରତିଛବିଗୁଡିକ ଖୋଲନ୍ତୁ |";
 "capture.open_error" = "କ୍ୟାପଚର ଫୋଲ୍ଡର ଖୋଲି କିମ୍ବା ପରିବର୍ତ୍ତନ କରିପାରିବ ନାହିଁ |";
 "capture.empty" = "କୌଣସି ଛବି ଉଠାଯାଇନାହିଁ।";
+"whats_new.automatic_light" = "କଲ୍ ସମୟରେ ପଛ କ୍ୟାମେରାର ଦୃଶ୍ୟ ଅତ୍ୟଧିକ ଅନ୍ଧାର ହେଲେ ଟର୍ଚ୍ଚ ଆପେଆପେ ଜଳିପାରେ।";
+"live_model" = "ଲାଇଭ୍ କଥାବାର୍ତ୍ତାର ମଡେଲ୍";
+"switch_model" = "ମଡେଲ୍ ବଦଳାନ୍ତୁ";
+"model_switched" = "ମଡେଲ୍ ବଦଳିଛି";
+"allow_openai_search" = "OpenAI ସନ୍ଧାନକୁ ଅନୁମତି ଦିଅନ୍ତୁ |";
+"settings.version" = "ଆପଣ %@ ସଂସ୍କରଣ ବ୍ୟବହାର କରୁଛନ୍ତି |";
+"openai_api_key" = "API କି (OpenAI)";
+"settings.key_use" = "ଏହି କି ବ୍ୟବହାର କରନ୍ତୁ";
+"call.options" = "ଅଧିକ ବାର୍ତ୍ତାଳାପ ନିୟନ୍ତ୍ରଣ |";
+"release_notes" = "ସ୍ୱର ଓ କ୍ୟାମେରା ଜରିଆରେ ସିଧାସଳଖ କଥାବାର୍ତ୍ତା ପାଇଁ Proactiview ଏବେ Gemini 4 Live ସହିତ OpenAIର GPT-Live-1.2କୁ ମଧ୍ୟ ସମର୍ଥନ କରେ।\n\nଉଭୟ କି ସେଭ୍ ହୋଇଥିଲେ କଥାବାର୍ତ୍ତା ବେଳେ ମଡେଲ୍ ବଦଳାଇପାରିବେ। ବର୍ତ୍ତମାନର ସେବାଦାତାଙ୍କ API କ୍ରେଡିଟ୍ ସରିଗଲେ Proactiview ସ୍ୱୟଂଚାଳିତ ଭାବେ ଅନ୍ୟ ମଡେଲ୍‌କୁ ବଦଳେ।\n\nଆପ୍‌ର ବିଭିନ୍ନ ଅଂଶର ତ୍ରୁଟି ସୁଧାରାଯାଇଛି।";
+"welcome.description" = "Gemini 4 Live କିମ୍ବା GPT-Live-1.2 ସହିତ ସିଧାସଳଖ କଥା ହୁଅନ୍ତୁ ଏବଂ କ୍ୟାମେରାରେ ଯାହା ଦେଖାଯାଏ ତାହାର ବର୍ଣ୍ଣନା ଶୁଣନ୍ତୁ।";

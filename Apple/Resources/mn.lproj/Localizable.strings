@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Gemini-тэй ярилцаж, камерын дүрс дэх мэдэгдэхүйц өөрчлөлтүүдийн тайлбарыг сонсоорой.";
 "home.no_key" = "Эхлээд \"Тохиргоо\" хэсэгт Gemini API түлхүүрээ хадгална уу.";
-"settings.api_key" = "Gemini API түлхүүр";
+"settings.api_key" = "API түлхүүр (Gemini)";
 "settings.save_key" = "API түлхүүрийг хадгал";
 "settings.key_saved" = "API түлхүүрийг Keychain-д найдвартай хадгалсан.";
 "history.empty" = "Танд хадгалсан харилцан яриа хараахан алга.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Proactiview-г \"Тохиргоо\" хэсэгт зураг нэмэхийг зөвшөөрнө үү.";
 "call.light_disable" = "Гар чийдэнг унтраа";
 "call.light_enable" = "Гар чийдэн асаана уу";
-"call.transcript_hide" = "Сийрүүлгийг нуух";
-"call.transcript_show" = "Сийрүүлгийг харуулах";
+"call.transcript_hide" = "Шууд хуулбарыг нуух";
+"call.transcript_show" = "Шууд хуулбарыг харуулах";
 "state.enabled_masculine" = "Асаалттай";
 "state.enabled_feminine" = "Асаалттай";
 "state.disabled_feminine" = "Унтраах";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Өгөгдөл ба нөөцлөлт";
 "settings.import" = "JSON-аас тохиргоо болон харилцан яриаг импортлох";
 "settings.export" = "Тохиргоо болон харилцан яриаг JSON руу экспортлох";
-"settings.export_api_key" = "Экспортод API түлхүүрийг оруулна уу";
+"settings.export_api_key" = "API түлхүүрүүдийг оруулах";
 "settings.export_api_key_safe" = "API түлхүүрийг оруулахгүй. Энэ бол аюулгүй стандарт юм.";
 "settings.export_api_key_warning" = "Анхааруулга: API түлхүүр нь JSON файлд энгийн текст хэлбэрээр хадгалагдах болно. Энэ файлыг хамгаалж, хуваалцаж болохгүй.";
 "settings.imported" = "Тохиргоо болон харилцан яриаг импортолсон.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Авсан зургуудыг нээх";
 "capture.open_error" = "Зурах фолдерыг нээж эсвэл өөрчилж чадсангүй.";
 "capture.empty" = "Авсан зураг алга.";
+"whats_new.automatic_light" = "Дуудлагын үеэр арын камерын дүрс хэт харанхуй болбол гар чийдэн автоматаар асаж болно.";
+"live_model" = "Шууд ярианы загвар";
+"switch_model" = "Загвар солих";
+"model_switched" = "Загварыг сольсон";
+"allow_openai_search" = "OpenAI хайлтыг зөвшөөрөх";
+"settings.version" = "Та %@ хувилбарыг ашиглаж байна.";
+"openai_api_key" = "API түлхүүр (OpenAI)";
+"settings.key_use" = "Энэ түлхүүрийг ашиглах";
+"call.options" = "Илүү олон харилцан ярианы хяналт";
+"release_notes" = "Proactiview одоо Gemini 4 Live-аас гадна OpenAI-ийн GPT-Live-1.2-ыг дэмждэг. Дуу хоолой, камераар шууд ярилцах боломжтой.\n\nХоёр түлхүүрийг хадгалсан бол ярианы үеэр загварыг сольж болно. Одоогийн үйлчилгээ үзүүлэгчийн API кредит дуусахад Proactiview нөгөө загвар руу автоматаар шилжинэ.\n\nАппын янз бүрийн хэсгийн алдааг зассан.";
+"welcome.description" = "Gemini 4 Live эсвэл GPT-Live-1.2-той шууд ярилцаж, камер юу харж байгааг сонсоорой.";

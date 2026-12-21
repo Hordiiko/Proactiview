@@ -11,7 +11,7 @@
     <string name="help_voice">Codka amarrada inta lagu jiro wicitaanka</string>
     <string name="help_voice_examples">\"Dhamee wicitaankan.\"\n\"Hadda sawir qaad.\"\n\"Sawir ka qaad marka wejigayga oo dhan uu ku dhex jiro qaabka.\"\n“Ka qaad sawir shaashadda.”\n\"Ii sheeg marka ay shaashadu iftiimiso.\"\n\"Ka raadi shabakada meesha aan ka iibsan karo wax sidan oo kale ah.\"</string>
     <string name="help_voice_light">\"Daar tooshashka.\"\n\"Dami tooshashka.\"</string>
-    <string name="release_notes">Dejimaha si toos ah ayaa loo kaydiyaa. Sawirrada la qaaday ka fur shaashadda hore.</string>
+    <string name="release_notes">Proactiview hadda wuxuu taageeraa GPT-Live-1.2 ee OpenAI iyo Gemini 4 Live si wada hadal toos ah loogu yeesho cod iyo kamarad.\n\nMarka labada fure la kaydiyo, waad beddeli kartaa moodeelka adiga oo wada hadlaya. Marka lacagta API ee adeeg bixiyaha hadda la isticmaalayo dhammaato, Proactiview si toos ah ayuu ugu wareegaa moodeelka kale.\n\nKhaladaadka qaybaha kala duwan ee abka waa la saxay.</string>
     <string name="call_message_open">Qor fariin</string>
     <string name="call_message">Fariinta ku socota Gemini</string>
     <string name="call_message_send">Dir</string>

@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">พูดคุยกับ Gemini และปล่อยให้มันอธิบายการเปลี่ยนแปลงที่เป็นประโยชน์ในมุมมองกล้อง</string>
     <string name="start_call">เริ่มการสนทนา</string>
-    <string name="shortcut_short">คุยกับ Gemini</string>
+    <string name="shortcut_short">เริ่มการสนทนา</string>
     <string name="settings">การตั้งค่า</string>
     <string name="voice_heading">เสียงผู้ช่วย</string>
     <string name="voice_button">เลือกเสียง (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">อนุญาตการค้นหาของ Google</string>
     <string name="api_settings">กุญแจ API</string>
     <string name="key_missing">ป้อนคีย์ Gemini API เพื่อเริ่มการสนทนา</string>
-    <string name="key_field">คีย์ Gemini API</string>
+    <string name="key_field">กุญแจ API (Gemini)</string>
     <string name="key_paste">วางคีย์จากคลิปบอร์ด</string>
-    <string name="key_pasted">วางคีย์แล้ว เลือกบันทึกคีย์เพื่อเก็บไว้</string>
+    <string name="key_pasted">วางคีย์แล้ว</string>
+    <string name="use_api_key">ใช้คีย์นี้</string>
     <string name="key_clipboard_error">ไม่มีคีย์ API ในคลิปบอร์ด คัดลอกคีย์จาก Google AI Studio แล้วลองอีกครั้ง</string>
     <string name="key_remove">ลบคีย์ที่บันทึกไว้</string>
     <string name="key_invalid">ป้อนคีย์ Gemini API ที่ถูกต้องโดยไม่มีช่องว่าง</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">บันทึกการตั้งค่าแล้ว</string>
     <string name="settings_save_error">ไม่สามารถบันทึกการตั้งค่าได้</string>
     <string name="welcome_title">ยินดีต้อนรับสู่ Proactiview</string>
-    <string name="welcome_description">Proactiview เชื่อมต่อคุณกับ Gemini 4 Live ด้วย Proactive Video ทำให้ Gemini สามารถพูดได้เมื่อสังเกตเห็นการเปลี่ยนแปลงที่เป็นประโยชน์ในมุมมองกล้อง แม้ว่าคุณจะไม่ได้ถามคำถามก็ตาม ป้อนรหัส Gemini API ของคุณเพื่อเริ่มต้น</string>
+    <string name="welcome_description">สนทนาสดกับ Gemini 4 Live หรือ GPT-Live-1.2 และฟังคำบรรยายสิ่งที่กล้องมองเห็น</string>
     <string name="backup_heading">การสำรองข้อมูล</string>
     <string name="backup_notice">คุณสามารถนำเข้าและส่งออกไฟล์ที่มีประวัติการสนทนาและการตั้งค่าแอปของคุณได้</string>
     <string name="backup_import">ประวัติการนำเข้าและการตั้งค่า</string>
@@ -155,4 +156,8 @@
     <string name="report_error">ไม่สามารถส่งรายงานได้ ตรวจสอบการเชื่อมต่อของคุณแล้วลองอีกครั้ง</string>
     <string name="report_unavailable">การรายงานไม่พร้อมใช้งานชั่วคราวในรุ่นนี้</string>
     <string name="report_reason_required">เลือกเหตุผล</string>
+    <string name="live_model">โมเดลสนทนาแบบสด</string>
+    <string name="switch_model">สลับโมเดล</string>
+    <string name="model_switched">สลับโมเดลแล้ว</string>
+    <string name="allow_openai_search">อนุญาตการค้นหาของ OpenAI</string>
 </resources>

@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini-এর সঙ্গে কথা বলুন এবং ক্যামেরার ছবিতে গুরুত্বপূর্ণ পরিবর্তনের বর্ণনা শুনুন।</string>
     <string name="start_call">কথোপকথন শুরু করুন</string>
-    <string name="shortcut_short">Gemini-এর সঙ্গে কথা বলুন</string>
+    <string name="shortcut_short">কথোপকথন শুরু করুন</string>
     <string name="settings">সেটিংস</string>
     <string name="voice_heading">সহকারীর কণ্ঠ</string>
     <string name="voice_button">কণ্ঠ বেছে নিন (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Google সার্চের অনুমতি দিন</string>
     <string name="api_settings">API কী</string>
     <string name="key_missing">কথোপকথন শুরু করতে একটি Gemini API কী লিখুন।</string>
-    <string name="key_field">Gemini API কী</string>
+    <string name="key_field">API কী (Gemini)</string>
     <string name="key_paste">ক্লিপবোর্ড থেকে কী পেস্ট করুন</string>
-    <string name="key_pasted">কী পেস্ট করা হয়েছে। এটি রাখতে কী সংরক্ষণ করুন বেছে নিন।</string>
+    <string name="key_pasted">কী পেস্ট করা হয়েছে।</string>
+    <string name="use_api_key">এই কী ব্যবহার করুন</string>
     <string name="key_clipboard_error">ক্লিপবোর্ডে কোনো API কী নেই। Google AI Studio থেকে কী কপি করে আবার চেষ্টা করুন।</string>
     <string name="key_remove">সংরক্ষিত কী সরান</string>
     <string name="key_invalid">স্পেস ছাড়া একটি বৈধ Gemini API কী লিখুন।</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">সেটিংস সংরক্ষিত হয়েছে।</string>
     <string name="settings_save_error">সেটিংস সংরক্ষণ করা যায়নি।</string>
     <string name="welcome_title">Proactiview-এ স্বাগতম</string>
-    <string name="welcome_description">Proactiview আপনাকে Gemini 4 Live-এর সঙ্গে কথা বলতে দেয়। Proactive Video ব্যবহার করে Gemini প্রশ্ন ছাড়াই ক্যামেরার ছবির গুরুত্বপূর্ণ পরিবর্তন বর্ণনা করতে পারে। শুরু করতে Gemini API কী লিখুন।</string>
+    <string name="welcome_description">Gemini 4 Live বা GPT-Live-1.2-এর সঙ্গে সরাসরি কথা বলুন এবং ক্যামেরায় যা দেখা যাচ্ছে তার বর্ণনা শুনুন।</string>
     <string name="backup_heading">ডেটার ব্যাকআপ</string>
     <string name="backup_notice">আপনি কথোপকথনের ইতিহাস ও অ্যাপের সেটিংসসহ একটি ফাইল ইমপোর্ট ও এক্সপোর্ট করতে পারেন।</string>
     <string name="backup_import">ইতিহাস ও সেটিংস ইমপোর্ট করুন</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">কম</string>
     <string name="shake_sensitivity_standard">সাধারণ</string>
     <string name="shake_sensitivity_high">বেশি</string>
-    <string name="backup_include_api_key">API কী অন্তর্ভুক্ত করুন</string>
+    <string name="backup_include_api_key">API কীগুলো অন্তর্ভুক্ত করুন</string>
     <string name="shake_sensitivity_hide">ঝাঁকানোর সংবেদনশীলতা লুকান</string>
     <string name="open_conversation">কথোপকথন খুলুন</string>
     <string name="call_photo">ছবি তুলুন</string>
@@ -155,4 +156,8 @@
     <string name="report_error">রিপোর্ট পাঠানো যায়নি। সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।</string>
     <string name="report_unavailable">এই সংস্করণে রিপোর্টিং সাময়িকভাবে অনুপলব্ধ।</string>
     <string name="report_reason_required">একটি কারণ বেছে নিন।</string>
+    <string name="live_model">লাইভ কথোপকথনের মডেল</string>
+    <string name="switch_model">মডেল বদলান</string>
+    <string name="model_switched">মডেল বদলানো হয়েছে</string>
+    <string name="allow_openai_search">OpenAI সার্চের অনুমতি দিন</string>
 </resources>

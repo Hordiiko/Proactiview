@@ -11,7 +11,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Habla con Gemini y deja que te describa los cambios relevantes en la imagen de la cámara.";
 "home.no_key" = "Introduce una clave de API de Gemini para iniciar una conversación.";
-"settings.api_key" = "Clave de API de Gemini";
+"settings.api_key" = "Clave de API (Gemini)";
 "settings.save_key" = "Guardar";
 "settings.key_saved" = "La clave de API se guardó de forma segura en el llavero.";
 "history.empty" = "No hay conversaciones guardadas.";
@@ -112,7 +112,7 @@
 "settings.data_section" = "Copia de datos";
 "settings.import" = "Importar historial y ajustes";
 "settings.export" = "Exportar historial y ajustes";
-"settings.export_api_key" = "Incluir la clave de API al exportar";
+"settings.export_api_key" = "Incluir las claves de API";
 "settings.export_api_key_safe" = "La clave de API quedará fuera del archivo. Esta es la opción segura predeterminada.";
 "settings.export_api_key_warning" = "Atención: la clave de API se guardará como texto sin cifrar en el archivo JSON. Protege el archivo y evita compartirlo.";
 "settings.imported" = "Datos importados.";
@@ -181,3 +181,14 @@
 "home.capture_open" = "Abrir fotos y capturas";
 "capture.open_error" = "No se pudo abrir o cambiar la carpeta.";
 "capture.empty" = "No hay imágenes capturadas.";
+"whats_new.automatic_light" = "La linterna puede encenderse automáticamente durante una llamada cuando la imagen de la cámara trasera se oscurece mucho.";
+"live_model" = "Modelo de conversación en directo";
+"switch_model" = "Cambiar de modelo";
+"model_switched" = "Se cambió el modelo";
+"allow_openai_search" = "Permitir búsquedas en OpenAI";
+"settings.version" = "Estás usando la versión %@.";
+"openai_api_key" = "Clave de API (OpenAI)";
+"settings.key_use" = "Usar esta clave";
+"call.options" = "Más controles de conversación";
+"release_notes" = "Proactiview ahora admite GPT-Live-1.2 de OpenAI junto con Gemini 4 Live para conversaciones en directo con voz y cámara.\n\nCon ambas claves guardadas, puedes cambiar de modelo durante una conversación. Cuando se agota el saldo de la API del proveedor activo, Proactiview cambia automáticamente al otro modelo.\n\nCorrección de errores en distintas partes de la aplicación.";
+"welcome.description" = "Habla en directo con Gemini 4 Live o GPT-Live-1.2 y escucha descripciones de lo que ve la cámara.";

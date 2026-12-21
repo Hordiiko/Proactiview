@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Korero ki a Gemini ka waiho hei whakaahua i nga huringa whaihua ki te tirohanga kamera.</string>
     <string name="start_call">Tīmatahia te korerorero</string>
-    <string name="shortcut_short">Korero ki Gemini</string>
+    <string name="shortcut_short">Tīmatahia te korerorero</string>
     <string name="settings">Tautuhinga</string>
     <string name="voice_heading">Te reo kaiawhina</string>
     <string name="voice_button">Kōwhiri reo (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Whakaaetia a Google Rapu</string>
     <string name="api_settings">API kī</string>
     <string name="key_missing">Whakauruhia he matua Gemini API hei timata i te korerorero.</string>
-    <string name="key_field">Gemini API kī</string>
+    <string name="key_field">API kī (Gemini)</string>
     <string name="key_paste">Whakapirihia te taviri mai i te papatopenga</string>
-    <string name="key_pasted">Kī whakapiri. Tīpakohia te Tiaki kī hei pupuri.</string>
+    <string name="key_pasted">Kī whakapiri.</string>
+    <string name="use_api_key">Whakamahia tēnei kī</string>
     <string name="key_clipboard_error">Karekau he kī API i te papatopenga. Tāruahia te kī mai i te Google AI Studio ka ngana ano.</string>
     <string name="key_remove">Tango kī kua tiakina</string>
     <string name="key_invalid">Tāuruhia he kī Gemini API whaimana me te kore mokowā.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Tautuhinga kua tiakina.</string>
     <string name="settings_save_error">Kāore i taea te tiaki i ngā tautuhinga.</string>
     <string name="welcome_title">Nau mai ki te Proactiview</string>
-    <string name="welcome_description">Proactiview hono koe ki Gemini 4 Live. Ma te Ataata Proactive, ka taea e Gemini te korero ina kite ana ia i te huringa whaihua o te tirohanga kamera ahakoa kaore koe i patai i tetahi patai. Whakauruhia to matua Gemini API hei timata.</string>
+    <string name="welcome_description">Kōrero mataora ki a Gemini 4 Live, ki a GPT-Live-1.2 rānei, ka whakarongo ki ngā whakamārama o tā te kāmera e kite ana.</string>
     <string name="backup_heading">Pūrua raraunga</string>
     <string name="backup_notice">Ka taea e koe te kawemai me te kaweake i tetahi konae kei roto to hitori korero me to tautuhinga taupānga.</string>
     <string name="backup_import">Kawemai hītori me ngā tautuhinga</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Iti</string>
     <string name="shake_sensitivity_standard">Paerewa</string>
     <string name="shake_sensitivity_high">Teitei</string>
-    <string name="backup_include_api_key">Whakaurua te kī API</string>
+    <string name="backup_include_api_key">Whakaurua ngā kī API</string>
     <string name="shake_sensitivity_hide">Hunahia te wiriwiri</string>
     <string name="open_conversation">Tuwhera korero</string>
     <string name="call_photo">Tango whakaahua</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Kāore i taea te tuku te pūrongo. Tirohia to hononga ka ngana ano.</string>
     <string name="report_unavailable">Karekau i te watea te purongo i tenei hangahanga.</string>
     <string name="report_reason_required">Kōwhiria he take.</string>
+    <string name="live_model">Tauira kōrerorero ā-wā tūturu</string>
+    <string name="switch_model">Hurihia te tauira</string>
+    <string name="model_switched">Kua hurihia te tauira</string>
+    <string name="allow_openai_search">Whakaaetia a OpenAI Rapu</string>
 </resources>

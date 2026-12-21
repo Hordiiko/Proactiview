@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">ከGemini ጋር ይነጋገሩ እና በካሜራ እይታ ላይ ጠቃሚ ለውጦችን ይግለጽ።</string>
     <string name="start_call">ውይይት ጀምር</string>
-    <string name="shortcut_short">ከGemini ጋር ይነጋገሩ</string>
+    <string name="shortcut_short">ውይይት ጀምር</string>
     <string name="settings">ቅንብሮች</string>
     <string name="voice_heading">የረዳት ድምጽ</string>
     <string name="voice_button">ድምጽ ምረጥ (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">ጉግል ፍለጋን ፍቀድ</string>
     <string name="api_settings">API ቁልፍ</string>
     <string name="key_missing">ውይይት ለመጀመር የGemini API ቁልፍ አስገባ።</string>
-    <string name="key_field">Gemini API ቁልፍ</string>
+    <string name="key_field">API ቁልፍ (Gemini)</string>
     <string name="key_paste">ቁልፍን ከቅንጥብ ሰሌዳ ለጥፍ</string>
-    <string name="key_pasted">ቁልፍ ተለጠፈ። እሱን ለማቆየት አስቀምጥ ቁልፍን ይምረጡ።</string>
+    <string name="key_pasted">ቁልፍ ተለጠፈ።</string>
+    <string name="use_api_key">ይህን ቁልፍ ተጠቀም</string>
     <string name="key_clipboard_error">በቅንጥብ ሰሌዳው ውስጥ API ቁልፍ የለም። ቁልፉን ከGoogle AI Studio ይቅዱ እና እንደገና ይሞክሩ።</string>
     <string name="key_remove">የተቀመጠ ቁልፍ አስወግድ</string>
     <string name="key_invalid">ያለቦታ ቦታ የሚሰራ Gemini API ቁልፍ አስገባ።</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">ቅንብሮች ተቀምጠዋል።</string>
     <string name="settings_save_error">ቅንብሮችን ማስቀመጥ አልተቻለም።</string>
     <string name="welcome_title">ወደ Proactiview እንኳን በደህና መጡ</string>
-    <string name="welcome_description">Proactiview ከ Gemini 4 Live ጋር ያገናኘዎታል። በፕሮአክቲቭ ቪዲዮ Gemini ምንም ጥያቄ ባትጠይቁም በካሜራ እይታ ላይ ጠቃሚ ለውጥ ሲያይ መናገር ይችላል። ለመጀመር የእርስዎን Gemini API ቁልፍ ያስገቡ።</string>
+    <string name="welcome_description">ከGemini 4 Live ወይም GPT-Live-1.2 ጋር በቀጥታ ይነጋገሩ፣ ካሜራው የሚያየውንም መግለጫ ያዳምጡ።</string>
     <string name="backup_heading">የውሂብ ምትኬ</string>
     <string name="backup_notice">የውይይት ታሪክዎን እና የመተግበሪያ ቅንብሮችዎን የያዘ ፋይል ማስመጣት እና ወደ ውጭ መላክ ይችላሉ።</string>
     <string name="backup_import">ታሪክ እና ቅንብሮችን አስመጣ</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">ዝቅተኛ</string>
     <string name="shake_sensitivity_standard">መደበኛ</string>
     <string name="shake_sensitivity_high">ከፍተኛ</string>
-    <string name="backup_include_api_key">የAPI ቁልፍን ያካትቱ</string>
+    <string name="backup_include_api_key">የAPI ቁልፎችን አካትት</string>
     <string name="shake_sensitivity_hide">የመንቀጥቀጥ ስሜትን ደብቅ</string>
     <string name="open_conversation">ውይይት ክፈት</string>
     <string name="call_photo">ፎቶ አንሳ</string>
@@ -155,4 +156,8 @@
     <string name="report_error">ሪፖርቱ መላክ አልተቻለም። ግንኙነትዎን ይፈትሹ እና እንደገና ይሞክሩ።</string>
     <string name="report_unavailable">በዚህ ግንባታ ውስጥ ሪፖርት ማድረግ ለጊዜው አይገኝም።</string>
     <string name="report_reason_required">ምክንያት ምረጥ።</string>
+    <string name="live_model">የቀጥታ ንግግር ሞዴል</string>
+    <string name="switch_model">ሞዴል ቀይር</string>
+    <string name="model_switched">ሞዴሉ ተቀይሯል</string>
+    <string name="allow_openai_search">OpenAI ፍለጋን ፍቀድ</string>
 </resources>

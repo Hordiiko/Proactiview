@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "ከGemini ጋር ይነጋገሩ እና በካሜራ ምስል ላይ ትርጉም ያላቸው ለውጦች መግለጫዎችን ይስሙ።";
 "home.no_key" = "መጀመሪያ የGemini API ቁልፍዎን በቅንብሮች ውስጥ ያስቀምጡ።";
-"settings.api_key" = "Gemini API ቁልፍ";
+"settings.api_key" = "API ቁልፍ (Gemini)";
 "settings.save_key" = "የAPI ቁልፍን አስቀምጥ";
 "settings.key_saved" = "የAPI ቁልፍ በKeychain ውስጥ ደህንነቱ በተጠበቀ ሁኔታ ተቀምጧል።";
 "history.empty" = "እስካሁን ምንም የተቀመጡ ንግግሮች የሎትም።";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Proactiview ፎቶዎችን በቅንብሮች ውስጥ እንዲያክል ይፍቀዱለት።";
 "call.light_disable" = "የእጅ ባትሪ ያጥፉ";
 "call.light_enable" = "የባትሪ ብርሃን አብራ";
-"call.transcript_hide" = "ግልባጭ ደብቅ";
-"call.transcript_show" = "ግልባጭ አሳይ";
+"call.transcript_hide" = "የቀጥታ ግልባጭ ደብቅ";
+"call.transcript_show" = "የቀጥታ ግልባጭ አሳይ";
 "state.enabled_masculine" = "በርቷል";
 "state.enabled_feminine" = "በርቷል";
 "state.disabled_feminine" = "ጠፍቷል";
@@ -114,7 +114,7 @@
 "settings.data_section" = "ውሂብ እና ምትኬ";
 "settings.import" = "ቅንብሮችን እና ንግግሮችን ከJSON አስመጣ";
 "settings.export" = "ቅንብሮችን እና ንግግሮችን ወደ JSON ይላኩ።";
-"settings.export_api_key" = "በመላክ ላይ የAPI ቁልፍን ያካትቱ";
+"settings.export_api_key" = "የAPI ቁልፎችን አካትት";
 "settings.export_api_key_safe" = "የAPI ቁልፍ አይካተትም። ይህ ደህንነቱ የተጠበቀ ነባሪ ነው።";
 "settings.export_api_key_warning" = "ማስጠንቀቂያ፡ የAPI ቁልፉ በJSON ፋይል ውስጥ እንደ ግልፅ ጽሑፍ ይከማቻል። ይህን ፋይል ይጠብቁ እና አያጋሩት።";
 "settings.imported" = "ቅንብሮች እና ንግግሮች ከውጭ ገብተዋል።";
@@ -162,3 +162,14 @@
 "home.capture_open" = "የተቀረጹ ምስሎችን ይክፈቱ";
 "capture.open_error" = "የተቀረጸውን አቃፊ መክፈት ወይም መቀየር አልተቻለም።";
 "capture.empty" = "ምንም የተቀረጸ ምስል የለም።";
+"whats_new.automatic_light" = "በጥሪ ወቅት የኋላ ካሜራው ምስል በጣም ሲጨልም የእጅ ባትሪው በራስ ሰር ሊበራ ይችላል።";
+"live_model" = "የቀጥታ ንግግር ሞዴል";
+"switch_model" = "ሞዴል ቀይር";
+"model_switched" = "ሞዴሉ ተቀይሯል";
+"allow_openai_search" = "OpenAI ፍለጋን ፍቀድ";
+"settings.version" = "ስሪት %@ እየተጠቀሙ ነው።";
+"openai_api_key" = "API ቁልፍ (OpenAI)";
+"settings.key_use" = "ይህን ቁልፍ ተጠቀም";
+"call.options" = "ተጨማሪ የውይይት መቆጣጠሪያዎች";
+"release_notes" = "Proactiview አሁን ከGemini 4 Live በተጨማሪ የOpenAI GPT-Live-1.2ን ለቀጥታ የድምፅና የካሜራ ውይይቶች ይደግፋል።\n\nሁለቱም ቁልፎች ከተቀመጡ በንግግር ላይ ሞዴሉን መቀየር ይችላሉ። የአሁኑ አቅራቢ የAPI ክሬዲት ሲያልቅ Proactiview በራሱ ወደ ሌላው ሞዴል ይቀየራል።\n\nበመተግበሪያው ውስጥ ያሉ ስህተቶች ተስተካክለዋል።";
+"welcome.description" = "ከGemini 4 Live ወይም GPT-Live-1.2 ጋር በቀጥታ ይነጋገሩ፣ ካሜራው የሚያየውንም መግለጫ ያዳምጡ።";

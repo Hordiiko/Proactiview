@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Gemini ile konuşun ve kamera görüntüsündeki yararlı değişiklikleri açıklamasını sağlayın.</string>
     <string name="start_call">Konuşmayı başlat</string>
-    <string name="shortcut_short">Gemini ile konuş</string>
+    <string name="shortcut_short">Konuşmayı başlat</string>
     <string name="settings">Ayarlar</string>
     <string name="voice_heading">Asistan sesi</string>
     <string name="voice_button">Sesi seçin ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google Arama'ya izin ver</string>
     <string name="api_settings">API anahtarı</string>
     <string name="key_missing">Konuşma başlatmak için bir Gemini API anahtarı girin.</string>
-    <string name="key_field">Gemini API anahtarı</string>
+    <string name="key_field">API anahtarı (Gemini)</string>
     <string name="key_paste">Anahtarı panodan yapıştır</string>
     <string name="key_pasted">Anahtar yapıştırıldı. Saklamak için Kaydet tuşunu seçin.</string>
     <string name="key_clipboard_error">Panoda API anahtarı yok. Anahtarı Google AI Studio'den kopyalayın ve tekrar deneyin.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Asistan sesi kaydedildi.</string>
     <string name="settings_saved">Ayarlar kaydedildi.</string>
     <string name="welcome_title">Proactiview'ye hoş geldiniz</string>
-    <string name="welcome_description">Proactiview sizi Gemini 4 Live'a bağlar. Proaktif Video ile Gemini, siz bir soru sormamış olsanız bile kamera görünümünde faydalı bir değişiklik fark ettiğinde konuşabilir. Başlamak için Gemini API anahtarınızı girin.</string>
+    <string name="welcome_description">Gemini 4 Live veya GPT-Live-1.2 ile canlı konuşun ve kameranın gördüklerinin açıklamasını dinleyin.</string>
     <string name="backup_heading">Veri yedekleme</string>
     <string name="backup_notice">Konuşma geçmişinizi ve uygulama ayarlarınızı içeren bir dosyayı içe ve dışa aktarabilirsiniz.</string>
     <string name="backup_import">Geçmişi ve ayarları içe aktar</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Noktalama tuşu</string>
     <string name="settings_unsaved">Ayarlardaki değişiklikler kaydedilsin mi?</string>
     <string name="settings_discard">Değişiklikleri sil</string>
-    <string name="backup_include_api_key">API anahtarını ekleyin</string>
+    <string name="backup_include_api_key">API anahtarlarını dahil et</string>
     <string name="call_photo">Fotoğraf çek</string>
     <string name="call_photo_failed">Fotoğraf çekilemedi.</string>
     <string name="call_shortcut_photo_global">Başka bir uygulama etkinken fotoğraf kısayoluna izin ver</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Ne var ne yok</string>
     <string name="whats_new_version">{0}'deki yenilikler</string>
     <string name="help_voice_examples">“Bu görüşmeyi bitir.”&#10;“Şimdi bir fotoğraf çek.”&#10;“Yüzümün tamamı kadraja girince fotoğraf çek.”&#10;“Ekran görüntüsü al.”&#10;“Ekran aydınlanınca bana haber ver.”&#10;“Buna benzer bir şeyi nereden alabileceğimi internette ara.”</string>
-    <string name="release_notes">Ayarlar artık Google Aramaya İzin Ver seçeneğini içeriyor. Bu seçeneği kapatmak, yeni görüşmelerde daha hızlı yanıt almanıza yardımcı olabilir.</string>
-    <string name="call_message">Gemini'ye mesaj</string>
+    <string name="release_notes">Proactiview artık ses ve kamerayla canlı görüşmeler için Gemini 4 Live’ın yanı sıra OpenAI GPT-Live-1.2 modelini de destekliyor.&#10;&#10;İki anahtar da kayıtlıysa görüşme sırasında model değiştirebilirsiniz. Etkin sağlayıcıdaki API bakiyesi bittiğinde Proactiview diğer modele otomatik olarak geçer.&#10;&#10;Uygulamanın çeşitli bölümlerindeki hatalar düzeltildi.</string>
+    <string name="call_message">Mesaj</string>
     <string name="call_message_send">Göndermek</string>
     <string name="call_message_error">Mesaj gönderilemedi.</string>
     <string name="call_disable_media">Mikrofonu ve videoyu kapat</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Oluşturan: {0}</string>
     <string name="settings_email_label">E-posta:</string>
     <string name="settings_email_error">Bir e-posta uygulaması açılamadı.</string>
+    <string name="live_model">Canlı görüşme modeli</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime’ı yükleyin.</string>
+    <string name="switch_model">Modeli değiştir</string>
+    <string name="model_switched">Model değiştirildi</string>
+    <string name="allow_openai_search">OpenAI Arama'ya izin ver</string>
 </resources>

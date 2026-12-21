@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini સાથે વાત કરો અને તેને કેમેરા વ્યૂમાં ઉપયોગી ફેરફારોનું વર્ણન કરવા દો.</string>
     <string name="start_call">વાતચીત શરૂ કરો</string>
-    <string name="shortcut_short">Gemini સાથે વાત કરો</string>
+    <string name="shortcut_short">વાતચીત શરૂ કરો</string>
     <string name="settings">સેટિંગ્સ</string>
     <string name="voice_heading">સહાયક અવાજ</string>
     <string name="voice_button">અવાજ પસંદ કરો (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Google શોધને મંજૂરી આપો</string>
     <string name="api_settings">API કી</string>
     <string name="key_missing">વાતચીત શરૂ કરવા માટે Gemini API કી દાખલ કરો.</string>
-    <string name="key_field">Gemini API કી</string>
+    <string name="key_field">API કી (Gemini)</string>
     <string name="key_paste">ક્લિપબોર્ડમાંથી કી પેસ્ટ કરો</string>
-    <string name="key_pasted">કી પેસ્ટ કરી. તેને રાખવા માટે સેવ કી પસંદ કરો.</string>
+    <string name="key_pasted">કી પેસ્ટ કરી.</string>
+    <string name="use_api_key">આ કીનો ઉપયોગ કરો</string>
     <string name="key_clipboard_error">ક્લિપબોર્ડમાં કોઈ API કી નથી. Google AI Studio માંથી કી કૉપિ કરો અને ફરી પ્રયાસ કરો.</string>
     <string name="key_remove">સાચવેલી કી દૂર કરો</string>
     <string name="key_invalid">ખાલી જગ્યા વિના માન્ય Gemini API કી દાખલ કરો.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">સેટિંગ્સ સાચવી.</string>
     <string name="settings_save_error">સેટિંગ્સ સાચવી શકાઈ નથી.</string>
     <string name="welcome_title">Proactiview માં આપનું સ્વાગત છે</string>
-    <string name="welcome_description">Proactiview તમને Gemini 4 લાઈવ સાથે જોડે છે. પ્રોએક્ટિવ વિડિયો સાથે, Gemini જ્યારે તમે કોઈ પ્રશ્ન ન પૂછ્યો હોય તો પણ તે કેમેરા વ્યૂમાં ઉપયોગી ફેરફારની નોંધ લે ત્યારે બોલી શકે છે. પ્રારંભ કરવા માટે તમારી Gemini API કી દાખલ કરો.</string>
+    <string name="welcome_description">Gemini 4 Live અથવા GPT-Live-1.2 સાથે લાઇવ વાત કરો અને કૅમેરા જે જુએ તેનું વર્ણન સાંભળો.</string>
     <string name="backup_heading">ડેટા બેકઅપ</string>
     <string name="backup_notice">તમે તમારા વાર્તાલાપ ઇતિહાસ અને એપ્લિકેશન સેટિંગ્સ ધરાવતી ફાઇલને આયાત અને નિકાસ કરી શકો છો.</string>
     <string name="backup_import">ઇતિહાસ અને સેટિંગ્સ આયાત કરો</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">નીચું</string>
     <string name="shake_sensitivity_standard">ધોરણ</string>
     <string name="shake_sensitivity_high">ઉચ્ચ</string>
-    <string name="backup_include_api_key">API કી શામેલ કરો</string>
+    <string name="backup_include_api_key">API કી સામેલ કરો</string>
     <string name="shake_sensitivity_hide">શેકની સંવેદનશીલતા છુપાવો</string>
     <string name="open_conversation">વાતચીત ખોલો</string>
     <string name="call_photo">ફોટો લો</string>
@@ -155,4 +156,8 @@
     <string name="report_error">રિપોર્ટ મોકલી શકાયો નથી. તમારું કનેક્શન તપાસો અને ફરી પ્રયાસ કરો.</string>
     <string name="report_unavailable">આ બિલ્ડમાં રિપોર્ટિંગ અસ્થાયી રૂપે અનુપલબ્ધ છે.</string>
     <string name="report_reason_required">એક કારણ પસંદ કરો.</string>
+    <string name="live_model">લાઇવ વાતચીતનું મોડેલ</string>
+    <string name="switch_model">મોડેલ બદલો</string>
+    <string name="model_switched">મોડેલ બદલાયું</string>
+    <string name="allow_openai_search">OpenAI શોધને મંજૂરી આપો</string>
 </resources>

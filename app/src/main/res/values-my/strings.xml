@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini နှင့် စကားပြောပြီး ကင်မရာမြင်ကွင်းတွင် အသုံးဝင်သောပြောင်းလဲမှုများကို ဖော်ပြပါစေ။</string>
     <string name="start_call">စကားဝိုင်းကို စတင်ပါ။</string>
-    <string name="shortcut_short">Gemini နှင့် စကားပြောပါ။</string>
+    <string name="shortcut_short">စကားဝိုင်းကို စတင်ပါ။</string>
     <string name="settings">ဆက်တင်များ</string>
     <string name="voice_heading">လက်ထောက်အသံ</string>
     <string name="voice_button">အသံကို ရွေးပါ (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Google Search ကို ခွင့်ပြုပါ။</string>
     <string name="api_settings">API သော့</string>
     <string name="key_missing">စကားဝိုင်းတစ်ခုစတင်ရန် Gemini API သော့ကိုထည့်ပါ။</string>
-    <string name="key_field">Gemini API သော့</string>
+    <string name="key_field">API သော့ (Gemini)</string>
     <string name="key_paste">ကီးဘုတ်ကို ကလစ်ဘုတ်မှ ကူးထည့်ပါ။</string>
-    <string name="key_pasted">သော့ကို ကူးထားသည်။ သိမ်းရန် သော့ကို ရွေးပါ။</string>
+    <string name="key_pasted">ကီးကို ကူးထည့်ပြီးပါပြီ။</string>
+    <string name="use_api_key">ဤကီးကို အသုံးပြုပါ</string>
     <string name="key_clipboard_error">ကလစ်ဘုတ်တွင် API သော့မရှိပါ။ Google AI Studio မှသော့ကို ကူးယူပြီး ထပ်စမ်းကြည့်ပါ။</string>
     <string name="key_remove">သိမ်းဆည်းထားသောသော့ကို ဖယ်ရှားပါ။</string>
     <string name="key_invalid">နေရာလွတ်များမပါဘဲ တရားဝင် Gemini API သော့ကို ထည့်ပါ။</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">ဆက်တင်များကို သိမ်းဆည်းထားသည်။</string>
     <string name="settings_save_error">ဆက်တင်များကို မသိမ်းဆည်းနိုင်ပါ။</string>
     <string name="welcome_title">Proactiview မှလှိုက်လှဲစွာကြိုဆိုပါသည်။</string>
-    <string name="welcome_description">Proactiview သည် သင့်အား Gemini 4 Live သို့ ချိတ်ဆက်ပေးသည်။ Proactive Video ဖြင့် Gemini သည် မေးခွန်းမမေးရသေးသော်လည်း ကင်မရာမြင်ကွင်းတွင် အသုံးဝင်သောပြောင်းလဲမှုတစ်ခုကို သတိပြုမိသည့်အခါ စကားပြောနိုင်သည်။ စတင်ရန် သင်၏ Gemini API သော့ကို ထည့်ပါ။</string>
+    <string name="welcome_description">Gemini 4 Live သို့မဟုတ် GPT-Live-1.2 နှင့် တိုက်ရိုက်စကားပြောပြီး ကင်မရာမြင်ရသည့်အရာ၏ ဖော်ပြချက်ကို နားထောင်ပါ။</string>
     <string name="backup_heading">ဒေတာအရံ</string>
     <string name="backup_notice">သင့်စကားဝိုင်းမှတ်တမ်းနှင့် အက်ပ်ဆက်တင်များပါရှိသော ဖိုင်တစ်ဖိုင်ကို တင်သွင်းနိုင်ပြီး ထုတ်ယူနိုင်သည်။</string>
     <string name="backup_import">မှတ်တမ်းနှင့် ဆက်တင်များကို တင်သွင်းပါ။</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">နိမ့်သည်။</string>
     <string name="shake_sensitivity_standard">စံ</string>
     <string name="shake_sensitivity_high">မြင့်သည်။</string>
-    <string name="backup_include_api_key">API သော့ကို ထည့်သွင်းပါ။</string>
+    <string name="backup_include_api_key">API သော့များ ထည့်သွင်းရန်</string>
     <string name="shake_sensitivity_hide">လှုပ်လှုပ်ရွရွ ဖျောက်ပါ။</string>
     <string name="open_conversation">စကားဝိုင်းကိုဖွင့်ပါ။</string>
     <string name="call_photo">ဓာတ်ပုံရိုက်ပါ။</string>
@@ -155,4 +156,8 @@
     <string name="report_error">အစီရင်ခံစာ မပို့နိုင်ခဲ့ပါ။ သင့်ချိတ်ဆက်မှုကို စစ်ဆေးပြီး ထပ်စမ်းကြည့်ပါ။</string>
     <string name="report_unavailable">အစီရင်ခံခြင်းအား ဤတည်ဆောက်မှုတွင် ခေတ္တမရနိုင်ပါ။</string>
     <string name="report_reason_required">အကြောင်းပြချက်ကို ရွေးပါ။</string>
+    <string name="live_model">တိုက်ရိုက် စကားပြောမော်ဒယ်</string>
+    <string name="switch_model">မော်ဒယ်ပြောင်းရန်</string>
+    <string name="model_switched">မော်ဒယ်ကို ပြောင်းပြီးပါပြီ</string>
+    <string name="allow_openai_search">OpenAI Search ကို ခွင့်ပြုပါ။</string>
 </resources>

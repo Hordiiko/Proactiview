@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">La hadal Gemini oo ha sharaxdo isbeddellada waxtarka leh ee muuqaalka kamaradda.</string>
     <string name="start_call">Bilow wada hadalka</string>
-    <string name="shortcut_short">La hadal Gemini</string>
+    <string name="shortcut_short">Bilow wada hadalka</string>
     <string name="settings">Dejinta</string>
     <string name="voice_heading">Cod caawiye</string>
     <string name="voice_button">Dooro codka (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Oggolow raadinta Google</string>
     <string name="api_settings">API furaha</string>
     <string name="key_missing">Geli furaha Gemini API si aad u bilowdo wada hadal.</string>
-    <string name="key_field">Gemini API furaha</string>
+    <string name="key_field">API furaha (Gemini)</string>
     <string name="key_paste">Ku dheji furaha kilibboodhka</string>
-    <string name="key_pasted">Furaha la dhejiyay. Dooro Keydi furaha si aad u ilaaliso.</string>
+    <string name="key_pasted">Furaha la dhejiyay.</string>
+    <string name="use_api_key">Isticmaal furahan</string>
     <string name="key_clipboard_error">Ma jiro fure API ah oo ku jira sabuuradda. Ka guuri furaha Google AI Studio oo isku day mar kale.</string>
     <string name="key_remove">Ka saar furaha kaydsan</string>
     <string name="key_invalid">Geli furaha Gemini API oo sax ah iyada oo aan meelna bannaanayn.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Dejinta waa la keydiyay</string>
     <string name="settings_save_error">Ma kaydin kari waayay dejinta</string>
     <string name="welcome_title">Ku soo dhawoow Proactiview</string>
-    <string name="welcome_description">Proactiview wuxuu kugu xirayaa Gemini 4 Live. Iyadoo la adeegsanayo Fiidiyowga Proactive, Gemini waxay ku hadli kartaa marka ay aragto isbeddel faa\'iido leh ee muuqaalka kamaradda xitaa haddii aadan weydiin su\'aal. Geli furahaaga Gemini API si aad u bilowdo.</string>
+    <string name="welcome_description">Si toos ah ula hadal Gemini 4 Live ama GPT-Live-1.2 oo dhegayso sharraxaadda waxa kamaraddu aragto.</string>
     <string name="backup_heading">Kaydinta xogta</string>
     <string name="backup_notice">Waxaad soo dejin kartaa oo dhoofin kartaa faylka ka kooban taariikhda sheekadaada iyo dejinta abka</string>
     <string name="backup_import">Soo dejinta taariikhda iyo dejinta</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Hoose</string>
     <string name="shake_sensitivity_standard">Heerka</string>
     <string name="shake_sensitivity_high">Sare</string>
-    <string name="backup_include_api_key">Ku dar furaha API</string>
+    <string name="backup_include_api_key">Ku dar furayaasha API</string>
     <string name="shake_sensitivity_hide">Qari dareenka ruxay</string>
     <string name="open_conversation">Wada hadal furan</string>
     <string name="call_photo">Sawir qaad</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Warbixinta waa la diri waayay Hubi xidhiidhkaaga oo isku day mar kale.</string>
     <string name="report_unavailable">Ka warbixinta si ku meel gaar ah ayaan looga heli karin dhismahan.</string>
     <string name="report_reason_required">Dooro sabab.</string>
+    <string name="live_model">Moodeelka wada hadalka tooska ah</string>
+    <string name="switch_model">Beddel moodeelka</string>
+    <string name="model_switched">Moodeelka waa la beddelay</string>
+    <string name="allow_openai_search">Oggolow raadinta OpenAI</string>
 </resources>

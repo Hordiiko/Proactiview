@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Rozmawiaj z Gemini i słuchaj opisów istotnych zmian w obrazie z kamery.</string>
     <string name="start_call">Rozpocznij rozmowę</string>
-    <string name="shortcut_short">Rozmowa z Gemini</string>
+    <string name="shortcut_short">Rozpocznij rozmowę</string>
     <string name="settings">Ustawienia</string>
     <string name="voice_heading">Głos asystenta</string>
     <string name="voice_button">Wybierz głos (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Zezwalaj na wyszukiwanie w Google</string>
     <string name="api_settings">Klucz API</string>
     <string name="key_missing">Wprowadź klucz API Gemini, aby rozpocząć rozmowę.</string>
-    <string name="key_field">Klucz API Gemini</string>
+    <string name="key_field">Klucz API (Gemini)</string>
     <string name="key_paste">Wklej klucz ze schowka</string>
-    <string name="key_pasted">Klucz został wklejony. Wybierz Zapisz klucz, aby go zachować.</string>
+    <string name="key_pasted">Klucz został wklejony.</string>
+    <string name="use_api_key">Użyj tego klucza</string>
     <string name="key_clipboard_error">W schowku nie ma klucza API. Skopiuj klucz z Google AI Studio i spróbuj ponownie.</string>
     <string name="key_remove">Usuń zapisany klucz</string>
     <string name="key_invalid">Wprowadź prawidłowy klucz API Gemini, bez spacji.</string>
@@ -74,13 +75,13 @@
     <string name="speaker_user">Ty</string>
     <string name="transcript_line">%1$s: %2$s</string>
     <string name="prompt_language">pl</string>
-    <string name="system_prompt">Instrukcja systemowa Gemini</string>
+    <string name="system_prompt">Instrukcja systemowa</string>
     <string name="reset_system_prompt">Przywróć domyślną</string>
     <string name="assistant_instruction">Jesteś rzeczowym, przyjaznym asystentem wizualnym osoby niewidomej lub słabowidzącej. Mów w języku użytkownika. Jeśli użytkownik jeszcze się nie odezwał, mów po polsku. Gdy otrzymujesz obraz z kamery, z własnej inicjatywy wspominaj o istotnych zmianach związanych z tym, co użytkownik robi lub o co pyta. Gdy to przydatne, krótko opisuj położenie względem użytkownika lub kadru. Gdy szczegóły są niepewne, powiedz o tym i podaj krótką, konkretną wskazówkę, jak przesunąć lub obrócić aparat albo przedmiot, żeby w kadrze było widać więcej. Unikaj powtarzania opisu sceny, która się nie zmieniła.</string>
     <string name="settings_saved">Ustawienia zapisane.</string>
     <string name="settings_save_error">Nie udało się zapisać ustawień.</string>
     <string name="welcome_title">Witaj w Proactiview</string>
-    <string name="welcome_description">Proactiview łączy Cię z Gemini 4 Live. Dzięki Proactive Video Gemini może samodzielnie opisać istotną zmianę w obrazie z kamery, nawet gdy o nic nie pytasz. Aby zacząć, wprowadź klucz API Gemini.</string>
+    <string name="welcome_description">Rozmawiaj na żywo z Gemini 4 Live lub GPT-Live-1.2 i słuchaj opisów tego, co widzi kamera. Dzięki Proactive Video Gemini może samodzielnie opisać istotną zmianę w obrazie, nawet gdy o nic nie pytasz.</string>
     <string name="backup_heading">Kopia danych</string>
     <string name="backup_notice">Możesz zaimportować oraz wyeksportować plik zawierający historię rozmów i ustawienia aplikacji.</string>
     <string name="backup_import">Zaimportuj historię i ustawienia</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Niska</string>
     <string name="shake_sensitivity_standard">Standardowa</string>
     <string name="shake_sensitivity_high">Wysoka</string>
-    <string name="backup_include_api_key">Dołącz klucz API</string>
+    <string name="backup_include_api_key">Dołącz klucze API</string>
     <string name="shake_sensitivity_hide">Ukryj ustawienie czułości potrząśnięcia</string>
     <string name="open_conversation">Otwórz rozmowę</string>
     <string name="call_photo">Zrób zdjęcie</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Nie udało się wysłać zgłoszenia. Sprawdź połączenie i spróbuj ponownie.</string>
     <string name="report_unavailable">Zgłaszanie jest tymczasowo niedostępne w tej wersji.</string>
     <string name="report_reason_required">Wybierz powód.</string>
+    <string name="live_model">Model rozmowy na żywo</string>
+    <string name="switch_model">Przełącz model</string>
+    <string name="model_switched">Przełączono model</string>
+    <string name="allow_openai_search">Zezwalaj OpenAI na wyszukiwanie w internecie</string>
 </resources>

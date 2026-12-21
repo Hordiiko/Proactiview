@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">La hadal Gemini oo ha sharaxdo isbeddellada waxtarka leh ee muuqaalka kamaradda.</string>
     <string name="start_call">Bilow wada hadalka</string>
-    <string name="shortcut_short">La hadal Gemini</string>
+    <string name="shortcut_short">Bilow wada hadalka</string>
     <string name="settings">Dejinta</string>
     <string name="voice_heading">Cod caawiye</string>
     <string name="voice_button">Dooro codka ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Oggolow raadinta Google</string>
     <string name="api_settings">API furaha</string>
     <string name="key_missing">Geli furaha Gemini API si aad u bilowdo wada hadal.</string>
-    <string name="key_field">Gemini API furaha</string>
+    <string name="key_field">API furaha (Gemini)</string>
     <string name="key_paste">Ku dheji furaha kilibboodhka</string>
     <string name="key_pasted">Furaha la dhejiyay. Dooro Keydi furaha si aad u ilaaliso.</string>
     <string name="key_clipboard_error">Ma jiro fure API ah oo ku jira sabuuradda. Ka guuri furaha Google AI Studio oo isku day mar kale.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Kaaliyaha codka la keydiyay</string>
     <string name="settings_saved">Dejinta waa la keydiyay</string>
     <string name="welcome_title">Ku soo dhawoow Proactiview</string>
-    <string name="welcome_description">Proactiview wuxuu kugu xirayaa Gemini 4 Live. Iyadoo la adeegsanayo Fiidiyowga Proactive, Gemini waxay ku hadli kartaa marka ay aragto isbeddel faa'iido leh ee muuqaalka kamaradda xitaa haddii aadan weydiin su'aal. Geli furahaaga Gemini API si aad u bilowdo.</string>
+    <string name="welcome_description">Si toos ah ula hadal Gemini 4 Live ama GPT-Live-1.2 oo dhegayso sharraxaadda waxa kamaraddu aragto.</string>
     <string name="backup_heading">Kaydinta xogta</string>
     <string name="backup_notice">Waxaad soo dejin kartaa oo dhoofin kartaa faylka ka kooban taariikhda sheekadaada iyo dejinta abka</string>
     <string name="backup_import">Soo dejinta taariikhda iyo dejinta</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Furaha xarakaynta</string>
     <string name="settings_unsaved">Ku keydi isbedelada goobaha?</string>
     <string name="settings_discard">Iska tuur isbedelada</string>
-    <string name="backup_include_api_key">Ku dar furaha API</string>
+    <string name="backup_include_api_key">Ku dar furayaasha API</string>
     <string name="call_photo">Sawir qaad</string>
     <string name="call_photo_failed">Ma qaadi karin sawirka</string>
     <string name="call_shortcut_photo_global">Oggolow sawirka gaaban inta uu abka kale shaqaynayo</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Maxaa cusub</string>
     <string name="whats_new_version">Maxaa ka cusub {0}</string>
     <string name="help_voice_examples">"Dhamee wicitaankan."&#10;"Hadda sawir qaad."&#10;"Sawir ka qaad marka wejigayga oo dhan uu ku dhex jiro qaabka."&#10;“Ka qaad sawir shaashadda.”&#10;"Ii sheeg marka ay shaashadu iftiimiso."&#10;"Ka raadi shabakada meesha aan ka iibsan karo wax sidan oo kale ah."</string>
-    <string name="release_notes">Dejinta hadda waxa ku jira Oggolow Raadinta Google. Deminta doorashadan ayaa laga yaabaa inay kaa caawiso inaad si dhakhso leh jawaabaha u hesho wada sheekaysiga cusub.</string>
-    <string name="call_message">Fariinta ku socota Gemini</string>
+    <string name="release_notes">Proactiview hadda wuxuu taageeraa GPT-Live-1.2 ee OpenAI iyo Gemini 4 Live si wada hadal toos ah loogu yeesho cod iyo kamarad.&#10;&#10;Marka labada fure la kaydiyo, waad beddeli kartaa moodeelka adiga oo wada hadlaya. Marka lacagta API ee adeeg bixiyaha hadda la isticmaalayo dhammaato, Proactiview si toos ah ayuu ugu wareegaa moodeelka kale.&#10;&#10;Khaladaadka qaybaha kala duwan ee abka waa la saxay.</string>
+    <string name="call_message">Farriin</string>
     <string name="call_message_send">Dir</string>
     <string name="call_message_error">Fariinta waa la diri waayay</string>
     <string name="call_disable_media">Demi makarafoonka iyo muuqaalka</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Waxaa sameeyay: {0}</string>
     <string name="settings_email_label">Iimayl:</string>
     <string name="settings_email_error">Ma furi karo iimaylka abka</string>
+    <string name="live_model">Moodeelka wada hadalka tooska ah</string>
+    <string name="openai_runtime_required">Rakib Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Beddel moodeelka</string>
+    <string name="model_switched">Moodeelka waa la beddelay</string>
+    <string name="allow_openai_search">Oggolow raadinta OpenAI</string>
 </resources>

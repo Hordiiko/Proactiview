@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Поговоріть із Gemini і нехай він опише корисні зміни у вигляді камери.</string>
     <string name="start_call">Почати розмову</string>
-    <string name="shortcut_short">Поговоріть із Gemini</string>
+    <string name="shortcut_short">Почати розмову</string>
     <string name="settings">Налаштування</string>
     <string name="voice_heading">Голос помічника</string>
     <string name="voice_button">Виберіть голос ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Дозволити пошук Google</string>
     <string name="api_settings">Ключ API</string>
     <string name="key_missing">Введіть ключ Gemini API, щоб почати розмову.</string>
-    <string name="key_field">Ключ Gemini API</string>
+    <string name="key_field">Ключ API (Gemini)</string>
     <string name="key_paste">Вставити ключ із буфера обміну</string>
     <string name="key_pasted">Ключ вклеєний. Виберіть Зберегти ключ, щоб зберегти його.</string>
     <string name="key_clipboard_error">У буфері обміну немає ключа API. Скопіюйте ключ із Google AI Studio і повторіть спробу.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Голос Асистента збережено.</string>
     <string name="settings_saved">Налаштування збережено.</string>
     <string name="welcome_title">Ласкаво просимо до Proactiview</string>
-    <string name="welcome_description">Proactiview з’єднує вас із Gemini 4 Live. Завдяки проактивному відео Gemini може говорити, коли помічає корисну зміну в огляді камери, навіть якщо ви не поставили запитання. Введіть ключ Gemini API, щоб почати.</string>
+    <string name="welcome_description">Розмовляйте наживо з Gemini 4 Live або GPT-Live-1.2 і слухайте опис того, що бачить камера.</string>
     <string name="backup_heading">Резервне копіювання даних</string>
     <string name="backup_notice">Ви можете імпортувати та експортувати файл, що містить історію розмов і налаштування програми.</string>
     <string name="backup_import">Імпорт історії та налаштувань</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Розділовий ключ</string>
     <string name="settings_unsaved">Зберегти зміни в налаштуваннях?</string>
     <string name="settings_discard">Скасувати зміни</string>
-    <string name="backup_include_api_key">Додайте ключ API</string>
+    <string name="backup_include_api_key">Додати ключі API</string>
     <string name="call_photo">Зробіть фото</string>
     <string name="call_photo_failed">Не вдалося зробити фото.</string>
     <string name="call_shortcut_photo_global">Дозволити ярлик фотографії, коли інша програма активна</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Що нового</string>
     <string name="whats_new_version">Що нового в {0}</string>
     <string name="help_voice_examples">«Заверши дзвінок.»&#10;«Зроби фото зараз.»&#10;«Зроби фото, коли все моє обличчя буде в кадрі.»&#10;«Зроби знімок екрана.»&#10;«Дай знати, коли екран засвітиться.»&#10;«Знайди в інтернеті, де можна купити щось подібне.»</string>
-    <string name="release_notes">Налаштування тепер включають Дозволити пошук Google. Якщо вимкнути цю опцію, ви можете швидше отримувати відповіді в нових бесідах.</string>
-    <string name="call_message">Повідомлення до Gemini</string>
+    <string name="release_notes">Proactiview тепер підтримує GPT-Live-1.2 від OpenAI поряд із Gemini 4 Live для розмов наживо з голосом і камерою.&#10;&#10;Якщо обидва ключі збережено, модель можна змінювати під час розмови. Коли кошти на рахунку API поточного постачальника закінчуються, Proactiview автоматично перемикається на іншу модель.&#10;&#10;Виправлено помилки в різних частинах застосунку.</string>
+    <string name="call_message">Повідомлення</string>
     <string name="call_message_send">Надіслати</string>
     <string name="call_message_error">Не вдалося надіслати повідомлення.</string>
     <string name="call_disable_media">Вимкніть мікрофон і відео</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Автор: {0}</string>
     <string name="settings_email_label">Електронна пошта:</string>
     <string name="settings_email_error">Не вдалося відкрити програму електронної пошти.</string>
+    <string name="live_model">Модель для розмови наживо</string>
+    <string name="openai_runtime_required">Установіть Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Перемкнути модель</string>
+    <string name="model_switched">Модель перемкнено</string>
+    <string name="allow_openai_search">Дозволити пошук OpenAI</string>
 </resources>

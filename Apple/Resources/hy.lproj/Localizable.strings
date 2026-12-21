@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Խոսեք Gemini-ի հետ և լսեք տեսախցիկի պատկերի իմաստալից փոփոխությունների նկարագրությունները:";
 "home.no_key" = "Պահպանեք ձեր Gemini API բանալին նախ Կարգավորումներում:";
-"settings.api_key" = "Gemini API բանալի";
+"settings.api_key" = "API բանալի (Gemini)";
 "settings.save_key" = "Պահպանեք API բանալին";
 "settings.key_saved" = "API բանալին ապահով պահվել է Keychain-ում:";
 "history.empty" = "Դուք դեռ ոչ մի պահված խոսակցություն չունեք:";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Թույլ տվեք Proactiview-ին ավելացնել լուսանկարներ Կարգավորումներում:";
 "call.light_disable" = "Անջատեք լապտերը";
 "call.light_enable" = "Միացրեք լապտերը";
-"call.transcript_hide" = "Թաքցնել տեքստը";
-"call.transcript_show" = "Ցուցադրել տեքստը";
+"call.transcript_hide" = "Թաքցնել ուղիղ հեռարձակումը";
+"call.transcript_show" = "Ցույց տալ ուղիղ տեքստը";
 "state.enabled_masculine" = "Միացված է";
 "state.enabled_feminine" = "Միացված է";
 "state.disabled_feminine" = "Անջատված";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Տվյալներ և կրկնօրինակում";
 "settings.import" = "Ներմուծեք կարգավորումներ և խոսակցություններ JSON-ից";
 "settings.export" = "Արտահանեք կարգավորումները և խոսակցությունները JSON";
-"settings.export_api_key" = "Ներառեք API բանալին արտահանման մեջ";
+"settings.export_api_key" = "Ներառել API բանալիները";
 "settings.export_api_key_safe" = "API բանալին ներառված չի լինի: Սա անվտանգ լռելյայն է:";
 "settings.export_api_key_warning" = "Զգուշացում. API բանալին կպահվի որպես պարզ տեքստ JSON ֆայլում: Պաշտպանեք այս ֆայլը և մի տարածեք այն:";
 "settings.imported" = "Կարգավորումները և խոսակցությունները ներմուծվել են:";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Բացեք նկարահանված պատկերները";
 "capture.open_error" = "Չհաջողվեց բացել կամ փոխել նկարահանման թղթապանակը:";
 "capture.empty" = "Նկարահանված պատկերներ չկան։";
+"whats_new.automatic_light" = "Զանգի ընթացքում լապտերը կարող է ավտոմատ միանալ, երբ հետևի տեսախցիկի պատկերը շատ մթնում է։";
+"live_model" = "Ուղիղ զրույցի մոդել";
+"switch_model" = "Փոխել մոդելը";
+"model_switched" = "Մոդելը փոխվել է";
+"allow_openai_search" = "Թույլատրել OpenAI Որոնումը";
+"settings.version" = "Դուք օգտագործում եք %@ տարբերակը:";
+"openai_api_key" = "API բանալի (OpenAI)";
+"settings.key_use" = "Օգտագործել այս բանալին";
+"call.options" = "Ավելի շատ խոսակցությունների կառավարում";
+"release_notes" = "Proactiview-ն այժմ Gemini 4 Live-ի հետ մեկտեղ աջակցում է նաև OpenAI-ի GPT-Live-1.2 մոդելը՝ ձայնով ու տեսախցիկով ուղիղ զրույցների համար։\n\nԵրկու բանալիները պահելու դեպքում կարող եք փոխել մոդելը զրույցի ընթացքում։ Երբ ընթացիկ մատակարարի API վարկերը սպառվում են, Proactiview-ն ինքնաբերաբար անցնում է մյուս մոդելին։\n\nՈւղղվել են հավելվածի տարբեր մասերի սխալներ։";
+"welcome.description" = "Ուղիղ զրուցեք Gemini 4 Live-ի կամ GPT-Live-1.2-ի հետ և լսեք, թե ինչ է տեսնում տեսախցիկը։";

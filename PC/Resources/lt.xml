@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Pasikalbėkite su Gemini ir leiskite jam aprašyti naudingus fotoaparato vaizdo pakeitimus.</string>
     <string name="start_call">Pradėkite pokalbį</string>
-    <string name="shortcut_short">Pasikalbėkite su Gemini</string>
+    <string name="shortcut_short">Pradėkite pokalbį</string>
     <string name="settings">Nustatymai</string>
     <string name="voice_heading">Asistento balsas</string>
     <string name="voice_button">Pasirinkite balsą ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Leisti „Google“ paiešką</string>
     <string name="api_settings">API raktas</string>
     <string name="key_missing">Norėdami pradėti pokalbį, įveskite raktą Gemini API.</string>
-    <string name="key_field">Gemini API raktas</string>
+    <string name="key_field">API raktas (Gemini)</string>
     <string name="key_paste">Įklijuokite raktą iš mainų srities</string>
     <string name="key_pasted">Raktas įklijuotas. Pasirinkite Išsaugoti raktą, kad jį išsaugotumėte.</string>
     <string name="key_clipboard_error">Iškarpinėje nėra rakto API. Nukopijuokite raktą iš Google AI Studio ir bandykite dar kartą.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Padėjėjo balsas išsaugotas.</string>
     <string name="settings_saved">Nustatymai išsaugoti.</string>
     <string name="welcome_title">Sveiki atvykę į Proactiview</string>
-    <string name="welcome_description">Proactiview sujungia jus su Gemini 4 Live. Naudodamas aktyvų vaizdo įrašą, Gemini gali kalbėti, kai pastebi naudingą fotoaparato vaizdo pokytį, net jei neuždavėte klausimo. Norėdami pradėti, įveskite savo Gemini API raktą.</string>
+    <string name="welcome_description">Tiesiogiai kalbėkitės su „Gemini 4 Live“ arba „GPT-Live-1.2“ ir klausykitės to, ką mato kamera, aprašymų.</string>
     <string name="backup_heading">Duomenų atsarginė kopija</string>
     <string name="backup_notice">Galite importuoti ir eksportuoti failą su pokalbių istorija ir programos nustatymais.</string>
     <string name="backup_import">Importuoti istoriją ir nustatymus</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Skyrybos klavišas</string>
     <string name="settings_unsaved">Išsaugoti nustatymų pakeitimus?</string>
     <string name="settings_discard">Atmesti pakeitimus</string>
-    <string name="backup_include_api_key">Įtraukite API raktą</string>
+    <string name="backup_include_api_key">Įtraukti API raktus</string>
     <string name="call_photo">Fotografuoti</string>
     <string name="call_photo_failed">Nepavyko padaryti nuotraukos.</string>
     <string name="call_shortcut_photo_global">Leiskite nuotraukos nuorodą, kai aktyvi kita programa</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Kas naujo</string>
     <string name="whats_new_version">Kas naujo {0}</string>
     <string name="help_voice_examples">„Baik skambutį.“&#10;„Nufotografuok dabar.“&#10;„Nufotografuok, kai kadre bus visas mano veidas.“&#10;„Padaryk ekrano nuotrauką.“&#10;„Pranešk, kai ekranas įsijungs.“&#10;„Paieškok internete, kur galėčiau nusipirkti ką nors panašaus.“</string>
-    <string name="release_notes">Dabar nustatymuose yra „Leisti „Google“ paiešką. Išjungę šią parinktį galite greičiau gauti atsakymus naujuose pokalbiuose.</string>
-    <string name="call_message">Pranešimas Gemini</string>
+    <string name="release_notes">„Proactiview“ dabar palaiko ir „OpenAI“ GPT-Live-1.2, ir „Gemini 4 Live“ tiesioginiams pokalbiams balsu ir su kamera.&#10;&#10;Išsaugoję abu raktus galite pakeisti modelį pokalbio metu. Pasibaigus aktyvaus teikėjo API kreditui, „Proactiview“ automatiškai perjungia į kitą modelį.&#10;&#10;Ištaisytos klaidos įvairiose programos dalyse.</string>
+    <string name="call_message">Žinutė</string>
     <string name="call_message_send">Siųsti</string>
     <string name="call_message_error">Pranešimo išsiųsti nepavyko.</string>
     <string name="call_disable_media">Išjunkite mikrofoną ir vaizdo įrašą</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Sukūrė: {0}</string>
     <string name="settings_email_label">El. paštas:</string>
     <string name="settings_email_error">Nepavyko atidaryti el. pašto programos.</string>
+    <string name="live_model">Pokalbių tiesiogiai modelis</string>
+    <string name="openai_runtime_required">Įdiekite „Microsoft Edge WebView2 Runtime“.</string>
+    <string name="switch_model">Keisti modelį</string>
+    <string name="model_switched">Modelis pakeistas</string>
+    <string name="allow_openai_search">Leisti „OpenAI“ paiešką</string>
 </resources>

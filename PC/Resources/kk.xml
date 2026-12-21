@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Gemini-мен сөйлесіп, оған камера көрінісіндегі пайдалы өзгерістерді сипаттауға мүмкіндік беріңіз.</string>
     <string name="start_call">Әңгімені бастаңыз</string>
-    <string name="shortcut_short">Gemini-мен сөйлесіңіз</string>
+    <string name="shortcut_short">Әңгімені бастаңыз</string>
     <string name="settings">Параметрлер</string>
     <string name="voice_heading">Көмекші дауысы</string>
     <string name="voice_button">Дауысты таңдаңыз ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Google іздеуге рұқсат етіңіз</string>
     <string name="api_settings">API кілті</string>
     <string name="key_missing">Сөйлесуді бастау үшін Gemini API пернесін енгізіңіз.</string>
-    <string name="key_field">Gemini API пернесі</string>
+    <string name="key_field">API кілті (Gemini)</string>
     <string name="key_paste">Алмасу буферінен пернені қойыңыз</string>
     <string name="key_pasted">Кілт қойылды. Оны сақтау үшін Сақтау пернесін таңдаңыз.</string>
     <string name="key_clipboard_error">Алмасу буферінде API пернесі жоқ. Google AI Studio кілтін көшіріп, әрекетті қайталаңыз.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Assistant дауысы сақталды.</string>
     <string name="settings_saved">Параметрлер сақталды.</string>
     <string name="welcome_title">Proactiview сайтына қош келдіңіз</string>
-    <string name="welcome_description">Proactiview сізді Gemini 4 Live қызметіне қосады. Proactive Video көмегімен Gemini сіз сұрақ қоймасаңыз да камера көрінісіндегі пайдалы өзгерісті байқаған кезде сөйлей алады. Бастау үшін Gemini API кілтін енгізіңіз.</string>
+    <string name="welcome_description">Gemini 4 Live немесе GPT-Live-1.2 модельдерімен тікелей сөйлесіп, камера көріп тұрған нәрсенің сипаттамасын тыңдаңыз.</string>
     <string name="backup_heading">Деректердің сақтық көшірмесі</string>
     <string name="backup_notice">Әңгімелесу журналы мен қолданба параметрлері бар файлды импорттауға және экспорттауға болады.</string>
     <string name="backup_import">Импорттау журналы мен параметрлері</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Тыныс белгісі</string>
     <string name="settings_unsaved">Параметрлерге өзгертулер сақталсын ба?</string>
     <string name="settings_discard">Өзгерістерді алып тастаңыз</string>
-    <string name="backup_include_api_key">API кілтін қосыңыз</string>
+    <string name="backup_include_api_key">API кілттерін қосу</string>
     <string name="call_photo">Фотоға түсіру</string>
     <string name="call_photo_failed">Фотоға түсіру мүмкін болмады.</string>
     <string name="call_shortcut_photo_global">Басқа қолданба белсенді болған кезде фотосурет таңбашасына рұқсат беріңіз</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Не жаңалық</string>
     <string name="whats_new_version">{0}-де қандай жаңалықтар бар</string>
     <string name="help_voice_examples">«Бұл қоңырауды аяқтаңыз.»&#10;«Қазір суретке түсіріңіз.»&#10;«Бүкіл бетім кадрда болған кезде суретке түсіріңіз».&#10;«Скриншот түсіріңіз».&#10;«Экран жанған кезде айтыңыз.»&#10;«Осындай нәрсені қайдан сатып алуға болатынын интернеттен іздеңіз».</string>
-    <string name="release_notes">Параметрлер енді Google іздеуге рұқсат беруді қамтиды. Бұл опцияны өшіру жаңа сөйлесулерде жауаптарды жылдам алуға көмектесуі мүмкін.</string>
-    <string name="call_message">Gemini хабарлама</string>
+    <string name="release_notes">Proactiview енді дауыс пен камера арқылы тікелей сөйлесу үшін Gemini 4 Live-мен қатар OpenAI-дың GPT-Live-1.2 моделін де қолдайды.&#10;&#10;Екі кілт те сақталған болса, әңгіме кезінде модельді ауыстыруға болады. Қолданыстағы провайдердің API кредиті біткенде, Proactiview автоматты түрде екінші модельге ауысады.&#10;&#10;Қолданбаның әртүрлі бөлігіндегі қателер түзетілді.</string>
+    <string name="call_message">Хабар</string>
     <string name="call_message_send">Жіберу</string>
     <string name="call_message_error">Хабарды жіберу мүмкін болмады.</string>
     <string name="call_disable_media">Микрофон мен бейнені өшіріңіз</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Жасаған: {0}</string>
     <string name="settings_email_label">Электрондық пошта:</string>
     <string name="settings_email_error">Электрондық пошта қолданбасын ашу мүмкін болмады.</string>
+    <string name="live_model">Тікелей сөйлесу моделі</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime бағдарламасын орнатыңыз.</string>
+    <string name="switch_model">Модельді ауыстыру</string>
+    <string name="model_switched">Модель ауыстырылды</string>
+    <string name="allow_openai_search">OpenAI іздеуге рұқсат етіңіз</string>
 </resources>

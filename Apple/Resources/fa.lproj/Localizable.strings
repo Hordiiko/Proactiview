@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "با Gemini صحبت کنید و توضیحاتی در مورد تغییرات معنی دار در تصویر دوربین بشنوید.";
 "home.no_key" = "ابتدا کلید Gemini API خود را در تنظیمات ذخیره کنید.";
-"settings.api_key" = "کلید Gemini API";
+"settings.api_key" = "کلید API (Gemini)";
 "settings.save_key" = "کلید API را ذخیره کنید";
 "settings.key_saved" = "کلید API به طور ایمن در Keychain ذخیره شد.";
 "history.empty" = "شما هنوز هیچ مکالمه ذخیره شده ای ندارید.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "به Proactiview اجازه دهید عکس‌ها را در تنظیمات اضافه کند.";
 "call.light_disable" = "چراغ قوه را خاموش کنید";
 "call.light_enable" = "چراغ قوه را روشن کنید";
-"call.transcript_hide" = "مخفی کردن رونوشت";
-"call.transcript_show" = "نمایش رونوشت";
+"call.transcript_hide" = "مخفی کردن رونوشت زنده";
+"call.transcript_show" = "نمایش متن زنده";
 "state.enabled_masculine" = "روشن";
 "state.enabled_feminine" = "روشن";
 "state.disabled_feminine" = "خاموش";
@@ -114,7 +114,7 @@
 "settings.data_section" = "داده ها و پشتیبان گیری";
 "settings.import" = "تنظیمات و مکالمات را از JSON وارد کنید";
 "settings.export" = "تنظیمات و مکالمات را به JSON صادر کنید";
-"settings.export_api_key" = "کلید API را در صادرات وارد کنید";
+"settings.export_api_key" = "گنجاندن کلیدهای API";
 "settings.export_api_key_safe" = "کلید API شامل نخواهد شد. این پیش فرض امن است.";
 "settings.export_api_key_warning" = "هشدار: کلید API به صورت متن ساده در فایل JSON ذخیره می شود. از این فایل محافظت کنید و آن را به اشتراک نگذارید.";
 "settings.imported" = "تنظیمات و مکالمات وارد شدند.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "باز کردن تصاویر گرفته شده";
 "capture.open_error" = "باز کردن یا تغییر پوشه ضبط ممکن نیست.";
 "capture.empty" = "هیچ تصویری گرفته نشده است.";
+"whats_new.automatic_light" = "اگر تصویر دوربین پشت در حین تماس خیلی تاریک شود، چراغ‌قوه می‌تواند خودکار روشن شود.";
+"live_model" = "مدل گفت‌وگوی زنده";
+"switch_model" = "تغییر مدل";
+"model_switched" = "مدل تغییر کرد";
+"allow_openai_search" = "جستجوی OpenAI مجاز است";
+"settings.version" = "شما از نسخه %@ استفاده می کنید.";
+"openai_api_key" = "کلید API (OpenAI)";
+"settings.key_use" = "از این کلید استفاده کنید";
+"call.options" = "کنترل‌های مکالمه بیشتر";
+"release_notes" = "Proactiview اکنون علاوه بر Gemini 4 Live از GPT-Live-1.2 شرکت OpenAI برای گفت‌وگوی زنده با صدا و دوربین پشتیبانی می‌کند.\n\nبا ذخیرهٔ هر دو کلید می‌توانید در حین مکالمه مدل را تغییر دهید. وقتی اعتبار API ارائه‌دهندهٔ فعلی تمام شود، Proactiview خودکار به مدل دیگر می‌رود.\n\nرفع خطاها در بخش‌های مختلف برنامه.";
+"welcome.description" = "با Gemini 4 Live یا GPT-Live-1.2 زنده گفت‌وگو کنید و توضیح آنچه را دوربین می‌بیند بشنوید.";

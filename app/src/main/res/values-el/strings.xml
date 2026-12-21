@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Μιλήστε με το Gemini και αφήστε το να σας περιγράψει χρήσιμες αλλαγές στην προβολή της κάμερας.</string>
     <string name="start_call">Ξεκινήστε τη συνομιλία</string>
-    <string name="shortcut_short">Μιλήστε με τον Gemini</string>
+    <string name="shortcut_short">Ξεκινήστε τη συνομιλία</string>
     <string name="settings">Ρυθμίσεις</string>
     <string name="voice_heading">Βοηθητική φωνή</string>
     <string name="voice_button">Επιλέξτε φωνή (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Να επιτρέπεται η Αναζήτηση Google</string>
     <string name="api_settings">Κλειδί API</string>
     <string name="key_missing">Εισαγάγετε ένα κλειδί Gemini API για να ξεκινήσετε μια συνομιλία.</string>
-    <string name="key_field">Gemini API κλειδί</string>
+    <string name="key_field">Κλειδί API (Gemini)</string>
     <string name="key_paste">Επικόλληση κλειδιού από το πρόχειρο</string>
-    <string name="key_pasted">Κλειδί επικολλημένο. Επιλέξτε το πλήκτρο Αποθήκευση για να το διατηρήσετε.</string>
+    <string name="key_pasted">Κλειδί επικολλημένο.</string>
+    <string name="use_api_key">Χρήση αυτού του κλειδιού</string>
     <string name="key_clipboard_error">Δεν υπάρχει κλειδί API στο πρόχειρο. Αντιγράψτε το κλειδί από το Google AI Studio και δοκιμάστε ξανά.</string>
     <string name="key_remove">Αφαιρέστε το αποθηκευμένο κλειδί</string>
     <string name="key_invalid">Εισαγάγετε ένα έγκυρο κλειδί Gemini API χωρίς κενά.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Οι ρυθμίσεις αποθηκεύτηκαν.</string>
     <string name="settings_save_error">Δεν ήταν δυνατή η αποθήκευση των ρυθμίσεων.</string>
     <string name="welcome_title">Καλώς ήρθατε στο Proactiview</string>
-    <string name="welcome_description">Το Proactiview σας συνδέει με το Gemini 4 Live. Με το Proactive Video, το Gemini μπορεί να μιλήσει όταν παρατηρήσει μια χρήσιμη αλλαγή στην προβολή της κάμερας, ακόμα κι αν δεν έχετε κάνει κάποια ερώτηση. Εισαγάγετε το κλειδί Gemini API για να ξεκινήσετε.</string>
+    <string name="welcome_description">Μιλήστε ζωντανά με το Gemini 4 Live ή το GPT-Live-1.2 και ακούστε περιγραφές για όσα βλέπει η κάμερα.</string>
     <string name="backup_heading">Δημιουργία αντιγράφων ασφαλείας δεδομένων</string>
     <string name="backup_notice">Μπορείτε να εισαγάγετε και να εξαγάγετε ένα αρχείο που περιέχει το ιστορικό συνομιλιών και τις ρυθμίσεις της εφαρμογής σας.</string>
     <string name="backup_import">Εισαγωγή ιστορικού και ρυθμίσεων</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Χαμηλός</string>
     <string name="shake_sensitivity_standard">Πρότυπο</string>
     <string name="shake_sensitivity_high">Ψηλά</string>
-    <string name="backup_include_api_key">Συμπεριλάβετε το κλειδί API</string>
+    <string name="backup_include_api_key">Συμπερίληψη κλειδιών API</string>
     <string name="shake_sensitivity_hide">Απόκρυψη ευαισθησίας στο κούνημα</string>
     <string name="open_conversation">Ανοιχτή συνομιλία</string>
     <string name="call_photo">Τραβήξτε φωτογραφία</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Δεν ήταν δυνατή η αποστολή της αναφοράς. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά.</string>
     <string name="report_unavailable">Η αναφορά δεν είναι προσωρινά διαθέσιμη σε αυτήν την έκδοση.</string>
     <string name="report_reason_required">Επιλέξτε έναν λόγο.</string>
+    <string name="live_model">Μοντέλο ζωντανής συνομιλίας</string>
+    <string name="switch_model">Αλλαγή μοντέλου</string>
+    <string name="model_switched">Το μοντέλο άλλαξε</string>
+    <string name="allow_openai_search">Να επιτρέπεται η Αναζήτηση OpenAI</string>
 </resources>

@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Makipag-usap sa Gemini at marinig ang mga paglalarawan ng makabuluhang pagbabago sa larawan ng camera.";
 "home.no_key" = "I-save muna ang iyong Gemini API key sa Mga Setting.";
-"settings.api_key" = "Susi ng Gemini API";
+"settings.api_key" = "API key (Gemini)";
 "settings.save_key" = "I-save ang API key";
 "settings.key_saved" = "Ang API key ay ligtas na na-save sa Keychain.";
 "history.empty" = "Wala ka pang naka-save na pag-uusap.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Payagan ang Proactiview na magdagdag ng mga larawan sa Mga Setting.";
 "call.light_disable" = "Patayin ang flashlight";
 "call.light_enable" = "I-on ang flashlight";
-"call.transcript_hide" = "Itago ang transcript";
-"call.transcript_show" = "Ipakita ang transcript";
+"call.transcript_hide" = "Itago ang live na transcript";
+"call.transcript_show" = "Ipakita ang live na transcript";
 "state.enabled_masculine" = "Naka-on";
 "state.enabled_feminine" = "Naka-on";
 "state.disabled_feminine" = "Naka-off";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Data at backup";
 "settings.import" = "Mag-import ng mga setting at pag-uusap mula sa JSON";
 "settings.export" = "I-export ang mga setting at pag-uusap sa JSON";
-"settings.export_api_key" = "Isama ang API key sa pag-export";
+"settings.export_api_key" = "Isama ang mga API key";
 "settings.export_api_key_safe" = "Hindi isasama ang API key. Ito ang ligtas na default.";
 "settings.export_api_key_warning" = "Babala: ang API key ay maiimbak bilang plain text sa JSON file. Protektahan ang file na ito at huwag ibahagi ito.";
 "settings.imported" = "Na-import ang mga setting at pag-uusap.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Buksan ang mga nakunan na larawan";
 "capture.open_error" = "Hindi mabuksan o mapalitan ang capture folder.";
 "capture.empty" = "Walang nakuhang larawan.";
+"whats_new.automatic_light" = "Maaaring awtomatikong bumukas ang flashlight habang may tawag kapag naging napakadilim ng larawan mula sa likurang camera.";
+"live_model" = "Modelo para sa live na pag-uusap";
+"switch_model" = "Palitan ang modelo";
+"model_switched" = "Pinalitan ang modelo";
+"allow_openai_search" = "Payagan ang OpenAI Search";
+"settings.version" = "Gumagamit ka ng bersyon %@.";
+"openai_api_key" = "API key (OpenAI)";
+"settings.key_use" = "Gamitin ang susi na ito";
+"call.options" = "Higit pang mga kontrol sa pag-uusap";
+"release_notes" = "Sinusuportahan na ngayon ng Proactiview ang GPT-Live-1.2 ng OpenAI at Gemini 4 Live para sa live na usapan gamit ang boses at camera.\n\nKapag naka-save ang parehong key, maaari kang magpalit ng modelo habang nakikipag-usap. Kapag naubos ang API credit ng aktibong provider, awtomatikong lilipat ang Proactiview sa kabilang modelo.\n\nMga pag-aayos ng bug sa iba’t ibang bahagi ng app.";
+"welcome.description" = "Makipag-usap nang live sa Gemini 4 Live o GPT-Live-1.2 at pakinggan ang paglalarawan ng nakikita ng camera.";

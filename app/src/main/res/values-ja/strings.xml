@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini と話しながら、カメラに映る変化を説明してもらえます。</string>
     <string name="start_call">会話を始める</string>
-    <string name="shortcut_short">Gemini と話す</string>
+    <string name="shortcut_short">会話を始める</string>
     <string name="settings">設定</string>
     <string name="voice_heading">アシスタントの声</string>
     <string name="voice_button">声を選択（%1$s）</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Google 検索を許可する</string>
     <string name="api_settings">API キー</string>
     <string name="key_missing">会話を始めるには Gemini API キーを入力してください。</string>
-    <string name="key_field">Gemini API キー</string>
+    <string name="key_field">API キー (Gemini)</string>
     <string name="key_paste">クリップボードからキーを貼り付け</string>
-    <string name="key_pasted">キーを貼り付けました。「キーを保存」を選択すると保存できます。</string>
+    <string name="key_pasted">キーを貼り付けました。</string>
+    <string name="use_api_key">このキーを使用</string>
     <string name="key_clipboard_error">クリップボードに API キーがありません。Google AI Studio からキーをコピーして、もう一度お試しください。</string>
     <string name="key_remove">保存済みのキーを削除</string>
     <string name="key_invalid">空白のない有効な Gemini API キーを入力してください。</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">設定を保存しました。</string>
     <string name="settings_save_error">設定を保存できませんでした。</string>
     <string name="welcome_title">Proactiview へようこそ</string>
-    <string name="welcome_description">Proactiview では Gemini 4 Live と会話できます。Proactive Video を使うと、質問しなくても Gemini がカメラ映像の重要な変化を説明します。Gemini API キーを入力して始めます。</string>
+    <string name="welcome_description">Gemini 4 Live または GPT-Live-1.2 とリアルタイムで会話し、カメラに映っているものの説明を音声で聞けます。</string>
     <string name="backup_heading">データのバックアップ</string>
     <string name="backup_notice">会話履歴とアプリの設定を含むファイルをインポート、エクスポートできます。</string>
     <string name="backup_import">履歴と設定をインポート</string>
@@ -155,4 +156,8 @@
     <string name="report_error">報告を送信できませんでした。接続を確認して再試行してください。</string>
     <string name="report_unavailable">このバージョンでは報告機能を一時的に利用できません。</string>
     <string name="report_reason_required">理由を選択してください。</string>
+    <string name="live_model">ライブ会話モデル</string>
+    <string name="switch_model">モデルを切り替える</string>
+    <string name="model_switched">モデルを切り替えました</string>
+    <string name="allow_openai_search">OpenAI 検索を許可する</string>
 </resources>

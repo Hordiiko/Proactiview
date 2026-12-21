@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Gemini ৰ সৈতে কথা পাতক আৰু কেমেৰাৰ ছবিত অৰ্থপূৰ্ণ পৰিৱৰ্তনৰ বিৱৰণ শুনা।";
 "home.no_key" = "আপোনাৰ Gemini API কি' প্ৰথমে সংহতিসমূহত সংৰক্ষণ কৰক।";
-"settings.api_key" = "Gemini API কি'";
+"settings.api_key" = "API কি' (Gemini)";
 "settings.save_key" = "API কি' সংৰক্ষণ কৰক";
 "settings.key_saved" = "API কি'ক Keychain ত সুৰক্ষিতভাৱে সংৰক্ষণ কৰা হৈছিল।";
 "history.empty" = "আপোনাৰ এতিয়াও কোনো সংৰক্ষিত কথোপকথন নাই।";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Proactiview ক ছেটিংছত ফটো যোগ কৰিবলৈ অনুমতি দিয়ক।";
 "call.light_disable" = "টৰ্চটো বন্ধ কৰক";
 "call.light_enable" = "টৰ্চ অন কৰক";
-"call.transcript_hide" = "প্ৰতিলিপি লুকুৱাওক";
-"call.transcript_show" = "প্ৰতিলিপি দেখুৱাওক";
+"call.transcript_hide" = "লাইভ ট্ৰান্সক্ৰিপ্ট লুকুৱাওক";
+"call.transcript_show" = "লাইভ ট্ৰান্সক্ৰিপ্ট দেখুৱাওক";
 "state.enabled_masculine" = "ওপৰত";
 "state.enabled_feminine" = "ওপৰত";
 "state.disabled_feminine" = "বন্ধ কৰা";
@@ -114,7 +114,7 @@
 "settings.data_section" = "ডাটা আৰু বেকআপ";
 "settings.import" = "JSON ৰ পৰা সংহতিসমূহ আৰু কথোপকথনসমূহ আমদানি কৰক";
 "settings.export" = "সংহতিসমূহ আৰু কথোপকথনসমূহ JSON লৈ ৰপ্তানি কৰক";
-"settings.export_api_key" = "ৰপ্তানিত API কি' অন্তৰ্ভুক্ত কৰক";
+"settings.export_api_key" = "API কীসমূহ অন্তৰ্ভুক্ত কৰক";
 "settings.export_api_key_safe" = "API কি' অন্তৰ্ভুক্ত কৰা নহ'ব। এইটো নিৰাপদ অবিকল্পিত।";
 "settings.export_api_key_warning" = "সতৰ্কবাণী: API কি'ক JSON ফাইলত সাধাৰণ লিখনী হিচাপে সংৰক্ষণ কৰা হব। এই ফাইলটো সুৰক্ষিত কৰক আৰু ইয়াক অংশীদাৰী নকৰিব।";
 "settings.imported" = "ছেটিংছ আৰু কথোপকথন আমদানি কৰা হৈছিল।";
@@ -162,3 +162,14 @@
 "home.capture_open" = "ধৰা পৰা ছবিসমূহ খোলক";
 "capture.open_error" = "কেপচাৰ ফোল্ডাৰ খোলিব বা সলনি কৰিব পৰা নগ'ল।";
 "capture.empty" = "কোনো ছবি তোলা হোৱা নাই।";
+"whats_new.automatic_light" = "কথোপকথনৰ সময়ত পিছফালৰ কেমেৰাৰ ছবি বৰ আন্ধাৰ হ’লে টৰ্চটো স্বয়ংক্ৰিয়ভাৱে জ্বলিব পাৰে।";
+"live_model" = "লাইভ কথোপকথনৰ মডেল";
+"switch_model" = "মডেল সলনি কৰক";
+"model_switched" = "মডেল সলনি কৰা হৈছে";
+"allow_openai_search" = "OpenAI সন্ধানৰ অনুমতি দিয়ক";
+"settings.version" = "আপুনি সংস্কৰণ %@ ব্যৱহাৰ কৰিছে৷";
+"openai_api_key" = "API কি' (OpenAI)";
+"settings.key_use" = "এই চাবিটো ব্যৱহাৰ কৰক";
+"call.options" = "অধিক কথোপকথন নিয়ন্ত্ৰণ";
+"release_notes" = "Proactiview-এ এতিয়া Gemini 4 Liveৰ লগতে প্ৰত্যক্ষ কণ্ঠ আৰু কেমেৰা কথোপকথনৰ বাবে OpenAIৰ GPT-Live-1.2 সমৰ্থন কৰে।\n\nদুয়োটা কী সংৰক্ষণ কৰিলে কথোপকথনৰ মাজতে মডেল সলাব পাৰে। বৰ্তমানৰ প্ৰদানকাৰীৰ API ক্ৰেডিট শেষ হ’লে Proactiview স্বয়ংক্ৰিয়ভাৱে আনটো মডেললৈ সলনি হয়।\n\nসমগ্ৰ এপত ত্ৰুটিসমূহ ঠিক কৰা হৈছে।";
+"welcome.description" = "Gemini 4 Live বা GPT-Live-1.2ৰ সৈতে পোনপটীয়াকৈ কথা পাতক আৰু কেমেৰাই দেখা বস্তুৰ বৰ্ণনা শুনক।";

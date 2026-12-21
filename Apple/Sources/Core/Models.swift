@@ -45,6 +45,10 @@ struct Conversation: Codable, Equatable, Identifiable, Sendable {
 
 struct PortableSettings: Codable, Equatable, Sendable {
     var apiKey: String?
+    var openAiApiKey: String?
+    var liveProvider: String?
+    var openAiVoice: String?
+    var allowOpenAiSearch: Bool?
     var voice: String?
     var language: String?
     var windowsCameraId: String?
@@ -59,9 +63,17 @@ struct PortableSettings: Codable, Equatable, Sendable {
         windowsCameraId: String? = nil,
         echoProtection: Bool? = nil,
         allowGoogleSearch: Bool? = nil,
-        prompts: [String: String]? = nil
+        prompts: [String: String]? = nil,
+        openAiApiKey: String? = nil,
+        liveProvider: String? = nil,
+        openAiVoice: String? = nil,
+        allowOpenAiSearch: Bool? = nil
     ) {
         self.apiKey = apiKey
+        self.openAiApiKey = openAiApiKey
+        self.liveProvider = liveProvider
+        self.openAiVoice = openAiVoice
+        self.allowOpenAiSearch = allowOpenAiSearch
         self.voice = voice
         self.language = language
         self.windowsCameraId = windowsCameraId

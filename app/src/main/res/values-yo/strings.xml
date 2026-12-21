@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Sọrọ si Gemini ki o jẹ ki o ṣe apejuwe awọn ayipada to wulo ninu wiwo kamẹra.</string>
     <string name="start_call">Bẹrẹ ibaraẹnisọrọ</string>
-    <string name="shortcut_short">Ọrọ lati Gemini</string>
+    <string name="shortcut_short">Bẹrẹ ibaraẹnisọrọ</string>
     <string name="settings">Eto</string>
     <string name="voice_heading">Ohùn Iranlọwọ</string>
     <string name="voice_button">Yan ohun (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Gba ìwádìí Google láàyè</string>
     <string name="api_settings">API bọtini</string>
     <string name="key_missing">Tẹ bọtini Gemini API lati bẹrẹ ibaraẹnisọrọ kan.</string>
-    <string name="key_field">Gemini API bọtini</string>
+    <string name="key_field">API bọtini (Gemini)</string>
     <string name="key_paste">Lẹẹmọ bọtini lati agekuru agekuru</string>
-    <string name="key_pasted">Bọtini lẹẹmọ. Yan Fipamọ bọtini lati tọju rẹ.</string>
+    <string name="key_pasted">Bọtini lẹẹmọ.</string>
+    <string name="use_api_key">Lo kọ́kọ́rọ́ yìí</string>
     <string name="key_clipboard_error">Ko si bọtini API ninu agekuru agekuru. Da bọtini kọ lati Google AI Studio ki o tun gbiyanju lẹẹkansi.</string>
     <string name="key_remove">Yọ bọtini ti o fipamọ kuro</string>
     <string name="key_invalid">Tẹ bọtini Gemini API to wulo laisi awọn alafo.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Eto ti a fipamọ.</string>
     <string name="settings_save_error">Ko le fi eto pamọ.</string>
     <string name="welcome_title">Kaabo si Proactiview</string>
-    <string name="welcome_description">Proactiview so o si Gemini 4 Live. Pẹlu Fidio Proactive, Gemini le sọrọ nigbati o ṣe akiyesi iyipada to wulo ninu wiwo kamẹra paapaa ti o ko ba ti beere ibeere kan. Tẹ bọtini Gemini API rẹ sii lati bẹrẹ.</string>
+    <string name="welcome_description">Bá Gemini 4 Live tàbí GPT-Live-1.2 sọ̀rọ̀ lójú ẹsẹ̀, kí o sì gbọ́ àpèjúwe ohun tí kámẹ́rà rí.</string>
     <string name="backup_heading">Afẹyinti data</string>
     <string name="backup_notice">O le gbe wọle ati gbejade faili kan ti o ni itan-akọọlẹ ibaraẹnisọrọ rẹ ati awọn eto app wọle.</string>
     <string name="backup_import">Gbe wọle itan ati eto</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Kekere</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">Ga</string>
-    <string name="backup_include_api_key">Fi bọtini API kun</string>
+    <string name="backup_include_api_key">Fi àwọn kọ́kọ́rọ́ API kún un</string>
     <string name="shake_sensitivity_hide">Tọju ifamọ gbigbọn</string>
     <string name="open_conversation">Ṣii ibaraẹnisọrọ</string>
     <string name="call_photo">Ya fọto</string>
@@ -155,4 +156,8 @@
     <string name="report_error">A ko le fi ijabọ naa ranṣẹ. Ṣayẹwo asopọ rẹ ki o tun gbiyanju lẹẹkansi.</string>
     <string name="report_unavailable">Ijabọ ko si fun igba diẹ ninu kikọ yii.</string>
     <string name="report_reason_required">Yan idi kan.</string>
+    <string name="live_model">Àwòṣe ìjíròrò lójú ẹsẹ̀</string>
+    <string name="switch_model">Yí àwòṣe padà</string>
+    <string name="model_switched">A ti yí àwòṣe padà</string>
+    <string name="allow_openai_search">Gba ìwádìí OpenAI láàyè</string>
 </resources>

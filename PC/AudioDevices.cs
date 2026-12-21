@@ -165,21 +165,40 @@ internal sealed class VoicePreview : IDisposable
     public static readonly string[] Voices = ["", "Aoede", "Charon", "Fenrir", "Kore", "Leda", "Orus", "Puck", "Zephyr"];
     private CancellationTokenSource? active;
 
-    public async Task<bool> PlayAsync(string voice, string key, string text, bool useDemo)
+    public Task<bool> PlayAsync(string voice, string key, string text, bool useDemo)
+    {
+        var file = voice switch { "" => "zephyr", "Aoede" => "aoeda", _ => voice.ToLowerInvariant() };
+        var url = $"https://firebase.google.com/static/docs/ai-logic/audio/voices/chirp3-hd-{file}.wav";
+        var identity = useDemo ? "sample:demo:" + url : $"sample:gemini-3.8-flash-lite-tts:wav:{voice}\n{text}";
+        return PlaySampleAsync(identity, useDemo || key.Length != 0,
+            token => useDemo ? Http.GetByteArrayAsync(url, token) : GeminiVoices.SampleAsync(key, voice, text, token));
+    }
+
+    public Task<bool> PlayOpenAiAsync(string voice, string key, string text) =>
+        PlaySampleAsync($"sample:{OpenAiLiveProtocol.Model}:v4:{voice}\n{text}",
+            OpenAiVoiceSample.HasDemo(voice) || key.Length != 0, async token =>
+        {
+            await Task.Delay(350, token);
+            if (OpenAiVoiceSample.HasDemo(voice))
+            {
+                try { return await OpenAiVoiceSample.DownloadDemoAsync(voice, token); }
+                catch (Exception error) when (key.Length != 0 && !token.IsCancellationRequested &&
+                    error is HttpRequestException or IOException or InvalidDataException or OperationCanceledException or NAudio.MmException) { }
+            }
+            return await OpenAiVoiceSample.DownloadAsync(key, voice, text, token);
+        });
+
+    private async Task<bool> PlaySampleAsync(string identity, bool canDownload, Func<CancellationToken, Task<byte[]>> retrieve)
     {
         Stop();
         using var request = new CancellationTokenSource();
         active = request;
         try
         {
-            var file = voice switch { "" => "zephyr", "Aoede" => "aoeda", _ => voice.ToLowerInvariant() };
-            var url = $"https://firebase.google.com/static/docs/ai-logic/audio/voices/chirp3-hd-{file}.wav";
-            var identity = useDemo ? "sample:demo:" + url : $"sample:gemini-3.8-flash-lite-tts:{voice}\n{text}";
             var bytes = await Task.Run(() => VoiceCache.Default.Read(identity), request.Token);
             var download = bytes is null;
-            if (download && !useDemo && key.Length == 0) return false;
-            bytes ??= useDemo ? await Http.GetByteArrayAsync(url, request.Token)
-                : await GeminiVoices.SampleAsync(key, voice, text, request.Token);
+            if (download && !canDownload) return false;
+            bytes ??= await retrieve(request.Token);
             request.Token.ThrowIfCancellationRequested();
             using var stream = new MemoryStream(bytes, writable: false);
             using var wave = new WaveFileReader(stream);
@@ -210,4 +229,16 @@ internal sealed class VoicePreview : IDisposable
     }
 
     public void Dispose() => Stop();
+}
+
+internal static class PreviewWave
+{
+    public static byte[] FromPcm(byte[] pcm)
+    {
+        if (pcm.Length < 2) throw new InvalidDataException("The voice sample contained no audio.");
+        using var wav = new MemoryStream();
+        using (var writer = new WaveFileWriter(wav, new WaveFormat(24_000, 16, 1)))
+            writer.Write(pcm, 0, pcm.Length - pcm.Length % 2);
+        return wav.ToArray();
+    }
 }

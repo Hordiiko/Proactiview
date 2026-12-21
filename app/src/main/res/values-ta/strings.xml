@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini உடன் பேசவும், கேமரா பார்வையில் பயனுள்ள மாற்றங்களை விவரிக்கவும்.</string>
     <string name="start_call">உரையாடலைத் தொடங்குங்கள்</string>
-    <string name="shortcut_short">Gemini உடன் பேசுங்கள்</string>
+    <string name="shortcut_short">உரையாடலைத் தொடங்குங்கள்</string>
     <string name="settings">அமைப்புகள்</string>
     <string name="voice_heading">உதவியாளர் குரல்</string>
     <string name="voice_button">குரலைத் தேர்ந்தெடு (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Google தேடலை அனுமதிக்கவும்</string>
     <string name="api_settings">API விசை</string>
     <string name="key_missing">உரையாடலைத் தொடங்க Gemini API விசையை உள்ளிடவும்.</string>
-    <string name="key_field">Gemini API விசை</string>
+    <string name="key_field">API விசை (Gemini)</string>
     <string name="key_paste">கிளிப்போர்டிலிருந்து விசையை ஒட்டவும்</string>
-    <string name="key_pasted">விசை ஒட்டப்பட்டது. அதை வைத்திருக்க சேமி விசையைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="key_pasted">விசை ஒட்டப்பட்டது.</string>
+    <string name="use_api_key">இந்த விசையைப் பயன்படுத்து</string>
     <string name="key_clipboard_error">கிளிப்போர்டில் API விசை இல்லை. Google AI Studio இலிருந்து விசையை நகலெடுத்து மீண்டும் முயற்சிக்கவும்.</string>
     <string name="key_remove">சேமித்த விசையை அகற்று</string>
     <string name="key_invalid">இடைவெளிகள் இல்லாமல் சரியான Gemini API விசையை உள்ளிடவும்.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">அமைப்புகள் சேமிக்கப்பட்டன.</string>
     <string name="settings_save_error">அமைப்புகளைச் சேமிக்க முடியவில்லை.</string>
     <string name="welcome_title">Proactiview க்கு வரவேற்கிறோம்</string>
-    <string name="welcome_description">Proactiview உங்களை Gemini 4 லைவ் உடன் இணைக்கிறது. ப்ரோஆக்டிவ் வீடியோ மூலம், Gemini நீங்கள் கேள்வி கேட்காவிட்டாலும் கேமரா பார்வையில் பயனுள்ள மாற்றத்தைக் கண்டால் பேச முடியும். தொடங்குவதற்கு உங்கள் Gemini API விசையை உள்ளிடவும்.</string>
+    <string name="welcome_description">Gemini 4 Live அல்லது GPT-Live-1.2 உடன் நேரலையில் பேசுங்கள். கேமரா பார்க்கும் காட்சியின் விளக்கத்தைக் கேளுங்கள்.</string>
     <string name="backup_heading">தரவு காப்புப்பிரதி</string>
     <string name="backup_notice">உங்கள் உரையாடல் வரலாறு மற்றும் பயன்பாட்டு அமைப்புகளைக் கொண்ட கோப்பை இறக்குமதி செய்து ஏற்றுமதி செய்யலாம்.</string>
     <string name="backup_import">இறக்குமதி வரலாறு மற்றும் அமைப்புகளை</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">குறைந்த</string>
     <string name="shake_sensitivity_standard">தரநிலை</string>
     <string name="shake_sensitivity_high">உயர்</string>
-    <string name="backup_include_api_key">API விசையைச் சேர்க்கவும்</string>
+    <string name="backup_include_api_key">API விசைகளைச் சேர்</string>
     <string name="shake_sensitivity_hide">குலுக்கல் உணர்திறனை மறை</string>
     <string name="open_conversation">உரையாடலைத் திறக்கவும்</string>
     <string name="call_photo">புகைப்படம் எடு</string>
@@ -155,4 +156,8 @@
     <string name="report_error">அறிக்கையை அனுப்ப முடியவில்லை. உங்கள் இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.</string>
     <string name="report_unavailable">இந்த கட்டமைப்பில் அறிக்கையிடல் தற்காலிகமாக கிடைக்கவில்லை.</string>
     <string name="report_reason_required">ஒரு காரணத்தைத் தேர்ந்தெடுங்கள்.</string>
+    <string name="live_model">நேரலை உரையாடல் மாதிரி</string>
+    <string name="switch_model">மாதிரியை மாற்று</string>
+    <string name="model_switched">மாதிரி மாற்றப்பட்டது</string>
+    <string name="allow_openai_search">OpenAI தேடலை அனுமதிக்கவும்</string>
 </resources>

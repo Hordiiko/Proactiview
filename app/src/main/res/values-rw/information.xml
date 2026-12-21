@@ -11,7 +11,7 @@
     <string name="help_voice">Amabwiriza yijwi mugihe cyo guhamagara</string>
     <string name="help_voice_examples">“Kurangiza umuhamagaro.”\n“Fata ifoto ubu.”\n“Fata ifoto mugihe isura yanjye yose iri murwego.”\n“Fata ifoto y’ibiri kuri ecran.”\n“Mbwira igihe ecran yaka.”\n“Shakisha ku rubuga aho nshobora kugura ikintu nk\'iki.”</string>
     <string name="help_voice_light">“Zimya itara.”\n“Zimya itara.”</string>
-    <string name="release_notes">Igenamiterere ribikwa mu buryo bwikora. Fungura amashusho yafashwe uhereye kuri ecran ibanza.</string>
+    <string name="release_notes">Proactiview ubu ishyigikira GPT-Live-1.2 ya OpenAI hiyongereyeho Gemini 4 Live mu biganiro ako kanya hakoreshejwe ijwi na kamera.\n\nNiba wabitse imfunguzo zombi, ushobora guhindura icyitegererezo mu kiganiro. Iyo inguzanyo ya API y\'utanga serivisi iri gukoreshwa irangiye, Proactiview ihita yimukira ku kindi cyitegererezo.\n\nAmakosa mu bice bitandukanye bya porogaramu yakosowe.</string>
     <string name="call_message_open">Andika ubutumwa</string>
     <string name="call_message">Ubutumwa kuri Gemini</string>
     <string name="call_message_send">Ohereza</string>

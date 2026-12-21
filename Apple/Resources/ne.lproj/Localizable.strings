@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Gemini सँग कुरा गर्नुहोस् र क्यामेरा छविमा अर्थपूर्ण परिवर्तनहरूको विवरणहरू सुन्नुहोस्।";
 "home.no_key" = "पहिले सेटिङहरूमा आफ्नो Gemini API कुञ्जी बचत गर्नुहोस्।";
-"settings.api_key" = "Gemini API कुञ्जी";
+"settings.api_key" = "API कुञ्जी (Gemini)";
 "settings.save_key" = "API कुञ्जी बचत गर्नुहोस्";
 "settings.key_saved" = "API कुञ्जी Keychain मा सुरक्षित रूपमा सुरक्षित गरिएको थियो।";
 "history.empty" = "तपाईंसँग अहिलेसम्म कुनै पनि सुरक्षित कुराकानीहरू छैनन्।";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Proactiview लाई सेटिङहरूमा फोटोहरू थप्न अनुमति दिनुहोस्।";
 "call.light_disable" = "फ्ल्यासलाइट बन्द गर्नुहोस्";
 "call.light_enable" = "फ्ल्यासलाइट खोल्नुहोस्";
-"call.transcript_hide" = "ट्रान्सक्रिप्ट लुकाउनुहोस्";
-"call.transcript_show" = "ट्रान्सक्रिप्ट देखाउनुहोस्";
+"call.transcript_hide" = "लाइभ ट्रान्सक्रिप्ट लुकाउनुहोस्";
+"call.transcript_show" = "प्रत्यक्ष ट्रान्सक्रिप्ट देखाउनुहोस्";
 "state.enabled_masculine" = "अन";
 "state.enabled_feminine" = "अन";
 "state.disabled_feminine" = "बन्द";
@@ -114,7 +114,7 @@
 "settings.data_section" = "डाटा र ब्याकअप";
 "settings.import" = "JSON बाट सेटिङहरू र कुराकानीहरू आयात गर्नुहोस्";
 "settings.export" = "JSON मा सेटिङहरू र कुराकानीहरू निर्यात गर्नुहोस्";
-"settings.export_api_key" = "निर्यातमा API कुञ्जी समावेश गर्नुहोस्";
+"settings.export_api_key" = "API कुञ्जीहरू समावेश गर्नुहोस्";
 "settings.export_api_key_safe" = "API कुञ्जी समावेश गरिने छैन। यो सुरक्षित पूर्वनिर्धारित हो।";
 "settings.export_api_key_warning" = "चेतावनी: API कुञ्जी JSON फाइलमा सादा पाठको रूपमा भण्डारण गरिनेछ। यो फाइल सुरक्षित गर्नुहोस् र यसलाई साझेदारी नगर्नुहोस्।";
 "settings.imported" = "सेटिङहरू र कुराकानीहरू आयात गरियो।";
@@ -162,3 +162,14 @@
 "home.capture_open" = "खिचिएका तस्बिरहरू खोल्नुहोस्";
 "capture.open_error" = "क्याप्चर फोल्डर खोल्न वा परिवर्तन गर्न सकिएन।";
 "capture.empty" = "कुनै तस्बिर खिचिएको छैन।";
+"whats_new.automatic_light" = "कुराकानीका क्रममा पछाडिको क्यामेराको दृश्य धेरै अँध्यारो भएमा टर्च स्वतः बल्न सक्छ।";
+"live_model" = "प्रत्यक्ष कुराकानीको मोडेल";
+"switch_model" = "मोडेल बदल्नुहोस्";
+"model_switched" = "मोडेल बदलियो";
+"allow_openai_search" = "OpenAI खोजलाई अनुमति दिनुहोस्";
+"settings.version" = "तपाइँ संस्करण %@ प्रयोग गर्दै हुनुहुन्छ।";
+"openai_api_key" = "API कुञ्जी (OpenAI)";
+"settings.key_use" = "यो कुञ्जी प्रयोग गर्नुहोस्";
+"call.options" = "थप कुराकानी नियन्त्रणहरू";
+"release_notes" = "आवाज र क्यामेरासहित प्रत्यक्ष कुराकानी गर्न Proactiview ले अब Gemini 4 Live सँगै OpenAI को GPT-Live-1.2 पनि समर्थन गर्छ।\n\nदुवै कुञ्जी सुरक्षित गरेपछि कुराकानीकै बीचमा मोडेल बदल्न सक्नुहुन्छ। हालको सेवा प्रदायकको API क्रेडिट सकिएपछि Proactiview स्वतः अर्को मोडेलमा सर्छ।\n\nएपका विभिन्न भागका त्रुटि सच्याइएका छन्।";
+"welcome.description" = "Gemini 4 Live वा GPT-Live-1.2 सँग प्रत्यक्ष कुराकानी गर्नुहोस् र क्यामेराले देखेको कुराको वर्णन सुन्नुहोस्।";

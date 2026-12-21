@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Praat met Gemini en laat hem nuttige veranderingen in het camerabeeld beschrijven.</string>
     <string name="start_call">Begin een gesprek</string>
-    <string name="shortcut_short">Praat met Gemini</string>
+    <string name="shortcut_short">Begin een gesprek</string>
     <string name="settings">Instellingen</string>
     <string name="voice_heading">Assistent stem</string>
     <string name="voice_button">Stem kiezen (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Sta Google Zoeken toe</string>
     <string name="api_settings">API-sleutel</string>
     <string name="key_missing">Voer een Gemini API-sleutel in om een ​​gesprek te starten.</string>
-    <string name="key_field">Gemini API-sleutel</string>
+    <string name="key_field">API-sleutel (Gemini)</string>
     <string name="key_paste">Plak de sleutel vanaf het klembord</string>
-    <string name="key_pasted">Sleutel geplakt. Selecteer Sleutel opslaan om deze te behouden.</string>
+    <string name="key_pasted">Sleutel geplakt.</string>
+    <string name="use_api_key">Deze sleutel gebruiken</string>
     <string name="key_clipboard_error">Er staat geen API-sleutel op het klembord. Kopieer de sleutel van Google AI Studio en probeer het opnieuw.</string>
     <string name="key_remove">Verwijder de opgeslagen sleutel</string>
     <string name="key_invalid">Voer een geldige Gemini API-sleutel in, zonder spaties.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Instellingen opgeslagen.</string>
     <string name="settings_save_error">Kan instellingen niet opslaan.</string>
     <string name="welcome_title">Welkom bij Proactiview</string>
-    <string name="welcome_description">Proactiview verbindt u met Gemini 4 Live. Met Proactieve Video kan de Gemini spreken wanneer hij een nuttige verandering in het camerabeeld opmerkt, zelfs als u geen vraag heeft gesteld. Voer uw Gemini API-sleutel in om aan de slag te gaan.</string>
+    <string name="welcome_description">Praat live met Gemini 4 Live of GPT-Live-1.2 en hoor beschrijvingen van wat de camera ziet.</string>
     <string name="backup_heading">Gegevensback-up</string>
     <string name="backup_notice">U kunt een bestand importeren en exporteren met uw gespreksgeschiedenis en app-instellingen.</string>
     <string name="backup_import">Geschiedenis en instellingen importeren</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Laag</string>
     <string name="shake_sensitivity_standard">Standaard</string>
     <string name="shake_sensitivity_high">Hoog</string>
-    <string name="backup_include_api_key">Voeg de API-sleutel toe</string>
+    <string name="backup_include_api_key">API-sleutels opnemen</string>
     <string name="shake_sensitivity_hide">Schudgevoeligheid verbergen</string>
     <string name="open_conversation">Open gesprek</string>
     <string name="call_photo">Maak een foto</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Het rapport kon niet worden verzonden. Controleer uw verbinding en probeer het opnieuw.</string>
     <string name="report_unavailable">Rapportage is tijdelijk niet beschikbaar in deze build.</string>
     <string name="report_reason_required">Kies een reden.</string>
+    <string name="live_model">Model voor livegesprekken</string>
+    <string name="switch_model">Wissel van model</string>
+    <string name="model_switched">Model gewisseld</string>
+    <string name="allow_openai_search">Sta OpenAI Zoeken toe</string>
 </resources>

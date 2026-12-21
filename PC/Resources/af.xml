@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Praat met Gemini en laat dit nuttige veranderinge in die kamera-aansig beskryf.</string>
     <string name="start_call">Begin gesprek</string>
-    <string name="shortcut_short">Praat met Gemini</string>
+    <string name="shortcut_short">Begin gesprek</string>
     <string name="settings">Instellings</string>
     <string name="voice_heading">Assistent-stem</string>
     <string name="voice_button">Kies stem ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Laat Google Search toe</string>
     <string name="api_settings">API sleutel</string>
     <string name="key_missing">Voer 'n Gemini API-sleutel in om 'n gesprek te begin.</string>
-    <string name="key_field">Gemini API sleutel</string>
+    <string name="key_field">API sleutel (Gemini)</string>
     <string name="key_paste">Plak sleutel vanaf knipbord</string>
     <string name="key_pasted">Sleutel geplak. Kies Stoor sleutel om dit te hou.</string>
     <string name="key_clipboard_error">Daar is geen API-sleutel in die knipbord nie. Kopieer die sleutel vanaf Google AI Studio en probeer weer.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Assistent-stem gestoor.</string>
     <string name="settings_saved">Instellings gestoor.</string>
     <string name="welcome_title">Welkom by Proactiview</string>
-    <string name="welcome_description">Proactiview verbind jou met Gemini 4 Live. Met Proactive Video kan Gemini praat wanneer dit 'n nuttige verandering in die kamera-aansig opmerk, selfs al het jy nie 'n vraag gevra nie. Voer jou Gemini API-sleutel in om te begin.</string>
+    <string name="welcome_description">Gesels regstreeks met Gemini 4 Live of GPT-Live-1.2 en hoor beskrywings van wat die kamera sien.</string>
     <string name="backup_heading">Rugsteun van data</string>
     <string name="backup_notice">Jy kan 'n lêer invoer en uitvoer wat jou gesprekgeskiedenis en programinstellings bevat.</string>
     <string name="backup_import">Voer geskiedenis en instellings in</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Leestekens sleutel</string>
     <string name="settings_unsaved">Stoor veranderinge aan instellings?</string>
     <string name="settings_discard">Gooi veranderinge weg</string>
-    <string name="backup_include_api_key">Sluit die API-sleutel in</string>
+    <string name="backup_include_api_key">Sluit API-sleutels in</string>
     <string name="call_photo">Neem foto</string>
     <string name="call_photo_failed">Kon nie die foto neem nie.</string>
     <string name="call_shortcut_photo_global">Laat die fotokortpad toe terwyl 'n ander program aktief is</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Wat is nuut</string>
     <string name="whats_new_version">Wat is nuut in {0}</string>
     <string name="help_voice_examples">"Beëindig hierdie oproep."&#10;"Neem nou 'n foto."&#10;"Neem 'n foto wanneer my hele gesig in die raam is."&#10;"Neem 'n skermskoot."&#10;"Sê vir my wanneer die skerm lig."&#10;"Soek op die web waar ek so iets kan koop."</string>
-    <string name="release_notes">Instellings sluit nou Laat Google Search toe. As jy hierdie opsie afskakel, kan dit jou help om vinniger antwoorde in nuwe gesprekke te ontvang.</string>
-    <string name="call_message">Boodskap aan Gemini</string>
+    <string name="release_notes">Proactiview ondersteun nou OpenAI se GPT-Live-1.2 naas Gemini 4 Live vir regstreekse gesprekke met stem en kamera.&#10;&#10;Met albei sleutels kan jy tydens ’n gesprek van model verander. Wanneer die aktiewe verskaffer se API-krediet opraak, skakel Proactiview outomaties na die ander model oor.&#10;&#10;Foutoplossings regdeur die toepassing.</string>
+    <string name="call_message">Boodskap</string>
     <string name="call_message_send">Stuur</string>
     <string name="call_message_error">Die boodskap kon nie gestuur word nie.</string>
     <string name="call_disable_media">Skakel mikrofoon en video af</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Geskep deur: {0}</string>
     <string name="settings_email_label">E-pos:</string>
     <string name="settings_email_error">Kon nie 'n e-posprogram oopmaak nie.</string>
+    <string name="live_model">Regstreekse model</string>
+    <string name="openai_runtime_required">Installeer Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Verander model</string>
+    <string name="model_switched">Model verander</string>
+    <string name="allow_openai_search">Laat OpenAI Search toe</string>
 </resources>

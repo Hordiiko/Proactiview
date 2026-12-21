@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Zungumza na Gemini na usikie maelezo ya mabadiliko ya maana katika picha ya kamera.";
 "home.no_key" = "Hifadhi ufunguo wako wa Gemini API katika Mipangilio kwanza.";
-"settings.api_key" = "Kitufe cha Gemini API";
+"settings.api_key" = "Kitufe cha API (Gemini)";
 "settings.save_key" = "Hifadhi kitufe cha API";
 "settings.key_saved" = "Kitufe cha API kilihifadhiwa kwa usalama katika Keychain.";
 "history.empty" = "Bado huna mazungumzo yoyote yaliyohifadhiwa.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Ruhusu Proactiview kuongeza picha katika Mipangilio.";
 "call.light_disable" = "Zima tochi";
 "call.light_enable" = "Washa tochi";
-"call.transcript_hide" = "Ficha manukuu";
-"call.transcript_show" = "Onyesha manukuu";
+"call.transcript_hide" = "Ficha manukuu ya moja kwa moja";
+"call.transcript_show" = "Onyesha manukuu ya moja kwa moja";
 "state.enabled_masculine" = "Washa";
 "state.enabled_feminine" = "Washa";
 "state.disabled_feminine" = "Imezimwa";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Data na chelezo";
 "settings.import" = "Ingiza mipangilio na mazungumzo kutoka JSON";
 "settings.export" = "Hamisha mipangilio na mazungumzo kwa JSON";
-"settings.export_api_key" = "Jumuisha kitufe cha API katika usafirishaji";
+"settings.export_api_key" = "Jumuisha funguo za API";
 "settings.export_api_key_safe" = "Kitufe cha API hakitajumuishwa. Hii ndiyo chaguo-msingi salama.";
 "settings.export_api_key_warning" = "Onyo: kitufe cha API kitahifadhiwa kama maandishi wazi katika faili ya JSON. Linda faili hii na usiishiriki.";
 "settings.imported" = "Mipangilio na mazungumzo yaliletwa.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Fungua picha zilizopigwa";
 "capture.open_error" = "Haikuweza kufungua au kubadilisha folda ya kunasa.";
 "capture.empty" = "Hakuna picha zilizopigwa.";
+"whats_new.automatic_light" = "Tochi inaweza kuwaka kiotomatiki wakati wa simu ikiwa picha ya kamera ya nyuma inakuwa na giza sana.";
+"live_model" = "Muundo wa mazungumzo ya moja kwa moja";
+"switch_model" = "Badilisha modeli";
+"model_switched" = "Modeli imebadilishwa";
+"allow_openai_search" = "Ruhusu Utafutaji wa OpenAI";
+"settings.version" = "Unatumia toleo la %@.";
+"openai_api_key" = "Kitufe cha API (OpenAI)";
+"settings.key_use" = "Tumia ufunguo huu";
+"call.options" = "Vidhibiti zaidi vya mazungumzo";
+"release_notes" = "Proactiview sasa inatumia GPT-Live-1.2 ya OpenAI pamoja na Gemini 4 Live kwa mazungumzo ya moja kwa moja kwa sauti na kamera.\n\nUkiwa umehifadhi funguo zote mbili, unaweza kubadili modeli wakati wa mazungumzo. Salio la API la mtoa huduma wa sasa likiisha, Proactiview hubadilisha kiotomatiki hadi modeli nyingine.\n\nHitilafu katika sehemu mbalimbali za programu zimesahihishwa.";
+"welcome.description" = "Zungumza moja kwa moja na Gemini 4 Live au GPT-Live-1.2 na usikilize maelezo ya kile kamera inachoona.";

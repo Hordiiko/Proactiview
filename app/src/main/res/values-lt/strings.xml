@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Pasikalbėkite su Gemini ir leiskite jam aprašyti naudingus fotoaparato vaizdo pakeitimus.</string>
     <string name="start_call">Pradėkite pokalbį</string>
-    <string name="shortcut_short">Pasikalbėkite su Gemini</string>
+    <string name="shortcut_short">Pradėkite pokalbį</string>
     <string name="settings">Nustatymai</string>
     <string name="voice_heading">Asistento balsas</string>
     <string name="voice_button">Pasirinkite balsą (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Leisti „Google“ paiešką</string>
     <string name="api_settings">API raktas</string>
     <string name="key_missing">Norėdami pradėti pokalbį, įveskite raktą Gemini API.</string>
-    <string name="key_field">Gemini API raktas</string>
+    <string name="key_field">API raktas (Gemini)</string>
     <string name="key_paste">Įklijuokite raktą iš mainų srities</string>
-    <string name="key_pasted">Raktas įklijuotas. Pasirinkite Išsaugoti raktą, kad jį išsaugotumėte.</string>
+    <string name="key_pasted">Raktas įklijuotas.</string>
+    <string name="use_api_key">Naudoti šį raktą</string>
     <string name="key_clipboard_error">Iškarpinėje nėra rakto API. Nukopijuokite raktą iš Google AI Studio ir bandykite dar kartą.</string>
     <string name="key_remove">Pašalinti išsaugotą raktą</string>
     <string name="key_invalid">Įveskite galiojantį Gemini API raktą be tarpų.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Nustatymai išsaugoti.</string>
     <string name="settings_save_error">Nepavyko išsaugoti nustatymų.</string>
     <string name="welcome_title">Sveiki atvykę į Proactiview</string>
-    <string name="welcome_description">Proactiview sujungia jus su Gemini 4 Live. Naudodamas aktyvų vaizdo įrašą, Gemini gali kalbėti, kai pastebi naudingą fotoaparato vaizdo pokytį, net jei neuždavėte klausimo. Norėdami pradėti, įveskite savo Gemini API raktą.</string>
+    <string name="welcome_description">Tiesiogiai kalbėkitės su „Gemini 4 Live“ arba „GPT-Live-1.2“ ir klausykitės to, ką mato kamera, aprašymų.</string>
     <string name="backup_heading">Duomenų atsarginė kopija</string>
     <string name="backup_notice">Galite importuoti ir eksportuoti failą su pokalbių istorija ir programos nustatymais.</string>
     <string name="backup_import">Importuoti istoriją ir nustatymus</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Žemas</string>
     <string name="shake_sensitivity_standard">Standartinis</string>
     <string name="shake_sensitivity_high">Aukštas</string>
-    <string name="backup_include_api_key">Įtraukite API raktą</string>
+    <string name="backup_include_api_key">Įtraukti API raktus</string>
     <string name="shake_sensitivity_hide">Slėpti drebėjimo jautrumą</string>
     <string name="open_conversation">Atidaryti pokalbį</string>
     <string name="call_photo">Fotografuoti</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Ataskaitos išsiųsti nepavyko. Patikrinkite ryšį ir bandykite dar kartą.</string>
     <string name="report_unavailable">Šioje versijoje ataskaitų teikimas laikinai nepasiekiamas.</string>
     <string name="report_reason_required">Pasirinkite priežastį.</string>
+    <string name="live_model">Pokalbių tiesiogiai modelis</string>
+    <string name="switch_model">Keisti modelį</string>
+    <string name="model_switched">Modelis pakeistas</string>
+    <string name="allow_openai_search">Leisti „OpenAI“ paiešką</string>
 </resources>

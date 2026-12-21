@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Prata med Gemini och låt den beskriva användbara ändringar i kameravyn.</string>
     <string name="start_call">Starta konversation</string>
-    <string name="shortcut_short">Prata med Gemini</string>
+    <string name="shortcut_short">Starta konversation</string>
     <string name="settings">Inställningar</string>
     <string name="voice_heading">Assistent röst</string>
     <string name="voice_button">Välj röst ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Tillåt Google Sök</string>
     <string name="api_settings">API nyckel</string>
     <string name="key_missing">Ange en Gemini API-nyckel för att starta en konversation.</string>
-    <string name="key_field">Gemini API nyckel</string>
+    <string name="key_field">API nyckel (Gemini)</string>
     <string name="key_paste">Klistra in nyckel från urklipp</string>
     <string name="key_pasted">Nyckel klistrad. Välj Spara nyckel för att behålla den.</string>
     <string name="key_clipboard_error">Det finns ingen API-nyckel i klippbordet. Kopiera nyckeln från Google AI Studio och försök igen.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Assistentens röst har sparats.</string>
     <string name="settings_saved">Inställningar sparade.</string>
     <string name="welcome_title">Välkommen till Proactiview</string>
-    <string name="welcome_description">Proactiview ansluter dig till Gemini 4 Live. Med Proactive Video kan Gemini tala när den märker en användbar förändring i kameravyn även om du inte har ställt en fråga. Ange din Gemini API-nyckel för att komma igång.</string>
+    <string name="welcome_description">Prata i realtid med Gemini 4 Live eller GPT-Live-1.2 och hör beskrivningar av vad kameran ser.</string>
     <string name="backup_heading">Säkerhetskopiering av data</string>
     <string name="backup_notice">Du kan importera och exportera en fil som innehåller din konversationshistorik och appinställningar.</string>
     <string name="backup_import">Importera historik och inställningar</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Skiljetecken</string>
     <string name="settings_unsaved">Vill du spara ändringar i inställningarna?</string>
     <string name="settings_discard">Släng ändringar</string>
-    <string name="backup_include_api_key">Inkludera API-nyckeln</string>
+    <string name="backup_include_api_key">Inkludera API-nycklar</string>
     <string name="call_photo">Ta foto</string>
     <string name="call_photo_failed">Kunde inte ta fotot.</string>
     <string name="call_shortcut_photo_global">Tillåt fotogenvägen medan en annan app är aktiv</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Vad är nytt</string>
     <string name="whats_new_version">Vad är nytt i {0}</string>
     <string name="help_voice_examples">”Avsluta samtalet.”&#10;”Ta ett foto nu.”&#10;”Ta ett foto när hela mitt ansikte är med i bilden.”&#10;”Ta en skärmdump.”&#10;”Säg till när skärmen tänds.”&#10;”Sök på nätet efter var jag kan köpa något liknande.”</string>
-    <string name="release_notes">Inställningarna inkluderar nu Tillåt Google Sök. Om du stänger av det här alternativet kan du få svar snabbare i nya konversationer.</string>
-    <string name="call_message">Meddelande till Gemini</string>
+    <string name="release_notes">Proactiview stöder nu GPT-Live-1.2 från OpenAI utöver Gemini 4 Live för samtal i realtid med röst och kamera.&#10;&#10;När båda nycklarna är sparade kan du byta modell under ett samtal. När API-saldot hos den aktiva leverantören tar slut växlar Proactiview automatiskt till den andra modellen.&#10;&#10;Fel har rättats i olika delar av appen.</string>
+    <string name="call_message">Meddelande</string>
     <string name="call_message_send">Skicka</string>
     <string name="call_message_error">Meddelandet kunde inte skickas.</string>
     <string name="call_disable_media">Stäng av mikrofon och video</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Skapad av: {0}</string>
     <string name="settings_email_label">E-post:</string>
     <string name="settings_email_error">Det gick inte att öppna en e-postapp.</string>
+    <string name="live_model">Modell för livesamtal</string>
+    <string name="openai_runtime_required">Installera Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Byt modell</string>
+    <string name="model_switched">Modellen har bytts</string>
+    <string name="allow_openai_search">Tillåt OpenAI Sök</string>
 </resources>

@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini වෙත කතා කර කැමරා දර්ශනයේ ප්‍රයෝජනවත් වෙනස්කම් විස්තර කිරීමට එයට ඉඩ දෙන්න.</string>
     <string name="start_call">සංවාදය ආරම්භ කරන්න</string>
-    <string name="shortcut_short">Gemini වෙත කතා කරන්න</string>
+    <string name="shortcut_short">සංවාදය ආරම්භ කරන්න</string>
     <string name="settings">සැකසීම්</string>
     <string name="voice_heading">සහකාර හඬ</string>
     <string name="voice_button">හඬ තෝරන්න (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Google සෙවීමට ඉඩ දෙන්න</string>
     <string name="api_settings">API යතුර</string>
     <string name="key_missing">සංවාදයක් ආරම්භ කිරීමට Gemini API යතුරක් ඇතුළු කරන්න.</string>
-    <string name="key_field">Gemini API යතුර</string>
+    <string name="key_field">API යතුර (Gemini)</string>
     <string name="key_paste">පසුරු පුවරුවෙන් යතුර අලවන්න</string>
-    <string name="key_pasted">යතුර අලවා ඇත. එය තබා ගැනීමට සුරකින්න යතුර තෝරන්න.</string>
+    <string name="key_pasted">යතුර අලවා ඇත.</string>
+    <string name="use_api_key">මෙම යතුර භාවිත කරන්න</string>
     <string name="key_clipboard_error">පසුරු පුවරුවේ API යතුරක් නොමැත. Google AI Studio වෙතින් යතුර පිටපත් කර නැවත උත්සාහ කරන්න.</string>
     <string name="key_remove">සුරකින ලද යතුර ඉවත් කරන්න</string>
     <string name="key_invalid">හිස්තැන් නොමැතිව වලංගු Gemini API යතුරක් ඇතුළු කරන්න.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">සැකසීම් සුරකින ලදී.</string>
     <string name="settings_save_error">සැකසීම් සුරැකීමට නොහැකි විය.</string>
     <string name="welcome_title">Proactiview වෙත සාදරයෙන් පිළිගනිමු</string>
-    <string name="welcome_description">Proactiview ඔබව Gemini 4 Live වෙත සම්බන්ධ කරයි. Proactive Video සමඟින්, Gemini හට ඔබ ප්‍රශ්නයක් ඇසුවේ නැතත් කැමරා දර්ශනයේ ප්‍රයෝජනවත් වෙනසක් දකින විට කථා කළ හැක. ආරම්භ කිරීමට ඔබේ Gemini API යතුර ඇතුළත් කරන්න.</string>
+    <string name="welcome_description">Gemini 4 Live හෝ GPT-Live-1.2 සමඟ සජීවීව කතා කර කැමරාවට පෙනෙන දේ පිළිබඳ විස්තර අසන්න.</string>
     <string name="backup_heading">දත්ත උපස්ථය</string>
     <string name="backup_notice">ඔබට ඔබගේ සංවාද ඉතිහාසය සහ යෙදුම් සැකසීම් අඩංගු ගොනුවක් ආයාත කර නිර්යාත කළ හැක.</string>
     <string name="backup_import">ආයාත ඉතිහාසය සහ සැකසුම්</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">අඩුයි</string>
     <string name="shake_sensitivity_standard">සම්මතය</string>
     <string name="shake_sensitivity_high">ඉහළ</string>
-    <string name="backup_include_api_key">API යතුර ඇතුළත් කරන්න</string>
+    <string name="backup_include_api_key">API යතුරු ඇතුළත් කරන්න</string>
     <string name="shake_sensitivity_hide">සෙලවීමේ සංවේදීතාව සඟවන්න</string>
     <string name="open_conversation">සංවාදය විවෘත කරන්න</string>
     <string name="call_photo">ඡායාරූපය ගන්න</string>
@@ -155,4 +156,8 @@
     <string name="report_error">වාර්තාව යැවීමට නොහැකි විය. ඔබගේ සම්බන්ධතාවය පරීක්ෂා කර නැවත උත්සාහ කරන්න.</string>
     <string name="report_unavailable">මෙම ගොඩනැගීමේ වාර්තා කිරීම තාවකාලිකව නොමැත.</string>
     <string name="report_reason_required">හේතුවක් තෝරන්න.</string>
+    <string name="live_model">සජීවී සංවාද ආකෘතිය</string>
+    <string name="switch_model">ආකෘතිය මාරු කරන්න</string>
+    <string name="model_switched">ආකෘතිය මාරු කෙරිණි</string>
+    <string name="allow_openai_search">OpenAI සෙවීමට ඉඩ දෙන්න</string>
 </resources>

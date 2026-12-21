@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Rääkige Gemini-ga ja laske tal kirjeldada kasulikke muudatusi kaameravaates.</string>
     <string name="start_call">Alusta vestlust</string>
-    <string name="shortcut_short">Rääkige Gemini-ga</string>
+    <string name="shortcut_short">Alusta vestlust</string>
     <string name="settings">Seaded</string>
     <string name="voice_heading">Assistendi hääl</string>
     <string name="voice_button">Vali hääl (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Luba Google\'i otsing</string>
     <string name="api_settings">API võti</string>
     <string name="key_missing">Vestluse alustamiseks sisestage võti Gemini API.</string>
-    <string name="key_field">Võti Gemini API</string>
+    <string name="key_field">API võti (Gemini)</string>
     <string name="key_paste">Kleepige võti lõikelaualt</string>
-    <string name="key_pasted">Võti kleebitud. Selle säilitamiseks valige Salvesta võti.</string>
+    <string name="key_pasted">Võti kleebitud.</string>
+    <string name="use_api_key">Kasuta seda võtit</string>
     <string name="key_clipboard_error">Lõikepuhvril pole võtit API. Kopeerige võti Google AI Studio-st ja proovige uuesti.</string>
     <string name="key_remove">Eemalda salvestatud võti</string>
     <string name="key_invalid">Sisestage kehtiv võti Gemini API ilma tühikuteta.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Seaded salvestatud.</string>
     <string name="settings_save_error">Seadeid ei saanud salvestada.</string>
     <string name="welcome_title">Tere tulemast rakendusse Proactiview</string>
-    <string name="welcome_description">Proactiview ühendab teid rakendusega Gemini 4 Live. Proaktiivse video abil saab Gemini rääkida, kui märkab kaameravaates kasulikku muutust, isegi kui te pole küsimust esitanud. Alustamiseks sisestage oma Gemini API võti.</string>
+    <string name="welcome_description">Vestle reaalajas Gemini 4 Live’i või GPT-Live-1.2-ga ja kuula, mida kaamera näeb.</string>
     <string name="backup_heading">Andmete varundamine</string>
     <string name="backup_notice">Saate importida ja eksportida faili, mis sisaldab teie vestluste ajalugu ja rakenduse seadeid.</string>
     <string name="backup_import">Impordi ajalugu ja seaded</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Madal</string>
     <string name="shake_sensitivity_standard">Standardne</string>
     <string name="shake_sensitivity_high">Kõrge</string>
-    <string name="backup_include_api_key">Kaasake võti API</string>
+    <string name="backup_include_api_key">Kaasa API võtmed</string>
     <string name="shake_sensitivity_hide">Peida värinatundlikkus</string>
     <string name="open_conversation">Ava vestlus</string>
     <string name="call_photo">Pildistage</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Aruannet ei saanud saata. Kontrollige ühendust ja proovige uuesti.</string>
     <string name="report_unavailable">Aruandlus pole selles järgus ajutiselt saadaval.</string>
     <string name="report_reason_required">Valige põhjus.</string>
+    <string name="live_model">Reaalajas vestluse mudel</string>
+    <string name="switch_model">Vaheta mudelit</string>
+    <string name="model_switched">Mudel vahetatud</string>
+    <string name="allow_openai_search">Luba OpenAI\'i otsing</string>
 </resources>

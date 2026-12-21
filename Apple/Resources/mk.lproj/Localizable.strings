@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Разговарајте со Gemini и слушнете опис на значајни промени во сликата на камерата.";
 "home.no_key" = "Прво зачувајте го клучот Gemini API во Поставки.";
-"settings.api_key" = "Gemini API клуч";
+"settings.api_key" = "Клучот API (Gemini)";
 "settings.save_key" = "Зачувај го клучот API";
 "settings.key_saved" = "Копчето API беше безбедно зачувано во Keychain.";
 "history.empty" = "Сè уште немате зачувани разговори.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Дозволете Proactiview да додава фотографии во Поставки.";
 "call.light_disable" = "Исклучете го фенерчето";
 "call.light_enable" = "Вклучете фенерче";
-"call.transcript_hide" = "Сокриј препис";
-"call.transcript_show" = "Прикажи препис";
+"call.transcript_hide" = "Скриј транскрипт во живо";
+"call.transcript_show" = "Прикажи транскрипт во живо";
 "state.enabled_masculine" = "Вклучено";
 "state.enabled_feminine" = "Вклучено";
 "state.disabled_feminine" = "Исклучено";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Податоци и резервна копија";
 "settings.import" = "Увезете поставки и разговори од JSON";
 "settings.export" = "Извезете поставки и разговори во JSON";
-"settings.export_api_key" = "Вклучете го клучот API во извозот";
+"settings.export_api_key" = "Вклучи ги клучевите за API";
 "settings.export_api_key_safe" = "Копчето API нема да биде вклучено. Ова е безбедно стандардно.";
 "settings.export_api_key_warning" = "Предупредување: клучот API ќе се зачува како обичен текст во датотеката JSON. Заштитете ја оваа датотека и не ја споделувајте.";
 "settings.imported" = "Поставките и разговорите беа увезени.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Отворете ги снимените слики";
 "capture.open_error" = "Не може да се отвори или промени папката за снимање.";
 "capture.empty" = "Нема снимени слики.";
+"whats_new.automatic_light" = "Светилката може автоматски да се вклучи за време на разговор кога сликата од задната камера станува многу темна.";
+"live_model" = "Модел за разговор во живо";
+"switch_model" = "Смени модел";
+"model_switched" = "Моделот е сменет";
+"allow_openai_search" = "Дозволи „Пребарување на OpenAI“.";
+"settings.version" = "Ја користите верзијата %@.";
+"openai_api_key" = "Клучот API (OpenAI)";
+"settings.key_use" = "Користи го овој клуч";
+"call.options" = "Повеќе контроли за разговор";
+"release_notes" = "Proactiview сега го поддржува и GPT-Live-1.2 на OpenAI, покрај Gemini 4 Live, за разговори во живо со глас и камера.\n\nСо зачувани два клуча можете да го менувате моделот во текот на разговор. Кога ќе се потроши API-кредитот кај активниот давател на услуги, Proactiview автоматски се префрла на другиот модел.\n\nПоправени се грешки во различни делови на апликацијата.";
+"welcome.description" = "Разговарајте во живо со Gemini 4 Live или GPT-Live-1.2 и слушајте описи на она што го гледа камерата.";

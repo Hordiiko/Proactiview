@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini bilen gürleşiň we kamera görnüşindäki peýdaly üýtgeşmeleri suratlandyryň.</string>
     <string name="start_call">Söhbetdeşlige başlaň</string>
-    <string name="shortcut_short">Gemini bilen gürleşiň</string>
+    <string name="shortcut_short">Söhbetdeşlige başlaň</string>
     <string name="settings">Sazlamalar</string>
     <string name="voice_heading">Kömekçi ses</string>
     <string name="voice_button">Ses saýlaň (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Google gözlegine rugsat beriň</string>
     <string name="api_settings">API açary</string>
     <string name="key_missing">Söhbetdeşlige başlamak üçin Gemini API düwmesini giriziň.</string>
-    <string name="key_field">Gemini API açary</string>
+    <string name="key_field">API açary (Gemini)</string>
     <string name="key_paste">Düwmäni buferden goýuň</string>
-    <string name="key_pasted">Açar Saklamak üçin Saklamak düwmesini saýlaň.</string>
+    <string name="key_pasted">Açar goýuldy.</string>
+    <string name="use_api_key">Şu açary ulan</string>
     <string name="key_clipboard_error">Buferde API açary ýok. Açary Google AI Studio-den göçüriň we gaýtadan synanyşyň.</string>
     <string name="key_remove">Saklanan açary aýyryň</string>
     <string name="key_invalid">Boş ýersiz dogry Gemini API düwmesini giriziň.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Sazlamalar saklandy</string>
     <string name="settings_save_error">Sazlamalary saklap bolmady</string>
     <string name="welcome_title">Proactiview-e hoş geldiňiz</string>
-    <string name="welcome_description">Proactiview sizi Gemini 4 Live bilen baglanyşdyrýar. Işjeň wideo bilen, Gemini, sorag bermeseňizem kamera görnüşindäki peýdaly üýtgeşmäni duýanda gürläp biler. Başlamak üçin Gemini API açaryňyzy giriziň.</string>
+    <string name="welcome_description">Gemini 4 Live ýa-da GPT-Live-1.2 bilen göni gürleşiň we kameranyň görýän zatlarynyň düşündirişini diňläň.</string>
     <string name="backup_heading">Maglumatlaryň ätiýaçlyk nusgasy</string>
     <string name="backup_notice">Gepleşik taryhyňyzy we programma sazlamalaryny öz içine alýan faýly import edip we eksport edip bilersiňiz.</string>
     <string name="backup_import">Taryhy we sazlamalary import ediň</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Pes</string>
     <string name="shake_sensitivity_standard">Standart</string>
     <string name="shake_sensitivity_high">Beýik</string>
-    <string name="backup_include_api_key">API düwmesini goşuň</string>
+    <string name="backup_include_api_key">API açarlaryny goş</string>
     <string name="shake_sensitivity_hide">Sarsmak duýgurlygyny gizläň</string>
     <string name="open_conversation">Açyk söhbetdeşlik</string>
     <string name="call_photo">Surata alyň</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Hasabat iberilip bilinmedi. Baglanyşygyňyzy barlaň we gaýtadan synanyşyň.</string>
     <string name="report_unavailable">Bu binada hasabat bermek wagtlaýynça elýeterli däl.</string>
     <string name="report_reason_required">Sebäbini saýlaň.</string>
+    <string name="live_model">Göni söhbetdeşlik modeli</string>
+    <string name="switch_model">Modeli çalyş</string>
+    <string name="model_switched">Model çalşyldy</string>
+    <string name="allow_openai_search">OpenAI gözlegine rugsat beriň</string>
 </resources>

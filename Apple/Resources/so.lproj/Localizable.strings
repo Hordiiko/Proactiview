@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Kala hadal Gemini oo maqal sharraxaadaha isbeddellada macnaha leh ee sawirka kamaradda.";
 "home.no_key" = "Ku keydi furahaaga Gemini API Settings marka hore.";
-"settings.api_key" = "Gemini API furaha";
+"settings.api_key" = "API furaha (Gemini)";
 "settings.save_key" = "Keydi furaha API";
 "settings.key_saved" = "Furaha API si ammaan ah ayaa loo keydiyay gudaha Keychain.";
 "history.empty" = "Weli ma aadan yeelan wax wada hadal ah oo keydsan.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Oggolow Proactiview inuu ku daro sawirada Settings.";
 "call.light_disable" = "Dami toosh";
 "call.light_enable" = "Daar toosh";
-"call.transcript_hide" = "Qari qoraalka";
-"call.transcript_show" = "Muuji qoraalka";
+"call.transcript_hide" = "Qari qoraalka tooska ah";
+"call.transcript_show" = "Muuji qoraal toos ah";
 "state.enabled_masculine" = "Daar";
 "state.enabled_feminine" = "Daar";
 "state.disabled_feminine" = "Demin";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Xogta iyo kaydinta";
 "settings.import" = "Ka soo deji dejinta iyo wada sheekaysiga JSON";
 "settings.export" = "U rar dejinta dejinta iyo wada sheekaysiga JSON";
-"settings.export_api_key" = "Ku dar furaha API ee dhoofinta";
+"settings.export_api_key" = "Ku dar furayaasha API";
 "settings.export_api_key_safe" = "Furaha API laguma dari doono Tani waa badbaadada badbaadada leh.";
 "settings.export_api_key_warning" = "Digniin: furaha API waxa loo kaydin doonaa si qoraal cad ah faylka JSON Ilaali faylkan oo ha wadaagin";
 "settings.imported" = "Dejinta iyo wada sheekaysiga waa la soo dhoofiyay";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Fur sawirada la qabtay";
 "capture.open_error" = "Ma furi karo ama ma beddeli karo galka qabashada";
 "capture.empty" = "Ma jiraan sawirro la qaaday.";
+"whats_new.automatic_light" = "Tooshku si toos ah ayuu u shidmi karaa inta wicitaanku socdo haddii muuqaalka kamaradda dambe uu aad u madoobaado.";
+"live_model" = "Moodeelka wada hadalka tooska ah";
+"switch_model" = "Beddel moodeelka";
+"model_switched" = "Moodeelka waa la beddelay";
+"allow_openai_search" = "Oggolow raadinta OpenAI";
+"settings.version" = "Waxaad isticmaalaysaa nooca %@.";
+"openai_api_key" = "API furaha (OpenAI)";
+"settings.key_use" = "Isticmaal furahan";
+"call.options" = "Koontaroolada wada hadalka oo badan";
+"release_notes" = "Proactiview hadda wuxuu taageeraa GPT-Live-1.2 ee OpenAI iyo Gemini 4 Live si wada hadal toos ah loogu yeesho cod iyo kamarad.\n\nMarka labada fure la kaydiyo, waad beddeli kartaa moodeelka adiga oo wada hadlaya. Marka lacagta API ee adeeg bixiyaha hadda la isticmaalayo dhammaato, Proactiview si toos ah ayuu ugu wareegaa moodeelka kale.\n\nKhaladaadka qaybaha kala duwan ee abka waa la saxay.";
+"welcome.description" = "Si toos ah ula hadal Gemini 4 Live ama GPT-Live-1.2 oo dhegayso sharraxaadda waxa kamaraddu aragto.";

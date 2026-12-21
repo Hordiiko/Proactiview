@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Говорете с Gemini и го оставете да опише полезни промени в изгледа на камерата.</string>
     <string name="start_call">Започнете разговор</string>
-    <string name="shortcut_short">Говорете с Gemini</string>
+    <string name="shortcut_short">Започнете разговор</string>
     <string name="settings">Настройки</string>
     <string name="voice_heading">Глас на асистента</string>
     <string name="voice_button">Изберете глас ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Разрешете Google Търсене</string>
     <string name="api_settings">API ключ</string>
     <string name="key_missing">Въведете ключ Gemini API, за да започнете разговор.</string>
-    <string name="key_field">Ключ Gemini API</string>
+    <string name="key_field">API ключ (Gemini)</string>
     <string name="key_paste">Поставяне на ключ от клипборда</string>
     <string name="key_pasted">Ключът е поставен. Изберете Запазване на ключа, за да го запазите.</string>
     <string name="key_clipboard_error">В клипборда няма ключ API. Копирайте ключа от Google AI Studio и опитайте отново.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Гласът на Асистент е запазен.</string>
     <string name="settings_saved">Настройките са запазени.</string>
     <string name="welcome_title">Добре дошли в Proactiview</string>
-    <string name="welcome_description">Proactiview ви свързва със Gemini 4 Live. С проактивно видео Gemini може да говори, когато забележи полезна промяна в изгледа на камерата, дори ако не сте задали въпрос. Въведете своя ключ Gemini API, за да започнете.</string>
+    <string name="welcome_description">Разговаряйте на живо с Gemini 4 Live или GPT-Live-1.2 и слушайте описания на това, което вижда камерата.</string>
     <string name="backup_heading">Архивиране на данни</string>
     <string name="backup_notice">Можете да импортирате и експортирате файл, съдържащ историята на вашите разговори и настройките на приложението.</string>
     <string name="backup_import">Импортиране на история и настройки</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Ключ за пунктуация</string>
     <string name="settings_unsaved">Запазване на промените в настройките?</string>
     <string name="settings_discard">Отхвърляне на промените</string>
-    <string name="backup_include_api_key">Включете ключа API</string>
+    <string name="backup_include_api_key">Включи ключовете за API</string>
     <string name="call_photo">Направете снимка</string>
     <string name="call_photo_failed">Не можах да направя снимката.</string>
     <string name="call_shortcut_photo_global">Разрешете прекия път за снимка, докато друго приложение е активно</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Какво е новото</string>
     <string name="whats_new_version">Какво е новото в {0}</string>
     <string name="help_voice_examples">„Приключи разговора.“&#10;„Направи снимка сега.“&#10;„Направи снимка, когато цялото ми лице е в кадър.“&#10;„Направи екранна снимка.“&#10;„Кажи ми, когато екранът светне.“&#10;„Потърси в интернет къде мога да купя нещо подобно.“</string>
-    <string name="release_notes">Настройките вече включват Разрешаване на Google Търсене. Изключването на тази опция може да ви помогне да получавате отговори по-бързо в нови разговори.</string>
-    <string name="call_message">Съобщение до Gemini</string>
+    <string name="release_notes">Proactiview вече поддържа GPT-Live-1.2 на OpenAI наред с Gemini 4 Live за разговори на живо с глас и камера.&#10;&#10;При два запазени ключа можете да смените модела по време на разговор. Когато кредитът за API при текущия доставчик се изчерпи, Proactiview автоматично преминава към другия модел.&#10;&#10;Поправени са грешки в различни части на приложението.</string>
+    <string name="call_message">Съобщение</string>
     <string name="call_message_send">Изпратете</string>
     <string name="call_message_error">Съобщението не можа да бъде изпратено.</string>
     <string name="call_disable_media">Изключете микрофона и видеото</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Създаден от: {0}</string>
     <string name="settings_email_label">Имейл:</string>
     <string name="settings_email_error">Не можа да се отвори приложение за имейл.</string>
+    <string name="live_model">Модел за разговор на живо</string>
+    <string name="openai_runtime_required">Инсталирайте Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Смени модела</string>
+    <string name="model_switched">Моделът е сменен</string>
+    <string name="allow_openai_search">Разрешете OpenAI Търсене</string>
 </resources>

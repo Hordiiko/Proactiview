@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Tal med Gemini og hør beskrivelser af meningsfulde ændringer i kamerabilledet.";
 "home.no_key" = "Gem din Gemini API nøgle i Indstillinger først.";
-"settings.api_key" = "Gemini API nøgle";
+"settings.api_key" = "API nøgle (Gemini)";
 "settings.save_key" = "Gem nøglen API";
 "settings.key_saved" = "API-nøglen blev sikkert gemt i Keychain.";
 "history.empty" = "Du har ikke nogen gemte samtaler endnu.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Tillad Proactiview at tilføje billeder i Indstillinger.";
 "call.light_disable" = "Sluk lommelygten";
 "call.light_enable" = "Tænd lommelygten";
-"call.transcript_hide" = "Skjul transskription";
-"call.transcript_show" = "Vis udskrift";
+"call.transcript_hide" = "Skjul levende transskription";
+"call.transcript_show" = "Vis direkte transskription";
 "state.enabled_masculine" = "På";
 "state.enabled_feminine" = "På";
 "state.disabled_feminine" = "Slukket";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Data og backup";
 "settings.import" = "Importer indstillinger og samtaler fra JSON";
 "settings.export" = "Eksporter indstillinger og samtaler til JSON";
-"settings.export_api_key" = "Inkluder nøglen API i eksporten";
+"settings.export_api_key" = "Medtag API-nøgler";
 "settings.export_api_key_safe" = "API-nøglen medfølger ikke. Dette er den sikre standard.";
 "settings.export_api_key_warning" = "Advarsel: API-nøglen vil blive gemt som almindelig tekst i JSON-filen. Beskyt denne fil og del den ikke.";
 "settings.imported" = "Indstillinger og samtaler blev importeret.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Åbn optagne billeder";
 "capture.open_error" = "Kunne ikke åbne eller ændre optagelsesmappen.";
 "capture.empty" = "Ingen optagede billeder.";
+"whats_new.automatic_light" = "Lommelygten kan tænde automatisk under et opkald, når billedet fra bagkameraet bliver meget mørkt.";
+"live_model" = "Model til livesamtaler";
+"switch_model" = "Skift model";
+"model_switched" = "Modellen er skiftet";
+"allow_openai_search" = "Tillad OpenAI-søgning";
+"settings.version" = "Du bruger version %@.";
+"openai_api_key" = "API nøgle (OpenAI)";
+"settings.key_use" = "Brug denne nøgle";
+"call.options" = "Flere samtalekontroller";
+"release_notes" = "Proactiview understøtter nu GPT-Live-1.2 fra OpenAI sammen med Gemini 4 Live til samtaler i realtid med stemme og kamera.\n\nMed begge nøgler gemt kan du skifte model under en samtale. Når API-kreditten hos den aktive udbyder er opbrugt, skifter Proactiview automatisk til den anden model.\n\nRettelser af fejl i hele appen.";
+"welcome.description" = "Tal med Gemini 4 Live eller GPT-Live-1.2 i realtid, og få beskrevet det, kameraet ser.";

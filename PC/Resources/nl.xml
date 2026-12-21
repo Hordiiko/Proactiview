@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Praat met Gemini en laat hem nuttige veranderingen in het camerabeeld beschrijven.</string>
     <string name="start_call">Begin een gesprek</string>
-    <string name="shortcut_short">Praat met Gemini</string>
+    <string name="shortcut_short">Begin een gesprek</string>
     <string name="settings">Instellingen</string>
     <string name="voice_heading">Assistent stem</string>
     <string name="voice_button">Stem kiezen ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Sta Google Zoeken toe</string>
     <string name="api_settings">API-sleutel</string>
     <string name="key_missing">Voer een Gemini API-sleutel in om een ​​gesprek te starten.</string>
-    <string name="key_field">Gemini API-sleutel</string>
+    <string name="key_field">API-sleutel (Gemini)</string>
     <string name="key_paste">Plak de sleutel vanaf het klembord</string>
     <string name="key_pasted">Sleutel geplakt. Selecteer Sleutel opslaan om deze te behouden.</string>
     <string name="key_clipboard_error">Er staat geen API-sleutel op het klembord. Kopieer de sleutel van Google AI Studio en probeer het opnieuw.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Assistentstem opgeslagen.</string>
     <string name="settings_saved">Instellingen opgeslagen.</string>
     <string name="welcome_title">Welkom bij Proactiview</string>
-    <string name="welcome_description">Proactiview verbindt u met Gemini 4 Live. Met Proactieve Video kan de Gemini spreken wanneer hij een nuttige verandering in het camerabeeld opmerkt, zelfs als u geen vraag heeft gesteld. Voer uw Gemini API-sleutel in om aan de slag te gaan.</string>
+    <string name="welcome_description">Praat live met Gemini 4 Live of GPT-Live-1.2 en hoor beschrijvingen van wat de camera ziet.</string>
     <string name="backup_heading">Gegevensback-up</string>
     <string name="backup_notice">U kunt een bestand importeren en exporteren met uw gespreksgeschiedenis en app-instellingen.</string>
     <string name="backup_import">Geschiedenis en instellingen importeren</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Interpunctie sleutel</string>
     <string name="settings_unsaved">Wijzigingen in instellingen opslaan?</string>
     <string name="settings_discard">Wijzigingen negeren</string>
-    <string name="backup_include_api_key">Voeg de API-sleutel toe</string>
+    <string name="backup_include_api_key">API-sleutels opnemen</string>
     <string name="call_photo">Maak een foto</string>
     <string name="call_photo_failed">Kon de foto niet maken.</string>
     <string name="call_shortcut_photo_global">Sta de fotosnelkoppeling toe terwijl een andere app actief is</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Wat is er nieuw</string>
     <string name="whats_new_version">Wat is er nieuw in de {0}</string>
     <string name="help_voice_examples">“Beëindig dit gesprek.”&#10;“Maak nu een foto.”&#10;“Maak een foto zodra mijn hele gezicht in beeld is.”&#10;“Maak een schermafbeelding.”&#10;“Laat het me weten als het scherm oplicht.”&#10;“Zoek op internet waar ik zoiets kan kopen.”</string>
-    <string name="release_notes">Instellingen omvatten nu Google Zoeken toestaan. Als u deze optie uitschakelt, kunt u mogelijk sneller antwoorden ontvangen in nieuwe gesprekken.</string>
-    <string name="call_message">Bericht aan Gemini</string>
+    <string name="release_notes">Proactiview ondersteunt nu naast Gemini 4 Live ook GPT-Live-1.2 van OpenAI voor livegesprekken met stem en camera.&#10;&#10;Als beide sleutels zijn opgeslagen, kun je tijdens een gesprek van model wisselen. Als het API-tegoed bij de actieve aanbieder op is, schakelt Proactiview automatisch over naar het andere model.&#10;&#10;Fouten in verschillende onderdelen van de app zijn opgelost.</string>
+    <string name="call_message">Bericht</string>
     <string name="call_message_send">Versturen</string>
     <string name="call_message_error">Het bericht kon niet worden verzonden.</string>
     <string name="call_disable_media">Schakel microfoon en video uit</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Aangemaakt door: {0}</string>
     <string name="settings_email_label">E-mail:</string>
     <string name="settings_email_error">Kan een e-mailapp niet openen.</string>
+    <string name="live_model">Model voor livegesprekken</string>
+    <string name="openai_runtime_required">Installeer Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Wissel van model</string>
+    <string name="model_switched">Model gewisseld</string>
+    <string name="allow_openai_search">Sta OpenAI Zoeken toe</string>
 </resources>

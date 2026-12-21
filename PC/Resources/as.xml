@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Gemini ৰ সৈতে কথা পাতক আৰু ইয়াক কেমেৰা দৃশ্যত উপযোগী পৰিবৰ্তনসমূহ বৰ্ণনা কৰিবলৈ দিয়ক।</string>
     <string name="start_call">কথা-বতৰা আৰম্ভ কৰক</string>
-    <string name="shortcut_short">Gemini ৰ সৈতে কথা পাতক</string>
+    <string name="shortcut_short">কথা-বতৰা আৰম্ভ কৰক</string>
     <string name="settings">ছেটিংছ</string>
     <string name="voice_heading">সহকাৰী কণ্ঠ</string>
     <string name="voice_button">কণ্ঠ বাছক ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">গুগল সন্ধানৰ অনুমতি দিয়ক</string>
     <string name="api_settings">API কি'</string>
     <string name="key_missing">এটা কথোপকথন আৰম্ভ কৰিবলে এটা Gemini API কি' সুমুৱাওক।</string>
-    <string name="key_field">Gemini API কি'</string>
+    <string name="key_field">API কি' (Gemini)</string>
     <string name="key_paste">ক্লিপবৰ্ডৰ পৰা কি' পেষ্ট কৰক</string>
     <string name="key_pasted">চাবি পেষ্ট কৰা হৈছে। ইয়াক ৰাখিবলৈ সংৰক্ষণ চাবি নিৰ্ব্বাচন কৰক।</string>
     <string name="key_clipboard_error">ক্লিপবৰ্ডত কোনো API কি নাই। Google AI Studio ৰ পৰা কি' কপি কৰক আৰু পুনৰায় চেষ্টা কৰক।</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">সহায়কৰ মাত সংৰক্ষণ কৰা হৈছে।</string>
     <string name="settings_saved">ছেটিংছ সংৰক্ষণ কৰা হৈছে।</string>
     <string name="welcome_title">Proactiview লৈ আপোনাক স্বাগতম</string>
-    <string name="welcome_description">Proactiview এ আপোনাক Gemini 4 Live ৰ সৈতে সংযোগ কৰে। Proactive Video ৰ সৈতে, Gemini এ কথা ক’ব পাৰে যেতিয়া ই কেমেৰাৰ দৃশ্যত এটা উপযোগী পৰিৱৰ্তন লক্ষ্য কৰে যদিও আপুনি কোনো প্ৰশ্ন কৰা নাই। আৰম্ভ কৰিবলে আপোনাৰ Gemini API কি' সুমুৱাওক।</string>
+    <string name="welcome_description">Gemini 4 Live বা GPT-Live-1.2ৰ সৈতে পোনপটীয়াকৈ কথা পাতক আৰু কেমেৰাই দেখা বস্তুৰ বৰ্ণনা শুনক।</string>
     <string name="backup_heading">ডাটা বেকআপ</string>
     <string name="backup_notice">আপুনি আপোনাৰ কথোপকথনৰ ইতিহাস আৰু এপ ছেটিংছ থকা এটা ফাইল আমদানি আৰু ৰপ্তানি কৰিব পাৰে।</string>
     <string name="backup_import">ইতিহাস আৰু সংহতিসমূহ আমদানি কৰক</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">বিৰাম চিহ্নৰ চাবি</string>
     <string name="settings_unsaved">পৰিবৰ্তনসমূহ ছেটিংছত সংৰক্ষণ কৰক?</string>
     <string name="settings_discard">পৰিৱৰ্তনসমূহ বাতিল কৰক</string>
-    <string name="backup_include_api_key">API কি' অন্তৰ্ভুক্ত কৰক</string>
+    <string name="backup_include_api_key">API কীসমূহ অন্তৰ্ভুক্ত কৰক</string>
     <string name="call_photo">ফটো তুলি লওক</string>
     <string name="call_photo_failed">ফটোখন তুলিব পৰা নাই।</string>
     <string name="call_shortcut_photo_global">আন এটা এপ সক্ৰিয় হৈ থকাৰ সময়ত ফটো চৰ্টকাটৰ অনুমতি দিয়ক</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">নতুন কি আছে৷</string>
     <string name="whats_new_version">{0} ত নতুন কি আছে</string>
     <string name="help_voice_examples">“এই ফোনটো শেষ কৰক।”&#10;“এতিয়া ফটো এখন তুলি লোৱা।”&#10;“মোৰ গোটেই মুখখন ফ্ৰেমত থাকিলে ফটো এখন তুলি লোৱা।”&#10;“স্ক্ৰীণশ্বট এটা লওক।”&#10;“স্ক্ৰীণখন কেতিয়া পোহৰ হ’ব কোৱা।”&#10;“মই এনেকুৱা কিবা এটা ক’ৰ পৰা কিনিব পাৰো সেই বিষয়ে ৱেবত সন্ধান কৰক।”</string>
-    <string name="release_notes">ছেটিংছত এতিয়া গুগল সন্ধানৰ অনুমতি দিয়ক। এই বিকল্প বন্ধ কৰিলে নতুন কথোপকথনত উত্তৰ দ্ৰুতভাৱে লাভ কৰাত সহায় কৰিব পাৰে।</string>
-    <string name="call_message">Gemini লৈ বাৰ্তা</string>
+    <string name="release_notes">Proactiview-এ এতিয়া Gemini 4 Liveৰ লগতে প্ৰত্যক্ষ কণ্ঠ আৰু কেমেৰা কথোপকথনৰ বাবে OpenAIৰ GPT-Live-1.2 সমৰ্থন কৰে।&#10;&#10;দুয়োটা কী সংৰক্ষণ কৰিলে কথোপকথনৰ মাজতে মডেল সলাব পাৰে। বৰ্তমানৰ প্ৰদানকাৰীৰ API ক্ৰেডিট শেষ হ’লে Proactiview স্বয়ংক্ৰিয়ভাৱে আনটো মডেললৈ সলনি হয়।&#10;&#10;সমগ্ৰ এপত ত্ৰুটিসমূহ ঠিক কৰা হৈছে।</string>
+    <string name="call_message">বাৰ্তা</string>
     <string name="call_message_send">পঠোৱা</string>
     <string name="call_message_error">বাৰ্তাটো প্ৰেৰণ কৰিব পৰা নগ’ল।</string>
     <string name="call_disable_media">মাইক্ৰ’ফোন আৰু ভিডিঅ’ বন্ধ কৰক</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">সৃষ্টি কৰিছে: {0}</string>
     <string name="settings_email_label">ইমেইল:</string>
     <string name="settings_email_error">ইমেইল এপ খোলিব পৰা নগ'ল।</string>
+    <string name="live_model">লাইভ কথোপকথনৰ মডেল</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime ইনষ্টল কৰক।</string>
+    <string name="switch_model">মডেল সলনি কৰক</string>
+    <string name="model_switched">মডেল সলনি কৰা হৈছে</string>
+    <string name="allow_openai_search">OpenAI সন্ধানৰ অনুমতি দিয়ক</string>
 </resources>

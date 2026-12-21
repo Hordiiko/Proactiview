@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini ilə danışın və ona kamera görünüşündə faydalı dəyişiklikləri təsvir etməyə icazə verin.</string>
     <string name="start_call">Söhbətə başlayın</string>
-    <string name="shortcut_short">Gemini ilə danışın</string>
+    <string name="shortcut_short">Söhbətə başlayın</string>
     <string name="settings">Parametrlər</string>
     <string name="voice_heading">Köməkçi səsi</string>
     <string name="voice_button">Səs seçin (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Google Axtarışa icazə verin</string>
     <string name="api_settings">API açarı</string>
     <string name="key_missing">Söhbətə başlamaq üçün Gemini API düyməsini daxil edin.</string>
-    <string name="key_field">Gemini API açarı</string>
+    <string name="key_field">API açarı (Gemini)</string>
     <string name="key_paste">Düyməni buferdən yapışdırın</string>
-    <string name="key_pasted">Açar yapışdırıldı. Saxlamaq üçün düyməni Saxla seçin.</string>
+    <string name="key_pasted">Açar yapışdırıldı.</string>
+    <string name="use_api_key">Bu açardan istifadə et</string>
     <string name="key_clipboard_error">Mübadilə buferində API düyməsi yoxdur. Açarı Google AI Studio-dən kopyalayın və yenidən cəhd edin.</string>
     <string name="key_remove">Saxlanmış açarı çıxarın</string>
     <string name="key_invalid">Boşluq olmadan etibarlı Gemini API açarını daxil edin.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Parametrlər yadda saxlanıldı.</string>
     <string name="settings_save_error">Parametrləri saxlamaq mümkün olmadı.</string>
     <string name="welcome_title">Proactiview-ə xoş gəlmisiniz</string>
-    <string name="welcome_description">Proactiview sizi Gemini 4 Live ilə əlaqələndirir. Proactive Video ilə Gemini, hətta siz sual verməmisinizsə belə, kamera görünüşündə faydalı dəyişiklik hiss etdikdə danışa bilər. Başlamaq üçün Gemini API açarınızı daxil edin.</string>
+    <string name="welcome_description">Gemini 4 Live və ya GPT-Live-1.2 ilə canlı danışın və kameranın gördüklərinin təsvirini dinləyin.</string>
     <string name="backup_heading">Məlumatların ehtiyat nüsxəsi</string>
     <string name="backup_notice">Siz söhbət tarixçənizi və proqram parametrlərini ehtiva edən faylı idxal və ixrac edə bilərsiniz.</string>
     <string name="backup_import">İdxal tarixçəsi və parametrlər</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Aşağı</string>
     <string name="shake_sensitivity_standard">Standart</string>
     <string name="shake_sensitivity_high">Yüksək</string>
-    <string name="backup_include_api_key">API açarını daxil edin</string>
+    <string name="backup_include_api_key">API açarlarını daxil et</string>
     <string name="shake_sensitivity_hide">Sarsıntı həssaslığını gizlədin</string>
     <string name="open_conversation">Açıq söhbət</string>
     <string name="call_photo">Şəkil çəkin</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Hesabatı göndərmək mümkün olmadı. Bağlantınızı yoxlayın və yenidən cəhd edin.</string>
     <string name="report_unavailable">Hesabat bu quruluşda müvəqqəti olaraq əlçatan deyil.</string>
     <string name="report_reason_required">Səbəb seçin.</string>
+    <string name="live_model">Canlı söhbət modeli</string>
+    <string name="switch_model">Modeli dəyişdir</string>
+    <string name="model_switched">Model dəyişdirildi</string>
+    <string name="allow_openai_search">OpenAI Axtarışa icazə verin</string>
 </resources>

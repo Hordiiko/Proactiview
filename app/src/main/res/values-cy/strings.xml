@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Siaradwch â Gemini a gadewch iddo ddisgrifio newidiadau defnyddiol yng ngolwg y camera.</string>
     <string name="start_call">Dechrau sgwrs</string>
-    <string name="shortcut_short">Siaradwch â Gemini</string>
+    <string name="shortcut_short">Dechrau sgwrs</string>
     <string name="settings">Gosodiadau</string>
     <string name="voice_heading">Llais cynorthwy-ydd</string>
     <string name="voice_button">Dewis llais (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Caniatáu Google Search</string>
     <string name="api_settings">Allwedd API</string>
     <string name="key_missing">Rhowch allwedd Gemini API i ddechrau sgwrs.</string>
-    <string name="key_field">Gemini API allwedd</string>
+    <string name="key_field">Allwedd API (Gemini)</string>
     <string name="key_paste">Gludo\'r allwedd o\'r clipfwrdd</string>
-    <string name="key_pasted">Allwedd wedi\'i gludo. Dewiswch Cadw allwedd i\'w gadw.</string>
+    <string name="key_pasted">Allwedd wedi\'i gludo.</string>
+    <string name="use_api_key">Defnyddio’r allwedd hon</string>
     <string name="key_clipboard_error">Nid oes allwedd API yn y clipfwrdd. Copïwch yr allwedd o Google AI Studio a cheisiwch eto.</string>
     <string name="key_remove">Dileu\'r allwedd sydd wedi\'i chadw</string>
     <string name="key_invalid">Rhowch allwedd Gemini API dilys heb fylchau.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Gosodiadau wedi\'u cadw.</string>
     <string name="settings_save_error">Methu cadw gosodiadau.</string>
     <string name="welcome_title">Croeso i Proactiview</string>
-    <string name="welcome_description">Mae Proactiview yn eich cysylltu â Gemini 4 Live. Gyda Fideo Rhagweithiol, gall Gemini siarad pan fydd yn sylwi ar newid defnyddiol yng ngolwg y camera hyd yn oed os nad ydych wedi gofyn cwestiwn. Rhowch eich allwedd Gemini API i ddechrau.</string>
+    <string name="welcome_description">Sgwrsiwch yn fyw â Gemini 4 Live neu GPT-Live-1.2 a gwrandewch ar ddisgrifiadau o\'r hyn y mae\'r camera\'n ei weld.</string>
     <string name="backup_heading">Data wrth gefn</string>
     <string name="backup_notice">Gallwch fewnforio ac allforio ffeil sy\'n cynnwys eich hanes sgwrs a gosodiadau ap.</string>
     <string name="backup_import">Mewnforio hanes a gosodiadau</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Isel</string>
     <string name="shake_sensitivity_standard">Safonol</string>
     <string name="shake_sensitivity_high">Uchel</string>
-    <string name="backup_include_api_key">Cynhwyswch yr allwedd API</string>
+    <string name="backup_include_api_key">Cynnwys allweddi API</string>
     <string name="shake_sensitivity_hide">Cuddio sensitifrwydd ysgwyd</string>
     <string name="open_conversation">Agor sgwrs</string>
     <string name="call_photo">Tynnwch lun</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Nid oedd modd anfon yr adroddiad. Gwiriwch eich cysylltiad a rhowch gynnig arall arni.</string>
     <string name="report_unavailable">Nid yw adrodd ar gael dros dro yn yr adeilad hwn.</string>
     <string name="report_reason_required">Dewiswch reswm.</string>
+    <string name="live_model">Model sgwrs fyw</string>
+    <string name="switch_model">Newid model</string>
+    <string name="model_switched">Newidiwyd y model</string>
+    <string name="allow_openai_search">Caniatáu OpenAI Search</string>
 </resources>

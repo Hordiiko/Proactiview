@@ -11,7 +11,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Sprich mit Gemini und lass dir relevante Änderungen im Kamerabild beschreiben.";
 "home.no_key" = "Gib einen Gemini-API-Schlüssel ein, um ein Gespräch zu starten.";
-"settings.api_key" = "Gemini-API-Schlüssel";
+"settings.api_key" = "API-Schlüssel (Gemini)";
 "settings.save_key" = "Speichern";
 "settings.key_saved" = "Der API-Schlüssel wurde sicher im Schlüsselbund gespeichert.";
 "history.empty" = "Keine gespeicherten Gespräche.";
@@ -112,7 +112,7 @@
 "settings.data_section" = "Datensicherung";
 "settings.import" = "Verlauf und Einstellungen importieren";
 "settings.export" = "Verlauf und Einstellungen exportieren";
-"settings.export_api_key" = "API-Schlüssel beim Export einschließen";
+"settings.export_api_key" = "API-Schlüssel einschließen";
 "settings.export_api_key_safe" = "Der API-Schlüssel wird nicht exportiert. Das ist die sichere Standardeinstellung.";
 "settings.export_api_key_warning" = "Achtung: Der API-Schlüssel wird im Klartext in der JSON-Datei gespeichert. Schütze die Datei und gib sie nicht weiter.";
 "settings.imported" = "Daten importiert.";
@@ -181,3 +181,14 @@
 "home.capture_open" = "Gespeicherte Bilder öffnen";
 "capture.open_error" = "Der Ordner konnte nicht geöffnet oder geändert werden.";
 "capture.empty" = "Keine aufgenommenen Bilder.";
+"whats_new.automatic_light" = "Die Taschenlampe kann sich während eines Gesprächs automatisch einschalten, wenn das Bild der Rückkamera sehr dunkel wird.";
+"live_model" = "Modell für Live-Gespräche";
+"switch_model" = "Modell wechseln";
+"model_switched" = "Modell gewechselt";
+"allow_openai_search" = "OpenAI-Suche erlauben";
+"settings.version" = "Du verwendest Version %@.";
+"openai_api_key" = "API-Schlüssel (OpenAI)";
+"settings.key_use" = "Diesen Schlüssel verwenden";
+"call.options" = "Weitere Gesprächsaktionen";
+"release_notes" = "Proactiview unterstützt jetzt neben Gemini 4 Live auch GPT-Live-1.2 von OpenAI für Gespräche in Echtzeit mit Sprache und Kamera.\n\nSind beide Schlüssel gespeichert, kannst du das Modell während eines Gesprächs wechseln. Wenn das API-Guthaben beim aktiven Anbieter aufgebraucht ist, wechselt Proactiview automatisch zum anderen Modell.\n\nFehlerbehebungen in verschiedenen Bereichen der App.";
+"welcome.description" = "Sprich in Echtzeit mit Gemini 4 Live oder GPT-Live-1.2 und lass dir beschreiben, was die Kamera sieht.";

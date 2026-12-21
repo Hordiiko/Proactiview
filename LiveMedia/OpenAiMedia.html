@@ -1,0 +1,313 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' blob:; worker-src blob:; media-src blob:">
+<script>
+"use strict";
+
+const host = globalThis.chrome?.webview ?? {
+    postMessage(message) {
+        if (globalThis.webkit?.messageHandlers?.liveMedia) webkit.messageHandlers.liveMedia.postMessage(message);
+        else LiveMedia.post(JSON.stringify(message));
+    },
+    addEventListener(_type, listener) {
+        globalThis.receiveLiveMedia = data => listener({ data });
+    }
+};
+const tell = (kind, fields = {}) => host.postMessage({ kind, ...fields });
+let peer, channel, context, microphone, micBus, micSender, video, canvas, picture, videoTrack;
+let reporter, remoteAudio, remotePlayback;
+let outputModule;
+let audioToken = 0, videoToken = 0;
+let nextAudioAt = 0, microphoneAttached = true, videoAttached = false;
+let ready = false, closing = false, disposed = false, painting = false, pendingFrame = null;
+const scheduledAudio = new Set();
+
+const outputProcessor = [
+    "class OutputPcm extends AudioWorkletProcessor {",
+    "  constructor() { super(); this.samples = new Int16Array(960); this.index = 0; this.peak = 0; }",
+    "  process(inputs) {",
+    "    const input = inputs[0]?.[0];",
+    "    if (!input) return true;",
+    "    for (const value of input) {",
+    "      this.peak = Math.max(this.peak, Math.abs(value));",
+    "      this.samples[this.index++] = Math.max(-32768, Math.min(32767, Math.round(value * 32768)));",
+    "      if (this.index === this.samples.length) {",
+    "        if (this.peak > 0.0005) this.port.postMessage(this.samples.buffer, [this.samples.buffer]);",
+    "        this.samples = new Int16Array(960); this.index = 0; this.peak = 0;",
+    "      }",
+    "    }",
+    "    return true;",
+    "  }",
+    "}",
+    "registerProcessor('proactiview-output-pcm', OutputPcm);"
+].join("\n");
+
+async function open() {
+    globalThis.liveMediaPhase = "audio context";
+    context = new AudioContext({ sampleRate: 24000, latencyHint: "interactive", sinkId: { type: "none" } });
+    outputModule = loadOutputProcessor();
+    // On Apple devices the native audio session may start after the SDP exchange.
+    // WebKit can leave resume() pending until that session is active.
+    context.resume().catch(() => {});
+
+    globalThis.liveMediaPhase = "peer";
+    peer = new RTCPeerConnection();
+    microphone = context.createMediaStreamDestination();
+    micBus = context.createGain();
+    const silentMonitor = context.createGain();
+    silentMonitor.gain.value = 0;
+    micBus.connect(microphone);
+    micBus.connect(silentMonitor).connect(context.destination);
+    micSender = peer.addTrack(microphone.stream.getAudioTracks()[0], microphone.stream);
+
+    const codecs = RTCRtpSender.getCapabilities?.("video")?.codecs
+        .filter(codec => codec.mimeType.toLowerCase() === "video/h264") ?? [];
+    if (codecs.length) {
+        video = peer.addTransceiver("video", { direction: "sendonly" });
+        video.setCodecPreferences?.(codecs);
+        canvas = document.createElement("canvas");
+        canvas.width = 640;
+        canvas.height = 480;
+        picture = canvas.getContext("2d", { alpha: false });
+        videoTrack = canvas.captureStream(5).getVideoTracks()[0];
+    }
+
+    peer.addEventListener("track", async event => {
+        if (event.track.kind !== "audio") return;
+        const stream = new MediaStream([event.track]);
+        // Chromium needs a playing media element to deliver a remote track to Web Audio.
+        remotePlayback ??= new Audio();
+        remotePlayback.muted = true;
+        remotePlayback.srcObject = stream;
+        remotePlayback.play().catch(() => { if (!closing) tell("failed"); });
+        remoteAudio?.disconnect();
+        reporter?.disconnect();
+        await outputModule;
+        if (closing) return;
+        remoteAudio = context.createMediaStreamSource(stream);
+        reporter = buildOutputProcessor();
+        // The worklet leaves its own output silent. Windows plays the PCM alongside its normal call cues.
+        remoteAudio.connect(reporter).connect(context.destination);
+    });
+    peer.addEventListener("connectionstatechange", () => {
+        if (peer.connectionState === "failed" && !closing) tell("failed");
+        if (peer.connectionState === "disconnected") {
+            setTimeout(() => {
+                if (!closing && peer.connectionState === "disconnected") tell("failed");
+            }, 5000);
+        }
+    });
+
+    channel = peer.createDataChannel("oai-events");
+    channel.addEventListener("message", ({ data }) => {
+        if (typeof data !== "string") return;
+        const event = JSON.parse(data);
+        if (event.type === "session.started") {
+            ready = true;
+            tell("ready", { video: video?.currentDirection === "sendonly" });
+        } else tell("event", { event });
+    });
+    channel.addEventListener("close", () => {
+        if (!closing) tell("failed");
+    });
+
+    globalThis.liveMediaPhase = "offer";
+    await peer.setLocalDescription(await peer.createOffer());
+    if (peer.iceGatheringState !== "complete") {
+        await new Promise((resolve, reject) => {
+            const timeout = setTimeout(() => {
+                peer.removeEventListener("icegatheringstatechange", settled);
+                reject(new Error("ICE gathering timed out"));
+            }, 10000);
+            function settled() {
+                if (peer.iceGatheringState !== "complete") return;
+                clearTimeout(timeout);
+                peer.removeEventListener("icegatheringstatechange", settled);
+                resolve();
+            }
+            peer.addEventListener("icegatheringstatechange", settled);
+            settled();
+        });
+    }
+    tell("offer", { sdp: peer.localDescription.sdp });
+    globalThis.liveMediaPhase = "offer sent";
+}
+
+async function loadOutputProcessor() {
+    if (!context.audioWorklet) return false;
+    const url = URL.createObjectURL(new Blob([outputProcessor], { type: "application/javascript" }));
+    try {
+        return await Promise.race([
+            context.audioWorklet.addModule(url).then(() => true, () => false),
+            new Promise(resolve => setTimeout(() => resolve(false), 2500))
+        ]);
+    } finally { URL.revokeObjectURL(url); }
+}
+
+function emitAudio(buffer) {
+    if (!closing) tell("audio", { data: btoa(String.fromCharCode(...new Uint8Array(buffer))) });
+}
+
+function buildOutputProcessor() {
+    try {
+        const node = new AudioWorkletNode(context, "proactiview-output-pcm");
+        node.port.onmessage = event => emitAudio(event.data);
+        return node;
+    } catch {
+        const node = context.createScriptProcessor(1024, 1, 1);
+        node.onaudioprocess = event => {
+            const samples = event.inputBuffer.getChannelData(0);
+            if (!samples.some(value => Math.abs(value) > 0.0005)) return;
+            const pcm = Int16Array.from(samples, value => Math.max(-32768, Math.min(32767, Math.round(value * 32768))));
+            emitAudio(pcm.buffer);
+        };
+        return node;
+    }
+}
+
+function sendEvent(event) {
+    if (channel?.readyState === "open") channel.send(JSON.stringify(event));
+}
+
+function updateVideoContext(content) {
+    sendEvent({ type: "session.instructions.append", delegation_id: null, event_id: crypto.randomUUID(), content });
+}
+
+function resetAudio(token) {
+    audioToken = token;
+    for (const source of scheduledAudio) source.stop();
+    scheduledAudio.clear();
+    nextAudioAt = 0;
+    if (microphoneAttached) {
+        microphoneAttached = false;
+        micSender.replaceTrack(null).catch(() => { if (!closing) tell("failed"); });
+        if (ready && !closing) sendEvent({ type: "session.input_audio.mute" });
+    }
+}
+
+function pushAudio(token, data) {
+    if (token !== audioToken || !ready || closing || !data.length) return;
+    if (context.state !== "running") context.resume().catch(() => {});
+    const bytes = Uint8Array.from(atob(data), c => c.charCodeAt(0));
+    const pcm = new Int16Array(bytes.buffer);
+    if (!pcm.length || nextAudioAt > context.currentTime + 0.24) return;
+    const first = !microphoneAttached;
+    if (first) {
+        microphoneAttached = true;
+        micSender.replaceTrack(microphone.stream.getAudioTracks()[0]).catch(() => {
+            if (!closing) tell("failed");
+        });
+        sendEvent({ type: "session.input_audio.unmute" });
+    }
+    const buffer = context.createBuffer(1, pcm.length, 16000);
+    const samples = buffer.getChannelData(0);
+    for (let i = 0; i < samples.length; i++) samples[i] = pcm[i] / 32768;
+    const source = context.createBufferSource();
+    source.buffer = buffer;
+    source.connect(micBus);
+    source.onended = () => {
+        scheduledAudio.delete(source);
+        source.disconnect();
+    };
+    scheduledAudio.add(source);
+    const when = Math.max(nextAudioAt, context.currentTime + 0.035);
+    source.start(when);
+    nextAudioAt = when + buffer.duration;
+    if (first) tell("audio-sent", { token });
+}
+
+function resetVideo(token) {
+    videoToken = token;
+    pendingFrame = null;
+    if (videoAttached) {
+        videoAttached = false;
+        video.sender.replaceTrack(null).catch(() => { if (!closing) tell("video-failed", { token }); });
+        if (!closing) updateVideoContext("The live video feed is off. Treat earlier images as history. Don't announce this change.");
+    }
+}
+
+async function drawVideo(token, data) {
+    if (token !== videoToken || closing || !ready) return;
+    if (video?.currentDirection !== "sendonly") {
+        tell("video-failed", { token });
+        return;
+    }
+    pendingFrame = { token, data };
+    if (painting) return;
+    painting = true;
+    try {
+        while (pendingFrame && ready && !closing && video?.currentDirection === "sendonly") {
+            const frame = pendingFrame;
+            pendingFrame = null;
+            if (frame.token !== videoToken) continue;
+            const bytes = Uint8Array.from(atob(frame.data), c => c.charCodeAt(0));
+            const image = await createImageBitmap(new Blob([bytes], { type: "image/jpeg" }));
+            try {
+                if (frame.token !== videoToken || closing) continue;
+                const scale = Math.min(1, 1280 / Math.max(image.width, image.height));
+                const width = Math.max(2, 2 * Math.floor(image.width * scale / 2));
+                const height = Math.max(2, 2 * Math.floor(image.height * scale / 2));
+                if (canvas.width !== width || canvas.height !== height) {
+                    canvas.width = width;
+                    canvas.height = height;
+                }
+                picture.drawImage(image, 0, 0, width, height);
+                const first = !videoAttached;
+                if (first) {
+                    videoAttached = true;
+                    await video.sender.replaceTrack(videoTrack);
+                }
+                if (frame.token === videoToken && !closing) {
+                    videoTrack.requestFrame?.();
+                    if (first) {
+                        updateVideoContext("Live video is now available from the active camera or shared screen. Use new frames when describing the current view. Don't announce this change.");
+                        tell("video-sent", { token: frame.token });
+                    }
+                }
+            } finally { image.close(); }
+        }
+    } finally { painting = false; }
+}
+
+function close() {
+    if (closing) return;
+    closing = true;
+    resetAudio(-1);
+    resetVideo(-1);
+    sendEvent({ type: "session.close" });
+}
+
+function dispose() {
+    if (disposed) return;
+    disposed = true;
+    close();
+    if (remotePlayback) {
+        remotePlayback.pause();
+        remotePlayback.srcObject = null;
+    }
+    microphone?.stream.getTracks().forEach(track => track.stop());
+    videoTrack?.stop();
+    peer?.close();
+    if (context?.state !== "closed") context?.close();
+}
+
+host.addEventListener("message", async ({ data: command }) => {
+    try {
+        switch (command.kind) {
+            case "open": await open(); break;
+            case "answer": await peer.setRemoteDescription({ type: "answer", sdp: command.sdp }); break;
+            case "reset-audio": resetAudio(command.token); break;
+            case "reset-video": resetVideo(command.token); break;
+            case "audio": pushAudio(command.token, command.data); break;
+            case "video": await drawVideo(command.token, command.data); break;
+            case "event": sendEvent(command.event); break;
+            case "close": close(); break;
+            case "dispose": dispose(); break;
+        }
+    } catch {
+        if (!closing && command.kind === "video") tell("video-failed", { token: command.token });
+        else if (!closing) tell("failed");
+    }
+});
+tell("loaded");
+</script>

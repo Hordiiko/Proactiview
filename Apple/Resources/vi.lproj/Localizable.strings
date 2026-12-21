@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Trò chuyện với Gemini và nghe mô tả về những thay đổi có ý nghĩa trong hình ảnh camera.";
 "home.no_key" = "Trước tiên, hãy lưu khóa Gemini API của bạn trong Cài đặt.";
-"settings.api_key" = "Phím Gemini API";
+"settings.api_key" = "Phím API (Gemini)";
 "settings.save_key" = "Lưu khóa API";
 "settings.key_saved" = "Khóa API đã được lưu an toàn trong Keychain.";
 "history.empty" = "Bạn chưa lưu bất kỳ cuộc trò chuyện nào.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Cho phép Proactiview thêm ảnh trong Cài đặt.";
 "call.light_disable" = "Tắt đèn pin";
 "call.light_enable" = "Bật đèn pin";
-"call.transcript_hide" = "Ẩn bản ghi";
-"call.transcript_show" = "Hiển thị bản ghi";
+"call.transcript_hide" = "Ẩn bản ghi trực tiếp";
+"call.transcript_show" = "Hiển thị bản ghi trực tiếp";
 "state.enabled_masculine" = "TRÊN";
 "state.enabled_feminine" = "TRÊN";
 "state.disabled_feminine" = "Tắt";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Dữ liệu và sao lưu";
 "settings.import" = "Nhập cài đặt và cuộc hội thoại từ JSON";
 "settings.export" = "Xuất cài đặt và cuộc hội thoại sang JSON";
-"settings.export_api_key" = "Bao gồm khóa API khi xuất";
+"settings.export_api_key" = "Bao gồm các khóa API";
 "settings.export_api_key_safe" = "Khóa API sẽ không được bao gồm. Đây là mặc định an toàn.";
 "settings.export_api_key_warning" = "Cảnh báo: khóa API sẽ được lưu trữ dưới dạng văn bản thuần túy trong tệp JSON. Bảo vệ tập tin này và không chia sẻ nó.";
 "settings.imported" = "Cài đặt và cuộc hội thoại đã được nhập.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Mở hình ảnh đã chụp";
 "capture.open_error" = "Không thể mở hoặc thay đổi thư mục chụp.";
 "capture.empty" = "Chưa có ảnh nào được chụp.";
+"whats_new.automatic_light" = "Đèn pin có thể tự bật trong cuộc gọi khi hình ảnh từ camera sau trở nên rất tối.";
+"live_model" = "Mô hình trò chuyện trực tiếp";
+"switch_model" = "Chuyển mô hình";
+"model_switched" = "Đã chuyển mô hình";
+"allow_openai_search" = "Cho phép OpenAI Tìm kiếm";
+"settings.version" = "Bạn đang sử dụng phiên bản %@.";
+"openai_api_key" = "Phím API (OpenAI)";
+"settings.key_use" = "Dùng khóa này";
+"call.options" = "Nhiều điều khiển cuộc trò chuyện hơn";
+"release_notes" = "Proactiview hiện hỗ trợ GPT-Live-1.2 của OpenAI bên cạnh Gemini 4 Live để trò chuyện trực tiếp bằng giọng nói và camera.\n\nSau khi lưu cả hai khóa, bạn có thể đổi mô hình giữa cuộc trò chuyện. Khi hết số dư API ở nhà cung cấp đang dùng, Proactiview sẽ tự động chuyển sang mô hình còn lại.\n\nĐã sửa lỗi ở nhiều phần của ứng dụng.";
+"welcome.description" = "Trò chuyện trực tiếp với Gemini 4 Live hoặc GPT-Live-1.2 và nghe mô tả những gì camera nhìn thấy.";

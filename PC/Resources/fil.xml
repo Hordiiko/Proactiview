@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Makipag-usap sa Gemini at hayaan itong ilarawan ang mga kapaki-pakinabang na pagbabago sa view ng camera.</string>
     <string name="start_call">Simulan ang pag-uusap</string>
-    <string name="shortcut_short">Makipag-usap sa Gemini</string>
+    <string name="shortcut_short">Simulan ang pag-uusap</string>
     <string name="settings">Mga setting</string>
     <string name="voice_heading">Boses ng assistant</string>
     <string name="voice_button">Pumili ng boses ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Payagan ang Google Search</string>
     <string name="api_settings">API key</string>
     <string name="key_missing">Maglagay ng Gemini API key para magsimula ng pag-uusap.</string>
-    <string name="key_field">Susi ng Gemini API</string>
+    <string name="key_field">API key (Gemini)</string>
     <string name="key_paste">I-paste ang key mula sa clipboard</string>
     <string name="key_pasted">Na-paste ang susi. Piliin ang Save key para panatilihin ito.</string>
     <string name="key_clipboard_error">Walang API key sa clipboard. Kopyahin ang key mula sa Google AI Studio at subukang muli.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Na-save ang boses ng Assistant.</string>
     <string name="settings_saved">Na-save ang mga setting.</string>
     <string name="welcome_title">Maligayang pagdating sa Proactiview</string>
-    <string name="welcome_description">Ikinokonekta ka ng Proactiview sa Gemini 4 Live. Sa Proactive Video, makakapagsalita ang Gemini kapag may napansin itong kapaki-pakinabang na pagbabago sa view ng camera kahit na hindi ka pa nagtanong. Ilagay ang iyong Gemini API key upang makapagsimula.</string>
+    <string name="welcome_description">Makipag-usap nang live sa Gemini 4 Live o GPT-Live-1.2 at pakinggan ang paglalarawan ng nakikita ng camera.</string>
     <string name="backup_heading">Pag-backup ng data</string>
     <string name="backup_notice">Maaari kang mag-import at mag-export ng file na naglalaman ng iyong history ng pag-uusap at mga setting ng app.</string>
     <string name="backup_import">Mag-import ng kasaysayan at mga setting</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Susi ng bantas</string>
     <string name="settings_unsaved">I-save ang mga pagbabago sa mga setting?</string>
     <string name="settings_discard">Itapon ang mga pagbabago</string>
-    <string name="backup_include_api_key">Isama ang API key</string>
+    <string name="backup_include_api_key">Isama ang mga API key</string>
     <string name="call_photo">Kumuha ng larawan</string>
     <string name="call_photo_failed">Hindi makuha ang litrato.</string>
     <string name="call_shortcut_photo_global">Payagan ang shortcut ng larawan habang aktibo ang isa pang app</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Ano ang bago</string>
     <string name="whats_new_version">Ano ang bago sa {0}</string>
     <string name="help_voice_examples">"Tapusin mo ang tawag na ito."&#10;"Kumuha ng litrato ngayon."&#10;"Kumuha ng larawan kapag ang buong mukha ko ay nasa frame."&#10;"Kumuha ng screenshot."&#10;"Sabihin mo sa akin kapag umilaw ang screen."&#10;"Hanapin sa web kung saan ako makakabili ng ganito."</string>
-    <string name="release_notes">Kasama na ngayon sa mga setting ang Payagan ang Google Search. Ang pag-off sa opsyong ito ay maaaring makatulong sa iyong makatanggap ng mga tugon nang mas mabilis sa mga bagong pag-uusap.</string>
-    <string name="call_message">Mensahe sa Gemini</string>
+    <string name="release_notes">Sinusuportahan na ngayon ng Proactiview ang GPT-Live-1.2 ng OpenAI at Gemini 4 Live para sa live na usapan gamit ang boses at camera.&#10;&#10;Kapag naka-save ang parehong key, maaari kang magpalit ng modelo habang nakikipag-usap. Kapag naubos ang API credit ng aktibong provider, awtomatikong lilipat ang Proactiview sa kabilang modelo.&#10;&#10;Mga pag-aayos ng bug sa iba’t ibang bahagi ng app.</string>
+    <string name="call_message">Mensahe</string>
     <string name="call_message_send">Ipadala</string>
     <string name="call_message_error">Hindi maipadala ang mensahe.</string>
     <string name="call_disable_media">I-off ang mikropono at video</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Nilikha ni: {0}</string>
     <string name="settings_email_label">Email:</string>
     <string name="settings_email_error">Hindi makapagbukas ng email app.</string>
+    <string name="live_model">Modelo para sa live na pag-uusap</string>
+    <string name="openai_runtime_required">I-install ang Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Palitan ang modelo</string>
+    <string name="model_switched">Pinalitan ang modelo</string>
+    <string name="allow_openai_search">Payagan ang OpenAI Search</string>
 </resources>

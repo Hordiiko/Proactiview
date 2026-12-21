@@ -2,7 +2,7 @@
 <resources>
     <string name="home_description">Bicaralah dengan Gemini dan dengarkan deskripsi perubahan penting yang terlihat melalui kamera.</string>
     <string name="start_call">Mulai percakapan</string>
-    <string name="shortcut_short">Bicara dengan Gemini</string>
+    <string name="shortcut_short">Mulai percakapan</string>
     <string name="settings">Setelan</string>
     <string name="voice_heading">Suara asisten</string>
     <string name="voice_button">Pilih suara ({0})</string>
@@ -16,7 +16,7 @@
     <string name="allow_google_search">Izinkan penelusuran Google</string>
     <string name="api_settings">Kunci API</string>
     <string name="key_missing">Masukkan kunci API Gemini untuk memulai percakapan.</string>
-    <string name="key_field">Kunci API Gemini</string>
+    <string name="key_field">Kunci API (Gemini)</string>
     <string name="key_paste">Tempel kunci dari papan klip</string>
     <string name="key_pasted">Kunci ditempel. Pilih Simpan kunci untuk menyimpannya.</string>
     <string name="key_clipboard_error">Tidak ada kunci API di papan klip. Salin kunci dari Google AI Studio dan coba lagi.</string>
@@ -100,7 +100,7 @@
     <string name="voice_saved">Suara asisten disimpan.</string>
     <string name="settings_saved">Setelan disimpan.</string>
     <string name="welcome_title">Selamat datang di Proactiview</string>
-    <string name="welcome_description">Proactiview menghubungkan Anda dengan Gemini 4 Live. Dengan Proactive Video, Gemini dapat menjelaskan perubahan penting pada tampilan kamera tanpa perlu ditanya. Masukkan kunci API Gemini untuk memulai.</string>
+    <string name="welcome_description">Ngobrol langsung dengan Gemini 4 Live atau GPT-Live-1.2 dan dengarkan deskripsi yang dilihat kamera.</string>
     <string name="backup_heading">Cadangan data</string>
     <string name="backup_notice">Anda dapat mengimpor dan mengekspor file yang berisi riwayat percakapan dan setelan aplikasi.</string>
     <string name="backup_import">Impor riwayat dan setelan</string>
@@ -163,8 +163,8 @@
     <string name="whats_new">Yang baru</string>
     <string name="whats_new_version">Yang baru di versi {0}</string>
     <string name="help_voice_examples">“Akhiri panggilan ini.”&#10;“Ambil foto sekarang.”&#10;“Ambil foto saat seluruh wajah saya terlihat.”&#10;“Ambil tangkapan layar.”&#10;“Beri tahu saya saat layar menyala.”&#10;“Cari di internet tempat membeli barang seperti ini.”</string>
-    <string name="release_notes">Setelan kini menyediakan opsi untuk mengizinkan penelusuran Google. Menonaktifkan opsi ini dapat membantu Anda menerima jawaban lebih cepat dalam percakapan baru.</string>
-    <string name="call_message">Pesan untuk Gemini</string>
+    <string name="release_notes">Proactiview kini mendukung GPT-Live-1.2 dari OpenAI selain Gemini 4 Live untuk percakapan langsung dengan suara dan kamera.&#10;&#10;Jika kedua kunci tersimpan, Anda dapat berganti model saat percakapan berlangsung. Saat kredit API penyedia aktif habis, Proactiview otomatis beralih ke model lain.&#10;&#10;Perbaikan bug di berbagai bagian aplikasi.</string>
+    <string name="call_message">Pesan</string>
     <string name="call_message_send">Kirim</string>
     <string name="call_message_error">Pesan tidak dapat dikirim.</string>
     <string name="call_disable_media">Matikan mikrofon dan video</string>
@@ -177,4 +177,9 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="speaker_gemini">Gemini</string>
     <string name="call_shortcut_binding">{0} ({1})</string>
+    <string name="live_model">Model percakapan langsung</string>
+    <string name="openai_runtime_required">Instal Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Ganti model</string>
+    <string name="model_switched">Model telah diganti</string>
+    <string name="allow_openai_search">Izinkan penelusuran OpenAI</string>
 </resources>

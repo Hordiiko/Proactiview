@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Talaðu við Gemini og láttu það lýsa gagnlegum breytingum á myndavélarsýninni.</string>
     <string name="start_call">Byrjaðu samtal</string>
-    <string name="shortcut_short">Talaðu við Gemini</string>
+    <string name="shortcut_short">Byrjaðu samtal</string>
     <string name="settings">Stillingar</string>
     <string name="voice_heading">Aðstoðarrödd</string>
     <string name="voice_button">Veldu rödd ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Leyfa Google leit</string>
     <string name="api_settings">API lykill</string>
     <string name="key_missing">Sláðu inn Gemini API lykil til að hefja samtal.</string>
-    <string name="key_field">Gemini API lykill</string>
+    <string name="key_field">API lykill (Gemini)</string>
     <string name="key_paste">Límdu lykilinn af klemmuspjaldinu</string>
     <string name="key_pasted">Lykill límdur. Veldu Vista lykil til að halda honum.</string>
     <string name="key_clipboard_error">Það er enginn API lykill á klemmuspjaldinu. Afritaðu lykilinn frá Google AI Studio og reyndu aftur.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Rödd aðstoðarmanns vistuð.</string>
     <string name="settings_saved">Stillingar vistaðar.</string>
     <string name="welcome_title">Velkomin í Proactiview</string>
-    <string name="welcome_description">Proactiview tengir þig við Gemini 4 Live. Með Proactive Video getur Gemini talað þegar það tekur eftir gagnlegri breytingu á myndavélarsýninni, jafnvel þótt þú hafir ekki spurt spurningar. Sláðu inn Gemini API lykilinn þinn til að byrja.</string>
+    <string name="welcome_description">Talaðu í beinni við Gemini 4 Live eða GPT-Live-1.2 og fáðu lýsingar á því sem myndavélin sér.</string>
     <string name="backup_heading">Gagnaafrit</string>
     <string name="backup_notice">Þú getur flutt inn og flutt út skrá sem inniheldur samtalsferilinn þinn og forritastillingar.</string>
     <string name="backup_import">Flytja inn feril og stillingar</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Greinarmerki</string>
     <string name="settings_unsaved">Vista breytingar á stillingum?</string>
     <string name="settings_discard">Fleygðu breytingum</string>
-    <string name="backup_include_api_key">Láttu API lykilinn fylgja með</string>
+    <string name="backup_include_api_key">Hafa API-lykla með</string>
     <string name="call_photo">Taktu mynd</string>
     <string name="call_photo_failed">Gat ekki tekið myndina.</string>
     <string name="call_shortcut_photo_global">Leyfðu flýtileið myndarinnar á meðan annað forrit er virkt</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Hvað er nýtt</string>
     <string name="whats_new_version">Hvað er nýtt í {0}</string>
     <string name="help_voice_examples">"Ljúktu þessu símtali."&#10;"Taktu mynd núna."&#10;"Taktu mynd þegar allt andlit mitt er í rammanum."&#10;"Taktu skjáskot."&#10;"Segðu mér þegar skjárinn kviknar."&#10;"Leitaðu á vefnum að því hvar ég get keypt eitthvað eins og þetta."</string>
-    <string name="release_notes">Stillingar innihalda nú Leyfa Google leit. Ef slökkt er á þessum valkosti gæti það hjálpað þér að fá svör hraðar í nýjum samtölum.</string>
-    <string name="call_message">Skilaboð til Gemini</string>
+    <string name="release_notes">Proactiview styður nú GPT-Live-1.2 frá OpenAI auk Gemini 4 Live fyrir samtöl í beinni með rödd og myndavél.&#10;&#10;Þegar báðir lyklarnir hafa verið vistaðir geturðu skipt um líkan í miðju samtali. Þegar API-inneign hjá virka þjónustuveitandanum klárast skiptir Proactiview sjálfkrafa yfir í hitt líkanið.&#10;&#10;Villuleiðréttingar víða í forritinu.</string>
+    <string name="call_message">Skilaboð</string>
     <string name="call_message_send">Senda</string>
     <string name="call_message_error">Ekki tókst að senda skilaboðin.</string>
     <string name="call_disable_media">Slökktu á hljóðnema og myndbandi</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Búið til af: {0}</string>
     <string name="settings_email_label">Netfang:</string>
     <string name="settings_email_error">Gat ekki opnað tölvupóstforrit.</string>
+    <string name="live_model">Líkan fyrir samtöl í rauntíma</string>
+    <string name="openai_runtime_required">Settu upp Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Skipta um líkan</string>
+    <string name="model_switched">Skipt var um líkan</string>
+    <string name="allow_openai_search">Leyfa OpenAI leit</string>
 </resources>

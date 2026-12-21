@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Promluvte si se Gemini a nechte jej popsat užitečné změny v pohledu kamery.</string>
     <string name="start_call">Zahajte konverzaci</string>
-    <string name="shortcut_short">Promluvte si se Gemini</string>
+    <string name="shortcut_short">Zahajte konverzaci</string>
     <string name="settings">Nastavení</string>
     <string name="voice_heading">Hlas asistenta</string>
     <string name="voice_button">Vybrat hlas ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Povolit vyhledávání Google</string>
     <string name="api_settings">Klíč API</string>
     <string name="key_missing">Pro zahájení konverzace zadejte klíč Gemini API.</string>
-    <string name="key_field">Klíč Gemini API</string>
+    <string name="key_field">Klíč API (Gemini)</string>
     <string name="key_paste">Vložte klíč ze schránky</string>
     <string name="key_pasted">Klíč vložen. Chcete-li klíč uložit, vyberte jej.</string>
     <string name="key_clipboard_error">Ve schránce není žádný klíč API. Zkopírujte klíč ze Google AI Studio a zkuste to znovu.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Hlas asistenta byl uložen.</string>
     <string name="settings_saved">Nastavení uloženo.</string>
     <string name="welcome_title">Vítejte v Proactiview</string>
-    <string name="welcome_description">Proactiview vás připojí k Gemini 4 Live. S Proaktivním videem může Gemini mluvit, když zaznamená užitečnou změnu v pohledu kamery, i když jste nepoložili otázku. Začněte zadáním klíče Gemini API.</string>
+    <string name="welcome_description">Mluvte živě s Gemini 4 Live nebo GPT-Live-1.2 a poslechněte si popis toho, co vidí kamera.</string>
     <string name="backup_heading">Zálohování dat</string>
     <string name="backup_notice">Můžete importovat a exportovat soubor obsahující historii konverzace a nastavení aplikace.</string>
     <string name="backup_import">Importovat historii a nastavení</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Interpunkční klíč</string>
     <string name="settings_unsaved">Uložit změny nastavení?</string>
     <string name="settings_discard">Zahodit změny</string>
-    <string name="backup_include_api_key">Včetně klíče API</string>
+    <string name="backup_include_api_key">Zahrnout klíče API</string>
     <string name="call_photo">Vyfotit</string>
     <string name="call_photo_failed">Fotku se nepodařilo pořídit.</string>
     <string name="call_shortcut_photo_global">Povolte zástupce fotografie, když je aktivní jiná aplikace</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Co je nového</string>
     <string name="whats_new_version">Co je nového v {0}</string>
     <string name="help_voice_examples">„Ukonči hovor.“&#10;„Vyfoť to teď.“&#10;„Pořiď fotku, až bude celý můj obličej v záběru.“&#10;„Pořiď snímek obrazovky.“&#10;„Dej mi vědět, až se rozsvítí obrazovka.“&#10;„Najdi na internetu, kde se dá koupit něco podobného.“</string>
-    <string name="release_notes">Nastavení nyní zahrnuje Povolit vyhledávání Google. Vypnutí této možnosti vám může pomoci rychleji přijímat odpovědi v nových konverzacích.</string>
-    <string name="call_message">Zpráva pro Gemini</string>
+    <string name="release_notes">Proactiview nyní vedle Gemini 4 Live podporuje také GPT-Live-1.2 od OpenAI pro živé rozhovory s hlasem a kamerou.&#10;&#10;Po uložení obou klíčů můžete během hovoru přepnout model. Po vyčerpání kreditu na API u aktuálního poskytovatele se Proactiview automaticky přepne na druhý model.&#10;&#10;Opravy chyb v různých částech aplikace.</string>
+    <string name="call_message">Zpráva</string>
     <string name="call_message_send">Poslat</string>
     <string name="call_message_error">Zprávu nebylo možné odeslat.</string>
     <string name="call_disable_media">Vypněte mikrofon a video</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Vytvořil: {0}</string>
     <string name="settings_email_label">E-mail:</string>
     <string name="settings_email_error">Nelze otevřít e-mailovou aplikaci.</string>
+    <string name="live_model">Model pro živou konverzaci</string>
+    <string name="openai_runtime_required">Nainstalujte Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Přepnout model</string>
+    <string name="model_switched">Model byl přepnut</string>
+    <string name="allow_openai_search">Povolit vyhledávání OpenAI</string>
 </resources>

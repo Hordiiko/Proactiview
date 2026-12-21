@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">與 Gemini 交談並讓它描述攝影機視圖中的有用變化。</string>
     <string name="start_call">開始對話</string>
-    <string name="shortcut_short">與 Gemini 交談</string>
+    <string name="shortcut_short">開始對話</string>
     <string name="settings">設定</string>
     <string name="voice_heading">助理語音</string>
     <string name="voice_button">選擇語音（%1$s）</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">允許 Google 搜尋</string>
     <string name="api_settings">API鑰匙</string>
     <string name="key_missing">輸入 Gemini API 鍵開始對話。</string>
-    <string name="key_field">Gemini API 鑰匙</string>
+    <string name="key_field">API鑰匙 (Gemini)</string>
     <string name="key_paste">從剪貼簿貼上金鑰</string>
-    <string name="key_pasted">鑰匙已貼上。選擇保存密鑰以保留它。</string>
+    <string name="key_pasted">已貼上金鑰。</string>
+    <string name="use_api_key">使用此金鑰</string>
     <string name="key_clipboard_error">剪貼簿中沒有 API 金鑰。從 Google AI Studio 複製金鑰並重試。</string>
     <string name="key_remove">刪除已儲存的密鑰</string>
     <string name="key_invalid">輸入有效的 Gemini API 金鑰（不含空格）。</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">設定已儲存。</string>
     <string name="settings_save_error">無法儲存設定。</string>
     <string name="welcome_title">歡迎來到Proactiview</string>
-    <string name="welcome_description">Proactiview 將您連接到 Gemini 4 Live。借助主動視頻，即使您沒有提出問題，Gemini 在註意到攝影機視圖發生有用變化時也可以說話。輸入您的 Gemini API 金鑰即可開始。</string>
+    <string name="welcome_description">與 Gemini 4 Live 或 GPT-Live-1.2 即時對話，並聆聽對相機所見內容的描述。</string>
     <string name="backup_heading">資料備份</string>
     <string name="backup_notice">您可以匯入和匯出包含對話歷史記錄和應用程式設定的檔案。</string>
     <string name="backup_import">導入歷史記錄和設定</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">低的</string>
     <string name="shake_sensitivity_standard">標準</string>
     <string name="shake_sensitivity_high">高的</string>
-    <string name="backup_include_api_key">包括 API 金鑰</string>
+    <string name="backup_include_api_key">包含 API 金鑰</string>
     <string name="shake_sensitivity_hide">隱藏震動靈敏度</string>
     <string name="open_conversation">開放對話</string>
     <string name="call_photo">拍照</string>
@@ -155,4 +156,8 @@
     <string name="report_error">無法發送報告。檢查您的連線並重試。</string>
     <string name="report_unavailable">報告在此版本中暫時無法使用。</string>
     <string name="report_reason_required">選擇一個理由。</string>
+    <string name="live_model">即時對話模型</string>
+    <string name="switch_model">切換模型</string>
+    <string name="model_switched">已切換模型</string>
+    <string name="allow_openai_search">允許 OpenAI 搜尋</string>
 </resources>

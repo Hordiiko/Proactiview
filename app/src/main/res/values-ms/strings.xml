@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Bercakap dengan Gemini dan biarkan ia menerangkan perubahan berguna dalam paparan kamera.</string>
     <string name="start_call">Mulakan perbualan</string>
-    <string name="shortcut_short">Bercakap dengan Gemini</string>
+    <string name="shortcut_short">Mulakan perbualan</string>
     <string name="settings">Tetapan</string>
     <string name="voice_heading">Suara pembantu</string>
     <string name="voice_button">Pilih suara (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Benarkan Carian Google</string>
     <string name="api_settings">Kunci API</string>
     <string name="key_missing">Masukkan kekunci Gemini API untuk memulakan perbualan.</string>
-    <string name="key_field">Kunci Gemini API</string>
+    <string name="key_field">Kunci API (Gemini)</string>
     <string name="key_paste">Tampal kekunci dari papan keratan</string>
-    <string name="key_pasted">Kunci ditampal. Pilih Simpan kekunci untuk menyimpannya.</string>
+    <string name="key_pasted">Kunci ditampal.</string>
+    <string name="use_api_key">Gunakan kunci ini</string>
     <string name="key_clipboard_error">Tiada kunci API dalam papan keratan. Salin kekunci daripada Google AI Studio dan cuba lagi.</string>
     <string name="key_remove">Alih keluar kunci yang disimpan</string>
     <string name="key_invalid">Masukkan kunci Gemini API yang sah tanpa ruang.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Tetapan disimpan.</string>
     <string name="settings_save_error">Tidak dapat menyimpan tetapan.</string>
     <string name="welcome_title">Selamat datang ke Proactiview</string>
-    <string name="welcome_description">Proactiview menghubungkan anda ke Gemini 4 Live. Dengan Video Proaktif, Gemini boleh bercakap apabila ia menyedari perubahan berguna dalam paparan kamera walaupun anda belum bertanya soalan. Masukkan kunci Gemini API anda untuk bermula.</string>
+    <string name="welcome_description">Berbual secara langsung dengan Gemini 4 Live atau GPT-Live-1.2 dan dengar penerangan tentang apa yang dilihat kamera.</string>
     <string name="backup_heading">Sandaran data</string>
     <string name="backup_notice">Anda boleh mengimport dan mengeksport fail yang mengandungi sejarah perbualan dan tetapan apl anda.</string>
     <string name="backup_import">Import sejarah dan tetapan</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Rendah</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">Tinggi</string>
-    <string name="backup_include_api_key">Sertakan kekunci API</string>
+    <string name="backup_include_api_key">Sertakan kunci API</string>
     <string name="shake_sensitivity_hide">Sembunyikan sensitiviti goncangan</string>
     <string name="open_conversation">Buka perbualan</string>
     <string name="call_photo">Ambil gambar</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Laporan tidak dapat dihantar. Semak sambungan anda dan cuba lagi.</string>
     <string name="report_unavailable">Pelaporan tidak tersedia buat sementara waktu dalam binaan ini.</string>
     <string name="report_reason_required">Pilih sebab.</string>
+    <string name="live_model">Model perbualan langsung</string>
+    <string name="switch_model">Tukar model</string>
+    <string name="model_switched">Model telah ditukar</string>
+    <string name="allow_openai_search">Benarkan Carian OpenAI</string>
 </resources>

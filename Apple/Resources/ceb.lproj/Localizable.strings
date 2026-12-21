@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Pakigsulti sa Gemini ug paminawa ang mga deskripsyon sa makahuluganon nga mga pagbag-o sa imahe sa camera.";
 "home.no_key" = "I-save una ang imong Gemini API key sa Settings.";
-"settings.api_key" = "Gemini API yawe";
+"settings.api_key" = "API yawe (Gemini)";
 "settings.save_key" = "I-save ang API nga yawe";
 "settings.key_saved" = "Ang API nga yawe luwas nga gitipigan sa Keychain.";
 "history.empty" = "Wala ka pa natipig nga mga panag-istoryahanay.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Tugoti ang Proactiview nga makadugang og mga litrato sa Settings.";
 "call.light_disable" = "Palonga ang flashlight";
 "call.light_enable" = "I-on ang flashlight";
-"call.transcript_hide" = "Tagoa ang transcript";
-"call.transcript_show" = "Ipakita ang transcript";
+"call.transcript_hide" = "Tagoa ang live transcript";
+"call.transcript_show" = "Ipakita ang live transcript";
 "state.enabled_masculine" = "Sa";
 "state.enabled_feminine" = "Sa";
 "state.disabled_feminine" = "Off";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Data ug backup";
 "settings.import" = "Pag-import sa mga setting ug panag-istoryahanay gikan sa JSON";
 "settings.export" = "I-export ang mga setting ug panag-istoryahanay sa JSON";
-"settings.export_api_key" = "Iapil ang API nga yawe sa eksport";
+"settings.export_api_key" = "Iapil ang mga API key";
 "settings.export_api_key_safe" = "Ang API nga yawe dili iapil. Kini ang luwas nga default.";
 "settings.export_api_key_warning" = "Pasidaan: ang API nga yawe itago isip plain text sa JSON file. Panalipdi kini nga file ug ayaw kini ipaambit.";
 "settings.imported" = "Gi-import ang mga setting ug panag-istoryahanay.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Ablihi ang nakuha nga mga hulagway";
 "capture.open_error" = "Dili maabli o mausab ang capture folder.";
 "capture.empty" = "Walay nakuhang mga hulagway.";
+"whats_new.automatic_light" = "Mahimong awtomatikong mosiga ang flashlight panahon sa tawag kon mongitngit pag-ayo ang hulagway sa luyong kamera.";
+"live_model" = "Modelo sa live nga panag-istorya";
+"switch_model" = "Ilisi ang modelo";
+"model_switched" = "Nailisan ang modelo";
+"allow_openai_search" = "Tugoti ang OpenAI Search";
+"settings.version" = "Gigamit nimo ang bersyon %@.";
+"openai_api_key" = "API yawe (OpenAI)";
+"settings.key_use" = "Gamita kini nga yawe";
+"call.options" = "Dugang nga kontrol sa panag-istoryahanay";
+"release_notes" = "Gisuportahan na sa Proactiview ang GPT-Live-1.2 sa OpenAI ug ang Gemini 4 Live alang sa live nga mga panag-istorya gamit ang tingog ug kamera.\n\nKon natipigan ang duha ka key, mahimo kang mag-ilis og modelo samtang nag-istorya. Kon mahurot ang API credit sa kasamtangang provider, awtomatikong mobalhin ang Proactiview sa laing modelo.\n\nGiayo ang mga sayop sa lain-laing bahin sa app.";
+"welcome.description" = "Pakigsulti sa Gemini 4 Live o GPT-Live-1.2 sa aktuwal nga oras ug paminawa ang paghulagway sa makita sa kamera.";

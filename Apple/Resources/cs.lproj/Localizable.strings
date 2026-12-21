@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Mluvte se Gemini a poslouchejte popisy smysluplných změn v obrazu kamery.";
 "home.no_key" = "Nejprve uložte klíč Gemini API do Nastavení.";
-"settings.api_key" = "Klíč Gemini API";
+"settings.api_key" = "Klíč API (Gemini)";
 "settings.save_key" = "Uložit klíč API";
 "settings.key_saved" = "Klíč API byl bezpečně uložen v Keychain.";
 "history.empty" = "Zatím nemáte žádné uložené konverzace.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Povolte Proactiview přidávat fotky v Nastavení.";
 "call.light_disable" = "Vypněte baterku";
 "call.light_enable" = "Zapněte baterku";
-"call.transcript_hide" = "Skrýt přepis";
-"call.transcript_show" = "Zobrazit přepis";
+"call.transcript_hide" = "Skrýt živý přepis";
+"call.transcript_show" = "Zobrazit živý přepis";
 "state.enabled_masculine" = "Na";
 "state.enabled_feminine" = "Na";
 "state.disabled_feminine" = "Vypnuto";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Data a zálohování";
 "settings.import" = "Importujte nastavení a konverzace ze JSON";
 "settings.export" = "Exportujte nastavení a konverzace do JSON";
-"settings.export_api_key" = "Do exportu zahrňte klíč API";
+"settings.export_api_key" = "Zahrnout klíče API";
 "settings.export_api_key_safe" = "Klíč API nebude součástí dodávky. Toto je bezpečné výchozí nastavení.";
 "settings.export_api_key_warning" = "Upozornění: Klíč API bude uložen jako prostý text v souboru JSON. Chraňte tento soubor a nesdílejte jej.";
 "settings.imported" = "Nastavení a konverzace byly importovány.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Otevřete zachycené obrázky";
 "capture.open_error" = "Nelze otevřít nebo změnit složku pro zachycení.";
 "capture.empty" = "Žádné pořízené snímky.";
+"whats_new.automatic_light" = "Svítilna se může během hovoru automaticky zapnout, když obraz ze zadní kamery příliš ztmavne.";
+"live_model" = "Model pro živou konverzaci";
+"switch_model" = "Přepnout model";
+"model_switched" = "Model byl přepnut";
+"allow_openai_search" = "Povolit vyhledávání OpenAI";
+"settings.version" = "Používáte verzi %@.";
+"openai_api_key" = "Klíč API (OpenAI)";
+"settings.key_use" = "Použít tento klíč";
+"call.options" = "Více ovládacích prvků konverzace";
+"release_notes" = "Proactiview nyní vedle Gemini 4 Live podporuje také GPT-Live-1.2 od OpenAI pro živé rozhovory s hlasem a kamerou.\n\nPo uložení obou klíčů můžete během hovoru přepnout model. Po vyčerpání kreditu na API u aktuálního poskytovatele se Proactiview automaticky přepne na druhý model.\n\nOpravy chyb v různých částech aplikace.";
+"welcome.description" = "Mluvte živě s Gemini 4 Live nebo GPT-Live-1.2 a poslechněte si popis toho, co vidí kamera.";

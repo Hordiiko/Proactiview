@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Tkellem ma 'Gemini u isma' deskrizzjonijiet ta' bidliet sinifikanti fl-immaġni tal-kamera.";
 "home.no_key" = "Issejvja ċ-ċavetta Gemini API tiegħek fis-Settings l-ewwel.";
-"settings.api_key" = "Gemini API ċavetta";
+"settings.api_key" = "Ċavetta API (Gemini)";
 "settings.save_key" = "Ħlief API ċavetta";
 "settings.key_saved" = "Iċ-ċavetta API ġiet salvata b'mod sigur f'Keychain.";
 "history.empty" = "Għad m'għandek l-ebda konversazzjonijiet salvati.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Ħalli lil Proactiview iżid ritratti fis-Settings.";
 "call.light_disable" = "Itfi l-flashlight";
 "call.light_enable" = "Ixgħel il-flashlight";
-"call.transcript_hide" = "Aħbi traskrizzjoni";
-"call.transcript_show" = "Uri traskrizzjoni";
+"call.transcript_hide" = "Aħbi traskrizzjoni diretta";
+"call.transcript_show" = "Uri traskrizzjoni diretta";
 "state.enabled_masculine" = "Fuq";
 "state.enabled_feminine" = "Fuq";
 "state.disabled_feminine" = "Mitfi";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Dejta u backup";
 "settings.import" = "Importa settings u konversazzjonijiet minn JSON";
 "settings.export" = "Esporta settings u konversazzjonijiet lejn JSON";
-"settings.export_api_key" = "Inkludi ċ-ċavetta API fl-esportazzjoni";
+"settings.export_api_key" = "Inkludi ċ-ċwievet tal-API";
 "settings.export_api_key_safe" = "Iċ-ċavetta API mhux se tkun inkluża. Din hija l-inadempjenza sikura.";
 "settings.export_api_key_warning" = "Twissija: iċ-ċavetta API se tinħażen bħala test sempliċi fil-fajl JSON. Ipproteġi dan il-fajl u taqsamx.";
 "settings.imported" = "Settings u konversazzjonijiet ġew importati.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Iftaħ immaġini maqbuda";
 "capture.open_error" = "Ma setgħetx tiftaħ jew tibdel il-folder tal-qbid.";
 "capture.empty" = "Ma hemmx immaġnijiet maqbuda.";
+"whats_new.automatic_light" = "It-torċa tista’ tinxtegħel awtomatikament waqt sejħa meta l-immaġni tal-kamera ta’ wara tiskura ħafna.";
+"live_model" = "Mudell għal konverżazzjoni diretta";
+"switch_model" = "Ibdel il-mudell";
+"model_switched" = "Il-mudell inbidel";
+"allow_openai_search" = "Ħalli OpenAI Search";
+"settings.version" = "Qed tuża l-verżjoni %@.";
+"openai_api_key" = "Ċavetta API (OpenAI)";
+"settings.key_use" = "Uża din iċ-ċavetta";
+"call.options" = "Aktar kontrolli tal-konversazzjoni";
+"release_notes" = "Proactiview issa jappoġġa GPT-Live-1.2 ta’ OpenAI flimkien ma’ Gemini 4 Live għal konverżazzjonijiet diretti bil-vuċi u bil-kamera.\n\nMeta ż-żewġ ċwievet ikunu ssejvjati, tista’ tibdel il-mudell waqt konverżazzjoni. Meta jispiċċa l-kreditu API tal-fornitur attiv, Proactiview jaqleb awtomatikament għall-mudell l-ieħor.\n\nĠew irranġati żbalji f’diversi partijiet tal-app.";
+"welcome.description" = "Tkellem direttament ma’ Gemini 4 Live jew GPT-Live-1.2 u isma’ deskrizzjonijiet ta’ dak li tara l-kamera.";

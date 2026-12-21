@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Nói chuyện với Gemini và để nó mô tả những thay đổi hữu ích trong chế độ xem camera.</string>
     <string name="start_call">Bắt đầu cuộc trò chuyện</string>
-    <string name="shortcut_short">Nói chuyện với Gemini</string>
+    <string name="shortcut_short">Bắt đầu cuộc trò chuyện</string>
     <string name="settings">Cài đặt</string>
     <string name="voice_heading">Giọng nói trợ lý</string>
     <string name="voice_button">Chọn giọng nói (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Cho phép Google Tìm kiếm</string>
     <string name="api_settings">Phím API</string>
     <string name="key_missing">Nhập khóa Gemini API để bắt đầu cuộc trò chuyện.</string>
-    <string name="key_field">Phím Gemini API</string>
+    <string name="key_field">Phím API (Gemini)</string>
     <string name="key_paste">Dán khóa từ bảng nhớ tạm</string>
-    <string name="key_pasted">Đã dán chìa khóa. Chọn Lưu khóa để giữ nó.</string>
+    <string name="key_pasted">Đã dán chìa khóa.</string>
+    <string name="use_api_key">Dùng khóa này</string>
     <string name="key_clipboard_error">Không có khóa API trong bảng ghi tạm. Sao chép khóa từ Google AI Studio và thử lại.</string>
     <string name="key_remove">Xóa khóa đã lưu</string>
     <string name="key_invalid">Nhập khóa Gemini API hợp lệ không có dấu cách.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Đã lưu cài đặt.</string>
     <string name="settings_save_error">Không thể lưu cài đặt.</string>
     <string name="welcome_title">Chào mừng đến với Proactiview</string>
-    <string name="welcome_description">Proactiview kết nối bạn với Gemini 4 Live. Với Video chủ động, Gemini có thể phát biểu khi nhận thấy sự thay đổi hữu ích trong chế độ xem camera ngay cả khi bạn chưa đặt câu hỏi. Nhập khóa Gemini API của bạn để bắt đầu.</string>
+    <string name="welcome_description">Trò chuyện trực tiếp với Gemini 4 Live hoặc GPT-Live-1.2 và nghe mô tả những gì camera nhìn thấy.</string>
     <string name="backup_heading">Sao lưu dữ liệu</string>
     <string name="backup_notice">Bạn có thể nhập và xuất tệp chứa lịch sử hội thoại và cài đặt ứng dụng của mình.</string>
     <string name="backup_import">Nhập lịch sử và cài đặt</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Thấp</string>
     <string name="shake_sensitivity_standard">Tiêu chuẩn</string>
     <string name="shake_sensitivity_high">Cao</string>
-    <string name="backup_include_api_key">Bao gồm khóa API</string>
+    <string name="backup_include_api_key">Bao gồm các khóa API</string>
     <string name="shake_sensitivity_hide">Ẩn độ nhạy rung</string>
     <string name="open_conversation">Cuộc trò chuyện mở</string>
     <string name="call_photo">Chụp ảnh</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Không thể gửi báo cáo. Hãy kiểm tra kết nối của bạn và thử lại.</string>
     <string name="report_unavailable">Báo cáo tạm thời không có sẵn trong bản dựng này.</string>
     <string name="report_reason_required">Chọn một lý do.</string>
+    <string name="live_model">Mô hình trò chuyện trực tiếp</string>
+    <string name="switch_model">Chuyển mô hình</string>
+    <string name="model_switched">Đã chuyển mô hình</string>
+    <string name="allow_openai_search">Cho phép OpenAI Tìm kiếm</string>
 </resources>

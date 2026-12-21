@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Talk with Gemini and hear descriptions of meaningful changes in the camera image.";
 "home.no_key" = "Save your Gemini API key in Settings first.";
-"settings.api_key" = "Gemini API key";
+"settings.api_key" = "API key (Gemini)";
 "settings.save_key" = "Save API key";
 "settings.key_saved" = "The API key was securely saved in Keychain.";
 "history.empty" = "You do not have any saved conversations yet.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Allow Proactiview to add photos in Settings.";
 "call.light_disable" = "Turn off flashlight";
 "call.light_enable" = "Turn on flashlight";
-"call.transcript_hide" = "Hide transcript";
-"call.transcript_show" = "Show transcript";
+"call.transcript_hide" = "Hide live transcript";
+"call.transcript_show" = "Show live transcript";
 "state.enabled_masculine" = "On";
 "state.enabled_feminine" = "On";
 "state.disabled_feminine" = "Off";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Data and backup";
 "settings.import" = "Import settings and conversations from JSON";
 "settings.export" = "Export settings and conversations to JSON";
-"settings.export_api_key" = "Include the API key in the export";
+"settings.export_api_key" = "Include API keys";
 "settings.export_api_key_safe" = "The API key will not be included. This is the safe default.";
 "settings.export_api_key_warning" = "Warning: the API key will be stored as plain text in the JSON file. Protect this file and do not share it.";
 "settings.imported" = "Settings and conversations were imported.";
@@ -183,3 +183,14 @@
 "home.capture_open" = "Open captured images";
 "capture.open_error" = "Could not open or change the capture folder.";
 "capture.empty" = "No captured images.";
+"whats_new.automatic_light" = "The flashlight can turn on automatically during a call when the rear camera view becomes very dark.";
+"live_model" = "Live conversation model";
+"switch_model" = "Switch model";
+"model_switched" = "Model switched";
+"allow_openai_search" = "Allow OpenAI web search";
+"settings.version" = "You’re using version %@.";
+"openai_api_key" = "API key (OpenAI)";
+"settings.key_use" = "Use this key";
+"call.options" = "More conversation controls";
+"release_notes" = "Proactiview now supports OpenAI GPT-Live-1.2 alongside Gemini 4 Live. You can have a live voice conversation and ask about what the camera sees. Select GPT-Live and enter an OpenAI API key on the welcome screen or in Settings.\n\nSave a Gemini API key and an OpenAI API key to switch manually between models during a call. When your API credits run out with the active provider, Proactiview automatically switches to the other model.\n\nBug fixes across the app.";
+"welcome.description" = "Talk live with Gemini 4 Live or GPT-Live-1.2 and hear descriptions of what the camera sees. With Proactive Video, Gemini can tell you when it notices a useful change, even before you ask.";

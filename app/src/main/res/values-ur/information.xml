@@ -11,7 +11,7 @@
     <string name="help_voice">کال کے دوران صوتی احکامات</string>
     <string name="help_voice_examples">”یہ کال ختم کرو۔“\n”ابھی تصویر کھینچو۔“\n”جب میرا پورا چہرہ فریم میں ہو تو تصویر کھینچو۔“\n”اسکرین شاٹ لو۔“\n”اسکرین روشن ہو جائے تو مجھے بتاؤ۔“\n”انٹرنیٹ پر تلاش کرو کہ ایسی چیز کہاں خرید سکتا ہوں۔“</string>
     <string name="help_voice_light">”ٹارچ آن کرو۔“\n”ٹارچ آف کرو۔“</string>
-    <string name="release_notes">ترتیبات خود بخود محفوظ ہوتی ہیں۔ لی گئی تصاویر ہوم اسکرین سے کھولیں۔</string>
+    <string name="release_notes">Proactiview اب آواز اور کیمرے کے ساتھ براہِ راست گفتگو کے لیے Gemini 4 Live کے ساتھ OpenAI کے GPT-Live-1.2 کو بھی سپورٹ کرتا ہے۔\n\nدونوں کلیدیں محفوظ ہوں تو گفتگو کے دوران ماڈل بدل سکتے ہیں۔ موجودہ فراہم کنندہ کا API کریڈٹ ختم ہونے پر Proactiview خودکار طور پر دوسرے ماڈل پر چلا جاتا ہے۔\n\nایپ کے مختلف حصوں میں خرابیاں دور کی گئی ہیں۔</string>
     <string name="call_message_open">پیغام لکھیں</string>
     <string name="call_message">Gemini کے لیے پیغام</string>
     <string name="call_message_send">بھیجیں</string>

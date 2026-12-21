@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "דבר עם Gemini ושמע תיאורים של שינויים משמעותיים בתמונת המצלמה.";
 "home.no_key" = "שמור תחילה את מפתח Gemini API בהגדרות.";
-"settings.api_key" = "מפתח Gemini API";
+"settings.api_key" = "מפתח API (Gemini)";
 "settings.save_key" = "שמור מפתח API";
 "settings.key_saved" = "מפתח API נשמר בצורה מאובטחת ב-Keychain.";
 "history.empty" = "אין לך עדיין שיחות שמורות.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "אפשר ל-Proactiview להוסיף תמונות בהגדרות.";
 "call.light_disable" = "כבה את הפנס";
 "call.light_enable" = "הדלק את הפנס";
-"call.transcript_hide" = "הסתר תמלול";
-"call.transcript_show" = "הצג תמלול";
+"call.transcript_hide" = "הסתר תמלול חי";
+"call.transcript_show" = "הצג תמלול חי";
 "state.enabled_masculine" = "עַל";
 "state.enabled_feminine" = "עַל";
 "state.disabled_feminine" = "כבוי";
@@ -114,7 +114,7 @@
 "settings.data_section" = "נתונים וגיבוי";
 "settings.import" = "ייבוא ​​הגדרות ושיחות מ-JSON";
 "settings.export" = "ייצא הגדרות ושיחות ל-JSON";
-"settings.export_api_key" = "כלול את מפתח API בייצוא";
+"settings.export_api_key" = "כלילת מפתחות API";
 "settings.export_api_key_safe" = "מפתח API לא ייכלל. זוהי ברירת המחדל הבטוחה.";
 "settings.export_api_key_warning" = "אזהרה: מפתח API יאוחסן כטקסט רגיל בקובץ JSON. הגן על הקובץ הזה ואל תשתף אותו.";
 "settings.imported" = "הגדרות ושיחות יובאו.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "פתח תמונות שצולמו";
 "capture.open_error" = "לא ניתן היה לפתוח או לשנות את תיקיית הלכידה.";
 "capture.empty" = "אין תמונות שצולמו.";
+"whats_new.automatic_light" = "הפנס יכול להידלק אוטומטית במהלך שיחה כשהתמונה מהמצלמה האחורית נעשית חשוכה מאוד.";
+"live_model" = "מודל לשיחה בזמן אמת";
+"switch_model" = "החלפת מודל";
+"model_switched" = "המודל הוחלף";
+"allow_openai_search" = "אפשר חיפוש OpenAI";
+"settings.version" = "אתה משתמש בגרסה %@.";
+"openai_api_key" = "מפתח API (OpenAI)";
+"settings.key_use" = "שימוש במפתח הזה";
+"call.options" = "יותר בקרות שיחה";
+"release_notes" = "Proactiview תומכת עכשיו ב־GPT-Live-1.2 של OpenAI לצד Gemini 4 Live לשיחות בזמן אמת עם קול ומצלמה.\n\nלאחר שמירת שני המפתחות אפשר להחליף מודל במהלך שיחה. כאשר יתרת ה־API של הספק הנוכחי נגמרת, Proactiview עובר אוטומטית למודל השני.\n\nתיקוני באגים בחלקים שונים של האפליקציה.";
+"welcome.description" = "שוחחו בזמן אמת עם Gemini 4 Live או GPT-Live-1.2 והאזינו לתיאורים של מה שהמצלמה רואה.";

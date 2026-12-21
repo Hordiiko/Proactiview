@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Gemini-മായി സംസാരിക്കുകയും ക്യാമറ ഇമേജിലെ അർത്ഥവത്തായ മാറ്റങ്ങളുടെ വിവരണങ്ങൾ കേൾക്കുകയും ചെയ്യുക.";
 "home.no_key" = "ആദ്യം ക്രമീകരണങ്ങളിൽ നിങ്ങളുടെ Gemini API കീ സംരക്ഷിക്കുക.";
-"settings.api_key" = "Gemini API കീ";
+"settings.api_key" = "API കീ (Gemini)";
 "settings.save_key" = "API കീ സംരക്ഷിക്കുക";
 "settings.key_saved" = "API കീ സുരക്ഷിതമായി Keychain-ൽ സംരക്ഷിച്ചു.";
 "history.empty" = "നിങ്ങൾക്ക് ഇതുവരെ സംരക്ഷിച്ച സംഭാഷണങ്ങളൊന്നുമില്ല.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "ക്രമീകരണങ്ങളിൽ ഫോട്ടോകൾ ചേർക്കാൻ Proactiview-നെ അനുവദിക്കുക.";
 "call.light_disable" = "ഫ്ലാഷ്ലൈറ്റ് ഓഫ് ചെയ്യുക";
 "call.light_enable" = "ഫ്ലാഷ്ലൈറ്റ് ഓണാക്കുക";
-"call.transcript_hide" = "ട്രാൻസ്ക്രിപ്റ്റ് മറയ്ക്കുക";
-"call.transcript_show" = "ട്രാൻസ്ക്രിപ്റ്റ് കാണിക്കുക";
+"call.transcript_hide" = "തത്സമയ ട്രാൻസ്ക്രിപ്റ്റ് മറയ്ക്കുക";
+"call.transcript_show" = "തത്സമയ ട്രാൻസ്ക്രിപ്റ്റ് കാണിക്കുക";
 "state.enabled_masculine" = "ഓൺ";
 "state.enabled_feminine" = "ഓൺ";
 "state.disabled_feminine" = "ഓഫ്";
@@ -114,7 +114,7 @@
 "settings.data_section" = "ഡാറ്റയും ബാക്കപ്പും";
 "settings.import" = "JSON-ൽ നിന്ന് ക്രമീകരണങ്ങളും സംഭാഷണങ്ങളും ഇറക്കുമതി ചെയ്യുക";
 "settings.export" = "JSON-ലേക്ക് ക്രമീകരണങ്ങളും സംഭാഷണങ്ങളും കയറ്റുമതി ചെയ്യുക";
-"settings.export_api_key" = "കയറ്റുമതിയിൽ API കീ ഉൾപ്പെടുത്തുക";
+"settings.export_api_key" = "API കീകൾ ഉൾപ്പെടുത്തുക";
 "settings.export_api_key_safe" = "API കീ ഉൾപ്പെടുത്തില്ല. ഇതാണ് സുരക്ഷിതമായ സ്ഥിരസ്ഥിതി.";
 "settings.export_api_key_warning" = "മുന്നറിയിപ്പ്: API കീ JSON ഫയലിൽ പ്ലെയിൻ ടെക്സ്റ്റായി സൂക്ഷിക്കും. ഈ ഫയൽ പരിരക്ഷിക്കുക, അത് പങ്കിടരുത്.";
 "settings.imported" = "ക്രമീകരണങ്ങളും സംഭാഷണങ്ങളും ഇറക്കുമതി ചെയ്തു.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "പകർത്തിയ ചിത്രങ്ങൾ തുറക്കുക";
 "capture.open_error" = "ക്യാപ്‌ചർ ഫോൾഡർ തുറക്കാനോ മാറ്റാനോ കഴിഞ്ഞില്ല.";
 "capture.empty" = "പകർത്തിയ ചിത്രങ്ങളൊന്നുമില്ല.";
+"whats_new.automatic_light" = "കോളിനിടെ പിൻ ക്യാമറയിലെ ദൃശ്യം വളരെ ഇരുണ്ടാൽ ടോർച്ച് സ്വയമേവ തെളിയാം.";
+"live_model" = "തത്സമയ സംഭാഷണ മോഡൽ";
+"switch_model" = "മോഡൽ മാറ്റുക";
+"model_switched" = "മോഡൽ മാറ്റി";
+"allow_openai_search" = "OpenAI തിരയൽ അനുവദിക്കുക";
+"settings.version" = "നിങ്ങൾ %@ പതിപ്പാണ് ഉപയോഗിക്കുന്നത്.";
+"openai_api_key" = "API കീ (OpenAI)";
+"settings.key_use" = "ഈ കീ ഉപയോഗിക്കുക";
+"call.options" = "കൂടുതൽ സംഭാഷണ നിയന്ത്രണങ്ങൾ";
+"release_notes" = "ശബ്ദവും ക്യാമറയും ഉപയോഗിച്ചുള്ള തത്സമയ സംഭാഷണങ്ങൾക്കായി Proactiview ഇപ്പോൾ Gemini 4 Live-നൊപ്പം OpenAI-യുടെ GPT-Live-1.2-ഉം പിന്തുണയ്ക്കുന്നു.\n\nരണ്ട് കീകളും സംരക്ഷിച്ചാൽ സംഭാഷണത്തിനിടെ മോഡൽ മാറ്റാം. നിലവിലെ ദാതാവിന്റെ API ക്രെഡിറ്റ് തീർന്നാൽ Proactiview സ്വയമേവ മറ്റേ മോഡലിലേക്ക് മാറും.\n\nആപ്പിന്റെ വിവിധ ഭാഗങ്ങളിലെ പിഴവുകൾ പരിഹരിച്ചു.";
+"welcome.description" = "Gemini 4 Live അല്ലെങ്കിൽ GPT-Live-1.2-മായി തത്സമയം സംസാരിക്കുകയും ക്യാമറ കാണുന്നതിന്റെ വിവരണം കേൾക്കുകയും ചെയ്യൂ.";

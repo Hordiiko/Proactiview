@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Waxtaan ak Gemini te déglu ay leeral ci coppite yu am solo yi am ci nataalu kamera bi.";
 "home.no_key" = "Njëkkal nga denc sa caabi Gemini API ci Jekkal yi.";
-"settings.api_key" = "Gemini Caabi API";
+"settings.api_key" = "Caabi API (Gemini)";
 "settings.save_key" = "Sanc caabi API";
 "settings.key_saved" = "Caabi API denc nañu ko bu baax ci Keychain.";
 "history.empty" = "Ba leegi amaloo benn waxtaan buñ denc.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "May Proactiview mu yokk ay nataal ci Jekkal yi.";
 "call.light_disable" = "Fatt làmp-tors";
 "call.light_enable" = "Taalal làmp-tors";
-"call.transcript_hide" = "Nëbb transkripsioŋ";
-"call.transcript_show" = "Waneel transkripsioŋ";
+"call.transcript_hide" = "Nëbb transkripsioŋ bi ci saasi";
+"call.transcript_show" = "Waneel transkripsioŋ bi ci saasi";
 "state.enabled_masculine" = "Ci kaw";
 "state.enabled_feminine" = "Ci kaw";
 "state.disabled_feminine" = "Dinaa";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Done ak sauvegarde";
 "settings.import" = "Yobbu ay jekkal ak waxtaan ci JSON";
 "settings.export" = "Export jekkal ak waxtaan yi ci JSON";
-"settings.export_api_key" = "Booleel caabi API ci génne gi";
+"settings.export_api_key" = "Dugal caabi API yi";
 "settings.export_api_key_safe" = "Caabi API duñu ci boole. Lii mooy default bi wóor.";
 "settings.export_api_key_warning" = "Àrtu: caabi API dinañu ko denc ni mbind bu leer ci biir dosiye JSON. Aar fichier bii te bul ko séddoo.";
 "settings.imported" = "Dañu indi jekkal ak waxtaan yi.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Ubbi nataal yiñ jàpp";
 "capture.open_error" = "Mënu ñu ubbi wala soppi dosiye biñ jàpp.";
 "capture.empty" = "Amul nataal bu ñu jël.";
+"whats_new.automatic_light" = "Leer bi mën na tàkkal boppam ci biir woote bi bu nataalu kamera ginnaaw bi lëndëmee lool.";
+"live_model" = "Modelu waxtaan ci saa si";
+"switch_model" = "Soppi model bi";
+"model_switched" = "Model bi soppeeku na";
+"allow_openai_search" = "Nangu seetug OpenAI";
+"settings.version" = "Yaa ngi jëfandikoo xeetu %@.";
+"openai_api_key" = "Caabi API (OpenAI)";
+"settings.key_use" = "Jëfandikoo caabi bii";
+"call.options" = "Yeneen doxalinu waxtaan";
+"release_notes" = "Léegi Proactiview day doxal GPT-Live-1.2 bu OpenAI ak Gemini 4 Live ngir waxtaan ci saa si ak baat ak kamera.\n\nBoo dencee ñaari caabi yi, mën nga soppi model bi bi ngay waxtaan. Bu xaalisu API bi ci joxkat bi ngay jëfandikoo jeexee, Proactiview dina dem ci beneen model bi ci boppam.\n\nJubbanti nañu njuumte yi ci pàcci app bi yu bari.";
+"welcome.description" = "Waxtaanal ci saa si ak Gemini 4 Live walla GPT-Live-1.2 te déglu li kamera bi di gis.";

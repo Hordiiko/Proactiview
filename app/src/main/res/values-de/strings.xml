@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Sprich mit Gemini und lass dir relevante Änderungen im Kamerabild beschreiben.</string>
     <string name="start_call">Gespräch starten</string>
-    <string name="shortcut_short">Mit Gemini sprechen</string>
+    <string name="shortcut_short">Gespräch starten</string>
     <string name="settings">Einstellungen</string>
     <string name="voice_heading">Stimme des Assistenten</string>
     <string name="voice_button">Stimme auswählen (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Google-Suche erlauben</string>
     <string name="api_settings">API-Schlüssel</string>
     <string name="key_missing">Gib einen Gemini-API-Schlüssel ein, um ein Gespräch zu starten.</string>
-    <string name="key_field">Gemini-API-Schlüssel</string>
+    <string name="key_field">API-Schlüssel (Gemini)</string>
     <string name="key_paste">Schlüssel aus der Zwischenablage einfügen</string>
-    <string name="key_pasted">Schlüssel eingefügt. Wähle Schlüssel speichern, um ihn zu behalten.</string>
+    <string name="key_pasted">Schlüssel eingefügt.</string>
+    <string name="use_api_key">Diesen Schlüssel verwenden</string>
     <string name="key_clipboard_error">Die Zwischenablage enthält keinen API-Schlüssel. Kopiere den Schlüssel aus Google AI Studio und versuche es erneut.</string>
     <string name="key_remove">Gespeicherten Schlüssel entfernen</string>
     <string name="key_invalid">Gib einen gültigen Gemini-API-Schlüssel ohne Leerzeichen ein.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Einstellungen gespeichert.</string>
     <string name="settings_save_error">Einstellungen konnten nicht gespeichert werden.</string>
     <string name="welcome_title">Willkommen bei Proactiview</string>
-    <string name="welcome_description">Proactiview verbindet dich mit Gemini 4 Live. Mit Proactive Video kann Gemini von sich aus auf wichtige Änderungen im Kamerabild hinweisen. Gib deinen Gemini-API-Schlüssel ein, um zu beginnen.</string>
+    <string name="welcome_description">Sprich in Echtzeit mit Gemini 4 Live oder GPT-Live-1.2 und lass dir beschreiben, was die Kamera sieht.</string>
     <string name="backup_heading">Datensicherung</string>
     <string name="backup_notice">Du kannst eine Datei mit dem Gesprächsverlauf und den App-Einstellungen importieren und exportieren.</string>
     <string name="backup_import">Verlauf und Einstellungen importieren</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Die Meldung konnte nicht gesendet werden. Prüfe die Verbindung und versuche es erneut.</string>
     <string name="report_unavailable">Meldungen sind in dieser Version vorübergehend nicht verfügbar.</string>
     <string name="report_reason_required">Wähle einen Grund.</string>
+    <string name="live_model">Modell für Live-Gespräche</string>
+    <string name="switch_model">Modell wechseln</string>
+    <string name="model_switched">Modell gewechselt</string>
+    <string name="allow_openai_search">OpenAI-Suche erlauben</string>
 </resources>

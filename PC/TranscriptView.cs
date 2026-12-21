@@ -41,7 +41,7 @@ internal sealed class TranscriptView : RichTextBox
     public void ShowTranscript(Conversation conversation, Strings strings, bool follow = false)
     {
         var text = conversation.Transcript.Select(message => strings.Format("transcript_line",
-            strings[message.Gemini ? "speaker_gemini" : "speaker_user"], message.Text).ReplaceLineEndings("\n")).ToArray();
+            message.Speaker(strings), message.Text).ReplaceLineEndings("\n")).ToArray();
         if (text.Length == 0 && empty is not null) return;
         if (text.Length != 0 && text.SequenceEqual(messages.Select(message => message.Text))) return;
 

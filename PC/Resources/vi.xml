@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Nói chuyện với Gemini và để nó mô tả những thay đổi hữu ích trong chế độ xem camera.</string>
     <string name="start_call">Bắt đầu cuộc trò chuyện</string>
-    <string name="shortcut_short">Nói chuyện với Gemini</string>
+    <string name="shortcut_short">Bắt đầu cuộc trò chuyện</string>
     <string name="settings">Cài đặt</string>
     <string name="voice_heading">Giọng nói trợ lý</string>
     <string name="voice_button">Chọn giọng nói ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Cho phép Google Tìm kiếm</string>
     <string name="api_settings">Phím API</string>
     <string name="key_missing">Nhập khóa Gemini API để bắt đầu cuộc trò chuyện.</string>
-    <string name="key_field">Phím Gemini API</string>
+    <string name="key_field">Phím API (Gemini)</string>
     <string name="key_paste">Dán khóa từ bảng nhớ tạm</string>
     <string name="key_pasted">Đã dán chìa khóa. Chọn Lưu khóa để giữ nó.</string>
     <string name="key_clipboard_error">Không có khóa API trong bảng ghi tạm. Sao chép khóa từ Google AI Studio và thử lại.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Đã lưu giọng nói của trợ lý.</string>
     <string name="settings_saved">Đã lưu cài đặt.</string>
     <string name="welcome_title">Chào mừng đến với Proactiview</string>
-    <string name="welcome_description">Proactiview kết nối bạn với Gemini 4 Live. Với Video chủ động, Gemini có thể phát biểu khi nhận thấy sự thay đổi hữu ích trong chế độ xem camera ngay cả khi bạn chưa đặt câu hỏi. Nhập khóa Gemini API của bạn để bắt đầu.</string>
+    <string name="welcome_description">Trò chuyện trực tiếp với Gemini 4 Live hoặc GPT-Live-1.2 và nghe mô tả những gì camera nhìn thấy.</string>
     <string name="backup_heading">Sao lưu dữ liệu</string>
     <string name="backup_notice">Bạn có thể nhập và xuất tệp chứa lịch sử hội thoại và cài đặt ứng dụng của mình.</string>
     <string name="backup_import">Nhập lịch sử và cài đặt</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Phím chấm câu</string>
     <string name="settings_unsaved">Lưu các thay đổi đối với cài đặt?</string>
     <string name="settings_discard">Hủy thay đổi</string>
-    <string name="backup_include_api_key">Bao gồm khóa API</string>
+    <string name="backup_include_api_key">Bao gồm các khóa API</string>
     <string name="call_photo">Chụp ảnh</string>
     <string name="call_photo_failed">Không thể chụp ảnh.</string>
     <string name="call_shortcut_photo_global">Cho phép phím tắt ảnh trong khi ứng dụng khác đang hoạt động</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Có gì mới</string>
     <string name="whats_new_version">Có gì mới trong {0}</string>
     <string name="help_voice_examples">“Kết thúc cuộc gọi này.”&#10;“Chụp ảnh ngay bây giờ.”&#10;“Chụp ảnh khi cả khuôn mặt tôi nằm trong khung hình.”&#10;“Chụp ảnh màn hình.”&#10;“Báo cho tôi khi màn hình sáng lên.”&#10;“Tìm trên mạng xem tôi có thể mua đồ tương tự ở đâu.”</string>
-    <string name="release_notes">Cài đặt hiện bao gồm Cho phép Google Tìm kiếm. Tắt tùy chọn này có thể giúp bạn nhận được câu trả lời nhanh hơn trong các cuộc trò chuyện mới.</string>
-    <string name="call_message">Tin nhắn tới Gemini</string>
+    <string name="release_notes">Proactiview hiện hỗ trợ GPT-Live-1.2 của OpenAI bên cạnh Gemini 4 Live để trò chuyện trực tiếp bằng giọng nói và camera.&#10;&#10;Sau khi lưu cả hai khóa, bạn có thể đổi mô hình giữa cuộc trò chuyện. Khi hết số dư API ở nhà cung cấp đang dùng, Proactiview sẽ tự động chuyển sang mô hình còn lại.&#10;&#10;Đã sửa lỗi ở nhiều phần của ứng dụng.</string>
+    <string name="call_message">Tin nhắn</string>
     <string name="call_message_send">Gửi</string>
     <string name="call_message_error">Tin nhắn không thể được gửi đi.</string>
     <string name="call_disable_media">Tắt micrô và video</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Người tạo: {0}</string>
     <string name="settings_email_label">E-mail:</string>
     <string name="settings_email_error">Không thể mở ứng dụng email.</string>
+    <string name="live_model">Mô hình trò chuyện trực tiếp</string>
+    <string name="openai_runtime_required">Cài đặt Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Chuyển mô hình</string>
+    <string name="model_switched">Đã chuyển mô hình</string>
+    <string name="allow_openai_search">Cho phép OpenAI Tìm kiếm</string>
 </resources>

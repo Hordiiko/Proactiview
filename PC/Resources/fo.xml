@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Tosa við Gemini og lat hann lýsa gagnligar broytingar í myndatólsvísingini.</string>
     <string name="start_call">Byrja samrøðu</string>
-    <string name="shortcut_short">Tosa við Gemini</string>
+    <string name="shortcut_short">Byrja samrøðu</string>
     <string name="settings">Innstillingar</string>
     <string name="voice_heading">Hjálparrødd</string>
     <string name="voice_button">Vel rødd ({0})</string>
@@ -17,7 +17,7 @@
     <string name="allow_google_search">Loyv Google leitan</string>
     <string name="api_settings">API lykil</string>
     <string name="key_missing">Skriva ein Gemini API lykil fyri at byrja eina samrøðu.</string>
-    <string name="key_field">Gemini API lykil</string>
+    <string name="key_field">API lykil (Gemini)</string>
     <string name="key_paste">Líma lykil inn frá útklippiborði</string>
     <string name="key_pasted">Lykil límaður. Vel Goym knøttin fyri at varðveita hann.</string>
     <string name="key_clipboard_error">Tað er eingin API lykil í klippiborðinum. Avrita lykilin frá Google AI Studio og royn aftur.</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Hjálparrødd goymd.</string>
     <string name="settings_saved">Innstillingar goymdar.</string>
     <string name="welcome_title">Vælkomin til Proactiview</string>
-    <string name="welcome_description">Proactiview knýtir teg til Gemini 4 Live. Við Proactive Video kann Gemini tosa, tá tað merkir eina gagnliga broyting í myndatólsvísingini, sjálvt um tú ikki hevur sett ein spurning. Skriva tín Gemini API lykil fyri at byrja.</string>
+    <string name="welcome_description">Tosa beinleiðis við Gemini 4 Live ella GPT-Live-1.2 og hoyr lýsingar av tí, sum myndatólið sær.</string>
     <string name="backup_heading">Dátubackup</string>
     <string name="backup_notice">Tú kanst innflyta og útflyta eina fílu, sum inniheldur tína samrøðusøgu og appinnstillingar.</string>
     <string name="backup_import">Innflyt søgu og innstillingar</string>
@@ -143,7 +143,7 @@
     <string name="key_punctuation">Stekningarlykil</string>
     <string name="settings_unsaved">Goym broytingar í innstillingum?</string>
     <string name="settings_discard">Koyr broytingar burtur</string>
-    <string name="backup_include_api_key">Hav API lykilin við</string>
+    <string name="backup_include_api_key">Tak API-lyklar við</string>
     <string name="call_photo">Tak mynd</string>
     <string name="call_photo_failed">Kundi ikki taka myndina.</string>
     <string name="call_shortcut_photo_global">Loyv myndasnarvegnum, meðan ein onnur app er virkin</string>
@@ -166,8 +166,8 @@
     <string name="whats_new">Hvat er nýtt</string>
     <string name="whats_new_version">Hvat er nýtt í {0}</string>
     <string name="help_voice_examples">„Enda hetta samrøðuna.“&#10;„Tak eina mynd nú.“&#10;“Tak eina mynd, tá alt andlitið hjá mær er í rammuni.”&#10;„Tak eina skermmynd.“&#10;„Sig mær, tá skermurin tendrar.“&#10;“Leita á netinum eftir, hvar eg kann keypa okkurt sovorðið.”</string>
-    <string name="release_notes">Innstillingarnar innihalda nú Loyva Google leitan. At sløkkja hendan møguleikan kann hjálpa tær at fáa svar skjótari í nýggjum samrøðum.</string>
-    <string name="call_message">Boð til Gemini</string>
+    <string name="release_notes">Proactiview stuðlar nú GPT-Live-1.2 frá OpenAI umframt Gemini 4 Live til beinleiðis samrøður við rødd og myndatóli.&#10;&#10;Eru báðir lyklarnir goymdir, kanst tú skifta modell í eini samrøðu. Tá ið API-inneistingin hjá veitara í brúk er uppi, skiftir Proactiview sjálvvirkandi til hitt modellið.&#10;&#10;Villur ymsastaðni í appini eru rættaðar.</string>
+    <string name="call_message">Boð</string>
     <string name="call_message_send">Senda</string>
     <string name="call_message_error">Boðini kundu ikki sendast.</string>
     <string name="call_disable_media">Sløkk mikrofon og video</string>
@@ -176,4 +176,9 @@
     <string name="settings_author">Stovnað av: {0}</string>
     <string name="settings_email_label">Teldupostur:</string>
     <string name="settings_email_error">Kundi ikki opna eina teldupost app.</string>
+    <string name="live_model">Model til beinleiðis samrøður</string>
+    <string name="openai_runtime_required">Set upp Microsoft Edge WebView2 Runtime.</string>
+    <string name="switch_model">Skift modell</string>
+    <string name="model_switched">Modellið er skift</string>
+    <string name="allow_openai_search">Loyv OpenAI leitan</string>
 </resources>

@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini ਨਾਲ ਗੱਲ ਕਰੋ ਅਤੇ ਇਸਨੂੰ ਕੈਮਰਾ ਦ੍ਰਿਸ਼ ਵਿੱਚ ਉਪਯੋਗੀ ਤਬਦੀਲੀਆਂ ਦਾ ਵਰਣਨ ਕਰਨ ਦਿਓ।</string>
     <string name="start_call">ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰੋ</string>
-    <string name="shortcut_short">Gemini ਨਾਲ ਗੱਲ ਕਰੋ</string>
+    <string name="shortcut_short">ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰੋ</string>
     <string name="settings">ਸੈਟਿੰਗਾਂ</string>
     <string name="voice_heading">ਸਹਾਇਕ ਅਵਾਜ਼</string>
     <string name="voice_button">ਅਵਾਜ਼ ਚੁਣੋ (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Google ਖੋਜ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ</string>
     <string name="api_settings">API ਕੁੰਜੀ</string>
     <string name="key_missing">ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਇੱਕ Gemini API ਕੁੰਜੀ ਦਰਜ ਕਰੋ।</string>
-    <string name="key_field">Gemini API ਕੁੰਜੀ</string>
+    <string name="key_field">API ਕੁੰਜੀ (Gemini)</string>
     <string name="key_paste">ਕਲਿੱਪਬੋਰਡ ਤੋਂ ਕੁੰਜੀ ਪੇਸਟ ਕਰੋ</string>
-    <string name="key_pasted">ਕੁੰਜੀ ਪੇਸਟ ਕੀਤੀ ਗਈ। ਇਸਨੂੰ ਰੱਖਣ ਲਈ ਸੇਵ ਕੁੰਜੀ ਨੂੰ ਚੁਣੋ।</string>
+    <string name="key_pasted">ਕੁੰਜੀ ਪੇਸਟ ਕੀਤੀ ਗਈ।</string>
+    <string name="use_api_key">ਇਹ ਕੁੰਜੀ ਵਰਤੋ</string>
     <string name="key_clipboard_error">ਕਲਿੱਪਬੋਰਡ ਵਿੱਚ ਕੋਈ API ਕੁੰਜੀ ਨਹੀਂ ਹੈ। Google AI Studio ਤੋਂ ਕੁੰਜੀ ਨੂੰ ਕਾਪੀ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
     <string name="key_remove">ਸੁਰੱਖਿਅਤ ਕੀਤੀ ਕੁੰਜੀ ਨੂੰ ਹਟਾਓ</string>
     <string name="key_invalid">ਖਾਲੀ ਥਾਂ ਤੋਂ ਬਿਨਾਂ ਇੱਕ ਵੈਧ Gemini API ਕੁੰਜੀ ਦਾਖਲ ਕਰੋ।</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">ਸੈਟਿੰਗਾਂ ਰੱਖਿਅਤ ਕੀਤੀਆਂ।</string>
     <string name="settings_save_error">ਸੈਟਿੰਗਾਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ।</string>
     <string name="welcome_title">Proactiview ਵਿੱਚ ਸੁਆਗਤ ਹੈ</string>
-    <string name="welcome_description">Proactiview ਤੁਹਾਨੂੰ Gemini 4 ਲਾਈਵ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਪ੍ਰੋਐਕਟਿਵ ਵੀਡੀਓ ਦੇ ਨਾਲ, Gemini ਬੋਲ ਸਕਦਾ ਹੈ ਜਦੋਂ ਇਹ ਕੈਮਰਾ ਦ੍ਰਿਸ਼ ਵਿੱਚ ਇੱਕ ਲਾਭਦਾਇਕ ਤਬਦੀਲੀ ਨੂੰ ਨੋਟ ਕਰਦਾ ਹੈ ਭਾਵੇਂ ਤੁਸੀਂ ਕੋਈ ਸਵਾਲ ਨਾ ਪੁੱਛਿਆ ਹੋਵੇ। ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਆਪਣੀ Gemini API ਕੁੰਜੀ ਦਾਖਲ ਕਰੋ।</string>
+    <string name="welcome_description">Gemini 4 Live ਜਾਂ GPT-Live-1.2 ਨਾਲ ਲਾਈਵ ਗੱਲ ਕਰੋ ਅਤੇ ਕੈਮਰੇ ਵਿੱਚ ਦਿਸ ਰਹੇ ਦ੍ਰਿਸ਼ ਦਾ ਵੇਰਵਾ ਸੁਣੋ।</string>
     <string name="backup_heading">ਡਾਟਾ ਬੈਕਅੱਪ</string>
     <string name="backup_notice">ਤੁਸੀਂ ਇੱਕ ਫਾਈਲ ਨੂੰ ਆਯਾਤ ਅਤੇ ਨਿਰਯਾਤ ਕਰ ਸਕਦੇ ਹੋ ਜਿਸ ਵਿੱਚ ਤੁਹਾਡੇ ਗੱਲਬਾਤ ਇਤਿਹਾਸ ਅਤੇ ਐਪ ਸੈਟਿੰਗਾਂ ਹਨ।</string>
     <string name="backup_import">ਇਤਿਹਾਸ ਅਤੇ ਸੈਟਿੰਗਾਂ ਆਯਾਤ ਕਰੋ</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">ਘੱਟ</string>
     <string name="shake_sensitivity_standard">ਮਿਆਰੀ</string>
     <string name="shake_sensitivity_high">ਉੱਚ</string>
-    <string name="backup_include_api_key">API ਕੁੰਜੀ ਸ਼ਾਮਲ ਕਰੋ</string>
+    <string name="backup_include_api_key">API ਕੁੰਜੀਆਂ ਸ਼ਾਮਲ ਕਰੋ</string>
     <string name="shake_sensitivity_hide">ਹਿਲਾਓ ਸੰਵੇਦਨਸ਼ੀਲਤਾ ਨੂੰ ਲੁਕਾਓ</string>
     <string name="open_conversation">ਗੱਲਬਾਤ ਖੋਲ੍ਹੋ</string>
     <string name="call_photo">ਫੋਟੋ ਖਿੱਚੋ</string>
@@ -155,4 +156,8 @@
     <string name="report_error">ਰਿਪੋਰਟ ਨਹੀਂ ਭੇਜੀ ਜਾ ਸਕੀ। ਆਪਣੇ ਕਨੈਕਸ਼ਨ ਦੀ ਜਾਂਚ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
     <string name="report_unavailable">ਇਸ ਬਿਲਡ ਵਿੱਚ ਰਿਪੋਰਟਿੰਗ ਅਸਥਾਈ ਤੌਰ \'ਤੇ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।</string>
     <string name="report_reason_required">ਕੋਈ ਕਾਰਨ ਚੁਣੋ।</string>
+    <string name="live_model">ਲਾਈਵ ਗੱਲਬਾਤ ਦਾ ਮਾਡਲ</string>
+    <string name="switch_model">ਮਾਡਲ ਬਦਲੋ</string>
+    <string name="model_switched">ਮਾਡਲ ਬਦਲ ਦਿੱਤਾ ਗਿਆ</string>
+    <string name="allow_openai_search">OpenAI ਖੋਜ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ</string>
 </resources>

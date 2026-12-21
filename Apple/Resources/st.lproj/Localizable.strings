@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Bua le Gemini 'me u utloe litlhaloso tsa liphetoho tse utloahalang setšoantšong sa khamera.";
 "home.no_key" = "Boloka senotlolo sa hau sa Gemini API ho Litlhophiso pele.";
-"settings.api_key" = "Gemini API senotlolo";
+"settings.api_key" = "API senotlolo (Gemini)";
 "settings.save_key" = "Boloka senotlolo sa API";
 "settings.key_saved" = "Senotlolo sa API se bolokiloe ka mokhoa o sireletsehileng ho Keychain.";
 "history.empty" = "Ha o so be le lipuisano tse bolokiloeng hajoale.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Lumella Proactiview ho kenya linepe ho Litlhophiso.";
 "call.light_disable" = "Tima toche";
 "call.light_enable" = "Bulela toche";
-"call.transcript_hide" = "Pata sengoloa";
-"call.transcript_show" = "Hlahisa sengoloa";
+"call.transcript_hide" = "Pata sengoloa ka kotloloho";
+"call.transcript_show" = "Hlahisa sengoloa se hlahang";
 "state.enabled_masculine" = "E butsoe";
 "state.enabled_feminine" = "E butsoe";
 "state.disabled_feminine" = "E tima";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Data le bekapo";
 "settings.import" = "Kenya litlhophiso le lipuisano ho tsoa ho JSON";
 "settings.export" = "Romella litlhophiso le lipuisano ho JSON";
-"settings.export_api_key" = "Kenyelletsa le senotlolo sa API ho thomello";
+"settings.export_api_key" = "Kenyelletsa linotlolo tsa API";
 "settings.export_api_key_safe" = "Senotlolo sa API se ke ke sa kenyelletsoa. Ena ke mokhoa o sireletsehileng oa kamehla.";
 "settings.export_api_key_warning" = "Tlhokomeliso: konopo ea API e tla bolokoa e le mongolo o hlakileng faeleng ea JSON. Sireletsa faele ena 'me u se ke ua e arolelana.";
 "settings.imported" = "Litlhophiso le lipuisano li kentsoe kantle ho naha.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Bula litšoantšo tse hapiloeng";
 "capture.open_error" = "Ha e khone ho bula kapa ho fetola sephutheli sa ho nka.";
 "capture.empty" = "Ha ho litšoantšo tse nkuoeng.";
+"whats_new.automatic_light" = "Lebone le ka ikemela ho bonesa nakong ea mohala ha setšoantšo sa khamera e ka morao se fifala haholo.";
+"live_model" = "Moetso oa puisano e phelang";
+"switch_model" = "Fetola moetso";
+"model_switched" = "Moetso o fetotsoe";
+"allow_openai_search" = "Dumella OpenAI Search";
+"settings.version" = "U sebelisa mofuta oa %@.";
+"openai_api_key" = "API senotlolo (OpenAI)";
+"settings.key_use" = "Sebelisa senotlolo sena";
+"call.options" = "Litaolo tse ling tsa moqoqo";
+"release_notes" = "Proactiview joale e tšehetsa GPT-Live-1.2 ea OpenAI hammoho le Gemini 4 Live bakeng sa lipuisano tse tobileng ka lentsoe le khamera.\n\nHa linotlolo ka bobeli li bolokiloe, u ka fetola mofuta nakong ea moqoqo. Ha mokitlane oa API ho mofani oa hona joale o fela, Proactiview e fetohela mofuteng o mong ka bo eona.\n\nLiphoso likarolong tse fapaneng tsa app li lokisitsoe.";
+"welcome.description" = "Buisana ka kotloloho le Gemini 4 Live kapa GPT-Live-1.2, ebe u mamela tlhaloso ea seo khamera e se bonang.";

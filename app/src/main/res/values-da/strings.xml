@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Tal med Gemini og lad den beskrive nyttige ændringer i kameravisningen.</string>
     <string name="start_call">Start samtale</string>
-    <string name="shortcut_short">Tal med Gemini</string>
+    <string name="shortcut_short">Start samtale</string>
     <string name="settings">Indstillinger</string>
     <string name="voice_heading">Assistent-stemme</string>
     <string name="voice_button">Vælg stemme (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Tillad Google-søgning</string>
     <string name="api_settings">API nøgle</string>
     <string name="key_missing">Indtast en Gemini API-tast for at starte en samtale.</string>
-    <string name="key_field">Gemini API nøgle</string>
+    <string name="key_field">API nøgle (Gemini)</string>
     <string name="key_paste">Indsæt nøgle fra udklipsholder</string>
-    <string name="key_pasted">Nøgle indsat. Vælg Gem nøgle for at beholde den.</string>
+    <string name="key_pasted">Nøgle indsat.</string>
+    <string name="use_api_key">Brug denne nøgle</string>
     <string name="key_clipboard_error">Der er ingen API-nøgle i udklipsholderen. Kopier nøglen fra Google AI Studio og prøv igen.</string>
     <string name="key_remove">Fjern gemt nøgle</string>
     <string name="key_invalid">Indtast en gyldig Gemini API nøgle uden mellemrum.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Indstillinger gemt.</string>
     <string name="settings_save_error">Indstillingerne kunne ikke gemmes.</string>
     <string name="welcome_title">Velkommen til Proactiview</string>
-    <string name="welcome_description">Proactiview forbinder dig til Gemini 4 Live. Med Proactive Video kan Gemini tale, når den bemærker en nyttig ændring i kameravisningen, selvom du ikke har stillet et spørgsmål. Indtast din Gemini API nøgle for at komme i gang.</string>
+    <string name="welcome_description">Tal med Gemini 4 Live eller GPT-Live-1.2 i realtid, og få beskrevet det, kameraet ser.</string>
     <string name="backup_heading">Data backup</string>
     <string name="backup_notice">Du kan importere og eksportere en fil, der indeholder din samtalehistorik og appindstillinger.</string>
     <string name="backup_import">Importer historik og indstillinger</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Lav</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">Høj</string>
-    <string name="backup_include_api_key">Medtag API-nøglen</string>
+    <string name="backup_include_api_key">Medtag API-nøgler</string>
     <string name="shake_sensitivity_hide">Skjul rystefølsomhed</string>
     <string name="open_conversation">Åben samtale</string>
     <string name="call_photo">Tag billede</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Rapporten kunne ikke sendes. Tjek din forbindelse, og prøv igen.</string>
     <string name="report_unavailable">Rapportering er midlertidigt utilgængelig i denne build.</string>
     <string name="report_reason_required">Vælg en årsag.</string>
+    <string name="live_model">Model til livesamtaler</string>
+    <string name="switch_model">Skift model</string>
+    <string name="model_switched">Modellen er skiftet</string>
+    <string name="allow_openai_search">Tillad OpenAI-søgning</string>
 </resources>

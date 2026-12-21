@@ -2,7 +2,7 @@
 <resources>
     <string name="home_description">Gemini से बात करें और कैमरे के दृश्य में होने वाले ज़रूरी बदलावों का वर्णन सुनें।</string>
     <string name="start_call">बातचीत शुरू करें</string>
-    <string name="shortcut_short">Gemini से बात करें</string>
+    <string name="shortcut_short">बातचीत शुरू करें</string>
     <string name="settings">सेटिंग</string>
     <string name="voice_heading">असिस्टेंट की आवाज़</string>
     <string name="voice_button">आवाज़ चुनें ({0})</string>
@@ -16,7 +16,7 @@
     <string name="allow_google_search">Google पर खोजने की अनुमति दें</string>
     <string name="api_settings">API कुंजी</string>
     <string name="key_missing">बातचीत शुरू करने के लिए Gemini API कुंजी डालें।</string>
-    <string name="key_field">Gemini API कुंजी</string>
+    <string name="key_field">API कुंजी (Gemini)</string>
     <string name="key_paste">क्लिपबोर्ड से कुंजी चिपकाएँ</string>
     <string name="key_pasted">कुंजी चिपका दी गई है। इसे रखने के लिए कुंजी सहेजें चुनें।</string>
     <string name="key_clipboard_error">क्लिपबोर्ड में कोई API कुंजी नहीं है। Google AI Studio से कुंजी कॉपी करें और फिर कोशिश करें।</string>
@@ -100,7 +100,7 @@
     <string name="voice_saved">असिस्टेंट की आवाज़ सेव की गई।</string>
     <string name="settings_saved">सेटिंग्स सेव हो गई हैं।</string>
     <string name="welcome_title">Proactiview में आपका स्वागत है</string>
-    <string name="welcome_description">Proactiview आपको Gemini 4 Live से जोड़ता है। Proactive Video से Gemini, बिना आपके पूछे, कैमरे में दिखने वाले ज़रूरी बदलाव बता सकता है। शुरू करने के लिए Gemini API कुंजी डालें।</string>
+    <string name="welcome_description">Gemini 4 Live या GPT-Live-1.2 से लाइव बात करें और सुनें कि कैमरे में क्या दिख रहा है।</string>
     <string name="backup_heading">डेटा बैकअप</string>
     <string name="backup_notice">आप बातचीत का इतिहास और ऐप की सेटिंग वाली फ़ाइल इंपोर्ट और एक्सपोर्ट कर सकते हैं।</string>
     <string name="backup_import">इतिहास और सेटिंग इंपोर्ट करें</string>
@@ -140,7 +140,7 @@
     <string name="key_punctuation">विराम चिह्न की कुंजी</string>
     <string name="settings_unsaved">सेटिंग के बदलाव सेव करें?</string>
     <string name="settings_discard">बदलाव छोड़ें</string>
-    <string name="backup_include_api_key">API कुंजी शामिल करें</string>
+    <string name="backup_include_api_key">API कुंजियाँ शामिल करें</string>
     <string name="call_photo">फ़ोटो लें</string>
     <string name="call_photo_failed">फ़ोटो नहीं ली जा सकी।</string>
     <string name="call_shortcut_photo_global">दूसरा ऐप सक्रिय होने पर भी फ़ोटो का शॉर्टकट इस्तेमाल करें</string>
@@ -163,8 +163,8 @@
     <string name="whats_new">नया क्या है</string>
     <string name="whats_new_version">संस्करण {0} में नया क्या है</string>
     <string name="help_voice_examples">“यह कॉल खत्म करो।”&#10;“अभी फ़ोटो लो।”&#10;“जब मेरा पूरा चेहरा फ़्रेम में हो, तब फ़ोटो लो।”&#10;“स्क्रीनशॉट लो।”&#10;“स्क्रीन रोशन हो जाए तो मुझे बताओ।”&#10;“इंटरनेट पर खोजो कि ऐसी चीज़ कहाँ खरीद सकते हैं।”</string>
-    <string name="release_notes">सेटिंग में अब Google पर खोजने की अनुमति देने का विकल्प है। इसे बंद करने से नई बातचीत में जवाब जल्दी मिल सकते हैं।</string>
-    <string name="call_message">Gemini के लिए संदेश</string>
+    <string name="release_notes">Proactiview अब आवाज़ और कैमरे के साथ लाइव बातचीत के लिए Gemini 4 Live के साथ OpenAI के GPT-Live-1.2 को भी सपोर्ट करता है।&#10;&#10;दोनों कुंजियाँ सहेजने पर आप बातचीत के दौरान मॉडल बदल सकते हैं। मौजूदा सेवा के API क्रेडिट खत्म होने पर Proactiview अपने आप दूसरे मॉडल पर चला जाता है।&#10;&#10;ऐप के अलग-अलग हिस्सों में गड़बड़ियाँ ठीक की गई हैं।</string>
+    <string name="call_message">संदेश</string>
     <string name="call_message_send">भेजें</string>
     <string name="call_message_error">संदेश नहीं भेजा जा सका।</string>
     <string name="call_disable_media">माइक्रोफ़ोन और वीडियो बंद करें</string>
@@ -177,4 +177,9 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="speaker_gemini">Gemini</string>
     <string name="call_shortcut_binding">{0} ({1})</string>
+    <string name="live_model">लाइव बातचीत का मॉडल</string>
+    <string name="openai_runtime_required">Microsoft Edge WebView2 Runtime इंस्टॉल करें।</string>
+    <string name="switch_model">मॉडल बदलें</string>
+    <string name="model_switched">मॉडल बदल गया</string>
+    <string name="allow_openai_search">OpenAI पर खोजने की अनुमति दें</string>
 </resources>

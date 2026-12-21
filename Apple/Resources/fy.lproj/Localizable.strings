@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Praat mei Gemini en hear beskriuwingen fan betsjuttingsfolle feroarings yn it kameraôfbylding.";
 "home.no_key" = "Bewarje jo Gemini API-kaai earst yn Ynstellings.";
-"settings.api_key" = "Gemini API kaai";
+"settings.api_key" = "API kaai (Gemini)";
 "settings.save_key" = "Bewarje API kaai";
 "settings.key_saved" = "De API-kaai waard feilich bewarre yn Keychain.";
 "history.empty" = "Jo hawwe noch gjin bewarre konversaasjes.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Tastean Proactiview foto's ta te foegjen yn Ynstellings.";
 "call.light_disable" = "Útsette zaklamp";
 "call.light_enable" = "Skeakelje de zaklamp oan";
-"call.transcript_hide" = "Ferbergje transkripsje";
-"call.transcript_show" = "Transkripsje sjen litte";
+"call.transcript_hide" = "Ferbergje live transkripsje";
+"call.transcript_show" = "Live transkripsje sjen litte";
 "state.enabled_masculine" = "Op";
 "state.enabled_feminine" = "Op";
 "state.disabled_feminine" = "Út";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Gegevens en reservekopy";
 "settings.import" = "Ymportearje ynstellings en petearen fan JSON";
 "settings.export" = "Eksportearje ynstellings en petearen nei JSON";
-"settings.export_api_key" = "Meitsje de API-kaai yn 'e eksport";
+"settings.export_api_key" = "API-kaaien opnimme";
 "settings.export_api_key_safe" = "De API-kaai sil net opnommen wurde. Dit is de feilige standert.";
 "settings.export_api_key_warning" = "Warskôging: de API-kaai wurdt opslein as platte tekst yn it JSON-bestân. Beskermje dizze triem en diel it net.";
 "settings.imported" = "Ynstellings en konversaasjes waarden ymportearre.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Iepenje opnommen ôfbyldings";
 "capture.open_error" = "Koe de opnamemap net iepenje of feroarje.";
 "capture.empty" = "Gjin opnommen ôfbyldingen.";
+"whats_new.automatic_light" = "De bûslampe kin ûnder in petear automatysk oangean as it byld fan de efterkamera tige tsjuster wurdt.";
+"live_model" = "Model foar livepetearen";
+"switch_model" = "Wikselje fan model";
+"model_switched" = "Model wiksele";
+"allow_openai_search" = "OpenAI Search tastean";
+"settings.version" = "Jo brûke ferzje %@.";
+"openai_api_key" = "API kaai (OpenAI)";
+"settings.key_use" = "Brûk dizze kaai";
+"call.options" = "Mear konversaasjekontrôles";
+"release_notes" = "Proactiview stipet no GPT-Live-1.2 fan OpenAI neist Gemini 4 Live foar live petearen mei stim en kamera.\n\nMei beide kaaien bewarre kinst ûnder in petear fan model wikselje. As it API-tegoed by de aktive oanbieder op is, skeakelt Proactiview automatysk oer nei it oare model.\n\nFlaters yn ferskate ûnderdielen fan de app binne ferholpen.";
+"welcome.description" = "Petearje live mei Gemini 4 Live of GPT-Live-1.2 en harkje nei beskriuwingen fan wat de kamera sjocht.";

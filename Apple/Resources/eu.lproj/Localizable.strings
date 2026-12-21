@@ -6,7 +6,7 @@
 "home.subtitle" = "Gemini 4 Live";
 "home.description" = "Hitz egin Gemini-rekin eta entzun kameraren irudian aldaketa esanguratsuen deskribapenak.";
 "home.no_key" = "Gorde lehenik Gemini API gakoa Ezarpenak atalean.";
-"settings.api_key" = "Gemini API giltza";
+"settings.api_key" = "API tekla (Gemini)";
 "settings.save_key" = "Gorde API gakoa";
 "settings.key_saved" = "API gakoa modu seguruan gorde da Keychain-n.";
 "history.empty" = "Oraindik ez duzu gordetako elkarrizketarik.";
@@ -44,8 +44,8 @@
 "call.photo_permission" = "Baimendu Proactiview-i argazkiak gehitzeko ezarpenetan.";
 "call.light_disable" = "Itzali linterna";
 "call.light_enable" = "Piztu linterna";
-"call.transcript_hide" = "Ezkutatu transkripzioa";
-"call.transcript_show" = "Erakutsi transkripzioa";
+"call.transcript_hide" = "Ezkutatu zuzeneko transkripzioa";
+"call.transcript_show" = "Erakutsi zuzeneko transkripzioa";
 "state.enabled_masculine" = "On";
 "state.enabled_feminine" = "On";
 "state.disabled_feminine" = "Desaktibatuta";
@@ -114,7 +114,7 @@
 "settings.data_section" = "Datuak eta babeskopia";
 "settings.import" = "Inportatu ezarpenak eta elkarrizketak JSON-tik";
 "settings.export" = "Esportatu ezarpenak eta elkarrizketak JSON-ra";
-"settings.export_api_key" = "Sartu API gakoa esportazioan";
+"settings.export_api_key" = "Sartu API gakoak";
 "settings.export_api_key_safe" = "API gakoa ez da sartuko. Hau da lehenetsi segurua.";
 "settings.export_api_key_warning" = "Abisua: API gakoa testu arrunt gisa gordeko da JSON fitxategian. Babestu fitxategi hau eta ez partekatu.";
 "settings.imported" = "Ezarpenak eta elkarrizketak inportatu dira.";
@@ -162,3 +162,14 @@
 "home.capture_open" = "Ireki ateratako irudiak";
 "capture.open_error" = "Ezin izan da ateratze-karpeta ireki edo aldatu.";
 "capture.empty" = "Ez dago hartutako irudirik.";
+"whats_new.automatic_light" = "Linterna automatikoki piztu daiteke deian zehar, atzeko kameraren irudia oso ilun bihurtzen denean.";
+"live_model" = "Zuzeneko elkarrizketarako eredua";
+"switch_model" = "Aldatu eredua";
+"model_switched" = "Eredua aldatu da";
+"allow_openai_search" = "Baimendu OpenAI Bilaketa";
+"settings.version" = "%@ bertsioa erabiltzen ari zara.";
+"openai_api_key" = "API tekla (OpenAI)";
+"settings.key_use" = "Erabili gako hau";
+"call.options" = "Elkarrizketa-kontrol gehiago";
+"release_notes" = "Proactiview-k orain OpenAIren GPT-Live-1.2 ere onartzen du, Gemini 4 Live-rekin batera, ahotsez eta kameraz zuzenean hitz egiteko.\n\nBi gakoak gordeta badituzu, elkarrizketan zehar eredua alda dezakezu. Uneko hornitzailearen API kreditua agortzen denean, Proactiview automatikoki aldatzen da beste eredura.\n\nAplikazioko hainbat akats konpondu dira.";
+"welcome.description" = "Hitz egin zuzenean Gemini 4 Live edo GPT-Live-1.2-rekin eta entzun kamerak ikusten duenaren deskribapena.";

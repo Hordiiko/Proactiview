@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini waliin haasa\'aatii jijjiirama faayidaa qabu ilaalcha kaameraa keessatti haa ibsu.</string>
     <string name="start_call">Haasaa jalqabi</string>
-    <string name="shortcut_short">Gemini waliin haasa\'aa</string>
+    <string name="shortcut_short">Haasaa jalqabi</string>
     <string name="settings">Sajoo</string>
     <string name="voice_heading">Sagalee gargaaraa</string>
     <string name="voice_button">Sagalee filadhu (%1$s) .</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Google Search hayyamaa</string>
     <string name="api_settings">Furtuu API</string>
     <string name="key_missing">Haasaa jalqabuuf furtuu Gemini API galchi.</string>
-    <string name="key_field">Gemini Furtuu API</string>
+    <string name="key_field">Furtuu API (Gemini)</string>
     <string name="key_paste">Furtuun gabatee kiliippii irraa maxxansi</string>
-    <string name="key_pasted">Furtuun maxxaneera. Furtuu Save filadhu, akka itti fufuuf.</string>
+    <string name="key_pasted">Furtuun maxxaneera.</string>
+    <string name="use_api_key">Furtuu kana fayyadami</string>
     <string name="key_clipboard_error">Furtuu API kiliipboordii keessa hin jiru. Furtuu Google AI Studio irraa waraabii irra deebi\'ii yaali.</string>
     <string name="key_remove">Furtuu qusatame haqi</string>
     <string name="key_invalid">Furtuu Gemini API sirrii ta\'e bakka hin qabne galchi.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Sajoo qusatameera.</string>
     <string name="settings_save_error">Sajoo qusachuu hin dandeenye.</string>
     <string name="welcome_title">Baga gara Proactiview dhuftan</string>
-    <string name="welcome_description">Proactiview Gemini 4 Live waliin isin wal qunnamsiisa. Proactive Video waliin, Gemini gaaffii yoo hin gaafatin illee jijjiirama faayidaa qabu ilaalcha kaameraa irratti yeroo hubatu dubbachuu danda\'a. Jalqabuuf furtuu Gemini API kee galchi.</string>
+    <string name="welcome_description">Gemini 4 Live yookaan GPT-Live-1.2 waliin kallattiin haasa’i, ibsa waan kaameraan argus dhaggeeffadhu.</string>
     <string name="backup_heading">Duubdeebii deetaa</string>
     <string name="backup_notice">Faayila seenaa haasawa keessanii fi qindaa\'inoota appii keessanii of keessaa qabu galchuu fi erguu dandeessu.</string>
     <string name="backup_import">Seenaa fi qindaa\'inoota galchi</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Gadi bu\'aa</string>
     <string name="shake_sensitivity_standard">Sadarkaa</string>
     <string name="shake_sensitivity_high">Ol aanaa</string>
-    <string name="backup_include_api_key">Furtuu API dabalatee</string>
+    <string name="backup_include_api_key">Furtuuwwan API dabali</string>
     <string name="shake_sensitivity_hide">Miira raafamuu dhoksuu</string>
     <string name="open_conversation">Haasawa banaa</string>
     <string name="call_photo">Suuraa ka\'aa</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Gabaasni ergamuu hin dandeenye. Walitti hidhamiinsa kee ilaalii irra deebi\'ii yaali.</string>
     <string name="report_unavailable">Ijaarsa kana keessatti yeroodhaaf gabaasni hin argamu.</string>
     <string name="report_reason_required">Sababa filadhu.</string>
+    <string name="live_model">Moodeela haasawa kallattii</string>
+    <string name="switch_model">Moodeela jijjiiri</string>
+    <string name="model_switched">Moodeelli jijjiirame</string>
+    <string name="allow_openai_search">OpenAI Search hayyamaa</string>
 </resources>

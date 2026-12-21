@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Tosa við Gemini og lat hann lýsa gagnligar broytingar í myndatólsvísingini.</string>
     <string name="start_call">Byrja samrøðu</string>
-    <string name="shortcut_short">Tosa við Gemini</string>
+    <string name="shortcut_short">Byrja samrøðu</string>
     <string name="settings">Innstillingar</string>
     <string name="voice_heading">Hjálparrødd</string>
     <string name="voice_button">Vel rødd (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Loyv Google leitan</string>
     <string name="api_settings">API lykil</string>
     <string name="key_missing">Skriva ein Gemini API lykil fyri at byrja eina samrøðu.</string>
-    <string name="key_field">Gemini API lykil</string>
+    <string name="key_field">API lykil (Gemini)</string>
     <string name="key_paste">Líma lykil inn frá útklippiborði</string>
-    <string name="key_pasted">Lykil límaður. Vel Goym knøttin fyri at varðveita hann.</string>
+    <string name="key_pasted">Lykil límaður.</string>
+    <string name="use_api_key">Brúka henda lykilin</string>
     <string name="key_clipboard_error">Tað er eingin API lykil í klippiborðinum. Avrita lykilin frá Google AI Studio og royn aftur.</string>
     <string name="key_remove">Strika goymdan lykil</string>
     <string name="key_invalid">Skriva ein gyldugan Gemini API lykil uttan millumrúm.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Innstillingar goymdar.</string>
     <string name="settings_save_error">Kundi ikki goyma innstillingar.</string>
     <string name="welcome_title">Vælkomin til Proactiview</string>
-    <string name="welcome_description">Proactiview knýtir teg til Gemini 4 Live. Við Proactive Video kann Gemini tosa, tá tað merkir eina gagnliga broyting í myndatólsvísingini, sjálvt um tú ikki hevur sett ein spurning. Skriva tín Gemini API lykil fyri at byrja.</string>
+    <string name="welcome_description">Tosa beinleiðis við Gemini 4 Live ella GPT-Live-1.2 og hoyr lýsingar av tí, sum myndatólið sær.</string>
     <string name="backup_heading">Dátubackup</string>
     <string name="backup_notice">Tú kanst innflyta og útflyta eina fílu, sum inniheldur tína samrøðusøgu og appinnstillingar.</string>
     <string name="backup_import">Innflyt søgu og innstillingar</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Lágur</string>
     <string name="shake_sensitivity_standard">Støði</string>
     <string name="shake_sensitivity_high">Høgt</string>
-    <string name="backup_include_api_key">Hav API lykilin við</string>
+    <string name="backup_include_api_key">Tak API-lyklar við</string>
     <string name="shake_sensitivity_hide">Fjal ristingarviðkvæmi</string>
     <string name="open_conversation">Opin samrøða</string>
     <string name="call_photo">Tak mynd</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Frágreiðingin kundi ikki sendast. Kanna títt samband og royn aftur.</string>
     <string name="report_unavailable">Fráboðan er fyribils ikki tøk í hesi byggingini.</string>
     <string name="report_reason_required">Vel eina orsøk.</string>
+    <string name="live_model">Model til beinleiðis samrøður</string>
+    <string name="switch_model">Skift modell</string>
+    <string name="model_switched">Modellið er skift</string>
+    <string name="allow_openai_search">Loyv OpenAI leitan</string>
 </resources>

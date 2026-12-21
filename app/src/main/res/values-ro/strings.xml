@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Discutați cu Gemini și lăsați-l să descrie modificări utile în vizualizarea camerei.</string>
     <string name="start_call">Începe conversația</string>
-    <string name="shortcut_short">Vorbește cu Gemini</string>
+    <string name="shortcut_short">Începe conversația</string>
     <string name="settings">Setări</string>
     <string name="voice_heading">Vocea asistentului</string>
     <string name="voice_button">Alegeți vocea (%1$s)</string>
@@ -13,9 +13,10 @@
     <string name="allow_google_search">Permite căutarea Google</string>
     <string name="api_settings">Cheie API</string>
     <string name="key_missing">Introduceți o cheie Gemini API pentru a începe o conversație.</string>
-    <string name="key_field">Gemini API cheie</string>
+    <string name="key_field">Cheie API (Gemini)</string>
     <string name="key_paste">Lipiți tasta din clipboard</string>
-    <string name="key_pasted">Cheia lipită. Selectați tasta Salvare pentru a o păstra.</string>
+    <string name="key_pasted">Cheia lipită.</string>
+    <string name="use_api_key">Folosește această cheie</string>
     <string name="key_clipboard_error">Nu există nicio cheie API în clipboard. Copiați cheia de pe Google AI Studio și încercați din nou.</string>
     <string name="key_remove">Eliminați cheia salvată</string>
     <string name="key_invalid">Introduceți o cheie Gemini API validă fără spații.</string>
@@ -80,7 +81,7 @@
     <string name="settings_saved">Setările au fost salvate.</string>
     <string name="settings_save_error">Nu s-au putut salva setările.</string>
     <string name="welcome_title">Bine ați venit la Proactiview</string>
-    <string name="welcome_description">Proactiview vă conectează la Gemini 4 Live. Cu Proactive Video, Gemini poate vorbi atunci când observă o schimbare utilă în vizualizarea camerei, chiar dacă nu ați pus o întrebare. Introduceți cheia Gemini API pentru a începe.</string>
+    <string name="welcome_description">Vorbește în timp real cu Gemini 4 Live sau GPT-Live-1.2 și ascultă descrieri ale lucrurilor pe care le vede camera.</string>
     <string name="backup_heading">Backup de date</string>
     <string name="backup_notice">Puteți importa și exporta un fișier care conține istoricul conversațiilor și setările aplicației.</string>
     <string name="backup_import">Import istoric și setări</string>
@@ -110,7 +111,7 @@
     <string name="shake_sensitivity_low">Scăzut</string>
     <string name="shake_sensitivity_standard">Standard</string>
     <string name="shake_sensitivity_high">Ridicat</string>
-    <string name="backup_include_api_key">Includeți cheia API</string>
+    <string name="backup_include_api_key">Include cheile API</string>
     <string name="shake_sensitivity_hide">Ascundeți sensibilitatea la agitare</string>
     <string name="open_conversation">Deschide conversația</string>
     <string name="call_photo">Faceți o fotografie</string>
@@ -155,4 +156,8 @@
     <string name="report_error">Raportul nu a putut fi trimis. Verificați conexiunea și încercați din nou.</string>
     <string name="report_unavailable">Raportarea este temporar indisponibilă în această versiune.</string>
     <string name="report_reason_required">Alege un motiv.</string>
+    <string name="live_model">Model pentru conversații în direct</string>
+    <string name="switch_model">Schimbă modelul</string>
+    <string name="model_switched">Modelul a fost schimbat</string>
+    <string name="allow_openai_search">Permite căutarea OpenAI</string>
 </resources>

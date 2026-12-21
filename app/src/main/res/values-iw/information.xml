@@ -11,7 +11,7 @@
     <string name="help_voice">פקודות קוליות במהלך שיחה</string>
     <string name="help_voice_examples">“סיים את השיחה.”\n“צלם עכשיו.”\n“צלם כשכל הפנים שלי בתמונה.”\n“צלם את המסך.”\n“תגיד לי כשהמסך נדלק.”\n“חפש באינטרנט איפה אפשר לקנות משהו כזה.”</string>
     <string name="help_voice_light">\"תדליק את הפנס.\"\n\"תכבה את הפנס.\"</string>
-    <string name="release_notes">ההגדרות נשמרות אוטומטית. אפשר לפתוח תמונות שצולמו ממסך הבית.</string>
+    <string name="release_notes">Proactiview תומכת עכשיו ב־GPT-Live-1.2 של OpenAI לצד Gemini 4 Live לשיחות בזמן אמת עם קול ומצלמה.\n\nלאחר שמירת שני המפתחות אפשר להחליף מודל במהלך שיחה. כאשר יתרת ה־API של הספק הנוכחי נגמרת, Proactiview עובר אוטומטית למודל השני.\n\nתיקוני באגים בחלקים שונים של האפליקציה.</string>
     <string name="call_message_open">כתוב הודעה</string>
     <string name="call_message">הודעה ל-Gemini</string>
     <string name="call_message_send">לִשְׁלוֹחַ</string>
