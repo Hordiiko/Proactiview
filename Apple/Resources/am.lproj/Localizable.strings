@@ -171,5 +171,15 @@
 "openai_api_key" = "API ቁልፍ (OpenAI)";
 "settings.key_use" = "ይህን ቁልፍ ተጠቀም";
 "call.options" = "ተጨማሪ የውይይት መቆጣጠሪያዎች";
-"release_notes" = "Proactiview አሁን ከGemini 4 Live በተጨማሪ የOpenAI GPT-Live-1.2ን ለቀጥታ የድምፅና የካሜራ ውይይቶች ይደግፋል።\n\nሁለቱም ቁልፎች ከተቀመጡ በንግግር ላይ ሞዴሉን መቀየር ይችላሉ። የአሁኑ አቅራቢ የAPI ክሬዲት ሲያልቅ Proactiview በራሱ ወደ ሌላው ሞዴል ይቀየራል።\n\nበመተግበሪያው ውስጥ ያሉ ስህተቶች ተስተካክለዋል።";
+"release_notes" = "ተጨማሪ የማስተጋባት ጥበቃ — ተጨማሪ የውይይት መቆጣጠሪያዎች\nበGoogle AI Studio ውስጥ የብድር ቀሪ ሒሳብን ያረጋግጡ\nበOpenAI Platform ውስጥ የብድር ቀሪ ሒሳብን ያረጋግጡ";
 "welcome.description" = "ከGemini 4 Live ወይም GPT-Live-1.2 ጋር በቀጥታ ይነጋገሩ፣ ካሜራው የሚያየውንም መግለጫ ያዳምጡ።";
+"call.toggle_microphone" = "ማይክሮፎን ድምጸ-ከል አድርግ / የማይክሮፎን ድምጸ-ከል አንሳ";
+"call.toggle_camera" = "ካሜራውን ያብሩ / ካሜራውን ያጥፉ";
+"call.toggle_light" = "የባትሪ ብርሃን ቀያይር";
+"call.send_shortcut_message" = "የተዘጋጀ መልእክት ይላኩ";
+"call.shortcut_unavailable" = "ይህ እርምጃ አሁን አይገኝም።";
+"settings.call_shortcut" = "የጥሪ አቋራጭ";
+"settings.call_shortcut_one" = "የጥሪ አቋራጭ 1";
+"settings.call_shortcut_two" = "የጥሪ አቋራጭ 2";
+"settings.run_call_shortcut" = "የጥሪ አቋራጭ";
+"release_notes_ios" = "iPhone, iPad — የጥሪ አቋራጭ 1, 2";

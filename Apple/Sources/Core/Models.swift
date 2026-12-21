@@ -44,6 +44,13 @@ struct Conversation: Codable, Equatable, Identifiable, Sendable {
 }
 
 struct PortableSettings: Codable, Equatable, Sendable {
+    struct CallShortcuts: Codable, Equatable, Sendable {
+        var firstAction: String
+        var secondAction: String
+        var firstMessage: String
+        var secondMessage: String
+    }
+
     var apiKey: String?
     var openAiApiKey: String?
     var liveProvider: String?
@@ -55,6 +62,7 @@ struct PortableSettings: Codable, Equatable, Sendable {
     var echoProtection: Bool?
     var allowGoogleSearch: Bool?
     var prompts: [String: String]?
+    var callShortcutsMobile: CallShortcuts?
 
     init(
         apiKey: String? = nil,
@@ -67,7 +75,8 @@ struct PortableSettings: Codable, Equatable, Sendable {
         openAiApiKey: String? = nil,
         liveProvider: String? = nil,
         openAiVoice: String? = nil,
-        allowOpenAiSearch: Bool? = nil
+        allowOpenAiSearch: Bool? = nil,
+        callShortcutsMobile: CallShortcuts? = nil
     ) {
         self.apiKey = apiKey
         self.openAiApiKey = openAiApiKey
@@ -80,6 +89,7 @@ struct PortableSettings: Codable, Equatable, Sendable {
         self.echoProtection = echoProtection
         self.allowGoogleSearch = allowGoogleSearch
         self.prompts = prompts
+        self.callShortcutsMobile = callShortcutsMobile
     }
 }
 

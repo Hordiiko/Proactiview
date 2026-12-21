@@ -11,5 +11,6 @@
     <item type="id" name="call_option_screen" />
     <item type="id" name="call_option_message" />
     <item type="id" name="call_option_model" />
+    <item type="id" name="call_option_echo_protection" />
     <item type="id" name="report_response" />
 </resources>

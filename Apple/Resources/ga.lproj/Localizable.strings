@@ -171,5 +171,15 @@
 "openai_api_key" = "API eochair (OpenAI)";
 "settings.key_use" = "Úsáid an eochair seo";
 "call.options" = "Tuilleadh rialuithe comhrá";
-"release_notes" = "Tacaíonn Proactiview anois le GPT-Live-1.2 ó OpenAI chomh maith le Gemini 4 Live do chomhráite beo le guth agus ceamara.\n\nMá shábhálann tú an dá eochair, is féidir an tsamhail a athrú le linn comhrá. Nuair a ídítear creidmheas API an tsoláthraí reatha, aistríonn Proactiview go huathoibríoch chuig an tsamhail eile.\n\nCeartaíodh fabhtanna ar fud an aip.";
+"release_notes" = "Cosaint macalla breise — Tuilleadh rialuithe comhrá\nSeiceáil an t-iarmhéid creidmheasa i Google AI Studio\nSeiceáil an t-iarmhéid creidmheasa i OpenAI Platform";
 "welcome.description" = "Labhair beo le Gemini 4 Live nó GPT-Live-1.2 agus éist le cur síos ar a bhfeiceann an ceamara.";
+"call.toggle_microphone" = "Balbhaigh micreafón / Díbhalbhaigh micreafón";
+"call.toggle_camera" = "Cuir an ceamara ar siúl / Múch an ceamara";
+"call.toggle_light" = "Scoránaigh flashlight";
+"call.send_shortcut_message" = "Seol teachtaireacht réamhsocraithe";
+"call.shortcut_unavailable" = "Níl an gníomh seo ar fáil faoi láthair.";
+"settings.call_shortcut" = "Aicearra comhrá";
+"settings.call_shortcut_one" = "Aicearra comhrá 1";
+"settings.call_shortcut_two" = "Aicearra comhrá 2";
+"settings.run_call_shortcut" = "Aicearra comhrá";
+"release_notes_ios" = "iPhone, iPad — Aicearra comhrá 1, 2";

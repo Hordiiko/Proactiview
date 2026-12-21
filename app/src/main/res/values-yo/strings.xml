@@ -160,4 +160,12 @@
     <string name="switch_model">Yí àwòṣe padà</string>
     <string name="model_switched">A ti yí àwòṣe padà</string>
     <string name="allow_openai_search">Gba ìwádìí OpenAI láàyè</string>
+    <string name="call_volume_up_hold">Tẹ bọ́tìnì gbígbé ohùn sókè mọ́lẹ̀</string>
+    <string name="call_volume_down_hold">Tẹ bọ́tìnì dídín ohùn kù mọ́lẹ̀</string>
+    <string name="call_send_shortcut_message">Fi ìfiránṣẹ́ tí a ti pèsè ránṣẹ́</string>
+    <string name="call_toggle_microphone">Pa gbohungbohun dakẹ / Tan gbohungbohun padà</string>
+    <string name="call_toggle_camera">Tan kamẹra / Pa kamẹra kuro</string>
+    <string name="call_capture_view">Ya fọto / sikirinifoto</string>
+    <string name="call_control_on">Tan-an</string>
+    <string name="call_control_off">Paa</string>
 </resources>

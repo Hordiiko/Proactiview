@@ -160,4 +160,12 @@
     <string name="switch_model">मॉडल बदलें</string>
     <string name="model_switched">मॉडल बदल गया</string>
     <string name="allow_openai_search">OpenAI पर खोजने की अनुमति दें</string>
+    <string name="call_volume_up_hold">आवाज़ बढ़ाने वाला बटन दबाकर रखें</string>
+    <string name="call_volume_down_hold">आवाज़ घटाने वाला बटन दबाकर रखें</string>
+    <string name="call_send_shortcut_message">पहले से लिखा संदेश भेजें</string>
+    <string name="call_toggle_microphone">माइक्रोफ़ोन म्यूट करें / माइक्रोफ़ोन अनम्यूट करें</string>
+    <string name="call_toggle_camera">कैमरा चालू करें / कैमरा बंद करें</string>
+    <string name="call_capture_view">फ़ोटो लें / स्क्रीनशॉट</string>
+    <string name="call_control_on">लाइट चालू है।</string>
+    <string name="call_control_off">लाइट बंद है।</string>
 </resources>

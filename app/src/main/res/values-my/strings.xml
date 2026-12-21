@@ -160,4 +160,12 @@
     <string name="switch_model">မော်ဒယ်ပြောင်းရန်</string>
     <string name="model_switched">မော်ဒယ်ကို ပြောင်းပြီးပါပြီ</string>
     <string name="allow_openai_search">OpenAI Search ကို ခွင့်ပြုပါ။</string>
+    <string name="call_volume_up_hold">အသံတိုးခလုတ်ကို ဖိထားပါ</string>
+    <string name="call_volume_down_hold">အသံလျှော့ခလုတ်ကို ဖိထားပါ</string>
+    <string name="call_send_shortcut_message">ကြိုရေးထားသော မက်ဆေ့ချ်ကို ပို့ပါ</string>
+    <string name="call_toggle_microphone">မိုက်ခရိုဖုန်းကို အသံတိတ်ပါ။ / မိုက်ခရိုဖုန်းကို အသံပြန်ဖွင့်ပါ။</string>
+    <string name="call_toggle_camera">ကင်မရာကိုဖွင့်ပါ။ / ကင်မရာကို ပိတ်ပါ။</string>
+    <string name="call_capture_view">ဓာတ်ပုံရိုက်ပါ။ / စခရင်ရှော့</string>
+    <string name="call_control_on">ဂရန်</string>
+    <string name="call_control_off">ပိတ်သည်။</string>
 </resources>

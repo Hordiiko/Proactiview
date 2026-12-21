@@ -160,4 +160,12 @@
     <string name="switch_model">切換模型</string>
     <string name="model_switched">已切換模型</string>
     <string name="allow_openai_search">允許 OpenAI 搜尋</string>
+    <string name="call_volume_up_hold">長按音量增加鍵</string>
+    <string name="call_volume_down_hold">長按音量降低鍵</string>
+    <string name="call_send_shortcut_message">傳送預設訊息</string>
+    <string name="call_toggle_microphone">麥克風靜音 / 取消麥克風靜音</string>
+    <string name="call_toggle_camera">開啟相機 / 關閉相機</string>
+    <string name="call_capture_view">拍照 / 螢幕截圖</string>
+    <string name="call_control_on">在</string>
+    <string name="call_control_off">離開</string>
 </resources>

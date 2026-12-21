@@ -160,4 +160,12 @@
     <string name="switch_model">Ndërro modelin</string>
     <string name="model_switched">Modeli u ndërrua</string>
     <string name="allow_openai_search">Lejo Kërkimin në OpenAI</string>
+    <string name="call_volume_up_hold">Mbaj shtypur butonin e ngritjes së volumit</string>
+    <string name="call_volume_down_hold">Mbaj shtypur butonin e uljes së volumit</string>
+    <string name="call_send_shortcut_message">Dërgo një mesazh të përgatitur</string>
+    <string name="call_toggle_microphone">Çaktivizo mikrofonin / Riaktivizo mikrofonin</string>
+    <string name="call_toggle_camera">Aktivizo kamerën / Fike kamerën</string>
+    <string name="call_capture_view">Bëj foto / pamje nga ekrani</string>
+    <string name="call_control_on">Aktiv</string>
+    <string name="call_control_off">Joaktiv</string>
 </resources>

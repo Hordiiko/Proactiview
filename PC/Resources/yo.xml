@@ -166,7 +166,7 @@
     <string name="whats_new">Kini tuntun</string>
     <string name="whats_new_version">Kini tuntun ni {0}</string>
     <string name="help_voice_examples">"Pari ipe yii."&#10;"Ya fọto ni bayi."&#10;“Ya fọ́tò nígbà tí gbogbo ojú mi bá hàn nínú àwòrán.”&#10;"Ya sikirinifoto."&#10;"Sọ fun mi nigbati iboju ba tan."&#10;"Ṣawari aaye ayelujara fun ibiti mo ti le ra nkan bii eyi."</string>
-    <string name="release_notes">Proactiview ti ń ṣe àtìlẹ́yìn fún GPT-Live-1.2 ti OpenAI pẹ̀lú Gemini 4 Live fún ìjíròrò lójú ẹsẹ̀ pẹ̀lú ohùn àti kámẹ́rà.&#10;&#10;Tí o bá fi kọ́kọ́rọ́ méjèèjì pamọ́, o lè yí àwòṣe padà ní àárín ìjíròrò. Nígbà tí owó API ọ̀dọ̀ olùpèsè tí o ń lò bá tán, Proactiview yóò yí padà sí àwòṣe kejì fúnra rẹ̀.&#10;&#10;A ti tún àṣìṣe ṣe ní oríṣiríṣi apá ohun èlò náà.</string>
+    <string name="release_notes">Idaabobo iwoyi afikun — Awọn iṣakoso ibaraẹnisọrọ diẹ sii&#10;Ṣayẹwo iwọntunwọnsi kirẹditi ni Google AI Studio&#10;Ṣayẹwo iwọntunwọnsi kirẹditi ni OpenAI Platform</string>
     <string name="call_message">Ìfiránṣẹ́</string>
     <string name="call_message_send">Firanṣẹ</string>
     <string name="call_message_error">A ko le fi ifiranṣẹ ranṣẹ.</string>

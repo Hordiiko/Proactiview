@@ -171,5 +171,15 @@
 "openai_api_key" = "API llave (OpenAI)";
 "settings.key_use" = "Kay kichanata llamk’achiy";
 "call.options" = "Aswan rimanakuy kamachiy";
-"release_notes" = "Proactiview kunan OpenAI nisqapa GPT-Live-1.2 modelontapas llamk’achin Gemini 4 Live nisqawan kuska, kunkawan camarawan kikin pachapi rimanapaq.\n\nIskay kichanata waqaychaspaqa rimachkaspayki modelota tikrayta atinki. Llamkachisqa quqpa API qullqin tukukuptin, Proactiview kikinmanta huk modeloman tikran.\n\nApp nisqapa imaymana pantayninkuna allinchakun.";
+"release_notes" = "Yapa eco hark’ay — Aswan rimanakuy kamachiy\nGoogle AI Studio nisqapi qullqimanta qullqita qhaway\nOpenAI Platform nisqapi qullqimanta qullqita qhaway";
 "welcome.description" = "Gemini 4 Live utaq GPT-Live-1.2 nisqawan kikin pachapi rimay, hinaspa imatachus cámara rikun chaypa willakuyninta uyariy.";
+"call.toggle_microphone" = "Micrófono upallachiy / Micrófonota mana upallachiy";
+"call.toggle_camera" = "Camarata llank’achiy / Camarata wañuchiy";
+"call.toggle_light" = "Linterna cambiay";
+"call.send_shortcut_message" = "Wakichisqa willayta apachiy";
+"call.shortcut_unavailable" = "Kay ruwayqa kunanpachaqa manan kanchu.";
+"settings.call_shortcut" = "Rimaypa ñan uchuynin";
+"settings.call_shortcut_one" = "Rimaypa ñan uchuynin 1";
+"settings.call_shortcut_two" = "Rimaypa ñan uchuynin 2";
+"settings.run_call_shortcut" = "Rimaypa ñan uchuynin";
+"release_notes_ios" = "iPhone, iPad — Rimaypa ñan uchuynin 1, 2";

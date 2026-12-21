@@ -11,7 +11,7 @@
     <string name="help_voice">Äänikomennot puhelun aikana</string>
     <string name="help_voice_examples">”Lopeta puhelu.”\n”Ota kuva nyt.”\n”Ota kuva, kun koko kasvoni näkyvät kuvassa.”\n”Ota kuvakaappaus.”\n”Kerro, kun näyttö syttyy.”\n”Etsi netistä, mistä voisin ostaa jotain tällaista.”</string>
     <string name="help_voice_light">\"Kytke taskulamppu päälle.\"\n\"Sammuta taskulamppu.\"</string>
-    <string name="release_notes">Proactiview tukee nyt Gemini 4 Liven lisäksi OpenAI:n GPT-Live-1.2:ta reaaliaikaisissa ääni- ja kamerakeskusteluissa.\n\nKun molemmat avaimet on tallennettu, voit vaihtaa mallia kesken puhelun. Kun nykyisen palveluntarjoajan API-saldo loppuu, Proactiview vaihtaa automaattisesti toiseen malliin.\n\nVirhekorjauksia sovelluksen eri osiin.</string>
+    <string name="release_notes">Pidä äänenvoimakkuuden lisäyspainiketta painettuna — Ota valokuva / kuvakaappaus\nPidä äänenvoimakkuuden vähennyspainiketta painettuna — Lopeta keskustelu\n\nYlimääräinen kaikusuojaus — Lisää keskustelun ohjausta\nTarkista luottosaldo muodossa Google AI Studio\nTarkista luottosaldo muodossa OpenAI Platform</string>
     <string name="call_message_open">Kirjoita viesti</string>
     <string name="call_message">Viesti numeroon Gemini</string>
     <string name="call_message_send">Lähetä</string>

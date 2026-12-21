@@ -171,5 +171,15 @@
 "openai_api_key" = "Urufunguzo rwa API (OpenAI)";
 "settings.key_use" = "Koresha uru rufunguzo";
 "call.options" = "Ibiganiro byinshi bigenzura";
-"release_notes" = "Proactiview ubu ishyigikira GPT-Live-1.2 ya OpenAI hiyongereyeho Gemini 4 Live mu biganiro ako kanya hakoreshejwe ijwi na kamera.\n\nNiba wabitse imfunguzo zombi, ushobora guhindura icyitegererezo mu kiganiro. Iyo inguzanyo ya API y'utanga serivisi iri gukoreshwa irangiye, Proactiview ihita yimukira ku kindi cyitegererezo.\n\nAmakosa mu bice bitandukanye bya porogaramu yakosowe.";
+"release_notes" = "Kurinda echo birenze — Ibiganiro byinshi bigenzura\nReba amafaranga asigaye muri Google AI Studio\nReba amafaranga asigaye muri OpenAI Platform";
 "welcome.description" = "Ganira ako kanya na Gemini 4 Live cyangwa GPT-Live-1.2 maze wumve ibisobanuro by'ibyo kamera ibona.";
+"call.toggle_microphone" = "Zimya mikoro / Ongera ufungure mikoro";
+"call.toggle_camera" = "Fungura kamera / Zimya kamera";
+"call.toggle_light" = "Koresha amatara";
+"call.send_shortcut_message" = "Ohereza ubutumwa bwateguwe";
+"call.shortcut_unavailable" = "Iki gikorwa ntikiboneka nonaha.";
+"settings.call_shortcut" = "Inzira y’ubusamo y’ikiganiro";
+"settings.call_shortcut_one" = "Inzira y’ubusamo y’ikiganiro 1";
+"settings.call_shortcut_two" = "Inzira y’ubusamo y’ikiganiro 2";
+"settings.run_call_shortcut" = "Inzira y’ubusamo y’ikiganiro";
+"release_notes_ios" = "iPhone, iPad — Inzira y’ubusamo y’ikiganiro 1, 2";

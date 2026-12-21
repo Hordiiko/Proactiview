@@ -48,6 +48,7 @@ internal sealed class LiveCall
     private bool enableVideoCue;
     private bool findingCameras;
     private bool savingPhoto;
+    private volatile bool echoProtection;
     private MediaState? pausedMedia;
 
     public event Action? Changed;
@@ -58,6 +59,11 @@ internal sealed class LiveCall
 
     public Conversation Conversation { get; private set; }
     public bool HasMicrophoneError { get; private set; }
+    public bool EchoProtection
+    {
+        get => echoProtection;
+        set => echoProtection = value;
+    }
     public string? VideoError { get; private set; }
     public bool MicrophoneEnabled { get; private set; } = true;
     public bool CameraEnabled => videoSource == VideoSource.Camera;
@@ -75,6 +81,7 @@ internal sealed class LiveCall
         this.dispatcher = dispatcher;
         this.store = store;
         this.settings = settings;
+        echoProtection = settings.EchoProtection;
         this.apiKey = settings.UsesOpenAi ? "" : apiKey;
         strings = new Strings(settings.Language);
         this.output = output;
@@ -228,7 +235,7 @@ internal sealed class LiveCall
         var device = new WaveInEvent { DeviceNumber = -1, WaveFormat = new WaveFormat(16_000, 16, 1), BufferMilliseconds = 40 };
         device.DataAvailable += (_, args) =>
         {
-            if (!settings.EchoProtection || !output.IsSpeaking)
+            if (!echoProtection || !output.IsSpeaking)
                 live.SendAudio(token, args.Buffer.AsSpan(0, args.BytesRecorded));
         };
         device.RecordingStopped += (_, args) =>

@@ -171,5 +171,15 @@
 "openai_api_key" = "API kaliti (OpenAI)";
 "settings.key_use" = "Bu kalitdan foydalanish";
 "call.options" = "Koʻproq suhbat boshqaruvlari";
-"release_notes" = "Proactiview endi ovoz va kamera orqali jonli suhbat uchun Gemini 4 Live bilan birga OpenAI GPT-Live-1.2 modelini ham qoʻllab-quvvatlaydi.\n\nIkkala kalit saqlangan boʻlsa, suhbat davomida modelni almashtirishingiz mumkin. Faol provayderdagi API mablagʻi tugaganda, Proactiview avtomatik ravishda boshqa modelga oʻtadi.\n\nIlovaning turli qismlaridagi xatolar tuzatildi.";
+"release_notes" = "Qo'shimcha aks sado himoyasi — Koʻproq suhbat boshqaruvlari\nGoogle AI Studio kredit balansini tekshiring\nOpenAI Platform kredit balansini tekshiring";
 "welcome.description" = "Gemini 4 Live yoki GPT-Live-1.2 bilan jonli suhbatlashing va kamera koʻrayotgan narsalar tavsifini tinglang.";
+"call.toggle_microphone" = "Mikrofon ovozini o'chirish / Mikrofon ovozini yoqish";
+"call.toggle_camera" = "Kamerani yoqing / Kamerani o'chiring";
+"call.toggle_light" = "Chiroqni yoqish yoki o‘chirish";
+"call.send_shortcut_message" = "Oldindan yozilgan xabarni yuboring";
+"call.shortcut_unavailable" = "Bu amal hozirda mavjud emas.";
+"settings.call_shortcut" = "Suhbat yorligʻi";
+"settings.call_shortcut_one" = "Suhbat yorligʻi 1";
+"settings.call_shortcut_two" = "Suhbat yorligʻi 2";
+"settings.run_call_shortcut" = "Suhbat yorligʻi";
+"release_notes_ios" = "iPhone, iPad — Suhbat yorligʻi 1, 2";

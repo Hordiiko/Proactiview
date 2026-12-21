@@ -160,4 +160,12 @@
     <string name="switch_model">Soppi model bi</string>
     <string name="model_switched">Model bi soppeeku na</string>
     <string name="allow_openai_search">Nangu seetug OpenAI</string>
+    <string name="call_volume_up_hold">Bës te téye butoŋu yokk baat bi</string>
+    <string name="call_volume_down_hold">Bës te téye butoŋu wàññi baat bi</string>
+    <string name="call_send_shortcut_message">Yónnee bataaxal bu ñu waajal</string>
+    <string name="call_toggle_microphone">Tëjal mikro bi / Ubbiwaat mikro bi</string>
+    <string name="call_toggle_camera">Taalal kamera bi / Fatt kamera bi</string>
+    <string name="call_capture_view">Defal nataal / nataalu ekraŋ</string>
+    <string name="call_control_on">Ci kaw</string>
+    <string name="call_control_off">Dinaa</string>
 </resources>

@@ -160,4 +160,12 @@
     <string name="switch_model">Trocar de modelo</string>
     <string name="model_switched">Modelo trocado</string>
     <string name="allow_openai_search">Permitir pesquisas no OpenAI</string>
+    <string name="call_volume_up_hold">Pressione e segure o botão de aumentar o volume</string>
+    <string name="call_volume_down_hold">Pressione e segure o botão de diminuir o volume</string>
+    <string name="call_send_shortcut_message">Enviar mensagem predefinida</string>
+    <string name="call_toggle_microphone">Silenciar microfone / Ativar microfone</string>
+    <string name="call_toggle_camera">Ativar câmera / Desativar câmera</string>
+    <string name="call_capture_view">Tirar foto / captura de tela</string>
+    <string name="call_control_on">Luz acesa.</string>
+    <string name="call_control_off">Luz apagada.</string>
 </resources>

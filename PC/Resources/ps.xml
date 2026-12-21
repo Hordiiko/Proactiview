@@ -166,7 +166,7 @@
     <string name="whats_new">څه نوي دي</string>
     <string name="whats_new_version">په {0} کې څه نوي دي</string>
     <string name="help_voice_examples">"دا کال پای ته ورسوئ."&#10;"اوس یو عکس واخلئ."&#10;"کله چې زما ټول مخ په چوکاټ کې وي عکس واخلئ."&#10;"یو سکرین شاټ واخلئ."&#10;"ما ته ووایاست کله چې سکرین روښانه شي."&#10;"د ویب پاڼې لټون وکړئ چیرې چې زه کولی شم داسې یو څه واخلم."</string>
-    <string name="release_notes">Proactiview اوس د Gemini 4 Live ترڅنګ د OpenAI GPT-Live-1.2 هم د غږ او کمرې له لارې د ژوندیو خبرو لپاره مني.&#10;&#10;که دواړه کیلي خوندي وي، د خبرو پر مهال ماډل بدلولای شئ. کله چې د اوسني چمتوکوونکي API اعتبار پای ته ورسېږي، Proactiview په خپله بل ماډل ته اوړي.&#10;&#10;د اپلېکېشن په بېلابېلو برخو کې تېروتنې سمې شوې دي.</string>
+    <string name="release_notes">د اکو اضافي محافظت — د خبرو اترو نور کنټرولونه&#10;په Google AI Studio کې د کریډیټ بیلانس چیک کړئ&#10;په OpenAI Platform کې د کریډیټ بیلانس چیک کړئ</string>
     <string name="call_message">پیغام</string>
     <string name="call_message_send">لیږل</string>
     <string name="call_message_error">پیغام نشي لیږلی.</string>

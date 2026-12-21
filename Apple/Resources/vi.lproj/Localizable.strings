@@ -171,5 +171,15 @@
 "openai_api_key" = "Phím API (OpenAI)";
 "settings.key_use" = "Dùng khóa này";
 "call.options" = "Nhiều điều khiển cuộc trò chuyện hơn";
-"release_notes" = "Proactiview hiện hỗ trợ GPT-Live-1.2 của OpenAI bên cạnh Gemini 4 Live để trò chuyện trực tiếp bằng giọng nói và camera.\n\nSau khi lưu cả hai khóa, bạn có thể đổi mô hình giữa cuộc trò chuyện. Khi hết số dư API ở nhà cung cấp đang dùng, Proactiview sẽ tự động chuyển sang mô hình còn lại.\n\nĐã sửa lỗi ở nhiều phần của ứng dụng.";
+"release_notes" = "Bảo vệ tiếng vang bổ sung — Nhiều điều khiển cuộc trò chuyện hơn\nKiểm tra số dư tín dụng trong Google AI Studio\nKiểm tra số dư tín dụng trong OpenAI Platform";
 "welcome.description" = "Trò chuyện trực tiếp với Gemini 4 Live hoặc GPT-Live-1.2 và nghe mô tả những gì camera nhìn thấy.";
+"call.toggle_microphone" = "Tắt tiếng micrô / Bật tiếng micrô";
+"call.toggle_camera" = "Bật máy ảnh / Tắt máy ảnh";
+"call.toggle_light" = "Bật tắt đèn pin";
+"call.send_shortcut_message" = "Gửi tin nhắn soạn sẵn";
+"call.shortcut_unavailable" = "Hành động này hiện không khả dụng.";
+"settings.call_shortcut" = "Phím tắt cuộc trò chuyện";
+"settings.call_shortcut_one" = "Phím tắt cuộc trò chuyện 1";
+"settings.call_shortcut_two" = "Phím tắt cuộc trò chuyện 2";
+"settings.run_call_shortcut" = "Phím tắt cuộc trò chuyện";
+"release_notes_ios" = "iPhone, iPad — Phím tắt cuộc trò chuyện 1, 2";

@@ -166,7 +166,7 @@
     <string name="whats_new">Täzelik</string>
     <string name="whats_new_version">{0}-de täzelik</string>
     <string name="help_voice_examples">"Bu jaňy bes ediň."&#10;"Indi surata düşüň"&#10;"Faceüzüm çarçuwada bolanda surata düşüň."&#10;"Skrinshot alyň."&#10;"Ekranyň ýakylanda aýdyň."&#10;"Şuňa meňzeş zady satyn alyp boljak ýerimi internetden gözläň."</string>
-    <string name="release_notes">Proactiview indi ses we kamera arkaly göni söhbetdeşlik üçin Gemini 4 Live bilen birlikde OpenAI-iň GPT-Live-1.2 modelini hem goldaýar.&#10;&#10;Iki açar hem saklanan bolsa, söhbetdeşlik wagtynda modeli çalşyp bilersiňiz. Häzirki üpjün edijiniň API karzy gutaranda, Proactiview awtomatik usulda beýleki modele geçýär.&#10;&#10;Programmanyň dürli böleklerindäki ýalňyşlar düzedildi.</string>
+    <string name="release_notes">Goşmaça eho goragy — Has köp gepleşik dolandyryşlary&#10;Google AI Studio-de karz balansyny barlaň&#10;OpenAI Platform-de karz balansyny barlaň</string>
     <string name="call_message">Habar</string>
     <string name="call_message_send">Iber</string>
     <string name="call_message_error">Habar iberilip bilinmedi</string>

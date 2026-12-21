@@ -171,5 +171,15 @@
 "openai_api_key" = "API furaha (OpenAI)";
 "settings.key_use" = "Isticmaal furahan";
 "call.options" = "Koontaroolada wada hadalka oo badan";
-"release_notes" = "Proactiview hadda wuxuu taageeraa GPT-Live-1.2 ee OpenAI iyo Gemini 4 Live si wada hadal toos ah loogu yeesho cod iyo kamarad.\n\nMarka labada fure la kaydiyo, waad beddeli kartaa moodeelka adiga oo wada hadlaya. Marka lacagta API ee adeeg bixiyaha hadda la isticmaalayo dhammaato, Proactiview si toos ah ayuu ugu wareegaa moodeelka kale.\n\nKhaladaadka qaybaha kala duwan ee abka waa la saxay.";
+"release_notes" = "Ilaalinta dhawaaqa dheeraadka ah — Koontaroolada wada hadalka oo badan\nKa hubi hadhaaga deynta Google AI Studio\nKa hubi hadhaaga deynta OpenAI Platform";
 "welcome.description" = "Si toos ah ula hadal Gemini 4 Live ama GPT-Live-1.2 oo dhegayso sharraxaadda waxa kamaraddu aragto.";
+"call.toggle_microphone" = "Aamus makarafoonka / Daar makarafoonka mar kale";
+"call.toggle_camera" = "Daar kamarada / Dami kamarada";
+"call.toggle_light" = "Dabool toosh";
+"call.send_shortcut_message" = "Dir farriin horay loo diyaariyey";
+"call.shortcut_unavailable" = "Tallaabadan hadda lama heli karo";
+"settings.call_shortcut" = "Jidka gaaban ee wada hadalka";
+"settings.call_shortcut_one" = "Jidka gaaban ee wada hadalka 1";
+"settings.call_shortcut_two" = "Jidka gaaban ee wada hadalka 2";
+"settings.run_call_shortcut" = "Jidka gaaban ee wada hadalka";
+"release_notes_ios" = "iPhone, iPad — Jidka gaaban ee wada hadalka 1, 2";

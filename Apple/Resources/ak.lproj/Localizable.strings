@@ -171,5 +171,15 @@
 "openai_api_key" = "API safoa no (OpenAI)";
 "settings.key_use" = "Fa saa safoa yi di dwuma";
 "call.options" = "Nkɔmmɔbɔ so tumidi pii";
-"release_notes" = "Proactiview de OpenAI GPT-Live-1.2 aka Gemini 4 Live ho ma nkɔmmɔ tẽẽ a ɛde nne ne mfoninitwa mfiri di dwuma.\n\nSɛ wowɔ nsafoa abien no a, wubetumi asesa model bere a worekasa. Sɛ API sika a wode di dwuma no sa a, Proactiview ankasa sesa kɔ model foforo no so.\n\nYɛasiesie mfomso ahorow wɔ app no mu.";
+"release_notes" = "Echo ahobammɔ foforo — Nkɔmmɔbɔ so tumidi pii\nHwɛ credit balance wɔ Google AI Studio mu\nHwɛ credit balance wɔ OpenAI Platform mu";
 "welcome.description" = "Wo ne Gemini 4 Live anaa GPT-Live-1.2 nkasa tẽẽ na tie nea mfoninitwa mfiri no hu ho nkyerɛkyerɛmu.";
+"call.toggle_microphone" = "Fa afiri a wɔde kasa no yɛ mum / Sɔ afiri a wɔde kasa no bio";
+"call.toggle_camera" = "Dane mfoninitwa afiri no / Dum mfoninitwa afiri no";
+"call.toggle_light" = "Toggle kanea a wɔde tow kanea";
+"call.send_shortcut_message" = "Soma nkra a woasiesie";
+"call.shortcut_unavailable" = "Saa adeyɛ yi nni hɔ mprempren.";
+"settings.call_shortcut" = "Nkɔmmɔ kwan tiaa";
+"settings.call_shortcut_one" = "Nkɔmmɔ kwan tiaa 1";
+"settings.call_shortcut_two" = "Nkɔmmɔ kwan tiaa 2";
+"settings.run_call_shortcut" = "Nkɔmmɔ kwan tiaa";
+"release_notes_ios" = "iPhone, iPad — Nkɔmmɔ kwan tiaa 1, 2";

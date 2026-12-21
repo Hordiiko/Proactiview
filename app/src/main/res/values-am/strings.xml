@@ -160,4 +160,12 @@
     <string name="switch_model">ሞዴል ቀይር</string>
     <string name="model_switched">ሞዴሉ ተቀይሯል</string>
     <string name="allow_openai_search">OpenAI ፍለጋን ፍቀድ</string>
+    <string name="call_volume_up_hold">ድምፅ መጨመሪያውን ተጭነው ይቆዩ</string>
+    <string name="call_volume_down_hold">ድምፅ መቀነሻውን ተጭነው ይቆዩ</string>
+    <string name="call_send_shortcut_message">የተዘጋጀ መልእክት ይላኩ</string>
+    <string name="call_toggle_microphone">ማይክሮፎን ድምጸ-ከል አድርግ / የማይክሮፎን ድምጸ-ከል አንሳ</string>
+    <string name="call_toggle_camera">ካሜራውን ያብሩ / ካሜራውን ያጥፉ</string>
+    <string name="call_capture_view">ፎቶ አንሳ / ቅጽበታዊ ገጽ እይታ</string>
+    <string name="call_control_on">በርቷል</string>
+    <string name="call_control_off">ጠፍቷል</string>
 </resources>

@@ -160,4 +160,12 @@
     <string name="switch_model">ආකෘතිය මාරු කරන්න</string>
     <string name="model_switched">ආකෘතිය මාරු කෙරිණි</string>
     <string name="allow_openai_search">OpenAI සෙවීමට ඉඩ දෙන්න</string>
+    <string name="call_volume_up_hold">ශබ්දය වැඩි කරන බොත්තම ඔබාගෙන සිටින්න</string>
+    <string name="call_volume_down_hold">ශබ්දය අඩු කරන බොත්තම ඔබාගෙන සිටින්න</string>
+    <string name="call_send_shortcut_message">පෙර සකස් කළ පණිවිඩයක් යවන්න</string>
+    <string name="call_toggle_microphone">මයික්‍රෆෝනය නිශ්ශබ්ද කරන්න / මයික්‍රෆෝනයේ ශබ්දය යළි සක්‍රිය කරන්න</string>
+    <string name="call_toggle_camera">කැමරාව ක්‍රියාත්මක කරන්න / කැමරාව ක්‍රියා විරහිත කරන්න</string>
+    <string name="call_capture_view">ඡායාරූපය ගන්න / තිර රුවක්</string>
+    <string name="call_control_on">ක්‍රියාත්මකයි</string>
+    <string name="call_control_off">අක්රියයි</string>
 </resources>

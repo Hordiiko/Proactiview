@@ -190,5 +190,15 @@
 "openai_api_key" = "API कुंजी (OpenAI)";
 "settings.key_use" = "इस कुंजी का इस्तेमाल करें";
 "call.options" = "बातचीत के और नियंत्रण";
-"release_notes" = "Proactiview अब आवाज़ और कैमरे के साथ लाइव बातचीत के लिए Gemini 4 Live के साथ OpenAI के GPT-Live-1.2 को भी सपोर्ट करता है।\n\nदोनों कुंजियाँ सहेजने पर आप बातचीत के दौरान मॉडल बदल सकते हैं। मौजूदा सेवा के API क्रेडिट खत्म होने पर Proactiview अपने आप दूसरे मॉडल पर चला जाता है।\n\nऐप के अलग-अलग हिस्सों में गड़बड़ियाँ ठीक की गई हैं।";
+"release_notes" = "गूँज से अतिरिक्त सुरक्षा — बातचीत के और नियंत्रण\nGoogle AI Studio में बचा क्रेडिट देखें\nOpenAI Platform में बचा क्रेडिट देखें";
 "welcome.description" = "Gemini 4 Live या GPT-Live-1.2 से लाइव बात करें और सुनें कि कैमरे में क्या दिख रहा है।";
+"call.toggle_microphone" = "माइक्रोफ़ोन म्यूट करें / माइक्रोफ़ोन अनम्यूट करें";
+"call.toggle_camera" = "कैमरा चालू करें / कैमरा बंद करें";
+"call.toggle_light" = "टॉर्च चालू या बंद करें";
+"call.send_shortcut_message" = "पहले से लिखा संदेश भेजें";
+"call.shortcut_unavailable" = "यह कार्रवाई अभी उपलब्ध नहीं है।";
+"settings.call_shortcut" = "बातचीत का शॉर्टकट";
+"settings.call_shortcut_one" = "बातचीत का शॉर्टकट 1";
+"settings.call_shortcut_two" = "बातचीत का शॉर्टकट 2";
+"settings.run_call_shortcut" = "बातचीत का शॉर्टकट";
+"release_notes_ios" = "iPhone, iPad — बातचीत का शॉर्टकट 1, 2";

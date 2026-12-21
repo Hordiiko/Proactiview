@@ -36,8 +36,18 @@ internal sealed partial class MainWindow
         content.Children.Add(FieldLabel(label, editor));
         content.Children.Add(editor);
         var get = Button("get_api_key", () => OpenKeyPage(openAi));
+        var billing = Button("open_billing", () => OpenUrl(openAi
+            ? "https://platform.openai.com/settings/organization/billing/overview"
+            : "https://aistudio.google.com/billing"));
+        SetButtonText(billing, strings.ForProvider("open_billing", openAi));
         content.Children.Add(get);
-        void Update() => get.Visibility = NormalizeKey(editor.Text).Length == 0 ? Visibility.Visible : Visibility.Collapsed;
+        content.Children.Add(billing);
+        void Update()
+        {
+            var hasKey = NormalizeKey(editor.Text).Length != 0;
+            get.Visibility = hasKey ? Visibility.Collapsed : Visibility.Visible;
+            billing.Visibility = hasKey ? Visibility.Visible : Visibility.Collapsed;
+        }
         editor.TextChanged += (_, _) => Update();
         editor.Text = value;
         Update();
@@ -87,12 +97,6 @@ internal sealed partial class MainWindow
         var openAiEditor = AddProviderKey(content, true, originalOpenAiKey);
         TextBox SelectedKeyEditor() => openAi ? openAiEditor : geminiEditor;
         string OpenAiKey() => NormalizeKey(openAiEditor.Text);
-        var links = new WrapPanel();
-        var billing = Button("open_billing", () => OpenUrl(openAi
-            ? "https://platform.openai.com/settings/organization/billing/overview"
-            : "https://aistudio.google.com/billing"));
-        links.Children.Add(billing);
-        content.Children.Add(links);
         content.Children.Add(Heading(strings["voice_heading"], false));
         var geminiVoice = settings.Voice;
         var openAiVoice = settings.OpenAiVoice ?? "";
@@ -353,7 +357,6 @@ internal sealed partial class MainWindow
         {
             var voice = openAi ? OpenAiLiveProtocol.VoiceLabel(OpenAiLiveProtocol.Voice(openAiVoice)) : VoiceLabel(geminiVoice);
             SetButtonText(voiceButton, strings.Format("voice_button", voice));
-            SetButtonText(billing, strings.ForProvider("open_billing", openAi));
             googleSearch.Visibility = openAi ? Visibility.Collapsed : Visibility.Visible;
             openAiSearch.Visibility = openAi ? Visibility.Visible : Visibility.Collapsed;
         }

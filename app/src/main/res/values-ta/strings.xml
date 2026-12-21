@@ -160,4 +160,12 @@
     <string name="switch_model">மாதிரியை மாற்று</string>
     <string name="model_switched">மாதிரி மாற்றப்பட்டது</string>
     <string name="allow_openai_search">OpenAI தேடலை அனுமதிக்கவும்</string>
+    <string name="call_volume_up_hold">ஒலியளவை அதிகரிக்கும் பொத்தானை அழுத்திப் பிடிக்கவும்</string>
+    <string name="call_volume_down_hold">ஒலியளவைக் குறைக்கும் பொத்தானை அழுத்திப் பிடிக்கவும்</string>
+    <string name="call_send_shortcut_message">முன்னரே எழுதிய செய்தியை அனுப்பவும்</string>
+    <string name="call_toggle_microphone">மைக்ரோஃபோனை முடக்கு / மைக்ரோஃபோனை இயக்கு</string>
+    <string name="call_toggle_camera">கேமராவை இயக்கவும் / கேமராவை அணைக்கவும்</string>
+    <string name="call_capture_view">புகைப்படம் எடு / ஸ்கிரீன்ஷாட்</string>
+    <string name="call_control_on">அன்று</string>
+    <string name="call_control_off">ஆஃப்</string>
 </resources>

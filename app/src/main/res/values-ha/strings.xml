@@ -160,4 +160,12 @@
     <string name="switch_model">Canja samfuri</string>
     <string name="model_switched">An canja samfurin</string>
     <string name="allow_openai_search">Bada izinin Bincike na OpenAI</string>
+    <string name="call_volume_up_hold">Riƙe maɓallin ƙara sauti</string>
+    <string name="call_volume_down_hold">Riƙe maɓallin rage sauti</string>
+    <string name="call_send_shortcut_message">Aika saƙon da aka shirya</string>
+    <string name="call_toggle_microphone">A kashe makirufo / Kunna makirufo ɗin</string>
+    <string name="call_toggle_camera">Kunna kamara / Kashe kamara</string>
+    <string name="call_capture_view">Ɗauki hoto / hoton allo</string>
+    <string name="call_control_on">Kunna</string>
+    <string name="call_control_off">Kashe</string>
 </resources>

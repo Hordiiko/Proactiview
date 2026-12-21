@@ -160,4 +160,12 @@
     <string name="switch_model">Modelni almashtirish</string>
     <string name="model_switched">Model almashtirildi</string>
     <string name="allow_openai_search">OpenAI qidiruviga ruxsat bering</string>
+    <string name="call_volume_up_hold">Ovozni oshirish tugmasini bosib turing</string>
+    <string name="call_volume_down_hold">Ovozni pasaytirish tugmasini bosib turing</string>
+    <string name="call_send_shortcut_message">Oldindan yozilgan xabarni yuboring</string>
+    <string name="call_toggle_microphone">Mikrofon ovozini o\'chirish / Mikrofon ovozini yoqish</string>
+    <string name="call_toggle_camera">Kamerani yoqing / Kamerani o\'chiring</string>
+    <string name="call_capture_view">Suratga olish / skrinshot</string>
+    <string name="call_control_on">Yoniq</string>
+    <string name="call_control_off">Oʻchirilgan</string>
 </resources>

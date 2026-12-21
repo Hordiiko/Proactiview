@@ -171,5 +171,15 @@
 "openai_api_key" = "API yawe (OpenAI)";
 "settings.key_use" = "Gamita kini nga yawe";
 "call.options" = "Dugang nga kontrol sa panag-istoryahanay";
-"release_notes" = "Gisuportahan na sa Proactiview ang GPT-Live-1.2 sa OpenAI ug ang Gemini 4 Live alang sa live nga mga panag-istorya gamit ang tingog ug kamera.\n\nKon natipigan ang duha ka key, mahimo kang mag-ilis og modelo samtang nag-istorya. Kon mahurot ang API credit sa kasamtangang provider, awtomatikong mobalhin ang Proactiview sa laing modelo.\n\nGiayo ang mga sayop sa lain-laing bahin sa app.";
+"release_notes" = "Dugang nga proteksyon sa echo — Dugang nga kontrol sa panag-istoryahanay\nSusiha ang balanse sa kredito sa Google AI Studio\nSusiha ang balanse sa kredito sa OpenAI Platform";
 "welcome.description" = "Pakigsulti sa Gemini 4 Live o GPT-Live-1.2 sa aktuwal nga oras ug paminawa ang paghulagway sa makita sa kamera.";
+"call.toggle_microphone" = "Ihilum ang mikropono / I-unmute ang mikropono";
+"call.toggle_camera" = "I-on ang camera / I-off ang camera";
+"call.toggle_light" = "I-toggle ang flashlight";
+"call.send_shortcut_message" = "Ipadala ang giandam nga mensahe";
+"call.shortcut_unavailable" = "Kini nga aksyon dili magamit karon.";
+"settings.call_shortcut" = "Shortcut sa tawag";
+"settings.call_shortcut_one" = "Shortcut sa tawag 1";
+"settings.call_shortcut_two" = "Shortcut sa tawag 2";
+"settings.run_call_shortcut" = "Shortcut sa tawag";
+"release_notes_ios" = "iPhone, iPad — Shortcut sa tawag 1, 2";

@@ -38,7 +38,7 @@ During an Android or Windows call, say “Search the web for where I can buy som
 
 To get a notification when something changes in the live view, say “Tell me when the screen lights up.” The system instruction asks Gemini to watch silently and speak once it sees the change.
 
-In Settings, the Gemini voice list uses the selected interface language when a matching catalog is available. You can preview a voice, edit the system instruction for the selected language, and open the current provider’s billing page. Android saves Settings changes automatically. On Windows, select **Save** to apply them. The optional echo protection pauses microphone transmission while the assistant speaks.
+In Settings, the Gemini voice list uses the selected interface language when a matching catalog is available. You can preview a voice and edit the system instruction for the selected language. A filled API key field shows a link to its provider’s billing page. Android saves Settings changes automatically. On Windows, select **Save** to apply them. Extra echo protection pauses microphone transmission while the assistant speaks. You can change it during a call in **More conversation controls** or in the Windows call controls.
 
 The app interface covers all 96 language entries in the Gemini 4 Live language table, with a shared English translation for regional English variants. [Gemini 4 Live language support](https://aistudio.google.com/docs/live-api/capabilities#supported-languages)
 
@@ -64,6 +64,8 @@ A sound confirms that the image was saved. On Android and Windows, photo filenam
 ## Shortcuts and keyboard controls
 
 - On Android, open the launcher shortcut **Start conversation** from the app icon. You can also pin the shortcut from Settings. Open TalkBack's actions menu on a conversation to open, continue, rename, share, favorite, delete, or select it. You can also open these actions by long-pressing the conversation.
+- On the Android call screen, hold Volume Up to capture the camera view or the shared screen. Hold Volume Down to end the call. A short press adjusts volume. In Settings, you can assign either hold to changing the model, flashlight, microphone, or camera, ending the call, capturing an image, or sending a preset message.
+- On iPhone and iPad, choose two call shortcuts in Settings. By default, the first takes a photo and the second ends the call. Run either from **More conversation controls**, its VoiceOver actions, or the **Run a conversation shortcut** action in Apple Shortcuts. On supported iPhones you can assign a shortcut to the Action button.
 - On Windows, create a Start menu conversation shortcut from Settings.
 - During a Windows call, **Ctrl+Shift+M** toggles the microphone, **Ctrl+Shift+O** toggles the camera, **Ctrl+Shift+P** takes a photo, **Ctrl+Shift+S** toggles screen sharing, and **Ctrl+Shift+H** ends the call. Press **Ctrl+Shift+A** to pause the microphone and active video source, then press it again to restore them. Use **Settings > Keyboard shortcuts during calls** to change the combinations or let them work while another app is active.
 - Mac uses the same call shortcuts as Windows, including **Control+Shift+P** for a photo. Each shortcut can be enabled globally in Settings.
@@ -78,6 +80,7 @@ During a call, the app sends microphone audio and frames from the active video s
 The data file is UTF-8 JSON, up to 32 MiB. Its top-level fields are `format` (`"Proactiview"`), `version` (`1`), `settings`, and `conversations`.
 
 - `settings` contains preferences such as `liveProvider`, `voice` for Gemini, `openAiVoice` for GPT-Live, and `language`. The `prompts` object maps language tags to system instructions. An export with credentials can contain `apiKey` for Gemini and `openAiApiKey` for OpenAI.
+- Mobile exports can also contain `callShortcutsMobile`. It stores both shortcut assignments and preset messages. Windows and Mac preserve it when importing and exporting the file.
 - Each conversation contains `id` (UUID), `updatedAt` (Unix milliseconds), `name`, `favorite`, and `transcript`. Each transcript entry has `gemini` and `text`. Entries are stored in conversation order.
 
 ## Build from source

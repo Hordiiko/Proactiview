@@ -160,4 +160,12 @@
     <string name="switch_model">Skipta um líkan</string>
     <string name="model_switched">Skipt var um líkan</string>
     <string name="allow_openai_search">Leyfa OpenAI leit</string>
+    <string name="call_volume_up_hold">Haltu hnappinum til að hækka hljóðstyrk inni</string>
+    <string name="call_volume_down_hold">Haltu hnappinum til að lækka hljóðstyrk inni</string>
+    <string name="call_send_shortcut_message">Senda fyrirfram skrifuð skilaboð</string>
+    <string name="call_toggle_microphone">Slökkva á hljóðnema / Kveikja á hljóðnema</string>
+    <string name="call_toggle_camera">Kveiktu á myndavélinni / Slökktu á myndavélinni</string>
+    <string name="call_capture_view">Taktu mynd / skjáskot</string>
+    <string name="call_control_on">Á</string>
+    <string name="call_control_off">Slökkt</string>
 </resources>

@@ -160,4 +160,12 @@
     <string name="switch_model">Aldatu eredua</string>
     <string name="model_switched">Eredua aldatu da</string>
     <string name="allow_openai_search">Baimendu OpenAI Bilaketa</string>
+    <string name="call_volume_up_hold">Eduki sakatuta bolumena igotzeko botoia</string>
+    <string name="call_volume_down_hold">Eduki sakatuta bolumena jaisteko botoia</string>
+    <string name="call_send_shortcut_message">Bidali aurrez ezarritako mezua</string>
+    <string name="call_toggle_microphone">Isilarazi mikrofonoa / Aktibatu mikrofonoa berriro</string>
+    <string name="call_toggle_camera">Piztu kamera / Itzali kamera</string>
+    <string name="call_capture_view">Atera argazkia / pantaila-argazkia</string>
+    <string name="call_control_on">On</string>
+    <string name="call_control_off">Desaktibatuta</string>
 </resources>

@@ -160,4 +160,12 @@
     <string name="switch_model">Modelê biguherîne</string>
     <string name="model_switched">Model hat guhertin</string>
     <string name="allow_openai_search">Destûrê bide Lêgerîna OpenAI</string>
+    <string name="call_volume_up_hold">Bişkoja bilindkirina dengê pêl bike û bigire</string>
+    <string name="call_volume_down_hold">Bişkoja kêmkirina dengê pêl bike û bigire</string>
+    <string name="call_send_shortcut_message">Peyama amade bişîne</string>
+    <string name="call_toggle_microphone">Mîkrofonê qut bike / Mîkrofonê vekin</string>
+    <string name="call_toggle_camera">Kamera veke / Kamera vemirînin</string>
+    <string name="call_capture_view">Wêne bigirin / screenshot</string>
+    <string name="call_control_on">Li</string>
+    <string name="call_control_off">Ji</string>
 </resources>

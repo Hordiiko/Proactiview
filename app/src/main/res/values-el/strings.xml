@@ -160,4 +160,12 @@
     <string name="switch_model">Αλλαγή μοντέλου</string>
     <string name="model_switched">Το μοντέλο άλλαξε</string>
     <string name="allow_openai_search">Να επιτρέπεται η Αναζήτηση OpenAI</string>
+    <string name="call_volume_up_hold">Παρατεταμένο πάτημα αύξησης έντασης</string>
+    <string name="call_volume_down_hold">Παρατεταμένο πάτημα μείωσης έντασης</string>
+    <string name="call_send_shortcut_message">Αποστολή προκαθορισμένου μηνύματος</string>
+    <string name="call_toggle_microphone">Σίγαση μικροφώνου / Κατάργηση σίγασης μικροφώνου</string>
+    <string name="call_toggle_camera">Ενεργοποιήστε την κάμερα / Απενεργοποιήστε την κάμερα</string>
+    <string name="call_capture_view">Τραβήξτε φωτογραφία / στιγμιότυπο οθόνης</string>
+    <string name="call_control_on">Επί</string>
+    <string name="call_control_off">Μακριά από</string>
 </resources>

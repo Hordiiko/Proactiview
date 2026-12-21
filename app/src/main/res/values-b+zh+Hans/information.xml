@@ -11,7 +11,7 @@
     <string name="help_voice">通话中的语音指令</string>
     <string name="help_voice_examples">“结束这次通话。”\n“现在拍张照片。”\n“等我的整张脸都在画面里时拍照。”\n“截屏。”\n“屏幕亮起来时告诉我。”\n“在网上查一下哪里可以买到这样的东西。”</string>
     <string name="help_voice_light">“打开手电筒。”\n“关闭手电筒。”</string>
-    <string name="release_notes">Proactiview 现在除 Gemini 4 Live 外，还支持 OpenAI 的 GPT-Live-1.2，可使用语音和摄像头进行实时对话。\n\n保存两把密钥后，可在通话中切换模型。 当前服务商的 API 余额用完后，Proactiview 会自动切换到另一个模型。\n\n修复了应用各处的问题。</string>
+    <string name="release_notes">长按音量加键 — 拍照 / 屏幕截图\n长按音量减键 — 结束对话\n\n额外的回声防护 — 更多对话控制\n前往 Google AI Studio 查询额度余额\n前往 OpenAI Platform 查询额度余额</string>
     <string name="call_message_open">撰写消息</string>
     <string name="call_message">发给 Gemini 的消息</string>
     <string name="call_message_send">发送</string>

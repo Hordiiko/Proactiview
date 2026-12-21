@@ -160,4 +160,12 @@
     <string name="switch_model">Badilisha modeli</string>
     <string name="model_switched">Modeli imebadilishwa</string>
     <string name="allow_openai_search">Ruhusu Utafutaji wa OpenAI</string>
+    <string name="call_volume_up_hold">Shikilia kitufe cha kuongeza sauti</string>
+    <string name="call_volume_down_hold">Shikilia kitufe cha kupunguza sauti</string>
+    <string name="call_send_shortcut_message">Tuma ujumbe ulioandaliwa</string>
+    <string name="call_toggle_microphone">Zima maikrofoni / Washa maikrofoni</string>
+    <string name="call_toggle_camera">Washa kamera / Zima kamera</string>
+    <string name="call_capture_view">Piga picha / picha ya skrini</string>
+    <string name="call_control_on">Washa</string>
+    <string name="call_control_off">Imezimwa</string>
 </resources>

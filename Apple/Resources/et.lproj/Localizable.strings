@@ -171,5 +171,15 @@
 "openai_api_key" = "API võti (OpenAI)";
 "settings.key_use" = "Kasuta seda võtit";
 "call.options" = "Rohkem vestluse juhtelemente";
-"release_notes" = "Proactiview toetab nüüd lisaks Gemini 4 Live’ile ka OpenAI GPT-Live-1.2 mudelit reaalajas hääle ja kaameraga vestlemiseks.\n\nKui mõlemad võtmed on salvestatud, saad vestluse ajal mudelit vahetada. Kui praeguse teenusepakkuja API krediit saab otsa, lülitub Proactiview automaatselt teisele mudelile.\n\nParandatud on vigu rakenduse eri osades.";
+"release_notes" = "Täiendav kajakaitse — Rohkem vestluse juhtelemente\nKontrollige krediidijääki dokumendis Google AI Studio\nKontrollige krediidijääki dokumendis OpenAI Platform";
 "welcome.description" = "Vestle reaalajas Gemini 4 Live’i või GPT-Live-1.2-ga ja kuula, mida kaamera näeb.";
+"call.toggle_microphone" = "Mikrofoni vaigistamine / Tühista mikrofoni vaigistus";
+"call.toggle_camera" = "Lülitage kaamera sisse / Lülitage kaamera välja";
+"call.toggle_light" = "Taskulambi sisse- ja väljalülitamine";
+"call.send_shortcut_message" = "Saada eelseadistatud sõnum";
+"call.shortcut_unavailable" = "See toiming pole praegu saadaval.";
+"settings.call_shortcut" = "Vestluse otsetee";
+"settings.call_shortcut_one" = "Vestluse otsetee 1";
+"settings.call_shortcut_two" = "Vestluse otsetee 2";
+"settings.run_call_shortcut" = "Vestluse otsetee";
+"release_notes_ios" = "iPhone, iPad — Vestluse otsetee 1, 2";

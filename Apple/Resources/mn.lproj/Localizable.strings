@@ -171,5 +171,15 @@
 "openai_api_key" = "API түлхүүр (OpenAI)";
 "settings.key_use" = "Энэ түлхүүрийг ашиглах";
 "call.options" = "Илүү олон харилцан ярианы хяналт";
-"release_notes" = "Proactiview одоо Gemini 4 Live-аас гадна OpenAI-ийн GPT-Live-1.2-ыг дэмждэг. Дуу хоолой, камераар шууд ярилцах боломжтой.\n\nХоёр түлхүүрийг хадгалсан бол ярианы үеэр загварыг сольж болно. Одоогийн үйлчилгээ үзүүлэгчийн API кредит дуусахад Proactiview нөгөө загвар руу автоматаар шилжинэ.\n\nАппын янз бүрийн хэсгийн алдааг зассан.";
+"release_notes" = "Нэмэлт цуурай хамгаалалт — Илүү олон харилцан ярианы хяналт\nGoogle AI Studio дахь зээлийн үлдэгдлийг шалгана уу\nOpenAI Platform дахь зээлийн үлдэгдлийг шалгана уу";
 "welcome.description" = "Gemini 4 Live эсвэл GPT-Live-1.2-той шууд ярилцаж, камер юу харж байгааг сонсоорой.";
+"call.toggle_microphone" = "Микрофоны дууг хаах / Микрофоны дууг нээх";
+"call.toggle_camera" = "Камерыг асаана уу / Камерыг унтраа";
+"call.toggle_light" = "Гар чийдэнг асаах/унтраах";
+"call.send_shortcut_message" = "Урьдчилан бэлдсэн зурвас илгээх";
+"call.shortcut_unavailable" = "Энэ үйлдэл одоогоор боломжгүй байна.";
+"settings.call_shortcut" = "Ярианы товчлол";
+"settings.call_shortcut_one" = "Ярианы товчлол 1";
+"settings.call_shortcut_two" = "Ярианы товчлол 2";
+"settings.run_call_shortcut" = "Ярианы товчлол";
+"release_notes_ios" = "iPhone, iPad — Ярианы товчлол 1, 2";

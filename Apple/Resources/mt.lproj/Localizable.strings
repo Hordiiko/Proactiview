@@ -171,5 +171,15 @@
 "openai_api_key" = "Ċavetta API (OpenAI)";
 "settings.key_use" = "Uża din iċ-ċavetta";
 "call.options" = "Aktar kontrolli tal-konversazzjoni";
-"release_notes" = "Proactiview issa jappoġġa GPT-Live-1.2 ta’ OpenAI flimkien ma’ Gemini 4 Live għal konverżazzjonijiet diretti bil-vuċi u bil-kamera.\n\nMeta ż-żewġ ċwievet ikunu ssejvjati, tista’ tibdel il-mudell waqt konverżazzjoni. Meta jispiċċa l-kreditu API tal-fornitur attiv, Proactiview jaqleb awtomatikament għall-mudell l-ieħor.\n\nĠew irranġati żbalji f’diversi partijiet tal-app.";
+"release_notes" = "Protezzjoni eku żejda — Aktar kontrolli tal-konversazzjoni\nIċċekkja l-bilanċ tal-kreditu f'Google AI Studio\nIċċekkja l-bilanċ tal-kreditu f'OpenAI Platform";
 "welcome.description" = "Tkellem direttament ma’ Gemini 4 Live jew GPT-Live-1.2 u isma’ deskrizzjonijiet ta’ dak li tara l-kamera.";
+"call.toggle_microphone" = "Mikrofonu mute / Attiva l-mikrofonu";
+"call.toggle_camera" = "Ixgħel il-kamera / Itfi l-kamera";
+"call.toggle_light" = "Toggle flashlight";
+"call.send_shortcut_message" = "Ibgħat messaġġ imħejji minn qabel";
+"call.shortcut_unavailable" = "Din l-azzjoni mhix disponibbli bħalissa.";
+"settings.call_shortcut" = "Shortcut tal-konverżazzjoni";
+"settings.call_shortcut_one" = "Shortcut tal-konverżazzjoni 1";
+"settings.call_shortcut_two" = "Shortcut tal-konverżazzjoni 2";
+"settings.run_call_shortcut" = "Shortcut tal-konverżazzjoni";
+"release_notes_ios" = "iPhone, iPad — Shortcut tal-konverżazzjoni 1, 2";

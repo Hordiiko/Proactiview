@@ -160,4 +160,12 @@
     <string name="switch_model">Verander model</string>
     <string name="model_switched">Model verander</string>
     <string name="allow_openai_search">Laat OpenAI Search toe</string>
+    <string name="call_volume_up_hold">Hou volume op in</string>
+    <string name="call_volume_down_hold">Hou volume af in</string>
+    <string name="call_send_shortcut_message">Stuur voorafingestelde boodskap</string>
+    <string name="call_toggle_microphone">Demp mikrofoon / Ontdemp mikrofoon</string>
+    <string name="call_toggle_camera">Skakel kamera aan / Skakel kamera af</string>
+    <string name="call_capture_view">Neem foto / skermkiekie</string>
+    <string name="call_control_on">Aan</string>
+    <string name="call_control_off">Af</string>
 </resources>

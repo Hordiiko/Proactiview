@@ -160,4 +160,12 @@
     <string name="switch_model">Mainīt modeli</string>
     <string name="model_switched">Modelis nomainīts</string>
     <string name="allow_openai_search">Atļaut OpenAI meklēšanu</string>
+    <string name="call_volume_up_hold">Turēt nospiestu skaļuma palielināšanas pogu</string>
+    <string name="call_volume_down_hold">Turēt nospiestu skaļuma samazināšanas pogu</string>
+    <string name="call_send_shortcut_message">Sūtīt iepriekš sagatavotu ziņu</string>
+    <string name="call_toggle_microphone">Izslēgt mikrofonu / Ieslēgt mikrofona skaņu</string>
+    <string name="call_toggle_camera">Ieslēdziet kameru / Izslēdziet kameru</string>
+    <string name="call_capture_view">Uzņemiet fotoattēlu / ekrānuzņēmums</string>
+    <string name="call_control_on">Ieslēgts</string>
+    <string name="call_control_off">Izslēgts</string>
 </resources>

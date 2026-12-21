@@ -171,5 +171,15 @@
 "openai_api_key" = "API কি' (OpenAI)";
 "settings.key_use" = "এই চাবিটো ব্যৱহাৰ কৰক";
 "call.options" = "অধিক কথোপকথন নিয়ন্ত্ৰণ";
-"release_notes" = "Proactiview-এ এতিয়া Gemini 4 Liveৰ লগতে প্ৰত্যক্ষ কণ্ঠ আৰু কেমেৰা কথোপকথনৰ বাবে OpenAIৰ GPT-Live-1.2 সমৰ্থন কৰে।\n\nদুয়োটা কী সংৰক্ষণ কৰিলে কথোপকথনৰ মাজতে মডেল সলাব পাৰে। বৰ্তমানৰ প্ৰদানকাৰীৰ API ক্ৰেডিট শেষ হ’লে Proactiview স্বয়ংক্ৰিয়ভাৱে আনটো মডেললৈ সলনি হয়।\n\nসমগ্ৰ এপত ত্ৰুটিসমূহ ঠিক কৰা হৈছে।";
+"release_notes" = "অতিৰিক্ত প্ৰতিধ্বনি সুৰক্ষা — অধিক কথোপকথন নিয়ন্ত্ৰণ\nGoogle AI Studio ত ক্ৰেডিট বেলেঞ্চ পৰীক্ষা কৰক\nOpenAI Platform ত ক্ৰেডিট বেলেঞ্চ পৰীক্ষা কৰক";
 "welcome.description" = "Gemini 4 Live বা GPT-Live-1.2ৰ সৈতে পোনপটীয়াকৈ কথা পাতক আৰু কেমেৰাই দেখা বস্তুৰ বৰ্ণনা শুনক।";
+"call.toggle_microphone" = "মাইক্ৰ’ফোন নিস্তব্ধ কৰক / মাইক্ৰ’ফোন আনমিউট কৰক";
+"call.toggle_camera" = "কেমেৰা অন কৰক / কেমেৰা বন্ধ কৰক";
+"call.toggle_light" = "টৰ্চলাইট টগল কৰক";
+"call.send_shortcut_message" = "আগতেই লিখা বাৰ্তা পঠিয়াওক";
+"call.shortcut_unavailable" = "এই কাৰ্য্য বৰ্তমান উপলব্ধ নহয়।";
+"settings.call_shortcut" = "কথোপকথনৰ চৰ্টকাট";
+"settings.call_shortcut_one" = "কথোপকথনৰ চৰ্টকাট 1";
+"settings.call_shortcut_two" = "কথোপকথনৰ চৰ্টকাট 2";
+"settings.run_call_shortcut" = "কথোপকথনৰ চৰ্টকাট";
+"release_notes_ios" = "iPhone, iPad — কথোপকথনৰ চৰ্টকাট 1, 2";

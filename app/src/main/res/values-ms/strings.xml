@@ -160,4 +160,12 @@
     <string name="switch_model">Tukar model</string>
     <string name="model_switched">Model telah ditukar</string>
     <string name="allow_openai_search">Benarkan Carian OpenAI</string>
+    <string name="call_volume_up_hold">Tekan lama butang naik kelantangan</string>
+    <string name="call_volume_down_hold">Tekan lama butang turun kelantangan</string>
+    <string name="call_send_shortcut_message">Hantar mesej yang disediakan</string>
+    <string name="call_toggle_microphone">Redam mikrofon / Nyahredam mikrofon</string>
+    <string name="call_toggle_camera">Hidupkan kamera / Matikan kamera</string>
+    <string name="call_capture_view">Ambil gambar / tangkapan skrin</string>
+    <string name="call_control_on">Hidup</string>
+    <string name="call_control_off">Mati</string>
 </resources>

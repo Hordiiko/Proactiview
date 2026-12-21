@@ -171,5 +171,15 @@
 "openai_api_key" = "API kaai (OpenAI)";
 "settings.key_use" = "Brûk dizze kaai";
 "call.options" = "Mear konversaasjekontrôles";
-"release_notes" = "Proactiview stipet no GPT-Live-1.2 fan OpenAI neist Gemini 4 Live foar live petearen mei stim en kamera.\n\nMei beide kaaien bewarre kinst ûnder in petear fan model wikselje. As it API-tegoed by de aktive oanbieder op is, skeakelt Proactiview automatysk oer nei it oare model.\n\nFlaters yn ferskate ûnderdielen fan de app binne ferholpen.";
+"release_notes" = "Ekstra echo beskerming — Mear konversaasjekontrôles\nKontrolearje kredytbalâns yn Google AI Studio\nKontrolearje kredytbalâns yn OpenAI Platform";
 "welcome.description" = "Petearje live mei Gemini 4 Live of GPT-Live-1.2 en harkje nei beskriuwingen fan wat de kamera sjocht.";
+"call.toggle_microphone" = "Dempe mikrofoan / Skeakelje de mikrofoan wer yn";
+"call.toggle_camera" = "Kamera oansette / Kamera útsette";
+"call.toggle_light" = "Skeakelje zaklamp";
+"call.send_shortcut_message" = "Stjoer in foarôf ynsteld berjocht";
+"call.shortcut_unavailable" = "Dizze aksje is no net beskikber.";
+"settings.call_shortcut" = "Fluchtoets foar petear";
+"settings.call_shortcut_one" = "Fluchtoets foar petear 1";
+"settings.call_shortcut_two" = "Fluchtoets foar petear 2";
+"settings.run_call_shortcut" = "Fluchtoets foar petear";
+"release_notes_ios" = "iPhone, iPad — Fluchtoets foar petear 1, 2";

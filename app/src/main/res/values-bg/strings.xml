@@ -160,4 +160,12 @@
     <string name="switch_model">Смени модела</string>
     <string name="model_switched">Моделът е сменен</string>
     <string name="allow_openai_search">Разрешете OpenAI Търсене</string>
+    <string name="call_volume_up_hold">Задържане на бутона за усилване</string>
+    <string name="call_volume_down_hold">Задържане на бутона за намаляване на звука</string>
+    <string name="call_send_shortcut_message">Изпрати предварително зададено съобщение</string>
+    <string name="call_toggle_microphone">Изключване на микрофона / Включване на микрофона</string>
+    <string name="call_toggle_camera">Включете камерата / Изключете камерата</string>
+    <string name="call_capture_view">Направете снимка / екранна снимка</string>
+    <string name="call_control_on">Включено</string>
+    <string name="call_control_off">Изкл</string>
 </resources>

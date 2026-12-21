@@ -171,5 +171,15 @@
 "openai_api_key" = "API tekla (OpenAI)";
 "settings.key_use" = "Erabili gako hau";
 "call.options" = "Elkarrizketa-kontrol gehiago";
-"release_notes" = "Proactiview-k orain OpenAIren GPT-Live-1.2 ere onartzen du, Gemini 4 Live-rekin batera, ahotsez eta kameraz zuzenean hitz egiteko.\n\nBi gakoak gordeta badituzu, elkarrizketan zehar eredua alda dezakezu. Uneko hornitzailearen API kreditua agortzen denean, Proactiview automatikoki aldatzen da beste eredura.\n\nAplikazioko hainbat akats konpondu dira.";
+"release_notes" = "Oihartzunaren babes gehigarria — Elkarrizketa-kontrol gehiago\nEgiaztatu kreditu-saldoa Google AI Studio-n\nEgiaztatu kreditu-saldoa OpenAI Platform-n";
 "welcome.description" = "Hitz egin zuzenean Gemini 4 Live edo GPT-Live-1.2-rekin eta entzun kamerak ikusten duenaren deskribapena.";
+"call.toggle_microphone" = "Isilarazi mikrofonoa / Aktibatu mikrofonoa berriro";
+"call.toggle_camera" = "Piztu kamera / Itzali kamera";
+"call.toggle_light" = "Aldatu linterna";
+"call.send_shortcut_message" = "Bidali aurrez ezarritako mezua";
+"call.shortcut_unavailable" = "Ekintza hau ez dago erabilgarri une honetan.";
+"settings.call_shortcut" = "Elkarrizketaren lasterbidea";
+"settings.call_shortcut_one" = "Elkarrizketaren lasterbidea 1";
+"settings.call_shortcut_two" = "Elkarrizketaren lasterbidea 2";
+"settings.run_call_shortcut" = "Elkarrizketaren lasterbidea";
+"release_notes_ios" = "iPhone, iPad — Elkarrizketaren lasterbidea 1, 2";

@@ -160,4 +160,12 @@
     <string name="switch_model">Skift modell</string>
     <string name="model_switched">Modellið er skift</string>
     <string name="allow_openai_search">Loyv OpenAI leitan</string>
+    <string name="call_volume_up_hold">Halt knøttin fyri hægri ljóðstyrki niðri</string>
+    <string name="call_volume_down_hold">Halt knøttin fyri lægri ljóðstyrki niðri</string>
+    <string name="call_send_shortcut_message">Send ein frammanundan skrivaðan boðskap</string>
+    <string name="call_toggle_microphone">Sløkk mikrofonina / Tendra mikrofonina aftur</string>
+    <string name="call_toggle_camera">Tendra myndatólið / Sløkk myndatólið</string>
+    <string name="call_capture_view">Tak mynd / skermmynd</string>
+    <string name="call_control_on">Á</string>
+    <string name="call_control_off">Fara</string>
 </resources>

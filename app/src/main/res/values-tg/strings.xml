@@ -160,4 +160,12 @@
     <string name="switch_model">Иваз кардани модел</string>
     <string name="model_switched">Модел иваз шуд</string>
     <string name="allow_openai_search">Ҷустуҷӯи OpenAI-ро иҷозат диҳед</string>
+    <string name="call_volume_up_hold">Тугмаи баланд кардани овозро нигоҳ доред</string>
+    <string name="call_volume_down_hold">Тугмаи паст кардани овозро нигоҳ доред</string>
+    <string name="call_send_shortcut_message">Паёми пешакӣ навишташударо фиристед</string>
+    <string name="call_toggle_microphone">Микрофонро хомӯш кунед / Микрофонро аз нав фаъол кунед</string>
+    <string name="call_toggle_camera">Камераро фаъол кунед / Камераро хомӯш кунед</string>
+    <string name="call_capture_view">Сурат гиред / скриншот</string>
+    <string name="call_control_on">Фаъол</string>
+    <string name="call_control_off">Хомӯш</string>
 </resources>

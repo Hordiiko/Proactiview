@@ -11,7 +11,7 @@
     <string name="help_voice">Voice commands during a call</string>
     <string name="help_voice_examples">“End this call.”\n“Take a photo now.”\n“Take a photo when my whole face is in the frame.”\n“Take a screenshot.”\n“Tell me when the screen lights up.”\n“Search the web for where I can buy something like this.”</string>
     <string name="help_voice_light">“Turn the flashlight on.”\n“Turn the flashlight off.”</string>
-    <string name="release_notes">Proactiview now supports OpenAI GPT-Live-1.2 alongside Gemini 4 Live. You can have a live voice conversation and ask about what the camera sees. Select GPT-Live and enter an OpenAI API key on the welcome screen or in Settings.\n\nSave a Gemini API key and an OpenAI API key to switch manually between models during a call. When your API credits run out with the active provider, Proactiview automatically switches to the other model.\n\nBug fixes across the app.</string>
+    <string name="release_notes">While the call screen is open, hold Volume Up to take a photo or capture the shared screen. Hold Volume Down to hang up. You can change both actions in Settings.\n\nThe API key fields link directly to the billing page for each saved key. You can turn extra echo protection on or off during a conversation. The home screen introduces both live models.</string>
     <string name="call_message_open">Write a message</string>
     <string name="call_message">Message to Gemini</string>
     <string name="call_message_send">Send</string>

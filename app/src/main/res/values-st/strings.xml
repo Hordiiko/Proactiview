@@ -160,4 +160,12 @@
     <string name="switch_model">Fetola moetso</string>
     <string name="model_switched">Moetso o fetotsoe</string>
     <string name="allow_openai_search">Dumella OpenAI Search</string>
+    <string name="call_volume_up_hold">Tšoara konopo ea ho phahamisa molumo</string>
+    <string name="call_volume_down_hold">Tšoara konopo ea ho theola molumo</string>
+    <string name="call_send_shortcut_message">Romela molaetsa o lokisitsoeng esale pele</string>
+    <string name="call_toggle_microphone">Tlosa microphone / Bulela maekrofono hape</string>
+    <string name="call_toggle_camera">Bulela khamera / Tima khamera</string>
+    <string name="call_capture_view">Nka senepe / skrini</string>
+    <string name="call_control_on">E butsoe</string>
+    <string name="call_control_off">E tima</string>
 </resources>

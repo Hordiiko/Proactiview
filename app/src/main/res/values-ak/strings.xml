@@ -160,4 +160,12 @@
     <string name="switch_model">Sesa mfonini</string>
     <string name="model_switched">Wɔasesa mfonini no</string>
     <string name="allow_openai_search">Ma kwan ma OpenAI Hwehwɛ</string>
+    <string name="call_volume_up_hold">Mia nne a ɛkɔ soro no kyɛ</string>
+    <string name="call_volume_down_hold">Mia nne a ɛba fam no kyɛ</string>
+    <string name="call_send_shortcut_message">Soma nkra a woasiesie</string>
+    <string name="call_toggle_microphone">Fa afiri a wɔde kasa no yɛ mum / Sɔ afiri a wɔde kasa no bio</string>
+    <string name="call_toggle_camera">Dane mfoninitwa afiri no / Dum mfoninitwa afiri no</string>
+    <string name="call_capture_view">Twa mfonini / screenshot a wɔde kyerɛw nsɛm</string>
+    <string name="call_control_on">So</string>
+    <string name="call_control_off">Adum</string>
 </resources>

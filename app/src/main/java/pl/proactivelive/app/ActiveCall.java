@@ -60,7 +60,7 @@ final class ActiveCall implements GeminiLive.Listener {
     private boolean fallbackUsed;
     private final CallSounds sounds;
     private final PhoneFlashlight flashlight;
-    private final boolean echoProtection;
+    private volatile boolean echoProtection;
     private final List<HistoryStore.Entry> transcript;
     private final Map<Integer, HistoryStore.Entry> changes = new LinkedHashMap<>();
     private final StringBuilder userText = new StringBuilder();
@@ -132,6 +132,13 @@ final class ActiveCall implements GeminiLive.Listener {
     }
 
     boolean canSwitchModel() { return alternative != null; }
+
+    boolean echoProtection() { return echoProtection; }
+
+    void toggleEchoProtection() {
+        echoProtection = !echoProtection;
+        listener.onStateChanged();
+    }
 
     void switchModel() {
         if (closed || alternative == null) return;
@@ -343,6 +350,16 @@ final class ActiveCall implements GeminiLive.Listener {
     void takePhoto() {
         captureImage(false, null, false, result -> {
             if (result.error() != null) listener.onMediaNotice(R.string.call_photo_failed);
+        });
+    }
+
+    void captureCurrentView() {
+        if (!isSharingScreen()) {
+            takePhoto();
+            return;
+        }
+        captureImage(true, null, false, result -> {
+            if (result.error() != null) listener.onMediaNotice(R.string.call_option_unavailable);
         });
     }
 

@@ -34,17 +34,13 @@ struct RootView: View {
                     VStack(alignment: .leading, spacing: 8) {
                         Text(L("app.name"))
                             .font(.largeTitle.bold())
-                        Text(L("home.subtitle"))
-                            .font(.title2.bold())
-                        Text(L("home.description"))
+                        Text(L("welcome.description"))
                             .foregroundStyle(.primary)
                     }
                     .padding(.vertical, 8)
                     .accessibilityElement(children: .ignore)
                     .accessibilityLabel(
-                        "\(L("app.name")). " +
-                        "\(L("home.subtitle")). " +
-                        L("home.description")
+                        "\(L("app.name")). " + L("welcome.description")
                     )
                     .accessibilityAddTraits(.isHeader)
 
@@ -198,6 +194,7 @@ private struct ProviderKeyField: View {
     let title: String
     @Binding var key: String
     let openAi: Bool
+    var didPaste: (() -> Void)? = nil
 
     var body: some View {
         TextField(title, text: $key)
@@ -206,9 +203,39 @@ private struct ProviderKeyField: View {
             .textInputAutocapitalization(.never)
             .autocorrectionDisabled()
 #endif
+        ProviderKeyActions(key: $key, openAi: openAi, didPaste: didPaste)
+    }
+}
+
+private struct ProviderKeyActions: View {
+    @EnvironmentObject private var model: AppModel
+    @Binding var key: String
+    let openAi: Bool
+    let didPaste: (() -> Void)?
+
+    var body: some View {
         if normalKey(key).isEmpty {
+            Button(L("settings.paste_key")) {
+                #if os(iOS)
+                let clipboard = UIPasteboard.general.string
+                #else
+                let clipboard = NSPasteboard.general.string(forType: .string)
+                #endif
+                let value = normalKey(clipboard ?? "")
+                guard !value.isEmpty, validKey(value) else {
+                    model.presentedError = L("settings.key_clipboard_error")
+                    return
+                }
+                key = value
+                didPaste?()
+            }
             Link(L("settings.get_key"), destination: URL(string: openAi
                  ? "https://platform.openai.com/api-keys" : "https://aistudio.google.com/apikey")!)
+        } else {
+            Link(openAi ? L("settings.billing").replacingOccurrences(of: "Google AI Studio", with: "OpenAI Platform")
+                : L("settings.billing"), destination: URL(string: openAi
+                    ? "https://platform.openai.com/settings/organization/billing/overview"
+                    : "https://aistudio.google.com/billing")!)
         }
     }
 }
@@ -247,6 +274,9 @@ private struct WhatsNewView: View {
                 ForEach(L("release_notes").components(separatedBy: "\n\n"), id: \.self) { paragraph in
                     Text(paragraph)
                 }
+                #if os(iOS)
+                Text(L("release_notes_ios"))
+                #endif
             }
         }
         .navigationTitle(L("home.whats_new"))
@@ -254,7 +284,7 @@ private struct WhatsNewView: View {
 }
 
 private var installedAppVersion: String {
-    Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "5.0.2"
+    Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "5.0.3"
 }
 
 private struct HomeNavigationLabel: View {
@@ -408,9 +438,32 @@ private struct CallView: View {
             DisclosureGroup(L("call.options")) {
                 moreControls
             }
+            .accessibilityActions {
+                Button(echoProtectionActionLabel) {
+                    model.toggleCallEchoProtection()
+                    AccessibilityAnnouncer.announce(echoProtectionActionLabel)
+                }
+                #if os(iOS)
+                ForEach(IOSCallShortcutSlot.allCases, id: \.self) { slot in
+                    Button(callShortcutTitle(slot)) { Task { await model.runCallShortcut(slot) } }
+                }
+                #endif
+            }
         }
         .buttonStyle(.bordered)
     }
+
+    private var echoProtectionActionLabel: String {
+        L("settings.echo_protection") + ". "
+            + L(model.callEchoProtection ? "common.enabled" : "common.disabled")
+    }
+
+    #if os(iOS)
+    private func callShortcutTitle(_ slot: IOSCallShortcutSlot) -> String {
+        let action = slot == .first ? model.settings.firstCallShortcut : model.settings.secondCallShortcut
+        return "\(L(slot.titleKey)): \(L(action.titleKey))"
+    }
+    #endif
 
     private var primaryControls: some View {
         LazyVGrid(columns: [GridItem(.adaptive(minimum: 135), spacing: 8)], spacing: 8) {
@@ -524,6 +577,15 @@ private struct CallView: View {
                         .frame(maxWidth: .infinity, minHeight: 44)
                 }
             }
+            Toggle(L("settings.echo_protection"), isOn: Binding(
+                get: { model.callEchoProtection },
+                set: { if $0 != model.callEchoProtection { model.toggleCallEchoProtection() } }
+            ))
+            #if os(iOS)
+            ForEach(IOSCallShortcutSlot.allCases, id: \.self) { slot in
+                Button(callShortcutTitle(slot)) { Task { await model.runCallShortcut(slot) } }
+            }
+            #endif
         }
     }
 }
@@ -794,16 +856,9 @@ private struct SettingsView: View {
                     Text(OpenAiLiveTransport.name).tag("openai")
                 }
                 apiKeyField
+                ProviderKeyActions(key: $apiKey, openAi: false, didPaste: saveAPIKeyIfNeeded)
 
-                Button(L("settings.paste_key")) {
-                    pasteAPIKey()
-                }
-
-                if apiKey.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
-                    Link(L("settings.get_key"), destination: URL(string: "https://aistudio.google.com/apikey")!)
-                }
-
-                ProviderKeyField(title: L("openai_api_key"), key: $openAiKey, openAi: true)
+                ProviderKeyField(title: L("openai_api_key"), key: $openAiKey, openAi: true, didPaste: saveOpenAiKey)
                     .onSubmit { saveOpenAiKey() }
                 if !normalKey(openAiKey).isEmpty || (try? model.openAiKeyStore.read()) != nil {
                     Button(role: .destructive) {
@@ -901,6 +956,8 @@ private struct SettingsView: View {
                     Text("\(L("settings.shake_sensitivity")): \(shakeSensitivityName)")
                 }
                 .disabled(!draft.shakeEnabled)
+                callShortcutSettings(slot: .first, action: $draft.firstCallShortcut, message: $draft.firstCallShortcutMessage)
+                callShortcutSettings(slot: .second, action: $draft.secondCallShortcut, message: $draft.secondCallShortcutMessage)
 #else
                 Text(L("settings.shortcuts_info"))
                     .font(.footnote)
@@ -932,14 +989,6 @@ private struct SettingsView: View {
                     ? "settings.export_api_key_warning"
                     : "settings.export_api_key_safe"))
                     .font(.footnote)
-            }
-
-            Section {
-                Link(draft.liveProvider == "openai"
-                    ? L("settings.billing").replacingOccurrences(of: "Google AI Studio", with: "OpenAI Platform")
-                    : L("settings.billing"), destination: URL(string: draft.liveProvider == "openai"
-                        ? "https://platform.openai.com/settings/organization/billing/overview"
-                        : "https://aistudio.google.com/billing")!)
             }
 
             Section(L("settings.about_section")) {
@@ -1130,22 +1179,23 @@ private struct SettingsView: View {
         } catch { model.presentedError = error.localizedDescription }
     }
 
-    private func pasteAPIKey() {
-#if os(iOS)
-        let clipboardText = UIPasteboard.general.string
-#else
-        let clipboardText = NSPasteboard.general.string(forType: .string)
-#endif
-        let normalizedKey = clipboardText?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
-        let allowed = CharacterSet(charactersIn: "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789._~-")
-        guard !normalizedKey.isEmpty,
-              normalizedKey.unicodeScalars.allSatisfy(allowed.contains) else {
-            model.presentedError = L("settings.key_clipboard_error")
-            return
+    #if os(iOS)
+    @ViewBuilder
+    private func callShortcutSettings(slot: IOSCallShortcutSlot, action: Binding<IOSCallShortcutAction>,
+                                      message: Binding<String>) -> some View {
+        Picker(L(slot.titleKey), selection: action) {
+            ForEach(IOSCallShortcutAction.allCases, id: \.self) { value in
+                Text(L(value.titleKey)).tag(value)
+            }
         }
-        apiKey = normalizedKey
-        saveAPIKeyIfNeeded()
+        if action.wrappedValue == .message {
+            TextField(L("call.send_shortcut_message"), text: Binding(get: { message.wrappedValue }, set: {
+                message.wrappedValue = String(decoding: $0.utf16.prefix(4000), as: UTF16.self)
+            }), axis: .vertical)
+                .lineLimit(1...4)
+        }
     }
+    #endif
 }
 
 private struct LanguagePickerView: View {

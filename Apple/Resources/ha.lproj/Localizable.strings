@@ -171,5 +171,15 @@
 "openai_api_key" = "Maɓallin API (OpenAI)";
 "settings.key_use" = "Yi amfani da wannan maɓalli";
 "call.options" = "Ƙarin sarrafa tattaunawa";
-"release_notes" = "Yanzu Proactiview yana tallafa wa GPT-Live-1.2 na OpenAI tare da Gemini 4 Live don hira kai tsaye da murya da kyamara.\n\nIdan ka adana maɓallan biyu, za ka iya canza samfuri yayin hira. Idan kuɗin API na mai bayar da sabis na yanzu ya ƙare, Proactiview zai koma ɗayan samfurin da kansa.\n\nAn gyara kurakurai a sassa daban-daban na manhajar.";
+"release_notes" = "Kariyar amsawa — Ƙarin sarrafa tattaunawa\nDuba ma'aunin kiredit a cikin Google AI Studio\nDuba ma'aunin kiredit a cikin OpenAI Platform";
 "welcome.description" = "Yi hira kai tsaye da Gemini 4 Live ko GPT-Live-1.2, ka saurari bayanin abin da kyamara take gani.";
+"call.toggle_microphone" = "A kashe makirufo / Kunna makirufo ɗin";
+"call.toggle_camera" = "Kunna kamara / Kashe kamara";
+"call.toggle_light" = "Juya hasken walƙiya";
+"call.send_shortcut_message" = "Aika saƙon da aka shirya";
+"call.shortcut_unavailable" = "Babu wannan aikin a yanzu.";
+"settings.call_shortcut" = "Gajeriyar hanyar hira";
+"settings.call_shortcut_one" = "Gajeriyar hanyar hira 1";
+"settings.call_shortcut_two" = "Gajeriyar hanyar hira 2";
+"settings.run_call_shortcut" = "Gajeriyar hanyar hira";
+"release_notes_ios" = "iPhone, iPad — Gajeriyar hanyar hira 1, 2";

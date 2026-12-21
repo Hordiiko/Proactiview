@@ -160,4 +160,12 @@
     <string name="switch_model">Chuyển mô hình</string>
     <string name="model_switched">Đã chuyển mô hình</string>
     <string name="allow_openai_search">Cho phép OpenAI Tìm kiếm</string>
+    <string name="call_volume_up_hold">Nhấn giữ nút tăng âm lượng</string>
+    <string name="call_volume_down_hold">Nhấn giữ nút giảm âm lượng</string>
+    <string name="call_send_shortcut_message">Gửi tin nhắn soạn sẵn</string>
+    <string name="call_toggle_microphone">Tắt tiếng micrô / Bật tiếng micrô</string>
+    <string name="call_toggle_camera">Bật máy ảnh / Tắt máy ảnh</string>
+    <string name="call_capture_view">Chụp ảnh / ảnh chụp màn hình</string>
+    <string name="call_control_on">TRÊN</string>
+    <string name="call_control_off">Tắt</string>
 </resources>

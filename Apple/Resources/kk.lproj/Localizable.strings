@@ -171,5 +171,15 @@
 "openai_api_key" = "API кілті (OpenAI)";
 "settings.key_use" = "Осы кілтті пайдалану";
 "call.options" = "Қосымша сөйлесуді басқару элементтері";
-"release_notes" = "Proactiview енді дауыс пен камера арқылы тікелей сөйлесу үшін Gemini 4 Live-мен қатар OpenAI-дың GPT-Live-1.2 моделін де қолдайды.\n\nЕкі кілт те сақталған болса, әңгіме кезінде модельді ауыстыруға болады. Қолданыстағы провайдердің API кредиті біткенде, Proactiview автоматты түрде екінші модельге ауысады.\n\nҚолданбаның әртүрлі бөлігіндегі қателер түзетілді.";
+"release_notes" = "Қосымша жаңғырық қорғау — Қосымша сөйлесуді басқару элементтері\nGoogle AI Studio ішіндегі несие балансын тексеріңіз\nOpenAI Platform ішіндегі несие балансын тексеріңіз";
 "welcome.description" = "Gemini 4 Live немесе GPT-Live-1.2 модельдерімен тікелей сөйлесіп, камера көріп тұрған нәрсенің сипаттамасын тыңдаңыз.";
+"call.toggle_microphone" = "Микрофонның дыбысын өшіру / Микрофонның дыбысын қосу";
+"call.toggle_camera" = "Камераны қосыңыз / Камераны өшіріңіз";
+"call.toggle_light" = "Шамды қосу/өшіру";
+"call.send_shortcut_message" = "Алдын ала жазылған хабарды жіберу";
+"call.shortcut_unavailable" = "Бұл әрекет дәл қазір қолжетімсіз.";
+"settings.call_shortcut" = "Сөйлесу төте жолы";
+"settings.call_shortcut_one" = "Сөйлесу төте жолы 1";
+"settings.call_shortcut_two" = "Сөйлесу төте жолы 2";
+"settings.run_call_shortcut" = "Сөйлесу төте жолы";
+"release_notes_ios" = "iPhone, iPad — Сөйлесу төте жолы 1, 2";

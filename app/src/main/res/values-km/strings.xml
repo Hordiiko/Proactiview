@@ -160,4 +160,12 @@
     <string name="switch_model">ប្ដូរម៉ូដែល</string>
     <string name="model_switched">បានប្ដូរម៉ូដែល</string>
     <string name="allow_openai_search">អនុញ្ញាតឱ្យ OpenAI ស្វែងរក</string>
+    <string name="call_volume_up_hold">ចុចប៊ូតុងដំឡើងសំឡេងឱ្យជាប់</string>
+    <string name="call_volume_down_hold">ចុចប៊ូតុងបន្ថយសំឡេងឱ្យជាប់</string>
+    <string name="call_send_shortcut_message">ផ្ញើសារដែលបានកំណត់ជាមុន</string>
+    <string name="call_toggle_microphone">បិទមីក្រូហ្វូន / បើកមីក្រូហ្វូន</string>
+    <string name="call_toggle_camera">បើកកាមេរ៉ា / បិទកាមេរ៉ា</string>
+    <string name="call_capture_view">ថតរូប / រូបថតអេក្រង់</string>
+    <string name="call_control_on">បើក</string>
+    <string name="call_control_off">បិទ</string>
 </resources>

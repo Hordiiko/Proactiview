@@ -171,5 +171,15 @@
 "openai_api_key" = "API açary (OpenAI)";
 "settings.key_use" = "Şu açary ulan";
 "call.options" = "Has köp gepleşik dolandyryşlary";
-"release_notes" = "Proactiview indi ses we kamera arkaly göni söhbetdeşlik üçin Gemini 4 Live bilen birlikde OpenAI-iň GPT-Live-1.2 modelini hem goldaýar.\n\nIki açar hem saklanan bolsa, söhbetdeşlik wagtynda modeli çalşyp bilersiňiz. Häzirki üpjün edijiniň API karzy gutaranda, Proactiview awtomatik usulda beýleki modele geçýär.\n\nProgrammanyň dürli böleklerindäki ýalňyşlar düzedildi.";
+"release_notes" = "Goşmaça eho goragy — Has köp gepleşik dolandyryşlary\nGoogle AI Studio-de karz balansyny barlaň\nOpenAI Platform-de karz balansyny barlaň";
 "welcome.description" = "Gemini 4 Live ýa-da GPT-Live-1.2 bilen göni gürleşiň we kameranyň görýän zatlarynyň düşündirişini diňläň.";
+"call.toggle_microphone" = "Mikrofony öçüriň / Mikrofony täzeden açyň";
+"call.toggle_camera" = "Kamerany açyň / Kamerany öçüriň";
+"call.toggle_light" = "Elçyrany çalşyň";
+"call.send_shortcut_message" = "Öňünden ýazylan habary iberiň";
+"call.shortcut_unavailable" = "Bu hereket häzir elýeterli däl.";
+"settings.call_shortcut" = "Söhbetdeşlik gysga ýoly";
+"settings.call_shortcut_one" = "Söhbetdeşlik gysga ýoly 1";
+"settings.call_shortcut_two" = "Söhbetdeşlik gysga ýoly 2";
+"settings.run_call_shortcut" = "Söhbetdeşlik gysga ýoly";
+"release_notes_ios" = "iPhone, iPad — Söhbetdeşlik gysga ýoly 1, 2";

@@ -166,7 +166,7 @@
     <string name="whats_new">Çfarë ka të re</string>
     <string name="whats_new_version">Çfarë ka të re në {0}</string>
     <string name="help_voice_examples">"Përfundoni këtë telefonatë."&#10;"Bëni një foto tani."&#10;"Bëni një foto kur e gjithë fytyra ime është në kornizë."&#10;"Bëni një pamje nga ekrani."&#10;"Më thuaj kur të ndizet ekrani."&#10;"Kërko në ueb se ku mund të blej diçka të tillë."</string>
-    <string name="release_notes">Proactiview tani mbështet edhe GPT-Live-1.2 të OpenAI, krahas Gemini 4 Live, për biseda në kohë reale me zë dhe kamerë.&#10;&#10;Kur të dy çelësat janë ruajtur, mund të ndërrosh model gjatë bisedës. Kur mbaron krediti i API-së te ofruesi aktiv, Proactiview kalon automatikisht te modeli tjetër.&#10;&#10;U ndreqën gabime në pjesë të ndryshme të aplikacionit.</string>
+    <string name="release_notes">Mbrojtje shtesë nga jehona — Më shumë kontrolle bisedash&#10;Kontrolloni gjendjen e kredisë në Google AI Studio&#10;Kontrolloni gjendjen e kredisë në OpenAI Platform</string>
     <string name="call_message">Mesazh</string>
     <string name="call_message_send">Dërgo</string>
     <string name="call_message_error">Mesazhi nuk mund të dërgohej.</string>

@@ -160,4 +160,12 @@
     <string name="switch_model">Wikselje fan model</string>
     <string name="model_switched">Model wiksele</string>
     <string name="allow_openai_search">OpenAI Search tastean</string>
+    <string name="call_volume_up_hold">Hâld de knop foar lûd omheech yndrukt</string>
+    <string name="call_volume_down_hold">Hâld de knop foar lûd omleech yndrukt</string>
+    <string name="call_send_shortcut_message">Stjoer in foarôf ynsteld berjocht</string>
+    <string name="call_toggle_microphone">Dempe mikrofoan / Skeakelje de mikrofoan wer yn</string>
+    <string name="call_toggle_camera">Kamera oansette / Kamera útsette</string>
+    <string name="call_capture_view">Nim foto / skermprint</string>
+    <string name="call_control_on">Op</string>
+    <string name="call_control_off">Út</string>
 </resources>

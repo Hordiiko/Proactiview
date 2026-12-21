@@ -171,5 +171,15 @@
 "openai_api_key" = "API avain (OpenAI)";
 "settings.key_use" = "Käytä tätä avainta";
 "call.options" = "Lisää keskustelun ohjausta";
-"release_notes" = "Proactiview tukee nyt Gemini 4 Liven lisäksi OpenAI:n GPT-Live-1.2:ta reaaliaikaisissa ääni- ja kamerakeskusteluissa.\n\nKun molemmat avaimet on tallennettu, voit vaihtaa mallia kesken puhelun. Kun nykyisen palveluntarjoajan API-saldo loppuu, Proactiview vaihtaa automaattisesti toiseen malliin.\n\nVirhekorjauksia sovelluksen eri osiin.";
+"release_notes" = "Ylimääräinen kaikusuojaus — Lisää keskustelun ohjausta\nTarkista luottosaldo muodossa Google AI Studio\nTarkista luottosaldo muodossa OpenAI Platform";
 "welcome.description" = "Keskustele reaaliajassa Gemini 4 Liven tai GPT-Live-1.2:n kanssa ja kuuntele kuvauksia siitä, mitä kamera näkee.";
+"call.toggle_microphone" = "Mykistä mikrofoni / Poista mikrofonin mykistys";
+"call.toggle_camera" = "Kytke kamera päälle / Sammuta kamera";
+"call.toggle_light" = "Taskulamppu päälle/pois";
+"call.send_shortcut_message" = "Lähetä valmis viesti";
+"call.shortcut_unavailable" = "Tämä toiminto ei ole tällä hetkellä käytettävissä.";
+"settings.call_shortcut" = "Puhelun pikakomento";
+"settings.call_shortcut_one" = "Puhelun pikakomento 1";
+"settings.call_shortcut_two" = "Puhelun pikakomento 2";
+"settings.run_call_shortcut" = "Puhelun pikakomento";
+"release_notes_ios" = "iPhone, iPad — Puhelun pikakomento 1, 2";

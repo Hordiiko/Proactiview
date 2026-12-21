@@ -171,5 +171,15 @@
 "openai_api_key" = "API key (OpenAI)";
 "settings.key_use" = "Vê kilîlê bi kar bîne";
 "call.options" = "Zêdetir kontrolên danûstendinê";
-"release_notes" = "Proactiview êdî ji bo axaftinên zindî bi deng û kamerayê, li kêleka Gemini 4 Live piştgirî dide GPT-Live-1.2 ya OpenAI.\n\nGer her du mifte hatibin tomarkirin, tu dikarî di dema axaftinê de modelê biguherînî. Dema ku krediya API ya pêşkêşkarê heyî biqede, Proactiview bixwe derbasî modela din dibe.\n\nŞaşiyên li beşên cuda yên sepanê hatin rastkirin.";
+"release_notes" = "Parastina echo Extra — Zêdetir kontrolên danûstendinê\nBalansa krediyê li Google AI Studio kontrol bikin\nBalansa krediyê li OpenAI Platform kontrol bikin";
 "welcome.description" = "Bi Gemini 4 Live an GPT-Live-1.2 re zindî biaxive û guhdarî ravekirina tiştên ku kamera dibîne bike.";
+"call.toggle_microphone" = "Mîkrofonê qut bike / Mîkrofonê vekin";
+"call.toggle_camera" = "Kamera veke / Kamera vemirînin";
+"call.toggle_light" = "Ronayê biguherîne";
+"call.send_shortcut_message" = "Peyama amade bişîne";
+"call.shortcut_unavailable" = "Ev çalakî niha ne berdest e.";
+"settings.call_shortcut" = "Kurterêya axaftinê";
+"settings.call_shortcut_one" = "Kurterêya axaftinê 1";
+"settings.call_shortcut_two" = "Kurterêya axaftinê 2";
+"settings.run_call_shortcut" = "Kurterêya axaftinê";
+"release_notes_ios" = "iPhone, iPad — Kurterêya axaftinê 1, 2";

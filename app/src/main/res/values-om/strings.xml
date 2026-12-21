@@ -160,4 +160,12 @@
     <string name="switch_model">Moodeela jijjiiri</string>
     <string name="model_switched">Moodeelli jijjiirame</string>
     <string name="allow_openai_search">OpenAI Search hayyamaa</string>
+    <string name="call_volume_up_hold">Qabduu sagalee dabalu dhiibii qabi</string>
+    <string name="call_volume_down_hold">Qabduu sagalee hir’isu dhiibii qabi</string>
+    <string name="call_send_shortcut_message">Ergaa qophaa’e ergi</string>
+    <string name="call_toggle_microphone">Sagalee maaykiroofoonii cufi / Sagalee maaykiroofoonii deebisii bani</string>
+    <string name="call_toggle_camera">Kaameeraa ibsi / Kaameeraa cufaa</string>
+    <string name="call_capture_view">Suuraa ka\'aa / suuraa iskiriinii</string>
+    <string name="call_control_on">Irra</string>
+    <string name="call_control_off">Dhaamsuu</string>
 </resources>

@@ -171,5 +171,15 @@
 "openai_api_key" = "API բանալի (OpenAI)";
 "settings.key_use" = "Օգտագործել այս բանալին";
 "call.options" = "Ավելի շատ խոսակցությունների կառավարում";
-"release_notes" = "Proactiview-ն այժմ Gemini 4 Live-ի հետ մեկտեղ աջակցում է նաև OpenAI-ի GPT-Live-1.2 մոդելը՝ ձայնով ու տեսախցիկով ուղիղ զրույցների համար։\n\nԵրկու բանալիները պահելու դեպքում կարող եք փոխել մոդելը զրույցի ընթացքում։ Երբ ընթացիկ մատակարարի API վարկերը սպառվում են, Proactiview-ն ինքնաբերաբար անցնում է մյուս մոդելին։\n\nՈւղղվել են հավելվածի տարբեր մասերի սխալներ։";
+"release_notes" = "Լրացուցիչ արձագանքային պաշտպանություն — Ավելի շատ խոսակցությունների կառավարում\nՍտուգեք վարկային մնացորդը Google AI Studio-ում\nՍտուգեք վարկային մնացորդը OpenAI Platform-ում";
 "welcome.description" = "Ուղիղ զրուցեք Gemini 4 Live-ի կամ GPT-Live-1.2-ի հետ և լսեք, թե ինչ է տեսնում տեսախցիկը։";
+"call.toggle_microphone" = "Անջատել խոսափողը / Միացնել խոսափողը";
+"call.toggle_camera" = "Միացնել տեսախցիկը / Անջատեք տեսախցիկը";
+"call.toggle_light" = "Միացնել լապտերը";
+"call.send_shortcut_message" = "Ուղարկել նախապես գրված հաղորդագրությունը";
+"call.shortcut_unavailable" = "Այս գործողությունն այս պահին անհասանելի է:";
+"settings.call_shortcut" = "Զրույցի դյուրանցում";
+"settings.call_shortcut_one" = "Զրույցի դյուրանցում 1";
+"settings.call_shortcut_two" = "Զրույցի դյուրանցում 2";
+"settings.run_call_shortcut" = "Զրույցի դյուրանցում";
+"release_notes_ios" = "iPhone, iPad — Զրույցի դյուրանցում 1, 2";

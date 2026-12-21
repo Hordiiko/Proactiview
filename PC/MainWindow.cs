@@ -241,15 +241,11 @@ internal sealed partial class MainWindow : Window
         pendingConversation = null;
         var content = Column();
         var heading = Heading("");
-        var openAi = settings.AvailableModelIsOpenAi;
-        var model = openAi ? OpenAiLiveProtocol.Name : strings["model_name"];
-        var description = strings.ForProvider("home_description", openAi);
+        var description = strings["welcome_description"];
         heading.Inlines.Add(new Run("Proactiview") { FontSize = 32 });
         heading.Inlines.Add(new LineBreak());
-        heading.Inlines.Add(new Run(model) { FontSize = 21 });
-        heading.Inlines.Add(new LineBreak());
         heading.Inlines.Add(new Run(description) { FontSize = 16, FontWeight = FontWeights.Normal });
-        AutomationProperties.SetName(heading, $"Proactiview. {model}. {description}");
+        AutomationProperties.SetName(heading, $"Proactiview. {description}");
         content.Children.Add(heading);
         var start = Button("start_call", () => StartConversation());
         var settingsButton = Button("settings", () => ShowSettings());
@@ -323,12 +319,14 @@ internal sealed partial class MainWindow : Window
     }
 
     private void StartConversation(Conversation? previous = null, bool favorites = false, bool? useOpenAi = null,
-        LiveCall.MediaState? media = null, bool allowFallback = true, bool? continuing = null)
+        LiveCall.MediaState? media = null, bool allowFallback = true, bool? continuing = null,
+        bool? echoProtection = null)
     {
         if (activeCall is not null) return;
         var callSettings = settings with
         {
-            WindowsLiveProvider = (useOpenAi ?? settings.AvailableModelIsOpenAi) ? OpenAiLiveProtocol.Provider : null
+            WindowsLiveProvider = (useOpenAi ?? settings.AvailableModelIsOpenAi) ? OpenAiLiveProtocol.Provider : null,
+            EchoProtection = echoProtection ?? settings.EchoProtection
         };
         var key = callSettings.CallKey;
         if (key.Length == 0)
@@ -395,6 +393,11 @@ internal sealed partial class MainWindow : Window
                 call.End();
             }));
         controls.Children.Add(actions);
+        var echoProtection = new CheckBox { Content = strings["echo_protection"], IsChecked = call.EchoProtection,
+            Margin = new Thickness(0, 4, 0, 4) };
+        echoProtection.Checked += (_, _) => call.EchoProtection = true;
+        echoProtection.Unchecked += (_, _) => call.EchoProtection = false;
+        controls.Children.Add(echoProtection);
         var devices = new ComboBox { Margin = new Thickness(0, 4, 0, 12), MinHeight = 34, MaxDropDownHeight = 300 };
         AutomationProperties.SetName(devices, strings["camera_device"]);
         controls.Children.Add(devices);
@@ -481,7 +484,7 @@ internal sealed partial class MainWindow : Window
             if (settings.HasBothKeys && (switchRequested || (allowFallback && message == "call_quota_error")))
             {
                 StartConversation(call.Conversation, favorites, !openAi, call.Media, allowFallback: switchRequested && allowFallback,
-                    continuing: continuing);
+                    continuing: continuing, echoProtection: call.EchoProtection);
                 SetStatus(strings["model_switched"] + " " + (!openAi ? OpenAiLiveProtocol.Name : strings["model_name"]));
                 return;
             }

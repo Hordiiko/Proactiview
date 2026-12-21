@@ -160,4 +160,12 @@
     <string name="switch_model">Newid model</string>
     <string name="model_switched">Newidiwyd y model</string>
     <string name="allow_openai_search">Caniatáu OpenAI Search</string>
+    <string name="call_volume_up_hold">Dal y botwm codi sain</string>
+    <string name="call_volume_down_hold">Dal y botwm gostwng sain</string>
+    <string name="call_send_shortcut_message">Anfon neges barod</string>
+    <string name="call_toggle_microphone">Tewi meicroffon / Dad-dewi meicroffon</string>
+    <string name="call_toggle_camera">Trowch y camera ymlaen / Trowch y camera i ffwrdd</string>
+    <string name="call_capture_view">Tynnwch lun / sgrinlun</string>
+    <string name="call_control_on">Ar</string>
+    <string name="call_control_off">I ffwrdd</string>
 </resources>

@@ -171,5 +171,15 @@
 "openai_api_key" = "Caabi API (OpenAI)";
 "settings.key_use" = "Jëfandikoo caabi bii";
 "call.options" = "Yeneen doxalinu waxtaan";
-"release_notes" = "Léegi Proactiview day doxal GPT-Live-1.2 bu OpenAI ak Gemini 4 Live ngir waxtaan ci saa si ak baat ak kamera.\n\nBoo dencee ñaari caabi yi, mën nga soppi model bi bi ngay waxtaan. Bu xaalisu API bi ci joxkat bi ngay jëfandikoo jeexee, Proactiview dina dem ci beneen model bi ci boppam.\n\nJubbanti nañu njuumte yi ci pàcci app bi yu bari.";
+"release_notes" = "Aar echo bu gëna mag — Yeneen doxalinu waxtaan\nSaytu saldo leble bi ci Google AI Studio\nSaytu saldo leble bi ci OpenAI Platform";
 "welcome.description" = "Waxtaanal ci saa si ak Gemini 4 Live walla GPT-Live-1.2 te déglu li kamera bi di gis.";
+"call.toggle_microphone" = "Tëjal mikro bi / Ubbiwaat mikro bi";
+"call.toggle_camera" = "Taalal kamera bi / Fatt kamera bi";
+"call.toggle_light" = "Bayi làmp-tors";
+"call.send_shortcut_message" = "Yónnee bataaxal bu ñu waajal";
+"call.shortcut_unavailable" = "Jëf jii amul ci jamono jii.";
+"settings.call_shortcut" = "Gàttalu waxtaan";
+"settings.call_shortcut_one" = "Gàttalu waxtaan 1";
+"settings.call_shortcut_two" = "Gàttalu waxtaan 2";
+"settings.run_call_shortcut" = "Gàttalu waxtaan";
+"release_notes_ios" = "iPhone, iPad — Gàttalu waxtaan 1, 2";

@@ -160,4 +160,12 @@
     <string name="switch_model">მოდელის შეცვლა</string>
     <string name="model_switched">მოდელი შეიცვალა</string>
     <string name="allow_openai_search">OpenAI Search-ის დაშვება</string>
+    <string name="call_volume_up_hold">ხმის აწევის ღილაკის დაჭერა და დაყოვნება</string>
+    <string name="call_volume_down_hold">ხმის დაწევის ღილაკის დაჭერა და დაყოვნება</string>
+    <string name="call_send_shortcut_message">წინასწარ მომზადებული შეტყობინების გაგზავნა</string>
+    <string name="call_toggle_microphone">Მიკროფონის დადუმება / Მიკროფონის დადუმების მოხსნა</string>
+    <string name="call_toggle_camera">Ჩართეთ კამერა / Გამორთეთ კამერა</string>
+    <string name="call_capture_view">Ფოტოს გადაღება / ეკრანის ანაბეჭდი</string>
+    <string name="call_control_on">Ჩართულია</string>
+    <string name="call_control_off">Გამორთულია</string>
 </resources>

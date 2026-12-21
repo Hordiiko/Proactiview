@@ -11,7 +11,7 @@
     <string name="help_voice">Llamada kachkaptin kunkawan kamachiykuna</string>
     <string name="help_voice_examples">“Kay waqyakuyta tukuchiy”.\n“Kunanqa fotota horqoy”, nispa.\n“Lliw uyay marcopi kachkaptin fotota hurquy”.\n“Pantallapa fotonta hurquy.”\n“Pantalla k’anchariqtin willaway”, nispa.\n“Web nisqapi maskhay maymantachus kay hinata rantiyman chayta”.</string>
     <string name="help_voice_light">“Linternata llank’achiy”.\n“Linternata wañuchiy”, nispa.</string>
-    <string name="release_notes">Proactiview kunan OpenAI nisqapa GPT-Live-1.2 modelontapas llamk’achin Gemini 4 Live nisqawan kuska, kunkawan camarawan kikin pachapi rimanapaq.\n\nIskay kichanata waqaychaspaqa rimachkaspayki modelota tikrayta atinki. Llamkachisqa quqpa API qullqin tukukuptin, Proactiview kikinmanta huk modeloman tikran.\n\nApp nisqapa imaymana pantayninkuna allinchakun.</string>
+    <string name="release_notes">Uyariyta yapana ñit’inata ñit’iy hap’iy — Fotota hurquy / pantalla hap’iy\nUyariyta pisiyachina ñit’inata ñit’iy hap’iy — Rimanakuy tukuchiy\n\nYapa eco hark’ay — Aswan rimanakuy kamachiy\nGoogle AI Studio nisqapi qullqimanta qullqita qhaway\nOpenAI Platform nisqapi qullqimanta qullqita qhaway</string>
     <string name="call_message_open">Huk willakuyta qillqay</string>
     <string name="call_message">Gemini nisqaman willakuy</string>
     <string name="call_message_send">Apachiy</string>

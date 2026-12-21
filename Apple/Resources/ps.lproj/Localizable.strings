@@ -171,5 +171,15 @@
 "openai_api_key" = "API کیلي (OpenAI)";
 "settings.key_use" = "دا کیلي وکاروئ";
 "call.options" = "د خبرو اترو نور کنټرولونه";
-"release_notes" = "Proactiview اوس د Gemini 4 Live ترڅنګ د OpenAI GPT-Live-1.2 هم د غږ او کمرې له لارې د ژوندیو خبرو لپاره مني.\n\nکه دواړه کیلي خوندي وي، د خبرو پر مهال ماډل بدلولای شئ. کله چې د اوسني چمتوکوونکي API اعتبار پای ته ورسېږي، Proactiview په خپله بل ماډل ته اوړي.\n\nد اپلېکېشن په بېلابېلو برخو کې تېروتنې سمې شوې دي.";
+"release_notes" = "د اکو اضافي محافظت — د خبرو اترو نور کنټرولونه\nپه Google AI Studio کې د کریډیټ بیلانس چیک کړئ\nپه OpenAI Platform کې د کریډیټ بیلانس چیک کړئ";
 "welcome.description" = "له Gemini 4 Live یا GPT-Live-1.2 سره ژوندۍ خبرې وکړئ او د هغه څه تشریح واورئ چې کمره یې ویني.";
+"call.toggle_microphone" = "مایکروفون خاموش کړئ / مایکروفون بېرته چالان کړئ";
+"call.toggle_camera" = "کیمره چالان کړئ / کیمره بنده کړئ";
+"call.toggle_light" = "فلش لائټ بدل کړئ";
+"call.send_shortcut_message" = "چمتو شوی پیغام ولېږئ";
+"call.shortcut_unavailable" = "دا عمل اوس مهال شتون نلري.";
+"settings.call_shortcut" = "د خبرو لنډلار";
+"settings.call_shortcut_one" = "د خبرو لنډلار 1";
+"settings.call_shortcut_two" = "د خبرو لنډلار 2";
+"settings.run_call_shortcut" = "د خبرو لنډلار";
+"release_notes_ios" = "iPhone, iPad — د خبرو لنډلار 1, 2";

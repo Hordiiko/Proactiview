@@ -160,4 +160,12 @@
     <string name="switch_model">Modeli çalyş</string>
     <string name="model_switched">Model çalşyldy</string>
     <string name="allow_openai_search">OpenAI gözlegine rugsat beriň</string>
+    <string name="call_volume_up_hold">Sesi ýokarlandyrýan düwmäni basyp saklaň</string>
+    <string name="call_volume_down_hold">Sesi peseldýän düwmäni basyp saklaň</string>
+    <string name="call_send_shortcut_message">Öňünden ýazylan habary iberiň</string>
+    <string name="call_toggle_microphone">Mikrofony öçüriň / Mikrofony täzeden açyň</string>
+    <string name="call_toggle_camera">Kamerany açyň / Kamerany öçüriň</string>
+    <string name="call_capture_view">Surata alyň / skrinshot</string>
+    <string name="call_control_on">Işlediň</string>
+    <string name="call_control_off">Öçürilen</string>
 </resources>

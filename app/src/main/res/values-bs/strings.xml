@@ -160,4 +160,12 @@
     <string name="switch_model">Promijeni model</string>
     <string name="model_switched">Model je promijenjen</string>
     <string name="allow_openai_search">Dozvolite OpenAI pretragu</string>
+    <string name="call_volume_up_hold">Zadržite dugme za pojačavanje zvuka</string>
+    <string name="call_volume_down_hold">Zadržite dugme za stišavanje zvuka</string>
+    <string name="call_send_shortcut_message">Pošalji unaprijed pripremljenu poruku</string>
+    <string name="call_toggle_microphone">Isključi mikrofon / Uključi mikrofon</string>
+    <string name="call_toggle_camera">Uključite kameru / Isključite kameru</string>
+    <string name="call_capture_view">Fotografiraj / screenshot</string>
+    <string name="call_control_on">On</string>
+    <string name="call_control_off">Isključeno</string>
 </resources>

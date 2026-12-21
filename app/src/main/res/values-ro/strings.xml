@@ -160,4 +160,12 @@
     <string name="switch_model">Schimbă modelul</string>
     <string name="model_switched">Modelul a fost schimbat</string>
     <string name="allow_openai_search">Permite căutarea OpenAI</string>
+    <string name="call_volume_up_hold">Ține apăsat butonul de mărire a volumului</string>
+    <string name="call_volume_down_hold">Ține apăsat butonul de reducere a volumului</string>
+    <string name="call_send_shortcut_message">Trimite un mesaj prestabilit</string>
+    <string name="call_toggle_microphone">Dezactivați microfonul / Activați microfonul</string>
+    <string name="call_toggle_camera">Porniți camera / Opriți camera</string>
+    <string name="call_capture_view">Faceți o fotografie / captură de ecran</string>
+    <string name="call_control_on">Pe</string>
+    <string name="call_control_off">Oprit</string>
 </resources>

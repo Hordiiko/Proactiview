@@ -160,4 +160,12 @@
     <string name="switch_model">Modellváltás</string>
     <string name="model_switched">Modellváltás megtörtént</string>
     <string name="allow_openai_search">OpenAI Keresés engedélyezése</string>
+    <string name="call_volume_up_hold">Hangerő fel gomb nyomva tartása</string>
+    <string name="call_volume_down_hold">Hangerő le gomb nyomva tartása</string>
+    <string name="call_send_shortcut_message">Előre megírt üzenet küldése</string>
+    <string name="call_toggle_microphone">Mikrofon némítása / Mikrofon némításának feloldása</string>
+    <string name="call_toggle_camera">Kapcsolja be a kamerát / Kapcsolja ki a kamerát</string>
+    <string name="call_capture_view">Fotózni / képernyőkép</string>
+    <string name="call_control_on">On</string>
+    <string name="call_control_off">Le</string>
 </resources>

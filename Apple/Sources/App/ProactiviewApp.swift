@@ -1,8 +1,13 @@
 import SwiftUI
 
 @main
+@MainActor
 struct ProactiviewApp: App {
+    #if os(iOS)
+    @StateObject private var model = IOSCallShortcutBridge.model
+    #else
     @StateObject private var model = AppModel()
+    #endif
 
     var body: some Scene {
         let locale = Locale(identifier: model.settings.languageCode)

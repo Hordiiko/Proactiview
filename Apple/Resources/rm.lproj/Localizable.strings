@@ -171,5 +171,15 @@
 "openai_api_key" = "Clav API (OpenAI)";
 "settings.key_use" = "Duvrar questa clav";
 "call.options" = "Elements supplementars per diriger il discurs";
-"release_notes" = "Proactiview sustegna ussa GPT-Live-1.2 dad OpenAI sper Gemini 4 Live per conversaziuns directas cun vusch e camera.\n\nCun omaduas clavs arcunadas pos ti midar il model durant ina conversaziun. Cur ch'il credit API dal furnitur activ è consumà, mida Proactiview automaticamain a l'auter model.\n\nErrurs èn vegnids curregids en pliras parts da l’app.";
+"release_notes" = "Ulteriura protecziun da l’eco — Elements supplementars per diriger il discurs\nControllar il credit da Google AI Studio.\nControllar il credit da OpenAI Platform.";
 "welcome.description" = "Discurra directamain cun Gemini 4 Live u GPT-Live-1.2 e ta lascha descriver quai che la camera vesa.";
+"call.toggle_microphone" = "Deactivar il microfon / Activar il microfon";
+"call.toggle_camera" = "Envidar la camera. / Envidai la camera.";
+"call.toggle_light" = "Stizzar la lampa da giaglioffa.\nActivar/deactivar il maletg liber.";
+"call.send_shortcut_message" = "Trametter in messadi preparà";
+"call.shortcut_unavailable" = "Questa funcziun n’è actualmain betg disponibla.";
+"settings.call_shortcut" = "Scursanida da conversaziun";
+"settings.call_shortcut_one" = "Scursanida da conversaziun 1";
+"settings.call_shortcut_two" = "Scursanida da conversaziun 2";
+"settings.run_call_shortcut" = "Scursanida da conversaziun";
+"release_notes_ios" = "iPhone, iPad — Scursanida da conversaziun 1, 2";

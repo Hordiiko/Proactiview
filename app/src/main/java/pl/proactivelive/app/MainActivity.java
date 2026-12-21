@@ -40,7 +40,9 @@ import android.text.method.LinkMovementMethod;
 import android.text.style.URLSpan;
 import android.util.DisplayMetrics;
 import android.view.Gravity;
+import android.view.KeyEvent;
 import android.view.View;
+import android.view.ViewConfiguration;
 import android.view.Window;
 import android.view.WindowInsets;
 import android.view.accessibility.AccessibilityNodeInfo;
@@ -55,6 +57,7 @@ import android.widget.ListView;
 import android.widget.RadioButton;
 import android.widget.RadioGroup;
 import android.widget.ScrollView;
+import android.widget.Spinner;
 import android.widget.Switch;
 import android.widget.TextView;
 import android.widget.Toast;
@@ -217,6 +220,10 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private RadioButton frontLens;
     private Button transcriptButton;
     private LinearLayout transcriptPanel;
+    private KeyEvent volumePress;
+    private int pairedVolumeKey;
+    private boolean volumeActionConsumed;
+    private Runnable volumeHold;
 
     static Intent shortcutIntent(Context context) {
         return new Intent(context, MainActivity.class).putExtra(SHORTCUT_EXTRA, SHORTCUT_TOKEN);
@@ -372,10 +379,108 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     @Override
     protected void onStop() {
         visible = false;
+        cancelVolumeHold();
+        volumePress = null;
+        pairedVolumeKey = 0;
         if (flushSettingsKey != null) flushSettingsKey.run();
         if (!awaitingCallPermissions && !callPermissionsReady) starting = false;
         voicePreview.stop();
         super.onStop();
+    }
+
+    @Override
+    public void onWindowFocusChanged(boolean focused) {
+        super.onWindowFocusChanged(focused);
+        if (!focused) cancelVolumeHold();
+    }
+
+    @Override
+    public boolean dispatchKeyEvent(KeyEvent event) {
+        int key = event.getKeyCode();
+        if (key != KeyEvent.KEYCODE_VOLUME_UP && key != KeyEvent.KEYCODE_VOLUME_DOWN)
+            return super.dispatchKeyEvent(event);
+
+        if (event.getAction() == KeyEvent.ACTION_DOWN) {
+            if (key == pairedVolumeKey) return true;
+            if (volumePress != null) {
+                if (key != volumePress.getKeyCode()) {
+                    pairedVolumeKey = key;
+                    cancelVolumeHold();
+                } else if (event.isLongPress() && volumeHold != null) {
+                    Runnable action = volumeHold;
+                    main.removeCallbacks(action);
+                    action.run();
+                }
+                return true;
+            }
+            ActiveCall source = call;
+            if (pairedVolumeKey != 0 || !visible || screen != Screen.CALL || source == null
+                    || event.getRepeatCount() != 0) return super.dispatchKeyEvent(event);
+            volumePress = event;
+            volumeActionConsumed = false;
+            volumeHold = () -> {
+                volumeHold = null;
+                volumeActionConsumed = true;
+                if (visible && hasWindowFocus() && screen == Screen.CALL && call == source)
+                    performVolumeShortcut(key == KeyEvent.KEYCODE_VOLUME_UP);
+            };
+            main.postDelayed(volumeHold, ViewConfiguration.getLongPressTimeout());
+            return true;
+        }
+
+        if (event.getAction() == KeyEvent.ACTION_UP) {
+            if (key == pairedVolumeKey) {
+                pairedVolumeKey = 0;
+                return true;
+            }
+            if (volumePress != null && key == volumePress.getKeyCode()) {
+                KeyEvent down = volumePress;
+                boolean adjust = !volumeActionConsumed && !event.isCanceled();
+                cancelVolumeHold();
+                volumePress = null;
+                if (adjust) {
+                    super.dispatchKeyEvent(down);
+                    super.dispatchKeyEvent(event);
+                }
+                return true;
+            }
+        }
+        return super.dispatchKeyEvent(event);
+    }
+
+    private void cancelVolumeHold() {
+        if (volumeHold == null) return;
+        main.removeCallbacks(volumeHold);
+        volumeHold = null;
+        volumeActionConsumed = true;
+    }
+
+    private void performVolumeShortcut(boolean volumeUp) {
+        switch (CallShortcut.preference(preferences, volumeUp)) {
+            case MODEL -> {
+                if (call.canSwitchModel()) call.switchModel();
+                else setNotice(R.string.call_option_unavailable);
+            }
+            case FLASHLIGHT -> {
+                if (!call.isMediaPaused()) toggleFlashlight();
+                else setNotice(R.string.call_option_unavailable);
+            }
+            case MICROPHONE -> {
+                if (microphoneButton.isEnabled()) microphoneButton.performClick();
+                else setNotice(R.string.call_option_unavailable);
+            }
+            case CAMERA -> {
+                if (cameraButton.isEnabled()) cameraButton.performClick();
+                else setNotice(R.string.call_option_unavailable);
+            }
+            case END -> finishCall(R.string.call_ended);
+            case CAPTURE -> call.captureCurrentView();
+            case MESSAGE -> {
+                String message = preferences.getString(CallShortcut.messageKey(volumeUp), "").trim();
+                if (message.isEmpty()) setNotice(R.string.call_option_unavailable);
+                else if (!call.sendText(message)) setNotice(R.string.call_message_error);
+            }
+        }
     }
 
     @Override
@@ -466,7 +571,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private EditText addOpenAiEditor() {
         EditText key = openAiKeyEditor();
         add(content, key, 12);
-        addKeyActions(key, button(R.string.key_paste, ButtonStyle.SECONDARY, () -> pasteKey(key)), true);
+        addKeyActions(key, true);
         return key;
     }
 
@@ -484,7 +589,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         RadioGroup providers = addProviderPicker(ignored -> {});
         EditText key = keyEditor();
         add(content, key, 18);
-        addKeyActions(key, button(R.string.key_paste, ButtonStyle.SECONDARY, () -> pasteKey(key)));
+        addKeyActions(key, false);
         EditText openAiKey = addOpenAiEditor();
         Button useKey = button(R.string.use_api_key, ButtonStyle.PRIMARY, null);
         useKey.setOnClickListener(view -> {
@@ -579,15 +684,13 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         boolean openAi = prefersOpenAi();
         EditText key = keyEditor();
         add(content, key, 4);
-        Button paste = button(R.string.key_paste, ButtonStyle.SECONDARY, () -> pasteKey(key));
-        addKeyActions(key, paste);
+        addKeyActions(key, false);
         Button remove = button(R.string.key_remove, ButtonStyle.SECONDARY, null);
         add(content, remove, 4);
         remove.setVisibility(keys.hasKey() ? View.VISIBLE : View.GONE);
         EditText openAiKey = openAiKeyEditor();
         add(content, openAiKey, 12);
-        Button openAiPaste = button(R.string.key_paste, ButtonStyle.SECONDARY, () -> pasteKey(openAiKey));
-        addKeyActions(openAiKey, openAiPaste, true);
+        addKeyActions(openAiKey, true);
         Button removeOpenAi = button(R.string.key_remove, ButtonStyle.SECONDARY, null);
         add(content, removeOpenAi, 4);
         removeOpenAi.setVisibility(openAiKeys.hasKey() ? View.VISIBLE : View.GONE);
@@ -678,11 +781,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             }
         });
 
-        Button billing = button(R.string.open_billing, ButtonStyle.SECONDARY,
-                () -> openInBrowser(openAi ? "https://platform.openai.com/settings/organization/billing/overview"
-                        : "https://aistudio.google.com/billing"));
-        if (openAi) billing.setText(getString(R.string.open_billing).replace("Google AI Studio", "OpenAI Platform"));
-        add(content, billing, 20);
+        addVolumeShortcutSettings(true);
+        addVolumeShortcutSettings(false);
         add(content, button(R.string.shortcut_pin, ButtonStyle.SECONDARY, this::pinConversationShortcut), 8);
         settingsSwitch(R.string.capture_friendly_names, CallPhoto.FRIENDLY_PREFERENCE, true, 16);
         settingsSwitch(R.string.capture_date_name, CallPhoto.DATE_PREFERENCE, true, 4);
@@ -815,16 +915,17 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 ShakeGesture.Sensitivity.STANDARD.ordinal()));
     }
 
-    private void addKeyActions(EditText key, Button paste) {
-        addKeyActions(key, paste, false);
-    }
-
-    private void addKeyActions(EditText key, Button paste, boolean openAi) {
+    private void addKeyActions(EditText key, boolean openAi) {
         LinearLayout row = new LinearLayout(this);
         row.setLayoutDirection(View.LAYOUT_DIRECTION_LTR);
         row.setBaselineAligned(false);
+        Button paste = button(R.string.key_paste, ButtonStyle.SECONDARY, () -> pasteKey(key));
         Button getKey = button(R.string.get_api_key, ButtonStyle.SECONDARY,
                 () -> openInBrowser(openAi ? "https://platform.openai.com/api-keys" : "https://aistudio.google.com/apikey"));
+        Button billing = button(R.string.open_billing, ButtonStyle.SECONDARY,
+                () -> openInBrowser(openAi ? "https://platform.openai.com/settings/organization/billing/overview"
+                        : "https://aistudio.google.com/billing"));
+        if (openAi) billing.setText(getString(R.string.open_billing).replace("Google AI Studio", "OpenAI Platform"));
         LinearLayout.LayoutParams left = new LinearLayout.LayoutParams(0, -2, 1);
         left.rightMargin = dp(8);
         row.addView(paste, left);
@@ -832,14 +933,55 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         Runnable updateKeyLink = () -> {
             boolean needsKey = normalizeKey(key.getText()).isEmpty();
             int visibility = needsKey ? View.VISIBLE : View.GONE;
-            if (getKey.getVisibility() == visibility) return;
+            paste.setVisibility(visibility);
             getKey.setVisibility(visibility);
-            left.rightMargin = needsKey ? dp(8) : 0;
-            paste.setLayoutParams(left);
+            row.setVisibility(visibility);
+            billing.setVisibility(needsKey ? View.GONE : View.VISIBLE);
         };
         updateKeyLink.run();
         watchText(key, updateKeyLink);
         add(content, row, 4);
+        add(content, billing, 4);
+    }
+
+    private void addVolumeShortcutSettings(boolean volumeUp) {
+        int title = volumeUp ? R.string.call_volume_up_hold : R.string.call_volume_down_hold;
+        Spinner picker = new Spinner(this, Spinner.MODE_DROPDOWN);
+        picker.setId(View.generateViewId());
+        picker.setMinimumHeight(dp(48));
+        CallShortcut[] actions = CallShortcut.values();
+        ArrayList<String> labels = new ArrayList<>();
+        for (CallShortcut action : actions) labels.add(getString(action.label));
+        ArrayAdapter<String> adapter = new ArrayAdapter<>(this, android.R.layout.simple_spinner_item, labels);
+        adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
+        picker.setAdapter(adapter);
+        TextView heading = heading(title, 18);
+        heading.setLabelFor(picker.getId());
+        add(content, heading, 16);
+        add(content, picker, 4);
+
+        EditText message = new EditText(this);
+        message.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
+        message.setSingleLine(true);
+        message.setFilters(new android.text.InputFilter[]{new android.text.InputFilter.LengthFilter(4000)});
+        message.setHint(R.string.call_send_shortcut_message);
+        message.setText(preferences.getString(CallShortcut.messageKey(volumeUp), ""));
+        watchText(message, () -> preferences.edit().putString(CallShortcut.messageKey(volumeUp),
+                message.getText().toString()).apply());
+        CallShortcut selected = CallShortcut.preference(preferences, volumeUp);
+        message.setVisibility(selected == CallShortcut.MESSAGE ? View.VISIBLE : View.GONE);
+        add(content, message, 4);
+        picker.setSelection(selected.ordinal());
+        picker.setOnItemSelectedListener(new android.widget.AdapterView.OnItemSelectedListener() {
+            @Override
+            public void onItemSelected(android.widget.AdapterView<?> parent, View view, int position, long id) {
+                CallShortcut action = actions[position];
+                preferences.edit().putString(CallShortcut.actionKey(volumeUp), action.id).apply();
+                message.setVisibility(action == CallShortcut.MESSAGE ? View.VISIBLE : View.GONE);
+            }
+
+            @Override public void onNothingSelected(android.widget.AdapterView<?> parent) {}
+        });
     }
 
     private EditText keyEditor() {
@@ -1075,7 +1217,10 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 preferences.getBoolean(CallPhoto.FRIENDLY_PREFERENCE, true), preferences.getBoolean(CallPhoto.DATE_PREFERENCE, true),
                 preferences.getBoolean(ALLOW_GOOGLE_SEARCH, true), includeApiKey ? openAiKeys.read() : null,
                 prefersOpenAi() ? "openai" : "gemini", preferences.getString(OPEN_AI_VOICE, "marin"),
-                preferences.getBoolean(OPEN_AI_SEARCH, false));
+                preferences.getBoolean(OPEN_AI_SEARCH, false), new PortableBackup.CallShortcuts(
+                        CallShortcut.preference(preferences, true).id, CallShortcut.preference(preferences, false).id,
+                        preferences.getString(CallShortcut.messageKey(true), ""),
+                        preferences.getString(CallShortcut.messageKey(false), "")));
     }
 
     private void importBackup(PortableBackup backup) throws Exception {
@@ -1099,6 +1244,15 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             editor.putString(LIVE_PROVIDER, backup.liveProvider());
         if (java.util.Arrays.asList(OpenAiLive.VOICES).contains(backup.openAiVoice()))
             editor.putString(OPEN_AI_VOICE, backup.openAiVoice());
+        var shortcuts = backup.callShortcutsMobile();
+        if (shortcuts != null) {
+            if (CallShortcut.fromId(shortcuts.firstAction()) != null)
+                editor.putString(CallShortcut.actionKey(true), shortcuts.firstAction());
+            if (CallShortcut.fromId(shortcuts.secondAction()) != null)
+                editor.putString(CallShortcut.actionKey(false), shortcuts.secondAction());
+            editor.putString(CallShortcut.messageKey(true), shortcuts.firstMessage());
+            editor.putString(CallShortcut.messageKey(false), shortcuts.secondMessage());
+        }
         if (keys.hasKey() || openAiKeys.hasKey() || (key != null && !key.isEmpty())
                 || (openAiKey != null && !openAiKey.isEmpty())) editor.putBoolean(WELCOME_COMPLETE, true);
         for (String name : preferences.getAll().keySet()) {
@@ -1411,7 +1565,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 if (call == null) return;
                 for (CallOption option : callOptions()) {
                     // TalkBack matches the selected action by its ID and label on the next activation.
-                    info.addAction(new AccessibilityNodeInfo.AccessibilityAction(option.id(), getText(option.actionLabel())));
+                    if (option.enabled()) info.addAction(new AccessibilityNodeInfo.AccessibilityAction(
+                            option.id(), callActionLabel(option)));
                 }
             }
 
@@ -1419,7 +1574,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             public boolean performAccessibilityAction(View host, int action, Bundle arguments) {
                 if (action == R.id.call_option_photo || action == R.id.call_option_flashlight
                         || action == R.id.call_option_screen || action == R.id.call_option_message
-                        || action == R.id.call_option_model) {
+                        || action == R.id.call_option_model || action == R.id.call_option_echo_protection) {
                     ActiveCall source = call;
                     host.post(() -> {
                         if (host.isAttachedToWindow()) runCallOption(source, action);
@@ -1452,7 +1607,9 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                         call.isSharingScreen() ? R.string.screen_share_stop : R.string.screen_share_start,
                         available && (call.isSharingScreen() || call.canShareScreen()), this::toggleScreenSharing),
                 new CallOption(R.id.call_option_message, R.string.call_message_open, R.string.call_message_open,
-                        true, () -> showMessageComposer(null))));
+                        true, () -> showMessageComposer(null)),
+                new CallOption(R.id.call_option_echo_protection, R.string.echo_protection, R.string.echo_protection,
+                        true, this::toggleCallEchoProtection)));
         if (call.canSwitchModel()) options.add(new CallOption(R.id.call_option_model, R.string.switch_model,
                 R.string.switch_model, true, () -> {
                     if (callControlsMenu != null) callControlsMenu.dismiss();
@@ -1461,12 +1618,37 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         return options;
     }
 
+    private CharSequence callActionLabel(CallOption option) {
+        if (option.id() != R.id.call_option_echo_protection) return getText(option.actionLabel());
+        return getString(R.string.echo_protection) + ". "
+                + getString(call.echoProtection() ? R.string.call_control_on : R.string.call_control_off);
+    }
+
+    private void toggleCallEchoProtection() {
+        call.toggleEchoProtection();
+        if (callControlsMenu == null) callOptions.announceForAccessibility(getString(R.string.echo_protection) + ". "
+                + getString(call.echoProtection() ? R.string.call_control_on : R.string.call_control_off));
+    }
+
     private void showCallOptions() {
         if (call == null || callControlsMenu != null) return;
         ActiveCall source = call;
         LinearLayout items = column();
         for (CallOption option : callOptions()) {
-            Button item = button(option.menuLabel(), ButtonStyle.SECONDARY, () -> runCallOption(source, option.id()));
+            Button item;
+            if (option.id() == R.id.call_option_echo_protection) {
+                Switch toggle = new Switch(this);
+                toggle.setText(R.string.echo_protection);
+                toggle.setTextSize(17);
+                toggle.setTextColor(INK);
+                toggle.setMinHeight(dp(56));
+                toggle.setChecked(source.echoProtection());
+                toggle.setOnClickListener(view -> runCallOption(source, option.id()));
+                item = toggle;
+            } else {
+                item = button(option.menuLabel(), ButtonStyle.SECONDARY, () -> runCallOption(source, option.id()));
+            }
+            item.setEnabled(option.enabled());
             callMenuButtons.put(option.id(), item);
             add(items, item, 4);
         }
@@ -1610,7 +1792,13 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         microphoneButton.setEnabled(controlsEnabled);
         cameraButton.setEnabled(controlsEnabled);
         if (callControlsMenu != null) {
-            for (CallOption option : callOptions()) textIfChanged(callMenuButtons.get(option.id()), option.menuLabel());
+            for (CallOption option : callOptions()) {
+                Button item = callMenuButtons.get(option.id());
+                if (item == null) continue;
+                item.setEnabled(option.enabled());
+                if (item instanceof Switch toggle) toggle.setChecked(call.echoProtection());
+                else textIfChanged(item, option.menuLabel());
+            }
         }
         rearLens.setEnabled(controlsEnabled && !call.isSharingScreen());
         frontLens.setEnabled(controlsEnabled && !call.isSharingScreen());
@@ -2138,17 +2326,13 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private LinearLayout homeHeading() {
         LinearLayout group = column();
         TextView title = heading(R.string.app_name, 30);
-        TextView model = label(R.string.model_name, 18);
-        model.setTextColor(PRIMARY);
-        model.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
-        TextView description = label(R.string.home_description, 17);
+        TextView description = label(R.string.welcome_description, 17);
         add(group, title, 0);
-        add(group, model, 12);
         add(group, description, 10);
-        for (TextView child : new TextView[]{title, model, description}) {
+        for (TextView child : new TextView[]{title, description}) {
             child.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
         }
-        group.setContentDescription(title.getText() + "\n" + model.getText() + "\n" + description.getText());
+        group.setContentDescription(title.getText() + "\n" + description.getText());
         group.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_YES);
         if (Build.VERSION.SDK_INT >= 28) {
             group.setScreenReaderFocusable(true);

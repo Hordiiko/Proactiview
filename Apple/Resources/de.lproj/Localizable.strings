@@ -190,5 +190,15 @@
 "openai_api_key" = "API-Schlüssel (OpenAI)";
 "settings.key_use" = "Diesen Schlüssel verwenden";
 "call.options" = "Weitere Gesprächsaktionen";
-"release_notes" = "Proactiview unterstützt jetzt neben Gemini 4 Live auch GPT-Live-1.2 von OpenAI für Gespräche in Echtzeit mit Sprache und Kamera.\n\nSind beide Schlüssel gespeichert, kannst du das Modell während eines Gesprächs wechseln. Wenn das API-Guthaben beim aktiven Anbieter aufgebraucht ist, wechselt Proactiview automatisch zum anderen Modell.\n\nFehlerbehebungen in verschiedenen Bereichen der App.";
+"release_notes" = "Zusätzlicher Echoschutz — Weitere Gesprächsaktionen\nGuthaben in Google AI Studio prüfen\nGuthaben in OpenAI Platform prüfen";
 "welcome.description" = "Sprich in Echtzeit mit Gemini 4 Live oder GPT-Live-1.2 und lass dir beschreiben, was die Kamera sieht.";
+"call.toggle_microphone" = "Mikrofon stummschalten / Mikrofon einschalten";
+"call.toggle_camera" = "Kamera einschalten / Kamera ausschalten";
+"call.toggle_light" = "Taschenlampe umschalten";
+"call.send_shortcut_message" = "Vorbereitete Nachricht senden";
+"call.shortcut_unavailable" = "Diese Aktion ist gerade nicht verfügbar.";
+"settings.call_shortcut" = "Gesprächskurzbefehl";
+"settings.call_shortcut_one" = "Gesprächskurzbefehl 1";
+"settings.call_shortcut_two" = "Gesprächskurzbefehl 2";
+"settings.run_call_shortcut" = "Gesprächskurzbefehl";
+"release_notes_ios" = "iPhone, iPad — Gesprächskurzbefehl 1, 2";

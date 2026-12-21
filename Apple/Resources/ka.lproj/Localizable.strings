@@ -171,5 +171,15 @@
 "openai_api_key" = "API გასაღები (OpenAI)";
 "settings.key_use" = "ამ გასაღების გამოყენება";
 "call.options" = "Მეტი საუბრის კონტროლი";
-"release_notes" = "Proactiview-ს ახლა Gemini 4 Live-თან ერთად OpenAI-ის GPT-Live-1.2-ის მხარდაჭერაც აქვს ხმითა და კამერით პირდაპირი საუბრისთვის.\n\nორივე გასაღების შენახვის შემდეგ მოდელის შეცვლა საუბრის დროსაც შეგიძლიათ. აქტიური პროვაიდერის API კრედიტის ამოწურვისას Proactiview ავტომატურად გადადის მეორე მოდელზე.\n\nგამოსწორდა შეცდომები აპის სხვადასხვა ნაწილში.";
+"release_notes" = "Დამატებითი ექოს დაცვა — Მეტი საუბრის კონტროლი\nᲨეამოწმეთ საკრედიტო ბალანსი Google AI Studio-ში\nᲨეამოწმეთ საკრედიტო ბალანსი OpenAI Platform-ში";
 "welcome.description" = "პირდაპირ ესაუბრეთ Gemini 4 Live-ს ან GPT-Live-1.2-ს და მოისმინეთ აღწერა იმისა, რასაც კამერა ხედავს.";
+"call.toggle_microphone" = "Მიკროფონის დადუმება / Მიკროფონის დადუმების მოხსნა";
+"call.toggle_camera" = "Ჩართეთ კამერა / Გამორთეთ კამერა";
+"call.toggle_light" = "Ფანრის გადართვა";
+"call.send_shortcut_message" = "წინასწარ მომზადებული შეტყობინების გაგზავნა";
+"call.shortcut_unavailable" = "Ეს ქმედება ამჟამად მიუწვდომელია.";
+"settings.call_shortcut" = "საუბრის მალსახმობი";
+"settings.call_shortcut_one" = "საუბრის მალსახმობი 1";
+"settings.call_shortcut_two" = "საუბრის მალსახმობი 2";
+"settings.run_call_shortcut" = "საუბრის მალსახმობი";
+"release_notes_ios" = "iPhone, iPad — საუბრის მალსახმობი 1, 2";

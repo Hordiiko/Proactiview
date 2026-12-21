@@ -163,7 +163,7 @@
     <string name="whats_new">ما الجديد</string>
     <string name="whats_new_version">ما الجديد في الإصدار {0}</string>
     <string name="help_voice_examples">«أنهِ هذه المكالمة».&#10;«التقط صورة الآن».&#10;«التقط صورة عندما يظهر وجهي بالكامل».&#10;«التقط لقطة شاشة».&#10;«أخبرني عندما تضيء الشاشة».&#10;«ابحث في الإنترنت عن مكان شراء شيء كهذا».</string>
-    <string name="release_notes">يدعم Proactiview الآن نموذج GPT-Live-1.2 من OpenAI إلى جانب Gemini 4 Live للمحادثات المباشرة بالصوت والكاميرا.&#10;&#10;بعد حفظ المفتاحين، يمكنك تبديل النموذج أثناء المحادثة. عندما ينفد رصيد API لدى المزوّد الحالي، ينتقل Proactiview تلقائيًا إلى النموذج الآخر.&#10;&#10;إصلاحات للأخطاء في مختلف أجزاء التطبيق.</string>
+    <string name="release_notes">حماية إضافية من الصدى — المزيد من أدوات التحكم في المحادثة&#10;التحقّق من الرصيد في Google AI Studio&#10;التحقّق من الرصيد في OpenAI Platform</string>
     <string name="call_message">رسالة</string>
     <string name="call_message_send">إرسال</string>
     <string name="call_message_error">تعذر إرسال الرسالة.</string>

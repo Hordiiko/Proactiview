@@ -171,5 +171,15 @@
 "openai_api_key" = "Senotlolo sa API (OpenAI)";
 "settings.key_use" = "Dirisa senotlolo seno";
 "call.options" = "Ditaolo tse dingwe tsa motlotlo";
-"release_notes" = "Proactiview jaanong e tshegetsa GPT-Live-1.2 ya OpenAI mmogo le Gemini 4 Live go bua ka tlhamalalo ka lentswe le khamera.\n\nFa dilotlolo ka bobedi di bolokilwe, o ka fetola sekao fa o ntse o bua. Fa sekoloto sa API sa motlamedi wa jaanong se fela, Proactiview e fetogela mo sekaong se sengwe ka boyone.\n\nDiphoso mo dikarolong tse di farologaneng tsa app di baakantswe.";
+"release_notes" = "Tshireletso e e oketsegileng ya modumo — Ditaolo tse dingwe tsa motlotlo\nTlhola balanse ya sekoloto mo Google AI Studio\nTlhola balanse ya sekoloto mo OpenAI Platform";
 "welcome.description" = "Bua ka tlhamalalo le Gemini 4 Live kgotsa GPT-Live-1.2 mme o reetse tlhaloso ya se khamera e se bonang.";
+"call.toggle_microphone" = "Didimatsa maekerofouno / Busetsa modumo wa maekerofouno";
+"call.toggle_camera" = "Tobetsa khamera / Tima khamera";
+"call.toggle_light" = "Fetola lebone";
+"call.send_shortcut_message" = "Romela molaetsa o o baakantsweng pele";
+"call.shortcut_unavailable" = "Tiro eno ga e yo gone jaanong.";
+"settings.call_shortcut" = "Tsela e khutshwane ya motlotlo";
+"settings.call_shortcut_one" = "Tsela e khutshwane ya motlotlo 1";
+"settings.call_shortcut_two" = "Tsela e khutshwane ya motlotlo 2";
+"settings.run_call_shortcut" = "Tsela e khutshwane ya motlotlo";
+"release_notes_ios" = "iPhone, iPad — Tsela e khutshwane ya motlotlo 1, 2";

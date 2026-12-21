@@ -171,5 +171,15 @@
 "openai_api_key" = "Çelësi API (OpenAI)";
 "settings.key_use" = "Përdor këtë çelës";
 "call.options" = "Më shumë kontrolle bisedash";
-"release_notes" = "Proactiview tani mbështet edhe GPT-Live-1.2 të OpenAI, krahas Gemini 4 Live, për biseda në kohë reale me zë dhe kamerë.\n\nKur të dy çelësat janë ruajtur, mund të ndërrosh model gjatë bisedës. Kur mbaron krediti i API-së te ofruesi aktiv, Proactiview kalon automatikisht te modeli tjetër.\n\nU ndreqën gabime në pjesë të ndryshme të aplikacionit.";
+"release_notes" = "Mbrojtje shtesë nga jehona — Më shumë kontrolle bisedash\nKontrolloni gjendjen e kredisë në Google AI Studio\nKontrolloni gjendjen e kredisë në OpenAI Platform";
 "welcome.description" = "Bisedo në kohë reale me Gemini 4 Live ose GPT-Live-1.2 dhe dëgjo përshkrime të asaj që sheh kamera.";
+"call.toggle_microphone" = "Çaktivizo mikrofonin / Riaktivizo mikrofonin";
+"call.toggle_camera" = "Aktivizo kamerën / Fike kamerën";
+"call.toggle_light" = "Ndrysho elektrik dore";
+"call.send_shortcut_message" = "Dërgo një mesazh të përgatitur";
+"call.shortcut_unavailable" = "Ky veprim është i padisponueshëm për momentin.";
+"settings.call_shortcut" = "Shkurtore bisede";
+"settings.call_shortcut_one" = "Shkurtore bisede 1";
+"settings.call_shortcut_two" = "Shkurtore bisede 2";
+"settings.run_call_shortcut" = "Shkurtore bisede";
+"release_notes_ios" = "iPhone, iPad — Shkurtore bisede 1, 2";

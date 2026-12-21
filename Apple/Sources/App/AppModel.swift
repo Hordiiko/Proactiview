@@ -9,6 +9,7 @@ final class AppModel: ObservableObject {
     @Published var presentedError: String?
     @Published var homeNotice: String?
     @Published private(set) var isMicrophoneEnabled = true
+    @Published private(set) var callEchoProtection = false
     @Published private(set) var isCameraEnabled = false
     @Published private(set) var isCameraRequestedEnabled = false
     @Published private(set) var isUsingFrontCamera = false
@@ -52,6 +53,7 @@ final class AppModel: ObservableObject {
     private var preConnectionResponseAudio: [Data] = []
     private var shouldStartCameraForSession = false
     private var connectionCuePlayed = false
+    private var responsePlaybackActive = false
     private var voicePreviewPlayer: AVAudioPlayer?
     private var voicePreviewGeneration = UUID()
     private var shakeRestoreState: (microphone: Bool, camera: Bool, screen: Bool, light: Bool)?
@@ -102,7 +104,11 @@ final class AppModel: ObservableObject {
                 prompts: [settings.languageCode: settings.systemInstruction],
                 openAiApiKey: includeAPIKey ? try openAiKeyStore.read() : nil,
                 liveProvider: settings.liveProvider, openAiVoice: settings.openAiVoice,
-                allowOpenAiSearch: settings.allowOpenAiSearch
+                allowOpenAiSearch: settings.allowOpenAiSearch,
+                callShortcutsMobile: .init(firstAction: settings.firstCallShortcut.rawValue,
+                                           secondAction: settings.secondCallShortcut.rawValue,
+                                           firstMessage: settings.firstCallShortcutMessage,
+                                           secondMessage: settings.secondCallShortcutMessage)
             ),
             conversations: conversations
         )
@@ -127,6 +133,16 @@ final class AppModel: ObservableObject {
             }
             importedSettings.allowOpenAiSearch = archive.settings.allowOpenAiSearch ?? importedSettings.allowOpenAiSearch
             importedSettings.echoProtection = archive.settings.echoProtection ?? false
+            if let shortcuts = archive.settings.callShortcutsMobile {
+                if let action = IOSCallShortcutAction(rawValue: shortcuts.firstAction) {
+                    importedSettings.firstCallShortcut = action
+                }
+                if let action = IOSCallShortcutAction(rawValue: shortcuts.secondAction) {
+                    importedSettings.secondCallShortcut = action
+                }
+                importedSettings.firstCallShortcutMessage = String(decoding: shortcuts.firstMessage.utf16.prefix(4000), as: UTF16.self)
+                importedSettings.secondCallShortcutMessage = String(decoding: shortcuts.secondMessage.utf16.prefix(4000), as: UTF16.self)
+            }
             importedSettings.allowGoogleSearch = archive.settings.allowGoogleSearch ?? true
             let importedLanguage = archive.settings.language ?? AppSettings.defaultLanguageCode
             importedSettings.languageCode = AppSettings.localizedLanguageCode(importedLanguage) ?? AppSettings.defaultLanguageCode
@@ -286,6 +302,7 @@ final class AppModel: ObservableObject {
         if switchTo == nil {
             fallbackUsed = false
             isMicrophoneEnabled = true
+            callEchoProtection = settings.echoProtection
             isUsingFrontCamera = false
             isTranscriptVisible = false
         }
@@ -422,10 +439,47 @@ final class AppModel: ObservableObject {
 
     func toggleMicrophone() {
         isMicrophoneEnabled.toggle()
-        audio.setCaptureEnabled(isMicrophoneEnabled)
+        updateAudioCapture()
         if !isMicrophoneEnabled { Task { try? await transport.finishAudioStream() } }
         callSounds.play(isMicrophoneEnabled ? .enable : .disable)
     }
+
+    func toggleCallEchoProtection() {
+        callEchoProtection.toggle()
+        updateAudioCapture()
+    }
+
+    private func updateAudioCapture() {
+        audio.setCaptureEnabled(isMicrophoneEnabled && !(callEchoProtection && responsePlaybackActive))
+    }
+
+    #if os(iOS)
+    func runCallShortcut(_ slot: IOSCallShortcutSlot) async {
+        guard callState == .connecting || callState == .connected || callState == .reconnecting else {
+            AccessibilityAnnouncer.announce(L("call.shortcut_unavailable"))
+            return
+        }
+        let action = slot == .first ? settings.firstCallShortcut : settings.secondCallShortcut
+        switch action {
+        case .model:
+            if canSwitchModel { await switchModel() }
+            else { AccessibilityAnnouncer.announce(L("call.shortcut_unavailable")) }
+        case .flashlight:
+            await toggleLight()
+        case .microphone:
+            toggleMicrophone()
+        case .camera:
+            toggleCamera()
+        case .end:
+            await endConversation()
+        case .capture:
+            _ = await takePhoto()
+        case .message:
+            let message = slot == .first ? settings.firstCallShortcutMessage : settings.secondCallShortcutMessage
+            if !(await sendTextMessage(message)) { AccessibilityAnnouncer.announce(L("call.message_error")) }
+        }
+    }
+    #endif
 
     func setTextEntryActive(_ active: Bool) async {
         if active {
@@ -671,7 +725,7 @@ final class AppModel: ObservableObject {
             microphoneTechnicalState = "Uruchamianie mikrofonu"
             do {
                 try startAudioCapture()
-                audio.setCaptureEnabled(isMicrophoneEnabled)
+                updateAudioCapture()
                 if !isMicrophoneEnabled {
                     try? await transport.finishAudioStream()
                     callState = .connected
@@ -951,10 +1005,13 @@ final class AppModel: ObservableObject {
 
     private func startAudioCapture() throws {
         microphoneTechnicalState = "Uruchamianie mikrofonu"
+        responsePlaybackActive = false
+        let session = callID
         audio.setPlaybackActivityHandler { [weak self] playbackActive in
             Task { @MainActor in
-                guard let self, self.settings.echoProtection else { return }
-                self.audio.setCaptureEnabled(!playbackActive && self.isMicrophoneEnabled)
+                guard let self, self.callID == session else { return }
+                self.responsePlaybackActive = playbackActive
+                self.updateAudioCapture()
             }
         }
         try audio.start { [transport] pcm in

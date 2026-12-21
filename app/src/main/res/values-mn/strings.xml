@@ -160,4 +160,12 @@
     <string name="switch_model">Загвар солих</string>
     <string name="model_switched">Загварыг сольсон</string>
     <string name="allow_openai_search">OpenAI хайлтыг зөвшөөрөх</string>
+    <string name="call_volume_up_hold">Дуу нэмэх товчлуурыг удаан дарах</string>
+    <string name="call_volume_down_hold">Дуу багасгах товчлуурыг удаан дарах</string>
+    <string name="call_send_shortcut_message">Урьдчилан бэлдсэн зурвас илгээх</string>
+    <string name="call_toggle_microphone">Микрофоны дууг хаах / Микрофоны дууг нээх</string>
+    <string name="call_toggle_camera">Камерыг асаана уу / Камерыг унтраа</string>
+    <string name="call_capture_view">Зураг авах / дэлгэцийн агшин</string>
+    <string name="call_control_on">Асаалттай</string>
+    <string name="call_control_off">Унтраах</string>
 </resources>

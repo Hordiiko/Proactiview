@@ -166,7 +166,7 @@
     <string name="whats_new">Ke eng se sesha</string>
     <string name="whats_new_version">Ke eng se sesha mo {0}</string>
     <string name="help_voice_examples">“Fedisa pitso ena.”&#10;“Tsaya senepe jaanong.”&#10;“Tsaya senepe fa sefatlhego sa me sotlhe se le mo foreimeng.”&#10;“Tsaya senepe sa sekerini.”&#10;“Mpolelele gore sekerini se bonesa leng.”&#10;“Batla mo webong gore nka reka kae sengwe se se tshwanang le seno.”</string>
-    <string name="release_notes">Proactiview jaanong e tshegetsa GPT-Live-1.2 ya OpenAI mmogo le Gemini 4 Live go bua ka tlhamalalo ka lentswe le khamera.&#10;&#10;Fa dilotlolo ka bobedi di bolokilwe, o ka fetola sekao fa o ntse o bua. Fa sekoloto sa API sa motlamedi wa jaanong se fela, Proactiview e fetogela mo sekaong se sengwe ka boyone.&#10;&#10;Diphoso mo dikarolong tse di farologaneng tsa app di baakantswe.</string>
+    <string name="release_notes">Tshireletso e e oketsegileng ya modumo — Ditaolo tse dingwe tsa motlotlo&#10;Tlhola balanse ya sekoloto mo Google AI Studio&#10;Tlhola balanse ya sekoloto mo OpenAI Platform</string>
     <string name="call_message">Molaetsa</string>
     <string name="call_message_send">Romela</string>
     <string name="call_message_error">Molaetsa ga o a kgona go romelwa.</string>

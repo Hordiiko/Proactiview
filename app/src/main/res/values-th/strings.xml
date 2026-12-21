@@ -160,4 +160,12 @@
     <string name="switch_model">สลับโมเดล</string>
     <string name="model_switched">สลับโมเดลแล้ว</string>
     <string name="allow_openai_search">อนุญาตการค้นหาของ OpenAI</string>
+    <string name="call_volume_up_hold">กดปุ่มเพิ่มเสียงค้างไว้</string>
+    <string name="call_volume_down_hold">กดปุ่มลดเสียงค้างไว้</string>
+    <string name="call_send_shortcut_message">ส่งข้อความที่เตรียมไว้</string>
+    <string name="call_toggle_microphone">ปิดเสียงไมโครโฟน / เปิดเสียงไมโครโฟน</string>
+    <string name="call_toggle_camera">เปิดกล้อง / ปิดกล้อง</string>
+    <string name="call_capture_view">ถ่ายรูป / ภาพหน้าจอ</string>
+    <string name="call_control_on">บน</string>
+    <string name="call_control_off">ปิด</string>
 </resources>

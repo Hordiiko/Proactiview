@@ -160,4 +160,12 @@
     <string name="switch_model">Keisti modelį</string>
     <string name="model_switched">Modelis pakeistas</string>
     <string name="allow_openai_search">Leisti „OpenAI“ paiešką</string>
+    <string name="call_volume_up_hold">Palaikyti garsumo didinimo mygtuką</string>
+    <string name="call_volume_down_hold">Palaikyti garsumo mažinimo mygtuką</string>
+    <string name="call_send_shortcut_message">Siųsti paruoštą žinutę</string>
+    <string name="call_toggle_microphone">Nutildyti mikrofoną / Įjungti mikrofono garsą</string>
+    <string name="call_toggle_camera">Įjunkite fotoaparatą / Išjunkite fotoaparatą</string>
+    <string name="call_capture_view">Fotografuoti / ekrano kopija</string>
+    <string name="call_control_on">Įjungta</string>
+    <string name="call_control_off">Išjungta</string>
 </resources>

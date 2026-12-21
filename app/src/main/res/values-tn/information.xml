@@ -11,7 +11,7 @@
     <string name="help_voice">Ditaelo tsa lentswe ka nako ya mogala</string>
     <string name="help_voice_examples">“Fedisa pitso ena.”\n“Tsaya senepe jaanong.”\n“Tsaya senepe fa sefatlhego sa me sotlhe se le mo foreimeng.”\n“Tsaya senepe sa sekerini.”\n“Mpolelele gore sekerini se bonesa leng.”\n“Batla mo webong gore nka reka kae sengwe se se tshwanang le seno.”</string>
     <string name="help_voice_light">“Tobetsa lebone.”\n“Tima lebone.”</string>
-    <string name="release_notes">Proactiview jaanong e tshegetsa GPT-Live-1.2 ya OpenAI mmogo le Gemini 4 Live go bua ka tlhamalalo ka lentswe le khamera.\n\nFa dilotlolo ka bobedi di bolokilwe, o ka fetola sekao fa o ntse o bua. Fa sekoloto sa API sa motlamedi wa jaanong se fela, Proactiview e fetogela mo sekaong se sengwe ka boyone.\n\nDiphoso mo dikarolong tse di farologaneng tsa app di baakantswe.</string>
+    <string name="release_notes">Tshwara konopo ya go oketsa modumo — Tsaya senepe / setshwantsho sa sekerini\nTshwara konopo ya go fokotsa modumo — Khutlisa motlotlo\n\nTshireletso e e oketsegileng ya modumo — Ditaolo tse dingwe tsa motlotlo\nTlhola balanse ya sekoloto mo Google AI Studio\nTlhola balanse ya sekoloto mo OpenAI Platform</string>
     <string name="call_message_open">Kwala molaetsa</string>
     <string name="call_message">Molaetsa go Gemini</string>
     <string name="call_message_send">Romela</string>

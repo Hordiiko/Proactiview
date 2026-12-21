@@ -160,4 +160,12 @@
     <string name="switch_model">Modeluta tikray</string>
     <string name="model_switched">Modelu tikrasqa</string>
     <string name="allow_openai_search">OpenAI maskanapaq saqiy</string>
+    <string name="call_volume_up_hold">Uyariyta yapana ñit’inata ñit’iy hap’iy</string>
+    <string name="call_volume_down_hold">Uyariyta pisiyachina ñit’inata ñit’iy hap’iy</string>
+    <string name="call_send_shortcut_message">Wakichisqa willayta apachiy</string>
+    <string name="call_toggle_microphone">Micrófono upallachiy / Micrófonota mana upallachiy</string>
+    <string name="call_toggle_camera">Camarata llank’achiy / Camarata wañuchiy</string>
+    <string name="call_capture_view">Fotota hurquy / pantalla hap’iy</string>
+    <string name="call_control_on">On</string>
+    <string name="call_control_off">Wañuchisqa</string>
 </resources>

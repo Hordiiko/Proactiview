@@ -160,4 +160,12 @@
     <string name="switch_model">Փոխել մոդելը</string>
     <string name="model_switched">Մոդելը փոխվել է</string>
     <string name="allow_openai_search">Թույլատրել OpenAI Որոնումը</string>
+    <string name="call_volume_up_hold">Սեղմած պահեք ձայնի բարձրացման կոճակը</string>
+    <string name="call_volume_down_hold">Սեղմած պահեք ձայնի իջեցման կոճակը</string>
+    <string name="call_send_shortcut_message">Ուղարկել նախապես գրված հաղորդագրությունը</string>
+    <string name="call_toggle_microphone">Անջատել խոսափողը / Միացնել խոսափողը</string>
+    <string name="call_toggle_camera">Միացնել տեսախցիկը / Անջատեք տեսախցիկը</string>
+    <string name="call_capture_view">Լուսանկարեք / սքրինշոթ</string>
+    <string name="call_control_on">Միացված է</string>
+    <string name="call_control_off">Անջատված</string>
 </resources>

@@ -11,7 +11,7 @@
     <string name="help_voice">Hlasové príkazy počas hovoru</string>
     <string name="help_voice_examples">„Ukonči hovor.“\n„Odfoť to teraz.“\n„Urob fotku, keď bude celá moja tvár v zábere.“\n„Urob snímku obrazovky.“\n„Daj mi vedieť, keď sa rozsvieti obrazovka.“\n„Nájdi na internete, kde sa dá kúpiť niečo podobné.“</string>
     <string name="help_voice_light">\"Zapni baterku.\"\n\"Vypni baterku.\"</string>
-    <string name="release_notes">Proactiview teraz okrem Gemini 4 Live podporuje aj GPT-Live-1.2 od OpenAI na živé rozhovory s hlasom a kamerou.\n\nPo uložení oboch kľúčov môžete počas rozhovoru zmeniť model. Po vyčerpaní kreditu API u aktuálneho poskytovateľa sa Proactiview automaticky prepne na druhý model.\n\nOpravy chýb v rôznych častiach aplikácie.</string>
+    <string name="release_notes">Podržanie tlačidla zvýšenia hlasitosti — Fotografujte / snímka obrazovky\nPodržanie tlačidla zníženia hlasitosti — Ukončite konverzáciu\n\nExtra ochrana pred ozvenou — Viac ovládacích prvkov konverzácie\nSkontrolujte zostatok kreditu v Google AI Studio\nSkontrolujte zostatok kreditu v OpenAI Platform</string>
     <string name="call_message_open">Napíšte správu</string>
     <string name="call_message">Správa pre Gemini</string>
     <string name="call_message_send">Odoslať</string>

@@ -160,4 +160,12 @@
     <string name="switch_model">モデルを切り替える</string>
     <string name="model_switched">モデルを切り替えました</string>
     <string name="allow_openai_search">OpenAI 検索を許可する</string>
+    <string name="call_volume_up_hold">音量を上げるボタンを長押し</string>
+    <string name="call_volume_down_hold">音量を下げるボタンを長押し</string>
+    <string name="call_send_shortcut_message">定型メッセージを送信</string>
+    <string name="call_toggle_microphone">マイクをミュート / マイクのミュートを解除</string>
+    <string name="call_toggle_camera">カメラをオンにする / カメラをオフにする</string>
+    <string name="call_capture_view">写真を撮る / スクリーンショット</string>
+    <string name="call_control_on">ライトをオンにしました。</string>
+    <string name="call_control_off">ライトをオフにしました。</string>
 </resources>

@@ -160,4 +160,12 @@
     <string name="switch_model">Vaheta mudelit</string>
     <string name="model_switched">Mudel vahetatud</string>
     <string name="allow_openai_search">Luba OpenAI\'i otsing</string>
+    <string name="call_volume_up_hold">Hoia helitugevuse suurendamise nuppu all</string>
+    <string name="call_volume_down_hold">Hoia helitugevuse vähendamise nuppu all</string>
+    <string name="call_send_shortcut_message">Saada eelseadistatud sõnum</string>
+    <string name="call_toggle_microphone">Mikrofoni vaigistamine / Tühista mikrofoni vaigistus</string>
+    <string name="call_toggle_camera">Lülitage kaamera sisse / Lülitage kaamera välja</string>
+    <string name="call_capture_view">Pildistage / ekraanipilt</string>
+    <string name="call_control_on">Sees</string>
+    <string name="call_control_off">Väljas</string>
 </resources>

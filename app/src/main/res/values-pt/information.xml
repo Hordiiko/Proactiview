@@ -11,7 +11,7 @@
     <string name="help_voice">Comandos de voz durante a chamada</string>
     <string name="help_voice_examples">«Encerre esta chamada.»\n«Tire uma foto agora.»\n«Tire uma foto quando todo o meu rosto estiver no quadro.»\n«Faça uma captura de tela.»\n«Avise quando a tela se iluminar.»\n«Pesquise na internet onde posso comprar algo assim.»</string>
     <string name="help_voice_light">«Ligue a lanterna.»\n«Desligue a lanterna.»</string>
-    <string name="release_notes">O Proactiview agora oferece GPT-Live-1.2 da OpenAI, além de Gemini 4 Live, para conversas ao vivo com voz e câmera.\n\nCom as duas chaves salvas, você pode trocar de modelo durante uma conversa. Quando o saldo da API do provedor ativo acaba, o Proactiview troca automaticamente para o outro modelo.\n\nCorreções de erros em várias partes do aplicativo.</string>
+    <string name="release_notes">Pressione e segure o botão de aumentar o volume — Tirar foto / captura de tela\nPressione e segure o botão de diminuir o volume — Encerrar conversa\n\nProteção extra contra eco — Mais controles da conversa\nConsultar saldo de créditos no Google AI Studio\nConsultar saldo de créditos no OpenAI Platform</string>
     <string name="call_message_open">Escrever uma mensagem</string>
     <string name="call_message">Mensagem para Gemini</string>
     <string name="call_message_send">Enviar</string>

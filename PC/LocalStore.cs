@@ -39,8 +39,16 @@ internal sealed record Settings
     public bool WelcomeCompleted { get; init; }
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? LastRunVersion { get; init; }
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public CallShortcuts? CallShortcuts { get; init; }
+    [JsonPropertyName("callShortcutsMobile"), JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public PortableCallShortcuts? CallShortcutsMobile { get; init; }
     [JsonRequired] public Dictionary<string, string> Prompts { get; init; } = [];
 }
+
+internal sealed record PortableCallShortcuts(
+    [property: JsonPropertyName("firstAction")] string FirstAction,
+    [property: JsonPropertyName("secondAction")] string SecondAction,
+    [property: JsonPropertyName("firstMessage")] string FirstMessage,
+    [property: JsonPropertyName("secondMessage")] string SecondMessage);
 
 internal sealed record TranscriptLine(bool Gemini, string Text)
 {
@@ -177,6 +185,7 @@ internal sealed class LocalStore
                 ProtectedOpenAiKey = incoming.Settings.OpenAiApiKey is { } openAiKey
                     ? OpenAiCredential.Protect(openAiKey) : current.Settings.ProtectedOpenAiKey,
                 OpenAiApiKey = null,
+                CallShortcutsMobile = incoming.Settings.CallShortcutsMobile ?? current.Settings.CallShortcutsMobile,
                 LastRunVersion = current.Settings.LastRunVersion,
                 FriendlyCaptureNames = importedSettings.TryGetProperty("friendlyCaptureNames", out _)
                     ? incoming.Settings.FriendlyCaptureNames : current.Settings.FriendlyCaptureNames,

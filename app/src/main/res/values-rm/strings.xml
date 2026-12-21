@@ -160,4 +160,12 @@
     <string name="switch_model">Midar model</string>
     <string name="model_switched">Model midà</string>
     <string name="allow_openai_search">Permetter la tschertga da OpenAI</string>
+    <string name="call_volume_up_hold">Tegna smatgà la tasta per auzar il volumen</string>
+    <string name="call_volume_down_hold">Tegna smatgà la tasta per sbassar il volumen</string>
+    <string name="call_send_shortcut_message">Trametter in messadi preparà</string>
+    <string name="call_toggle_microphone">Deactivar il microfon / Activar il microfon</string>
+    <string name="call_toggle_camera">Envidar la camera. / Envidai la camera.</string>
+    <string name="call_capture_view">Fotografias. / Maletg dal visur</string>
+    <string name="call_control_on">An</string>
+    <string name="call_control_off">Messa ord funcziun.</string>
 </resources>

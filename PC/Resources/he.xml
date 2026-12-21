@@ -166,7 +166,7 @@
     <string name="whats_new">מה חדש</string>
     <string name="whats_new_version">מה חדש ב-{0}</string>
     <string name="help_voice_examples">“סיים את השיחה.”&#10;“צלם עכשיו.”&#10;“צלם כשכל הפנים שלי בתמונה.”&#10;“צלם את המסך.”&#10;“תגיד לי כשהמסך נדלק.”&#10;“חפש באינטרנט איפה אפשר לקנות משהו כזה.”</string>
-    <string name="release_notes">Proactiview תומכת עכשיו ב־GPT-Live-1.2 של OpenAI לצד Gemini 4 Live לשיחות בזמן אמת עם קול ומצלמה.&#10;&#10;לאחר שמירת שני המפתחות אפשר להחליף מודל במהלך שיחה. כאשר יתרת ה־API של הספק הנוכחי נגמרת, Proactiview עובר אוטומטית למודל השני.&#10;&#10;תיקוני באגים בחלקים שונים של האפליקציה.</string>
+    <string name="release_notes">הגנת הד נוסף — יותר בקרות שיחה&#10;בדוק את יתרת האשראי ב-Google AI Studio&#10;בדוק את יתרת האשראי ב-OpenAI Platform</string>
     <string name="call_message">הודעה</string>
     <string name="call_message_send">לִשְׁלוֹחַ</string>
     <string name="call_message_error">לא ניתן היה לשלוח את ההודעה.</string>

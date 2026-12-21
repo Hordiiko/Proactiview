@@ -160,4 +160,12 @@
     <string name="switch_model">Ibdel il-mudell</string>
     <string name="model_switched">Il-mudell inbidel</string>
     <string name="allow_openai_search">Ħalli OpenAI Search</string>
+    <string name="call_volume_up_hold">Żomm magħfusa l-buttuna biex tgħolli l-volum</string>
+    <string name="call_volume_down_hold">Żomm magħfusa l-buttuna biex tbaxxi l-volum</string>
+    <string name="call_send_shortcut_message">Ibgħat messaġġ imħejji minn qabel</string>
+    <string name="call_toggle_microphone">Mikrofonu mute / Attiva l-mikrofonu</string>
+    <string name="call_toggle_camera">Ixgħel il-kamera / Itfi l-kamera</string>
+    <string name="call_capture_view">Ħu ritratt / screenshot</string>
+    <string name="call_control_on">Fuq</string>
+    <string name="call_control_off">Mitfi</string>
 </resources>

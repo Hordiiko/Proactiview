@@ -171,5 +171,15 @@
 "openai_api_key" = "API raktas (OpenAI)";
 "settings.key_use" = "Naudoti šį raktą";
 "call.options" = "Daugiau pokalbio valdiklių";
-"release_notes" = "„Proactiview“ dabar palaiko ir „OpenAI“ GPT-Live-1.2, ir „Gemini 4 Live“ tiesioginiams pokalbiams balsu ir su kamera.\n\nIšsaugoję abu raktus galite pakeisti modelį pokalbio metu. Pasibaigus aktyvaus teikėjo API kreditui, „Proactiview“ automatiškai perjungia į kitą modelį.\n\nIštaisytos klaidos įvairiose programos dalyse.";
+"release_notes" = "Papildoma apsauga nuo aido — Daugiau pokalbio valdiklių\nPatikrinkite kredito likutį Google AI Studio\nPatikrinkite kredito likutį OpenAI Platform";
 "welcome.description" = "Tiesiogiai kalbėkitės su „Gemini 4 Live“ arba „GPT-Live-1.2“ ir klausykitės to, ką mato kamera, aprašymų.";
+"call.toggle_microphone" = "Nutildyti mikrofoną / Įjungti mikrofono garsą";
+"call.toggle_camera" = "Įjunkite fotoaparatą / Išjunkite fotoaparatą";
+"call.toggle_light" = "Perjungti žibintuvėlį";
+"call.send_shortcut_message" = "Siųsti paruoštą žinutę";
+"call.shortcut_unavailable" = "Šis veiksmas šiuo metu negalimas.";
+"settings.call_shortcut" = "Pokalbio spartusis veiksmas";
+"settings.call_shortcut_one" = "Pokalbio spartusis veiksmas 1";
+"settings.call_shortcut_two" = "Pokalbio spartusis veiksmas 2";
+"settings.run_call_shortcut" = "Pokalbio spartusis veiksmas";
+"release_notes_ios" = "iPhone, iPad — Pokalbio spartusis veiksmas 1, 2";

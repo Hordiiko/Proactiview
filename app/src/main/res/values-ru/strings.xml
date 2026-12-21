@@ -160,4 +160,12 @@
     <string name="switch_model">Переключить модель</string>
     <string name="model_switched">Модель переключена</string>
     <string name="allow_openai_search">Разрешить поиск в OpenAI</string>
+    <string name="call_volume_up_hold">Удержание кнопки увеличения громкости</string>
+    <string name="call_volume_down_hold">Удержание кнопки уменьшения громкости</string>
+    <string name="call_send_shortcut_message">Отправить заранее написанное сообщение</string>
+    <string name="call_toggle_microphone">Выключить микрофон / Включить микрофон</string>
+    <string name="call_toggle_camera">Включить камеру / Выключить камеру</string>
+    <string name="call_capture_view">Сделать фото / снимок экрана</string>
+    <string name="call_control_on">Свет включён.</string>
+    <string name="call_control_off">Свет выключен.</string>
 </resources>

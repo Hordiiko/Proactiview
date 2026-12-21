@@ -160,4 +160,12 @@
     <string name="switch_model">Palitan ang modelo</string>
     <string name="model_switched">Pinalitan ang modelo</string>
     <string name="allow_openai_search">Payagan ang OpenAI Search</string>
+    <string name="call_volume_up_hold">Pindutin nang matagal ang Volume Up</string>
+    <string name="call_volume_down_hold">Pindutin nang matagal ang Volume Down</string>
+    <string name="call_send_shortcut_message">Magpadala ng nakahandang mensahe</string>
+    <string name="call_toggle_microphone">I-mute ang mikropono / I-unmute ang mikropono</string>
+    <string name="call_toggle_camera">I-on ang camera / I-off ang camera</string>
+    <string name="call_capture_view">Kumuha ng larawan / screenshot</string>
+    <string name="call_control_on">Naka-on</string>
+    <string name="call_control_off">Naka-off</string>
 </resources>

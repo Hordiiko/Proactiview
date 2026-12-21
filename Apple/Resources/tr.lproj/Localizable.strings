@@ -171,5 +171,15 @@
 "openai_api_key" = "API anahtarı (OpenAI)";
 "settings.key_use" = "Bu anahtarı kullan";
 "call.options" = "Daha fazla konuşma kontrolü";
-"release_notes" = "Proactiview artık ses ve kamerayla canlı görüşmeler için Gemini 4 Live’ın yanı sıra OpenAI GPT-Live-1.2 modelini de destekliyor.\n\nİki anahtar da kayıtlıysa görüşme sırasında model değiştirebilirsiniz. Etkin sağlayıcıdaki API bakiyesi bittiğinde Proactiview diğer modele otomatik olarak geçer.\n\nUygulamanın çeşitli bölümlerindeki hatalar düzeltildi.";
+"release_notes" = "Ekstra yankı koruması — Daha fazla konuşma kontrolü\nGoogle AI Studio'deki kredi bakiyesini kontrol edin\nOpenAI Platform'deki kredi bakiyesini kontrol edin";
 "welcome.description" = "Gemini 4 Live veya GPT-Live-1.2 ile canlı konuşun ve kameranın gördüklerinin açıklamasını dinleyin.";
+"call.toggle_microphone" = "Mikrofonun sesini kapat / Mikrofonun sesini aç";
+"call.toggle_camera" = "Kamerayı aç / Kamerayı kapat";
+"call.toggle_light" = "El fenerini aç/kapat";
+"call.send_shortcut_message" = "Hazır mesajı gönder";
+"call.shortcut_unavailable" = "Bu işlem şu anda kullanılamıyor.";
+"settings.call_shortcut" = "Görüşme kısayolu";
+"settings.call_shortcut_one" = "Görüşme kısayolu 1";
+"settings.call_shortcut_two" = "Görüşme kısayolu 2";
+"settings.run_call_shortcut" = "Görüşme kısayolu";
+"release_notes_ios" = "iPhone, iPad — Görüşme kısayolu 1, 2";

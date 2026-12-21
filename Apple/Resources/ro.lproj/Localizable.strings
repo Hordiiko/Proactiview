@@ -171,5 +171,15 @@
 "openai_api_key" = "Cheie API (OpenAI)";
 "settings.key_use" = "Folosește această cheie";
 "call.options" = "Mai multe controale pentru conversație";
-"release_notes" = "Proactiview acceptă acum și GPT-Live-1.2 de la OpenAI, pe lângă Gemini 4 Live, pentru conversații în timp real cu voce și cameră.\n\nDupă ce salvezi ambele chei, poți schimba modelul în timpul conversației. Când se epuizează creditul API la furnizorul activ, Proactiview trece automat la celălalt model.\n\nAu fost corectate erori în mai multe părți ale aplicației.";
+"release_notes" = "Protecție suplimentară împotriva ecoului — Mai multe controale pentru conversație\nVerificați soldul creditului în Google AI Studio\nVerificați soldul creditului în OpenAI Platform";
 "welcome.description" = "Vorbește în timp real cu Gemini 4 Live sau GPT-Live-1.2 și ascultă descrieri ale lucrurilor pe care le vede camera.";
+"call.toggle_microphone" = "Dezactivați microfonul / Activați microfonul";
+"call.toggle_camera" = "Porniți camera / Opriți camera";
+"call.toggle_light" = "Comutați lanterna";
+"call.send_shortcut_message" = "Trimite un mesaj prestabilit";
+"call.shortcut_unavailable" = "Această acțiune nu este disponibilă momentan.";
+"settings.call_shortcut" = "Comandă rapidă în conversație";
+"settings.call_shortcut_one" = "Comandă rapidă în conversație 1";
+"settings.call_shortcut_two" = "Comandă rapidă în conversație 2";
+"settings.run_call_shortcut" = "Comandă rapidă în conversație";
+"release_notes_ios" = "iPhone, iPad — Comandă rapidă în conversație 1, 2";

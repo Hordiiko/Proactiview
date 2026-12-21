@@ -160,4 +160,12 @@
     <string name="switch_model">ماڊل مٽايو</string>
     <string name="model_switched">ماڊل مٽجي ويو</string>
     <string name="allow_openai_search">OpenAI سرچ جي اجازت ڏيو</string>
+    <string name="call_volume_up_hold">آواز وڌائڻ وارو بٽڻ دٻائي رکو</string>
+    <string name="call_volume_down_hold">آواز گهٽائڻ وارو بٽڻ دٻائي رکو</string>
+    <string name="call_send_shortcut_message">تيار ڪيل پيغام موڪليو</string>
+    <string name="call_toggle_microphone">مائڪروفون بند ڪريو / مائڪروفون جو آواز ٻيهر کوليو</string>
+    <string name="call_toggle_camera">ڪئميرا آن ڪريو / ڪئميرا بند ڪريو</string>
+    <string name="call_capture_view">فوٽو ڪڍو / اسڪرين شاٽ</string>
+    <string name="call_control_on">تي</string>
+    <string name="call_control_off">بند</string>
 </resources>

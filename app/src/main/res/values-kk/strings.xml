@@ -160,4 +160,12 @@
     <string name="switch_model">Модельді ауыстыру</string>
     <string name="model_switched">Модель ауыстырылды</string>
     <string name="allow_openai_search">OpenAI іздеуге рұқсат етіңіз</string>
+    <string name="call_volume_up_hold">Дыбысты арттыру түймесін басып тұру</string>
+    <string name="call_volume_down_hold">Дыбысты азайту түймесін басып тұру</string>
+    <string name="call_send_shortcut_message">Алдын ала жазылған хабарды жіберу</string>
+    <string name="call_toggle_microphone">Микрофонның дыбысын өшіру / Микрофонның дыбысын қосу</string>
+    <string name="call_toggle_camera">Камераны қосыңыз / Камераны өшіріңіз</string>
+    <string name="call_capture_view">Фотоға түсіру / скриншот</string>
+    <string name="call_control_on">Қосулы</string>
+    <string name="call_control_off">Өшірулі</string>
 </resources>

@@ -160,4 +160,12 @@
     <string name="switch_model">Bytt modell</string>
     <string name="model_switched">Modellen er byttet</string>
     <string name="allow_openai_search">Tillat OpenAI Søk</string>
+    <string name="call_volume_up_hold">Hold inne volum opp</string>
+    <string name="call_volume_down_hold">Hold inne volum ned</string>
+    <string name="call_send_shortcut_message">Send en forhåndsskrevet melding</string>
+    <string name="call_toggle_microphone">Demp mikrofonen / Slå på mikrofonen</string>
+    <string name="call_toggle_camera">Slå på kameraet / Slå av kameraet</string>
+    <string name="call_capture_view">Ta bilde / skjermbilde</string>
+    <string name="call_control_on">På</string>
+    <string name="call_control_off">Av</string>
 </resources>

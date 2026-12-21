@@ -160,4 +160,12 @@
     <string name="switch_model">تغییر مدل</string>
     <string name="model_switched">مدل تغییر کرد</string>
     <string name="allow_openai_search">جستجوی OpenAI مجاز است</string>
+    <string name="call_volume_up_hold">نگه‌داشتن دکمهٔ افزایش صدا</string>
+    <string name="call_volume_down_hold">نگه‌داشتن دکمهٔ کاهش صدا</string>
+    <string name="call_send_shortcut_message">ارسال پیام ازپیش‌نوشته</string>
+    <string name="call_toggle_microphone">میکروفون را بی صدا کنید / میکروفون را باصدا کنید</string>
+    <string name="call_toggle_camera">دوربین را روشن کنید / دوربین را خاموش کنید</string>
+    <string name="call_capture_view">عکس بگیرید / اسکرین شات</string>
+    <string name="call_control_on">روشن</string>
+    <string name="call_control_off">خاموش</string>
 </resources>

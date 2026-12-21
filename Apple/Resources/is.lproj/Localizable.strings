@@ -171,5 +171,15 @@
 "openai_api_key" = "API lykill (OpenAI)";
 "settings.key_use" = "Nota þennan lykil";
 "call.options" = "Fleiri samtalsstýringar";
-"release_notes" = "Proactiview styður nú GPT-Live-1.2 frá OpenAI auk Gemini 4 Live fyrir samtöl í beinni með rödd og myndavél.\n\nÞegar báðir lyklarnir hafa verið vistaðir geturðu skipt um líkan í miðju samtali. Þegar API-inneign hjá virka þjónustuveitandanum klárast skiptir Proactiview sjálfkrafa yfir í hitt líkanið.\n\nVilluleiðréttingar víða í forritinu.";
+"release_notes" = "Auka bergmálsvörn — Fleiri samtalsstýringar\nAthugaðu inneign í Google AI Studio\nAthugaðu inneign í OpenAI Platform";
 "welcome.description" = "Talaðu í beinni við Gemini 4 Live eða GPT-Live-1.2 og fáðu lýsingar á því sem myndavélin sér.";
+"call.toggle_microphone" = "Slökkva á hljóðnema / Kveikja á hljóðnema";
+"call.toggle_camera" = "Kveiktu á myndavélinni / Slökktu á myndavélinni";
+"call.toggle_light" = "Skiptu um vasaljós";
+"call.send_shortcut_message" = "Senda fyrirfram skrifuð skilaboð";
+"call.shortcut_unavailable" = "Þessi aðgerð er ekki tiltæk eins og er.";
+"settings.call_shortcut" = "Flýtileið fyrir samtal";
+"settings.call_shortcut_one" = "Flýtileið fyrir samtal 1";
+"settings.call_shortcut_two" = "Flýtileið fyrir samtal 2";
+"settings.run_call_shortcut" = "Flýtileið fyrir samtal";
+"release_notes_ios" = "iPhone, iPad — Flýtileið fyrir samtal 1, 2";

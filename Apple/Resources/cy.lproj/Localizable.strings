@@ -171,5 +171,15 @@
 "openai_api_key" = "Allwedd API (OpenAI)";
 "settings.key_use" = "Defnyddio’r allwedd hon";
 "call.options" = "Mwy o reolaethau sgwrs";
-"release_notes" = "Mae Proactiview bellach yn cefnogi GPT-Live-1.2 OpenAI ochr yn ochr â Gemini 4 Live ar gyfer sgyrsiau byw gyda llais a chamera.\n\nAr ôl cadw'r ddwy allwedd, gallwch newid model yn ystod sgwrs. Pan ddaw credyd API y darparwr presennol i ben, bydd Proactiview yn newid i'r model arall yn awtomatig.\n\nTrwsiadau i wallau ledled yr ap.";
+"release_notes" = "Amddiffyniad adlais ychwanegol — Mwy o reolaethau sgwrs\nGwiriwch y balans credyd yn Google AI Studio\nGwiriwch y balans credyd yn OpenAI Platform";
 "welcome.description" = "Sgwrsiwch yn fyw â Gemini 4 Live neu GPT-Live-1.2 a gwrandewch ar ddisgrifiadau o'r hyn y mae'r camera'n ei weld.";
+"call.toggle_microphone" = "Tewi meicroffon / Dad-dewi meicroffon";
+"call.toggle_camera" = "Trowch y camera ymlaen / Trowch y camera i ffwrdd";
+"call.toggle_light" = "Toggle flashlight";
+"call.send_shortcut_message" = "Anfon neges barod";
+"call.shortcut_unavailable" = "Nid yw'r weithred hon ar gael ar hyn o bryd.";
+"settings.call_shortcut" = "Llwybr byr sgwrs";
+"settings.call_shortcut_one" = "Llwybr byr sgwrs 1";
+"settings.call_shortcut_two" = "Llwybr byr sgwrs 2";
+"settings.run_call_shortcut" = "Llwybr byr sgwrs";
+"release_notes_ios" = "iPhone, iPad — Llwybr byr sgwrs 1, 2";

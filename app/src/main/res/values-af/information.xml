@@ -11,7 +11,7 @@
     <string name="help_voice">Stemopdragte tydens \'n oproep</string>
     <string name="help_voice_examples">\"Beëindig hierdie oproep.\"\n\"Neem nou \'n foto.\"\n\"Neem \'n foto wanneer my hele gesig in die raam is.\"\n\"Neem \'n skermskoot.\"\n\"Sê vir my wanneer die skerm lig.\"\n\"Soek op die web waar ek so iets kan koop.\"</string>
     <string name="help_voice_light">“Skakel die flitslig aan.”\n“Skakel die flitslig af.”</string>
-    <string name="release_notes">Proactiview ondersteun nou OpenAI se GPT-Live-1.2 naas Gemini 4 Live vir regstreekse gesprekke met stem en kamera.\n\nMet albei sleutels kan jy tydens ’n gesprek van model verander. Wanneer die aktiewe verskaffer se API-krediet opraak, skakel Proactiview outomaties na die ander model oor.\n\nFoutoplossings regdeur die toepassing.</string>
+    <string name="release_notes">Hou volume op in — Neem foto / skermkiekie\nHou volume af in — Beëindig gesprek\n\nEkstra eggo beskerming — Meer gesprekkontroles\nKontroleer kredietsaldo in Google AI Studio\nKontroleer kredietsaldo in OpenAI Platform</string>
     <string name="call_message_open">Skryf \'n boodskap</string>
     <string name="call_message">Boodskap aan Gemini</string>
     <string name="call_message_send">Stuur</string>

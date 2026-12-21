@@ -160,4 +160,12 @@
     <string name="switch_model">Modeli değiştir</string>
     <string name="model_switched">Model değiştirildi</string>
     <string name="allow_openai_search">OpenAI Arama\'ya izin ver</string>
+    <string name="call_volume_up_hold">Ses açma düğmesini basılı tut</string>
+    <string name="call_volume_down_hold">Ses kısma düğmesini basılı tut</string>
+    <string name="call_send_shortcut_message">Hazır mesajı gönder</string>
+    <string name="call_toggle_microphone">Mikrofonun sesini kapat / Mikrofonun sesini aç</string>
+    <string name="call_toggle_camera">Kamerayı aç / Kamerayı kapat</string>
+    <string name="call_capture_view">Fotoğraf çek / ekran görüntüsü</string>
+    <string name="call_control_on">Açık</string>
+    <string name="call_control_off">Kapalı</string>
 </resources>

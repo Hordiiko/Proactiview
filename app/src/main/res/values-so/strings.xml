@@ -160,4 +160,12 @@
     <string name="switch_model">Beddel moodeelka</string>
     <string name="model_switched">Moodeelka waa la beddelay</string>
     <string name="allow_openai_search">Oggolow raadinta OpenAI</string>
+    <string name="call_volume_up_hold">Riix oo hay badhanka codka lagu kordhiyo</string>
+    <string name="call_volume_down_hold">Riix oo hay badhanka codka lagu yareeyo</string>
+    <string name="call_send_shortcut_message">Dir farriin horay loo diyaariyey</string>
+    <string name="call_toggle_microphone">Aamus makarafoonka / Daar makarafoonka mar kale</string>
+    <string name="call_toggle_camera">Daar kamarada / Dami kamarada</string>
+    <string name="call_capture_view">Sawir qaad / sawir qaade</string>
+    <string name="call_control_on">Daar</string>
+    <string name="call_control_off">Demin</string>
 </resources>

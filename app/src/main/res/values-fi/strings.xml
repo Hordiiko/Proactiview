@@ -160,4 +160,12 @@
     <string name="switch_model">Vaihda mallia</string>
     <string name="model_switched">Malli vaihdettu</string>
     <string name="allow_openai_search">Salli OpenAI-haku</string>
+    <string name="call_volume_up_hold">Pidä äänenvoimakkuuden lisäyspainiketta painettuna</string>
+    <string name="call_volume_down_hold">Pidä äänenvoimakkuuden vähennyspainiketta painettuna</string>
+    <string name="call_send_shortcut_message">Lähetä valmis viesti</string>
+    <string name="call_toggle_microphone">Mykistä mikrofoni / Poista mikrofonin mykistys</string>
+    <string name="call_toggle_camera">Kytke kamera päälle / Sammuta kamera</string>
+    <string name="call_capture_view">Ota valokuva / kuvakaappaus</string>
+    <string name="call_control_on">Päällä</string>
+    <string name="call_control_off">Pois</string>
 </resources>

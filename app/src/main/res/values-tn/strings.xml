@@ -160,4 +160,12 @@
     <string name="switch_model">Fetola sekao</string>
     <string name="model_switched">Sekao se fetotswe</string>
     <string name="allow_openai_search">Letla Patlo ya OpenAI</string>
+    <string name="call_volume_up_hold">Tshwara konopo ya go oketsa modumo</string>
+    <string name="call_volume_down_hold">Tshwara konopo ya go fokotsa modumo</string>
+    <string name="call_send_shortcut_message">Romela molaetsa o o baakantsweng pele</string>
+    <string name="call_toggle_microphone">Didimatsa maekerofouno / Busetsa modumo wa maekerofouno</string>
+    <string name="call_toggle_camera">Tobetsa khamera / Tima khamera</string>
+    <string name="call_capture_view">Tsaya senepe / setshwantsho sa sekerini</string>
+    <string name="call_control_on">Mo</string>
+    <string name="call_control_off">Tswa go</string>
 </resources>

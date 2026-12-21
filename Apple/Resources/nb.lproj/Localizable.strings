@@ -171,5 +171,15 @@
 "openai_api_key" = "API nøkkel (OpenAI)";
 "settings.key_use" = "Bruk denne nøkkelen";
 "call.options" = "Flere samtalekontroller";
-"release_notes" = "Proactiview støtter nå GPT-Live-1.2 fra OpenAI i tillegg til Gemini 4 Live for direktesamtaler med stemme og kamera.\n\nMed begge nøklene lagret kan du bytte modell under en samtale. Når API-kreditten hos den aktive leverandøren er brukt opp, bytter Proactiview automatisk til den andre modellen.\n\nFeilrettinger i ulike deler av appen.";
+"release_notes" = "Ekstra ekkobeskyttelse — Flere samtalekontroller\nSjekk kredittsaldoen i Google AI Studio\nSjekk kredittsaldoen i OpenAI Platform";
 "welcome.description" = "Snakk direkte med Gemini 4 Live eller GPT-Live-1.2, og hør beskrivelser av det kameraet ser.";
+"call.toggle_microphone" = "Demp mikrofonen / Slå på mikrofonen";
+"call.toggle_camera" = "Slå på kameraet / Slå av kameraet";
+"call.toggle_light" = "Slå lommelykten av eller på";
+"call.send_shortcut_message" = "Send en forhåndsskrevet melding";
+"call.shortcut_unavailable" = "Denne handlingen er utilgjengelig akkurat nå.";
+"settings.call_shortcut" = "Samtalesnarvei";
+"settings.call_shortcut_one" = "Samtalesnarvei 1";
+"settings.call_shortcut_two" = "Samtalesnarvei 2";
+"settings.run_call_shortcut" = "Samtalesnarvei";
+"release_notes_ios" = "iPhone, iPad — Samtalesnarvei 1, 2";

@@ -166,7 +166,7 @@
     <string name="whats_new">Nima yangiliklar</string>
     <string name="whats_new_version">{0}-da nima yangiliklar</string>
     <string name="help_voice_examples">"Ushbu qo'ng'iroqni tugating."&#10;"Hozir suratga oling."&#10;"Mening butun yuzim ramkada bo'lganda suratga oling."&#10;"Skrinshot oling."&#10;"Ekran qachon yonadi, menga ayting."&#10;"Shunday narsalarni qaerdan sotib olishim mumkinligini Internetda qidiring."</string>
-    <string name="release_notes">Proactiview endi ovoz va kamera orqali jonli suhbat uchun Gemini 4 Live bilan birga OpenAI GPT-Live-1.2 modelini ham qoʻllab-quvvatlaydi.&#10;&#10;Ikkala kalit saqlangan boʻlsa, suhbat davomida modelni almashtirishingiz mumkin. Faol provayderdagi API mablagʻi tugaganda, Proactiview avtomatik ravishda boshqa modelga oʻtadi.&#10;&#10;Ilovaning turli qismlaridagi xatolar tuzatildi.</string>
+    <string name="release_notes">Qo'shimcha aks sado himoyasi — Koʻproq suhbat boshqaruvlari&#10;Google AI Studio kredit balansini tekshiring&#10;OpenAI Platform kredit balansini tekshiring</string>
     <string name="call_message">Xabar</string>
     <string name="call_message_send">Yuborish</string>
     <string name="call_message_error">Xabarni jo‘natib bo‘lmadi.</string>

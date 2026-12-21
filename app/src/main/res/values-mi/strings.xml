@@ -160,4 +160,12 @@
     <string name="switch_model">Hurihia te tauira</string>
     <string name="model_switched">Kua hurihia te tauira</string>
     <string name="allow_openai_search">Whakaaetia a OpenAI Rapu</string>
+    <string name="call_volume_up_hold">Pēhia tonutia te pātene whakapiki oro</string>
+    <string name="call_volume_down_hold">Pēhia tonutia te pātene whakaheke oro</string>
+    <string name="call_send_shortcut_message">Tukua he karere kua whakaritea</string>
+    <string name="call_toggle_microphone">Wahangu hopuoro / Whakakā anō i te hopuoro</string>
+    <string name="call_toggle_camera">Whakakāhia te kāmera / Whakawetohia te kamera</string>
+    <string name="call_capture_view">Tango whakaahua / whakaahua mata</string>
+    <string name="call_control_on">Kei runga</string>
+    <string name="call_control_off">Wehe</string>
 </resources>

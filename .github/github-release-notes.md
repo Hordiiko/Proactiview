@@ -1,14 +1,14 @@
-## GPT-Live voice and video conversations
+## All platforms
 
-Proactiview now supports OpenAI GPT-Live-1.2 alongside Gemini 4 Live. You can have a live voice conversation and ask the model about what the camera sees. Choose your default model and enter its provider’s API key on the welcome screen or in Settings.
+- Each filled API key field now has a link to the corresponding provider’s credit balance. The paste button, where available, appears when the field is empty.
+- You can turn extra echo protection on or off during an active conversation.
+- The home screen introduces both Gemini 4 Live and GPT-Live-1.2.
 
-- With a Gemini API key and an OpenAI API key saved, choose **Switch model** during a call to continue with the other model. The new session receives recent messages from the conversation.
-- If the active provider runs out of API credits or reports a quota limit, Proactiview automatically tries the other model.
+## Android
 
-## Fixes
+- On the call screen, hold Volume Up to take a photo or capture the shared screen. Hold Volume Down to hang up. Change either action in Settings. You can also assign an action that sends a message you write in advance.
 
-- Bug fixes across the app.
+## iPhone and iPad
 
-## iPhone, iPad and Mac
-
-- Apple beta builds are distributed through TestFlight. Open your Proactiview invitation in TestFlight to install, or update your existing beta there. [Apple beta installation guide](https://github.com/paoscripts/Proactiview/blob/main/Apple/README.md#install-the-apple-beta)
+- Configure two conversation shortcuts in Settings. Run them from **More conversation controls**, its VoiceOver actions, or the Shortcuts app. On supported iPhones you can assign one to the Action button.
+- Apple beta builds for iPhone, iPad, and Mac are distributed through TestFlight. [Apple beta installation guide](https://github.com/paoscripts/Proactiview/blob/main/Apple/README.md#install-the-apple-beta)

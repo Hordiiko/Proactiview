@@ -49,6 +49,10 @@ struct AppSettings: Codable, Equatable, Sendable {
     var globalDisableMediaShortcut = false
     var globalHangUpShortcut = false
     var globalPhotoShortcut = false
+    var firstCallShortcut = IOSCallShortcutAction.capture
+    var secondCallShortcut = IOSCallShortcutAction.end
+    var firstCallShortcutMessage = ""
+    var secondCallShortcutMessage = ""
 
     static let availableVoices = [
         "", "Aoede", "Charon", "Fenrir", "Kore", "Leda", "Orus", "Puck", "Zephyr"
@@ -60,6 +64,7 @@ struct AppSettings: Codable, Equatable, Sendable {
         case globalHangUpShortcut
         case globalPhotoShortcut
         case liveProvider, openAiVoice, allowOpenAiSearch, welcomeCompleted
+        case firstCallShortcut, secondCallShortcut, firstCallShortcutMessage, secondCallShortcutMessage
     }
 
     init() {
@@ -92,6 +97,10 @@ struct AppSettings: Codable, Equatable, Sendable {
         globalDisableMediaShortcut = try values.decodeIfPresent(Bool.self, forKey: .globalDisableMediaShortcut) ?? false
         globalHangUpShortcut = try values.decodeIfPresent(Bool.self, forKey: .globalHangUpShortcut) ?? false
         globalPhotoShortcut = try values.decodeIfPresent(Bool.self, forKey: .globalPhotoShortcut) ?? false
+        firstCallShortcut = (try? values.decode(IOSCallShortcutAction.self, forKey: .firstCallShortcut)) ?? .capture
+        secondCallShortcut = (try? values.decode(IOSCallShortcutAction.self, forKey: .secondCallShortcut)) ?? .end
+        firstCallShortcutMessage = try values.decodeIfPresent(String.self, forKey: .firstCallShortcutMessage) ?? ""
+        secondCallShortcutMessage = try values.decodeIfPresent(String.self, forKey: .secondCallShortcutMessage) ?? ""
     }
 }
 

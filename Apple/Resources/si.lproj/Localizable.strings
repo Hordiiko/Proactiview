@@ -171,5 +171,15 @@
 "openai_api_key" = "API යතුර (OpenAI)";
 "settings.key_use" = "මෙම යතුර භාවිත කරන්න";
 "call.options" = "තවත් සංවාද පාලන";
-"release_notes" = "හඬ සහ කැමරාව සමඟ සජීවී සංවාද සඳහා Proactiview දැන් Gemini 4 Live සමඟම OpenAI හි GPT-Live-1.2 සඳහාත් සහාය දක්වයි.\n\nයතුරු දෙකම සුරැකි විට සංවාදය අතරතුර ආකෘතිය මාරු කළ හැකිය. දැනට භාවිත කරන සැපයුම්කරුගේ API ශේෂය අවසන් වූ විට Proactiview ස්වයංක්‍රීයව අනෙක් ආකෘතියට මාරු වේ.\n\nයෙදුමේ විවිධ කොටස්වල දෝෂ නිවැරදි කර ඇත.";
+"release_notes" = "අමතර echo ආරක්ෂාව — තවත් සංවාද පාලන\nGoogle AI Studio හි ණය ශේෂය පරීක්ෂා කරන්න\nOpenAI Platform හි ණය ශේෂය පරීක්ෂා කරන්න";
 "welcome.description" = "Gemini 4 Live හෝ GPT-Live-1.2 සමඟ සජීවීව කතා කර කැමරාවට පෙනෙන දේ පිළිබඳ විස්තර අසන්න.";
+"call.toggle_microphone" = "මයික්‍රෆෝනය නිශ්ශබ්ද කරන්න / මයික්‍රෆෝනයේ ශබ්දය යළි සක්‍රිය කරන්න";
+"call.toggle_camera" = "කැමරාව ක්‍රියාත්මක කරන්න / කැමරාව ක්‍රියා විරහිත කරන්න";
+"call.toggle_light" = "ෆ්ලෑෂ් ලයිට් ටොගල් කරන්න";
+"call.send_shortcut_message" = "පෙර සකස් කළ පණිවිඩයක් යවන්න";
+"call.shortcut_unavailable" = "මෙම ක්‍රියාව දැන් නොමැත.";
+"settings.call_shortcut" = "සංවාද කෙටිමඟ";
+"settings.call_shortcut_one" = "සංවාද කෙටිමඟ 1";
+"settings.call_shortcut_two" = "සංවාද කෙටිමඟ 2";
+"settings.run_call_shortcut" = "සංවාද කෙටිමඟ";
+"release_notes_ios" = "iPhone, iPad — සංවාද කෙටිමඟ 1, 2";

@@ -11,7 +11,7 @@
     <string name="help_voice">Zəng zamanı səsli əmrlər</string>
     <string name="help_voice_examples">\"Bu zəngi bitir.\"\n\"İndi şəkil çəkdirin.\"\n“Üzümün hər yeri kadrda görünəndə şəkil çək.”\n\"Skrinşot çəkin.\"\n\"Ekran işıqlananda mənə deyin.\"\n\"Belə bir şey ala biləcəyim yer üçün internetdə axtarın.\"</string>
     <string name="help_voice_light">\"Fənəri yandırın.\"\n\"Fənəri söndürün.\"</string>
-    <string name="release_notes">Proactiview indi canlı səsli və kameralı söhbətlər üçün Gemini 4 Live ilə yanaşı OpenAI-nin GPT-Live-1.2 modelini də dəstəkləyir.\n\nHər iki açar saxlanılıbsa, söhbət zamanı modeli dəyişə bilərsiniz. Cari provayderdə API balansı bitdikdə Proactiview avtomatik olaraq digər modelə keçir.\n\nTətbiqin müxtəlif hissələrində xətalar düzəldilib.</string>
+    <string name="release_notes">Səsi artırma düyməsini basılı saxlayın — Şəkil çəkin / ekran görüntüsü\nSəsi azaltma düyməsini basılı saxlayın — Söhbəti bitir\n\nƏlavə əks-səda qorunması — Daha çox söhbət nəzarəti\nGoogle AI Studio-də kredit balansını yoxlayın\nOpenAI Platform-də kredit balansını yoxlayın</string>
     <string name="call_message_open">Mesaj yazın</string>
     <string name="call_message">Gemini-ə mesaj</string>
     <string name="call_message_send">Göndər</string>

@@ -163,4 +163,12 @@
     <string name="switch_model">Switch model</string>
     <string name="model_switched">Model switched</string>
     <string name="allow_openai_search">Allow OpenAI web search</string>
+    <string name="call_volume_up_hold">Hold Volume Up</string>
+    <string name="call_volume_down_hold">Hold Volume Down</string>
+    <string name="call_send_shortcut_message">Send a preset message</string>
+    <string name="call_toggle_microphone">Toggle microphone</string>
+    <string name="call_toggle_camera">Toggle camera</string>
+    <string name="call_capture_view">Take a photo or screenshot</string>
+    <string name="call_control_on">On</string>
+    <string name="call_control_off">Off</string>
 </resources>

@@ -171,5 +171,15 @@
 "openai_api_key" = "API lykil (OpenAI)";
 "settings.key_use" = "Brúka henda lykilin";
 "call.options" = "Fleiri samrøðustýringar";
-"release_notes" = "Proactiview stuðlar nú GPT-Live-1.2 frá OpenAI umframt Gemini 4 Live til beinleiðis samrøður við rødd og myndatóli.\n\nEru báðir lyklarnir goymdir, kanst tú skifta modell í eini samrøðu. Tá ið API-inneistingin hjá veitara í brúk er uppi, skiftir Proactiview sjálvvirkandi til hitt modellið.\n\nVillur ymsastaðni í appini eru rættaðar.";
+"release_notes" = "Eyka ekkoverja — Fleiri samrøðustýringar\nKanna kredittsaldu í Google AI Studio .\nKanna kredittsaldu í OpenAI Platform .";
 "welcome.description" = "Tosa beinleiðis við Gemini 4 Live ella GPT-Live-1.2 og hoyr lýsingar av tí, sum myndatólið sær.";
+"call.toggle_microphone" = "Sløkk mikrofonina / Tendra mikrofonina aftur";
+"call.toggle_camera" = "Tendra myndatólið / Sløkk myndatólið";
+"call.toggle_light" = "Skift vasaljós";
+"call.send_shortcut_message" = "Send ein frammanundan skrivaðan boðskap";
+"call.shortcut_unavailable" = "Henda handlingin er ikki tøk beint nú.";
+"settings.call_shortcut" = "Samrøðusnarvegur";
+"settings.call_shortcut_one" = "Samrøðusnarvegur 1";
+"settings.call_shortcut_two" = "Samrøðusnarvegur 2";
+"settings.run_call_shortcut" = "Samrøðusnarvegur";
+"release_notes_ios" = "iPhone, iPad — Samrøðusnarvegur 1, 2";

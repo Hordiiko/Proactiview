@@ -171,5 +171,15 @@
 "openai_api_key" = "API atslēga (OpenAI)";
 "settings.key_use" = "Izmantot šo atslēgu";
 "call.options" = "Vairāk sarunu vadīklu";
-"release_notes" = "Proactiview tagad līdzās Gemini 4 Live atbalsta arī OpenAI GPT-Live-1.2 tiešām sarunām ar balsi un kameru.\n\nKad abas atslēgas ir saglabātas, vari sarunas laikā pārslēgt modeli. Kad beidzas aktīvā pakalpojuma sniedzēja API kredīts, Proactiview automātiski pārslēdzas uz otru modeli.\n\nIzlabotas kļūdas dažādās lietotnes daļās.";
+"release_notes" = "Papildu atbalss aizsardzība — Vairāk sarunu vadīklu\nPārbaudiet kredīta atlikumu Google AI Studio\nPārbaudiet kredīta atlikumu OpenAI Platform";
 "welcome.description" = "Runā tiešraidē ar Gemini 4 Live vai GPT-Live-1.2 un klausies aprakstus par to, ko redz kamera.";
+"call.toggle_microphone" = "Izslēgt mikrofonu / Ieslēgt mikrofona skaņu";
+"call.toggle_camera" = "Ieslēdziet kameru / Izslēdziet kameru";
+"call.toggle_light" = "Pārslēgt lukturīti";
+"call.send_shortcut_message" = "Sūtīt iepriekš sagatavotu ziņu";
+"call.shortcut_unavailable" = "Šī darbība šobrīd nav pieejama.";
+"settings.call_shortcut" = "Sarunas saīsne";
+"settings.call_shortcut_one" = "Sarunas saīsne 1";
+"settings.call_shortcut_two" = "Sarunas saīsne 2";
+"settings.run_call_shortcut" = "Sarunas saīsne";
+"release_notes_ios" = "iPhone, iPad — Sarunas saīsne 1, 2";

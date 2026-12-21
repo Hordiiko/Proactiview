@@ -171,5 +171,15 @@
 "openai_api_key" = "API key (OpenAI)";
 "settings.key_use" = "Gamitin ang susi na ito";
 "call.options" = "Higit pang mga kontrol sa pag-uusap";
-"release_notes" = "Sinusuportahan na ngayon ng Proactiview ang GPT-Live-1.2 ng OpenAI at Gemini 4 Live para sa live na usapan gamit ang boses at camera.\n\nKapag naka-save ang parehong key, maaari kang magpalit ng modelo habang nakikipag-usap. Kapag naubos ang API credit ng aktibong provider, awtomatikong lilipat ang Proactiview sa kabilang modelo.\n\nMga pag-aayos ng bug sa iba’t ibang bahagi ng app.";
+"release_notes" = "Karagdagang proteksyon ng echo — Higit pang mga kontrol sa pag-uusap\nSuriin ang balanse ng credit sa Google AI Studio\nSuriin ang balanse ng credit sa OpenAI Platform";
 "welcome.description" = "Makipag-usap nang live sa Gemini 4 Live o GPT-Live-1.2 at pakinggan ang paglalarawan ng nakikita ng camera.";
+"call.toggle_microphone" = "I-mute ang mikropono / I-unmute ang mikropono";
+"call.toggle_camera" = "I-on ang camera / I-off ang camera";
+"call.toggle_light" = "I-toggle ang flashlight";
+"call.send_shortcut_message" = "Magpadala ng nakahandang mensahe";
+"call.shortcut_unavailable" = "Ang pagkilos na ito ay hindi magagamit sa ngayon.";
+"settings.call_shortcut" = "Shortcut sa tawag";
+"settings.call_shortcut_one" = "Shortcut sa tawag 1";
+"settings.call_shortcut_two" = "Shortcut sa tawag 2";
+"settings.run_call_shortcut" = "Shortcut sa tawag";
+"release_notes_ios" = "iPhone, iPad — Shortcut sa tawag 1, 2";

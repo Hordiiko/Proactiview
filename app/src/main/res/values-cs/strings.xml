@@ -160,4 +160,12 @@
     <string name="switch_model">Přepnout model</string>
     <string name="model_switched">Model byl přepnut</string>
     <string name="allow_openai_search">Povolit vyhledávání OpenAI</string>
+    <string name="call_volume_up_hold">Podržení tlačítka zvýšení hlasitosti</string>
+    <string name="call_volume_down_hold">Podržení tlačítka snížení hlasitosti</string>
+    <string name="call_send_shortcut_message">Odeslat přednastavenou zprávu</string>
+    <string name="call_toggle_microphone">Ztlumit mikrofon / Zapnout mikrofon</string>
+    <string name="call_toggle_camera">Zapněte fotoaparát / Vypněte fotoaparát</string>
+    <string name="call_capture_view">Vyfotit / snímek obrazovky</string>
+    <string name="call_control_on">Na</string>
+    <string name="call_control_off">Vypnuto</string>
 </resources>

@@ -160,4 +160,12 @@
     <string name="switch_model">Hindura modeli</string>
     <string name="model_switched">Modeli yahinduwe</string>
     <string name="allow_openai_search">Emerera Gushakisha OpenAI</string>
+    <string name="call_volume_up_hold">Komeza ukande buto yo kongera ijwi</string>
+    <string name="call_volume_down_hold">Komeza ukande buto yo kugabanya ijwi</string>
+    <string name="call_send_shortcut_message">Ohereza ubutumwa bwateguwe</string>
+    <string name="call_toggle_microphone">Zimya mikoro / Ongera ufungure mikoro</string>
+    <string name="call_toggle_camera">Fungura kamera / Zimya kamera</string>
+    <string name="call_capture_view">Fata ifoto / amashusho</string>
+    <string name="call_control_on">Kuri</string>
+    <string name="call_control_off">Hanze</string>
 </resources>

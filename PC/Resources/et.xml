@@ -166,7 +166,7 @@
     <string name="whats_new">Mis on uut</string>
     <string name="whats_new_version">Mis on {0} uut?</string>
     <string name="help_voice_examples">„Lõpeta kõne.“&#10;„Tee kohe foto.“&#10;„Tee foto, kui kogu mu nägu on kaadris.“&#10;„Tee ekraanipilt.“&#10;„Anna teada, kui ekraan süttib.“&#10;„Otsi veebist, kust ma saaksin midagi sarnast osta.“</string>
-    <string name="release_notes">Proactiview toetab nüüd lisaks Gemini 4 Live’ile ka OpenAI GPT-Live-1.2 mudelit reaalajas hääle ja kaameraga vestlemiseks.&#10;&#10;Kui mõlemad võtmed on salvestatud, saad vestluse ajal mudelit vahetada. Kui praeguse teenusepakkuja API krediit saab otsa, lülitub Proactiview automaatselt teisele mudelile.&#10;&#10;Parandatud on vigu rakenduse eri osades.</string>
+    <string name="release_notes">Täiendav kajakaitse — Rohkem vestluse juhtelemente&#10;Kontrollige krediidijääki dokumendis Google AI Studio&#10;Kontrollige krediidijääki dokumendis OpenAI Platform</string>
     <string name="call_message">Sõnum</string>
     <string name="call_message_send">Saada</string>
     <string name="call_message_error">Sõnumit ei saanud saata.</string>

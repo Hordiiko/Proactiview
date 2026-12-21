@@ -171,5 +171,15 @@
 "openai_api_key" = "Furtuu API (OpenAI)";
 "settings.key_use" = "Furtuu kana fayyadami";
 "call.options" = "To’annoo haasawa dabalataa";
-"release_notes" = "Proactiview amma Gemini 4 Live waliin GPT-Live-1.2 kan OpenAI ni deeggara. Sagalee fi kaameraadhaan kallattiin haasa’uu dandeessa.\n\nFurtuuwwan lamaan yoo kuufaman, yeroo marii moodeela jijjiiruu dandeessa. Kireediitiin API dhiyeessaa ammaa yoo dhume, Proactiview ofumaan gara moodeela isa kaanii jijjiirama.\n\nDogoggorri kutaalee appii gara garaa sirreeffameera.";
+"release_notes" = "Eegumsa sagalee dabalataa — To’annoo haasawa dabalataa\nHafnaan liqii Google AI Studio keessatti ilaali\nHafnaan liqii OpenAI Platform keessatti ilaali";
 "welcome.description" = "Gemini 4 Live yookaan GPT-Live-1.2 waliin kallattiin haasa’i, ibsa waan kaameraan argus dhaggeeffadhu.";
+"call.toggle_microphone" = "Sagalee maaykiroofoonii cufi / Sagalee maaykiroofoonii deebisii bani";
+"call.toggle_camera" = "Kaameeraa ibsi / Kaameeraa cufaa";
+"call.toggle_light" = "Ifa harkaa jijjiiruu";
+"call.send_shortcut_message" = "Ergaa qophaa’e ergi";
+"call.shortcut_unavailable" = "Tarkaanfiin kun yeroo ammaa kana hin jiru.";
+"settings.call_shortcut" = "Karaa gabaabaa marii";
+"settings.call_shortcut_one" = "Karaa gabaabaa marii 1";
+"settings.call_shortcut_two" = "Karaa gabaabaa marii 2";
+"settings.run_call_shortcut" = "Karaa gabaabaa marii";
+"release_notes_ios" = "iPhone, iPad — Karaa gabaabaa marii 1, 2";

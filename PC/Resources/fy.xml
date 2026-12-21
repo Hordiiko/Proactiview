@@ -166,7 +166,7 @@
     <string name="whats_new">Wat is nij</string>
     <string name="whats_new_version">Wat is nij yn {0}</string>
     <string name="help_voice_examples">"Beëinigje dizze oprop."&#10;"Nim in foto no."&#10;"Nim in foto as myn hiele gesicht yn it frame is."&#10;"Nim in skermôfbylding."&#10;"Fertel my as it skerm opljochtet."&#10;"Sykje op it web wêr't ik sa'n ding kin keapje."</string>
-    <string name="release_notes">Proactiview stipet no GPT-Live-1.2 fan OpenAI neist Gemini 4 Live foar live petearen mei stim en kamera.&#10;&#10;Mei beide kaaien bewarre kinst ûnder in petear fan model wikselje. As it API-tegoed by de aktive oanbieder op is, skeakelt Proactiview automatysk oer nei it oare model.&#10;&#10;Flaters yn ferskate ûnderdielen fan de app binne ferholpen.</string>
+    <string name="release_notes">Ekstra echo beskerming — Mear konversaasjekontrôles&#10;Kontrolearje kredytbalâns yn Google AI Studio&#10;Kontrolearje kredytbalâns yn OpenAI Platform</string>
     <string name="call_message">Berjocht</string>
     <string name="call_message_send">Stjoere</string>
     <string name="call_message_error">It berjocht koe net ferstjoerd wurde.</string>

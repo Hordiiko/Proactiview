@@ -166,7 +166,7 @@
     <string name="whats_new">Unsa ang bag-o</string>
     <string name="whats_new_version">Unsa ang bag-o sa {0}</string>
     <string name="help_voice_examples">"Tapusa kini nga tawag."&#10;“Pagkuha ug litrato karon.”&#10;"Pagkuha og litrato kung ang akong tibuuk nga nawong naa sa frame."&#10;“Pagkuha ug screenshot.”&#10;“Sultihi ko kon mosiga na ang screen.”&#10;“Pangitaa sa web kon asa ko makapalit ug sama niini.”</string>
-    <string name="release_notes">Gisuportahan na sa Proactiview ang GPT-Live-1.2 sa OpenAI ug ang Gemini 4 Live alang sa live nga mga panag-istorya gamit ang tingog ug kamera.&#10;&#10;Kon natipigan ang duha ka key, mahimo kang mag-ilis og modelo samtang nag-istorya. Kon mahurot ang API credit sa kasamtangang provider, awtomatikong mobalhin ang Proactiview sa laing modelo.&#10;&#10;Giayo ang mga sayop sa lain-laing bahin sa app.</string>
+    <string name="release_notes">Dugang nga proteksyon sa echo — Dugang nga kontrol sa panag-istoryahanay&#10;Susiha ang balanse sa kredito sa Google AI Studio&#10;Susiha ang balanse sa kredito sa OpenAI Platform</string>
     <string name="call_message">Mensahe</string>
     <string name="call_message_send">Ipadala</string>
     <string name="call_message_error">Ang mensahe dili mapadala.</string>

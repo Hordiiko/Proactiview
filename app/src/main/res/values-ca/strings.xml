@@ -160,4 +160,12 @@
     <string name="switch_model">Canvia de model</string>
     <string name="model_switched">S’ha canviat de model</string>
     <string name="allow_openai_search">Permet la cerca de OpenAI</string>
+    <string name="call_volume_up_hold">Mantén premut el botó d’apujar el volum</string>
+    <string name="call_volume_down_hold">Mantén premut el botó d’abaixar el volum</string>
+    <string name="call_send_shortcut_message">Envia un missatge predefinit</string>
+    <string name="call_toggle_microphone">Silencia el micròfon / Activa el micròfon</string>
+    <string name="call_toggle_camera">Enceneu la càmera / Apagueu la càmera</string>
+    <string name="call_capture_view">Fes una foto / captura de pantalla</string>
+    <string name="call_control_on">Encès</string>
+    <string name="call_control_off">Apagat</string>
 </resources>

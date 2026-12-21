@@ -171,5 +171,15 @@
 "openai_api_key" = "Кључ API (OpenAI)";
 "settings.key_use" = "Користи овај кључ";
 "call.options" = "Више контрола разговора";
-"release_notes" = "Proactiview сада подржава и GPT-Live-1.2 компаније OpenAI, поред Gemini 4 Live, за разговоре уживо гласом и камером.\n\nАко су оба кључа сачувана, можете да промените модел усред разговора. Када се потроши API кредит тренутног пружаоца услуге, Proactiview аутоматски прелази на други модел.\n\nИсправљене су грешке у разним деловима апликације.";
+"release_notes" = "Додатна заштита од еха — Више контрола разговора\nПроверите стање кредита у Google AI Studio\nПроверите стање кредита у OpenAI Platform";
 "welcome.description" = "Разговарајте уживо са Gemini 4 Live или GPT-Live-1.2 и слушајте описе онога што камера види.";
+"call.toggle_microphone" = "Искључите микрофон / Укључи микрофон";
+"call.toggle_camera" = "Укључите камеру / Искључите камеру";
+"call.toggle_light" = "Укључи или искључи батеријску лампу";
+"call.send_shortcut_message" = "Пошаљи унапред припремљену поруку";
+"call.shortcut_unavailable" = "Ова акција тренутно није доступна.";
+"settings.call_shortcut" = "Пречица за разговор";
+"settings.call_shortcut_one" = "Пречица за разговор 1";
+"settings.call_shortcut_two" = "Пречица за разговор 2";
+"settings.run_call_shortcut" = "Пречица за разговор";
+"release_notes_ios" = "iPhone, iPad — Пречица за разговор 1, 2";

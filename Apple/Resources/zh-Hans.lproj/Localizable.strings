@@ -190,5 +190,15 @@
 "openai_api_key" = "API 密钥 (OpenAI)";
 "settings.key_use" = "使用此密钥";
 "call.options" = "更多对话控制";
-"release_notes" = "Proactiview 现在除 Gemini 4 Live 外，还支持 OpenAI 的 GPT-Live-1.2，可使用语音和摄像头进行实时对话。\n\n保存两把密钥后，可在通话中切换模型。 当前服务商的 API 余额用完后，Proactiview 会自动切换到另一个模型。\n\n修复了应用各处的问题。";
+"release_notes" = "额外的回声防护 — 更多对话控制\n前往 Google AI Studio 查询额度余额\n前往 OpenAI Platform 查询额度余额";
 "welcome.description" = "与 Gemini 4 Live 或 GPT-Live-1.2 实时对话，并听取对摄像头所见内容的描述。";
+"call.toggle_microphone" = "将麦克风静音 / 取消麦克风静音";
+"call.toggle_camera" = "开启摄像头 / 关闭摄像头";
+"call.toggle_light" = "切换手电筒";
+"call.send_shortcut_message" = "发送预设消息";
+"call.shortcut_unavailable" = "此操作目前不可用。";
+"settings.call_shortcut" = "通话快捷指令";
+"settings.call_shortcut_one" = "通话快捷指令 1";
+"settings.call_shortcut_two" = "通话快捷指令 2";
+"settings.run_call_shortcut" = "通话快捷指令";
+"release_notes_ios" = "iPhone, iPad — 通话快捷指令 1, 2";

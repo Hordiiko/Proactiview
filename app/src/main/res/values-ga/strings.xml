@@ -160,4 +160,12 @@
     <string name="switch_model">Athraigh an tsamhail</string>
     <string name="model_switched">Athraíodh an tsamhail</string>
     <string name="allow_openai_search">Ceadaigh Cuardach OpenAI</string>
+    <string name="call_volume_up_hold">Coinnigh an cnaipe chun an fhuaim a ardú brúite</string>
+    <string name="call_volume_down_hold">Coinnigh an cnaipe chun an fhuaim a ísliú brúite</string>
+    <string name="call_send_shortcut_message">Seol teachtaireacht réamhsocraithe</string>
+    <string name="call_toggle_microphone">Balbhaigh micreafón / Díbhalbhaigh micreafón</string>
+    <string name="call_toggle_camera">Cuir an ceamara ar siúl / Múch an ceamara</string>
+    <string name="call_capture_view">Tóg grianghraf / scléip</string>
+    <string name="call_control_on">Ar</string>
+    <string name="call_control_off">As</string>
 </resources>

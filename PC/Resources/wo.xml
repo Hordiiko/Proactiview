@@ -166,7 +166,7 @@
     <string name="whats_new">Lu bees</string>
     <string name="whats_new_version">Lu bees ci {0}</string>
     <string name="help_voice_examples">"Jeexal woote bii."&#10;"Defal benn nataal leegi."&#10;"Defal foto bi sama kanam yépp nekk ci kaadar bi."&#10;"Jëlal ab nataalu ekraŋ."&#10;"Wax ma kañ la ekraŋ bi leer."&#10;"Seetal ci net bi fan laa mëna jëndee lu mel nii."</string>
-    <string name="release_notes">Léegi Proactiview day doxal GPT-Live-1.2 bu OpenAI ak Gemini 4 Live ngir waxtaan ci saa si ak baat ak kamera.&#10;&#10;Boo dencee ñaari caabi yi, mën nga soppi model bi bi ngay waxtaan. Bu xaalisu API bi ci joxkat bi ngay jëfandikoo jeexee, Proactiview dina dem ci beneen model bi ci boppam.&#10;&#10;Jubbanti nañu njuumte yi ci pàcci app bi yu bari.</string>
+    <string name="release_notes">Aar echo bu gëna mag — Yeneen doxalinu waxtaan&#10;Saytu saldo leble bi ci Google AI Studio&#10;Saytu saldo leble bi ci OpenAI Platform</string>
     <string name="call_message">Bataaxal</string>
     <string name="call_message_send">Yónnee</string>
     <string name="call_message_error">Mënu ñu yónnee mesaas bi.</string>

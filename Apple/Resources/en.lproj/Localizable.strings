@@ -192,5 +192,15 @@
 "openai_api_key" = "API key (OpenAI)";
 "settings.key_use" = "Use this key";
 "call.options" = "More conversation controls";
-"release_notes" = "Proactiview now supports OpenAI GPT-Live-1.2 alongside Gemini 4 Live. You can have a live voice conversation and ask about what the camera sees. Select GPT-Live and enter an OpenAI API key on the welcome screen or in Settings.\n\nSave a Gemini API key and an OpenAI API key to switch manually between models during a call. When your API credits run out with the active provider, Proactiview automatically switches to the other model.\n\nBug fixes across the app.";
+"release_notes" = "The API key fields link directly to the billing page for each saved key. You can turn extra echo protection on or off during a conversation. The home screen introduces both live models.";
 "welcome.description" = "Talk live with Gemini 4 Live or GPT-Live-1.2 and hear descriptions of what the camera sees. With Proactive Video, Gemini can tell you when it notices a useful change, even before you ask.";
+"call.toggle_microphone" = "Toggle microphone";
+"call.toggle_camera" = "Toggle camera";
+"call.toggle_light" = "Toggle flashlight";
+"call.send_shortcut_message" = "Send a preset message";
+"call.shortcut_unavailable" = "This action is unavailable right now.";
+"settings.call_shortcut" = "Call shortcut";
+"settings.call_shortcut_one" = "Call shortcut 1";
+"settings.call_shortcut_two" = "Call shortcut 2";
+"settings.run_call_shortcut" = "Run a conversation shortcut";
+"release_notes_ios" = "On iPhone and iPad, configure two call shortcuts in Settings. Run them from More conversation controls, VoiceOver actions, or Shortcuts. On supported iPhones you can also assign one to the Action button.";

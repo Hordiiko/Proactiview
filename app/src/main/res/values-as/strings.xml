@@ -160,4 +160,12 @@
     <string name="switch_model">মডেল সলনি কৰক</string>
     <string name="model_switched">মডেল সলনি কৰা হৈছে</string>
     <string name="allow_openai_search">OpenAI সন্ধানৰ অনুমতি দিয়ক</string>
+    <string name="call_volume_up_hold">ভলিউম বঢ়োৱা বুটাম টিপি ধৰি ৰাখক</string>
+    <string name="call_volume_down_hold">ভলিউম কমোৱা বুটাম টিপি ধৰি ৰাখক</string>
+    <string name="call_send_shortcut_message">আগতেই লিখা বাৰ্তা পঠিয়াওক</string>
+    <string name="call_toggle_microphone">মাইক্ৰ’ফোন নিস্তব্ধ কৰক / মাইক্ৰ’ফোন আনমিউট কৰক</string>
+    <string name="call_toggle_camera">কেমেৰা অন কৰক / কেমেৰা বন্ধ কৰক</string>
+    <string name="call_capture_view">ফটো তুলি লওক / স্ক্ৰীণশ্বট</string>
+    <string name="call_control_on">ওপৰত</string>
+    <string name="call_control_off">বন্ধ কৰা</string>
 </resources>

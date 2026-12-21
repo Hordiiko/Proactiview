@@ -160,4 +160,12 @@
     <string name="switch_model">ماډل بدل کړئ</string>
     <string name="model_switched">ماډل بدل شو</string>
     <string name="allow_openai_search">د OpenAI لټون ته اجازه ورکړئ</string>
+    <string name="call_volume_up_hold">د غږ لوړولو تڼۍ ونیسئ</string>
+    <string name="call_volume_down_hold">د غږ ټیټولو تڼۍ ونیسئ</string>
+    <string name="call_send_shortcut_message">چمتو شوی پیغام ولېږئ</string>
+    <string name="call_toggle_microphone">مایکروفون خاموش کړئ / مایکروفون بېرته چالان کړئ</string>
+    <string name="call_toggle_camera">کیمره چالان کړئ / کیمره بنده کړئ</string>
+    <string name="call_capture_view">عکس واخلئ / سکرین شاټ</string>
+    <string name="call_control_on">پر</string>
+    <string name="call_control_off">بند</string>
 </resources>

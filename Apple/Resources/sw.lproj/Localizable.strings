@@ -171,5 +171,15 @@
 "openai_api_key" = "Kitufe cha API (OpenAI)";
 "settings.key_use" = "Tumia ufunguo huu";
 "call.options" = "Vidhibiti zaidi vya mazungumzo";
-"release_notes" = "Proactiview sasa inatumia GPT-Live-1.2 ya OpenAI pamoja na Gemini 4 Live kwa mazungumzo ya moja kwa moja kwa sauti na kamera.\n\nUkiwa umehifadhi funguo zote mbili, unaweza kubadili modeli wakati wa mazungumzo. Salio la API la mtoa huduma wa sasa likiisha, Proactiview hubadilisha kiotomatiki hadi modeli nyingine.\n\nHitilafu katika sehemu mbalimbali za programu zimesahihishwa.";
+"release_notes" = "Kinga ya ziada ya mwangwi — Vidhibiti zaidi vya mazungumzo\nAngalia salio la mkopo katika Google AI Studio\nAngalia salio la mkopo katika OpenAI Platform";
 "welcome.description" = "Zungumza moja kwa moja na Gemini 4 Live au GPT-Live-1.2 na usikilize maelezo ya kile kamera inachoona.";
+"call.toggle_microphone" = "Zima maikrofoni / Washa maikrofoni";
+"call.toggle_camera" = "Washa kamera / Zima kamera";
+"call.toggle_light" = "Geuza tochi";
+"call.send_shortcut_message" = "Tuma ujumbe ulioandaliwa";
+"call.shortcut_unavailable" = "Kitendo hiki hakipatikani kwa sasa.";
+"settings.call_shortcut" = "Njia ya mkato ya mazungumzo";
+"settings.call_shortcut_one" = "Njia ya mkato ya mazungumzo 1";
+"settings.call_shortcut_two" = "Njia ya mkato ya mazungumzo 2";
+"settings.run_call_shortcut" = "Njia ya mkato ya mazungumzo";
+"release_notes_ios" = "iPhone, iPad — Njia ya mkato ya mazungumzo 1, 2";
