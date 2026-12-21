@@ -435,22 +435,40 @@ private struct CallView: View {
     private var controls: some View {
         VStack(spacing: 8) {
             primaryControls
+#if os(iOS)
+            Menu {
+                moreControlItems
+            } label: {
+                Label(L("call.options"), systemImage: "ellipsis.circle")
+                    .frame(maxWidth: .infinity, minHeight: 44)
+            }
+            .accessibilityLabel(L("call.options"))
+            .accessibilityActions {
+                callControlAccessibilityActions
+            }
+#else
             DisclosureGroup(L("call.options")) {
                 moreControls
             }
             .accessibilityActions {
-                Button(echoProtectionActionLabel) {
-                    model.toggleCallEchoProtection()
-                    AccessibilityAnnouncer.announce(echoProtectionActionLabel)
-                }
-                #if os(iOS)
-                ForEach(IOSCallShortcutSlot.allCases, id: \.self) { slot in
-                    Button(callShortcutTitle(slot)) { Task { await model.runCallShortcut(slot) } }
-                }
-                #endif
+                callControlAccessibilityActions
             }
+#endif
         }
         .buttonStyle(.bordered)
+    }
+
+    @ViewBuilder
+    private var callControlAccessibilityActions: some View {
+        Button(echoProtectionActionLabel) {
+            model.toggleCallEchoProtection()
+            AccessibilityAnnouncer.announce(echoProtectionActionLabel)
+        }
+#if os(iOS)
+        ForEach(IOSCallShortcutSlot.allCases, id: \.self) { slot in
+            Button(callShortcutTitle(slot)) { Task { await model.runCallShortcut(slot) } }
+        }
+#endif
     }
 
     private var echoProtectionActionLabel: String {
@@ -528,6 +546,12 @@ private struct CallView: View {
 
     private var moreControls: some View {
         LazyVGrid(columns: [GridItem(.adaptive(minimum: 135), spacing: 8)], spacing: 8) {
+            moreControlItems
+        }
+    }
+
+    @ViewBuilder
+    private var moreControlItems: some View {
             Button {
                 Task { await model.takePhoto() }
             } label: {
@@ -586,7 +610,6 @@ private struct CallView: View {
                 Button(callShortcutTitle(slot)) { Task { await model.runCallShortcut(slot) } }
             }
             #endif
-        }
     }
 }
 
@@ -640,6 +663,8 @@ private struct HistoryView: View {
     @State private var selectedConversationIDs: Set<UUID> = []
     @State private var showsSelectedDeleteConfirmation = false
     @State private var conversationToContinue: Conversation?
+    @AccessibilityFocusState private var focusedConversationID: UUID?
+    @AccessibilityFocusState private var isEmptyStateFocused: Bool
     let favoritesOnly: Bool
 
     private var displayedConversations: [Conversation] {
@@ -660,11 +685,13 @@ private struct HistoryView: View {
                         : L("history.empty"),
                     systemImage: favoritesOnly ? "star" : "text.bubble"
                 )
+                .accessibilityFocused($isEmptyStateFocused)
             } else {
                 List(displayedConversations) { conversation in
                     NavigationLink(conversation.name) {
                         TranscriptView(conversation: conversation)
                     }
+                    .accessibilityFocused($focusedConversationID, equals: conversation.id)
                     .accessibilityValue([
                         conversation.favorite ? L("history.favorite_value") : "",
                         selectedConversationIDs.contains(conversation.id)
@@ -740,8 +767,12 @@ private struct HistoryView: View {
         ) {
             Button(L("history.delete_confirm"), role: .destructive) {
                 guard let id = conversationToDelete?.id else { return }
+                let focusID = focusTarget(afterDeleting: id)
                 conversationToDelete = nil
-                Task { await model.deleteConversation(id) }
+                Task {
+                    await model.deleteConversation(id)
+                    await moveAccessibilityFocus(to: focusID)
+                }
             }
             Button(L("common.cancel"), role: .cancel) {
                 conversationToDelete = nil
@@ -754,8 +785,12 @@ private struct HistoryView: View {
         ) {
             Button(L("history.delete_selected"), role: .destructive) {
                 let ids = selectedConversationIDs
+                let focusID = displayedConversations.first { !ids.contains($0.id) }?.id
                 selectedConversationIDs.removeAll()
-                Task { await model.deleteConversations(ids) }
+                Task {
+                    await model.deleteConversations(ids)
+                    await moveAccessibilityFocus(to: focusID)
+                }
             }
             Button(L("common.cancel"), role: .cancel) {}
         }
@@ -775,6 +810,25 @@ private struct HistoryView: View {
             Button(L("common.cancel"), role: .cancel) {
                 conversationToRename = nil
             }
+        }
+    }
+
+    private func focusTarget(afterDeleting id: UUID) -> UUID? {
+        guard let index = displayedConversations.firstIndex(where: { $0.id == id }) else {
+            return displayedConversations.first?.id
+        }
+        let remaining = displayedConversations.filter { $0.id != id }
+        guard !remaining.isEmpty else { return nil }
+        return remaining[min(index, remaining.count - 1)].id
+    }
+
+    @MainActor
+    private func moveAccessibilityFocus(to conversationID: UUID?) async {
+        await Task.yield()
+        if let conversationID {
+            focusedConversationID = conversationID
+        } else {
+            isEmptyStateFocused = true
         }
     }
 }
