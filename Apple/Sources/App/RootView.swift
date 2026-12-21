@@ -66,15 +66,6 @@ struct RootView: View {
                         )
                     }
 
-                    NavigationLink {
-                        SettingsView()
-                    } label: {
-                        HomeNavigationLabel(
-                            title: L("home.settings"),
-                            systemImage: "gear"
-                        )
-                    }
-
                     #if os(iOS)
                     NavigationLink {
                         CapturedImagesView()
@@ -107,6 +98,17 @@ struct RootView: View {
                     } label: {
                         HomeNavigationLabel(title: L("home.whats_new"), systemImage: "sparkles")
                     }
+
+                    NavigationLink {
+                        SettingsView()
+                    } label: {
+                        HomeNavigationLabel(
+                            title: L("home.settings"),
+                            systemImage: "gear",
+                            alignment: .trailing
+                        )
+                    }
+                    .accessibilityLabel(L("home.settings"))
                 }
             }
             .navigationTitle("")
@@ -160,12 +162,13 @@ private struct WhatsNewView: View {
 private struct HomeNavigationLabel: View {
     let title: String
     let systemImage: String
+    var alignment: HorizontalAlignment = .leading
 
     var body: some View {
         Text(title)
             .lineLimit(nil)
             .multilineTextAlignment(.leading)
-        .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+        .frame(maxWidth: .infinity, minHeight: 44, alignment: alignment)
         .padding(.vertical, 4)
     }
 }
