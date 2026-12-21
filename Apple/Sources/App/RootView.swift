@@ -8,9 +8,10 @@ import AppKit
 
 struct RootView: View {
     @EnvironmentObject private var model: AppModel
+    @State private var navigationPath = NavigationPath()
 
     var body: some View {
-        NavigationStack {
+        NavigationStack(path: $navigationPath) {
             if model.didLoad && !model.hasCredentials && !model.settings.welcomeCompleted
                 && model.conversations.isEmpty && !isCallActive {
                 WelcomeView()
@@ -25,6 +26,11 @@ struct RootView: View {
             Button("OK", role: .cancel) {}
         } message: {
             Text(model.presentedError ?? "")
+        }
+        .onChange(of: model.settings.welcomeCompleted) { _, completed in
+            if completed {
+                navigationPath = NavigationPath()
+            }
         }
     }
 
