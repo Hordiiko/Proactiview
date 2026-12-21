@@ -50,7 +50,7 @@ internal sealed partial class MainWindow
 
     }
 
-    private void AddBackupActions(StackPanel content, bool welcome, HashSet<Button>? enterActions = null)
+    private void AddBackupActions(StackPanel content, bool welcome)
     {
         if (!welcome)
         {
@@ -69,7 +69,6 @@ internal sealed partial class MainWindow
         content.Children.Add(includeKey);
         var export = Button("backup_export", () =>
             _ = TransferBackupAsync(export: true, welcome: false, includeApiKey: includeKey.IsChecked == true));
-        enterActions?.Add(export);
         content.Children.Add(export);
     }
 

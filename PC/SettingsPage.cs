@@ -149,8 +149,7 @@ internal sealed partial class MainWindow
             openAi = (string)provider.SelectedValue == OpenAiLiveProtocol.Provider;
             ShowProvider();
         };
-        var enterActions = new HashSet<Button> { voiceButton };
-        var callShortcuts = EditCallShortcuts(content, enterActions);
+        var callShortcuts = EditCallShortcuts(content);
         var captureFolder = settings.CaptureFolder;
         var friendlyNames = SettingsCheckBox("capture_friendly_names", settings.FriendlyCaptureNames);
         var dateInName = SettingsCheckBox("capture_date_name", settings.CaptureNameDateTime);
@@ -160,15 +159,12 @@ internal sealed partial class MainWindow
             captureFolder = null;
             Announce("capture_folder_selected");
         });
-        foreach (var button in new[] { changeFolder, resetFolder })
-        {
-            content.Children.Add(button);
-            enterActions.Add(button);
-        }
+        content.Children.Add(changeFolder);
+        content.Children.Add(resetFolder);
         var saved = Draft();
         goBack.Click += (_, _) => Leave();
         content.Children.Add(Button("shortcut_create", CreateShortcut));
-        AddBackupActions(content, welcome: false, enterActions);
+        AddBackupActions(content, welcome: false);
         var layout = new Grid();
         layout.RowDefinitions.Add(new RowDefinition());
         layout.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
@@ -402,7 +398,7 @@ internal sealed partial class MainWindow
         }
     }
 
-    private Func<CallShortcuts> EditCallShortcuts(StackPanel parent, HashSet<Button> enterActions)
+    private Func<CallShortcuts> EditCallShortcuts(StackPanel parent)
     {
         var content = Column();
         content.Visibility = Visibility.Collapsed;
@@ -412,7 +408,6 @@ internal sealed partial class MainWindow
         });
         section.Click += (_, _) => SetButtonText(section,
             strings[content.Visibility == Visibility.Visible ? "call_shortcuts_hide" : "call_shortcuts"]);
-        enterActions.Add(section);
         parent.Children.Add(section);
         parent.Children.Add(content);
         content.Children.Add(new TextBlock
@@ -436,7 +431,6 @@ internal sealed partial class MainWindow
         {
             var shortcut = initial;
             var change = Button(actionName);
-            enterActions.Add(change);
             var global = new CheckBox
             {
                 Content = strings[scopeName], IsChecked = initial.Global, Margin = new Thickness(0, 0, 0, 10)
