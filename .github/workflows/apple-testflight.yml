@@ -46,8 +46,11 @@ jobs:
         if: ${{ inputs.existing_build_number == '' }}
         shell: bash
         run: |
-          xcode_path="$(find /Applications -maxdepth 1 -type d -name 'Xcode_27*.app' -print | sort -V | tail -n 1)"
-          test -n "$xcode_path"
+          xcode_path="$(find /Applications -maxdepth 1 -type d -name 'Xcode_27*.app' -print | grep -E '^/Applications/Xcode_27(\.[0-9]+)*\.app$' | sort -V | tail -n 1)"
+          if [[ -z "$xcode_path" ]]; then
+            echo "No stable Xcode 27 installation was found." >&2
+            exit 1
+          fi
           sudo xcode-select --switch "$xcode_path/Contents/Developer"
           xcodebuild -version
           sdk_version="$(xcrun --sdk iphoneos --show-sdk-version)"
@@ -140,17 +143,16 @@ jobs:
           APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
         run: |
           KEY_PATH="$RUNNER_TEMP/appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8"
+          # Sign for distribution at export without creating a development certificate on this runner.
           xcodebuild -project Proactiview.xcodeproj \
             -scheme Proactiview-iOS \
             -configuration Release \
             -destination 'generic/platform=iOS' \
             -archivePath "$RUNNER_TEMP/Proactiview-iOS.xcarchive" \
-            -allowProvisioningUpdates \
-            -authenticationKeyPath "$KEY_PATH" \
-            -authenticationKeyID "$APP_STORE_CONNECT_KEY_ID" \
-            -authenticationKeyIssuerID "$APP_STORE_CONNECT_ISSUER_ID" \
             CURRENT_PROJECT_VERSION="$BUILD_NUMBER" \
             MARKETING_VERSION="$MARKETING_VERSION" \
+            CODE_SIGN_IDENTITY=- \
+            AD_HOC_CODE_SIGNING_ALLOWED=YES \
             archive
           xcodebuild -exportArchive \
             -archivePath "$RUNNER_TEMP/Proactiview-iOS.xcarchive" \
