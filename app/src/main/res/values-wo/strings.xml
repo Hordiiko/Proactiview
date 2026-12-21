@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Waxtaan ak Gemini nga bàyyi ko mu leeral coppite yu am njariñ yi ci melokaanu kameraa bi.</string>
     <string name="start_call">Tambalil waxtaan</string>
-    <string name="shortcut_short">Waxtaan ak Gemini</string>
+    <string name="shortcut_short">Tambalil waxtaan</string>
     <string name="settings">Jekkal</string>
     <string name="voice_heading">Baatu ndimbal</string>
     <string name="voice_button">Tannal baat (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Dañu denc jekkal yi.</string>
     <string name="settings_save_error">Mënu ñu denc jekkal yi.</string>
     <string name="welcome_title">Nanga def ci Proactiview</string>
-    <string name="welcome_description">Proactiview daf lay boole ak Gemini 4 Live. Ak Wideo Proactive, Gemini mën na wax su gisee coppite bu am njariñ ci xoolum kamera doonte laajoo. Bindal sa caabi Gemini API ngir tàmbali.</string>
+    <string name="welcome_description">Waxtaanal ci saa si ak Gemini 4 Live walla GPT-Live-1.2 te déglu li kamera bi di gis.</string>
     <string name="backup_heading">Sauvegarde de données</string>
     <string name="backup_notice">Mën nga indi wala génne ab fichier bu def sa jaar-jaaru waxtaan ak jekkal aplikaasioŋ bi.</string>
     <string name="backup_import">Dugal jaar-jaar ak jekkal</string>

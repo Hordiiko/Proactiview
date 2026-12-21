@@ -11,7 +11,7 @@
     <string name="help_voice">በጥሪ ጊዜ የድምፅ ትዕዛዞች</string>
     <string name="help_voice_examples">\"ይህን ጥሪ ጨርስ።\"\n\"አሁን ፎቶ አንሳ\"\n\"ፊቴ በሙሉ ፍሬም ውስጥ ሲሆን ፎቶ አንሳ።\"\n\"ቅጽበታዊ ገጽ እይታ ያንሱ።\"\n\"ስክሪኑ ሲበራ ንገረኝ\"\n\"እንዲህ ያለ ነገር የት እንደምገዛ ድሩን ፈልግ።\"</string>
     <string name="help_voice_light">\"የባትሪ መብራቱን አብራ።\"\n\"የባትሪ መብራቱን ያጥፉ።\"</string>
-    <string name="release_notes">Gemini 4 Live ወይም GPT-Live-1.2 እንደ ነባሪ ሞዴል ይምረጡ። ሁለቱንም የAPI ቁልፎች ማስቀመጥና የ48 የGPT-Live ድምፆችን ናሙና ማዳመጥ ይችላሉ።\n\nሁለቱም ቁልፎች ከተቀመጡ በንግግር ላይ ሞዴሉን መቀየር ይችላሉ። ገደቡ ሲደርስ Proactiview ሌላውን ሞዴል ይሞክራል። ሁለቱንም ቁልፎች በሚላከው ፋይል ውስጥ ማካተት ይችላሉ።</string>
+    <string name="release_notes">ሁለቱም ቁልፎች ከተቀመጡ በንግግር ላይ ሞዴሉን መቀየር ይችላሉ።\n\nየአሁኑ አቅራቢ የAPI ክሬዲት ሲያልቅ Proactiview በራሱ ወደ ሌላው ሞዴል ይቀየራል።</string>
     <string name="call_message_open">መልእክት ጻፍ</string>
     <string name="call_message">መልእክት ወደ Gemini</string>
     <string name="call_message_send">ላክ</string>

@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Parleu amb Gemini i deixeu que descrigui canvis útils a la vista de la càmera.</string>
     <string name="start_call">Inicia la conversa</string>
-    <string name="shortcut_short">Parleu amb Gemini</string>
+    <string name="shortcut_short">Inicia la conversa</string>
     <string name="settings">Configuració</string>
     <string name="voice_heading">Veu d'assistent</string>
     <string name="voice_button">Tria la veu ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">S'ha desat la veu de l'Assistent.</string>
     <string name="settings_saved">S'ha desat la configuració.</string>
     <string name="welcome_title">Benvingut a Proactiview</string>
-    <string name="welcome_description">Proactiview et connecta a Gemini 4 Live. Amb Proactive Video, Gemini pot parlar quan noti un canvi útil a la vista de la càmera encara que no hagi fet cap pregunta. Introduïu la vostra clau Gemini API per començar.</string>
+    <string name="welcome_description">Parla en directe amb Gemini 4 Live o GPT-Live-1.2 i escolta la descripció del que veu la càmera.</string>
     <string name="backup_heading">Còpia de seguretat de dades</string>
     <string name="backup_notice">Pots importar i exportar un fitxer que contingui l'historial de converses i la configuració de l'aplicació.</string>
     <string name="backup_import">Importa l'historial i la configuració</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Què hi ha de nou</string>
     <string name="whats_new_version">Novetats a {0}</string>
     <string name="help_voice_examples">«Acaba la trucada.»&#10;«Fes una foto ara.»&#10;«Fes una foto quan se’m vegi tota la cara a la imatge.»&#10;«Fes una captura de pantalla.»&#10;«Avisa’m quan s’encengui la pantalla.»&#10;«Busca a Internet on puc comprar una cosa semblant.»</string>
-    <string name="release_notes">Tria Gemini 4 Live o GPT-Live-1.2 com a model predeterminat. Pots desar totes dues claus API i escoltar mostres de 48 veus de GPT-Live.&#10;&#10;Amb totes dues claus desades, pots canviar de model durant una conversa. Quan s'arriba al límit d'ús, Proactiview prova l'altre model. Pots incloure les dues claus a l'exportació.</string>
+    <string name="release_notes">Amb totes dues claus desades, pots canviar de model durant una conversa.&#10;&#10;Quan s'esgota el crèdit d'API del proveïdor actiu, Proactiview canvia automàticament a l'altre model.</string>
     <string name="call_message">Missatge per a Gemini</string>
     <string name="call_message_send">Enviar</string>
     <string name="call_message_error">No s'ha pogut enviar el missatge.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Canvia de model</string>
     <string name="model_switched">S’ha canviat de model</string>
     <string name="allow_openai_search">Permet la cerca de OpenAI</string>
-    <string name="release_notes_windows">Activa els botons de Configuració amb Retorn o Espai. Prem de nou la drecera de pausa per recuperar l'estat anterior del micròfon i el vídeo.</string>
 </resources>

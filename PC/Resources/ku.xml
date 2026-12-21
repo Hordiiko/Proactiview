@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Bi Gemini re bipeyivin û bihêlin ku ew di dîmena kamerayê de guhertinên kêrhatî diyar bike.</string>
     <string name="start_call">Gotûbêjê dest pê bikin</string>
-    <string name="shortcut_short">Bi Gemini re bipeyivin</string>
+    <string name="shortcut_short">Gotûbêjê dest pê bikin</string>
     <string name="settings">Settings</string>
     <string name="voice_heading">Dengê alîkar</string>
     <string name="voice_button">Deng hilbijêre ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Dengê alîkar xilas bû.</string>
     <string name="settings_saved">Mîhengên xilas kirin.</string>
     <string name="welcome_title">Bi xêr hatî Proactiview</string>
-    <string name="welcome_description">Proactiview we bi Gemini 4 Live ve girêdide. Bi Vîdyoya Proaktîf re, Gemini dikare biaxive dema ku di dîmena kamerayê de guheztinek bikêr dibîne jî heke we pirsek nekiriye. Bişkojka Gemini API-a xwe binivîse ku hûn dest pê bikin.</string>
+    <string name="welcome_description">Bi Gemini 4 Live an GPT-Live-1.2 re zindî biaxive û guhdarî ravekirina tiştên ku kamera dibîne bike.</string>
     <string name="backup_heading">Backup Data</string>
     <string name="backup_notice">Hûn dikarin pelek ku dîroka danûstendina we û mîhengên sepanê vedihewîne têxin û derxînin.</string>
     <string name="backup_import">Dîrok û mîhengan Import</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Çi nû ye</string>
     <string name="whats_new_version">Di {0} de çi nû ye</string>
     <string name="help_voice_examples">"Dawî li vê bangê bînin."&#10;"Niha wêneyek bikişînin."&#10;"Gava ku tevahiya rûyê min di çarçoveyê de ye wêneyek bigire."&#10;"Screenshotek bikişîne."&#10;"Kengî ekran ronî bibe ji min re bêje."&#10;"Ji bo ku ez dikarim tiştek bi vî rengî bikirim li tevnê bigerim."</string>
-    <string name="release_notes">Gemini 4 Live an GPT-Live-1.2 wekî modela bingehîn hilbijêre. Tu dikarî her du mifteyên API tomar bikî û nimûneyên 48 dengên GPT-Live bibihîzî.&#10;&#10;Ger her du mifte hatibin tomarkirin, tu dikarî di dema axaftinê de modelê biguherînî. Dema ku sînorê bikaranînê tije dibe, Proactiview modela din diceribîne. Tu dikarî her du mifteyan têxî pelê derxistinê.</string>
+    <string name="release_notes">Ger her du mifte hatibin tomarkirin, tu dikarî di dema axaftinê de modelê biguherînî.&#10;&#10;Dema ku krediya API ya pêşkêşkarê heyî biqede, Proactiview bixwe derbasî modela din dibe.</string>
     <string name="call_message">Ji Gemini re peyam</string>
     <string name="call_message_send">Şandin</string>
     <string name="call_message_error">Peyam nehat şandin.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Modelê biguherîne</string>
     <string name="model_switched">Model hat guhertin</string>
     <string name="allow_openai_search">Destûrê bide Lêgerîna OpenAI</string>
-    <string name="release_notes_windows">Ji bo bişkokên Mîhengan Enter an Space bi kar bîne. Careke din li kurterêya rawestandinê bide da ku rewşa berê ya mîkrofon û vîdyoyê vegere.</string>
 </resources>

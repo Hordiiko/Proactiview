@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Waxtaan ak Gemini nga bàyyi ko mu leeral coppite yu am njariñ yi ci melokaanu kameraa bi.</string>
     <string name="start_call">Tambalil waxtaan</string>
-    <string name="shortcut_short">Waxtaan ak Gemini</string>
+    <string name="shortcut_short">Tambalil waxtaan</string>
     <string name="settings">Jekkal</string>
     <string name="voice_heading">Baatu ndimbal</string>
     <string name="voice_button">Tannal baat ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Baatu assistant bi denc nañu ko.</string>
     <string name="settings_saved">Dañu denc jekkal yi.</string>
     <string name="welcome_title">Nanga def ci Proactiview</string>
-    <string name="welcome_description">Proactiview daf lay boole ak Gemini 4 Live. Ak Wideo Proactive, Gemini mën na wax su gisee coppite bu am njariñ ci xoolum kamera doonte laajoo. Bindal sa caabi Gemini API ngir tàmbali.</string>
+    <string name="welcome_description">Waxtaanal ci saa si ak Gemini 4 Live walla GPT-Live-1.2 te déglu li kamera bi di gis.</string>
     <string name="backup_heading">Sauvegarde de données</string>
     <string name="backup_notice">Mën nga indi wala génne ab fichier bu def sa jaar-jaaru waxtaan ak jekkal aplikaasioŋ bi.</string>
     <string name="backup_import">Dugal jaar-jaar ak jekkal</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Lu bees</string>
     <string name="whats_new_version">Lu bees ci {0}</string>
     <string name="help_voice_examples">"Jeexal woote bii."&#10;"Defal benn nataal leegi."&#10;"Defal foto bi sama kanam yépp nekk ci kaadar bi."&#10;"Jëlal ab nataalu ekraŋ."&#10;"Wax ma kañ la ekraŋ bi leer."&#10;"Seetal ci net bi fan laa mëna jëndee lu mel nii."</string>
-    <string name="release_notes">Tànnal Gemini 4 Live walla GPT-Live-1.2 muy sa model bu ñu jagleel. Mën nga denc ñaari caabi API yi te déglu royukaayi 48 baati GPT-Live.&#10;&#10;Boo dencee ñaari caabi yi, mën nga soppi model bi bi ngay waxtaan. Boo agsee ci àpp jëfandikoo bi, Proactiview dina jéem beneen model bi. Mën nga dugal ñaari caabi yi ci dencukaay bi ngay génne.</string>
+    <string name="release_notes">Boo dencee ñaari caabi yi, mën nga soppi model bi bi ngay waxtaan.&#10;&#10;Bu xaalisu API bi ci joxkat bi ngay jëfandikoo jeexee, Proactiview dina dem ci beneen model bi ci boppam.</string>
     <string name="call_message">Bataaxal bu jëm ci Gemini</string>
     <string name="call_message_send">Yónnee</string>
     <string name="call_message_error">Mënu ñu yónnee mesaas bi.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Soppi model bi</string>
     <string name="model_switched">Model bi soppeeku na</string>
     <string name="allow_openai_search">Nangu seetug OpenAI</string>
-    <string name="release_notes_windows">Jëfandikool Enter walla Space ngir doxal butoŋi Tëralin yi. Bësaat gàttalu taxaw tuuti bi ngir delloo mikro ak wideyoo bi ci seen melokaanu njëkk.</string>
 </resources>

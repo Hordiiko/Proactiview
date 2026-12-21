@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Bua le Gemini \'me u e lumelle ho hlalosa liphetoho tse molemo ponong ea khamera.</string>
     <string name="start_call">Qala moqoqo</string>
-    <string name="shortcut_short">Bua le Gemini</string>
+    <string name="shortcut_short">Qala moqoqo</string>
     <string name="settings">Litlhophiso</string>
     <string name="voice_heading">Mothusi oa lentsoe</string>
     <string name="voice_button">Khetha lentsoe (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Litlhophiso li bolokiloe.</string>
     <string name="settings_save_error">Ha e khone ho boloka litlhophiso.</string>
     <string name="welcome_title">Rea u amohela ho Proactiview</string>
-    <string name="welcome_description">Proactiview e o hokahanya le Gemini 4 Live. Ka Video ea Proactive, Gemini e ka bua ha e hlokomela phetoho e molemo ponong ea khamera le haeba o sa botsa potso. Kenya senotlolo sa hau sa Gemini API ho qala.</string>
+    <string name="welcome_description">Buisana ka kotloloho le Gemini 4 Live kapa GPT-Live-1.2, ebe u mamela tlhaloso ea seo khamera e se bonang.</string>
     <string name="backup_heading">Backup ya data</string>
     <string name="backup_notice">O ka kenya le ho romella faele e nang le nalane ea moqoqo oa hau le litlhophiso tsa app.</string>
     <string name="backup_import">Kenya nalane le litlhophiso</string>

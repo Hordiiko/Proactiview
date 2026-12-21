@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Gemini-тэй ярилцаж, камерын харагдах байдалд хэрэгтэй өөрчлөлтүүдийг тайлбарлахыг зөвшөөрнө үү.</string>
     <string name="start_call">Яриа эхлүүлэх</string>
-    <string name="shortcut_short">Gemini-тэй ярилц</string>
+    <string name="shortcut_short">Яриа эхлүүлэх</string>
     <string name="settings">Тохиргоо</string>
     <string name="voice_heading">Туслах дуу хоолой</string>
     <string name="voice_button">Дуу сонгох ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Туслахын дуу хоолойг хадгалсан.</string>
     <string name="settings_saved">Тохиргоог хадгалсан.</string>
     <string name="welcome_title">Proactiview-д тавтай морил</string>
-    <string name="welcome_description">Proactiview нь таныг Gemini 4 Live руу холбодог. Proactive Video-ийн тусламжтайгаар Gemini нь таныг асуулт асуугаагүй байсан ч камерын харагдах байдалд хэрэгтэй өөрчлөлтийг анзаарсан үед ярих боломжтой. Эхлүүлэхийн тулд Gemini API түлхүүрээ оруулна уу.</string>
+    <string name="welcome_description">Gemini 4 Live эсвэл GPT-Live-1.2-той шууд ярилцаж, камер юу харж байгааг сонсоорой.</string>
     <string name="backup_heading">Өгөгдлийн нөөц</string>
     <string name="backup_notice">Та харилцан ярианы түүх болон програмын тохиргоог агуулсан файлыг импортлох, экспортлох боломжтой.</string>
     <string name="backup_import">Түүх болон тохиргоог импортлох</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Шинэ юу байна</string>
     <string name="whats_new_version">{0}-д шинэ зүйл юу байна</string>
     <string name="help_voice_examples">"Энэ дуудлагыг дуусга."&#10;"Одоо зураг ав."&#10;"Миний нүүр бүхэлдээ хүрээн дотор байх үед зураг ав."&#10;"Дэлгэцийн зураг авах."&#10;"Дэлгэц асах үед надад хэлээч."&#10;"Иймэрхүү зүйлийг хаанаас худалдаж авахыг вэбээс хай."</string>
-    <string name="release_notes">Gemini 4 Live эсвэл GPT-Live-1.2-ыг үндсэн загвараар сонгоно уу. Та API-ийн хоёр түлхүүрийг хоёуланг нь хадгалж, GPT-Live-ийн 48 дуу хоолойны жишээг сонсож болно.&#10;&#10;Хоёр түлхүүрийг хадгалсан бол ярианы үеэр загварыг сольж болно. Хэрэглээний хязгаарт хүрвэл Proactiview нөгөө загварыг туршина. Экспортын файлд хоёр түлхүүрийг хоёуланг нь оруулж болно.</string>
+    <string name="release_notes">Хоёр түлхүүрийг хадгалсан бол ярианы үеэр загварыг сольж болно.&#10;&#10;Одоогийн үйлчилгээ үзүүлэгчийн API кредит дуусахад Proactiview нөгөө загвар руу автоматаар шилжинэ.</string>
     <string name="call_message">Gemini руу мессеж илгээх</string>
     <string name="call_message_send">Илгээх</string>
     <string name="call_message_error">Зурвас илгээх боломжгүй.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Загвар солих</string>
     <string name="model_switched">Загварыг сольсон</string>
     <string name="allow_openai_search">OpenAI хайлтыг зөвшөөрөх</string>
-    <string name="release_notes_windows">Тохиргооны товчлуурыг Enter эсвэл зай авах товчоор идэвхжүүлнэ үү. Түр зогсоох товчлолыг дахин дарахад микрофон, дүрс өмнөх төлөвтөө орно.</string>
 </resources>

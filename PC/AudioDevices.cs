@@ -169,13 +169,13 @@ internal sealed class VoicePreview : IDisposable
     {
         var file = voice switch { "" => "zephyr", "Aoede" => "aoeda", _ => voice.ToLowerInvariant() };
         var url = $"https://firebase.google.com/static/docs/ai-logic/audio/voices/chirp3-hd-{file}.wav";
-        var identity = useDemo ? "sample:demo:" + url : $"sample:gemini-3.8-flash-lite-tts:{voice}\n{text}";
+        var identity = useDemo ? "sample:demo:" + url : $"sample:gemini-3.8-flash-lite-tts:wav:{voice}\n{text}";
         return PlaySampleAsync(identity, useDemo || key.Length != 0,
             token => useDemo ? Http.GetByteArrayAsync(url, token) : GeminiVoices.SampleAsync(key, voice, text, token));
     }
 
     public Task<bool> PlayOpenAiAsync(string voice, string key, string text) =>
-        PlaySampleAsync($"sample:{OpenAiLiveProtocol.Model}:v2:{voice}\n{text}", key.Length != 0, async token =>
+        PlaySampleAsync($"sample:{OpenAiLiveProtocol.Model}:v3:{voice}\n{text}", key.Length != 0, async token =>
         {
             await Task.Delay(350, token);
             return await OpenAiVoiceSample.DownloadAsync(key, voice, text, token);
@@ -222,4 +222,16 @@ internal sealed class VoicePreview : IDisposable
     }
 
     public void Dispose() => Stop();
+}
+
+internal static class PreviewWave
+{
+    public static byte[] FromPcm(byte[] pcm)
+    {
+        if (pcm.Length < 2) throw new InvalidDataException("The voice sample contained no audio.");
+        using var wav = new MemoryStream();
+        using (var writer = new WaveFileWriter(wav, new WaveFormat(24_000, 16, 1)))
+            writer.Write(pcm, 0, pcm.Length - pcm.Length % 2);
+        return wav.ToArray();
+    }
 }

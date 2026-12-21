@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Siaradwch â Gemini a gadewch iddo ddisgrifio newidiadau defnyddiol yng ngolwg y camera.</string>
     <string name="start_call">Dechrau sgwrs</string>
-    <string name="shortcut_short">Siaradwch â Gemini</string>
+    <string name="shortcut_short">Dechrau sgwrs</string>
     <string name="settings">Gosodiadau</string>
     <string name="voice_heading">Llais cynorthwy-ydd</string>
     <string name="voice_button">Dewis llais (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Gosodiadau wedi\'u cadw.</string>
     <string name="settings_save_error">Methu cadw gosodiadau.</string>
     <string name="welcome_title">Croeso i Proactiview</string>
-    <string name="welcome_description">Mae Proactiview yn eich cysylltu â Gemini 4 Live. Gyda Fideo Rhagweithiol, gall Gemini siarad pan fydd yn sylwi ar newid defnyddiol yng ngolwg y camera hyd yn oed os nad ydych wedi gofyn cwestiwn. Rhowch eich allwedd Gemini API i ddechrau.</string>
+    <string name="welcome_description">Sgwrsiwch yn fyw â Gemini 4 Live neu GPT-Live-1.2 a gwrandewch ar ddisgrifiadau o\'r hyn y mae\'r camera\'n ei weld.</string>
     <string name="backup_heading">Data wrth gefn</string>
     <string name="backup_notice">Gallwch fewnforio ac allforio ffeil sy\'n cynnwys eich hanes sgwrs a gosodiadau ap.</string>
     <string name="backup_import">Mewnforio hanes a gosodiadau</string>

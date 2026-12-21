@@ -11,7 +11,7 @@
     <string name="help_voice">Mga voice command atol sa tawag</string>
     <string name="help_voice_examples">\"Tapusa kini nga tawag.\"\n“Pagkuha ug litrato karon.”\n\"Pagkuha og litrato kung ang akong tibuuk nga nawong naa sa frame.\"\n“Pagkuha ug screenshot.”\n“Sultihi ko kon mosiga na ang screen.”\n“Pangitaa sa web kon asa ko makapalit ug sama niini.”</string>
     <string name="help_voice_light">“I-on ang flashlight.”\n“Palonga ang flashlight.”</string>
-    <string name="release_notes">Pilia ang Gemini 4 Live o GPT-Live-1.2 isip default nga modelo. Mahimo nimong tipigan ang duha ka API key ug paminawon ang mga sampol sa 48 ka tingog sa GPT-Live.\n\nKon natipigan ang duha ka key, mahimo kang mag-ilis og modelo samtang nag-istorya. Kon maabot ang limitasyon sa paggamit, sulayan sa Proactiview ang laing modelo. Mahimong iapil ang duha ka key sa gi-export nga file.</string>
+    <string name="release_notes">Kon natipigan ang duha ka key, mahimo kang mag-ilis og modelo samtang nag-istorya.\n\nKon mahurot ang API credit sa kasamtangang provider, awtomatikong mobalhin ang Proactiview sa laing modelo.</string>
     <string name="call_message_open">Pagsulat og mensahe</string>
     <string name="call_message">Mensahe sa Gemini</string>
     <string name="call_message_send">Ipadala</string>

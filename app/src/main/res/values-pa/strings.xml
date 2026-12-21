@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini ਨਾਲ ਗੱਲ ਕਰੋ ਅਤੇ ਇਸਨੂੰ ਕੈਮਰਾ ਦ੍ਰਿਸ਼ ਵਿੱਚ ਉਪਯੋਗੀ ਤਬਦੀਲੀਆਂ ਦਾ ਵਰਣਨ ਕਰਨ ਦਿਓ।</string>
     <string name="start_call">ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰੋ</string>
-    <string name="shortcut_short">Gemini ਨਾਲ ਗੱਲ ਕਰੋ</string>
+    <string name="shortcut_short">ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰੋ</string>
     <string name="settings">ਸੈਟਿੰਗਾਂ</string>
     <string name="voice_heading">ਸਹਾਇਕ ਅਵਾਜ਼</string>
     <string name="voice_button">ਅਵਾਜ਼ ਚੁਣੋ (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">ਸੈਟਿੰਗਾਂ ਰੱਖਿਅਤ ਕੀਤੀਆਂ।</string>
     <string name="settings_save_error">ਸੈਟਿੰਗਾਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ।</string>
     <string name="welcome_title">Proactiview ਵਿੱਚ ਸੁਆਗਤ ਹੈ</string>
-    <string name="welcome_description">Proactiview ਤੁਹਾਨੂੰ Gemini 4 ਲਾਈਵ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਪ੍ਰੋਐਕਟਿਵ ਵੀਡੀਓ ਦੇ ਨਾਲ, Gemini ਬੋਲ ਸਕਦਾ ਹੈ ਜਦੋਂ ਇਹ ਕੈਮਰਾ ਦ੍ਰਿਸ਼ ਵਿੱਚ ਇੱਕ ਲਾਭਦਾਇਕ ਤਬਦੀਲੀ ਨੂੰ ਨੋਟ ਕਰਦਾ ਹੈ ਭਾਵੇਂ ਤੁਸੀਂ ਕੋਈ ਸਵਾਲ ਨਾ ਪੁੱਛਿਆ ਹੋਵੇ। ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਆਪਣੀ Gemini API ਕੁੰਜੀ ਦਾਖਲ ਕਰੋ।</string>
+    <string name="welcome_description">Gemini 4 Live ਜਾਂ GPT-Live-1.2 ਨਾਲ ਲਾਈਵ ਗੱਲ ਕਰੋ ਅਤੇ ਕੈਮਰੇ ਵਿੱਚ ਦਿਸ ਰਹੇ ਦ੍ਰਿਸ਼ ਦਾ ਵੇਰਵਾ ਸੁਣੋ।</string>
     <string name="backup_heading">ਡਾਟਾ ਬੈਕਅੱਪ</string>
     <string name="backup_notice">ਤੁਸੀਂ ਇੱਕ ਫਾਈਲ ਨੂੰ ਆਯਾਤ ਅਤੇ ਨਿਰਯਾਤ ਕਰ ਸਕਦੇ ਹੋ ਜਿਸ ਵਿੱਚ ਤੁਹਾਡੇ ਗੱਲਬਾਤ ਇਤਿਹਾਸ ਅਤੇ ਐਪ ਸੈਟਿੰਗਾਂ ਹਨ।</string>
     <string name="backup_import">ਇਤਿਹਾਸ ਅਤੇ ਸੈਟਿੰਗਾਂ ਆਯਾਤ ਕਰੋ</string>

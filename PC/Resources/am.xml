@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">ከGemini ጋር ይነጋገሩ እና በካሜራ እይታ ላይ ጠቃሚ ለውጦችን ይግለጽ።</string>
     <string name="start_call">ውይይት ጀምር</string>
-    <string name="shortcut_short">ከGemini ጋር ይነጋገሩ</string>
+    <string name="shortcut_short">ውይይት ጀምር</string>
     <string name="settings">ቅንብሮች</string>
     <string name="voice_heading">የረዳት ድምጽ</string>
     <string name="voice_button">ድምጽ ምረጥ ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">የረዳት ድምጽ ተቀምጧል።</string>
     <string name="settings_saved">ቅንብሮች ተቀምጠዋል።</string>
     <string name="welcome_title">ወደ Proactiview እንኳን በደህና መጡ</string>
-    <string name="welcome_description">Proactiview ከ Gemini 4 Live ጋር ያገናኘዎታል። በፕሮአክቲቭ ቪዲዮ Gemini ምንም ጥያቄ ባትጠይቁም በካሜራ እይታ ላይ ጠቃሚ ለውጥ ሲያይ መናገር ይችላል። ለመጀመር የእርስዎን Gemini API ቁልፍ ያስገቡ።</string>
+    <string name="welcome_description">ከGemini 4 Live ወይም GPT-Live-1.2 ጋር በቀጥታ ይነጋገሩ፣ ካሜራው የሚያየውንም መግለጫ ያዳምጡ።</string>
     <string name="backup_heading">የውሂብ ምትኬ</string>
     <string name="backup_notice">የውይይት ታሪክዎን እና የመተግበሪያ ቅንብሮችዎን የያዘ ፋይል ማስመጣት እና ወደ ውጭ መላክ ይችላሉ።</string>
     <string name="backup_import">ታሪክ እና ቅንብሮችን አስመጣ</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">ምን አዲስ ነገር አለ</string>
     <string name="whats_new_version">በ{0} ውስጥ ምን አዲስ ነገር አለ?</string>
     <string name="help_voice_examples">"ይህን ጥሪ ጨርስ።"&#10;"አሁን ፎቶ አንሳ"&#10;"ፊቴ በሙሉ ፍሬም ውስጥ ሲሆን ፎቶ አንሳ።"&#10;"ቅጽበታዊ ገጽ እይታ ያንሱ።"&#10;"ስክሪኑ ሲበራ ንገረኝ"&#10;"እንዲህ ያለ ነገር የት እንደምገዛ ድሩን ፈልግ።"</string>
-    <string name="release_notes">Gemini 4 Live ወይም GPT-Live-1.2 እንደ ነባሪ ሞዴል ይምረጡ። ሁለቱንም የAPI ቁልፎች ማስቀመጥና የ48 የGPT-Live ድምፆችን ናሙና ማዳመጥ ይችላሉ።&#10;&#10;ሁለቱም ቁልፎች ከተቀመጡ በንግግር ላይ ሞዴሉን መቀየር ይችላሉ። ገደቡ ሲደርስ Proactiview ሌላውን ሞዴል ይሞክራል። ሁለቱንም ቁልፎች በሚላከው ፋይል ውስጥ ማካተት ይችላሉ።</string>
+    <string name="release_notes">ሁለቱም ቁልፎች ከተቀመጡ በንግግር ላይ ሞዴሉን መቀየር ይችላሉ።&#10;&#10;የአሁኑ አቅራቢ የAPI ክሬዲት ሲያልቅ Proactiview በራሱ ወደ ሌላው ሞዴል ይቀየራል።</string>
     <string name="call_message">መልእክት ወደ Gemini</string>
     <string name="call_message_send">ላክ</string>
     <string name="call_message_error">መልእክቱ መላክ አልተቻለም።</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">ሞዴል ቀይር</string>
     <string name="model_switched">ሞዴሉ ተቀይሯል</string>
     <string name="allow_openai_search">OpenAI ፍለጋን ፍቀድ</string>
-    <string name="release_notes_windows">የቅንብሮች አዝራሮችን በEnter ወይም Space ይጠቀሙ። የአፍታ ማቆሚያ አቋራጩን እንደገና ሲጫኑ ማይክሮፎኑና ቪዲዮው ወደ ቀድሞው ሁኔታ ይመለሳሉ።</string>
 </resources>

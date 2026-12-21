@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Ესაუბრეთ Gemini-ს და მიეცით საშუალება აღწეროს სასარგებლო ცვლილებები კამერის ხედში.</string>
     <string name="start_call">Დაიწყეთ საუბარი</string>
-    <string name="shortcut_short">Ესაუბრეთ Gemini-ს</string>
+    <string name="shortcut_short">Დაიწყეთ საუბარი</string>
     <string name="settings">Პარამეტრები</string>
     <string name="voice_heading">Ასისტენტის ხმა</string>
     <string name="voice_button">Აირჩიეთ ხმა ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Ასისტენტის ხმა შენახულია.</string>
     <string name="settings_saved">Პარამეტრები შენახულია.</string>
     <string name="welcome_title">Კეთილი იყოს თქვენი მობრძანება Proactiview-ში</string>
-    <string name="welcome_description">Proactiview აკავშირებს თქვენ Gemini 4 Live-თან. პროაქტიული ვიდეოს საშუალებით, Gemini-ს შეუძლია ისაუბროს, როდესაც შეამჩნევს სასარგებლო ცვლილებას კამერის ხედში, მაშინაც კი, თუ შეკითხვა არ დაგისვამთ. დასაწყებად შეიყვანეთ თქვენი Gemini API გასაღები.</string>
+    <string name="welcome_description">პირდაპირ ესაუბრეთ Gemini 4 Live-ს ან GPT-Live-1.2-ს და მოისმინეთ აღწერა იმისა, რასაც კამერა ხედავს.</string>
     <string name="backup_heading">Მონაცემთა სარეზერვო</string>
     <string name="backup_notice">Შეგიძლიათ თქვენი საუბრის ისტორია და აპის პარამეტრების შემცველი ფაილის იმპორტი და ექსპორტი.</string>
     <string name="backup_import">Ისტორიისა და პარამეტრების იმპორტი</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Რა არის ახალი</string>
     <string name="whats_new_version">Რა არის ახალი {0}-ში</string>
     <string name="help_voice_examples">"დაასრულეთ ეს ზარი."&#10;"ახლავე გადაიღე ფოტო."&#10;"გადაიღე ფოტო, როცა მთელი ჩემი სახე ჩარჩოშია."&#10;"სკრინშოტის გადაღება."&#10;"მითხარი, როცა ეკრანი ანათებს."&#10;"მოძებნე ინტერნეტში, სადაც შემიძლია ვიყიდო მსგავსი რამ."</string>
-    <string name="release_notes">ნაგულისხმევ მოდელად აირჩიეთ Gemini 4 Live ან GPT-Live-1.2. შეგიძლიათ შეინახოთ ორივე API გასაღები და მოისმინოთ GPT-Live-ის 48 ხმის ნიმუში.&#10;&#10;ორივე გასაღების შენახვის შემდეგ მოდელის შეცვლა საუბრის დროსაც შეგიძლიათ. გამოყენების ლიმიტის მიღწევისას Proactiview მეორე მოდელს ცდის. ექსპორტირებულ ფაილში შეგიძლიათ ორივე გასაღები ჩართოთ.</string>
+    <string name="release_notes">ორივე გასაღების შენახვის შემდეგ მოდელის შეცვლა საუბრის დროსაც შეგიძლიათ.&#10;&#10;აქტიური პროვაიდერის API კრედიტის ამოწურვისას Proactiview ავტომატურად გადადის მეორე მოდელზე.</string>
     <string name="call_message">Შეტყობინება Gemini-ს</string>
     <string name="call_message_send">Გაგზავნა</string>
     <string name="call_message_error">Შეტყობინების გაგზავნა ვერ მოხერხდა.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">მოდელის შეცვლა</string>
     <string name="model_switched">მოდელი შეიცვალა</string>
     <string name="allow_openai_search">OpenAI Search-ის დაშვება</string>
-    <string name="release_notes_windows">პარამეტრების ღილაკები გაააქტიურეთ Enter-ით ან გამოტოვების კლავიშით. პაუზის მალსახმობზე ხელახლა დაჭერა მიკროფონისა და ვიდეოს წინა მდგომარეობას აღადგენს.</string>
 </resources>

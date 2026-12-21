@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Yi magana da Gemini kuma bari ya bayyana canje-canje masu amfani a kallon kyamara.</string>
     <string name="start_call">Fara tattaunawa</string>
-    <string name="shortcut_short">Yi magana da Gemini</string>
+    <string name="shortcut_short">Fara tattaunawa</string>
     <string name="settings">Saituna</string>
     <string name="voice_heading">Muryar mataimaka</string>
     <string name="voice_button">Zaɓi murya (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Ajiye saituna.</string>
     <string name="settings_save_error">An kasa ajiye saituna.</string>
     <string name="welcome_title">Barka da zuwa Proactiview</string>
-    <string name="welcome_description">Proactiview yana haɗa ku zuwa Gemini 4 Live. Tare da Bidiyo mai Tsara, Gemini na iya yin magana lokacin da ya lura da canji mai amfani a kallon kamara ko da ba ku yi tambaya ba. Shigar da maɓallin Gemini API don farawa.</string>
+    <string name="welcome_description">Yi hira kai tsaye da Gemini 4 Live ko GPT-Live-1.2, ka saurari bayanin abin da kyamara take gani.</string>
     <string name="backup_heading">Ajiyayyen bayanai</string>
     <string name="backup_notice">Kuna iya shigo da fitar da fayil mai ɗauke da tarihin tattaunawar ku da saitunan app.</string>
     <string name="backup_import">Shigo tarihi da saituna</string>

@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Bua le Gemini 'me u e lumelle ho hlalosa liphetoho tse molemo ponong ea khamera.</string>
     <string name="start_call">Qala moqoqo</string>
-    <string name="shortcut_short">Bua le Gemini</string>
+    <string name="shortcut_short">Qala moqoqo</string>
     <string name="settings">Litlhophiso</string>
     <string name="voice_heading">Mothusi oa lentsoe</string>
     <string name="voice_button">Khetha lentsoe ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Lentsoe la mothusi le bolokiloe.</string>
     <string name="settings_saved">Litlhophiso li bolokiloe.</string>
     <string name="welcome_title">Rea u amohela ho Proactiview</string>
-    <string name="welcome_description">Proactiview e o hokahanya le Gemini 4 Live. Ka Video ea Proactive, Gemini e ka bua ha e hlokomela phetoho e molemo ponong ea khamera le haeba o sa botsa potso. Kenya senotlolo sa hau sa Gemini API ho qala.</string>
+    <string name="welcome_description">Buisana ka kotloloho le Gemini 4 Live kapa GPT-Live-1.2, ebe u mamela tlhaloso ea seo khamera e se bonang.</string>
     <string name="backup_heading">Backup ya data</string>
     <string name="backup_notice">O ka kenya le ho romella faele e nang le nalane ea moqoqo oa hau le litlhophiso tsa app.</string>
     <string name="backup_import">Kenya nalane le litlhophiso</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Tse ncha ke life</string>
     <string name="whats_new_version">Ke eng e ncha ho {0}</string>
     <string name="help_voice_examples">"Khaola mohala ona."&#10;"Nka senepe hona joale."&#10;"Nka senepe ha sefahleho sa ka kaofela se le foreiming."&#10;"Nka skrini."&#10;"Mpolelle ha skrine e khantša."&#10;“Batla tepong moo nka rekang ntho e kang ena.”</string>
-    <string name="release_notes">Khetha Gemini 4 Live kapa GPT-Live-1.2 e le mofuta oa kamehla. U ka boloka linotlolo tsa API ka bobeli ’me ua mamela mehlala ea mantsoe a 48 a GPT-Live.&#10;&#10;Ha linotlolo ka bobeli li bolokiloe, u ka fetola mofuta nakong ea moqoqo. Ha moeli oa tšebeliso o fihletsoe, Proactiview e leka mofuta o mong. U ka kenyelletsa linotlolo ka bobeli faeleng e romelloang kantle.</string>
+    <string name="release_notes">Ha linotlolo ka bobeli li bolokiloe, u ka fetola mofuta nakong ea moqoqo.&#10;&#10;Ha mokitlane oa API ho mofani oa hona joale o fela, Proactiview e fetohela mofuteng o mong ka bo eona.</string>
     <string name="call_message">Molaetsa ho Gemini</string>
     <string name="call_message_send">Romela</string>
     <string name="call_message_error">Molaetsa ha oa khona ho romelloa.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Fetola moetso</string>
     <string name="model_switched">Moetso o fetotsoe</string>
     <string name="allow_openai_search">Dumella OpenAI Search</string>
-    <string name="release_notes_windows">Sebelisa Enter kapa Space ho tobetsa likonopo tsa Litlhophiso. Tobetsa sekhaoletsi sa ho emisa hape ho khutlisetsa maekerofounu le video boemong ba pele.</string>
 </resources>

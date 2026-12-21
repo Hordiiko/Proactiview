@@ -171,5 +171,5 @@
 "openai_api_key" = "Ključ API (OpenAI)";
 "settings.key_use" = "Koristi ovaj ključ";
 "call.options" = "Više kontrola razgovora";
-"release_notes" = "Odaberite Gemini 4 Live ili GPT-Live-1.2 kao zadani model. Možete sačuvati oba API ključa i poslušati uzorke 48 glasova GPT-Live.\n\nKada sačuvate oba ključa, možete promijeniti model tokom razgovora. Kada se dosegne ograničenje upotrebe, Proactiview pokušava koristiti drugi model. U izvezenu datoteku možete uključiti oba ključa.";
-"release_notes_apple" = "Dugmad za transkript uživo imaju iste nazive kao na Androidu. Postavke prikazuju instaliranu verziju.";
+"release_notes" = "Kada sačuvate oba ključa, možete promijeniti model tokom razgovora.\n\nKada se potroši API kredit trenutnog pružatelja usluge, Proactiview automatski prelazi na drugi model.";
+"welcome.description" = "Razgovarajte uživo s Gemini 4 Live ili GPT-Live-1.2 i slušajte opise onoga što kamera vidi.";

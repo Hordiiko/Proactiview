@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini waliin haasa\'aatii jijjiirama faayidaa qabu ilaalcha kaameraa keessatti haa ibsu.</string>
     <string name="start_call">Haasaa jalqabi</string>
-    <string name="shortcut_short">Gemini waliin haasa\'aa</string>
+    <string name="shortcut_short">Haasaa jalqabi</string>
     <string name="settings">Sajoo</string>
     <string name="voice_heading">Sagalee gargaaraa</string>
     <string name="voice_button">Sagalee filadhu (%1$s) .</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Sajoo qusatameera.</string>
     <string name="settings_save_error">Sajoo qusachuu hin dandeenye.</string>
     <string name="welcome_title">Baga gara Proactiview dhuftan</string>
-    <string name="welcome_description">Proactiview Gemini 4 Live waliin isin wal qunnamsiisa. Proactive Video waliin, Gemini gaaffii yoo hin gaafatin illee jijjiirama faayidaa qabu ilaalcha kaameraa irratti yeroo hubatu dubbachuu danda\'a. Jalqabuuf furtuu Gemini API kee galchi.</string>
+    <string name="welcome_description">Gemini 4 Live yookaan GPT-Live-1.2 waliin kallattiin haasa’i, ibsa waan kaameraan argus dhaggeeffadhu.</string>
     <string name="backup_heading">Duubdeebii deetaa</string>
     <string name="backup_notice">Faayila seenaa haasawa keessanii fi qindaa\'inoota appii keessanii of keessaa qabu galchuu fi erguu dandeessu.</string>
     <string name="backup_import">Seenaa fi qindaa\'inoota galchi</string>

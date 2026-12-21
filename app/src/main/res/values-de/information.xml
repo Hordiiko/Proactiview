@@ -11,7 +11,7 @@
     <string name="help_voice">Sprachbefehle während eines Gesprächs</string>
     <string name="help_voice_examples">„Beende das Gespräch.“\n„Mach jetzt ein Foto.“\n„Mach ein Foto, sobald mein ganzes Gesicht im Bild ist.“\n„Mach einen Screenshot.“\n„Sag mir Bescheid, sobald der Bildschirm heller wird.“\n„Suche im Internet, wo ich so etwas kaufen kann.“</string>
     <string name="help_voice_light">„Schalte die Taschenlampe ein.“\n„Schalte die Taschenlampe aus.“</string>
-    <string name="release_notes">Wähle Gemini 4 Live oder GPT-Live-1.2 als Standardmodell. Du kannst beide API-Schlüssel speichern und Hörproben von 48 GPT-Live-Stimmen anhören.\n\nSind beide Schlüssel gespeichert, kannst du das Modell während eines Gesprächs wechseln. Beim Erreichen des Nutzungslimits versucht Proactiview, das andere Modell zu verwenden. Beim Export kannst du beide Schlüssel einschließen.</string>
+    <string name="release_notes">Sind beide Schlüssel gespeichert, kannst du das Modell während eines Gesprächs wechseln.\n\nWenn das API-Guthaben beim aktiven Anbieter aufgebraucht ist, wechselt Proactiview automatisch zum anderen Modell.</string>
     <string name="call_message_open">Nachricht schreiben</string>
     <string name="call_message">Nachricht an Gemini</string>
     <string name="call_message_send">Senden</string>

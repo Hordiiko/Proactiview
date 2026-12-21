@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Tal med Gemini og lad den beskrive nyttige ændringer i kameravisningen.</string>
     <string name="start_call">Start samtale</string>
-    <string name="shortcut_short">Tal med Gemini</string>
+    <string name="shortcut_short">Start samtale</string>
     <string name="settings">Indstillinger</string>
     <string name="voice_heading">Assistent-stemme</string>
     <string name="voice_button">Vælg stemme ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Assistentstemmen er gemt.</string>
     <string name="settings_saved">Indstillinger gemt.</string>
     <string name="welcome_title">Velkommen til Proactiview</string>
-    <string name="welcome_description">Proactiview forbinder dig til Gemini 4 Live. Med Proactive Video kan Gemini tale, når den bemærker en nyttig ændring i kameravisningen, selvom du ikke har stillet et spørgsmål. Indtast din Gemini API nøgle for at komme i gang.</string>
+    <string name="welcome_description">Tal med Gemini 4 Live eller GPT-Live-1.2 i realtid, og få beskrevet det, kameraet ser.</string>
     <string name="backup_heading">Data backup</string>
     <string name="backup_notice">Du kan importere og eksportere en fil, der indeholder din samtalehistorik og appindstillinger.</string>
     <string name="backup_import">Importer historik og indstillinger</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Hvad er nyt</string>
     <string name="whats_new_version">Hvad er nyt i {0}</string>
     <string name="help_voice_examples">“Afslut opkaldet.”&#10;“Tag et billede nu.”&#10;“Tag et billede, når hele mit ansigt er med på billedet.”&#10;“Tag et skærmbillede.”&#10;“Sig til, når skærmen lyser op.”&#10;“Find ud af på nettet, hvor jeg kan købe noget lignende.”</string>
-    <string name="release_notes">Vælg Gemini 4 Live eller GPT-Live-1.2 som standardmodel. Du kan gemme begge API-nøgler og lytte til prøver af 48 GPT-Live-stemmer.&#10;&#10;Med begge nøgler gemt kan du skifte model under en samtale. Proactiview prøver den anden model, hvis forbrugsgrænsen nås. Begge nøgler kan medtages i eksporten.</string>
+    <string name="release_notes">Med begge nøgler gemt kan du skifte model under en samtale.&#10;&#10;Når API-kreditten hos den aktive udbyder er opbrugt, skifter Proactiview automatisk til den anden model.</string>
     <string name="call_message">Besked til Gemini</string>
     <string name="call_message_send">Sende</string>
     <string name="call_message_error">Meddelelsen kunne ikke sendes.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Skift model</string>
     <string name="model_switched">Modellen er skiftet</string>
     <string name="allow_openai_search">Tillad OpenAI-søgning</string>
-    <string name="release_notes_windows">Aktivér knapper i Indstillinger med Enter eller mellemrum. Tryk på genvejen til pause igen for at gendanne mikrofonens og videoens tidligere tilstand.</string>
 </resources>

@@ -612,6 +612,7 @@ internal sealed partial class MainWindow
         {
             var number = ++sampleNumber;
             preview.Stop();
+            Report("");
             var useDemo = choice.Value.Length == 0 || (standard && VoicePreview.Voices.Contains(choice.Value));
             stop.IsEnabled = true;
             try

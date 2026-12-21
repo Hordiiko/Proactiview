@@ -480,6 +480,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         startAfterKey = continueToCall;
         screen(Screen.WELCOME, R.string.welcome_title, false);
         if (message != 0) setNotice(message);
+        add(content, label(R.string.welcome_description, 17), 0);
         RadioGroup providers = addProviderPicker(ignored -> {});
         EditText key = keyEditor();
         add(content, key, 18);

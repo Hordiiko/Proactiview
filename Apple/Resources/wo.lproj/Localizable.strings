@@ -171,5 +171,5 @@
 "openai_api_key" = "Caabi API (OpenAI)";
 "settings.key_use" = "Jëfandikoo caabi bii";
 "call.options" = "Yeneen doxalinu waxtaan";
-"release_notes" = "Tànnal Gemini 4 Live walla GPT-Live-1.2 muy sa model bu ñu jagleel. Mën nga denc ñaari caabi API yi te déglu royukaayi 48 baati GPT-Live.\n\nBoo dencee ñaari caabi yi, mën nga soppi model bi bi ngay waxtaan. Boo agsee ci àpp jëfandikoo bi, Proactiview dina jéem beneen model bi. Mën nga dugal ñaari caabi yi ci dencukaay bi ngay génne.";
-"release_notes_apple" = "Turu butoŋi mbindum wax ji ci saa si ni lañu mel ci Android. Tëralin yi dañuy wone sumb bi ñu samp.";
+"release_notes" = "Boo dencee ñaari caabi yi, mën nga soppi model bi bi ngay waxtaan.\n\nBu xaalisu API bi ci joxkat bi ngay jëfandikoo jeexee, Proactiview dina dem ci beneen model bi ci boppam.";
+"welcome.description" = "Waxtaanal ci saa si ak Gemini 4 Live walla GPT-Live-1.2 te déglu li kamera bi di gis.";

@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Bua le Gemini mme o e letle go tlhalosa diphetogo tse di mosola mo ponong ya khamera.</string>
     <string name="start_call">Simolola motlotlo</string>
-    <string name="shortcut_short">Bua le Gemini</string>
+    <string name="shortcut_short">Simolola motlotlo</string>
     <string name="settings">Diseting</string>
     <string name="voice_heading">Lentswe la mothusi</string>
     <string name="voice_button">Tlhopha lentswe ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Lentswe la mothusi le bolokilwe.</string>
     <string name="settings_saved">Diseting di bolokilwe.</string>
     <string name="welcome_title">O amogetswe mo Proactiview</string>
-    <string name="welcome_description">Proactiview e go golaganya le Gemini 4 Tshela. Ka Proactive Video, Gemini e ka bua fa e lemoga phetogo e e mosola mo ponong ya khamera le fa o sa botsa potso. Tsenya senotlolo sa gago sa Gemini API go simolola.</string>
+    <string name="welcome_description">Bua ka tlhamalalo le Gemini 4 Live kgotsa GPT-Live-1.2 mme o reetse tlhaloso ya se khamera e se bonang.</string>
     <string name="backup_heading">Bekapo ya tshedimosetso</string>
     <string name="backup_notice">O ka reka le go romela ntle faele e e nang le hisitori ya motlotlo wa gago le diseting tsa tiriswa.</string>
     <string name="backup_import">Hisitori ya thomeloteng le diseting</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Ke eng se sesha</string>
     <string name="whats_new_version">Ke eng se sesha mo {0}</string>
     <string name="help_voice_examples">“Fedisa pitso ena.”&#10;“Tsaya senepe jaanong.”&#10;“Tsaya senepe fa sefatlhego sa me sotlhe se le mo foreimeng.”&#10;“Tsaya senepe sa sekerini.”&#10;“Mpolelele gore sekerini se bonesa leng.”&#10;“Batla mo webong gore nka reka kae sengwe se se tshwanang le seno.”</string>
-    <string name="release_notes">Tlhopha Gemini 4 Live kgotsa GPT-Live-1.2 go nna sekao sa tlwaelo. O ka boloka dilotlolo tsa API ka bobedi mme wa reetsa disampole tsa mantswe a le 48 a GPT-Live.&#10;&#10;Fa dilotlolo ka bobedi di bolokilwe, o ka fetola sekao fa o ntse o bua. Fa selekanyo sa tiriso se fitlheletswe, Proactiview e leka sekao se sengwe. O ka akaretsa dilotlolo ka bobedi mo faeleng e e romelwang kwa ntle.</string>
+    <string name="release_notes">Fa dilotlolo ka bobedi di bolokilwe, o ka fetola sekao fa o ntse o bua.&#10;&#10;Fa sekoloto sa API sa motlamedi wa jaanong se fela, Proactiview e fetogela mo sekaong se sengwe ka boyone.</string>
     <string name="call_message">Molaetsa go Gemini</string>
     <string name="call_message_send">Romela</string>
     <string name="call_message_error">Molaetsa ga o a kgona go romelwa.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Fetola sekao</string>
     <string name="model_switched">Sekao se fetotswe</string>
     <string name="allow_openai_search">Letla Patlo ya OpenAI</string>
-    <string name="release_notes_windows">Dirisa Enter kgotsa Space go dirisa dikonopo tsa Dithulaganyo. Tobetsa tsela e khutshwane ya go emisa nakwana gape go busetsa maekerofounu le bidio mo maemong a pele.</string>
 </resources>

@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Siaradwch â Gemini a gadewch iddo ddisgrifio newidiadau defnyddiol yng ngolwg y camera.</string>
     <string name="start_call">Dechrau sgwrs</string>
-    <string name="shortcut_short">Siaradwch â Gemini</string>
+    <string name="shortcut_short">Dechrau sgwrs</string>
     <string name="settings">Gosodiadau</string>
     <string name="voice_heading">Llais cynorthwy-ydd</string>
     <string name="voice_button">Dewis llais ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Llais Cynorthwyydd wedi'i gadw.</string>
     <string name="settings_saved">Gosodiadau wedi'u cadw.</string>
     <string name="welcome_title">Croeso i Proactiview</string>
-    <string name="welcome_description">Mae Proactiview yn eich cysylltu â Gemini 4 Live. Gyda Fideo Rhagweithiol, gall Gemini siarad pan fydd yn sylwi ar newid defnyddiol yng ngolwg y camera hyd yn oed os nad ydych wedi gofyn cwestiwn. Rhowch eich allwedd Gemini API i ddechrau.</string>
+    <string name="welcome_description">Sgwrsiwch yn fyw â Gemini 4 Live neu GPT-Live-1.2 a gwrandewch ar ddisgrifiadau o'r hyn y mae'r camera'n ei weld.</string>
     <string name="backup_heading">Data wrth gefn</string>
     <string name="backup_notice">Gallwch fewnforio ac allforio ffeil sy'n cynnwys eich hanes sgwrs a gosodiadau ap.</string>
     <string name="backup_import">Mewnforio hanes a gosodiadau</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Beth sy'n newydd</string>
     <string name="whats_new_version">Beth sy'n newydd yn {0}</string>
     <string name="help_voice_examples">“Dod â’r alwad hon i ben.”&#10;“Tynnwch lun nawr.”&#10;“Tynnwch lun pan fydd fy wyneb cyfan yn y ffrâm.”&#10;“Cymerwch sgrinlun.”&#10;“Dywedwch wrthyf pan fydd y sgrin yn goleuo.”&#10;“Chwiliwch ar y we am le alla i brynu rhywbeth fel hyn.”</string>
-    <string name="release_notes">Dewiswch Gemini 4 Live neu GPT-Live-1.2 fel y model diofyn. Gallwch gadw'r ddwy allwedd API a gwrando ar samplau o 48 o leisiau GPT-Live.&#10;&#10;Ar ôl cadw'r ddwy allwedd, gallwch newid model yn ystod sgwrs. Pan gyrhaeddir y terfyn defnydd, bydd Proactiview yn rhoi cynnig ar y model arall. Gall y ffeil allforio gynnwys y ddwy allwedd.</string>
+    <string name="release_notes">Ar ôl cadw'r ddwy allwedd, gallwch newid model yn ystod sgwrs.&#10;&#10;Pan ddaw credyd API y darparwr presennol i ben, bydd Proactiview yn newid i'r model arall yn awtomatig.</string>
     <string name="call_message">Neges i Gemini</string>
     <string name="call_message_send">Anfon</string>
     <string name="call_message_error">Nid oedd modd anfon y neges.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Newid model</string>
     <string name="model_switched">Newidiwyd y model</string>
     <string name="allow_openai_search">Caniatáu OpenAI Search</string>
-    <string name="release_notes_windows">Defnyddiwch Enter neu Space i actifadu botymau'r Gosodiadau. Pwyswch y llwybr byr saib eto i adfer cyflwr blaenorol y meicroffon a'r fideo.</string>
 </resources>

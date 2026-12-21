@@ -171,5 +171,5 @@
 "openai_api_key" = "Çelësi API (OpenAI)";
 "settings.key_use" = "Përdor këtë çelës";
 "call.options" = "Më shumë kontrolle bisedash";
-"release_notes" = "Zgjidh Gemini 4 Live ose GPT-Live-1.2 si model të parazgjedhur. Mund t’i ruash të dy çelësat API dhe të dëgjosh mostra të 48 zërave të GPT-Live.\n\nKur të dy çelësat janë ruajtur, mund të ndërrosh model gjatë bisedës. Kur arrihet kufiri i përdorimit, Proactiview provon modelin tjetër. Skedari i eksportuar mund t’i përfshijë të dy çelësat.";
-"release_notes_apple" = "Butonat e transkriptimit drejtpërdrejt kanë të njëjtët emra si në Android. Te Cilësimet shfaqet versioni i instaluar.";
+"release_notes" = "Kur të dy çelësat janë ruajtur, mund të ndërrosh model gjatë bisedës.\n\nKur mbaron krediti i API-së te ofruesi aktiv, Proactiview kalon automatikisht te modeli tjetër.";
+"welcome.description" = "Bisedo në kohë reale me Gemini 4 Live ose GPT-Live-1.2 dhe dëgjo përshkrime të asaj që sheh kamera.";

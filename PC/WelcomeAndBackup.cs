@@ -1,6 +1,7 @@
 using System.Windows;
 using System.Windows.Automation;
 using System.Windows.Controls;
+using System.Windows.Documents;
 using Microsoft.Win32;
 
 namespace Proactiview;
@@ -10,8 +11,13 @@ internal sealed partial class MainWindow
     private void ShowWelcome(bool startAfterSave = false)
     {
         var content = Column();
-        var heading = Heading(strings["welcome_title"]);
+        var title = strings["welcome_title"];
+        var description = strings["welcome_description"];
+        var heading = Heading(title);
         heading.Focusable = true;
+        heading.Inlines.Add(new LineBreak());
+        heading.Inlines.Add(new Run(description) { FontSize = 16, FontWeight = FontWeights.Normal });
+        AutomationProperties.SetName(heading, $"{title}. {description}");
         content.Children.Add(heading);
         var provider = ProviderPicker();
         content.Children.Add(FieldLabel(strings["live_model"], provider));

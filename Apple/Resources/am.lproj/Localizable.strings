@@ -171,5 +171,5 @@
 "openai_api_key" = "API ቁልፍ (OpenAI)";
 "settings.key_use" = "ይህን ቁልፍ ተጠቀም";
 "call.options" = "ተጨማሪ የውይይት መቆጣጠሪያዎች";
-"release_notes" = "Gemini 4 Live ወይም GPT-Live-1.2 እንደ ነባሪ ሞዴል ይምረጡ። ሁለቱንም የAPI ቁልፎች ማስቀመጥና የ48 የGPT-Live ድምፆችን ናሙና ማዳመጥ ይችላሉ።\n\nሁለቱም ቁልፎች ከተቀመጡ በንግግር ላይ ሞዴሉን መቀየር ይችላሉ። ገደቡ ሲደርስ Proactiview ሌላውን ሞዴል ይሞክራል። ሁለቱንም ቁልፎች በሚላከው ፋይል ውስጥ ማካተት ይችላሉ።";
-"release_notes_apple" = "የቀጥታ ጽሑፍ አዝራሮች ከAndroid ጋር ተመሳሳይ ስያሜ አላቸው። ቅንብሮች የተጫነውን ስሪት ያሳያሉ።";
+"release_notes" = "ሁለቱም ቁልፎች ከተቀመጡ በንግግር ላይ ሞዴሉን መቀየር ይችላሉ።\n\nየአሁኑ አቅራቢ የAPI ክሬዲት ሲያልቅ Proactiview በራሱ ወደ ሌላው ሞዴል ይቀየራል።";
+"welcome.description" = "ከGemini 4 Live ወይም GPT-Live-1.2 ጋር በቀጥታ ይነጋገሩ፣ ካሜራው የሚያየውንም መግለጫ ያዳምጡ።";

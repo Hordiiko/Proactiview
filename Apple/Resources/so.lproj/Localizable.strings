@@ -171,5 +171,5 @@
 "openai_api_key" = "API furaha (OpenAI)";
 "settings.key_use" = "Isticmaal furahan";
 "call.options" = "Koontaroolada wada hadalka oo badan";
-"release_notes" = "Dooro Gemini 4 Live ama GPT-Live-1.2 inuu noqdo moodeelka caadiga ah. Waxaad kaydin kartaa labada fure API, waxaadna dhageysan kartaa muunadaha 48 cod oo GPT-Live ah.\n\nMarka labada fure la kaydiyo, waad beddeli kartaa moodeelka adiga oo wada hadlaya. Marka xadka isticmaalka la gaaro, Proactiview wuxuu tijaabiyaa moodeelka kale. Labada fure waad ku dari kartaa faylka aad dhoofiso.";
-"release_notes_apple" = "Badhamada qoraalka tooska ah waxay leeyihiin magacyo la mid ah kuwa Android. Dejintu waxay muujisaa nooca la rakibay.";
+"release_notes" = "Marka labada fure la kaydiyo, waad beddeli kartaa moodeelka adiga oo wada hadlaya.\n\nMarka lacagta API ee adeeg bixiyaha hadda la isticmaalayo dhammaato, Proactiview si toos ah ayuu ugu wareegaa moodeelka kale.";
+"welcome.description" = "Si toos ah ula hadal Gemini 4 Live ama GPT-Live-1.2 oo dhegayso sharraxaadda waxa kamaraddu aragto.";

@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">דבר עם Gemini ותנו לו לתאר שינויים שימושיים בתצוגת המצלמה.</string>
     <string name="start_call">התחל שיחה</string>
-    <string name="shortcut_short">דבר עם Gemini</string>
+    <string name="shortcut_short">התחל שיחה</string>
     <string name="settings">הגדרות</string>
     <string name="voice_heading">קול עוזר</string>
     <string name="voice_button">בחר קול ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">קול העוזר נשמר.</string>
     <string name="settings_saved">ההגדרות נשמרו.</string>
     <string name="welcome_title">ברוכים הבאים ל-Proactiview</string>
-    <string name="welcome_description">Proactiview מחבר אותך ל-Gemini 4 Live. עם וידאו פרואקטיבי, Gemini יכול לדבר כאשר הוא מבחין בשינוי שימושי בתצוגת המצלמה גם אם לא שאלת שאלה. הזן את מפתח ה-Gemini API שלך כדי להתחיל.</string>
+    <string name="welcome_description">שוחחו בזמן אמת עם Gemini 4 Live או GPT-Live-1.2 והאזינו לתיאורים של מה שהמצלמה רואה.</string>
     <string name="backup_heading">גיבוי נתונים</string>
     <string name="backup_notice">אתה יכול לייבא ולייצא קובץ המכיל את היסטוריית השיחות והגדרות האפליקציה שלך.</string>
     <string name="backup_import">ייבוא ​​היסטוריה והגדרות</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">מה חדש</string>
     <string name="whats_new_version">מה חדש ב-{0}</string>
     <string name="help_voice_examples">“סיים את השיחה.”&#10;“צלם עכשיו.”&#10;“צלם כשכל הפנים שלי בתמונה.”&#10;“צלם את המסך.”&#10;“תגיד לי כשהמסך נדלק.”&#10;“חפש באינטרנט איפה אפשר לקנות משהו כזה.”</string>
-    <string name="release_notes">בחרו ב־Gemini 4 Live או ב־GPT-Live-1.2 כמודל ברירת המחדל. אפשר לשמור את שני מפתחות ה־API ולהאזין לדוגמאות של 48 קולות של GPT-Live.&#10;&#10;לאחר שמירת שני המפתחות אפשר להחליף מודל במהלך שיחה. כשמגיעים למגבלת השימוש, Proactiview מנסה להשתמש במודל השני. אפשר לכלול את שני המפתחות בקובץ הייצוא.</string>
+    <string name="release_notes">לאחר שמירת שני המפתחות אפשר להחליף מודל במהלך שיחה.&#10;&#10;כאשר יתרת ה־API של הספק הנוכחי נגמרת, Proactiview עובר אוטומטית למודל השני.</string>
     <string name="call_message">הודעה ל-Gemini</string>
     <string name="call_message_send">לִשְׁלוֹחַ</string>
     <string name="call_message_error">לא ניתן היה לשלוח את ההודעה.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">החלפת מודל</string>
     <string name="model_switched">המודל הוחלף</string>
     <string name="allow_openai_search">אפשר חיפוש OpenAI</string>
-    <string name="release_notes_windows">השתמשו ב־Enter או במקש הרווח כדי להפעיל לחצנים בהגדרות. לחצו שוב על קיצור ההשהיה כדי לשחזר את המצב הקודם של המיקרופון והווידאו.</string>
 </resources>

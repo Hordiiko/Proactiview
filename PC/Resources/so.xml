@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">La hadal Gemini oo ha sharaxdo isbeddellada waxtarka leh ee muuqaalka kamaradda.</string>
     <string name="start_call">Bilow wada hadalka</string>
-    <string name="shortcut_short">La hadal Gemini</string>
+    <string name="shortcut_short">Bilow wada hadalka</string>
     <string name="settings">Dejinta</string>
     <string name="voice_heading">Cod caawiye</string>
     <string name="voice_button">Dooro codka ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Kaaliyaha codka la keydiyay</string>
     <string name="settings_saved">Dejinta waa la keydiyay</string>
     <string name="welcome_title">Ku soo dhawoow Proactiview</string>
-    <string name="welcome_description">Proactiview wuxuu kugu xirayaa Gemini 4 Live. Iyadoo la adeegsanayo Fiidiyowga Proactive, Gemini waxay ku hadli kartaa marka ay aragto isbeddel faa'iido leh ee muuqaalka kamaradda xitaa haddii aadan weydiin su'aal. Geli furahaaga Gemini API si aad u bilowdo.</string>
+    <string name="welcome_description">Si toos ah ula hadal Gemini 4 Live ama GPT-Live-1.2 oo dhegayso sharraxaadda waxa kamaraddu aragto.</string>
     <string name="backup_heading">Kaydinta xogta</string>
     <string name="backup_notice">Waxaad soo dejin kartaa oo dhoofin kartaa faylka ka kooban taariikhda sheekadaada iyo dejinta abka</string>
     <string name="backup_import">Soo dejinta taariikhda iyo dejinta</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Maxaa cusub</string>
     <string name="whats_new_version">Maxaa ka cusub {0}</string>
     <string name="help_voice_examples">"Dhamee wicitaankan."&#10;"Hadda sawir qaad."&#10;"Sawir ka qaad marka wejigayga oo dhan uu ku dhex jiro qaabka."&#10;“Ka qaad sawir shaashadda.”&#10;"Ii sheeg marka ay shaashadu iftiimiso."&#10;"Ka raadi shabakada meesha aan ka iibsan karo wax sidan oo kale ah."</string>
-    <string name="release_notes">Dooro Gemini 4 Live ama GPT-Live-1.2 inuu noqdo moodeelka caadiga ah. Waxaad kaydin kartaa labada fure API, waxaadna dhageysan kartaa muunadaha 48 cod oo GPT-Live ah.&#10;&#10;Marka labada fure la kaydiyo, waad beddeli kartaa moodeelka adiga oo wada hadlaya. Marka xadka isticmaalka la gaaro, Proactiview wuxuu tijaabiyaa moodeelka kale. Labada fure waad ku dari kartaa faylka aad dhoofiso.</string>
+    <string name="release_notes">Marka labada fure la kaydiyo, waad beddeli kartaa moodeelka adiga oo wada hadlaya.&#10;&#10;Marka lacagta API ee adeeg bixiyaha hadda la isticmaalayo dhammaato, Proactiview si toos ah ayuu ugu wareegaa moodeelka kale.</string>
     <string name="call_message">Fariinta ku socota Gemini</string>
     <string name="call_message_send">Dir</string>
     <string name="call_message_error">Fariinta waa la diri waayay</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Beddel moodeelka</string>
     <string name="model_switched">Moodeelka waa la beddelay</string>
     <string name="allow_openai_search">Oggolow raadinta OpenAI</string>
-    <string name="release_notes_windows">Isticmaal Enter ama Space si aad u hawlgeliso badhamada Dejinta. Mar kale riix jidka gaaban ee hakinta si makarafoonka iyo muuqaalku ugu noqdaan xaaladdoodii hore.</string>
 </resources>

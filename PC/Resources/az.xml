@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Gemini ilə danışın və ona kamera görünüşündə faydalı dəyişiklikləri təsvir etməyə icazə verin.</string>
     <string name="start_call">Söhbətə başlayın</string>
-    <string name="shortcut_short">Gemini ilə danışın</string>
+    <string name="shortcut_short">Söhbətə başlayın</string>
     <string name="settings">Parametrlər</string>
     <string name="voice_heading">Köməkçi səsi</string>
     <string name="voice_button">Səs seçin ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Assistentin səsi yadda saxlanıldı.</string>
     <string name="settings_saved">Parametrlər yadda saxlanıldı.</string>
     <string name="welcome_title">Proactiview-ə xoş gəlmisiniz</string>
-    <string name="welcome_description">Proactiview sizi Gemini 4 Live ilə əlaqələndirir. Proactive Video ilə Gemini, hətta siz sual verməmisinizsə belə, kamera görünüşündə faydalı dəyişiklik hiss etdikdə danışa bilər. Başlamaq üçün Gemini API açarınızı daxil edin.</string>
+    <string name="welcome_description">Gemini 4 Live və ya GPT-Live-1.2 ilə canlı danışın və kameranın gördüklərinin təsvirini dinləyin.</string>
     <string name="backup_heading">Məlumatların ehtiyat nüsxəsi</string>
     <string name="backup_notice">Siz söhbət tarixçənizi və proqram parametrlərini ehtiva edən faylı idxal və ixrac edə bilərsiniz.</string>
     <string name="backup_import">İdxal tarixçəsi və parametrlər</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Yeni nə var</string>
     <string name="whats_new_version">{0}-də yeniliklər</string>
     <string name="help_voice_examples">"Bu zəngi bitir."&#10;"İndi şəkil çəkdirin."&#10;“Üzümün hər yeri kadrda görünəndə şəkil çək.”&#10;"Skrinşot çəkin."&#10;"Ekran işıqlananda mənə deyin."&#10;"Belə bir şey ala biləcəyim yer üçün internetdə axtarın."</string>
-    <string name="release_notes">Defolt model kimi Gemini 4 Live və ya GPT-Live-1.2 seçin. Hər iki API açarını saxlaya və 48 GPT-Live səsinin nümunəsini dinləyə bilərsiniz.&#10;&#10;Hər iki açar saxlanılıbsa, söhbət zamanı modeli dəyişə bilərsiniz. İstifadə həddi dolduqda Proactiview digər modeli sınayır. İxrac faylına hər iki açarı əlavə edə bilərsiniz.</string>
+    <string name="release_notes">Hər iki açar saxlanılıbsa, söhbət zamanı modeli dəyişə bilərsiniz.&#10;&#10;Cari provayderdə API balansı bitdikdə Proactiview avtomatik olaraq digər modelə keçir.</string>
     <string name="call_message">Gemini-ə mesaj</string>
     <string name="call_message_send">Göndər</string>
     <string name="call_message_error">Mesaj göndərilə bilmədi.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Modeli dəyişdir</string>
     <string name="model_switched">Model dəyişdirildi</string>
     <string name="allow_openai_search">OpenAI Axtarışa icazə verin</string>
-    <string name="release_notes_windows">Parametrlərdə düymələr Enter və ya Boşluq düyməsi ilə işləyir. Fasilə qısayolunu yenidən basmaq mikrofonun və videonun əvvəlki vəziyyətini bərpa edir.</string>
 </resources>

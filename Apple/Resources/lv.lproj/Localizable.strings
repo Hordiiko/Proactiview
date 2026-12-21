@@ -171,5 +171,5 @@
 "openai_api_key" = "API atslēga (OpenAI)";
 "settings.key_use" = "Izmantot šo atslēgu";
 "call.options" = "Vairāk sarunu vadīklu";
-"release_notes" = "Izvēlies Gemini 4 Live vai GPT-Live-1.2 kā noklusējuma modeli. Vari saglabāt abas API atslēgas un noklausīties 48 GPT-Live balsu paraugus.\n\nKad abas atslēgas ir saglabātas, vari sarunas laikā pārslēgt modeli. Sasniedzot lietošanas limitu, Proactiview izmēģina otru modeli. Eksporta failā vari iekļaut abas atslēgas.";
-"release_notes_apple" = "Tiešraides transkripcijas pogu nosaukumi ir tādi paši kā Android. Iestatījumos redzama instalētā versija.";
+"release_notes" = "Kad abas atslēgas ir saglabātas, vari sarunas laikā pārslēgt modeli.\n\nKad beidzas aktīvā pakalpojuma sniedzēja API kredīts, Proactiview automātiski pārslēdzas uz otru modeli.";
+"welcome.description" = "Runā tiešraidē ar Gemini 4 Live vai GPT-Live-1.2 un klausies aprakstus par to, ko redz kamera.";

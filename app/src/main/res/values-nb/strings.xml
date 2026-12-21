@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Snakk med Gemini og la den beskrive nyttige endringer i kameravisningen.</string>
     <string name="start_call">Start samtale</string>
-    <string name="shortcut_short">Snakk med Gemini</string>
+    <string name="shortcut_short">Start samtale</string>
     <string name="settings">Innstillinger</string>
     <string name="voice_heading">Assistentstemme</string>
     <string name="voice_button">Velg stemme (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Innstillinger lagret.</string>
     <string name="settings_save_error">Kunne ikke lagre innstillingene.</string>
     <string name="welcome_title">Velkommen til Proactiview</string>
-    <string name="welcome_description">Proactiview kobler deg til Gemini 4 Live. Med Proactive Video kan Gemini snakke når den merker en nyttig endring i kameravisningen selv om du ikke har stilt et spørsmål. Skriv inn Gemini API-nøkkelen for å komme i gang.</string>
+    <string name="welcome_description">Snakk direkte med Gemini 4 Live eller GPT-Live-1.2, og hør beskrivelser av det kameraet ser.</string>
     <string name="backup_heading">Sikkerhetskopiering av data</string>
     <string name="backup_notice">Du kan importere og eksportere en fil som inneholder samtaleloggen og appinnstillingene.</string>
     <string name="backup_import">Importer historikk og innstillinger</string>

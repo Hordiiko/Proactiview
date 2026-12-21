@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">ከGemini ጋር ይነጋገሩ እና በካሜራ እይታ ላይ ጠቃሚ ለውጦችን ይግለጽ።</string>
     <string name="start_call">ውይይት ጀምር</string>
-    <string name="shortcut_short">ከGemini ጋር ይነጋገሩ</string>
+    <string name="shortcut_short">ውይይት ጀምር</string>
     <string name="settings">ቅንብሮች</string>
     <string name="voice_heading">የረዳት ድምጽ</string>
     <string name="voice_button">ድምጽ ምረጥ (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">ቅንብሮች ተቀምጠዋል።</string>
     <string name="settings_save_error">ቅንብሮችን ማስቀመጥ አልተቻለም።</string>
     <string name="welcome_title">ወደ Proactiview እንኳን በደህና መጡ</string>
-    <string name="welcome_description">Proactiview ከ Gemini 4 Live ጋር ያገናኘዎታል። በፕሮአክቲቭ ቪዲዮ Gemini ምንም ጥያቄ ባትጠይቁም በካሜራ እይታ ላይ ጠቃሚ ለውጥ ሲያይ መናገር ይችላል። ለመጀመር የእርስዎን Gemini API ቁልፍ ያስገቡ።</string>
+    <string name="welcome_description">ከGemini 4 Live ወይም GPT-Live-1.2 ጋር በቀጥታ ይነጋገሩ፣ ካሜራው የሚያየውንም መግለጫ ያዳምጡ።</string>
     <string name="backup_heading">የውሂብ ምትኬ</string>
     <string name="backup_notice">የውይይት ታሪክዎን እና የመተግበሪያ ቅንብሮችዎን የያዘ ፋይል ማስመጣት እና ወደ ውጭ መላክ ይችላሉ።</string>
     <string name="backup_import">ታሪክ እና ቅንብሮችን አስመጣ</string>

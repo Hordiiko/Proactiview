@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Sọrọ si Gemini ki o jẹ ki o ṣe apejuwe awọn ayipada to wulo ninu wiwo kamẹra.</string>
     <string name="start_call">Bẹrẹ ibaraẹnisọrọ</string>
-    <string name="shortcut_short">Ọrọ lati Gemini</string>
+    <string name="shortcut_short">Bẹrẹ ibaraẹnisọrọ</string>
     <string name="settings">Eto</string>
     <string name="voice_heading">Ohùn Iranlọwọ</string>
     <string name="voice_button">Yan ohun ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Ohùn Iranlọwọ ti fipamọ.</string>
     <string name="settings_saved">Eto ti a fipamọ.</string>
     <string name="welcome_title">Kaabo si Proactiview</string>
-    <string name="welcome_description">Proactiview so o si Gemini 4 Live. Pẹlu Fidio Proactive, Gemini le sọrọ nigbati o ṣe akiyesi iyipada to wulo ninu wiwo kamẹra paapaa ti o ko ba ti beere ibeere kan. Tẹ bọtini Gemini API rẹ sii lati bẹrẹ.</string>
+    <string name="welcome_description">Bá Gemini 4 Live tàbí GPT-Live-1.2 sọ̀rọ̀ lójú ẹsẹ̀, kí o sì gbọ́ àpèjúwe ohun tí kámẹ́rà rí.</string>
     <string name="backup_heading">Afẹyinti data</string>
     <string name="backup_notice">O le gbe wọle ati gbejade faili kan ti o ni itan-akọọlẹ ibaraẹnisọrọ rẹ ati awọn eto app wọle.</string>
     <string name="backup_import">Gbe wọle itan ati eto</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Kini tuntun</string>
     <string name="whats_new_version">Kini tuntun ni {0}</string>
     <string name="help_voice_examples">"Pari ipe yii."&#10;"Ya fọto ni bayi."&#10;“Ya fọ́tò nígbà tí gbogbo ojú mi bá hàn nínú àwòrán.”&#10;"Ya sikirinifoto."&#10;"Sọ fun mi nigbati iboju ba tan."&#10;"Ṣawari aaye ayelujara fun ibiti mo ti le ra nkan bii eyi."</string>
-    <string name="release_notes">Yan Gemini 4 Live tàbí GPT-Live-1.2 gẹ́gẹ́ bí àwòṣe àkọ́kọ́. O lè fi àwọn kọ́kọ́rọ́ API méjèèjì pamọ́, kí o sì tẹ́tí sí àpẹẹrẹ ohùn GPT-Live 48.&#10;&#10;Tí o bá fi kọ́kọ́rọ́ méjèèjì pamọ́, o lè yí àwòṣe padà ní àárín ìjíròrò. Tí o bá dé ààlà ìlò, Proactiview yóò gbìyànjú àwòṣe kejì. O lè fi kọ́kọ́rọ́ méjèèjì sínú fáìlì tí o ń ṣàkójáde.</string>
+    <string name="release_notes">Tí o bá fi kọ́kọ́rọ́ méjèèjì pamọ́, o lè yí àwòṣe padà ní àárín ìjíròrò.&#10;&#10;Nígbà tí owó API ọ̀dọ̀ olùpèsè tí o ń lò bá tán, Proactiview yóò yí padà sí àwòṣe kejì fúnra rẹ̀.</string>
     <string name="call_message">Ifiranṣẹ si Gemini</string>
     <string name="call_message_send">Firanṣẹ</string>
     <string name="call_message_error">A ko le fi ifiranṣẹ ranṣẹ.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Yí àwòṣe padà</string>
     <string name="model_switched">A ti yí àwòṣe padà</string>
     <string name="allow_openai_search">Gba ìwádìí OpenAI láàyè</string>
-    <string name="release_notes_windows">Lo Enter tàbí Space láti mú àwọn bọ́tìnì Ètò ṣiṣẹ́. Tẹ ọ̀nà abuja ìdádúró lẹ́ẹ̀kan sí i láti dá gbohùngbohùn àti fídíò padà sí ipò wọn tẹ́lẹ̀.</string>
 </resources>

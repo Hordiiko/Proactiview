@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Gemini ਨਾਲ ਗੱਲ ਕਰੋ ਅਤੇ ਇਸਨੂੰ ਕੈਮਰਾ ਦ੍ਰਿਸ਼ ਵਿੱਚ ਉਪਯੋਗੀ ਤਬਦੀਲੀਆਂ ਦਾ ਵਰਣਨ ਕਰਨ ਦਿਓ।</string>
     <string name="start_call">ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰੋ</string>
-    <string name="shortcut_short">Gemini ਨਾਲ ਗੱਲ ਕਰੋ</string>
+    <string name="shortcut_short">ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰੋ</string>
     <string name="settings">ਸੈਟਿੰਗਾਂ</string>
     <string name="voice_heading">ਸਹਾਇਕ ਅਵਾਜ਼</string>
     <string name="voice_button">ਅਵਾਜ਼ ਚੁਣੋ ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">ਸਹਾਇਕ ਦੀ ਅਵਾਜ਼ ਸੁਰੱਖਿਅਤ ਕੀਤੀ ਗਈ।</string>
     <string name="settings_saved">ਸੈਟਿੰਗਾਂ ਰੱਖਿਅਤ ਕੀਤੀਆਂ।</string>
     <string name="welcome_title">Proactiview ਵਿੱਚ ਸੁਆਗਤ ਹੈ</string>
-    <string name="welcome_description">Proactiview ਤੁਹਾਨੂੰ Gemini 4 ਲਾਈਵ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਪ੍ਰੋਐਕਟਿਵ ਵੀਡੀਓ ਦੇ ਨਾਲ, Gemini ਬੋਲ ਸਕਦਾ ਹੈ ਜਦੋਂ ਇਹ ਕੈਮਰਾ ਦ੍ਰਿਸ਼ ਵਿੱਚ ਇੱਕ ਲਾਭਦਾਇਕ ਤਬਦੀਲੀ ਨੂੰ ਨੋਟ ਕਰਦਾ ਹੈ ਭਾਵੇਂ ਤੁਸੀਂ ਕੋਈ ਸਵਾਲ ਨਾ ਪੁੱਛਿਆ ਹੋਵੇ। ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਆਪਣੀ Gemini API ਕੁੰਜੀ ਦਾਖਲ ਕਰੋ।</string>
+    <string name="welcome_description">Gemini 4 Live ਜਾਂ GPT-Live-1.2 ਨਾਲ ਲਾਈਵ ਗੱਲ ਕਰੋ ਅਤੇ ਕੈਮਰੇ ਵਿੱਚ ਦਿਸ ਰਹੇ ਦ੍ਰਿਸ਼ ਦਾ ਵੇਰਵਾ ਸੁਣੋ।</string>
     <string name="backup_heading">ਡਾਟਾ ਬੈਕਅੱਪ</string>
     <string name="backup_notice">ਤੁਸੀਂ ਇੱਕ ਫਾਈਲ ਨੂੰ ਆਯਾਤ ਅਤੇ ਨਿਰਯਾਤ ਕਰ ਸਕਦੇ ਹੋ ਜਿਸ ਵਿੱਚ ਤੁਹਾਡੇ ਗੱਲਬਾਤ ਇਤਿਹਾਸ ਅਤੇ ਐਪ ਸੈਟਿੰਗਾਂ ਹਨ।</string>
     <string name="backup_import">ਇਤਿਹਾਸ ਅਤੇ ਸੈਟਿੰਗਾਂ ਆਯਾਤ ਕਰੋ</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">ਨਵਾਂ ਕੀ ਹੈ</string>
     <string name="whats_new_version">{0} ਵਿੱਚ ਨਵਾਂ ਕੀ ਹੈ</string>
     <string name="help_voice_examples">"ਇਸ ਕਾਲ ਨੂੰ ਖਤਮ ਕਰੋ।"&#10;"ਹੁਣ ਇੱਕ ਫੋਟੋ ਖਿੱਚੋ।"&#10;"ਜਦੋਂ ਮੇਰਾ ਪੂਰਾ ਚਿਹਰਾ ਫਰੇਮ ਵਿੱਚ ਹੋਵੇ ਤਾਂ ਇੱਕ ਫੋਟੋ ਖਿੱਚੋ।"&#10;"ਸਕਰੀਨਸ਼ਾਟ ਲਓ।"&#10;"ਮੈਨੂੰ ਦੱਸੋ ਜਦੋਂ ਸਕ੍ਰੀਨ ਲਾਈਟ ਹੁੰਦੀ ਹੈ।"&#10;"ਵੈੱਬ 'ਤੇ ਖੋਜ ਕਰੋ ਜਿੱਥੇ ਮੈਂ ਇਸ ਤਰ੍ਹਾਂ ਦੀ ਕੋਈ ਚੀਜ਼ ਖਰੀਦ ਸਕਦਾ ਹਾਂ।"</string>
-    <string name="release_notes">Gemini 4 Live ਜਾਂ GPT-Live-1.2 ਨੂੰ ਮੂਲ ਮਾਡਲ ਵਜੋਂ ਚੁਣੋ। ਤੁਸੀਂ ਦੋਵੇਂ API ਕੁੰਜੀਆਂ ਸੰਭਾਲ ਸਕਦੇ ਹੋ ਅਤੇ GPT-Live ਦੀਆਂ 48 ਆਵਾਜ਼ਾਂ ਦੇ ਨਮੂਨੇ ਸੁਣ ਸਕਦੇ ਹੋ।&#10;&#10;ਦੋਵੇਂ ਕੁੰਜੀਆਂ ਸੰਭਾਲਣ ਤੋਂ ਬਾਅਦ ਗੱਲਬਾਤ ਦੌਰਾਨ ਮਾਡਲ ਬਦਲ ਸਕਦੇ ਹੋ। ਵਰਤੋਂ ਦੀ ਸੀਮਾ ਪੂਰੀ ਹੋਣ 'ਤੇ Proactiview ਦੂਜਾ ਮਾਡਲ ਅਜ਼ਮਾਉਂਦਾ ਹੈ। ਨਿਰਯਾਤ ਕੀਤੀ ਫ਼ਾਈਲ ਵਿੱਚ ਦੋਵੇਂ ਕੁੰਜੀਆਂ ਸ਼ਾਮਲ ਕੀਤੀਆਂ ਜਾ ਸਕਦੀਆਂ ਹਨ।</string>
+    <string name="release_notes">ਦੋਵੇਂ ਕੁੰਜੀਆਂ ਸੰਭਾਲਣ ਤੋਂ ਬਾਅਦ ਗੱਲਬਾਤ ਦੌਰਾਨ ਮਾਡਲ ਬਦਲ ਸਕਦੇ ਹੋ।&#10;&#10;ਮੌਜੂਦਾ ਸੇਵਾ ਦਾ API ਕ੍ਰੈਡਿਟ ਖ਼ਤਮ ਹੋਣ 'ਤੇ Proactiview ਆਪਣੇ ਆਪ ਦੂਜੇ ਮਾਡਲ 'ਤੇ ਚਲਾ ਜਾਂਦਾ ਹੈ।</string>
     <string name="call_message">Gemini ਨੂੰ ਸੁਨੇਹਾ</string>
     <string name="call_message_send">ਭੇਜੋ</string>
     <string name="call_message_error">ਸੁਨੇਹਾ ਭੇਜਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">ਮਾਡਲ ਬਦਲੋ</string>
     <string name="model_switched">ਮਾਡਲ ਬਦਲ ਦਿੱਤਾ ਗਿਆ</string>
     <string name="allow_openai_search">OpenAI ਖੋਜ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ</string>
-    <string name="release_notes_windows">ਸੈਟਿੰਗਾਂ ਦੇ ਬਟਨ Enter ਜਾਂ Space ਨਾਲ ਚਲਾਓ। ਰੋਕਣ ਵਾਲਾ ਸ਼ਾਰਟਕੱਟ ਦੁਬਾਰਾ ਦਬਾਉਣ ਨਾਲ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਅਤੇ ਵੀਡੀਓ ਦੀ ਪਿਛਲੀ ਸਥਿਤੀ ਵਾਪਸ ਆ ਜਾਂਦੀ ਹੈ।</string>
 </resources>

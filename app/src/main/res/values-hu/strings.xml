@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Beszéljen a Gemini-vel, és hagyja, hogy hasznos változásokat írjon le a kameranézetben.</string>
     <string name="start_call">Indítsa el a beszélgetést</string>
-    <string name="shortcut_short">Beszéljen a Gemini-vel</string>
+    <string name="shortcut_short">Indítsa el a beszélgetést</string>
     <string name="settings">Beállítások elemre</string>
     <string name="voice_heading">Asszisztens hangja</string>
     <string name="voice_button">Hang kiválasztása (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">A beállítások mentve.</string>
     <string name="settings_save_error">Nem sikerült menteni a beállításokat.</string>
     <string name="welcome_title">Üdvözöljük a Proactiview-ben</string>
-    <string name="welcome_description">A Proactiview összeköti Önt a Gemini 4 Live szolgáltatással. A Proaktív videó funkcióval a Gemini akkor is tud beszélni, ha hasznos változást észlel a kameranézetben, még akkor is, ha nem tett fel kérdést. A kezdéshez írja be a Gemini API kulcsát.</string>
+    <string name="welcome_description">Beszélgess élőben a Gemini 4 Live vagy a GPT-Live-1.2 modellel, és hallgasd meg, mit lát a kamera.</string>
     <string name="backup_heading">Adatmentés</string>
     <string name="backup_notice">Importálhat és exportálhat egy fájlt, amely a beszélgetési előzményeket és az alkalmazásbeállításokat tartalmazza.</string>
     <string name="backup_import">Előzmények és beállítások importálása</string>

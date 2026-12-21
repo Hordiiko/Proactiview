@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Խոսեք Gemini-ի հետ և թույլ տվեք նկարագրել տեսախցիկի տեսարանի օգտակար փոփոխությունները:</string>
     <string name="start_call">Սկսել խոսակցությունը</string>
-    <string name="shortcut_short">Խոսեք Gemini-ի հետ</string>
+    <string name="shortcut_short">Սկսել խոսակցությունը</string>
     <string name="settings">Կարգավորումներ</string>
     <string name="voice_heading">Օգնական ձայն</string>
     <string name="voice_button">Ընտրեք ձայնը (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Կարգավորումները պահված են:</string>
     <string name="settings_save_error">Չհաջողվեց պահել կարգավորումները:</string>
     <string name="welcome_title">Բարի գալուստ Proactiview</string>
-    <string name="welcome_description">Proactiview-ը ձեզ միացնում է Gemini 4 Live-ին: Proactive Video-ի միջոցով Gemini-ը կարող է խոսել, երբ նկատում է տեսախցիկի տեսարանի օգտակար փոփոխություն, նույնիսկ եթե դուք հարց չեք տվել: Սկսելու համար մուտքագրեք ձեր Gemini API բանալին:</string>
+    <string name="welcome_description">Ուղիղ զրուցեք Gemini 4 Live-ի կամ GPT-Live-1.2-ի հետ և լսեք, թե ինչ է տեսնում տեսախցիկը։</string>
     <string name="backup_heading">Տվյալների կրկնօրինակում</string>
     <string name="backup_notice">Դուք կարող եք ներմուծել և արտահանել ձեր խոսակցության պատմությունը և հավելվածի կարգավորումները պարունակող ֆայլ:</string>
     <string name="backup_import">Ներմուծեք պատմությունը և կարգավորումները</string>

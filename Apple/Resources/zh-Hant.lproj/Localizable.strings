@@ -171,5 +171,5 @@
 "openai_api_key" = "API鑰匙 (OpenAI)";
 "settings.key_use" = "使用此金鑰";
 "call.options" = "更多對話控制";
-"release_notes" = "可將 Gemini 4 Live 或 GPT-Live-1.2 設為預設模型。你可以儲存兩把 API 金鑰，並試聽 48 種 GPT-Live 語音。\n\n儲存兩把金鑰後，可以在通話中切換模型。達到用量上限時，Proactiview 會嘗試使用另一個模型。匯出的檔案可以包含兩把金鑰。";
-"release_notes_apple" = "即時轉錄按鈕採用與 Android 版相同的名稱。設定中會顯示已安裝的版本。";
+"release_notes" = "儲存兩把金鑰後，可以在通話中切換模型。\n\n目前服務供應商的 API 額度用完後，Proactiview 會自動切換到另一個模型。";
+"welcome.description" = "與 Gemini 4 Live 或 GPT-Live-1.2 即時對話，並聆聽對相機所見內容的描述。";

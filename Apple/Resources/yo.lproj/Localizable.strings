@@ -171,5 +171,5 @@
 "openai_api_key" = "API bọtini (OpenAI)";
 "settings.key_use" = "Lo kọ́kọ́rọ́ yìí";
 "call.options" = "Awọn iṣakoso ibaraẹnisọrọ diẹ sii";
-"release_notes" = "Yan Gemini 4 Live tàbí GPT-Live-1.2 gẹ́gẹ́ bí àwòṣe àkọ́kọ́. O lè fi àwọn kọ́kọ́rọ́ API méjèèjì pamọ́, kí o sì tẹ́tí sí àpẹẹrẹ ohùn GPT-Live 48.\n\nTí o bá fi kọ́kọ́rọ́ méjèèjì pamọ́, o lè yí àwòṣe padà ní àárín ìjíròrò. Tí o bá dé ààlà ìlò, Proactiview yóò gbìyànjú àwòṣe kejì. O lè fi kọ́kọ́rọ́ méjèèjì sínú fáìlì tí o ń ṣàkójáde.";
-"release_notes_apple" = "Orúkọ bọ́tìnì ìkọ̀wé ìjíròrò lójú ẹsẹ̀ dà bí ti Android. Ètò fi ẹ̀yà tí a fi sí ẹ̀rọ hàn.";
+"release_notes" = "Tí o bá fi kọ́kọ́rọ́ méjèèjì pamọ́, o lè yí àwòṣe padà ní àárín ìjíròrò.\n\nNígbà tí owó API ọ̀dọ̀ olùpèsè tí o ń lò bá tán, Proactiview yóò yí padà sí àwòṣe kejì fúnra rẹ̀.";
+"welcome.description" = "Bá Gemini 4 Live tàbí GPT-Live-1.2 sọ̀rọ̀ lójú ẹsẹ̀, kí o sì gbọ́ àpèjúwe ohun tí kámẹ́rà rí.";

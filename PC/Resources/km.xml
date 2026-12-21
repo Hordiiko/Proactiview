@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">និយាយជាមួយ Gemini ហើយអនុញ្ញាតឱ្យវាពិពណ៌នាអំពីការផ្លាស់ប្តូរដែលមានប្រយោជន៍នៅក្នុងទិដ្ឋភាពកាមេរ៉ា។</string>
     <string name="start_call">ចាប់ផ្តើមការសន្ទនា</string>
-    <string name="shortcut_short">និយាយជាមួយ Gemini</string>
+    <string name="shortcut_short">ចាប់ផ្តើមការសន្ទនា</string>
     <string name="settings">ការកំណត់</string>
     <string name="voice_heading">សំឡេងជំនួយ</string>
     <string name="voice_button">ជ្រើសរើសសំឡេង ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">សំឡេងជំនួយការត្រូវបានរក្សាទុក។</string>
     <string name="settings_saved">ការកំណត់ត្រូវបានរក្សាទុក។</string>
     <string name="welcome_title">សូមស្វាគមន៍មកកាន់ Proactiview</string>
-    <string name="welcome_description">Proactiview ភ្ជាប់អ្នកទៅ Gemini 4 Live ។ ជាមួយនឹង Proactive Video Gemini អាចនិយាយបាន នៅពេលដែលវាសម្គាល់ឃើញការផ្លាស់ប្តូរដ៏មានប្រយោជន៍នៅក្នុងទិដ្ឋភាពកាមេរ៉ា ទោះបីជាអ្នកមិនបានសួរសំណួរក៏ដោយ។ បញ្ចូលលេខកូដ Gemini API របស់អ្នកដើម្បីចាប់ផ្តើម។</string>
+    <string name="welcome_description">ជជែកផ្ទាល់ជាមួយ Gemini 4 Live ឬ GPT-Live-1.2 ហើយស្ដាប់ការពិពណ៌នាអំពីអ្វីដែលកាមេរ៉ាមើលឃើញ។</string>
     <string name="backup_heading">ការបម្រុងទុកទិន្នន័យ</string>
     <string name="backup_notice">អ្នកអាចនាំចូល និងនាំចេញឯកសារដែលមានប្រវត្តិសន្ទនា និងការកំណត់កម្មវិធីរបស់អ្នក។</string>
     <string name="backup_import">នាំចូលប្រវត្តិ និងការកំណត់</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">តើមានអ្វីថ្មី។</string>
     <string name="whats_new_version">តើមានអ្វីថ្មីនៅក្នុង {0}</string>
     <string name="help_voice_examples">"បញ្ចប់ការហៅទូរសព្ទនេះ។"&#10;"ថតរូបឥឡូវនេះ។"&#10;"ថតរូបពេលមុខរបស់ខ្ញុំទាំងមូលនៅក្នុងស៊ុម។"&#10;"ថតរូបអេក្រង់។"&#10;"ប្រាប់ខ្ញុំនៅពេលអេក្រង់ភ្លឺ។"&#10;"ស្វែងរកគេហទំព័រសម្រាប់កន្លែងដែលខ្ញុំអាចទិញរបស់បែបនេះ។"</string>
-    <string name="release_notes">ជ្រើស Gemini 4 Live ឬ GPT-Live-1.2 ជាម៉ូដែលលំនាំដើម។ អ្នកអាចរក្សាទុកសោ API ទាំងពីរ និងស្ដាប់សំឡេងគំរូ GPT-Live ចំនួន 48។&#10;&#10;បើរក្សាទុកសោទាំងពីរ អ្នកអាចប្ដូរម៉ូដែលពេលកំពុងសន្ទនា។ ពេលដល់កម្រិតប្រើប្រាស់ Proactiview នឹងសាកល្បងម៉ូដែលមួយទៀត។ អ្នកអាចបញ្ចូលសោទាំងពីរក្នុងឯកសារនាំចេញ។</string>
+    <string name="release_notes">បើរក្សាទុកសោទាំងពីរ អ្នកអាចប្ដូរម៉ូដែលពេលកំពុងសន្ទនា។&#10;&#10;ពេលឥណទាន API របស់អ្នកផ្តល់សេវាបច្ចុប្បន្នអស់ Proactiview នឹងប្ដូរទៅម៉ូដែលមួយទៀតដោយស្វ័យប្រវត្តិ។</string>
     <string name="call_message">សារទៅ Gemini</string>
     <string name="call_message_send">ផ្ញើ</string>
     <string name="call_message_error">សារមិនអាចផ្ញើបានទេ។</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">ប្ដូរម៉ូដែល</string>
     <string name="model_switched">បានប្ដូរម៉ូដែល</string>
     <string name="allow_openai_search">អនុញ្ញាតឱ្យ OpenAI ស្វែងរក</string>
-    <string name="release_notes_windows">ប្រើ Enter ឬ Space ដើម្បីចុចប៊ូតុងក្នុងការកំណត់។ ចុចផ្លូវកាត់ផ្អាកម្តងទៀត ដើម្បីស្តារស្ថានភាពមីក្រូហ្វូន និងវីដេអូដូចមុន។</string>
 </resources>

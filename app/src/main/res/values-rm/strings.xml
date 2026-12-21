@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Discurri cun Gemini e laschai explitgar quai midadas nizzaivlas en la vista da la camera.</string>
     <string name="start_call">Cumenzar in discurs</string>
-    <string name="shortcut_short">Discurri cun Gemini.</string>
+    <string name="shortcut_short">Cumenzar in discurs</string>
     <string name="settings">Parameters</string>
     <string name="voice_heading">Assistent linguistic</string>
     <string name="voice_button">Tscherner la vusch (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Pensums memorisads.</string>
     <string name="settings_save_error">Ils parameters n’ han betg pudì vegnir memorisads.</string>
     <string name="welcome_title">Bainvegni tar Proactiview.</string>
-    <string name="welcome_description">Proactiview collia cun Gemini 4 Live. Grazia a la funcziun da video proactiv po Gemini discurrer, uschespert che Vus constatais ina modificaziun relevanta en il maletg da la camera. Endatai Vossa clav Gemini API per cumenzar.</string>
+    <string name="welcome_description">Discurra directamain cun Gemini 4 Live u GPT-Live-1.2 e ta lascha descriver quai che la camera vesa.</string>
     <string name="backup_heading">Segirada da datas</string>
     <string name="backup_notice">Vus pudais importar ed exportar ina datoteca che cuntegna l’andament dal chat e las preferenzas da l’app.</string>
     <string name="backup_import">Importai il decurs e las parameters.</string>

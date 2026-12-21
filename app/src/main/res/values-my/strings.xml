@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini နှင့် စကားပြောပြီး ကင်မရာမြင်ကွင်းတွင် အသုံးဝင်သောပြောင်းလဲမှုများကို ဖော်ပြပါစေ။</string>
     <string name="start_call">စကားဝိုင်းကို စတင်ပါ။</string>
-    <string name="shortcut_short">Gemini နှင့် စကားပြောပါ။</string>
+    <string name="shortcut_short">စကားဝိုင်းကို စတင်ပါ။</string>
     <string name="settings">ဆက်တင်များ</string>
     <string name="voice_heading">လက်ထောက်အသံ</string>
     <string name="voice_button">အသံကို ရွေးပါ (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">ဆက်တင်များကို သိမ်းဆည်းထားသည်။</string>
     <string name="settings_save_error">ဆက်တင်များကို မသိမ်းဆည်းနိုင်ပါ။</string>
     <string name="welcome_title">Proactiview မှလှိုက်လှဲစွာကြိုဆိုပါသည်။</string>
-    <string name="welcome_description">Proactiview သည် သင့်အား Gemini 4 Live သို့ ချိတ်ဆက်ပေးသည်။ Proactive Video ဖြင့် Gemini သည် မေးခွန်းမမေးရသေးသော်လည်း ကင်မရာမြင်ကွင်းတွင် အသုံးဝင်သောပြောင်းလဲမှုတစ်ခုကို သတိပြုမိသည့်အခါ စကားပြောနိုင်သည်။ စတင်ရန် သင်၏ Gemini API သော့ကို ထည့်ပါ။</string>
+    <string name="welcome_description">Gemini 4 Live သို့မဟုတ် GPT-Live-1.2 နှင့် တိုက်ရိုက်စကားပြောပြီး ကင်မရာမြင်ရသည့်အရာ၏ ဖော်ပြချက်ကို နားထောင်ပါ။</string>
     <string name="backup_heading">ဒေတာအရံ</string>
     <string name="backup_notice">သင့်စကားဝိုင်းမှတ်တမ်းနှင့် အက်ပ်ဆက်တင်များပါရှိသော ဖိုင်တစ်ဖိုင်ကို တင်သွင်းနိုင်ပြီး ထုတ်ယူနိုင်သည်။</string>
     <string name="backup_import">မှတ်တမ်းနှင့် ဆက်တင်များကို တင်သွင်းပါ။</string>

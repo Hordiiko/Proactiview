@@ -190,5 +190,5 @@
 "openai_api_key" = "Kunci API (OpenAI)";
 "settings.key_use" = "Gunakan kunci ini";
 "call.options" = "Kontrol percakapan lainnya";
-"release_notes" = "Pilih Gemini 4 Live atau GPT-Live-1.2 sebagai model bawaan. Anda dapat menyimpan kedua kunci API dan mendengarkan sampel dari 48 suara GPT-Live.\n\nJika kedua kunci tersimpan, Anda dapat berganti model saat percakapan berlangsung. Proactiview mencoba model lain saat batas penggunaan tercapai. Kedua kunci dapat disertakan dalam file ekspor.";
-"release_notes_apple" = "Label tombol transkrip langsung sama seperti di Android. Versi yang terpasang ditampilkan di Pengaturan.";
+"release_notes" = "Jika kedua kunci tersimpan, Anda dapat berganti model saat percakapan berlangsung.\n\nSaat kredit API penyedia aktif habis, Proactiview otomatis beralih ke model lain.";
+"welcome.description" = "Ngobrol langsung dengan Gemini 4 Live atau GPT-Live-1.2 dan dengarkan deskripsi yang dilihat kamera.";

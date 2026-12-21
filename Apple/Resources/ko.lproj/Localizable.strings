@@ -171,5 +171,5 @@
 "openai_api_key" = "API 키 (OpenAI)";
 "settings.key_use" = "이 키 사용";
 "call.options" = "더 많은 대화 제어 기능";
-"release_notes" = "Gemini 4 Live 또는 GPT-Live-1.2를 기본 모델로 선택할 수 있습니다. 두 API 키를 모두 저장하고 GPT-Live 음성 48개의 샘플을 들어 볼 수 있습니다.\n\n두 키를 모두 저장하면 대화 중에 모델을 바꿀 수 있습니다. 사용 한도에 도달하면 Proactiview가 다른 모델을 시도합니다. 내보낼 때 두 키를 모두 포함할 수 있습니다.";
-"release_notes_apple" = "실시간 자막 버튼의 이름이 Android와 같아졌습니다. 설정에 설치된 버전이 표시됩니다.";
+"release_notes" = "두 키를 모두 저장하면 대화 중에 모델을 바꿀 수 있습니다.\n\n현재 사용 중인 제공업체의 API 크레딧이 소진되면 Proactiview가 자동으로 다른 모델로 전환합니다.";
+"welcome.description" = "Gemini 4 Live 또는 GPT-Live-1.2와 실시간으로 대화하고 카메라에 보이는 장면에 대한 설명을 들어 보세요.";

@@ -11,7 +11,7 @@
     <string name="help_voice">Ajaja sagalee yeroo bilbilaa</string>
     <string name="help_voice_examples">“Waamicha kana xumuraa.”\n“Amma suuraa kaasi.”\n“Fuulli koo guutuun suuraa keessatti yoo mul’ate, suuraa kaasi.”\n“Suuraa iskiriinii fudhadhu.”\n“Yommuu iskiriiniin ibsu natti himi.”\n“Eessaa akkan waan akkanaa bitachuu danda’u weebsaayitii irratti barbaadaa.”</string>
     <string name="help_voice_light">“Ibsaa harkaa qabsiisi.”\n“Ibsaa harkaa dhaamsi.”</string>
-    <string name="release_notes">Gemini 4 Live yookaan GPT-Live-1.2 akka moodeela durtiitti filadhu. Furtuuwwan API lamaan kuusuu fi fakkeenya sagaleewwan GPT-Live 48 dhaggeeffachuu dandeessa.\n\nFurtuuwwan lamaan yoo kuufaman, yeroo marii moodeela jijjiiruu dandeessa. Daangaan itti fayyadamaa yoo ga\'e, Proactiview moodeela isa kaan yaala. Faayila ergamu keessatti furtuuwwan lamaan dabaluu dandeessa.</string>
+    <string name="release_notes">Furtuuwwan lamaan yoo kuufaman, yeroo marii moodeela jijjiiruu dandeessa.\n\nKireediitiin API dhiyeessaa ammaa yoo dhume, Proactiview ofumaan gara moodeela isa kaanii jijjiirama.</string>
     <string name="call_message_open">Ergaa barreessi</string>
     <string name="call_message">Ergaa gara Gemini</string>
     <string name="call_message_send">Erguu</string>

@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Gemini နှင့် စကားပြောပြီး ကင်မရာမြင်ကွင်းတွင် အသုံးဝင်သောပြောင်းလဲမှုများကို ဖော်ပြပါစေ။</string>
     <string name="start_call">စကားဝိုင်းကို စတင်ပါ။</string>
-    <string name="shortcut_short">Gemini နှင့် စကားပြောပါ။</string>
+    <string name="shortcut_short">စကားဝိုင်းကို စတင်ပါ။</string>
     <string name="settings">ဆက်တင်များ</string>
     <string name="voice_heading">လက်ထောက်အသံ</string>
     <string name="voice_button">အသံကို ရွေးပါ ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Assistant အသံကို သိမ်းဆည်းပြီးပါပြီ။</string>
     <string name="settings_saved">ဆက်တင်များကို သိမ်းဆည်းထားသည်။</string>
     <string name="welcome_title">Proactiview မှလှိုက်လှဲစွာကြိုဆိုပါသည်။</string>
-    <string name="welcome_description">Proactiview သည် သင့်အား Gemini 4 Live သို့ ချိတ်ဆက်ပေးသည်။ Proactive Video ဖြင့် Gemini သည် မေးခွန်းမမေးရသေးသော်လည်း ကင်မရာမြင်ကွင်းတွင် အသုံးဝင်သောပြောင်းလဲမှုတစ်ခုကို သတိပြုမိသည့်အခါ စကားပြောနိုင်သည်။ စတင်ရန် သင်၏ Gemini API သော့ကို ထည့်ပါ။</string>
+    <string name="welcome_description">Gemini 4 Live သို့မဟုတ် GPT-Live-1.2 နှင့် တိုက်ရိုက်စကားပြောပြီး ကင်မရာမြင်ရသည့်အရာ၏ ဖော်ပြချက်ကို နားထောင်ပါ။</string>
     <string name="backup_heading">ဒေတာအရံ</string>
     <string name="backup_notice">သင့်စကားဝိုင်းမှတ်တမ်းနှင့် အက်ပ်ဆက်တင်များပါရှိသော ဖိုင်တစ်ဖိုင်ကို တင်သွင်းနိုင်ပြီး ထုတ်ယူနိုင်သည်။</string>
     <string name="backup_import">မှတ်တမ်းနှင့် ဆက်တင်များကို တင်သွင်းပါ။</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">ဘာထူးသလဲ</string>
     <string name="whats_new_version">{0} တွင် ဘာအသစ်များ ရှိပါသနည်း။</string>
     <string name="help_voice_examples">“ဒီခေါ်ဆိုမှုကို အဆုံးသတ်ပါ။”&#10;"အခု ဓာတ်ပုံရိုက်။"&#10;"ကျွန်တော့်မျက်နှာတစ်ခုလုံး ဘောင်ထဲမှာရှိနေရင် ဓာတ်ပုံရိုက်ပါ။"&#10;“စခရင်ရှော့ရိုက်ပါ။”&#10;"ဖန်သားပြင်မီးလင်းလာတဲ့အခါ ငါ့ကိုပြောပါ။"&#10;“ဒီလိုမျိုး တစ်ခုခု ဝယ်လို့ရနိုင်တဲ့ ဝဘ်ဆိုက်ကို ရှာပါ။”</string>
-    <string name="release_notes">မူလမော်ဒယ်အဖြစ် Gemini 4 Live သို့မဟုတ် GPT-Live-1.2 ကို ရွေးပါ။ API ကီးနှစ်ခုစလုံးကို သိမ်းထားနိုင်ပြီး GPT-Live အသံ 48 မျိုး၏ နမူနာများကို နားထောင်နိုင်ပါသည်။&#10;&#10;ကီးနှစ်ခုစလုံးကို သိမ်းထားလျှင် စကားပြောနေစဉ် မော်ဒယ်ပြောင်းနိုင်ပါသည်။ အသုံးပြုမှုကန့်သတ်ချက် ပြည့်သွားလျှင် Proactiview က အခြားမော်ဒယ်ကို စမ်းသုံးပါမည်။ ထုတ်ယူသည့်ဖိုင်တွင် ကီးနှစ်ခုစလုံးကို ထည့်နိုင်ပါသည်။</string>
+    <string name="release_notes">ကီးနှစ်ခုစလုံးကို သိမ်းထားလျှင် စကားပြောနေစဉ် မော်ဒယ်ပြောင်းနိုင်ပါသည်။&#10;&#10;လက်ရှိဝန်ဆောင်မှုပေးသူ၏ API ခရက်ဒစ် ကုန်သွားလျှင် Proactiview က အခြားမော်ဒယ်သို့ အလိုအလျောက် ပြောင်းသည်။</string>
     <string name="call_message">Gemini သို့ စာတိုပေးပို့ပါ။</string>
     <string name="call_message_send">ပို့ပါ။</string>
     <string name="call_message_error">မက်ဆေ့ချ် မပို့နိုင်ခဲ့ပါ။</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">မော်ဒယ်ပြောင်းရန်</string>
     <string name="model_switched">မော်ဒယ်ကို ပြောင်းပြီးပါပြီ</string>
     <string name="allow_openai_search">OpenAI Search ကို ခွင့်ပြုပါ။</string>
-    <string name="release_notes_windows">ဆက်တင်ရှိ ခလုတ်များကို Enter သို့မဟုတ် Space ဖြင့် အသုံးပြုပါ။ ယာယီရပ်ရန် ဖြတ်လမ်းကို ထပ်နှိပ်လျှင် မိုက်ခရိုဖုန်းနှင့် ဗီဒီယိုက ယခင်အခြေအနေသို့ ပြန်ရောက်ပါမည်။</string>
 </resources>

@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Kellem lil Gemini u ħalliha tiddeskrivi bidliet utli fil-veduta tal-kamera.</string>
     <string name="start_call">Ibda konversazzjoni</string>
-    <string name="shortcut_short">Kellem lil Gemini</string>
+    <string name="shortcut_short">Ibda konversazzjoni</string>
     <string name="settings">Settings</string>
     <string name="voice_heading">Assistent vuċi</string>
     <string name="voice_button">Agħżel il-vuċi (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Settings salvati.</string>
     <string name="settings_save_error">Ma setgħetx tissejvja s-settings.</string>
     <string name="welcome_title">Merħba għal Proactiview</string>
-    <string name="welcome_description">Proactiview jgħaqqek ma\' Gemini 4 Live. Bil-Vidjo Proattiv, Gemini jista \'jitkellem meta jinnota bidla utli fil-veduta tal-kamera anki jekk ma staqsejtx mistoqsija. Daħħal iċ-ċavetta Gemini API tiegħek biex tibda.</string>
+    <string name="welcome_description">Tkellem direttament ma’ Gemini 4 Live jew GPT-Live-1.2 u isma’ deskrizzjonijiet ta’ dak li tara l-kamera.</string>
     <string name="backup_heading">Backup tad-dejta</string>
     <string name="backup_notice">Tista\' timporta u tesporta fajl li jkun fih l-istorja tal-konversazzjoni u s-settings tal-app tiegħek.</string>
     <string name="backup_import">Storja ta \'importazzjoni u settings</string>

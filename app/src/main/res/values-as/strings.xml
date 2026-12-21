@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini ৰ সৈতে কথা পাতক আৰু ইয়াক কেমেৰা দৃশ্যত উপযোগী পৰিবৰ্তনসমূহ বৰ্ণনা কৰিবলৈ দিয়ক।</string>
     <string name="start_call">কথা-বতৰা আৰম্ভ কৰক</string>
-    <string name="shortcut_short">Gemini ৰ সৈতে কথা পাতক</string>
+    <string name="shortcut_short">কথা-বতৰা আৰম্ভ কৰক</string>
     <string name="settings">ছেটিংছ</string>
     <string name="voice_heading">সহকাৰী কণ্ঠ</string>
     <string name="voice_button">কণ্ঠ বাছক (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">ছেটিংছ সংৰক্ষণ কৰা হৈছে।</string>
     <string name="settings_save_error">ছেটিংছ সংৰক্ষণ কৰিব পৰা নগ\'ল।</string>
     <string name="welcome_title">Proactiview লৈ আপোনাক স্বাগতম</string>
-    <string name="welcome_description">Proactiview এ আপোনাক Gemini 4 Live ৰ সৈতে সংযোগ কৰে। Proactive Video ৰ সৈতে, Gemini এ কথা ক’ব পাৰে যেতিয়া ই কেমেৰাৰ দৃশ্যত এটা উপযোগী পৰিৱৰ্তন লক্ষ্য কৰে যদিও আপুনি কোনো প্ৰশ্ন কৰা নাই। আৰম্ভ কৰিবলে আপোনাৰ Gemini API কি\' সুমুৱাওক।</string>
+    <string name="welcome_description">Gemini 4 Live বা GPT-Live-1.2ৰ সৈতে পোনপটীয়াকৈ কথা পাতক আৰু কেমেৰাই দেখা বস্তুৰ বৰ্ণনা শুনক।</string>
     <string name="backup_heading">ডাটা বেকআপ</string>
     <string name="backup_notice">আপুনি আপোনাৰ কথোপকথনৰ ইতিহাস আৰু এপ ছেটিংছ থকা এটা ফাইল আমদানি আৰু ৰপ্তানি কৰিব পাৰে।</string>
     <string name="backup_import">ইতিহাস আৰু সংহতিসমূহ আমদানি কৰক</string>

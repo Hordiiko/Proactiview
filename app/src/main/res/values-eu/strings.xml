@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Hitz egin Gemini-rekin eta utzi kameraren ikuspegian aldaketa erabilgarriak deskribatzen.</string>
     <string name="start_call">Hasi elkarrizketa</string>
-    <string name="shortcut_short">Hitz egin Gemini-rekin</string>
+    <string name="shortcut_short">Hasi elkarrizketa</string>
     <string name="settings">Ezarpenak</string>
     <string name="voice_heading">Laguntzailearen ahotsa</string>
     <string name="voice_button">Aukeratu ahotsa (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Ezarpenak gorde dira.</string>
     <string name="settings_save_error">Ezin izan dira gorde ezarpenak.</string>
     <string name="welcome_title">Ongi etorri Proactiview-ra</string>
-    <string name="welcome_description">Proactiview Gemini 4 Live-ra konektatzen zaitu. Proactive Video-rekin, Gemini-k hitz egin dezake kameraren ikuspegian aldaketa erabilgarria ikusten duenean, galderarik egin ez baduzu ere. Idatzi zure Gemini API gakoa hasteko.</string>
+    <string name="welcome_description">Hitz egin zuzenean Gemini 4 Live edo GPT-Live-1.2-rekin eta entzun kamerak ikusten duenaren deskribapena.</string>
     <string name="backup_heading">Datuen babeskopia</string>
     <string name="backup_notice">Zure elkarrizketen historia eta aplikazioaren ezarpenak dituen fitxategi bat inportatu eta esportatu dezakezu.</string>
     <string name="backup_import">Inportatu historia eta ezarpenak</string>

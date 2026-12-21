@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Labhair le Gemini agus lig dó cur síos ar athruithe úsáideacha i radharc an cheamara.</string>
     <string name="start_call">Tosaigh comhrá</string>
-    <string name="shortcut_short">Labhair le Gemini</string>
+    <string name="shortcut_short">Tosaigh comhrá</string>
     <string name="settings">Socruithe</string>
     <string name="voice_heading">Guth cúntóir</string>
     <string name="voice_button">Roghnaigh guth ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Sábháladh guth Assistant.</string>
     <string name="settings_saved">Socruithe sábháilte.</string>
     <string name="welcome_title">Fáilte go dtí Proactiview</string>
-    <string name="welcome_description">Nascann Proactiview tú le Gemini 4 Live. Le Físeán Réamhghníomhach, is féidir le Gemini labhairt nuair a thugann sé athrú úsáideach ar radharc an cheamara faoi deara fiú mura bhfuil ceist curtha agat. Cuir isteach d'eochair Gemini API chun tús a chur leis.</string>
+    <string name="welcome_description">Labhair beo le Gemini 4 Live nó GPT-Live-1.2 agus éist le cur síos ar a bhfeiceann an ceamara.</string>
     <string name="backup_heading">Cúltaca sonraí</string>
     <string name="backup_notice">Is féidir leat comhad a allmhairiú agus a onnmhairiú ina bhfuil do stair chomhrá agus socruithe aipe.</string>
     <string name="backup_import">Iompórtáil stair agus socruithe</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Cad atá nua</string>
     <string name="whats_new_version">Cad atá nua i {0}</string>
     <string name="help_voice_examples">“Cuir deireadh leis an nglao seo.”&#10;“Glac grianghraf anois.”&#10;"Glac grianghraf nuair atá m'aghaidh iomlán sa fhráma."&#10;“Tóg seat scáileáin.”&#10;"Inis dom nuair a lasann an scáileán."&#10;“Cuardaigh an gréasán áit ar féidir liom rud éigin mar seo a cheannach.”</string>
-    <string name="release_notes">Roghnaigh Gemini 4 Live nó GPT-Live-1.2 mar an tsamhail réamhshocraithe. Is féidir an dá eochair API a shábháil agus éisteacht le samplaí de 48 guth GPT-Live.&#10;&#10;Má shábhálann tú an dá eochair, is féidir an tsamhail a athrú le linn comhrá. Bainfidh Proactiview triail as an tsamhail eile má shroichtear an teorainn úsáide. Is féidir an dá eochair a chur san áireamh in easpórtáil.</string>
+    <string name="release_notes">Má shábhálann tú an dá eochair, is féidir an tsamhail a athrú le linn comhrá.&#10;&#10;Nuair a ídítear creidmheas API an tsoláthraí reatha, aistríonn Proactiview go huathoibríoch chuig an tsamhail eile.</string>
     <string name="call_message">Teachtaireacht chuig Gemini</string>
     <string name="call_message_send">Seol</string>
     <string name="call_message_error">Níorbh fhéidir an teachtaireacht a sheoladh.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Athraigh an tsamhail</string>
     <string name="model_switched">Athraíodh an tsamhail</string>
     <string name="allow_openai_search">Ceadaigh Cuardach OpenAI</string>
-    <string name="release_notes_windows">Úsáid Enter nó Spás chun cnaipí na Socruithe a ghníomhachtú. Brúigh aicearra an tsosa arís chun micreafón agus físeán a chur ar ais mar a bhí.</string>
 </resources>

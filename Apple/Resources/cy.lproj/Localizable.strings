@@ -171,5 +171,5 @@
 "openai_api_key" = "Allwedd API (OpenAI)";
 "settings.key_use" = "Defnyddio’r allwedd hon";
 "call.options" = "Mwy o reolaethau sgwrs";
-"release_notes" = "Dewiswch Gemini 4 Live neu GPT-Live-1.2 fel y model diofyn. Gallwch gadw'r ddwy allwedd API a gwrando ar samplau o 48 o leisiau GPT-Live.\n\nAr ôl cadw'r ddwy allwedd, gallwch newid model yn ystod sgwrs. Pan gyrhaeddir y terfyn defnydd, bydd Proactiview yn rhoi cynnig ar y model arall. Gall y ffeil allforio gynnwys y ddwy allwedd.";
-"release_notes_apple" = "Mae enwau botymau'r trawsgrifiad byw yr un fath ag ar Android. Mae'r Gosodiadau yn dangos y fersiwn sydd wedi'i gosod.";
+"release_notes" = "Ar ôl cadw'r ddwy allwedd, gallwch newid model yn ystod sgwrs.\n\nPan ddaw credyd API y darparwr presennol i ben, bydd Proactiview yn newid i'r model arall yn awtomatig.";
+"welcome.description" = "Sgwrsiwch yn fyw â Gemini 4 Live neu GPT-Live-1.2 a gwrandewch ar ddisgrifiadau o'r hyn y mae'r camera'n ei weld.";

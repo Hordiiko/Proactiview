@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Zungumza na Gemini na iruhusu ieleze mabadiliko muhimu katika mwonekano wa kamera.</string>
     <string name="start_call">Anza mazungumzo</string>
-    <string name="shortcut_short">Ongea na Gemini</string>
+    <string name="shortcut_short">Anza mazungumzo</string>
     <string name="settings">Mipangilio</string>
     <string name="voice_heading">Sauti ya msaidizi</string>
     <string name="voice_button">Chagua sauti (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Mipangilio imehifadhiwa.</string>
     <string name="settings_save_error">Haikuweza kuhifadhi mipangilio.</string>
     <string name="welcome_title">Karibu na Proactiview</string>
-    <string name="welcome_description">Proactiview inakuunganisha kwa Gemini 4 Live. Kwa Video Inayotumika, Gemini inaweza kuzungumza inapogundua mabadiliko muhimu katika mwonekano wa kamera hata kama hujauliza swali. Ingiza ufunguo wako wa Gemini API ili kuanza.</string>
+    <string name="welcome_description">Zungumza moja kwa moja na Gemini 4 Live au GPT-Live-1.2 na usikilize maelezo ya kile kamera inachoona.</string>
     <string name="backup_heading">Hifadhi nakala ya data</string>
     <string name="backup_notice">Unaweza kuleta na kuhamisha faili iliyo na historia ya mazungumzo yako na mipangilio ya programu.</string>
     <string name="backup_import">Ingiza historia na mipangilio</string>

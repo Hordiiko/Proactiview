@@ -192,5 +192,5 @@
 "openai_api_key" = "Klucz API (OpenAI)";
 "settings.key_use" = "Użyj tego klucza";
 "call.options" = "Więcej opcji sterowania rozmową";
-"release_notes" = "Wybierz Gemini 4 Live albo GPT-Live-1.2 jako domyślny model. Możesz zapisać oba klucze API i odsłuchać próbki 48 głosów GPT-Live.\n\nGdy zapiszesz oba klucze, możesz przełączyć model w trakcie rozmowy. Po wyczerpaniu limitu Proactiview spróbuje użyć drugiego modelu. Do eksportu możesz dołączyć oba klucze.";
-"release_notes_apple" = "Przyciski transkrypcji na żywo mają takie same nazwy jak na Androidzie. W ustawieniach jest widoczna zainstalowana wersja aplikacji.";
+"release_notes" = "Jeśli zapiszesz oba klucze API, możesz ręcznie przełączać się między Gemini 4 Live i GPT-Live-1.2 w trakcie rozmowy.\n\nGdy skończą się środki na koncie API aktywnego dostawcy, Proactiview automatycznie przełączy rozmowę na drugi model.";
+"welcome.description" = "Rozmawiaj na żywo z Gemini 4 Live lub GPT-Live-1.2 i słuchaj opisów tego, co widzi kamera. Dzięki Proactive Video Gemini może samodzielnie opisać istotną zmianę w obrazie, nawet gdy o nic nie pytasz.";

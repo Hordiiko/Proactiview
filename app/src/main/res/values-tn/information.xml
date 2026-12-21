@@ -11,7 +11,7 @@
     <string name="help_voice">Ditaelo tsa lentswe ka nako ya mogala</string>
     <string name="help_voice_examples">“Fedisa pitso ena.”\n“Tsaya senepe jaanong.”\n“Tsaya senepe fa sefatlhego sa me sotlhe se le mo foreimeng.”\n“Tsaya senepe sa sekerini.”\n“Mpolelele gore sekerini se bonesa leng.”\n“Batla mo webong gore nka reka kae sengwe se se tshwanang le seno.”</string>
     <string name="help_voice_light">“Tobetsa lebone.”\n“Tima lebone.”</string>
-    <string name="release_notes">Tlhopha Gemini 4 Live kgotsa GPT-Live-1.2 go nna sekao sa tlwaelo. O ka boloka dilotlolo tsa API ka bobedi mme wa reetsa disampole tsa mantswe a le 48 a GPT-Live.\n\nFa dilotlolo ka bobedi di bolokilwe, o ka fetola sekao fa o ntse o bua. Fa selekanyo sa tiriso se fitlheletswe, Proactiview e leka sekao se sengwe. O ka akaretsa dilotlolo ka bobedi mo faeleng e e romelwang kwa ntle.</string>
+    <string name="release_notes">Fa dilotlolo ka bobedi di bolokilwe, o ka fetola sekao fa o ntse o bua.\n\nFa sekoloto sa API sa motlamedi wa jaanong se fela, Proactiview e fetogela mo sekaong se sengwe ka boyone.</string>
     <string name="call_message_open">Kwala molaetsa</string>
     <string name="call_message">Molaetsa go Gemini</string>
     <string name="call_message_send">Romela</string>

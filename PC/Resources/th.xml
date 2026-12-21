@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">พูดคุยกับ Gemini และปล่อยให้มันอธิบายการเปลี่ยนแปลงที่เป็นประโยชน์ในมุมมองกล้อง</string>
     <string name="start_call">เริ่มการสนทนา</string>
-    <string name="shortcut_short">คุยกับ Gemini</string>
+    <string name="shortcut_short">เริ่มการสนทนา</string>
     <string name="settings">การตั้งค่า</string>
     <string name="voice_heading">เสียงผู้ช่วย</string>
     <string name="voice_button">เลือกเสียง ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">บันทึกเสียงของผู้ช่วยแล้ว</string>
     <string name="settings_saved">บันทึกการตั้งค่าแล้ว</string>
     <string name="welcome_title">ยินดีต้อนรับสู่ Proactiview</string>
-    <string name="welcome_description">Proactiview เชื่อมต่อคุณกับ Gemini 4 Live ด้วย Proactive Video ทำให้ Gemini สามารถพูดได้เมื่อสังเกตเห็นการเปลี่ยนแปลงที่เป็นประโยชน์ในมุมมองกล้อง แม้ว่าคุณจะไม่ได้ถามคำถามก็ตาม ป้อนรหัส Gemini API ของคุณเพื่อเริ่มต้น</string>
+    <string name="welcome_description">สนทนาสดกับ Gemini 4 Live หรือ GPT-Live-1.2 และฟังคำบรรยายสิ่งที่กล้องมองเห็น</string>
     <string name="backup_heading">การสำรองข้อมูล</string>
     <string name="backup_notice">คุณสามารถนำเข้าและส่งออกไฟล์ที่มีประวัติการสนทนาและการตั้งค่าแอปของคุณได้</string>
     <string name="backup_import">ประวัติการนำเข้าและการตั้งค่า</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">มีอะไรใหม่</string>
     <string name="whats_new_version">มีอะไรใหม่ใน {0}</string>
     <string name="help_voice_examples">“วางสายนี้”&#10;“ถ่ายรูปตอนนี้เลย”&#10;“ถ่ายภาพโดยที่ใบหน้าของฉันอยู่ในกรอบทั้งหมด”&#10;“จับภาพหน้าจอ”&#10;“บอกฉันเมื่อหน้าจอสว่างขึ้น”&#10;“ค้นหาเว็บว่าฉันสามารถซื้อของแบบนี้ได้ที่ไหน”</string>
-    <string name="release_notes">เลือก Gemini 4 Live หรือ GPT-Live-1.2 เป็นโมเดลเริ่มต้น คุณบันทึกคีย์ API ได้ทั้งสองคีย์และฟังตัวอย่างเสียง GPT-Live ได้ 48 เสียง&#10;&#10;เมื่อบันทึกคีย์ทั้งสองแล้ว คุณสามารถสลับโมเดลระหว่างสนทนาได้ เมื่อถึงขีดจำกัดการใช้งาน Proactiview จะลองใช้โมเดลอีกตัว คุณสามารถรวมทั้งสองคีย์ไว้ในไฟล์ส่งออกได้</string>
+    <string name="release_notes">เมื่อบันทึกคีย์ API ทั้งสองแล้ว คุณสามารถสลับโมเดลระหว่างสนทนาได้&#10;&#10;เมื่อเครดิต API ของผู้ให้บริการปัจจุบันหมด Proactiview จะสลับไปอีกโมเดลโดยอัตโนมัติ</string>
     <string name="call_message">ข้อความถึง Gemini</string>
     <string name="call_message_send">ส่ง</string>
     <string name="call_message_error">ไม่สามารถส่งข้อความได้</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">สลับโมเดล</string>
     <string name="model_switched">สลับโมเดลแล้ว</string>
     <string name="allow_openai_search">อนุญาตการค้นหาของ OpenAI</string>
-    <string name="release_notes_windows">ใช้ Enter หรือ Space เพื่อกดปุ่มในการตั้งค่า กดปุ่มลัดสำหรับพักอีกครั้งเพื่อคืนสถานะไมโครโฟนและวิดีโอเป็นแบบเดิม</string>
 </resources>

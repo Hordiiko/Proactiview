@@ -1,1 +1,1 @@
-Proactiview obsługuje Gemini 4 Live i GPT-Live-1.2. Dodaj oba klucze API i wybierz domyślny model. Przełącz model w trakcie rozmowy lub pozwól aplikacji zmienić go po wyczerpaniu limitu. W ustawieniach znajdziesz wybór głosu z próbkami oraz eksport obu kluczy.
+Zapisz oba klucze API, aby ręcznie przełączać się między Gemini 4 Live i GPT-Live-1.2 w trakcie rozmowy. Gdy skończą się środki na koncie API aktywnego dostawcy, Proactiview automatycznie przełączy rozmowę na drugi model. Na ekran powitalny wrócił opis aplikacji. Skrót w launcherze nazywa się „Rozpocznij rozmowę”.

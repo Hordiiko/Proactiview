@@ -11,7 +11,7 @@
     <string name="help_voice">Litaelo tsa lentsoe nakong ea mohala</string>
     <string name="help_voice_examples">\"Khaola mohala ona.\"\n\"Nka senepe hona joale.\"\n\"Nka senepe ha sefahleho sa ka kaofela se le foreiming.\"\n\"Nka skrini.\"\n\"Mpolelle ha skrine e khantša.\"\n“Batla tepong moo nka rekang ntho e kang ena.”</string>
     <string name="help_voice_light">“Laeta toche.”\n“Tima toche.”</string>
-    <string name="release_notes">Khetha Gemini 4 Live kapa GPT-Live-1.2 e le mofuta oa kamehla. U ka boloka linotlolo tsa API ka bobeli ’me ua mamela mehlala ea mantsoe a 48 a GPT-Live.\n\nHa linotlolo ka bobeli li bolokiloe, u ka fetola mofuta nakong ea moqoqo. Ha moeli oa tšebeliso o fihletsoe, Proactiview e leka mofuta o mong. U ka kenyelletsa linotlolo ka bobeli faeleng e romelloang kantle.</string>
+    <string name="release_notes">Ha linotlolo ka bobeli li bolokiloe, u ka fetola mofuta nakong ea moqoqo.\n\nHa mokitlane oa API ho mofani oa hona joale o fela, Proactiview e fetohela mofuteng o mong ka bo eona.</string>
     <string name="call_message_open">Ngola molaetsa</string>
     <string name="call_message">Molaetsa ho Gemini</string>
     <string name="call_message_send">Romela</string>

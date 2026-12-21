@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Makipag-usap sa Gemini at hayaan itong ilarawan ang mga kapaki-pakinabang na pagbabago sa view ng camera.</string>
     <string name="start_call">Simulan ang pag-uusap</string>
-    <string name="shortcut_short">Makipag-usap sa Gemini</string>
+    <string name="shortcut_short">Simulan ang pag-uusap</string>
     <string name="settings">Mga setting</string>
     <string name="voice_heading">Boses ng assistant</string>
     <string name="voice_button">Pumili ng boses ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Na-save ang boses ng Assistant.</string>
     <string name="settings_saved">Na-save ang mga setting.</string>
     <string name="welcome_title">Maligayang pagdating sa Proactiview</string>
-    <string name="welcome_description">Ikinokonekta ka ng Proactiview sa Gemini 4 Live. Sa Proactive Video, makakapagsalita ang Gemini kapag may napansin itong kapaki-pakinabang na pagbabago sa view ng camera kahit na hindi ka pa nagtanong. Ilagay ang iyong Gemini API key upang makapagsimula.</string>
+    <string name="welcome_description">Makipag-usap nang live sa Gemini 4 Live o GPT-Live-1.2 at pakinggan ang paglalarawan ng nakikita ng camera.</string>
     <string name="backup_heading">Pag-backup ng data</string>
     <string name="backup_notice">Maaari kang mag-import at mag-export ng file na naglalaman ng iyong history ng pag-uusap at mga setting ng app.</string>
     <string name="backup_import">Mag-import ng kasaysayan at mga setting</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Ano ang bago</string>
     <string name="whats_new_version">Ano ang bago sa {0}</string>
     <string name="help_voice_examples">"Tapusin mo ang tawag na ito."&#10;"Kumuha ng litrato ngayon."&#10;"Kumuha ng larawan kapag ang buong mukha ko ay nasa frame."&#10;"Kumuha ng screenshot."&#10;"Sabihin mo sa akin kapag umilaw ang screen."&#10;"Hanapin sa web kung saan ako makakabili ng ganito."</string>
-    <string name="release_notes">Piliin ang Gemini 4 Live o GPT-Live-1.2 bilang default na modelo. Maaari mong i-save ang parehong API key at pakinggan ang mga sample ng 48 boses ng GPT-Live.&#10;&#10;Kapag naka-save ang parehong key, maaari kang magpalit ng modelo habang nakikipag-usap. Susubukan ng Proactiview ang kabilang modelo kapag naabot ang limitasyon sa paggamit. Maaaring isama ang parehong key sa ine-export na file.</string>
+    <string name="release_notes">Kapag naka-save ang parehong key, maaari kang magpalit ng modelo habang nakikipag-usap.&#10;&#10;Kapag naubos ang API credit ng aktibong provider, awtomatikong lilipat ang Proactiview sa kabilang modelo.</string>
     <string name="call_message">Mensahe sa Gemini</string>
     <string name="call_message_send">Ipadala</string>
     <string name="call_message_error">Hindi maipadala ang mensahe.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Palitan ang modelo</string>
     <string name="model_switched">Pinalitan ang modelo</string>
     <string name="allow_openai_search">Payagan ang OpenAI Search</string>
-    <string name="release_notes_windows">Gamitin ang Enter o Space sa mga button sa Mga Setting. Pindutin ulit ang shortcut sa pag-pause para ibalik ang dating estado ng mikropono at video.</string>
 </resources>

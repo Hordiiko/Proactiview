@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Flisni me Gemini dhe lëreni të përshkruajë ndryshime të dobishme në pamjen e kamerës.</string>
     <string name="start_call">Filloni bisedën</string>
-    <string name="shortcut_short">Bisedoni me Gemini</string>
+    <string name="shortcut_short">Filloni bisedën</string>
     <string name="settings">Cilësimet</string>
     <string name="voice_heading">Zëri i asistentit</string>
     <string name="voice_button">Zgjidh zërin ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Zëri i "Asistentit" u ruajt.</string>
     <string name="settings_saved">Cilësimet u ruajtën.</string>
     <string name="welcome_title">Mirë se vini në Proactiview</string>
-    <string name="welcome_description">Proactiview ju lidh me Gemini 4 Live. Me Video Proaktive, Gemini mund të flasë kur vëren një ndryshim të dobishëm në pamjen e kamerës edhe nëse nuk keni bërë një pyetje. Futni çelësin tuaj Gemini API për të filluar.</string>
+    <string name="welcome_description">Bisedo në kohë reale me Gemini 4 Live ose GPT-Live-1.2 dhe dëgjo përshkrime të asaj që sheh kamera.</string>
     <string name="backup_heading">Rezervimi i të dhënave</string>
     <string name="backup_notice">Mund të importoni dhe eksportoni një skedar që përmban historikun tuaj të bisedave dhe cilësimet e aplikacionit.</string>
     <string name="backup_import">Historiku dhe cilësimet e importit</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Çfarë ka të re</string>
     <string name="whats_new_version">Çfarë ka të re në {0}</string>
     <string name="help_voice_examples">"Përfundoni këtë telefonatë."&#10;"Bëni një foto tani."&#10;"Bëni një foto kur e gjithë fytyra ime është në kornizë."&#10;"Bëni një pamje nga ekrani."&#10;"Më thuaj kur të ndizet ekrani."&#10;"Kërko në ueb se ku mund të blej diçka të tillë."</string>
-    <string name="release_notes">Zgjidh Gemini 4 Live ose GPT-Live-1.2 si model të parazgjedhur. Mund t’i ruash të dy çelësat API dhe të dëgjosh mostra të 48 zërave të GPT-Live.&#10;&#10;Kur të dy çelësat janë ruajtur, mund të ndërrosh model gjatë bisedës. Kur arrihet kufiri i përdorimit, Proactiview provon modelin tjetër. Skedari i eksportuar mund t’i përfshijë të dy çelësat.</string>
+    <string name="release_notes">Kur të dy çelësat janë ruajtur, mund të ndërrosh model gjatë bisedës.&#10;&#10;Kur mbaron krediti i API-së te ofruesi aktiv, Proactiview kalon automatikisht te modeli tjetër.</string>
     <string name="call_message">Mesazh Gemini</string>
     <string name="call_message_send">Dërgo</string>
     <string name="call_message_error">Mesazhi nuk mund të dërgohej.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Ndërro modelin</string>
     <string name="model_switched">Modeli u ndërrua</string>
     <string name="allow_openai_search">Lejo Kërkimin në OpenAI</string>
-    <string name="release_notes_windows">Përdor Enter ose tastin e hapësirës për të aktivizuar butonat te Cilësimet. Shtyp përsëri shkurtoren e pauzës për të rikthyer gjendjen e mëparshme të mikrofonit dhe videos.</string>
 </resources>

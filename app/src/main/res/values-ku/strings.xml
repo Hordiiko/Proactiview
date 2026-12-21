@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Bi Gemini re bipeyivin û bihêlin ku ew di dîmena kamerayê de guhertinên kêrhatî diyar bike.</string>
     <string name="start_call">Gotûbêjê dest pê bikin</string>
-    <string name="shortcut_short">Bi Gemini re bipeyivin</string>
+    <string name="shortcut_short">Gotûbêjê dest pê bikin</string>
     <string name="settings">Settings</string>
     <string name="voice_heading">Dengê alîkar</string>
     <string name="voice_button">Deng hilbijêre (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Mîhengên xilas kirin.</string>
     <string name="settings_save_error">Nekarî mîhengan hilîne.</string>
     <string name="welcome_title">Bi xêr hatî Proactiview</string>
-    <string name="welcome_description">Proactiview we bi Gemini 4 Live ve girêdide. Bi Vîdyoya Proaktîf re, Gemini dikare biaxive dema ku di dîmena kamerayê de guheztinek bikêr dibîne jî heke we pirsek nekiriye. Bişkojka Gemini API-a xwe binivîse ku hûn dest pê bikin.</string>
+    <string name="welcome_description">Bi Gemini 4 Live an GPT-Live-1.2 re zindî biaxive û guhdarî ravekirina tiştên ku kamera dibîne bike.</string>
     <string name="backup_heading">Backup Data</string>
     <string name="backup_notice">Hûn dikarin pelek ku dîroka danûstendina we û mîhengên sepanê vedihewîne têxin û derxînin.</string>
     <string name="backup_import">Dîrok û mîhengan Import</string>

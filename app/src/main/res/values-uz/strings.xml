@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini bilan gaplashing va u kamera ko\'rinishidagi foydali o\'zgarishlarni tasvirlashiga ruxsat bering.</string>
     <string name="start_call">Suhbatni boshlang</string>
-    <string name="shortcut_short">Gemini bilan gaplashing</string>
+    <string name="shortcut_short">Suhbatni boshlang</string>
     <string name="settings">Sozlamalar</string>
     <string name="voice_heading">Yordamchi ovozi</string>
     <string name="voice_button">Ovozni tanlang (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Sozlamalar saqlandi.</string>
     <string name="settings_save_error">Sozlamalarni saqlab bo‘lmadi.</string>
     <string name="welcome_title">Proactiview ga xush kelibsiz</string>
-    <string name="welcome_description">Proactiview sizni Gemini 4 Live ga ulaydi. Proactive Video yordamida Gemini siz savol bermagan bo\'lsangiz ham kamera ko\'rinishidagi foydali o\'zgarishlarni sezganda gapira oladi. Boshlash uchun Gemini API kalitingizni kiriting.</string>
+    <string name="welcome_description">Gemini 4 Live yoki GPT-Live-1.2 bilan jonli suhbatlashing va kamera koʻrayotgan narsalar tavsifini tinglang.</string>
     <string name="backup_heading">Ma\'lumotlarni zaxiralash</string>
     <string name="backup_notice">Siz suhbatlar tarixi va ilova sozlamalarini o\'z ichiga olgan faylni import qilishingiz va eksport qilishingiz mumkin.</string>
     <string name="backup_import">Import tarixi va sozlamalari</string>

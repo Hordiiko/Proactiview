@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Μιλήστε με το Gemini και αφήστε το να σας περιγράψει χρήσιμες αλλαγές στην προβολή της κάμερας.</string>
     <string name="start_call">Ξεκινήστε τη συνομιλία</string>
-    <string name="shortcut_short">Μιλήστε με τον Gemini</string>
+    <string name="shortcut_short">Ξεκινήστε τη συνομιλία</string>
     <string name="settings">Ρυθμίσεις</string>
     <string name="voice_heading">Βοηθητική φωνή</string>
     <string name="voice_button">Επιλέξτε φωνή ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Η φωνή του βοηθού αποθηκεύτηκε.</string>
     <string name="settings_saved">Οι ρυθμίσεις αποθηκεύτηκαν.</string>
     <string name="welcome_title">Καλώς ήρθατε στο Proactiview</string>
-    <string name="welcome_description">Το Proactiview σας συνδέει με το Gemini 4 Live. Με το Proactive Video, το Gemini μπορεί να μιλήσει όταν παρατηρήσει μια χρήσιμη αλλαγή στην προβολή της κάμερας, ακόμα κι αν δεν έχετε κάνει κάποια ερώτηση. Εισαγάγετε το κλειδί Gemini API για να ξεκινήσετε.</string>
+    <string name="welcome_description">Μιλήστε ζωντανά με το Gemini 4 Live ή το GPT-Live-1.2 και ακούστε περιγραφές για όσα βλέπει η κάμερα.</string>
     <string name="backup_heading">Δημιουργία αντιγράφων ασφαλείας δεδομένων</string>
     <string name="backup_notice">Μπορείτε να εισαγάγετε και να εξαγάγετε ένα αρχείο που περιέχει το ιστορικό συνομιλιών και τις ρυθμίσεις της εφαρμογής σας.</string>
     <string name="backup_import">Εισαγωγή ιστορικού και ρυθμίσεων</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Τι νέο υπάρχει</string>
     <string name="whats_new_version">Τι νέο υπάρχει στο {0}</string>
     <string name="help_voice_examples">«Τερμάτισε την κλήση.»&#10;«Βγάλε μια φωτογραφία τώρα.»&#10;«Βγάλε μια φωτογραφία όταν φαίνεται ολόκληρο το πρόσωπό μου στο κάδρο.»&#10;«Τράβηξε ένα στιγμιότυπο οθόνης.»&#10;«Ειδοποίησέ με όταν ανάψει η οθόνη.»&#10;«Ψάξε στο διαδίκτυο πού μπορώ να αγοράσω κάτι παρόμοιο.»</string>
-    <string name="release_notes">Επιλέξτε το Gemini 4 Live ή το GPT-Live-1.2 ως προεπιλεγμένο μοντέλο. Μπορείτε να αποθηκεύσετε και τα δύο κλειδιά API και να ακούσετε δείγματα από 48 φωνές του GPT-Live.&#10;&#10;Αφού αποθηκεύσετε και τα δύο κλειδιά, μπορείτε να αλλάζετε μοντέλο κατά τη συνομιλία. Αν εξαντληθεί το όριο χρήσης, το Proactiview δοκιμάζει το άλλο μοντέλο. Μπορείτε να συμπεριλάβετε και τα δύο κλειδιά στην εξαγωγή.</string>
+    <string name="release_notes">Αφού αποθηκεύσετε και τα δύο κλειδιά, μπορείτε να αλλάζετε μοντέλο κατά τη συνομιλία.&#10;&#10;Όταν εξαντληθεί το υπόλοιπο API του ενεργού παρόχου, το Proactiview μεταβαίνει αυτόματα στο άλλο μοντέλο.</string>
     <string name="call_message">Μήνυμα προς Gemini</string>
     <string name="call_message_send">Στέλνω</string>
     <string name="call_message_error">Δεν ήταν δυνατή η αποστολή του μηνύματος.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Αλλαγή μοντέλου</string>
     <string name="model_switched">Το μοντέλο άλλαξε</string>
     <string name="allow_openai_search">Να επιτρέπεται η Αναζήτηση OpenAI</string>
-    <string name="release_notes_windows">Ενεργοποιήστε τα κουμπιά ρυθμίσεων με Enter ή διάστημα. Πατήστε ξανά τη συντόμευση παύσης για επαναφορά της προηγούμενης κατάστασης μικροφώνου και βίντεο.</string>
 </resources>

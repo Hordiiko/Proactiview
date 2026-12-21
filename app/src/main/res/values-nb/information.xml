@@ -11,7 +11,7 @@
     <string name="help_voice">Talekommandoer under en samtale</string>
     <string name="help_voice_examples">“Avslutt samtalen.”\n“Ta et bilde nå.”\n“Ta et bilde når hele ansiktet mitt er med i bildet.”\n“Ta et skjermbilde.”\n“Si fra når skjermen lyser opp.”\n“Søk på nettet etter hvor jeg kan kjøpe noe lignende.”</string>
     <string name="help_voice_light">\"Slå på lommelykten.\"\n\"Slå av lommelykten.\"</string>
-    <string name="release_notes">Velg Gemini 4 Live eller GPT-Live-1.2 som standardmodell. Du kan lagre begge API-nøklene og lytte til prøver av 48 GPT-Live-stemmer.\n\nMed begge nøklene lagret kan du bytte modell under en samtale. Hvis bruksgrensen nås, prøver Proactiview den andre modellen. Begge nøklene kan tas med i eksporten.</string>
+    <string name="release_notes">Med begge nøklene lagret kan du bytte modell under en samtale.\n\nNår API-kreditten hos den aktive leverandøren er brukt opp, bytter Proactiview automatisk til den andre modellen.</string>
     <string name="call_message_open">Skriv en melding</string>
     <string name="call_message">Melding til Gemini</string>
     <string name="call_message_send">Sende</string>

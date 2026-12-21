@@ -147,6 +147,7 @@ private struct WelcomeView: View {
     var body: some View {
         Form {
             Section(L("app.name")) {
+                Text(L("welcome.description"))
                 Picker(L("live_model"), selection: $provider) {
                     Text("Gemini 4 Live").tag("gemini")
                     Text(OpenAiLiveTransport.name).tag("openai")
@@ -244,7 +245,6 @@ private struct WhatsNewView: View {
                 ForEach(L("release_notes").components(separatedBy: "\n\n"), id: \.self) { paragraph in
                     Text(paragraph)
                 }
-                Text(L("release_notes_apple"))
             }
         }
         .navigationTitle(L("home.whats_new"))
@@ -252,7 +252,7 @@ private struct WhatsNewView: View {
 }
 
 private var installedAppVersion: String {
-    Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "5.0"
+    Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "5.0.1"
 }
 
 private struct HomeNavigationLabel: View {

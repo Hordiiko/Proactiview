@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Gemini સાથે વાત કરો અને તેને કેમેરા વ્યૂમાં ઉપયોગી ફેરફારોનું વર્ણન કરવા દો.</string>
     <string name="start_call">વાતચીત શરૂ કરો</string>
-    <string name="shortcut_short">Gemini સાથે વાત કરો</string>
+    <string name="shortcut_short">વાતચીત શરૂ કરો</string>
     <string name="settings">સેટિંગ્સ</string>
     <string name="voice_heading">સહાયક અવાજ</string>
     <string name="voice_button">અવાજ પસંદ કરો ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">સહાયકનો અવાજ સાચવ્યો.</string>
     <string name="settings_saved">સેટિંગ્સ સાચવી.</string>
     <string name="welcome_title">Proactiview માં આપનું સ્વાગત છે</string>
-    <string name="welcome_description">Proactiview તમને Gemini 4 લાઈવ સાથે જોડે છે. પ્રોએક્ટિવ વિડિયો સાથે, Gemini જ્યારે તમે કોઈ પ્રશ્ન ન પૂછ્યો હોય તો પણ તે કેમેરા વ્યૂમાં ઉપયોગી ફેરફારની નોંધ લે ત્યારે બોલી શકે છે. પ્રારંભ કરવા માટે તમારી Gemini API કી દાખલ કરો.</string>
+    <string name="welcome_description">Gemini 4 Live અથવા GPT-Live-1.2 સાથે લાઇવ વાત કરો અને કૅમેરા જે જુએ તેનું વર્ણન સાંભળો.</string>
     <string name="backup_heading">ડેટા બેકઅપ</string>
     <string name="backup_notice">તમે તમારા વાર્તાલાપ ઇતિહાસ અને એપ્લિકેશન સેટિંગ્સ ધરાવતી ફાઇલને આયાત અને નિકાસ કરી શકો છો.</string>
     <string name="backup_import">ઇતિહાસ અને સેટિંગ્સ આયાત કરો</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">નવું શું છે</string>
     <string name="whats_new_version">{0} માં નવું શું છે</string>
     <string name="help_voice_examples">"આ કૉલ સમાપ્ત કરો."&#10;"હવે એક ફોટો લો."&#10;"જ્યારે મારો આખો ચહેરો ફ્રેમમાં હોય ત્યારે ફોટો લો."&#10;"સ્ક્રીનશોટ લો."&#10;"જ્યારે સ્ક્રીન લાઇટ થાય ત્યારે મને કહો."&#10;"હું આના જેવું કંઈક ક્યાંથી ખરીદી શકું તે માટે વેબ પર શોધો."</string>
-    <string name="release_notes">ડિફૉલ્ટ મોડલ તરીકે Gemini 4 Live અથવા GPT-Live-1.2 પસંદ કરો. તમે બંને API કી સાચવી શકો છો અને GPT-Liveના 48 અવાજોના નમૂના સાંભળી શકો છો.&#10;&#10;બંને કી સાચવ્યા પછી વાતચીત દરમિયાન મોડલ બદલી શકો છો. વપરાશ મર્યાદા પૂરી થાય ત્યારે Proactiview બીજું મોડલ અજમાવે છે. નિકાસ કરેલી ફાઇલમાં બંને કી સામેલ કરી શકાય છે.</string>
+    <string name="release_notes">બંને કી સાચવ્યા પછી વાતચીત દરમિયાન મોડલ બદલી શકો છો.&#10;&#10;હાલના પ્રદાતાની API ક્રેડિટ પૂરી થાય ત્યારે Proactiview આપમેળે બીજા મોડલ પર જાય છે.</string>
     <string name="call_message">Gemini ને સંદેશ</string>
     <string name="call_message_send">મોકલો</string>
     <string name="call_message_error">સંદેશ મોકલી શકાયો નથી.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">મોડેલ બદલો</string>
     <string name="model_switched">મોડેલ બદલાયું</string>
     <string name="allow_openai_search">OpenAI શોધને મંજૂરી આપો</string>
-    <string name="release_notes_windows">સેટિંગ્સનાં બટન Enter અથવા Space વડે સક્રિય કરો. વિરામનો શૉર્ટકટ ફરી દબાવીને માઇક્રોફોન અને વિડિયોની અગાઉની સ્થિતિ પાછી મેળવો.</string>
 </resources>

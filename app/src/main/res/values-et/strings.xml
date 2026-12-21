@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Rääkige Gemini-ga ja laske tal kirjeldada kasulikke muudatusi kaameravaates.</string>
     <string name="start_call">Alusta vestlust</string>
-    <string name="shortcut_short">Rääkige Gemini-ga</string>
+    <string name="shortcut_short">Alusta vestlust</string>
     <string name="settings">Seaded</string>
     <string name="voice_heading">Assistendi hääl</string>
     <string name="voice_button">Vali hääl (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Seaded salvestatud.</string>
     <string name="settings_save_error">Seadeid ei saanud salvestada.</string>
     <string name="welcome_title">Tere tulemast rakendusse Proactiview</string>
-    <string name="welcome_description">Proactiview ühendab teid rakendusega Gemini 4 Live. Proaktiivse video abil saab Gemini rääkida, kui märkab kaameravaates kasulikku muutust, isegi kui te pole küsimust esitanud. Alustamiseks sisestage oma Gemini API võti.</string>
+    <string name="welcome_description">Vestle reaalajas Gemini 4 Live’i või GPT-Live-1.2-ga ja kuula, mida kaamera näeb.</string>
     <string name="backup_heading">Andmete varundamine</string>
     <string name="backup_notice">Saate importida ja eksportida faili, mis sisaldab teie vestluste ajalugu ja rakenduse seadeid.</string>
     <string name="backup_import">Impordi ajalugu ja seaded</string>

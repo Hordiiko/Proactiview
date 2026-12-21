@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Hitz egin Gemini-rekin eta utzi kameraren ikuspegian aldaketa erabilgarriak deskribatzen.</string>
     <string name="start_call">Hasi elkarrizketa</string>
-    <string name="shortcut_short">Hitz egin Gemini-rekin</string>
+    <string name="shortcut_short">Hasi elkarrizketa</string>
     <string name="settings">Ezarpenak</string>
     <string name="voice_heading">Laguntzailearen ahotsa</string>
     <string name="voice_button">Aukeratu ahotsa ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Laguntzailea eginbidearen ahotsa gorde da.</string>
     <string name="settings_saved">Ezarpenak gorde dira.</string>
     <string name="welcome_title">Ongi etorri Proactiview-ra</string>
-    <string name="welcome_description">Proactiview Gemini 4 Live-ra konektatzen zaitu. Proactive Video-rekin, Gemini-k hitz egin dezake kameraren ikuspegian aldaketa erabilgarria ikusten duenean, galderarik egin ez baduzu ere. Idatzi zure Gemini API gakoa hasteko.</string>
+    <string name="welcome_description">Hitz egin zuzenean Gemini 4 Live edo GPT-Live-1.2-rekin eta entzun kamerak ikusten duenaren deskribapena.</string>
     <string name="backup_heading">Datuen babeskopia</string>
     <string name="backup_notice">Zure elkarrizketen historia eta aplikazioaren ezarpenak dituen fitxategi bat inportatu eta esportatu dezakezu.</string>
     <string name="backup_import">Inportatu historia eta ezarpenak</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Zer berri</string>
     <string name="whats_new_version">Zer berri dago {0}-n</string>
     <string name="help_voice_examples">"Amaitu dei hau".&#10;"Atera argazki bat orain".&#10;"Atera argazki bat nire aurpegi osoa markoan dagoenean".&#10;"Hartu pantaila-argazkia".&#10;"Esadazu pantaila noiz pizten den".&#10;"Bilatu sarean non erosi dezakedan horrelako zerbait".</string>
-    <string name="release_notes">Aukeratu Gemini 4 Live edo GPT-Live-1.2 eredu lehenetsi gisa. Bi API gakoak gorde eta GPT-Live-ren 48 ahotsen laginak entzun ditzakezu.&#10;&#10;Bi gakoak gordeta badituzu, elkarrizketan zehar eredua alda dezakezu. Erabilera-mugara iristean, Proactiview-k beste eredua probatzen du. Esportazioan bi gakoak sar ditzakezu.</string>
+    <string name="release_notes">Bi gakoak gordeta badituzu, elkarrizketan zehar eredua alda dezakezu.&#10;&#10;Uneko hornitzailearen API kreditua agortzen denean, Proactiview automatikoki aldatzen da beste eredura.</string>
     <string name="call_message">Gemini-ri mezua</string>
     <string name="call_message_send">Bidali</string>
     <string name="call_message_error">Ezin izan da mezua bidali.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Aldatu eredua</string>
     <string name="model_switched">Eredua aldatu da</string>
     <string name="allow_openai_search">Baimendu OpenAI Bilaketa</string>
-    <string name="release_notes_windows">Erabili Sartu edo Zuriunea ezarpenetako botoiak aktibatzeko. Sakatu berriro pausatzeko lasterbidea mikrofonoaren eta bideoaren aurreko egoera berrezartzeko.</string>
 </resources>

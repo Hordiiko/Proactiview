@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Gemini ile konuşun ve kamera görüntüsündeki yararlı değişiklikleri açıklamasını sağlayın.</string>
     <string name="start_call">Konuşmayı başlat</string>
-    <string name="shortcut_short">Gemini ile konuş</string>
+    <string name="shortcut_short">Konuşmayı başlat</string>
     <string name="settings">Ayarlar</string>
     <string name="voice_heading">Asistan sesi</string>
     <string name="voice_button">Sesi seçin ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Asistan sesi kaydedildi.</string>
     <string name="settings_saved">Ayarlar kaydedildi.</string>
     <string name="welcome_title">Proactiview'ye hoş geldiniz</string>
-    <string name="welcome_description">Proactiview sizi Gemini 4 Live'a bağlar. Proaktif Video ile Gemini, siz bir soru sormamış olsanız bile kamera görünümünde faydalı bir değişiklik fark ettiğinde konuşabilir. Başlamak için Gemini API anahtarınızı girin.</string>
+    <string name="welcome_description">Gemini 4 Live veya GPT-Live-1.2 ile canlı konuşun ve kameranın gördüklerinin açıklamasını dinleyin.</string>
     <string name="backup_heading">Veri yedekleme</string>
     <string name="backup_notice">Konuşma geçmişinizi ve uygulama ayarlarınızı içeren bir dosyayı içe ve dışa aktarabilirsiniz.</string>
     <string name="backup_import">Geçmişi ve ayarları içe aktar</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Ne var ne yok</string>
     <string name="whats_new_version">{0}'deki yenilikler</string>
     <string name="help_voice_examples">“Bu görüşmeyi bitir.”&#10;“Şimdi bir fotoğraf çek.”&#10;“Yüzümün tamamı kadraja girince fotoğraf çek.”&#10;“Ekran görüntüsü al.”&#10;“Ekran aydınlanınca bana haber ver.”&#10;“Buna benzer bir şeyi nereden alabileceğimi internette ara.”</string>
-    <string name="release_notes">Varsayılan model olarak Gemini 4 Live veya GPT-Live-1.2’yi seçin. İki API anahtarını da kaydedebilir ve 48 GPT-Live sesinin örneğini dinleyebilirsiniz.&#10;&#10;İki anahtar da kayıtlıysa görüşme sırasında model değiştirebilirsiniz. Kullanım sınırına ulaşıldığında Proactiview diğer modeli dener. Dışa aktarılan dosyaya iki anahtarı da ekleyebilirsiniz.</string>
+    <string name="release_notes">İki anahtar da kayıtlıysa görüşme sırasında model değiştirebilirsiniz.&#10;&#10;Etkin sağlayıcıdaki API bakiyesi bittiğinde Proactiview diğer modele otomatik olarak geçer.</string>
     <string name="call_message">Gemini'ye mesaj</string>
     <string name="call_message_send">Göndermek</string>
     <string name="call_message_error">Mesaj gönderilemedi.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Modeli değiştir</string>
     <string name="model_switched">Model değiştirildi</string>
     <string name="allow_openai_search">OpenAI Arama'ya izin ver</string>
-    <string name="release_notes_windows">Ayarlar’daki düğmeleri Enter veya Boşluk tuşuyla etkinleştirin. Mikrofonun ve videonun önceki durumuna dönmesi için duraklatma kısayoluna yeniden basın.</string>
 </resources>

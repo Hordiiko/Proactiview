@@ -2,7 +2,7 @@
 <resources>
     <string name="home_description">Gemini と話しながら、カメラに映る変化を説明してもらえます。</string>
     <string name="start_call">会話を始める</string>
-    <string name="shortcut_short">Gemini と話す</string>
+    <string name="shortcut_short">会話を始める</string>
     <string name="settings">設定</string>
     <string name="voice_heading">アシスタントの声</string>
     <string name="voice_button">声を選択（{0}）</string>
@@ -100,7 +100,7 @@
     <string name="voice_saved">アシスタントの音声を保存しました。</string>
     <string name="settings_saved">設定を保存しました。</string>
     <string name="welcome_title">Proactiview へようこそ</string>
-    <string name="welcome_description">Proactiview では Gemini 4 Live と会話できます。Proactive Video を使うと、質問しなくても Gemini がカメラ映像の重要な変化を説明します。Gemini API キーを入力して始めます。</string>
+    <string name="welcome_description">Gemini 4 Live または GPT-Live-1.2 とリアルタイムで会話し、カメラに映っているものの説明を音声で聞けます。</string>
     <string name="backup_heading">データのバックアップ</string>
     <string name="backup_notice">会話履歴とアプリの設定を含むファイルをインポート、エクスポートできます。</string>
     <string name="backup_import">履歴と設定をインポート</string>
@@ -163,7 +163,7 @@
     <string name="whats_new">新機能</string>
     <string name="whats_new_version">バージョン {0} の新機能</string>
     <string name="help_voice_examples">「この通話を終了して」&#10;「今すぐ写真を撮って」&#10;「私の顔全体が画面に入ったら写真を撮って」&#10;「スクリーンショットを撮って」&#10;「画面が明るくなったら教えて」&#10;「インターネットでこれと似たものが買える場所を調べて」</string>
-    <string name="release_notes">既定のモデルとして Gemini 4 Live または GPT-Live-1.2 を選べます。両方の API キーを保存でき、GPT-Live の48種類の音声サンプルを試聴できます。&#10;&#10;両方のキーを保存すると、会話中にモデルを切り替えられます。利用上限に達した場合は、Proactiview がもう一方のモデルを試します。エクスポートには両方のキーを含められます。</string>
+    <string name="release_notes">両方のキーを保存すると、会話中にモデルを切り替えられます。&#10;&#10;使用中のサービスの API クレジットがなくなると、Proactiview は自動的にもう一方のモデルに切り替えます。</string>
     <string name="call_message">Gemini へのメッセージ</string>
     <string name="call_message_send">送信</string>
     <string name="call_message_error">メッセージを送信できませんでした。</string>
@@ -182,5 +182,4 @@
     <string name="switch_model">モデルを切り替える</string>
     <string name="model_switched">モデルを切り替えました</string>
     <string name="allow_openai_search">OpenAI 検索を許可する</string>
-    <string name="release_notes_windows">設定のボタンは Enter キーまたはスペースキーで実行できます。一時停止のショートカットをもう一度押すと、マイクと映像が以前の状態に戻ります。</string>
 </resources>

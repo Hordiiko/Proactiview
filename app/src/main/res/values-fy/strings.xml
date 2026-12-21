@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Praat mei Gemini en lit it nuttige feroarings beskriuwe yn \'e kamerawerjefte.</string>
     <string name="start_call">Begjin petear</string>
-    <string name="shortcut_short">Praat mei Gemini</string>
+    <string name="shortcut_short">Begjin petear</string>
     <string name="settings">Ynstellings</string>
     <string name="voice_heading">Assistant stim</string>
     <string name="voice_button">Kies stim (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Ynstellings bewarre.</string>
     <string name="settings_save_error">Koe de ynstellings net bewarje.</string>
     <string name="welcome_title">Wolkom by Proactiview</string>
-    <string name="welcome_description">Proactiview ferbynt jo mei Gemini 4 Live. Mei Proactive Video kin Gemini prate as it in nuttige feroaring yn \'e kamerawerjefte opnimt, sels as jo gjin fraach hawwe steld. Fier jo Gemini API-kaai yn om te begjinnen.</string>
+    <string name="welcome_description">Petearje live mei Gemini 4 Live of GPT-Live-1.2 en harkje nei beskriuwingen fan wat de kamera sjocht.</string>
     <string name="backup_heading">Data backup</string>
     <string name="backup_notice">Jo kinne in bestân ymportearje en eksportearje mei jo konversaasjeskiednis en app-ynstellingen.</string>
     <string name="backup_import">Ymportearje skiednis en ynstellings</string>

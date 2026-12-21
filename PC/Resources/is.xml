@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Talaðu við Gemini og láttu það lýsa gagnlegum breytingum á myndavélarsýninni.</string>
     <string name="start_call">Byrjaðu samtal</string>
-    <string name="shortcut_short">Talaðu við Gemini</string>
+    <string name="shortcut_short">Byrjaðu samtal</string>
     <string name="settings">Stillingar</string>
     <string name="voice_heading">Aðstoðarrödd</string>
     <string name="voice_button">Veldu rödd ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Rödd aðstoðarmanns vistuð.</string>
     <string name="settings_saved">Stillingar vistaðar.</string>
     <string name="welcome_title">Velkomin í Proactiview</string>
-    <string name="welcome_description">Proactiview tengir þig við Gemini 4 Live. Með Proactive Video getur Gemini talað þegar það tekur eftir gagnlegri breytingu á myndavélarsýninni, jafnvel þótt þú hafir ekki spurt spurningar. Sláðu inn Gemini API lykilinn þinn til að byrja.</string>
+    <string name="welcome_description">Talaðu í beinni við Gemini 4 Live eða GPT-Live-1.2 og fáðu lýsingar á því sem myndavélin sér.</string>
     <string name="backup_heading">Gagnaafrit</string>
     <string name="backup_notice">Þú getur flutt inn og flutt út skrá sem inniheldur samtalsferilinn þinn og forritastillingar.</string>
     <string name="backup_import">Flytja inn feril og stillingar</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Hvað er nýtt</string>
     <string name="whats_new_version">Hvað er nýtt í {0}</string>
     <string name="help_voice_examples">"Ljúktu þessu símtali."&#10;"Taktu mynd núna."&#10;"Taktu mynd þegar allt andlit mitt er í rammanum."&#10;"Taktu skjáskot."&#10;"Segðu mér þegar skjárinn kviknar."&#10;"Leitaðu á vefnum að því hvar ég get keypt eitthvað eins og þetta."</string>
-    <string name="release_notes">Veldu Gemini 4 Live eða GPT-Live-1.2 sem sjálfgefið líkan. Þú getur vistað báða API-lyklana og hlustað á sýnishorn af 48 GPT-Live röddum.&#10;&#10;Þegar báðir lyklarnir hafa verið vistaðir geturðu skipt um líkan í miðju samtali. Proactiview prófar hitt líkanið þegar notkunarmörkum er náð. Útflutt skrá getur innihaldið báða lyklana.</string>
+    <string name="release_notes">Þegar báðir lyklarnir hafa verið vistaðir geturðu skipt um líkan í miðju samtali.&#10;&#10;Þegar API-inneign hjá virka þjónustuveitandanum klárast skiptir Proactiview sjálfkrafa yfir í hitt líkanið.</string>
     <string name="call_message">Skilaboð til Gemini</string>
     <string name="call_message_send">Senda</string>
     <string name="call_message_error">Ekki tókst að senda skilaboðin.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Skipta um líkan</string>
     <string name="model_switched">Skipt var um líkan</string>
     <string name="allow_openai_search">Leyfa OpenAI leit</string>
-    <string name="release_notes_windows">Notaðu Enter eða bilslá til að virkja hnappa í stillingum. Ýttu aftur á flýtilykilinn fyrir hlé til að endurheimta fyrri stöðu hljóðnema og myndbands.</string>
 </resources>

@@ -171,5 +171,5 @@
 "openai_api_key" = "API tekla (OpenAI)";
 "settings.key_use" = "Erabili gako hau";
 "call.options" = "Elkarrizketa-kontrol gehiago";
-"release_notes" = "Aukeratu Gemini 4 Live edo GPT-Live-1.2 eredu lehenetsi gisa. Bi API gakoak gorde eta GPT-Live-ren 48 ahotsen laginak entzun ditzakezu.\n\nBi gakoak gordeta badituzu, elkarrizketan zehar eredua alda dezakezu. Erabilera-mugara iristean, Proactiview-k beste eredua probatzen du. Esportazioan bi gakoak sar ditzakezu.";
-"release_notes_apple" = "Zuzeneko transkripzioaren botoiek Androiden dituzten etiketa berak dituzte. Ezarpenek instalatutako bertsioa erakusten dute.";
+"release_notes" = "Bi gakoak gordeta badituzu, elkarrizketan zehar eredua alda dezakezu.\n\nUneko hornitzailearen API kreditua agortzen denean, Proactiview automatikoki aldatzen da beste eredura.";
+"welcome.description" = "Hitz egin zuzenean Gemini 4 Live edo GPT-Live-1.2-rekin eta entzun kamerak ikusten duenaren deskribapena.";

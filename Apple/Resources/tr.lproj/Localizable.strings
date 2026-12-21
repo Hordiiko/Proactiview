@@ -171,5 +171,5 @@
 "openai_api_key" = "API anahtarı (OpenAI)";
 "settings.key_use" = "Bu anahtarı kullan";
 "call.options" = "Daha fazla konuşma kontrolü";
-"release_notes" = "Varsayılan model olarak Gemini 4 Live veya GPT-Live-1.2’yi seçin. İki API anahtarını da kaydedebilir ve 48 GPT-Live sesinin örneğini dinleyebilirsiniz.\n\nİki anahtar da kayıtlıysa görüşme sırasında model değiştirebilirsiniz. Kullanım sınırına ulaşıldığında Proactiview diğer modeli dener. Dışa aktarılan dosyaya iki anahtarı da ekleyebilirsiniz.";
-"release_notes_apple" = "Canlı döküm düğmelerinin etiketleri Android’dekiyle aynı. Ayarlar’da yüklü sürüm gösterilir.";
+"release_notes" = "İki anahtar da kayıtlıysa görüşme sırasında model değiştirebilirsiniz.\n\nEtkin sağlayıcıdaki API bakiyesi bittiğinde Proactiview diğer modele otomatik olarak geçer.";
+"welcome.description" = "Gemini 4 Live veya GPT-Live-1.2 ile canlı konuşun ve kameranın gördüklerinin açıklamasını dinleyin.";

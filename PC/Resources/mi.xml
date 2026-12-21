@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Korero ki a Gemini ka waiho hei whakaahua i nga huringa whaihua ki te tirohanga kamera.</string>
     <string name="start_call">Tīmatahia te korerorero</string>
-    <string name="shortcut_short">Korero ki Gemini</string>
+    <string name="shortcut_short">Tīmatahia te korerorero</string>
     <string name="settings">Tautuhinga</string>
     <string name="voice_heading">Te reo kaiawhina</string>
     <string name="voice_button">Kōwhiri reo ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Kua tiakina te reo kaiawhina.</string>
     <string name="settings_saved">Tautuhinga kua tiakina.</string>
     <string name="welcome_title">Nau mai ki te Proactiview</string>
-    <string name="welcome_description">Proactiview hono koe ki Gemini 4 Live. Ma te Ataata Proactive, ka taea e Gemini te korero ina kite ana ia i te huringa whaihua o te tirohanga kamera ahakoa kaore koe i patai i tetahi patai. Whakauruhia to matua Gemini API hei timata.</string>
+    <string name="welcome_description">Kōrero mataora ki a Gemini 4 Live, ki a GPT-Live-1.2 rānei, ka whakarongo ki ngā whakamārama o tā te kāmera e kite ana.</string>
     <string name="backup_heading">Pūrua raraunga</string>
     <string name="backup_notice">Ka taea e koe te kawemai me te kaweake i tetahi konae kei roto to hitori korero me to tautuhinga taupānga.</string>
     <string name="backup_import">Kawemai hītori me ngā tautuhinga</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">He aha te mea hou</string>
     <string name="whats_new_version">He aha nga mea hou i roto i te {0}</string>
     <string name="help_voice_examples">"Whakamutua tenei waea."&#10;"Tangohia he whakaahua inaianei."&#10;"Tangohia he whakaahua ina ko toku mata katoa kei roto i te anga."&#10;“Hopukina he whakaahua o te mata.”&#10;"Korero mai ki ahau ina whiti te mata."&#10;"Rapuhia te paetukutuku mo te waahi ka taea e au te hoko i tetahi mea penei."</string>
-    <string name="release_notes">Kōwhiria a Gemini 4 Live, a GPT-Live-1.2 rānei hei tauira taunoa. Ka taea te tiaki ngā kī API e rua me te whakarongo ki ngā tauira reo GPT-Live e 48.&#10;&#10;Ki te tiakina ngā kī e rua, ka taea te huri tauira i te wā e kōrero ana. Ka tae ki te tepenga whakamahi, ka whakamātau a Proactiview i tērā atu tauira. Ka taea te whakauru i ngā kī e rua ki te kōnae ka kaweake.</string>
+    <string name="release_notes">Ki te tiakina ngā kī e rua, ka taea te huri tauira i te wā e kōrero ana.&#10;&#10;Ka pau te whiwhinga API a te kaiwhakarato o nāianei, ka huri aunoa a Proactiview ki tērā atu tauira.</string>
     <string name="call_message">Karere ki a Gemini</string>
     <string name="call_message_send">Tukua</string>
     <string name="call_message_error">Kāore i taea te tuku te karere.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Hurihia te tauira</string>
     <string name="model_switched">Kua hurihia te tauira</string>
     <string name="allow_openai_search">Whakaaetia a OpenAI Rapu</string>
-    <string name="release_notes_windows">Whakamahia te Enter, te Space rānei hei whakahohe i ngā pātene Tautuhinga. Pēhia anō te pokatata whakatā kia hoki te hopureo me te ataata ki tō rāua āhua o mua.</string>
 </resources>

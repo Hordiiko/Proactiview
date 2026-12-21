@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Praat met Gemini en laat dit nuttige veranderinge in die kamera-aansig beskryf.</string>
     <string name="start_call">Begin gesprek</string>
-    <string name="shortcut_short">Praat met Gemini</string>
+    <string name="shortcut_short">Begin gesprek</string>
     <string name="settings">Instellings</string>
     <string name="voice_heading">Assistent-stem</string>
     <string name="voice_button">Kies stem ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Assistent-stem gestoor.</string>
     <string name="settings_saved">Instellings gestoor.</string>
     <string name="welcome_title">Welkom by Proactiview</string>
-    <string name="welcome_description">Proactiview verbind jou met Gemini 4 Live. Met Proactive Video kan Gemini praat wanneer dit 'n nuttige verandering in die kamera-aansig opmerk, selfs al het jy nie 'n vraag gevra nie. Voer jou Gemini API-sleutel in om te begin.</string>
+    <string name="welcome_description">Gesels regstreeks met Gemini 4 Live of GPT-Live-1.2 en hoor beskrywings van wat die kamera sien.</string>
     <string name="backup_heading">Rugsteun van data</string>
     <string name="backup_notice">Jy kan 'n lêer invoer en uitvoer wat jou gesprekgeskiedenis en programinstellings bevat.</string>
     <string name="backup_import">Voer geskiedenis en instellings in</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Wat is nuut</string>
     <string name="whats_new_version">Wat is nuut in {0}</string>
     <string name="help_voice_examples">"Beëindig hierdie oproep."&#10;"Neem nou 'n foto."&#10;"Neem 'n foto wanneer my hele gesig in die raam is."&#10;"Neem 'n skermskoot."&#10;"Sê vir my wanneer die skerm lig."&#10;"Soek op die web waar ek so iets kan koop."</string>
-    <string name="release_notes">Kies Gemini 4 Live of GPT-Live-1.2 as jou verstekmodel. Jy kan albei API-sleutels stoor en na voorbeelde van 48 GPT-Live-stemme luister.&#10;&#10;Met albei sleutels kan jy tydens ’n gesprek van model verander. As jy ’n limiet bereik, probeer Proactiview die ander model. Uitvoere kan albei sleutels insluit.</string>
+    <string name="release_notes">Met albei sleutels kan jy tydens ’n gesprek van model verander.&#10;&#10;Wanneer die aktiewe verskaffer se API-krediet opraak, skakel Proactiview outomaties na die ander model oor.</string>
     <string name="call_message">Boodskap aan Gemini</string>
     <string name="call_message_send">Stuur</string>
     <string name="call_message_error">Die boodskap kon nie gestuur word nie.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Verander model</string>
     <string name="model_switched">Model verander</string>
     <string name="allow_openai_search">Laat OpenAI Search toe</string>
-    <string name="release_notes_windows">Gebruik Enter of spasiebalk op knoppies in Instellings. Die pousekortpad herstel mikrofoon en video as jy dit weer druk.</string>
 </resources>

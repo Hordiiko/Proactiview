@@ -11,7 +11,7 @@
     <string name="help_voice">Umarnin murya yayin kira</string>
     <string name="help_voice_examples">\"Karshen wannan kiran.\"\n\"Dauki hoto yanzu.\"\n\"Ɗauki hoto lokacin da gaba ɗaya fuskata ke cikin firam.\"\n\"Dauki screenshot.\"\n\"Fada min lokacin da allon ya haskaka.\"\n\"Bincika gidan yanar gizon inda zan iya siyan wani abu kamar wannan.\"</string>
     <string name="help_voice_light">\"Kuna walƙiya.\"\n\"A kashe tocila.\"</string>
-    <string name="release_notes">Zaɓi Gemini 4 Live ko GPT-Live-1.2 a matsayin samfurin da za a yi amfani da shi ta atomatik. Za ka iya adana maɓallan API biyu ka saurari samfurin muryoyin GPT-Live guda 48.\n\nIdan ka adana maɓallan biyu, za ka iya canza samfuri yayin hira. Idan an kai iyakar amfani, Proactiview zai gwada ɗayan samfurin. Za ka iya haɗa maɓallan biyu a fayil ɗin da za ka fitar.</string>
+    <string name="release_notes">Idan ka adana maɓallan biyu, za ka iya canza samfuri yayin hira.\n\nIdan kuɗin API na mai bayar da sabis na yanzu ya ƙare, Proactiview zai koma ɗayan samfurin da kansa.</string>
     <string name="call_message_open">Rubuta sako</string>
     <string name="call_message">Sako zuwa Gemini</string>
     <string name="call_message_send">Aika</string>

@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Nói chuyện với Gemini và để nó mô tả những thay đổi hữu ích trong chế độ xem camera.</string>
     <string name="start_call">Bắt đầu cuộc trò chuyện</string>
-    <string name="shortcut_short">Nói chuyện với Gemini</string>
+    <string name="shortcut_short">Bắt đầu cuộc trò chuyện</string>
     <string name="settings">Cài đặt</string>
     <string name="voice_heading">Giọng nói trợ lý</string>
     <string name="voice_button">Chọn giọng nói (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Đã lưu cài đặt.</string>
     <string name="settings_save_error">Không thể lưu cài đặt.</string>
     <string name="welcome_title">Chào mừng đến với Proactiview</string>
-    <string name="welcome_description">Proactiview kết nối bạn với Gemini 4 Live. Với Video chủ động, Gemini có thể phát biểu khi nhận thấy sự thay đổi hữu ích trong chế độ xem camera ngay cả khi bạn chưa đặt câu hỏi. Nhập khóa Gemini API của bạn để bắt đầu.</string>
+    <string name="welcome_description">Trò chuyện trực tiếp với Gemini 4 Live hoặc GPT-Live-1.2 và nghe mô tả những gì camera nhìn thấy.</string>
     <string name="backup_heading">Sao lưu dữ liệu</string>
     <string name="backup_notice">Bạn có thể nhập và xuất tệp chứa lịch sử hội thoại và cài đặt ứng dụng của mình.</string>
     <string name="backup_import">Nhập lịch sử và cài đặt</string>

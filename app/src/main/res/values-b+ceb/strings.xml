@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Pakigsulti sa Gemini ug ipahulagway kini nga mapuslanon nga mga pagbag-o sa pagtan-aw sa camera.</string>
     <string name="start_call">Sugdi ang panag-istoryahanay</string>
-    <string name="shortcut_short">Pakigsulti sa Gemini</string>
+    <string name="shortcut_short">Sugdi ang panag-istoryahanay</string>
     <string name="settings">Mga setting</string>
     <string name="voice_heading">Tingog sa katabang</string>
     <string name="voice_button">Pilia ang tingog (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Gitipigan ang mga setting.</string>
     <string name="settings_save_error">Dili ma-save ang mga setting.</string>
     <string name="welcome_title">Welcome sa Proactiview</string>
-    <string name="welcome_description">Ang Proactiview nagkonektar kanimo sa Gemini 4 Live. Uban sa Proactive Video, ang Gemini makasulti kung nakamatikod kini nga mapuslanon nga pagbag-o sa pagtan-aw sa camera bisan kung wala ka mangutana. Pagsulod sa imong Gemini API nga yawe aron makasugod.</string>
+    <string name="welcome_description">Pakigsulti sa Gemini 4 Live o GPT-Live-1.2 sa aktuwal nga oras ug paminawa ang paghulagway sa makita sa kamera.</string>
     <string name="backup_heading">Pag-backup sa datos</string>
     <string name="backup_notice">Mahimo nimong i-import ug i-export ang usa ka file nga adunay sulud sa imong kasaysayan sa panag-istoryahanay ug mga setting sa app.</string>
     <string name="backup_import">Pag-import sa kasaysayan ug mga setting</string>

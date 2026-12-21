@@ -2,7 +2,6 @@ using System.IO;
 using System.Net.WebSockets;
 using System.Text.Json;
 using System.Buffers.Binary;
-using NAudio.Wave;
 
 namespace Proactiview;
 
@@ -36,12 +35,12 @@ internal static class OpenAiVoiceSample
                 using var document = JsonDocument.Parse(message.GetBuffer().AsMemory(0, (int)message.Length));
                 message.SetLength(0);
                 var item = document.RootElement;
-                if (item.Text("type") == "session.started")
+                if (item.Text("type") == "session.started" && keepAlive is null)
                 {
                     await SendAsync(new
                     {
-                        type = "session.instructions.append", event_id = Guid.NewGuid().ToString("N"),
-                        delegation_id = (string?)null, content = "Say this aloud now, exactly once: " + text
+                        type = "session.commentary.append", event_id = Guid.NewGuid().ToString("N"),
+                        delegation_id = (string?)null, content = text
                     }, request.Token);
                     keepAlive = SendSilenceAsync();
                     continue;
@@ -77,11 +76,7 @@ internal static class OpenAiVoiceSample
             try { await SendAsync(OpenAiLiveProtocol.Event("session.close"), finish.Token); }
             catch (Exception ex) when (ex is WebSocketException or OperationCanceledException) { }
         }
-        if (pcm.Length == 0) throw new InvalidDataException();
-        using var wav = new MemoryStream();
-        using (var writer = new WaveFileWriter(wav, new WaveFormat(24000, 16, 1)))
-            writer.Write(pcm.GetBuffer(), 0, (int)pcm.Length);
-        return wav.ToArray();
+        return PreviewWave.FromPcm(pcm.ToArray());
 
         Task SendAsync(object value, CancellationToken token) =>
             socket.SendAsync(new ArraySegment<byte>(JsonSerializer.SerializeToUtf8Bytes(value)),

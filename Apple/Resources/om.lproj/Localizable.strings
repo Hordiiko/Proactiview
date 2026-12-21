@@ -171,5 +171,5 @@
 "openai_api_key" = "Furtuu API (OpenAI)";
 "settings.key_use" = "Furtuu kana fayyadami";
 "call.options" = "To’annoo haasawa dabalataa";
-"release_notes" = "Gemini 4 Live yookaan GPT-Live-1.2 akka moodeela durtiitti filadhu. Furtuuwwan API lamaan kuusuu fi fakkeenya sagaleewwan GPT-Live 48 dhaggeeffachuu dandeessa.\n\nFurtuuwwan lamaan yoo kuufaman, yeroo marii moodeela jijjiiruu dandeessa. Daangaan itti fayyadamaa yoo ga'e, Proactiview moodeela isa kaan yaala. Faayila ergamu keessatti furtuuwwan lamaan dabaluu dandeessa.";
-"release_notes_apple" = "Maqaan qabduuwwan barruu kallattii kan Android wajjin tokko. Sajoon gosa fe'ame agarsiisa.";
+"release_notes" = "Furtuuwwan lamaan yoo kuufaman, yeroo marii moodeela jijjiiruu dandeessa.\n\nKireediitiin API dhiyeessaa ammaa yoo dhume, Proactiview ofumaan gara moodeela isa kaanii jijjiirama.";
+"welcome.description" = "Gemini 4 Live yookaan GPT-Live-1.2 waliin kallattiin haasa’i, ibsa waan kaameraan argus dhaggeeffadhu.";

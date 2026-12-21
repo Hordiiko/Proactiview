@@ -77,13 +77,13 @@ internal static class OpenAiLiveProtocol
     public static object PreviewSession(string voice, string text) => new
     {
         type = "session.start",
+        event_id = Guid.NewGuid().ToString("N"),
         session = new
         {
             model = Model,
             store = false,
-            instructions = "This is a voice preview. Read the supplied sentence aloud exactly once and then stop speaking.",
+            instructions = "This is a voice preview. Read the following sentence aloud exactly once in its original language, then stay silent: " + text,
             audio = new { format = new { type = "audio/pcm", rate = 24_000 }, output = new { voice = Voice(voice) } },
-            input = new[] { Message("developer", "Read aloud now: " + JsonSerializer.Serialize(text)) },
             delegation = new { type = "client" }
         }
     };

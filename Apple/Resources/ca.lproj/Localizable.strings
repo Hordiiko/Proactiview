@@ -171,5 +171,5 @@
 "openai_api_key" = "Clau API (OpenAI)";
 "settings.key_use" = "Fes servir aquesta clau";
 "call.options" = "Més controls de conversa";
-"release_notes" = "Tria Gemini 4 Live o GPT-Live-1.2 com a model predeterminat. Pots desar totes dues claus API i escoltar mostres de 48 veus de GPT-Live.\n\nAmb totes dues claus desades, pots canviar de model durant una conversa. Quan s'arriba al límit d'ús, Proactiview prova l'altre model. Pots incloure les dues claus a l'exportació.";
-"release_notes_apple" = "Els botons de la transcripció en directe tenen els mateixos noms que a Android. A Configuració es mostra la versió instal·lada.";
+"release_notes" = "Amb totes dues claus desades, pots canviar de model durant una conversa.\n\nQuan s'esgota el crèdit d'API del proveïdor actiu, Proactiview canvia automàticament a l'altre model.";
+"welcome.description" = "Parla en directe amb Gemini 4 Live o GPT-Live-1.2 i escolta la descripció del que veu la càmera.";

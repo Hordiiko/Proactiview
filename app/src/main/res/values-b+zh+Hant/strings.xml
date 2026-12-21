@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">與 Gemini 交談並讓它描述攝影機視圖中的有用變化。</string>
     <string name="start_call">開始對話</string>
-    <string name="shortcut_short">與 Gemini 交談</string>
+    <string name="shortcut_short">開始對話</string>
     <string name="settings">設定</string>
     <string name="voice_heading">助理語音</string>
     <string name="voice_button">選擇語音（%1$s）</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">設定已儲存。</string>
     <string name="settings_save_error">無法儲存設定。</string>
     <string name="welcome_title">歡迎來到Proactiview</string>
-    <string name="welcome_description">Proactiview 將您連接到 Gemini 4 Live。借助主動視頻，即使您沒有提出問題，Gemini 在註意到攝影機視圖發生有用變化時也可以說話。輸入您的 Gemini API 金鑰即可開始。</string>
+    <string name="welcome_description">與 Gemini 4 Live 或 GPT-Live-1.2 即時對話，並聆聽對相機所見內容的描述。</string>
     <string name="backup_heading">資料備份</string>
     <string name="backup_notice">您可以匯入和匯出包含對話歷史記錄和應用程式設定的檔案。</string>
     <string name="backup_import">導入歷史記錄和設定</string>

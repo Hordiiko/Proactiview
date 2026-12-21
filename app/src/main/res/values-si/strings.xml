@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini වෙත කතා කර කැමරා දර්ශනයේ ප්‍රයෝජනවත් වෙනස්කම් විස්තර කිරීමට එයට ඉඩ දෙන්න.</string>
     <string name="start_call">සංවාදය ආරම්භ කරන්න</string>
-    <string name="shortcut_short">Gemini වෙත කතා කරන්න</string>
+    <string name="shortcut_short">සංවාදය ආරම්භ කරන්න</string>
     <string name="settings">සැකසීම්</string>
     <string name="voice_heading">සහකාර හඬ</string>
     <string name="voice_button">හඬ තෝරන්න (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">සැකසීම් සුරකින ලදී.</string>
     <string name="settings_save_error">සැකසීම් සුරැකීමට නොහැකි විය.</string>
     <string name="welcome_title">Proactiview වෙත සාදරයෙන් පිළිගනිමු</string>
-    <string name="welcome_description">Proactiview ඔබව Gemini 4 Live වෙත සම්බන්ධ කරයි. Proactive Video සමඟින්, Gemini හට ඔබ ප්‍රශ්නයක් ඇසුවේ නැතත් කැමරා දර්ශනයේ ප්‍රයෝජනවත් වෙනසක් දකින විට කථා කළ හැක. ආරම්භ කිරීමට ඔබේ Gemini API යතුර ඇතුළත් කරන්න.</string>
+    <string name="welcome_description">Gemini 4 Live හෝ GPT-Live-1.2 සමඟ සජීවීව කතා කර කැමරාවට පෙනෙන දේ පිළිබඳ විස්තර අසන්න.</string>
     <string name="backup_heading">දත්ත උපස්ථය</string>
     <string name="backup_notice">ඔබට ඔබගේ සංවාද ඉතිහාසය සහ යෙදුම් සැකසීම් අඩංගු ගොනුවක් ආයාත කර නිර්යාත කළ හැක.</string>
     <string name="backup_import">ආයාත ඉතිහාසය සහ සැකසුම්</string>

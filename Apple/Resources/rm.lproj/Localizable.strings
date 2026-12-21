@@ -171,5 +171,5 @@
 "openai_api_key" = "Clav API (OpenAI)";
 "settings.key_use" = "Duvrar questa clav";
 "call.options" = "Elements supplementars per diriger il discurs";
-"release_notes" = "Tscherna Gemini 4 Live u GPT-Live-1.2 sco model da standard. Ti pos arcunar omaduas clavs API e tadlar emprovas da 48 vuschs da GPT-Live.\n\nCun omaduas clavs arcunadas pos ti midar il model durant ina conversaziun. Sche la limita d’utilisaziun vegn cuntanschida, emprova Proactiview l’auter model. Ti pos includer omaduas clavs en l’export.";
-"release_notes_apple" = "Ils buttuns da la transcripziun directa han ils medems nums sco sin Android. Las preferenzas mussan la versiun installada.";
+"release_notes" = "Cun omaduas clavs arcunadas pos ti midar il model durant ina conversaziun.\n\nCur ch'il credit API dal furnitur activ è consumà, mida Proactiview automaticamain a l'auter model.";
+"welcome.description" = "Discurra directamain cun Gemini 4 Live u GPT-Live-1.2 e ta lascha descriver quai che la camera vesa.";

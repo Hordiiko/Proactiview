@@ -171,5 +171,5 @@
 "openai_api_key" = "Phím API (OpenAI)";
 "settings.key_use" = "Dùng khóa này";
 "call.options" = "Nhiều điều khiển cuộc trò chuyện hơn";
-"release_notes" = "Chọn Gemini 4 Live hoặc GPT-Live-1.2 làm mô hình mặc định. Bạn có thể lưu cả hai khóa API và nghe mẫu của 48 giọng GPT-Live.\n\nSau khi lưu cả hai khóa, bạn có thể đổi mô hình giữa cuộc trò chuyện. Khi chạm giới hạn sử dụng, Proactiview sẽ thử mô hình còn lại. Bạn có thể đưa cả hai khóa vào tệp xuất.";
-"release_notes_apple" = "Các nút của bản chép lời trực tiếp có cùng tên như trên Android. Cài đặt hiển thị phiên bản đã cài đặt.";
+"release_notes" = "Sau khi lưu cả hai khóa, bạn có thể đổi mô hình giữa cuộc trò chuyện.\n\nKhi hết số dư API ở nhà cung cấp đang dùng, Proactiview sẽ tự động chuyển sang mô hình còn lại.";
+"welcome.description" = "Trò chuyện trực tiếp với Gemini 4 Live hoặc GPT-Live-1.2 và nghe mô tả những gì camera nhìn thấy.";

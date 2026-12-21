@@ -11,7 +11,7 @@
     <string name="help_voice">Spraakopdrachten tijdens een gesprek</string>
     <string name="help_voice_examples">“Beëindig dit gesprek.”\n“Maak nu een foto.”\n“Maak een foto zodra mijn hele gezicht in beeld is.”\n“Maak een schermafbeelding.”\n“Laat het me weten als het scherm oplicht.”\n“Zoek op internet waar ik zoiets kan kopen.”</string>
     <string name="help_voice_light">‘Doe de zaklamp aan.’\n‘Doe de zaklamp uit.’</string>
-    <string name="release_notes">Kies Gemini 4 Live of GPT-Live-1.2 als standaardmodel. Je kunt beide API-sleutels opslaan en voorbeelden van 48 GPT-Live-stemmen beluisteren.\n\nAls beide sleutels zijn opgeslagen, kun je tijdens een gesprek van model wisselen. Bij het bereiken van de gebruikslimiet probeert Proactiview het andere model. Je kunt beide sleutels opnemen in de export.</string>
+    <string name="release_notes">Als beide sleutels zijn opgeslagen, kun je tijdens een gesprek van model wisselen.\n\nAls het API-tegoed bij de actieve aanbieder op is, schakelt Proactiview automatisch over naar het andere model.</string>
     <string name="call_message_open">Schrijf een bericht</string>
     <string name="call_message">Bericht aan Gemini</string>
     <string name="call_message_send">Versturen</string>

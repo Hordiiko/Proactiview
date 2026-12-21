@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Bua le Gemini mme o e letle go tlhalosa diphetogo tse di mosola mo ponong ya khamera.</string>
     <string name="start_call">Simolola motlotlo</string>
-    <string name="shortcut_short">Bua le Gemini</string>
+    <string name="shortcut_short">Simolola motlotlo</string>
     <string name="settings">Diseting</string>
     <string name="voice_heading">Lentswe la mothusi</string>
     <string name="voice_button">Tlhopha lentswe (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Diseting di bolokilwe.</string>
     <string name="settings_save_error">Ga e kgone go boloka diseting.</string>
     <string name="welcome_title">O amogetswe mo Proactiview</string>
-    <string name="welcome_description">Proactiview e go golaganya le Gemini 4 Tshela. Ka Proactive Video, Gemini e ka bua fa e lemoga phetogo e e mosola mo ponong ya khamera le fa o sa botsa potso. Tsenya senotlolo sa gago sa Gemini API go simolola.</string>
+    <string name="welcome_description">Bua ka tlhamalalo le Gemini 4 Live kgotsa GPT-Live-1.2 mme o reetse tlhaloso ya se khamera e se bonang.</string>
     <string name="backup_heading">Bekapo ya tshedimosetso</string>
     <string name="backup_notice">O ka reka le go romela ntle faele e e nang le hisitori ya motlotlo wa gago le diseting tsa tiriswa.</string>
     <string name="backup_import">Hisitori ya thomeloteng le diseting</string>

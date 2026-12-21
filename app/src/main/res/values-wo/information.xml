@@ -11,7 +11,7 @@
     <string name="help_voice">Komàndu baat ci biir woote</string>
     <string name="help_voice_examples">\"Jeexal woote bii.\"\n\"Defal benn nataal leegi.\"\n\"Defal foto bi sama kanam yépp nekk ci kaadar bi.\"\n\"Jëlal ab nataalu ekraŋ.\"\n\"Wax ma kañ la ekraŋ bi leer.\"\n\"Seetal ci net bi fan laa mëna jëndee lu mel nii.\"</string>
     <string name="help_voice_light">\"Taalal làmp-tors bi.\"\n\"Fay làmp-tors bi.\"</string>
-    <string name="release_notes">Tànnal Gemini 4 Live walla GPT-Live-1.2 muy sa model bu ñu jagleel. Mën nga denc ñaari caabi API yi te déglu royukaayi 48 baati GPT-Live.\n\nBoo dencee ñaari caabi yi, mën nga soppi model bi bi ngay waxtaan. Boo agsee ci àpp jëfandikoo bi, Proactiview dina jéem beneen model bi. Mën nga dugal ñaari caabi yi ci dencukaay bi ngay génne.</string>
+    <string name="release_notes">Boo dencee ñaari caabi yi, mën nga soppi model bi bi ngay waxtaan.\n\nBu xaalisu API bi ci joxkat bi ngay jëfandikoo jeexee, Proactiview dina dem ci beneen model bi ci boppam.</string>
     <string name="call_message_open">Bindal ab mesaas</string>
     <string name="call_message">Bataaxal bu jëm ci Gemini</string>
     <string name="call_message_send">Yónnee</string>

@@ -171,5 +171,5 @@
 "openai_api_key" = "Ċavetta API (OpenAI)";
 "settings.key_use" = "Uża din iċ-ċavetta";
 "call.options" = "Aktar kontrolli tal-konversazzjoni";
-"release_notes" = "Agħżel Gemini 4 Live jew GPT-Live-1.2 bħala l-mudell predefinit. Tista’ tissejvja ż-żewġ ċwievet API u tisma’ kampjuni ta’ 48 vuċi ta’ GPT-Live.\n\nMeta ż-żewġ ċwievet ikunu ssejvjati, tista’ tibdel il-mudell waqt konverżazzjoni. Jekk jintlaħaq il-limitu tal-użu, Proactiview jipprova l-mudell l-ieħor. Tista’ tinkludi ż-żewġ ċwievet fil-fajl esportat.";
-"release_notes_apple" = "Il-buttuni tat-traskrizzjoni diretta għandhom l-istess tikketti bħal fuq Android. Is-Settings juru l-verżjoni installata.";
+"release_notes" = "Meta ż-żewġ ċwievet ikunu ssejvjati, tista’ tibdel il-mudell waqt konverżazzjoni.\n\nMeta jispiċċa l-kreditu API tal-fornitur attiv, Proactiview jaqleb awtomatikament għall-mudell l-ieħor.";
+"welcome.description" = "Tkellem direttament ma’ Gemini 4 Live jew GPT-Live-1.2 u isma’ deskrizzjonijiet ta’ dak li tara l-kamera.";

@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Ესაუბრეთ Gemini-ს და მიეცით საშუალება აღწეროს სასარგებლო ცვლილებები კამერის ხედში.</string>
     <string name="start_call">Დაიწყეთ საუბარი</string>
-    <string name="shortcut_short">Ესაუბრეთ Gemini-ს</string>
+    <string name="shortcut_short">Დაიწყეთ საუბარი</string>
     <string name="settings">Პარამეტრები</string>
     <string name="voice_heading">Ასისტენტის ხმა</string>
     <string name="voice_button">Აირჩიეთ ხმა (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Პარამეტრები შენახულია.</string>
     <string name="settings_save_error">Პარამეტრების შენახვა ვერ მოხერხდა.</string>
     <string name="welcome_title">Კეთილი იყოს თქვენი მობრძანება Proactiview-ში</string>
-    <string name="welcome_description">Proactiview აკავშირებს თქვენ Gemini 4 Live-თან. პროაქტიული ვიდეოს საშუალებით, Gemini-ს შეუძლია ისაუბროს, როდესაც შეამჩნევს სასარგებლო ცვლილებას კამერის ხედში, მაშინაც კი, თუ შეკითხვა არ დაგისვამთ. დასაწყებად შეიყვანეთ თქვენი Gemini API გასაღები.</string>
+    <string name="welcome_description">პირდაპირ ესაუბრეთ Gemini 4 Live-ს ან GPT-Live-1.2-ს და მოისმინეთ აღწერა იმისა, რასაც კამერა ხედავს.</string>
     <string name="backup_heading">Მონაცემთა სარეზერვო</string>
     <string name="backup_notice">Შეგიძლიათ თქვენი საუბრის ისტორია და აპის პარამეტრების შემცველი ფაილის იმპორტი და ექსპორტი.</string>
     <string name="backup_import">Ისტორიისა და პარამეტრების იმპორტი</string>

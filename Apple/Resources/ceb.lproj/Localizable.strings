@@ -171,5 +171,5 @@
 "openai_api_key" = "API yawe (OpenAI)";
 "settings.key_use" = "Gamita kini nga yawe";
 "call.options" = "Dugang nga kontrol sa panag-istoryahanay";
-"release_notes" = "Pilia ang Gemini 4 Live o GPT-Live-1.2 isip default nga modelo. Mahimo nimong tipigan ang duha ka API key ug paminawon ang mga sampol sa 48 ka tingog sa GPT-Live.\n\nKon natipigan ang duha ka key, mahimo kang mag-ilis og modelo samtang nag-istorya. Kon maabot ang limitasyon sa paggamit, sulayan sa Proactiview ang laing modelo. Mahimong iapil ang duha ka key sa gi-export nga file.";
-"release_notes_apple" = "Pareho na sa Android ang mga ngalan sa buton sa live nga transcript. Makita sa Mga Setting ang na-install nga bersyon.";
+"release_notes" = "Kon natipigan ang duha ka key, mahimo kang mag-ilis og modelo samtang nag-istorya.\n\nKon mahurot ang API credit sa kasamtangang provider, awtomatikong mobalhin ang Proactiview sa laing modelo.";
+"welcome.description" = "Pakigsulti sa Gemini 4 Live o GPT-Live-1.2 sa aktuwal nga oras ug paminawa ang paghulagway sa makita sa kamera.";

@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Razgovarajte sa Gemini i neka opiše korisne promjene u pogledu kamere.</string>
     <string name="start_call">Započni razgovor</string>
-    <string name="shortcut_short">Razgovarajte sa Gemini</string>
+    <string name="shortcut_short">Započni razgovor</string>
     <string name="settings">Postavke</string>
     <string name="voice_heading">Glas asistenta</string>
     <string name="voice_button">Odaberite glas (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Postavke su sačuvane.</string>
     <string name="settings_save_error">Nije moguće sačuvati postavke.</string>
     <string name="welcome_title">Dobrodošli u Proactiview</string>
-    <string name="welcome_description">Proactiview vas povezuje sa Gemini 4 Live. Uz proaktivni video, Gemini može govoriti kada primijeti korisnu promjenu u prikazu kamere čak i ako niste postavili pitanje. Unesite svoj Gemini API ključ da započnete.</string>
+    <string name="welcome_description">Razgovarajte uživo s Gemini 4 Live ili GPT-Live-1.2 i slušajte opise onoga što kamera vidi.</string>
     <string name="backup_heading">Sigurnosna kopija podataka</string>
     <string name="backup_notice">Možete uvesti i izvesti datoteku koja sadrži vašu historiju razgovora i postavke aplikacije.</string>
     <string name="backup_import">Uvoz historije i postavki</string>

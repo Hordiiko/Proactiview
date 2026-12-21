@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Bercakap dengan Gemini dan biarkan ia menerangkan perubahan berguna dalam paparan kamera.</string>
     <string name="start_call">Mulakan perbualan</string>
-    <string name="shortcut_short">Bercakap dengan Gemini</string>
+    <string name="shortcut_short">Mulakan perbualan</string>
     <string name="settings">Tetapan</string>
     <string name="voice_heading">Suara pembantu</string>
     <string name="voice_button">Pilih suara ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Suara pembantu disimpan.</string>
     <string name="settings_saved">Tetapan disimpan.</string>
     <string name="welcome_title">Selamat datang ke Proactiview</string>
-    <string name="welcome_description">Proactiview menghubungkan anda ke Gemini 4 Live. Dengan Video Proaktif, Gemini boleh bercakap apabila ia menyedari perubahan berguna dalam paparan kamera walaupun anda belum bertanya soalan. Masukkan kunci Gemini API anda untuk bermula.</string>
+    <string name="welcome_description">Berbual secara langsung dengan Gemini 4 Live atau GPT-Live-1.2 dan dengar penerangan tentang apa yang dilihat kamera.</string>
     <string name="backup_heading">Sandaran data</string>
     <string name="backup_notice">Anda boleh mengimport dan mengeksport fail yang mengandungi sejarah perbualan dan tetapan apl anda.</string>
     <string name="backup_import">Import sejarah dan tetapan</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Apa yang baharu</string>
     <string name="whats_new_version">Apa yang baharu dalam {0}</string>
     <string name="help_voice_examples">“Tamatkan panggilan ini.”&#10;“Ambil gambar sekarang.”&#10;"Ambil gambar apabila seluruh wajah saya berada dalam bingkai."&#10;“Ambil tangkapan skrin.”&#10;"Beritahu saya apabila skrin menyala."&#10;"Cari di web untuk mengetahui tempat saya boleh membeli sesuatu seperti ini."</string>
-    <string name="release_notes">Pilih Gemini 4 Live atau GPT-Live-1.2 sebagai model lalai. Anda boleh menyimpan kedua-dua kunci API dan mendengar sampel 48 suara GPT-Live.&#10;&#10;Apabila kedua-dua kunci disimpan, anda boleh menukar model semasa perbualan. Proactiview mencuba model yang satu lagi apabila had penggunaan dicapai. Kedua-dua kunci boleh disertakan dalam fail eksport.</string>
+    <string name="release_notes">Apabila kedua-dua kunci disimpan, anda boleh menukar model semasa perbualan.&#10;&#10;Apabila kredit API penyedia aktif habis, Proactiview bertukar secara automatik kepada model yang satu lagi.</string>
     <string name="call_message">Mesej kepada Gemini</string>
     <string name="call_message_send">Hantar</string>
     <string name="call_message_error">Mesej tidak dapat dihantar.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Tukar model</string>
     <string name="model_switched">Model telah ditukar</string>
     <string name="allow_openai_search">Benarkan Carian OpenAI</string>
-    <string name="release_notes_windows">Gunakan Enter atau Space untuk mengaktifkan butang Tetapan. Tekan pintasan jeda sekali lagi untuk memulihkan keadaan mikrofon dan video sebelumnya.</string>
 </resources>

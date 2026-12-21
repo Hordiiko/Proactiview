@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Labhair le Gemini agus lig dó cur síos ar athruithe úsáideacha i radharc an cheamara.</string>
     <string name="start_call">Tosaigh comhrá</string>
-    <string name="shortcut_short">Labhair le Gemini</string>
+    <string name="shortcut_short">Tosaigh comhrá</string>
     <string name="settings">Socruithe</string>
     <string name="voice_heading">Guth cúntóir</string>
     <string name="voice_button">Roghnaigh guth (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Socruithe sábháilte.</string>
     <string name="settings_save_error">Níorbh fhéidir na socruithe a shábháil.</string>
     <string name="welcome_title">Fáilte go dtí Proactiview</string>
-    <string name="welcome_description">Nascann Proactiview tú le Gemini 4 Live. Le Físeán Réamhghníomhach, is féidir le Gemini labhairt nuair a thugann sé athrú úsáideach ar radharc an cheamara faoi deara fiú mura bhfuil ceist curtha agat. Cuir isteach d\'eochair Gemini API chun tús a chur leis.</string>
+    <string name="welcome_description">Labhair beo le Gemini 4 Live nó GPT-Live-1.2 agus éist le cur síos ar a bhfeiceann an ceamara.</string>
     <string name="backup_heading">Cúltaca sonraí</string>
     <string name="backup_notice">Is féidir leat comhad a allmhairiú agus a onnmhairiú ina bhfuil do stair chomhrá agus socruithe aipe.</string>
     <string name="backup_import">Iompórtáil stair agus socruithe</string>

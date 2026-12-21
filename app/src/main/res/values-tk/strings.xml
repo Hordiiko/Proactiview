@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini bilen gürleşiň we kamera görnüşindäki peýdaly üýtgeşmeleri suratlandyryň.</string>
     <string name="start_call">Söhbetdeşlige başlaň</string>
-    <string name="shortcut_short">Gemini bilen gürleşiň</string>
+    <string name="shortcut_short">Söhbetdeşlige başlaň</string>
     <string name="settings">Sazlamalar</string>
     <string name="voice_heading">Kömekçi ses</string>
     <string name="voice_button">Ses saýlaň (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Sazlamalar saklandy</string>
     <string name="settings_save_error">Sazlamalary saklap bolmady</string>
     <string name="welcome_title">Proactiview-e hoş geldiňiz</string>
-    <string name="welcome_description">Proactiview sizi Gemini 4 Live bilen baglanyşdyrýar. Işjeň wideo bilen, Gemini, sorag bermeseňizem kamera görnüşindäki peýdaly üýtgeşmäni duýanda gürläp biler. Başlamak üçin Gemini API açaryňyzy giriziň.</string>
+    <string name="welcome_description">Gemini 4 Live ýa-da GPT-Live-1.2 bilen göni gürleşiň we kameranyň görýän zatlarynyň düşündirişini diňläň.</string>
     <string name="backup_heading">Maglumatlaryň ätiýaçlyk nusgasy</string>
     <string name="backup_notice">Gepleşik taryhyňyzy we programma sazlamalaryny öz içine alýan faýly import edip we eksport edip bilersiňiz.</string>
     <string name="backup_import">Taryhy we sazlamalary import ediň</string>

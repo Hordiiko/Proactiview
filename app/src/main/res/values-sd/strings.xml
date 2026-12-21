@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini سان ڳالهايو ۽ ان کي ڪئميرا جي ڏيک ۾ مفيد تبديلين کي بيان ڪرڻ ڏيو.</string>
     <string name="start_call">گفتگو شروع ڪريو</string>
-    <string name="shortcut_short">Gemini سان ڳالهايو</string>
+    <string name="shortcut_short">گفتگو شروع ڪريو</string>
     <string name="settings">سيٽنگون</string>
     <string name="voice_heading">مددگار آواز</string>
     <string name="voice_button">آواز چونڊيو (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">سيٽنگون محفوظ ڪيون ويون.</string>
     <string name="settings_save_error">سيٽنگون محفوظ نه ٿي سگھيون.</string>
     <string name="welcome_title">ڀلي ڪري آيا Proactiview</string>
-    <string name="welcome_description">Proactiview توهان کي Gemini 4 Live سان ڳنڍي ٿو. Proactive وڊيو سان، Gemini ڳالهائي سگهي ٿو جڏهن اهو ڪئميرا جي ڏيک ۾ هڪ مفيد تبديلي محسوس ڪري ٿو جيتوڻيڪ توهان هڪ سوال نه پڇيو آهي. شروع ڪرڻ لاءِ پنھنجي Gemini API چيڪ داخل ڪريو.</string>
+    <string name="welcome_description">Gemini 4 Live يا GPT-Live-1.2 سان سڌي ڳالهه ٻولهه ڪريو ۽ ڪئميرا جيڪو ڏسي ٿي ان جو بيان ٻڌو.</string>
     <string name="backup_heading">ڊيٽا بيڪ اپ</string>
     <string name="backup_notice">توهان هڪ فائل درآمد ۽ برآمد ڪري سگهو ٿا جنهن ۾ توهان جي گفتگو جي تاريخ ۽ ايپ سيٽنگون شامل آهن.</string>
     <string name="backup_import">تاريخ ۽ سيٽنگون درآمد ڪريو</string>

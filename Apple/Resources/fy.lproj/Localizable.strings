@@ -171,5 +171,5 @@
 "openai_api_key" = "API kaai (OpenAI)";
 "settings.key_use" = "Brûk dizze kaai";
 "call.options" = "Mear konversaasjekontrôles";
-"release_notes" = "Kies Gemini 4 Live of GPT-Live-1.2 as standertmodel. Do kinst beide API-kaaien bewarje en foarbylden fan 48 GPT-Live-stimmen beharkje.\n\nMei beide kaaien bewarre kinst ûnder in petear fan model wikselje. By it berikken fan de gebrûkslimyt besiket Proactiview it oare model. By eksport kinst beide kaaien meinimme.";
-"release_notes_apple" = "De knoppen foar live transkripsje hawwe deselde nammen as op Android. Ynstellingen toant de ynstallearre ferzje.";
+"release_notes" = "Mei beide kaaien bewarre kinst ûnder in petear fan model wikselje.\n\nAs it API-tegoed by de aktive oanbieder op is, skeakelt Proactiview automatysk oer nei it oare model.";
+"welcome.description" = "Petearje live mei Gemini 4 Live of GPT-Live-1.2 en harkje nei beskriuwingen fan wat de kamera sjocht.";

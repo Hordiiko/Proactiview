@@ -11,7 +11,7 @@
     <string name="help_voice">Qo\'ng\'iroq paytida ovozli buyruqlar</string>
     <string name="help_voice_examples">\"Ushbu qo\'ng\'iroqni tugating.\"\n\"Hozir suratga oling.\"\n\"Mening butun yuzim ramkada bo\'lganda suratga oling.\"\n\"Skrinshot oling.\"\n\"Ekran qachon yonadi, menga ayting.\"\n\"Shunday narsalarni qaerdan sotib olishim mumkinligini Internetda qidiring.\"</string>
     <string name="help_voice_light">\"Chiroqni yoqing.\"\n\"Chiroqni o\'chiring.\"</string>
-    <string name="release_notes">Gemini 4 Live yoki GPT-Live-1.2 modelini standart model sifatida tanlang. Ikkala API kalitini ham saqlashingiz va GPT-Live’ning 48 ovozi namunalarini tinglashingiz mumkin.\n\nIkkala kalit saqlangan boʻlsa, suhbat davomida modelni almashtirishingiz mumkin. Foydalanish chegarasiga yetganda Proactiview boshqa modelni sinab koʻradi. Eksport fayliga ikkala kalitni ham qoʻshish mumkin.</string>
+    <string name="release_notes">Ikkala kalit saqlangan boʻlsa, suhbat davomida modelni almashtirishingiz mumkin.\n\nFaol provayderdagi API mablagʻi tugaganda, Proactiview avtomatik ravishda boshqa modelga oʻtadi.</string>
     <string name="call_message_open">Xabar yozing</string>
     <string name="call_message">Gemini ga xabar</string>
     <string name="call_message_send">Yuborish</string>

@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Пагаворыце з Gemini і дазвольце яму апісаць карысныя змены ў выглядзе камеры.</string>
     <string name="start_call">Пачаць размову</string>
-    <string name="shortcut_short">Пагаворыце з Gemini</string>
+    <string name="shortcut_short">Пачаць размову</string>
     <string name="settings">Налады</string>
     <string name="voice_heading">Голас памочніка</string>
     <string name="voice_button">Выберыце голас ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Голас Памочніка захаваны.</string>
     <string name="settings_saved">Налады захаваны.</string>
     <string name="welcome_title">Сардэчна запрашаем у Proactiview</string>
-    <string name="welcome_description">Proactiview падключае вас да Gemini 4 Live. З Proactive Video Gemini можа гаварыць, калі заўважае карысную змену ў выглядзе камеры, нават калі вы не задавалі пытанне. Каб пачаць, увядзіце ключ Gemini API.</string>
+    <string name="welcome_description">Размаўляйце ўжывую з Gemini 4 Live або GPT-Live-1.2 і слухайце апісанне таго, што бачыць камера.</string>
     <string name="backup_heading">Рэзервовае капіраванне дадзеных</string>
     <string name="backup_notice">Вы можаце імпартаваць і экспартаваць файл, які змяшчае вашу гісторыю размоў і налады праграмы.</string>
     <string name="backup_import">Імпарт гісторыі і налад</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Што новага</string>
     <string name="whats_new_version">Што новага ў {0}</string>
     <string name="help_voice_examples">«Завяршы размову.»&#10;«Зрабі фота зараз.»&#10;«Зрабі фота, калі ўвесь мой твар будзе ў кадры.»&#10;«Зрабі здымак экрана.»&#10;«Дай знаць, калі экран загарыцца.»&#10;«Пашукай у інтэрнэце, дзе можна купіць нешта падобнае.»</string>
-    <string name="release_notes">Выберыце Gemini 4 Live або GPT-Live-1.2 як мадэль па змаўчанні. Можна захаваць абодва ключы API і праслухаць узоры 48 галасоў GPT-Live.&#10;&#10;Калі захаваны абодва ключы, мадэль можна змяніць падчас размовы. Калі ліміт выкарыстання вычарпаны, Proactiview паспрабуе іншую мадэль. Абодва ключы можна ўключыць у файл экспарту.</string>
+    <string name="release_notes">Калі захаваны абодва ключы, мадэль можна змяніць падчас размовы.&#10;&#10;Калі на рахунку API бягучага пастаўшчыка скончацца сродкі, Proactiview аўтаматычна пераключыцца на іншую мадэль.</string>
     <string name="call_message">Паведамленне для Gemini</string>
     <string name="call_message_send">Адправіць</string>
     <string name="call_message_error">Паведамленне не можа быць адпраўлена.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Змяніць мадэль</string>
     <string name="model_switched">Мадэль зменена</string>
     <string name="allow_openai_search">Дазволіць пошук OpenAI</string>
-    <string name="release_notes_windows">Кнопкі ў наладах працуюць з Enter і прабелам. Паўторны націск спалучэння клавіш для паўзы вяртае папярэдні стан мікрафона і відэа.</string>
 </resources>

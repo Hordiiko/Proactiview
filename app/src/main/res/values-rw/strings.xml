@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Vugana na Gemini hanyuma ureke isobanure impinduka zingirakamaro muburyo bwa kamera.</string>
     <string name="start_call">Tangira ikiganiro</string>
-    <string name="shortcut_short">Vugana na Gemini</string>
+    <string name="shortcut_short">Tangira ikiganiro</string>
     <string name="settings">Igenamiterere</string>
     <string name="voice_heading">Ijwi ryungirije</string>
     <string name="voice_button">Hitamo ijwi (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Igenamiterere ryabitswe.</string>
     <string name="settings_save_error">Ntushobora kubika igenamiterere.</string>
     <string name="welcome_title">Murakaza neza kuri Proactiview</string>
-    <string name="welcome_description">Proactiview iguhuza na Gemini 4 Live. Hamwe na Video ikora, Gemini irashobora kuvuga mugihe ibonye impinduka zingirakamaro muburyo bwa kamera nubwo utabajije ikibazo. Injira urufunguzo rwa Gemini API kugirango utangire.</string>
+    <string name="welcome_description">Ganira ako kanya na Gemini 4 Live cyangwa GPT-Live-1.2 maze wumve ibisobanuro by\'ibyo kamera ibona.</string>
     <string name="backup_heading">Kubika amakuru</string>
     <string name="backup_notice">Urashobora gutumiza no kohereza hanze dosiye ikubiyemo amateka y\'ibiganiro byawe hamwe nigenamiterere rya porogaramu.</string>
     <string name="backup_import">Kuzana amateka nigenamiterere</string>

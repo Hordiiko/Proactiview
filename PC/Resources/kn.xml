@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Gemini ಗೆ ಮಾತನಾಡಿ ಮತ್ತು ಕ್ಯಾಮರಾ ವೀಕ್ಷಣೆಯಲ್ಲಿ ಉಪಯುಕ್ತ ಬದಲಾವಣೆಗಳನ್ನು ವಿವರಿಸಲು ಅವಕಾಶ ಮಾಡಿಕೊಡಿ.</string>
     <string name="start_call">ಸಂಭಾಷಣೆಯನ್ನು ಪ್ರಾರಂಭಿಸಿ</string>
-    <string name="shortcut_short">Gemini ಗೆ ಮಾತನಾಡಿ</string>
+    <string name="shortcut_short">ಸಂಭಾಷಣೆಯನ್ನು ಪ್ರಾರಂಭಿಸಿ</string>
     <string name="settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
     <string name="voice_heading">ಸಹಾಯಕ ಧ್ವನಿ</string>
     <string name="voice_button">ಧ್ವನಿಯನ್ನು ಆರಿಸಿ ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">ಸಹಾಯಕ ಧ್ವನಿಯನ್ನು ಉಳಿಸಲಾಗಿದೆ.</string>
     <string name="settings_saved">ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಉಳಿಸಲಾಗಿದೆ.</string>
     <string name="welcome_title">Proactiview ಗೆ ಸುಸ್ವಾಗತ</string>
-    <string name="welcome_description">Proactiview ನಿಮ್ಮನ್ನು Gemini 4 ಲೈವ್‌ಗೆ ಸಂಪರ್ಕಿಸುತ್ತದೆ. ಪ್ರೊಆಕ್ಟಿವ್ ವೀಡಿಯೊದೊಂದಿಗೆ, Gemini ನೀವು ಪ್ರಶ್ನೆಯನ್ನು ಕೇಳದಿದ್ದರೂ ಸಹ ಕ್ಯಾಮರಾ ವೀಕ್ಷಣೆಯಲ್ಲಿ ಉಪಯುಕ್ತ ಬದಲಾವಣೆಯನ್ನು ಗಮನಿಸಿದಾಗ ಮಾತನಾಡಬಹುದು. ಪ್ರಾರಂಭಿಸಲು ನಿಮ್ಮ Gemini API ಕೀಯನ್ನು ನಮೂದಿಸಿ.</string>
+    <string name="welcome_description">Gemini 4 Live ಅಥವಾ GPT-Live-1.2 ಜೊತೆಗೆ ನೇರವಾಗಿ ಮಾತನಾಡಿ ಮತ್ತು ಕ್ಯಾಮೆರಾ ನೋಡುತ್ತಿರುವುದರ ವಿವರಣೆಗಳನ್ನು ಕೇಳಿ.</string>
     <string name="backup_heading">ಡೇಟಾ ಬ್ಯಾಕಪ್</string>
     <string name="backup_notice">ನಿಮ್ಮ ಸಂಭಾಷಣೆ ಇತಿಹಾಸ ಮತ್ತು ಅಪ್ಲಿಕೇಶನ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಹೊಂದಿರುವ ಫೈಲ್ ಅನ್ನು ನೀವು ಆಮದು ಮಾಡಿಕೊಳ್ಳಬಹುದು ಮತ್ತು ರಫ್ತು ಮಾಡಬಹುದು.</string>
     <string name="backup_import">ಇತಿಹಾಸ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಆಮದು ಮಾಡಿ</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">ಹೊಸತೇನಿದೆ</string>
     <string name="whats_new_version">{0} ನಲ್ಲಿ ಹೊಸದೇನಿದೆ</string>
     <string name="help_voice_examples">"ಈ ಕರೆಯನ್ನು ಕೊನೆಗೊಳಿಸಿ."&#10;"ಈಗ ಫೋಟೋ ತೆಗೆಯಿರಿ."&#10;"ನನ್ನ ಸಂಪೂರ್ಣ ಮುಖವು ಚೌಕಟ್ಟಿನಲ್ಲಿದ್ದಾಗ ಫೋಟೋ ತೆಗೆದುಕೊಳ್ಳಿ."&#10;"ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ತೆಗೆದುಕೊಳ್ಳಿ."&#10;"ಸ್ಕ್ರೀನ್ ಯಾವಾಗ ಬೆಳಗುತ್ತದೆ ಎಂದು ಹೇಳಿ."&#10;"ನಾನು ಅಂತಹದನ್ನು ಎಲ್ಲಿ ಖರೀದಿಸಬಹುದು ಎಂದು ವೆಬ್‌ನಲ್ಲಿ ಹುಡುಕಿ."</string>
-    <string name="release_notes">ಡೀಫಾಲ್ಟ್ ಮಾದರಿಯಾಗಿ Gemini 4 Live ಅಥವಾ GPT-Live-1.2 ಆಯ್ಕೆಮಾಡಿ. ಎರಡೂ API ಕೀಲಿಗಳನ್ನು ಉಳಿಸಬಹುದು ಮತ್ತು GPT-Live ನ 48 ಧ್ವನಿಗಳ ಮಾದರಿಗಳನ್ನು ಕೇಳಬಹುದು.&#10;&#10;ಎರಡೂ ಕೀಲಿಗಳನ್ನು ಉಳಿಸಿದ್ದರೆ ಸಂಭಾಷಣೆಯ ನಡುವೆ ಮಾದರಿಯನ್ನು ಬದಲಾಯಿಸಬಹುದು. ಬಳಕೆಯ ಮಿತಿ ತಲುಪಿದರೆ Proactiview ಇನ್ನೊಂದು ಮಾದರಿಯನ್ನು ಪ್ರಯತ್ನಿಸುತ್ತದೆ. ರಫ್ತು ಮಾಡಿದ ಕಡತದಲ್ಲಿ ಎರಡೂ ಕೀಲಿಗಳನ್ನು ಸೇರಿಸಬಹುದು.</string>
+    <string name="release_notes">ಎರಡೂ ಕೀಲಿಗಳನ್ನು ಉಳಿಸಿದ್ದರೆ ಸಂಭಾಷಣೆಯ ನಡುವೆ ಮಾದರಿಯನ್ನು ಬದಲಾಯಿಸಬಹುದು.&#10;&#10;ಪ್ರಸ್ತುತ ಪೂರೈಕೆದಾರರ API ಕ್ರೆಡಿಟ್ ಮುಗಿದಾಗ Proactiview ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಇನ್ನೊಂದು ಮಾದರಿಗೆ ಬದಲಾಗುತ್ತದೆ.</string>
     <string name="call_message">Gemini ಗೆ ಸಂದೇಶ</string>
     <string name="call_message_send">ಕಳುಹಿಸು</string>
     <string name="call_message_error">ಸಂದೇಶವನ್ನು ಕಳುಹಿಸಲಾಗಲಿಲ್ಲ.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">ಮಾದರಿಯನ್ನು ಬದಲಿಸಿ</string>
     <string name="model_switched">ಮಾದರಿಯನ್ನು ಬದಲಿಸಲಾಗಿದೆ</string>
     <string name="allow_openai_search">OpenAI ಹುಡುಕಾಟವನ್ನು ಅನುಮತಿಸಿ</string>
-    <string name="release_notes_windows">ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಬಟನ್‌ಗಳನ್ನು Enter ಅಥವಾ Space ಮೂಲಕ ಸಕ್ರಿಯಗೊಳಿಸಿ. ವಿರಾಮದ ಶಾರ್ಟ್‌ಕಟ್ ಅನ್ನು ಮತ್ತೆ ಒತ್ತಿದರೆ ಮೈಕ್ರೊಫೋನ್ ಮತ್ತು ವೀಡಿಯೊ ಹಿಂದಿನ ಸ್ಥಿತಿಗೆ ಮರಳುತ್ತವೆ.</string>
 </resources>

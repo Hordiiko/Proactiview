@@ -11,7 +11,7 @@
     <string name="help_voice">Röstkommandon under ett samtal</string>
     <string name="help_voice_examples">”Avsluta samtalet.”\n”Ta ett foto nu.”\n”Ta ett foto när hela mitt ansikte är med i bilden.”\n”Ta en skärmdump.”\n”Säg till när skärmen tänds.”\n”Sök på nätet efter var jag kan köpa något liknande.”</string>
     <string name="help_voice_light">\"Tänd ficklampan.\"\n\"Stäng av ficklampan.\"</string>
-    <string name="release_notes">Välj Gemini 4 Live eller GPT-Live-1.2 som standardmodell. Du kan spara båda API-nycklarna och lyssna på prov av 48 GPT-Live-röster.\n\nNär båda nycklarna är sparade kan du byta modell under ett samtal. Proactiview provar den andra modellen när användningsgränsen nås. Båda nycklarna kan ingå i exporten.</string>
+    <string name="release_notes">När båda nycklarna är sparade kan du byta modell under ett samtal.\n\nNär API-saldot hos den aktiva leverantören tar slut växlar Proactiview automatiskt till den andra modellen.</string>
     <string name="call_message_open">Skriv ett meddelande</string>
     <string name="call_message">Meddelande till Gemini</string>
     <string name="call_message_send">Skicka</string>

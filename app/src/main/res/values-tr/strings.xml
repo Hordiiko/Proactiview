@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini ile konuşun ve kamera görüntüsündeki yararlı değişiklikleri açıklamasını sağlayın.</string>
     <string name="start_call">Konuşmayı başlat</string>
-    <string name="shortcut_short">Gemini ile konuş</string>
+    <string name="shortcut_short">Konuşmayı başlat</string>
     <string name="settings">Ayarlar</string>
     <string name="voice_heading">Asistan sesi</string>
     <string name="voice_button">Sesi seçin (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Ayarlar kaydedildi.</string>
     <string name="settings_save_error">Ayarlar kaydedilemedi.</string>
     <string name="welcome_title">Proactiview\'ye hoş geldiniz</string>
-    <string name="welcome_description">Proactiview sizi Gemini 4 Live\'a bağlar. Proaktif Video ile Gemini, siz bir soru sormamış olsanız bile kamera görünümünde faydalı bir değişiklik fark ettiğinde konuşabilir. Başlamak için Gemini API anahtarınızı girin.</string>
+    <string name="welcome_description">Gemini 4 Live veya GPT-Live-1.2 ile canlı konuşun ve kameranın gördüklerinin açıklamasını dinleyin.</string>
     <string name="backup_heading">Veri yedekleme</string>
     <string name="backup_notice">Konuşma geçmişinizi ve uygulama ayarlarınızı içeren bir dosyayı içe ve dışa aktarabilirsiniz.</string>
     <string name="backup_import">Geçmişi ve ayarları içe aktar</string>

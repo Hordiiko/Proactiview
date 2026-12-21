@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Pogovorite se z Gemini in pustite, da opiše uporabne spremembe v pogledu kamere.</string>
     <string name="start_call">Začni pogovor</string>
-    <string name="shortcut_short">Pogovorite se z Gemini</string>
+    <string name="shortcut_short">Začni pogovor</string>
     <string name="settings">Nastavitve</string>
     <string name="voice_heading">Glas pomočnika</string>
     <string name="voice_button">Izberite glas ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Glas Pomočnika je shranjen.</string>
     <string name="settings_saved">Nastavitve shranjene.</string>
     <string name="welcome_title">Dobrodošli v Proactiview</string>
-    <string name="welcome_description">Proactiview vas poveže z Gemini 4 Live. S proaktivnim videom lahko Gemini govori, ko opazi koristno spremembo v pogledu kamere, tudi če niste zastavili vprašanja. Za začetek vnesite svoj ključ Gemini API.</string>
+    <string name="welcome_description">Pogovarjajte se v živo z Gemini 4 Live ali GPT-Live-1.2 in poslušajte opise tega, kar vidi kamera.</string>
     <string name="backup_heading">Varnostno kopiranje podatkov</string>
     <string name="backup_notice">Lahko uvozite in izvozite datoteko, ki vsebuje zgodovino pogovorov in nastavitve aplikacije.</string>
     <string name="backup_import">Uvoz zgodovine in nastavitev</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Kaj je novega</string>
     <string name="whats_new_version">Kaj je novega v {0}</string>
     <string name="help_voice_examples">»Končaj klic.«&#10;»Zdaj posnemi fotografijo.«&#10;»Posnemi fotografijo, ko bo moj obraz v celoti v kadru.«&#10;»Zajemi posnetek zaslona.«&#10;»Povej mi, ko zaslon zasveti.«&#10;»Poišči na spletu, kje lahko kupim kaj podobnega.«</string>
-    <string name="release_notes">Izberite Gemini 4 Live ali GPT-Live-1.2 kot privzeti model. Shranite lahko oba ključa API in poslušate vzorce 48 glasov GPT-Live.&#10;&#10;Ko sta shranjena oba ključa, lahko med pogovorom zamenjate model. Ob doseženi omejitvi uporabe Proactiview poskusi z drugim modelom. Pri izvozu lahko vključite oba ključa.</string>
+    <string name="release_notes">Ko sta shranjena oba ključa, lahko med pogovorom zamenjate model.&#10;&#10;Ko pri trenutnem ponudniku zmanjka dobroimetja za API, Proactiview samodejno preklopi na drugi model.</string>
     <string name="call_message">Sporočilo za Gemini</string>
     <string name="call_message_send">Pošlji</string>
     <string name="call_message_error">Sporočila ni bilo mogoče poslati.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Zamenjaj model</string>
     <string name="model_switched">Model je zamenjan</string>
     <string name="allow_openai_search">Dovoli Iskanje OpenAI</string>
-    <string name="release_notes_windows">Gumbe v nastavitvah aktivirajte s tipko Enter ali preslednico. S ponovnim pritiskom bližnjice za premor obnovite prejšnje stanje mikrofona in videa.</string>
 </resources>

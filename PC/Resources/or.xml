@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Gemini ସହିତ କଥା ହୁଅନ୍ତୁ ଏବଂ ଏହାକୁ କ୍ୟାମେରା ଦୃଶ୍ୟରେ ଉପଯୋଗୀ ପରିବର୍ତ୍ତନ ବର୍ଣ୍ଣନା କରିବାକୁ ଦିଅନ୍ତୁ |</string>
     <string name="start_call">ବାର୍ତ୍ତାଳାପ ଆରମ୍ଭ କରନ୍ତୁ |</string>
-    <string name="shortcut_short">Gemini ସହିତ କଥା ହୁଅନ୍ତୁ |</string>
+    <string name="shortcut_short">ବାର୍ତ୍ତାଳାପ ଆରମ୍ଭ କରନ୍ତୁ |</string>
     <string name="settings">ସେଟିଂସମୂହ</string>
     <string name="voice_heading">ସହକାରୀ ସ୍ୱର</string>
     <string name="voice_button">ସ୍ୱର ବାଛନ୍ତୁ ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">ସହକାରୀ ସ୍ୱର ସଞ୍ଚୟ ହୋଇଛି |</string>
     <string name="settings_saved">ସେଟିଂସମୂହ ସଞ୍ଚୟ ହୋଇଛି |</string>
     <string name="welcome_title">Proactiview କୁ ସ୍ୱାଗତ |</string>
-    <string name="welcome_description">Proactiview ଆପଣଙ୍କୁ Gemini 4 Live ସହିତ ସଂଯୋଗ କରେ | ପ୍ରାକ୍ଟିଭ୍ ଭିଡିଓ ସହିତ, Gemini ଯେତେବେଳେ କ୍ୟାମେରା ଦୃଶ୍ୟରେ ଏକ ଉପଯୋଗୀ ପରିବର୍ତ୍ତନ ଲକ୍ଷ୍ୟ କରେ ସେତେବେଳେ କହିପାରେ ଯଦିଓ ତୁମେ କ question ଣସି ପ୍ରଶ୍ନ ପଚାରି ନାହଁ | ଆରମ୍ଭ କରିବାକୁ ଆପଣଙ୍କର Gemini API କି ପ୍ରବେଶ କରନ୍ତୁ |</string>
+    <string name="welcome_description">Gemini 4 Live କିମ୍ବା GPT-Live-1.2 ସହିତ ସିଧାସଳଖ କଥା ହୁଅନ୍ତୁ ଏବଂ କ୍ୟାମେରାରେ ଯାହା ଦେଖାଯାଏ ତାହାର ବର୍ଣ୍ଣନା ଶୁଣନ୍ତୁ।</string>
     <string name="backup_heading">ଡାଟା ବ୍ୟାକଅପ୍ |</string>
     <string name="backup_notice">ତୁମର ବାର୍ତ୍ତାଳାପ ଇତିହାସ ଏବଂ ଆପ୍ ସେଟିଙ୍ଗ୍ ଧାରଣ କରିଥିବା ଏକ ଫାଇଲ୍ ଆମଦାନି ଏବଂ ରପ୍ତାନି କରିପାରିବ |</string>
     <string name="backup_import">ଇତିହାସ ଏବଂ ସେଟିଂସମୂହ ଆମଦାନୀ କରନ୍ତୁ |</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">କଣ ନୂଆ ଅଟେ |</string>
     <string name="whats_new_version">{0} ରେ କଣ ନୂଆ ଅଛି |</string>
     <string name="help_voice_examples">ଏହି କଲ୍ ଶେଷ କର। ”&#10;ବର୍ତ୍ତମାନ ଏକ ଫଟୋ ନିଅ। ”&#10;ମୋର ପୁରା ଚେହେରା ଫ୍ରେମରେ ଥିବାବେଳେ ଏକ ଫଟୋ ନିଅ। ”&#10;ଏକ ସ୍କ୍ରିନସଟ୍ ନିଅ। ”&#10;ସ୍କ୍ରିନ୍ ଲାଇଟ୍ ହେବାବେଳେ ମୋତେ କୁହ। ”&#10;ଯେଉଁଠାରେ ମୁଁ ଏହିପରି କିଛି କିଣି ପାରିବି ସେଥିପାଇଁ ୱେବକୁ ଖୋଜ। ”</string>
-    <string name="release_notes">ଡିଫଲ୍ଟ ମଡେଲ୍ ଭାବରେ Gemini 4 Live କିମ୍ବା GPT-Live-1.2 ବାଛନ୍ତୁ। ଆପଣ ଉଭୟ API କି ସେଭ୍ କରିପାରିବେ ଏବଂ GPT-Live ର 48ଟି ସ୍ୱରର ନମୁନା ଶୁଣିପାରିବେ।&#10;&#10;ଉଭୟ କି ସେଭ୍ ହୋଇଥିଲେ କଥାବାର୍ତ୍ତା ବେଳେ ମଡେଲ୍ ବଦଳାଇପାରିବେ। ବ୍ୟବହାର ସୀମା ପୂରିଲେ Proactiview ଅନ୍ୟ ମଡେଲ୍‌ଟି ଚେଷ୍ଟା କରେ। ଏକ୍ସପୋର୍ଟ ଫାଇଲ୍‌ରେ ଉଭୟ କି ରଖିପାରିବେ।</string>
+    <string name="release_notes">ଉଭୟ କି ସେଭ୍ ହୋଇଥିଲେ କଥାବାର୍ତ୍ତା ବେଳେ ମଡେଲ୍ ବଦଳାଇପାରିବେ।&#10;&#10;ବର୍ତ୍ତମାନର ସେବାଦାତାଙ୍କ API କ୍ରେଡିଟ୍ ସରିଗଲେ Proactiview ସ୍ୱୟଂଚାଳିତ ଭାବେ ଅନ୍ୟ ମଡେଲ୍‌କୁ ବଦଳେ।</string>
     <string name="call_message">Gemini କୁ ବାର୍ତ୍ତା |</string>
     <string name="call_message_send">ପଠାନ୍ତୁ |</string>
     <string name="call_message_error">ବାର୍ତ୍ତା ପଠାଯାଇ ପାରିଲା ନାହିଁ |</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">ମଡେଲ୍ ବଦଳାନ୍ତୁ</string>
     <string name="model_switched">ମଡେଲ୍ ବଦଳିଛି</string>
     <string name="allow_openai_search">OpenAI ସନ୍ଧାନକୁ ଅନୁମତି ଦିଅନ୍ତୁ |</string>
-    <string name="release_notes_windows">ସେଟିଂସ୍‌ର ବଟନ୍ ଚଲାଇବା ପାଇଁ Enter କିମ୍ବା Space ଦବାନ୍ତୁ। ବିରତି ସର୍ଟକଟ୍ ପୁଣି ଦବାଇଲେ ମାଇକ୍ରୋଫୋନ୍ ଓ ଭିଡିଓ ପୂର୍ବ ଅବସ୍ଥାକୁ ଫେରେ।</string>
 </resources>

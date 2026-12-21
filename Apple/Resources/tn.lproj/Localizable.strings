@@ -171,5 +171,5 @@
 "openai_api_key" = "Senotlolo sa API (OpenAI)";
 "settings.key_use" = "Dirisa senotlolo seno";
 "call.options" = "Ditaolo tse dingwe tsa motlotlo";
-"release_notes" = "Tlhopha Gemini 4 Live kgotsa GPT-Live-1.2 go nna sekao sa tlwaelo. O ka boloka dilotlolo tsa API ka bobedi mme wa reetsa disampole tsa mantswe a le 48 a GPT-Live.\n\nFa dilotlolo ka bobedi di bolokilwe, o ka fetola sekao fa o ntse o bua. Fa selekanyo sa tiriso se fitlheletswe, Proactiview e leka sekao se sengwe. O ka akaretsa dilotlolo ka bobedi mo faeleng e e romelwang kwa ntle.";
-"release_notes_apple" = "Dikonopo tsa mokwalo wa motlotlo ka nako ya one di na le maina a a tshwanang le a Android. Dithulaganyo di bontsha mofuta o o tsentsweng.";
+"release_notes" = "Fa dilotlolo ka bobedi di bolokilwe, o ka fetola sekao fa o ntse o bua.\n\nFa sekoloto sa API sa motlamedi wa jaanong se fela, Proactiview e fetogela mo sekaong se sengwe ka boyone.";
+"welcome.description" = "Bua ka tlhamalalo le Gemini 4 Live kgotsa GPT-Live-1.2 mme o reetse tlhaloso ya se khamera e se bonang.";

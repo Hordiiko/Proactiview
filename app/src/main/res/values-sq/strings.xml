@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Flisni me Gemini dhe lëreni të përshkruajë ndryshime të dobishme në pamjen e kamerës.</string>
     <string name="start_call">Filloni bisedën</string>
-    <string name="shortcut_short">Bisedoni me Gemini</string>
+    <string name="shortcut_short">Filloni bisedën</string>
     <string name="settings">Cilësimet</string>
     <string name="voice_heading">Zëri i asistentit</string>
     <string name="voice_button">Zgjidh zërin (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Cilësimet u ruajtën.</string>
     <string name="settings_save_error">Cilësimet nuk mund të ruheshin.</string>
     <string name="welcome_title">Mirë se vini në Proactiview</string>
-    <string name="welcome_description">Proactiview ju lidh me Gemini 4 Live. Me Video Proaktive, Gemini mund të flasë kur vëren një ndryshim të dobishëm në pamjen e kamerës edhe nëse nuk keni bërë një pyetje. Futni çelësin tuaj Gemini API për të filluar.</string>
+    <string name="welcome_description">Bisedo në kohë reale me Gemini 4 Live ose GPT-Live-1.2 dhe dëgjo përshkrime të asaj që sheh kamera.</string>
     <string name="backup_heading">Rezervimi i të dhënave</string>
     <string name="backup_notice">Mund të importoni dhe eksportoni një skedar që përmban historikun tuaj të bisedave dhe cilësimet e aplikacionit.</string>
     <string name="backup_import">Historiku dhe cilësimet e importit</string>

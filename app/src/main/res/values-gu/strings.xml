@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Gemini સાથે વાત કરો અને તેને કેમેરા વ્યૂમાં ઉપયોગી ફેરફારોનું વર્ણન કરવા દો.</string>
     <string name="start_call">વાતચીત શરૂ કરો</string>
-    <string name="shortcut_short">Gemini સાથે વાત કરો</string>
+    <string name="shortcut_short">વાતચીત શરૂ કરો</string>
     <string name="settings">સેટિંગ્સ</string>
     <string name="voice_heading">સહાયક અવાજ</string>
     <string name="voice_button">અવાજ પસંદ કરો (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">સેટિંગ્સ સાચવી.</string>
     <string name="settings_save_error">સેટિંગ્સ સાચવી શકાઈ નથી.</string>
     <string name="welcome_title">Proactiview માં આપનું સ્વાગત છે</string>
-    <string name="welcome_description">Proactiview તમને Gemini 4 લાઈવ સાથે જોડે છે. પ્રોએક્ટિવ વિડિયો સાથે, Gemini જ્યારે તમે કોઈ પ્રશ્ન ન પૂછ્યો હોય તો પણ તે કેમેરા વ્યૂમાં ઉપયોગી ફેરફારની નોંધ લે ત્યારે બોલી શકે છે. પ્રારંભ કરવા માટે તમારી Gemini API કી દાખલ કરો.</string>
+    <string name="welcome_description">Gemini 4 Live અથવા GPT-Live-1.2 સાથે લાઇવ વાત કરો અને કૅમેરા જે જુએ તેનું વર્ણન સાંભળો.</string>
     <string name="backup_heading">ડેટા બેકઅપ</string>
     <string name="backup_notice">તમે તમારા વાર્તાલાપ ઇતિહાસ અને એપ્લિકેશન સેટિંગ્સ ધરાવતી ફાઇલને આયાત અને નિકાસ કરી શકો છો.</string>
     <string name="backup_import">ઇતિહાસ અને સેટિંગ્સ આયાત કરો</string>

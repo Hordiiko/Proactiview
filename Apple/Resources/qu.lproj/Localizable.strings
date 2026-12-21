@@ -171,5 +171,5 @@
 "openai_api_key" = "API llave (OpenAI)";
 "settings.key_use" = "Kay kichanata llamk’achiy";
 "call.options" = "Aswan rimanakuy kamachiy";
-"release_notes" = "Gemini 4 Live utaq GPT-Live-1.2 ñawpaq llamk’anan modelota akllay. Iskay API kichanata waqaychayta, GPT-Live nisqapa 48 kunkanmanta rikch’anakunata uyariytapas atinki.\n\nIskay kichanata waqaychaspaqa rimachkaspayki modelota tikrayta atinki. Llamk’achiy sayayta aypaspa Proactiview huk modelota mallin. Iskay kichanata hurqusqa willañiqiman yapayta atinki.";
-"release_notes_apple" = "Kikin pachapi qillqaypa ñit’ina sutinkuna Android nisqapihina kanku. Churanakunapi churasqa laya rikukun.";
+"release_notes" = "Iskay kichanata waqaychaspaqa rimachkaspayki modelota tikrayta atinki.\n\nLlamkachisqa quqpa API qullqin tukukuptin, Proactiview kikinmanta huk modeloman tikran.";
+"welcome.description" = "Gemini 4 Live utaq GPT-Live-1.2 nisqawan kikin pachapi rimay, hinaspa imatachus cámara rikun chaypa willakuyninta uyariy.";

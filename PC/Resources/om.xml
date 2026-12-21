@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Gemini waliin haasa'aatii jijjiirama faayidaa qabu ilaalcha kaameraa keessatti haa ibsu.</string>
     <string name="start_call">Haasaa jalqabi</string>
-    <string name="shortcut_short">Gemini waliin haasa'aa</string>
+    <string name="shortcut_short">Haasaa jalqabi</string>
     <string name="settings">Sajoo</string>
     <string name="voice_heading">Sagalee gargaaraa</string>
     <string name="voice_button">Sagalee filadhu ({0}) .</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Sagalee gargaaraa qusatameera.</string>
     <string name="settings_saved">Sajoo qusatameera.</string>
     <string name="welcome_title">Baga gara Proactiview dhuftan</string>
-    <string name="welcome_description">Proactiview Gemini 4 Live waliin isin wal qunnamsiisa. Proactive Video waliin, Gemini gaaffii yoo hin gaafatin illee jijjiirama faayidaa qabu ilaalcha kaameraa irratti yeroo hubatu dubbachuu danda'a. Jalqabuuf furtuu Gemini API kee galchi.</string>
+    <string name="welcome_description">Gemini 4 Live yookaan GPT-Live-1.2 waliin kallattiin haasa’i, ibsa waan kaameraan argus dhaggeeffadhu.</string>
     <string name="backup_heading">Duubdeebii deetaa</string>
     <string name="backup_notice">Faayila seenaa haasawa keessanii fi qindaa'inoota appii keessanii of keessaa qabu galchuu fi erguu dandeessu.</string>
     <string name="backup_import">Seenaa fi qindaa'inoota galchi</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Maaltu haaraa</string>
     <string name="whats_new_version">{0} keessatti maaltu haaraa ta’e</string>
     <string name="help_voice_examples">“Waamicha kana xumuraa.”&#10;“Amma suuraa kaasi.”&#10;“Fuulli koo guutuun suuraa keessatti yoo mul’ate, suuraa kaasi.”&#10;“Suuraa iskiriinii fudhadhu.”&#10;“Yommuu iskiriiniin ibsu natti himi.”&#10;“Eessaa akkan waan akkanaa bitachuu danda’u weebsaayitii irratti barbaadaa.”</string>
-    <string name="release_notes">Gemini 4 Live yookaan GPT-Live-1.2 akka moodeela durtiitti filadhu. Furtuuwwan API lamaan kuusuu fi fakkeenya sagaleewwan GPT-Live 48 dhaggeeffachuu dandeessa.&#10;&#10;Furtuuwwan lamaan yoo kuufaman, yeroo marii moodeela jijjiiruu dandeessa. Daangaan itti fayyadamaa yoo ga'e, Proactiview moodeela isa kaan yaala. Faayila ergamu keessatti furtuuwwan lamaan dabaluu dandeessa.</string>
+    <string name="release_notes">Furtuuwwan lamaan yoo kuufaman, yeroo marii moodeela jijjiiruu dandeessa.&#10;&#10;Kireediitiin API dhiyeessaa ammaa yoo dhume, Proactiview ofumaan gara moodeela isa kaanii jijjiirama.</string>
     <string name="call_message">Ergaa gara Gemini</string>
     <string name="call_message_send">Erguu</string>
     <string name="call_message_error">Ergaan ergamuu hin dandeenye.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Moodeela jijjiiri</string>
     <string name="model_switched">Moodeelli jijjiirame</string>
     <string name="allow_openai_search">OpenAI Search hayyamaa</string>
-    <string name="release_notes_windows">Qabduuwwan Sajoo Enter yookaan Space fayyadamuun bani. Haala maayikiroofoonii fi viidiyoo duraanii deebisuuf karaa gabaabaa dhaabbii irra deebi'ii tuqi.</string>
 </resources>

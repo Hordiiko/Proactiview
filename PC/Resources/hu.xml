@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Beszéljen a Gemini-vel, és hagyja, hogy hasznos változásokat írjon le a kameranézetben.</string>
     <string name="start_call">Indítsa el a beszélgetést</string>
-    <string name="shortcut_short">Beszéljen a Gemini-vel</string>
+    <string name="shortcut_short">Indítsa el a beszélgetést</string>
     <string name="settings">Beállítások elemre</string>
     <string name="voice_heading">Asszisztens hangja</string>
     <string name="voice_button">Hang kiválasztása ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Segéd hangja mentve.</string>
     <string name="settings_saved">A beállítások mentve.</string>
     <string name="welcome_title">Üdvözöljük a Proactiview-ben</string>
-    <string name="welcome_description">A Proactiview összeköti Önt a Gemini 4 Live szolgáltatással. A Proaktív videó funkcióval a Gemini akkor is tud beszélni, ha hasznos változást észlel a kameranézetben, még akkor is, ha nem tett fel kérdést. A kezdéshez írja be a Gemini API kulcsát.</string>
+    <string name="welcome_description">Beszélgess élőben a Gemini 4 Live vagy a GPT-Live-1.2 modellel, és hallgasd meg, mit lát a kamera.</string>
     <string name="backup_heading">Adatmentés</string>
     <string name="backup_notice">Importálhat és exportálhat egy fájlt, amely a beszélgetési előzményeket és az alkalmazásbeállításokat tartalmazza.</string>
     <string name="backup_import">Előzmények és beállítások importálása</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Újdonságok</string>
     <string name="whats_new_version">A {0} újdonságai</string>
     <string name="help_voice_examples">„Fejezd be a hívást.”&#10;„Most készíts egy fotót.”&#10;„Készíts fotót, amikor az egész arcom látszik a képen.”&#10;„Készíts képernyőképet.”&#10;„Szólj, amikor felvillan a képernyő.”&#10;„Keresd meg az interneten, hol vehetek ilyesmit.”</string>
-    <string name="release_notes">Válaszd a Gemini 4 Live vagy a GPT-Live-1.2 modellt alapértelmezettként. Mindkét API-kulcsot elmentheted, és 48 GPT-Live-hang mintáját hallgathatod meg.&#10;&#10;Ha mindkét kulcsot elmentetted, beszélgetés közben is válthatsz modellt. A használati korlát elérésekor a Proactiview megpróbálja használni a másik modellt. Exportáláskor mindkét kulcsot belefoglalhatod a fájlba.</string>
+    <string name="release_notes">Ha mindkét kulcsot elmentetted, beszélgetés közben is válthatsz modellt.&#10;&#10;Ha az aktív szolgáltatónál elfogy az API-egyenleg, a Proactiview automatikusan átvált a másik modellre.</string>
     <string name="call_message">Üzenet a Gemini címre</string>
     <string name="call_message_send">Elküld</string>
     <string name="call_message_error">Az üzenetet nem sikerült elküldeni.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Modellváltás</string>
     <string name="model_switched">Modellváltás megtörtént</string>
     <string name="allow_openai_search">OpenAI Keresés engedélyezése</string>
-    <string name="release_notes_windows">A beállítások gombjait az Enter vagy a szóköz billentyűvel aktiválhatod. A szüneteltetés gyorsbillentyűjének ismételt megnyomása visszaállítja a mikrofon és a videó korábbi állapotát.</string>
 </resources>

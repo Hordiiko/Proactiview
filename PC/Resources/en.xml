@@ -4,7 +4,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Talk to Gemini and let it describe useful changes in the camera view.</string>
     <string name="start_call">Start conversation</string>
-    <string name="shortcut_short">Talk to Gemini</string>
+    <string name="shortcut_short">Start conversation</string>
     <string name="settings">Settings</string>
     <string name="voice_heading">Assistant voice</string>
     <string name="voice_button">Choose voice ({0})</string>
@@ -103,7 +103,7 @@
     <string name="voice_saved">Assistant voice saved.</string>
     <string name="settings_saved">Settings saved.</string>
     <string name="welcome_title">Welcome to Proactiview</string>
-    <string name="welcome_description">Proactiview connects you to Gemini 4 Live. With Proactive Video, Gemini can speak when it notices a useful change in the camera view even if you have not asked a question. Enter your Gemini API key to get started.</string>
+    <string name="welcome_description">Talk live with Gemini 4 Live or GPT-Live-1.2 and hear descriptions of what the camera sees. With Proactive Video, Gemini can tell you when it notices a useful change, even before you ask.</string>
     <string name="backup_heading">Data backup</string>
     <string name="backup_notice">You can import and export a file containing your conversation history and app settings.</string>
     <string name="backup_import">Import history and settings</string>
@@ -167,7 +167,7 @@
     <string name="whats_new">What’s new</string>
     <string name="whats_new_version">What’s new in {0}</string>
     <string name="help_voice_examples">“End this call.”&#10;“Take a photo now.”&#10;“Take a photo when my whole face is in the frame.”&#10;“Take a screenshot.”&#10;“Tell me when the screen lights up.”&#10;“Search the web for where I can buy something like this.”</string>
-    <string name="release_notes">Choose Gemini 4 Live or GPT-Live-1.2 as your default model. You can save both API keys and listen to samples of 48 GPT-Live voices.&#10;&#10;With both keys saved, you can switch models during a call. If you reach a usage limit, Proactiview tries the other model. Exports can include both keys.</string>
+    <string name="release_notes">With both API keys saved, you can switch between Gemini 4 Live and GPT-Live-1.2 manually during a call.&#10;&#10;When your API credits run out with the active provider, Proactiview automatically switches to the other model.</string>
     <string name="call_message">Message to Gemini</string>
     <string name="call_message_send">Send</string>
     <string name="call_message_error">The message could not be sent.</string>
@@ -182,5 +182,4 @@
     <string name="switch_model">Switch model</string>
     <string name="model_switched">Model switched</string>
     <string name="allow_openai_search">Allow OpenAI web search</string>
-    <string name="release_notes_windows">Use Enter or Space to activate buttons in Settings. Press the pause shortcut again to restore the previous microphone and video state.</string>
 </resources>

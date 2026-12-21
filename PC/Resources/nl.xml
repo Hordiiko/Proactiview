@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Praat met Gemini en laat hem nuttige veranderingen in het camerabeeld beschrijven.</string>
     <string name="start_call">Begin een gesprek</string>
-    <string name="shortcut_short">Praat met Gemini</string>
+    <string name="shortcut_short">Begin een gesprek</string>
     <string name="settings">Instellingen</string>
     <string name="voice_heading">Assistent stem</string>
     <string name="voice_button">Stem kiezen ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Assistentstem opgeslagen.</string>
     <string name="settings_saved">Instellingen opgeslagen.</string>
     <string name="welcome_title">Welkom bij Proactiview</string>
-    <string name="welcome_description">Proactiview verbindt u met Gemini 4 Live. Met Proactieve Video kan de Gemini spreken wanneer hij een nuttige verandering in het camerabeeld opmerkt, zelfs als u geen vraag heeft gesteld. Voer uw Gemini API-sleutel in om aan de slag te gaan.</string>
+    <string name="welcome_description">Praat live met Gemini 4 Live of GPT-Live-1.2 en hoor beschrijvingen van wat de camera ziet.</string>
     <string name="backup_heading">Gegevensback-up</string>
     <string name="backup_notice">U kunt een bestand importeren en exporteren met uw gespreksgeschiedenis en app-instellingen.</string>
     <string name="backup_import">Geschiedenis en instellingen importeren</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Wat is er nieuw</string>
     <string name="whats_new_version">Wat is er nieuw in de {0}</string>
     <string name="help_voice_examples">“Beëindig dit gesprek.”&#10;“Maak nu een foto.”&#10;“Maak een foto zodra mijn hele gezicht in beeld is.”&#10;“Maak een schermafbeelding.”&#10;“Laat het me weten als het scherm oplicht.”&#10;“Zoek op internet waar ik zoiets kan kopen.”</string>
-    <string name="release_notes">Kies Gemini 4 Live of GPT-Live-1.2 als standaardmodel. Je kunt beide API-sleutels opslaan en voorbeelden van 48 GPT-Live-stemmen beluisteren.&#10;&#10;Als beide sleutels zijn opgeslagen, kun je tijdens een gesprek van model wisselen. Bij het bereiken van de gebruikslimiet probeert Proactiview het andere model. Je kunt beide sleutels opnemen in de export.</string>
+    <string name="release_notes">Als beide sleutels zijn opgeslagen, kun je tijdens een gesprek van model wisselen.&#10;&#10;Als het API-tegoed bij de actieve aanbieder op is, schakelt Proactiview automatisch over naar het andere model.</string>
     <string name="call_message">Bericht aan Gemini</string>
     <string name="call_message_send">Versturen</string>
     <string name="call_message_error">Het bericht kon niet worden verzonden.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Wissel van model</string>
     <string name="model_switched">Model gewisseld</string>
     <string name="allow_openai_search">Sta OpenAI Zoeken toe</string>
-    <string name="release_notes_windows">Activeer knoppen in Instellingen met Enter of de spatiebalk. Druk opnieuw op de sneltoets voor pauzeren om de eerdere stand van de microfoon en video te herstellen.</string>
 </resources>

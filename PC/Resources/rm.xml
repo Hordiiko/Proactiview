@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Discurri cun Gemini e laschai explitgar quai midadas nizzaivlas en la vista da la camera.</string>
     <string name="start_call">Cumenzar in discurs</string>
-    <string name="shortcut_short">Discurri cun Gemini.</string>
+    <string name="shortcut_short">Cumenzar in discurs</string>
     <string name="settings">Parameters</string>
     <string name="voice_heading">Assistent linguistic</string>
     <string name="voice_button">Tscherner la vusch ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Assistent linguistic memorisà.</string>
     <string name="settings_saved">Pensums memorisads.</string>
     <string name="welcome_title">Bainvegni tar Proactiview.</string>
-    <string name="welcome_description">Proactiview collia cun Gemini 4 Live. Grazia a la funcziun da video proactiv po Gemini discurrer, uschespert che Vus constatais ina modificaziun relevanta en il maletg da la camera. Endatai Vossa clav Gemini API per cumenzar.</string>
+    <string name="welcome_description">Discurra directamain cun Gemini 4 Live u GPT-Live-1.2 e ta lascha descriver quai che la camera vesa.</string>
     <string name="backup_heading">Segirada da datas</string>
     <string name="backup_notice">Vus pudais importar ed exportar ina datoteca che cuntegna l’andament dal chat e las preferenzas da l’app.</string>
     <string name="backup_import">Importai il decurs e las parameters.</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Tge è nov?</string>
     <string name="whats_new_version">Tge è nov tar {0}?</string>
     <string name="help_voice_examples">«Terminescha quest discurs.»&#10;«Fa ussa ina fotografia.»&#10;«Fa ina fotografia cur che mia fatscha è dal tuttafatg visibla en il maletg.»&#10;«Fa in maletg dal visur.»&#10;«Di a mai cur ch’il visur s’envida.»&#10;«Tschertga en l’internet nua che jau poss cumprar insatge sumegliant.»</string>
-    <string name="release_notes">Tscherna Gemini 4 Live u GPT-Live-1.2 sco model da standard. Ti pos arcunar omaduas clavs API e tadlar emprovas da 48 vuschs da GPT-Live.&#10;&#10;Cun omaduas clavs arcunadas pos ti midar il model durant ina conversaziun. Sche la limita d’utilisaziun vegn cuntanschida, emprova Proactiview l’auter model. Ti pos includer omaduas clavs en l’export.</string>
+    <string name="release_notes">Cun omaduas clavs arcunadas pos ti midar il model durant ina conversaziun.&#10;&#10;Cur ch'il credit API dal furnitur activ è consumà, mida Proactiview automaticamain a l'auter model.</string>
     <string name="call_message">Messadi tar Gemini</string>
     <string name="call_message_send">Emissiuns</string>
     <string name="call_message_error">Il messadi n’è betg vegnì emess.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Midar model</string>
     <string name="model_switched">Model midà</string>
     <string name="allow_openai_search">Permetter la tschertga da OpenAI</string>
-    <string name="release_notes_windows">Activescha ils buttuns en las preferenzas cun Enter u la tasta da spazi. Smatga anc ina giada la cumbinaziun per pausa per restaurar il stadi precedent dal microfon e dal video.</string>
 </resources>

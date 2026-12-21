@@ -2,7 +2,7 @@
 <resources>
     <string name="home_description">Parlez à Gemini et laissez-le décrire les changements utiles dans le champ de la caméra.</string>
     <string name="start_call">Démarrer une conversation</string>
-    <string name="shortcut_short">Parler à Gemini</string>
+    <string name="shortcut_short">Démarrer une conversation</string>
     <string name="settings">Paramètres</string>
     <string name="voice_heading">Voix de l’assistant</string>
     <string name="voice_button">Choisir la voix ({0})</string>
@@ -100,7 +100,7 @@
     <string name="voice_saved">Voix de l’assistant enregistrée.</string>
     <string name="settings_saved">Paramètres enregistrés.</string>
     <string name="welcome_title">Bienvenue dans Proactiview</string>
-    <string name="welcome_description">Proactiview vous connecte à Gemini 4 Live. Avec Proactive Video, Gemini peut décrire spontanément un changement utile dans la vue de la caméra, même sans question. Saisissez votre clé API Gemini pour commencer.</string>
+    <string name="welcome_description">Discutez en direct avec Gemini 4 Live ou GPT-Live-1.2 et écoutez la description de ce que voit la caméra.</string>
     <string name="backup_heading">Sauvegarde des données</string>
     <string name="backup_notice">Vous pouvez importer et exporter un fichier contenant l’historique des conversations et les paramètres de l’application.</string>
     <string name="backup_import">Importer l’historique et les paramètres</string>
@@ -163,7 +163,7 @@
     <string name="whats_new">Nouveautés</string>
     <string name="whats_new_version">Nouveautés de la version {0}</string>
     <string name="help_voice_examples">« Termine cet appel. »&#10;« Prends une photo maintenant. »&#10;« Prends une photo quand tout mon visage est dans le cadre. »&#10;« Fais une capture d’écran. »&#10;« Préviens-moi quand l’écran s’allume. »&#10;« Cherche sur Internet où je peux acheter quelque chose comme ça. »</string>
-    <string name="release_notes">Choisissez Gemini 4 Live ou GPT-Live-1.2 comme modèle par défaut. Vous pouvez enregistrer les deux clés API et écouter des extraits de 48 voix de GPT-Live.&#10;&#10;Lorsque les deux clés sont enregistrées, vous pouvez changer de modèle pendant une conversation. Si la limite d’utilisation est atteinte, Proactiview essaie l’autre modèle. Vous pouvez inclure les deux clés dans l’exportation.</string>
+    <string name="release_notes">Lorsque les deux clés sont enregistrées, vous pouvez changer de modèle pendant une conversation.&#10;&#10;Lorsque le crédit API du fournisseur actif est épuisé, Proactiview passe automatiquement à l’autre modèle.</string>
     <string name="call_message">Message à Gemini</string>
     <string name="call_message_send">Envoyer</string>
     <string name="call_message_error">Impossible d’envoyer le message.</string>
@@ -182,5 +182,4 @@
     <string name="switch_model">Changer de modèle</string>
     <string name="model_switched">Modèle changé</string>
     <string name="allow_openai_search">Autoriser la recherche OpenAI</string>
-    <string name="release_notes_windows">Utilisez Entrée ou Espace pour activer les boutons des paramètres. Appuyez de nouveau sur le raccourci de pause pour rétablir l’état précédent du micro et de la vidéo.</string>
 </resources>

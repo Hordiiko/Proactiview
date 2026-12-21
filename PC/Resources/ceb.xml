@@ -3,7 +3,7 @@
     <string name="model_name">Gemini 4 Live</string>
     <string name="home_description">Pakigsulti sa Gemini ug ipahulagway kini nga mapuslanon nga mga pagbag-o sa pagtan-aw sa camera.</string>
     <string name="start_call">Sugdi ang panag-istoryahanay</string>
-    <string name="shortcut_short">Pakigsulti sa Gemini</string>
+    <string name="shortcut_short">Sugdi ang panag-istoryahanay</string>
     <string name="settings">Mga setting</string>
     <string name="voice_heading">Tingog sa katabang</string>
     <string name="voice_button">Pilia ang tingog ({0})</string>
@@ -102,7 +102,7 @@
     <string name="voice_saved">Gitipigan ang tingog sa katabang.</string>
     <string name="settings_saved">Gitipigan ang mga setting.</string>
     <string name="welcome_title">Welcome sa Proactiview</string>
-    <string name="welcome_description">Ang Proactiview nagkonektar kanimo sa Gemini 4 Live. Uban sa Proactive Video, ang Gemini makasulti kung nakamatikod kini nga mapuslanon nga pagbag-o sa pagtan-aw sa camera bisan kung wala ka mangutana. Pagsulod sa imong Gemini API nga yawe aron makasugod.</string>
+    <string name="welcome_description">Pakigsulti sa Gemini 4 Live o GPT-Live-1.2 sa aktuwal nga oras ug paminawa ang paghulagway sa makita sa kamera.</string>
     <string name="backup_heading">Pag-backup sa datos</string>
     <string name="backup_notice">Mahimo nimong i-import ug i-export ang usa ka file nga adunay sulud sa imong kasaysayan sa panag-istoryahanay ug mga setting sa app.</string>
     <string name="backup_import">Pag-import sa kasaysayan ug mga setting</string>
@@ -166,7 +166,7 @@
     <string name="whats_new">Unsa ang bag-o</string>
     <string name="whats_new_version">Unsa ang bag-o sa {0}</string>
     <string name="help_voice_examples">"Tapusa kini nga tawag."&#10;“Pagkuha ug litrato karon.”&#10;"Pagkuha og litrato kung ang akong tibuuk nga nawong naa sa frame."&#10;“Pagkuha ug screenshot.”&#10;“Sultihi ko kon mosiga na ang screen.”&#10;“Pangitaa sa web kon asa ko makapalit ug sama niini.”</string>
-    <string name="release_notes">Pilia ang Gemini 4 Live o GPT-Live-1.2 isip default nga modelo. Mahimo nimong tipigan ang duha ka API key ug paminawon ang mga sampol sa 48 ka tingog sa GPT-Live.&#10;&#10;Kon natipigan ang duha ka key, mahimo kang mag-ilis og modelo samtang nag-istorya. Kon maabot ang limitasyon sa paggamit, sulayan sa Proactiview ang laing modelo. Mahimong iapil ang duha ka key sa gi-export nga file.</string>
+    <string name="release_notes">Kon natipigan ang duha ka key, mahimo kang mag-ilis og modelo samtang nag-istorya.&#10;&#10;Kon mahurot ang API credit sa kasamtangang provider, awtomatikong mobalhin ang Proactiview sa laing modelo.</string>
     <string name="call_message">Mensahe sa Gemini</string>
     <string name="call_message_send">Ipadala</string>
     <string name="call_message_error">Ang mensahe dili mapadala.</string>
@@ -181,5 +181,4 @@
     <string name="switch_model">Ilisi ang modelo</string>
     <string name="model_switched">Nailisan ang modelo</string>
     <string name="allow_openai_search">Tugoti ang OpenAI Search</string>
-    <string name="release_notes_windows">Gamita ang Enter o Space sa mga buton sa Mga Setting. Pislita pag-usab ang shortcut sa paghunong kadiyot aron ibalik ang miaging kahimtang sa mikropono ug video.</string>
 </resources>

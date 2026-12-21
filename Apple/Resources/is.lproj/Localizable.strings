@@ -171,5 +171,5 @@
 "openai_api_key" = "API lykill (OpenAI)";
 "settings.key_use" = "Nota þennan lykil";
 "call.options" = "Fleiri samtalsstýringar";
-"release_notes" = "Veldu Gemini 4 Live eða GPT-Live-1.2 sem sjálfgefið líkan. Þú getur vistað báða API-lyklana og hlustað á sýnishorn af 48 GPT-Live röddum.\n\nÞegar báðir lyklarnir hafa verið vistaðir geturðu skipt um líkan í miðju samtali. Proactiview prófar hitt líkanið þegar notkunarmörkum er náð. Útflutt skrá getur innihaldið báða lyklana.";
-"release_notes_apple" = "Hnappar fyrir umritun í beinni heita það sama og í Android. Í stillingunum sést hvaða útgáfa er uppsett.";
+"release_notes" = "Þegar báðir lyklarnir hafa verið vistaðir geturðu skipt um líkan í miðju samtali.\n\nÞegar API-inneign hjá virka þjónustuveitandanum klárast skiptir Proactiview sjálfkrafa yfir í hitt líkanið.";
+"welcome.description" = "Talaðu í beinni við Gemini 4 Live eða GPT-Live-1.2 og fáðu lýsingar á því sem myndavélin sér.";

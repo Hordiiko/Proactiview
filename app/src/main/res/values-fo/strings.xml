@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Tosa við Gemini og lat hann lýsa gagnligar broytingar í myndatólsvísingini.</string>
     <string name="start_call">Byrja samrøðu</string>
-    <string name="shortcut_short">Tosa við Gemini</string>
+    <string name="shortcut_short">Byrja samrøðu</string>
     <string name="settings">Innstillingar</string>
     <string name="voice_heading">Hjálparrødd</string>
     <string name="voice_button">Vel rødd (%1$s)</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Innstillingar goymdar.</string>
     <string name="settings_save_error">Kundi ikki goyma innstillingar.</string>
     <string name="welcome_title">Vælkomin til Proactiview</string>
-    <string name="welcome_description">Proactiview knýtir teg til Gemini 4 Live. Við Proactive Video kann Gemini tosa, tá tað merkir eina gagnliga broyting í myndatólsvísingini, sjálvt um tú ikki hevur sett ein spurning. Skriva tín Gemini API lykil fyri at byrja.</string>
+    <string name="welcome_description">Tosa beinleiðis við Gemini 4 Live ella GPT-Live-1.2 og hoyr lýsingar av tí, sum myndatólið sær.</string>
     <string name="backup_heading">Dátubackup</string>
     <string name="backup_notice">Tú kanst innflyta og útflyta eina fílu, sum inniheldur tína samrøðusøgu og appinnstillingar.</string>
     <string name="backup_import">Innflyt søgu og innstillingar</string>

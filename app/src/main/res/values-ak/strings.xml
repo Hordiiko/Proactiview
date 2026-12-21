@@ -1,7 +1,7 @@
 <resources>
     <string name="home_description">Wo ne Gemini nkasa na ma ɛnkyerɛkyerɛ nsakrae a mfaso wɔ so wɔ mfoninitwa afiri no hwɛ mu.</string>
     <string name="start_call">Fi ase bɔ nkɔmmɔ</string>
-    <string name="shortcut_short">Wo ne Gemini nkasa</string>
+    <string name="shortcut_short">Fi ase bɔ nkɔmmɔ</string>
     <string name="settings">Nsiesiei a Wɔde Yɛ Adwuma</string>
     <string name="voice_heading">Ɔboafo nne</string>
     <string name="voice_button">Paw ɛnne (%1$s) .</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Nsiesiei ahorow a wɔakora so.</string>
     <string name="settings_save_error">Entumi nkora nhyehyɛe ahorow so.</string>
     <string name="welcome_title">Yɛma wo akwaaba ba Proactiview</string>
-    <string name="welcome_description">Proactiview de wo bata Gemini 4 Live ho. Proactive Video no, Gemini tumi kasa bere a ohu nsakrae a mfaso wɔ so wɔ mfoninitwa afiri no hwɛbea mu sɛ woanbisa asɛm mpo a. Hyehyɛ wo Gemini API safoa no na fi ase.</string>
+    <string name="welcome_description">Wo ne Gemini 4 Live anaa GPT-Live-1.2 nkasa tẽẽ na tie nea mfoninitwa mfiri no hu ho nkyerɛkyerɛmu.</string>
     <string name="backup_heading">Data a wɔde sie</string>
     <string name="backup_notice">Wubetumi de fael bi a wo nkɔmmɔbɔ abakɔsɛm ne app nhyehyɛe ahorow wom aba na wode akɔ amannɔne.</string>
     <string name="backup_import">Fa abakɔsɛm ne nhyehyɛe ahorow ba</string>

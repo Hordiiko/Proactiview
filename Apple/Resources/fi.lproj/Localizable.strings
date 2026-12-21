@@ -171,5 +171,5 @@
 "openai_api_key" = "API avain (OpenAI)";
 "settings.key_use" = "Käytä tätä avainta";
 "call.options" = "Lisää keskustelun ohjausta";
-"release_notes" = "Valitse oletusmalliksi Gemini 4 Live tai GPT-Live-1.2. Voit tallentaa molemmat API-avaimet ja kuunnella näytteitä 48 GPT-Live-äänestä.\n\nKun molemmat avaimet on tallennettu, voit vaihtaa mallia kesken puhelun. Käyttörajan täyttyessä Proactiview kokeilee toista mallia. Molemmat avaimet voi sisällyttää vientitiedostoon.";
-"release_notes_apple" = "Reaaliaikaisen litteroinnin painikkeet on nimetty kuten Androidissa. Asetuksissa näkyy asennettu versio.";
+"release_notes" = "Kun molemmat avaimet on tallennettu, voit vaihtaa mallia kesken puhelun.\n\nKun nykyisen palveluntarjoajan API-saldo loppuu, Proactiview vaihtaa automaattisesti toiseen malliin.";
+"welcome.description" = "Keskustele reaaliajassa Gemini 4 Liven tai GPT-Live-1.2:n kanssa ja kuuntele kuvauksia siitä, mitä kamera näkee.";
