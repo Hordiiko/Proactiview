@@ -58,7 +58,7 @@ struct RootView: View {
                             Text(L("app.name"))
                                 .font(.largeTitle.bold())
                             Text(L("home.description"))
-                                .foregroundStyle(.secondary)
+                                .foregroundStyle(.primary)
                         }
                     }
                     .padding(.vertical, 10)
