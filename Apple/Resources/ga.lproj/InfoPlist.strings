@@ -1,5 +1,5 @@
-"NSMicrophoneUsageDescription" = "Úsáideann Proactiview an micreafón le haghaidh comhráite gutha le Gemini.";
-"NSCameraUsageDescription" = "Úsáideann Proactiview an ceamara ionas gur féidir le Gemini cur síos a dhéanamh ar do thimpeallacht.";
+"NSMicrophoneUsageDescription" = "Úsáideann Proactiview an micreafón le haghaidh comhráite gutha le Gemini / GPT.";
+"NSCameraUsageDescription" = "Úsáideann Proactiview an ceamara ionas gur féidir le Gemini / GPT cur síos a dhéanamh ar do thimpeallacht.";
 "NSPhotoLibraryAddUsageDescription" = "Sábhálann Proactiview na grianghraif a ghlacann tú le linn comhrá ar an albam Proactiview.";
-"NSScreenCaptureUsageDescription" = "Roinneann Proactiview do scáileán le Gemini chun cabhrú leat aipeanna a úsáid agus cur síos a dhéanamh ar a bhfuil le feiceáil.";
+"NSScreenCaptureUsageDescription" = "Roinneann Proactiview do scáileán le Gemini / GPT chun cabhrú leat aipeanna a úsáid agus cur síos a dhéanamh ar a bhfuil le feiceáil.";
 "NSPhotoLibraryUsageDescription" = "Oscail íomhánna gafa";

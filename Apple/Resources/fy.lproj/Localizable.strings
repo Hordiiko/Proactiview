@@ -3,9 +3,9 @@
 "home.history" = "Konversaasje skiednis";
 "home.settings" = "Ynstellings";
 "home.favorites" = "Favorite petearen";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Praat mei Gemini en hear beskriuwingen fan betsjuttingsfolle feroarings yn it kameraôfbylding.";
-"home.no_key" = "Bewarje jo Gemini API-kaai earst yn Ynstellings.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Petearje live mei Gemini 4 Live of GPT-Live-1.2 en harkje nei beskriuwingen fan wat de kamera sjocht.";
+"home.no_key" = "Bewarje earst in API-kaai yn Ynstellings.";
 "settings.api_key" = "API kaai (Gemini)";
 "settings.save_key" = "Bewarje API kaai";
 "settings.key_saved" = "De API-kaai waard feilich bewarre yn Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Fersin";
 "call.title" = "Petear";
 "call.start" = "Begjin oprop";
-"call.start_hint" = "Ferbynt mei Gemini en begjint de mikrofoan neidat tastimming is ferliend.";
+"call.start_hint" = "Ferbynt mei it selekteare model en begjint de mikrofoan neidat jo tastimming hawwe jûn.";
 "call.end" = "Ein petear";
 "call.ended_notice" = "Konversaasje einige.";
 "call.connection_lost_notice" = "Ferbining ferlern.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Selektearret de stim en spilet syn sample";
 "settings.voice_preview_progress" = "Tariede of spylje de stekproef. As de API taryflimyt wurdt berikt, kin dit sawat in minút duorje.";
 "settings.echo_protection" = "Ekstra echo beskerming";
-"settings.echo_protection_info" = "As it ynskeakele is, wurdt mikrofoanaudio net ferstjoerd wylst Gemini spilet. Natuerlike stimûnderbrekking is dan net beskikber.";
+"settings.echo_protection_info" = "As it ynskeakele is, wurdt mikrofoanaudio net ferstjoerd wylst Gemini / GPT spilet. Natuerlike stimûnderbrekking is dan net beskikber.";
 "settings.gestures_section" = "Gebaren";
 "settings.shake_enabled" = "Shake gebeart tidens in petear";
 "settings.shake_sensitivity" = "Shake gefoelichheid";
@@ -108,7 +108,7 @@
 "settings.billing" = "Kontrolearje jo kredytbalans yn Google AI Studio";
 "settings.paste_key" = "Plak kaai fan klamboerd";
 "settings.api_key_hint" = "Fier de kaai yn sûnder spaasjes of brûk de Paste-kaai fan it klamboerd knop. De kaai wurdt feilich bewarre yn Keychain as it bewurkjen einiget.";
-"settings.key_invalid" = "Fier in jildige Gemini API-kaai yn sûnder spaasjes.";
+"settings.key_invalid" = "Fier in jildige API-kaai yn sûnder spaasjes.";
 "settings.key_clipboard_error" = "It klamboerd befettet gjin jildige API-kaai. Kopiearje de kaai fan Google AI Studio en besykje it nochris.";
 "settings.shake_unavailable_macos" = "It skodgebeart is allinich beskikber op iPhone en iPad.";
 "settings.data_section" = "Gegevens en reservekopy";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Ferbûn mei Gemini.";
 "call.state_reconnecting" = "Op 'e nij ferbine mei Gemini...";
 "call.state_ended" = "Konversaasje einige.";
-"call.microphone_permission_error" = "Tastean mikrofoan tagong yn iOS-ynstellingen om te praten mei Gemini.";
+"call.microphone_permission_error" = "Tastean mikrofoan tagong yn Ynstellings om in petear te begjinnen.";
 "call.media_resumed" = "Trochgean.";
 "call.media_paused" = "Mikrofoan, kamera en ljochten út.";
 "call.default_name" = "Petear";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API kaai (OpenAI)";
 "settings.key_use" = "Brûk dizze kaai";
 "call.options" = "Mear konversaasjekontrôles";
-"release_notes" = "Ekstra echo beskerming — Mear konversaasjekontrôles\nKontrolearje kredytbalâns yn Google AI Studio\nKontrolearje kredytbalâns yn OpenAI Platform";
+"release_notes" = "Ferbettere GPT-Live ferbining ôfhanneling en model ynstellings. Elke provider hat syn eigen API-kaaikontrôles, sykynstellingen en systeemynstruksjes. Ferbettere VoiceOver-labels en fokus yn 'e opropopsjes en konversaasjeskiednis.";
 "welcome.description" = "Petearje live mei Gemini 4 Live of GPT-Live-1.2 en harkje nei beskriuwingen fan wat de kamera sjocht.";
 "call.toggle_microphone" = "Dempe mikrofoan / Skeakelje de mikrofoan wer yn";
 "call.toggle_camera" = "Kamera oansette / Kamera útsette";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Fluchtoets foar petear 1";
 "settings.call_shortcut_two" = "Fluchtoets foar petear 2";
 "settings.run_call_shortcut" = "Fluchtoets foar petear";
-"release_notes_ios" = "iPhone, iPad — Fluchtoets foar petear 1, 2";
+"release_notes_ios" = "Begjin in konversaasje direkt fanút de fluchtoets-app. Mear konversaasjekontrôles iepent in apart menu mei in knop Werom.";
+"settings.model_configuration" = "Modellen en API kaai konfiguraasje";
+"settings.default_model" = "Standert model";
+"settings.additional_model_options" = "Oanfoljende ynstellings";
+"settings.provider_instruction" = "Systeem ynstruksje foar %@";
+"settings.provider_reset_instruction" = "Weromsette de standert systeemynstruksje foar %@";
+"call.openai_error" = "OpenAI flater %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live loskeppele.";
+"call.openai_invalid_response" = "GPT-Live joech in ûnjildich antwurd werom.";

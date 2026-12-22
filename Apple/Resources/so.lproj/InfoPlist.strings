@@ -1,5 +1,5 @@
-"NSMicrophoneUsageDescription" = "Proactiview waxay u isticmaashaa makarafoonka wada sheekeysiga codka ee Gemini.";
-"NSCameraUsageDescription" = "Proactiview waxay isticmaashaa kamarada si Gemini ay u sharaxdo agagaarkaaga.";
+"NSMicrophoneUsageDescription" = "Proactiview waxay u isticmaashaa makarafoonka wada sheekeysiga codka ee Gemini / GPT.";
+"NSCameraUsageDescription" = "Proactiview waxay isticmaashaa kamarada si Gemini / GPT ay u sharaxdo agagaarkaaga.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview wuxuu kaydiyaa sawirada aad qaadatid inta lagu jiro wada sheekeysiga albamka Proactiview.";
-"NSScreenCaptureUsageDescription" = "Proactiview waxay la wadaagtaa shaashaddaada Gemini si ay kaaga caawiso isticmaalka abka oo aad u sharaxdo waxa muuqda.";
+"NSScreenCaptureUsageDescription" = "Proactiview waxay la wadaagtaa shaashaddaada Gemini / GPT si ay kaaga caawiso isticmaalka abka oo aad u sharaxdo waxa muuqda.";
 "NSPhotoLibraryUsageDescription" = "Fur sawirada la qabtay";

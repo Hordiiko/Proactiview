@@ -166,7 +166,7 @@
     <string name="whats_new">Újdonságok</string>
     <string name="whats_new_version">A {0} újdonságai</string>
     <string name="help_voice_examples">„Fejezd be a hívást.”&#10;„Most készíts egy fotót.”&#10;„Készíts fotót, amikor az egész arcom látszik a képen.”&#10;„Készíts képernyőképet.”&#10;„Szólj, amikor felvillan a képernyő.”&#10;„Keresd meg az interneten, hol vehetek ilyesmit.”</string>
-    <string name="release_notes">Extra visszhangvédelem — További beszélgetésvezérlők&#10;Ellenőrizze a hitelegyenleget a Google AI Studio&#10;Ellenőrizze a hitelegyenleget a OpenAI Platform</string>
+    <string name="release_notes">Javítottuk a Gemini API kreditek kimerülésekor megjelenő üzenetet. A JSON biztonsági mentések megőrzik az Apple beállításaitól eltérő OpenAI-rendszerutasításokat.</string>
     <string name="call_message">Üzenet</string>
     <string name="call_message_send">Elküld</string>
     <string name="call_message_error">Az üzenetet nem sikerült elküldeni.</string>

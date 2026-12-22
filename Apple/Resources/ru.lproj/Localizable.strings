@@ -8,9 +8,9 @@
 "home.history" = "История разговоров";
 "home.settings" = "Настройки";
 "home.favorites" = "Избранные разговоры";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Общайтесь с Gemini и слушайте описания заметных изменений в кадре.";
-"home.no_key" = "Чтобы начать разговор, введите ключ API Gemini.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Общайтесь в реальном времени с Gemini 4 Live или GPT-Live-1.2 и слушайте описание того, что видит камера.";
+"home.no_key" = "Сначала сохраните ключ API в настройках.";
 "settings.api_key" = "Ключ API (Gemini)";
 "settings.save_key" = "Сохранить";
 "settings.key_saved" = "Ключ API надёжно сохранён в Связке ключей.";
@@ -20,7 +20,7 @@
 "common.error" = "Ошибка";
 "call.title" = "Разговор в реальном времени";
 "call.start" = "Начать разговор";
-"call.start_hint" = "Начать разговор";
+"call.start_hint" = "Подключается к выбранной модели и включает микрофон после предоставления разрешения.";
 "call.end" = "Завершить разговор";
 "call.ended_notice" = "Разговор завершён.";
 "call.connection_lost_notice" = "Связь с Gemini прервалась. Проверьте подключение к интернету и попробуйте снова.";
@@ -96,7 +96,7 @@
 "settings.voice_choice_hint" = "Голос помощника";
 "settings.voice_preview_progress" = "Загружаются голоса для вашего языка.";
 "settings.echo_protection" = "Дополнительная защита от эха";
-"settings.echo_protection_info" = "Если Gemini прерывает собственную речь, включите эту настройку перед следующим разговором. Приложение приостановит передачу звука с микрофона, пока говорит Gemini, и возобновит её после ответа.";
+"settings.echo_protection_info" = "Если Gemini / GPT прерывает собственную речь, включите эту настройку перед следующим разговором. Приложение приостановит передачу звука с микрофона, пока говорит Gemini / GPT, и возобновит её после ответа.";
 "settings.gestures_section" = "Встряхивание телефона во время звонка";
 "settings.shake_enabled" = "Встряхивание телефона во время звонка";
 "settings.shake_sensitivity" = "Чувствительность встряхивания";
@@ -106,7 +106,7 @@
 "settings.billing" = "Проверить остаток средств в Google AI Studio";
 "settings.paste_key" = "Вставить ключ из буфера обмена";
 "settings.api_key_hint" = "Ключ API Gemini";
-"settings.key_invalid" = "Введите действительный ключ API Gemini без пробелов.";
+"settings.key_invalid" = "Введите действительный ключ API без пробелов.";
 "settings.key_clipboard_error" = "В буфере обмена нет ключа API. Скопируйте ключ из Google AI Studio и попробуйте снова.";
 "settings.shake_unavailable_macos" = "Встряхните телефон, чтобы выключить микрофон, камеру и свет. Встряхните ещё раз, чтобы их восстановить.";
 "settings.data_section" = "Резервная копия данных";
@@ -124,7 +124,7 @@
 "call.state_connected" = "Подключено к Gemini.";
 "call.state_reconnecting" = "Повторное подключение к Gemini…";
 "call.state_ended" = "Разговор завершён.";
-"call.microphone_permission_error" = "Разрешите доступ к микрофону в настройках iOS, чтобы говорить с Gemini.";
+"call.microphone_permission_error" = "Разрешите доступ к микрофону в настройках, чтобы начать разговор.";
 "call.media_resumed" = "Возобновление.";
 "call.media_paused" = "Микрофон, камера и свет выключены.";
 "call.default_name" = "Разговор";
@@ -191,7 +191,7 @@
 "openai_api_key" = "Ключ API (OpenAI)";
 "settings.key_use" = "Использовать этот ключ";
 "call.options" = "Дополнительное управление разговором";
-"release_notes" = "Дополнительная защита от эха — Дополнительное управление разговором\nПроверить остаток средств в Google AI Studio\nПроверить остаток средств в OpenAI Platform";
+"release_notes" = "Улучшена обработка подключения GPT-Live и настройки модели. Каждый провайдер имеет свои собственные элементы управления ключами API, настройки поиска и системные инструкции. Улучшены метки VoiceOver и фокус в параметрах звонков и истории разговоров.";
 "welcome.description" = "Общайтесь в реальном времени с Gemini 4 Live или GPT-Live-1.2 и слушайте описание того, что видит камера.";
 "call.toggle_microphone" = "Выключить микрофон / Включить микрофон";
 "call.toggle_camera" = "Включить камеру / Выключить камеру";
@@ -202,4 +202,12 @@
 "settings.call_shortcut_one" = "Быстрое действие в разговоре 1";
 "settings.call_shortcut_two" = "Быстрое действие в разговоре 2";
 "settings.run_call_shortcut" = "Быстрое действие в разговоре";
-"release_notes_ios" = "iPhone, iPad — Быстрое действие в разговоре 1, 2";
+"release_notes_ios" = "Начните разговор прямо из приложения «Ярлыки». Дополнительные элементы управления беседой открывают отдельное меню с кнопкой «Назад».";
+"settings.model_configuration" = "Модели и конфигурация ключей API";
+"settings.default_model" = "Модель по умолчанию";
+"settings.additional_model_options" = "Дополнительные настройки";
+"settings.provider_instruction" = "Системная инструкция для %@";
+"settings.provider_reset_instruction" = "Восстановите системную инструкцию по умолчанию для %@.";
+"call.openai_error" = "Ошибка OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live отключен.";
+"call.openai_invalid_response" = "GPT-Live вернул неверный ответ.";

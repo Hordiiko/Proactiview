@@ -11,7 +11,7 @@
     <string name="help_voice">በጥሪ ጊዜ የድምፅ ትዕዛዞች</string>
     <string name="help_voice_examples">\"ይህን ጥሪ ጨርስ።\"\n\"አሁን ፎቶ አንሳ\"\n\"ፊቴ በሙሉ ፍሬም ውስጥ ሲሆን ፎቶ አንሳ።\"\n\"ቅጽበታዊ ገጽ እይታ ያንሱ።\"\n\"ስክሪኑ ሲበራ ንገረኝ\"\n\"እንዲህ ያለ ነገር የት እንደምገዛ ድሩን ፈልግ።\"</string>
     <string name="help_voice_light">\"የባትሪ መብራቱን አብራ።\"\n\"የባትሪ መብራቱን ያጥፉ።\"</string>
-    <string name="release_notes">ድምፅ መጨመሪያውን ተጭነው ይቆዩ — ፎቶ አንሳ / ቅጽበታዊ ገጽ እይታ\nድምፅ መቀነሻውን ተጭነው ይቆዩ — ውይይቱን ጨርስ\n\nተጨማሪ የማስተጋባት ጥበቃ — ተጨማሪ የውይይት መቆጣጠሪያዎች\nበGoogle AI Studio ውስጥ የብድር ቀሪ ሒሳብን ያረጋግጡ\nበOpenAI Platform ውስጥ የብድር ቀሪ ሒሳብን ያረጋግጡ</string>
+    <string name="release_notes">የጌሚኒ ኤፒአይ ክሬዲቶች ሲያልቅ የሚታየውን መልእክት አሻሽሏል። የJSON ምትኬዎች የተለየ የOpenAI ስርዓት መመሪያን ከአፕል መቼቶች ይጠብቃሉ።</string>
     <string name="call_message_open">መልእክት ጻፍ</string>
     <string name="call_message">መልእክት ወደ Gemini</string>
     <string name="call_message_send">ላክ</string>

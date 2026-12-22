@@ -3,9 +3,9 @@
 "home.history" = "Historia ya mazungumzo";
 "home.settings" = "Mipangilio";
 "home.favorites" = "Mazungumzo unayopenda";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Zungumza na Gemini na usikie maelezo ya mabadiliko ya maana katika picha ya kamera.";
-"home.no_key" = "Hifadhi ufunguo wako wa Gemini API katika Mipangilio kwanza.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Zungumza moja kwa moja na Gemini 4 Live au GPT-Live-1.2 na usikilize maelezo ya kile kamera inachoona.";
+"home.no_key" = "Hifadhi ufunguo wa API katika Mipangilio kwanza.";
 "settings.api_key" = "Kitufe cha API (Gemini)";
 "settings.save_key" = "Hifadhi kitufe cha API";
 "settings.key_saved" = "Kitufe cha API kilihifadhiwa kwa usalama katika Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Hitilafu";
 "call.title" = "Mazungumzo";
 "call.start" = "Anza simu";
-"call.start_hint" = "Inaunganisha kwa Gemini na kuwasha maikrofoni baada ya ruhusa kutolewa.";
+"call.start_hint" = "Huunganisha kwa muundo uliochaguliwa na kuwasha maikrofoni baada ya kutoa ruhusa.";
 "call.end" = "Maliza mazungumzo";
 "call.ended_notice" = "Mazungumzo yameisha.";
 "call.connection_lost_notice" = "Muunganisho umepotea.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Huchagua sauti na kucheza sampuli yake";
 "settings.voice_preview_progress" = "Kuandaa au kucheza sampuli. Ikiwa kikomo cha kiwango cha API kitafikiwa, hii inaweza kuchukua kama dakika moja.";
 "settings.echo_protection" = "Ulinzi wa ziada wa mwangwi";
-"settings.echo_protection_info" = "Inapowashwa, sauti ya maikrofoni haitumwa wakati Gemini inacheza. Ukatizaji wa sauti asilia basi haupatikani.";
+"settings.echo_protection_info" = "Inapowashwa, sauti ya maikrofoni haitumwa wakati Gemini / GPT inacheza. Ukatizaji wa sauti asilia basi haupatikani.";
 "settings.gestures_section" = "Ishara";
 "settings.shake_enabled" = "Tikisa ishara wakati wa mazungumzo";
 "settings.shake_sensitivity" = "Unyeti wa kutikisa";
@@ -108,7 +108,7 @@
 "settings.billing" = "Angalia salio lako la mkopo katika Google AI Studio";
 "settings.paste_key" = "Bandika ufunguo kutoka kwenye ubao wa kunakili";
 "settings.api_key_hint" = "Ingiza ufunguo bila nafasi au tumia kitufe cha Bandika kutoka kwenye kitufe cha ubao wa kunakili. Ufunguo umehifadhiwa kwa usalama katika Keychain wakati uhariri unaisha.";
-"settings.key_invalid" = "Weka ufunguo halali wa Gemini API bila nafasi.";
+"settings.key_invalid" = "Weka ufunguo halali wa API bila nafasi.";
 "settings.key_clipboard_error" = "Ubao wa kunakili hauna ufunguo halali wa API. Nakili ufunguo kutoka Google AI Studio na ujaribu tena.";
 "settings.shake_unavailable_macos" = "Ishara ya kutikisa inapatikana kwenye iPhone na iPad pekee.";
 "settings.data_section" = "Data na chelezo";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Imeunganishwa na Gemini.";
 "call.state_reconnecting" = "Inaunganisha tena kwa Gemini...";
 "call.state_ended" = "Mazungumzo yameisha.";
-"call.microphone_permission_error" = "Ruhusu ufikiaji wa maikrofoni katika mipangilio ya iOS ili kuzungumza na Gemini.";
+"call.microphone_permission_error" = "Ruhusu ufikiaji wa maikrofoni katika Mipangilio ili kuanzisha mazungumzo.";
 "call.media_resumed" = "Inaanza tena.";
 "call.media_paused" = "Maikrofoni, kamera na taa zimezimwa.";
 "call.default_name" = "Mazungumzo";
@@ -172,7 +172,7 @@
 "openai_api_key" = "Kitufe cha API (OpenAI)";
 "settings.key_use" = "Tumia ufunguo huu";
 "call.options" = "Vidhibiti zaidi vya mazungumzo";
-"release_notes" = "Kinga ya ziada ya mwangwi — Vidhibiti zaidi vya mazungumzo\nAngalia salio la mkopo katika Google AI Studio\nAngalia salio la mkopo katika OpenAI Platform";
+"release_notes" = "Utunzaji wa muunganisho wa GPT-Live na mipangilio ya modeli iliyoboreshwa. Kila mtoa huduma ana vidhibiti vyake vya vitufe vya API, mipangilio ya utafutaji na maagizo ya mfumo. Lebo za VoiceOver zimeboreshwa na kuangazia chaguo za simu na historia ya mazungumzo.";
 "welcome.description" = "Zungumza moja kwa moja na Gemini 4 Live au GPT-Live-1.2 na usikilize maelezo ya kile kamera inachoona.";
 "call.toggle_microphone" = "Zima maikrofoni / Washa maikrofoni";
 "call.toggle_camera" = "Washa kamera / Zima kamera";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Njia ya mkato ya mazungumzo 1";
 "settings.call_shortcut_two" = "Njia ya mkato ya mazungumzo 2";
 "settings.run_call_shortcut" = "Njia ya mkato ya mazungumzo";
-"release_notes_ios" = "iPhone, iPad — Njia ya mkato ya mazungumzo 1, 2";
+"release_notes_ios" = "Anzisha mazungumzo moja kwa moja kutoka kwa programu ya Njia za Mkato. Vidhibiti zaidi vya mazungumzo hufungua menyu tofauti na kitufe cha Nyuma.";
+"settings.model_configuration" = "Miundo na usanidi wa ufunguo wa API";
+"settings.default_model" = "Muundo chaguomsingi";
+"settings.additional_model_options" = "Mipangilio ya ziada";
+"settings.provider_instruction" = "Maagizo ya mfumo wa %@";
+"settings.provider_reset_instruction" = "Rejesha maagizo ya mfumo chaguomsingi ya %@";
+"call.openai_error" = "kosa la OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live imetenganishwa.";
+"call.openai_invalid_response" = "GPT-Live ilileta jibu lisilo sahihi.";

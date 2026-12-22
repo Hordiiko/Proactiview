@@ -17,13 +17,15 @@ A version tag triggers the TestFlight workflow for the shared iPhone and iPad bu
 - Background audio conversations on iPhone and iPad, subject to iOS camera suspension rules.
 - Local conversation history, favorites, portable archives, and conversation continuation.
 - Voice selection and previews for both providers.
-- 96 interface languages with per-language system instructions.
+- 96 interface languages with separate system instructions and search settings for Gemini and OpenAI.
 - VoiceOver labels, values, custom actions, predictable focus order, and reduced navigation cost.
 - API keys stored separately for each provider in Apple Keychain.
 
 ## Choose a model
 
-On the welcome screen or in **Settings**, choose a default live model and enter its API key. Save both keys to use **Switch model** under **More conversation controls**. Proactiview can try the other provider if the current one reports a quota limit. The new session receives recent messages from the active conversation as context. [Gemini API keys](https://aistudio.google.com/apikey) · [OpenAI Platform API keys](https://platform.openai.com/api-keys)
+On the welcome screen or under **Settings → Models and API key configuration**, choose a default model and enter its API key. Save both keys to use **Switch model** under **More conversation controls**. Proactiview can try the other provider if the current one reports a quota limit. The new session receives recent messages from the active conversation as context. [Gemini API keys](https://aistudio.google.com/apikey) · [OpenAI Platform API keys](https://platform.openai.com/api-keys)
+
+On iPhone and iPad, open **Proactiview** in the Shortcuts app and run **Start conversation** to open the app and start a call with the configured model. During a call, **More conversation controls** opens a menu with a **Back** button.
 
 GPT-Live requires an OpenAI Platform project with access to `gpt-live-1.2`. Its audio and video use WebRTC through WebKit. Choose a voice and play a preview in Settings. The preview uses the OpenAI API. [GPT-Live-1.2 documentation](https://developers.openai.com/api/docs/models/gpt-live-1.2)
 

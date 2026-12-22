@@ -166,7 +166,7 @@
     <string name="whats_new">Რა არის ახალი</string>
     <string name="whats_new_version">Რა არის ახალი {0}-ში</string>
     <string name="help_voice_examples">"დაასრულეთ ეს ზარი."&#10;"ახლავე გადაიღე ფოტო."&#10;"გადაიღე ფოტო, როცა მთელი ჩემი სახე ჩარჩოშია."&#10;"სკრინშოტის გადაღება."&#10;"მითხარი, როცა ეკრანი ანათებს."&#10;"მოძებნე ინტერნეტში, სადაც შემიძლია ვიყიდო მსგავსი რამ."</string>
-    <string name="release_notes">Დამატებითი ექოს დაცვა — Მეტი საუბრის კონტროლი&#10;Შეამოწმეთ საკრედიტო ბალანსი Google AI Studio-ში&#10;Შეამოწმეთ საკრედიტო ბალანსი OpenAI Platform-ში</string>
+    <string name="release_notes">გააუმჯობესა შეტყობინება, რომელიც ნაჩვენებია Gemini API კრედიტების ამოწურვისას. JSON სარეზერვო ასლები ინახავს ცალკე OpenAI სისტემის ინსტრუქციას Apple-ის პარამეტრებიდან.</string>
     <string name="call_message">შეტყობინება</string>
     <string name="call_message_send">Გაგზავნა</string>
     <string name="call_message_error">Შეტყობინების გაგზავნა ვერ მოხერხდა.</string>

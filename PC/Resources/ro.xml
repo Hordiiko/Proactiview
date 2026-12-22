@@ -166,7 +166,7 @@
     <string name="whats_new">Ce este nou</string>
     <string name="whats_new_version">Ce este nou în {0}</string>
     <string name="help_voice_examples">„Încheie apelul.”&#10;„Fă o fotografie acum.”&#10;„Fă o fotografie când toată fața mea este în cadru.”&#10;„Fă o captură de ecran.”&#10;„Spune-mi când se aprinde ecranul.”&#10;„Caută pe internet unde pot cumpăra ceva asemănător.”</string>
-    <string name="release_notes">Protecție suplimentară împotriva ecoului — Mai multe controale pentru conversație&#10;Verificați soldul creditului în Google AI Studio&#10;Verificați soldul creditului în OpenAI Platform</string>
+    <string name="release_notes">S-a îmbunătățit mesajul afișat atunci când creditele Gemini API sunt epuizate. Backup-urile JSON păstrează instrucțiunile separate ale sistemului OpenAI din setările Apple.</string>
     <string name="call_message">Mesaj</string>
     <string name="call_message_send">Trimite</string>
     <string name="call_message_error">Mesajul nu a putut fi trimis.</string>

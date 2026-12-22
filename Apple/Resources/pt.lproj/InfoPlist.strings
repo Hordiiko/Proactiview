@@ -1,5 +1,5 @@
-"NSMicrophoneUsageDescription" = "Proactiview usa o microfone para conversas de voz com Gemini.";
-"NSCameraUsageDescription" = "Proactiview usa a câmera para que Gemini possa descrever o que está ao seu redor.";
+"NSMicrophoneUsageDescription" = "Proactiview usa o microfone para conversas de voz com Gemini / GPT.";
+"NSCameraUsageDescription" = "Proactiview usa a câmera para que Gemini / GPT possa descrever o que está ao seu redor.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview salva as fotos tiradas durante uma conversa no álbum Proactiview.";
-"NSScreenCaptureUsageDescription" = "Proactiview compartilha sua tela com Gemini para ajudá-lo a usar aplicativos e descrever o que está visível.";
+"NSScreenCaptureUsageDescription" = "Proactiview compartilha sua tela com Gemini / GPT para ajudá-lo a usar aplicativos e descrever o que está visível.";
 "NSPhotoLibraryUsageDescription" = "Abrir imagens salvas";

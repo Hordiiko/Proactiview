@@ -11,7 +11,7 @@
     <string name="help_voice">Komàndu baat ci biir woote</string>
     <string name="help_voice_examples">\"Jeexal woote bii.\"\n\"Defal benn nataal leegi.\"\n\"Defal foto bi sama kanam yépp nekk ci kaadar bi.\"\n\"Jëlal ab nataalu ekraŋ.\"\n\"Wax ma kañ la ekraŋ bi leer.\"\n\"Seetal ci net bi fan laa mëna jëndee lu mel nii.\"</string>
     <string name="help_voice_light">\"Taalal làmp-tors bi.\"\n\"Fay làmp-tors bi.\"</string>
-    <string name="release_notes">Bës te téye butoŋu yokk baat bi — Defal nataal / nataalu ekraŋ\nBës te téye butoŋu wàññi baat bi — Jeexal waxtaan wi\n\nAar echo bu gëna mag — Yeneen doxalinu waxtaan\nSaytu saldo leble bi ci Google AI Studio\nSaytu saldo leble bi ci OpenAI Platform</string>
+    <string name="release_notes">Yokkatal mesaas bi ñuy wane su Gemini API credit yi jeexee. Sauvegarde JSON dafay denc tegtali sistem OpenAI bu tàqaloo ak jekkal Apple.</string>
     <string name="call_message_open">Bindal ab mesaas</string>
     <string name="call_message">Bataaxal bu jëm ci Gemini</string>
     <string name="call_message_send">Yónnee</string>

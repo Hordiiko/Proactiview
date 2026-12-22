@@ -166,7 +166,7 @@
     <string name="whats_new">He aha te mea hou</string>
     <string name="whats_new_version">He aha nga mea hou i roto i te {0}</string>
     <string name="help_voice_examples">"Whakamutua tenei waea."&#10;"Tangohia he whakaahua inaianei."&#10;"Tangohia he whakaahua ina ko toku mata katoa kei roto i te anga."&#10;“Hopukina he whakaahua o te mata.”&#10;"Korero mai ki ahau ina whiti te mata."&#10;"Rapuhia te paetukutuku mo te waahi ka taea e au te hoko i tetahi mea penei."</string>
-    <string name="release_notes">He whakamarumaru paoro atu — He maha atu nga mana whakahaere korero&#10;Tirohia te toenga nama kei Google AI Studio&#10;Tirohia te toenga nama kei OpenAI Platform</string>
+    <string name="release_notes">I pai ake te panui e whakaatuhia ana ka pau nga whiwhinga Gemini API. Ko nga taapiri JSON e pupuri ana i nga tohutohu punaha OpenAI motuhake mai i nga tautuhinga Apple.</string>
     <string name="call_message">Karere</string>
     <string name="call_message_send">Tukua</string>
     <string name="call_message_error">Kāore i taea te tuku te karere.</string>

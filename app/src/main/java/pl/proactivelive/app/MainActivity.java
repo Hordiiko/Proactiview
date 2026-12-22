@@ -52,6 +52,7 @@ import android.widget.ArrayAdapter;
 import android.widget.Button;
 import android.widget.CheckBox;
 import android.widget.EditText;
+import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.ListView;
 import android.widget.RadioButton;
@@ -92,6 +93,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private static final String OPEN_AI_VOICE = "openAiVoice";
     private static final String LIVE_PROVIDER = "liveProvider";
     private static final String OPEN_AI_SEARCH = "allowOpenAiSearch";
+    private static final String OPEN_AI_SYSTEM_INSTRUCTION = "openAiSystemInstruction";
     private static final String ECHO_PROTECTION_PREFERENCE = "echo_protection";
     private static final String ALLOW_GOOGLE_SEARCH = "allow_google_search";
     private static final String SETTINGS_MIGRATED = "app_settings_migrated";
@@ -1221,7 +1223,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 preferences.getBoolean(OPEN_AI_SEARCH, false), new PortableBackup.CallShortcuts(
                         CallShortcut.preference(preferences, true).id, CallShortcut.preference(preferences, false).id,
                         preferences.getString(CallShortcut.messageKey(true), ""),
-                        preferences.getString(CallShortcut.messageKey(false), "")));
+                        preferences.getString(CallShortcut.messageKey(false), "")),
+                preferences.getString(OPEN_AI_SYSTEM_INSTRUCTION, null));
     }
 
     private void importBackup(PortableBackup backup) throws Exception {
@@ -1241,6 +1244,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         if (backup.captureNameDateTime() != null) editor.putBoolean(CallPhoto.DATE_PREFERENCE, backup.captureNameDateTime());
         if (backup.allowGoogleSearch() != null) editor.putBoolean(ALLOW_GOOGLE_SEARCH, backup.allowGoogleSearch());
         if (backup.allowOpenAiSearch() != null) editor.putBoolean(OPEN_AI_SEARCH, backup.allowOpenAiSearch());
+        if (backup.openAiSystemInstruction() != null)
+            editor.putString(OPEN_AI_SYSTEM_INSTRUCTION, backup.openAiSystemInstruction());
         if ("openai".equals(backup.liveProvider()) || "gemini".equals(backup.liveProvider()))
             editor.putString(LIVE_PROVIDER, backup.liveProvider());
         if (java.util.Arrays.asList(OpenAiLive.VOICES).contains(backup.openAiVoice()))
@@ -2326,10 +2331,23 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
     private LinearLayout homeHeading() {
         LinearLayout group = column();
+        group.setOrientation(LinearLayout.HORIZONTAL);
+        group.setGravity(Gravity.TOP);
+
+        ImageView mark = new ImageView(this);
+        mark.setImageResource(R.drawable.ic_app);
+        mark.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+        LinearLayout.LayoutParams markLayout = new LinearLayout.LayoutParams(dp(54), dp(54));
+        markLayout.setMarginEnd(dp(14));
+        group.addView(mark, markLayout);
+
+        LinearLayout copy = column();
         TextView title = heading(R.string.app_name, 30);
         TextView description = label(R.string.welcome_description, 17);
-        add(group, title, 0);
-        add(group, description, 10);
+        description.setTextColor(SECONDARY_INK);
+        add(copy, title, 0);
+        add(copy, description, 8);
+        group.addView(copy, new LinearLayout.LayoutParams(0, -2, 1));
         for (TextView child : new TextView[]{title, description}) {
             child.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
         }

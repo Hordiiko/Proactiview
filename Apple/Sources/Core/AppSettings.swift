@@ -34,6 +34,7 @@ struct AppSettings: Codable, Equatable, Sendable {
 
     var languageCode: String
     var systemInstruction: String
+    var openAiSystemInstruction: String
     var voiceName = ""
     var liveProvider = "gemini"
     var openAiVoice = "marin"
@@ -63,13 +64,14 @@ struct AppSettings: Codable, Equatable, Sendable {
         case globalMicrophoneShortcut, globalCameraShortcut, globalScreenShortcut, globalDisableMediaShortcut
         case globalHangUpShortcut
         case globalPhotoShortcut
-        case liveProvider, openAiVoice, allowOpenAiSearch, welcomeCompleted
+        case liveProvider, openAiVoice, openAiSystemInstruction, allowOpenAiSearch, welcomeCompleted
         case firstCallShortcut, secondCallShortcut, firstCallShortcutMessage, secondCallShortcutMessage
     }
 
     init() {
         languageCode = Self.defaultLanguageCode
         systemInstruction = Self.defaultSystemInstruction(for: languageCode)
+        openAiSystemInstruction = systemInstruction
     }
 
     init(from decoder: Decoder) throws {
@@ -82,6 +84,8 @@ struct AppSettings: Codable, Equatable, Sendable {
         systemInstruction = normalizedInstruction.isEmpty || (isLegacyPolishDefault && languageCode != "pl")
             ? Self.defaultSystemInstruction(for: languageCode)
             : decodedInstruction
+        openAiSystemInstruction = try values.decodeIfPresent(String.self, forKey: .openAiSystemInstruction)
+            ?? systemInstruction
         voiceName = try values.decodeIfPresent(String.self, forKey: .voiceName) ?? ""
         liveProvider = try values.decodeIfPresent(String.self, forKey: .liveProvider) ?? "gemini"
         openAiVoice = try values.decodeIfPresent(String.self, forKey: .openAiVoice) ?? "marin"

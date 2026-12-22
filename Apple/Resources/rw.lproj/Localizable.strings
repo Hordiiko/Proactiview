@@ -3,9 +3,9 @@
 "home.history" = "Amateka y'ibiganiro";
 "home.settings" = "Igenamiterere";
 "home.favorites" = "Ibiganiro ukunda";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Vugana na Gemini hanyuma wumve ibisobanuro byimpinduka zifatika mumashusho ya kamera.";
-"home.no_key" = "Bika urufunguzo rwa Gemini API mbere.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Ganira ako kanya na Gemini 4 Live cyangwa GPT-Live-1.2 maze wumve ibisobanuro by'ibyo kamera ibona.";
+"home.no_key" = "Bika urufunguzo rwa API muri Igenamiterere mbere.";
 "settings.api_key" = "Urufunguzo rwa API (Gemini)";
 "settings.save_key" = "Bika urufunguzo rwa API";
 "settings.key_saved" = "Urufunguzo rwa API rwabitswe neza muri Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Ikosa";
 "call.title" = "Ikiganiro";
 "call.start" = "Tangira guhamagara";
-"call.start_hint" = "Ihuza na Gemini hanyuma itangira mikoro nyuma yo gutanga uruhushya.";
+"call.start_hint" = "Ihuze na moderi yatoranijwe hanyuma itangire mikoro nyuma yo gutanga uruhushya.";
 "call.end" = "Kurangiza ikiganiro";
 "call.ended_notice" = "Ikiganiro cyarangiye.";
 "call.connection_lost_notice" = "Kwihuza byatakaye.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Hitamo ijwi kandi ikine icyitegererezo cyayo";
 "settings.voice_preview_progress" = "Gutegura cyangwa gukina icyitegererezo. Niba igipimo cya API kigeze, ibi birashobora gufata umunota.";
 "settings.echo_protection" = "Kurinda echo yinyongera";
-"settings.echo_protection_info" = "Iyo bishobojwe, amajwi ya mikoro ntabwo yoherejwe mugihe Gemini ikina. Guhagarika amajwi karemano noneho ntibishoboka.";
+"settings.echo_protection_info" = "Iyo bishobojwe, amajwi ya mikoro ntabwo yoherejwe mugihe Gemini / GPT ikina. Guhagarika amajwi karemano noneho ntibishoboka.";
 "settings.gestures_section" = "Ibimenyetso";
 "settings.shake_enabled" = "Shyira ibimenyetso mu kiganiro";
 "settings.shake_sensitivity" = "Hindura ibyiyumvo";
@@ -108,7 +108,7 @@
 "settings.billing" = "Reba amafaranga yawe asigaye muri Google AI Studio";
 "settings.paste_key" = "Shyira urufunguzo muri clip clip";
 "settings.api_key_hint" = "Injira urufunguzo rudafite umwanya cyangwa ukoreshe urufunguzo rwa Paste kuva buto ya clipboard. Urufunguzo rwabitswe neza muri Keychain mugihe guhindura birangiye.";
-"settings.key_invalid" = "Injira urufunguzo rwa Gemini API rudafite umwanya.";
+"settings.key_invalid" = "Injira urufunguzo rwa API rwemewe rudafite umwanya.";
 "settings.key_clipboard_error" = "Ububiko ntiburimo urufunguzo rwa API. Gukoporora urufunguzo muri Google AI Studio hanyuma ugerageze.";
 "settings.shake_unavailable_macos" = "Ikimenyetso cyo kunyeganyeza kiboneka kuri iPhone na iPad gusa.";
 "settings.data_section" = "Ibyatanzwe na backup";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Proactiview yahujwe na Gemini.";
 "call.state_reconnecting" = "Proactiview irongera kwihuza na Gemini…";
 "call.state_ended" = "Ikiganiro cyarangiye.";
-"call.microphone_permission_error" = "Emerera mikoro kwinjira mumiterere ya iOS kuvugana na Gemini.";
+"call.microphone_permission_error" = "Emerera mikoro kwinjira muri Igenamiterere kugirango utangire ikiganiro.";
 "call.media_resumed" = "Gukomeza.";
 "call.media_paused" = "Microphone, kamera n'amatara.";
 "call.default_name" = "Ikiganiro";
@@ -172,7 +172,7 @@
 "openai_api_key" = "Urufunguzo rwa API (OpenAI)";
 "settings.key_use" = "Koresha uru rufunguzo";
 "call.options" = "Ibiganiro byinshi bigenzura";
-"release_notes" = "Kurinda echo birenze — Ibiganiro byinshi bigenzura\nReba amafaranga asigaye muri Google AI Studio\nReba amafaranga asigaye muri OpenAI Platform";
+"release_notes" = "Kunoza imikorere ya GPT-Live hamwe no kwerekana imiterere. Buri mutanga afite urufunguzo rwibanze rwa API, igenamiterere ryishakisha, hamwe nubuyobozi bwa sisitemu. Kunoza Ijwi ryamajwi kandi wibande mumahitamo yo guhamagara n'amateka y'ibiganiro.";
 "welcome.description" = "Ganira ako kanya na Gemini 4 Live cyangwa GPT-Live-1.2 maze wumve ibisobanuro by'ibyo kamera ibona.";
 "call.toggle_microphone" = "Zimya mikoro / Ongera ufungure mikoro";
 "call.toggle_camera" = "Fungura kamera / Zimya kamera";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Inzira y’ubusamo y’ikiganiro 1";
 "settings.call_shortcut_two" = "Inzira y’ubusamo y’ikiganiro 2";
 "settings.run_call_shortcut" = "Inzira y’ubusamo y’ikiganiro";
-"release_notes_ios" = "iPhone, iPad — Inzira y’ubusamo y’ikiganiro 1, 2";
+"release_notes_ios" = "Tangira ikiganiro uhereye muri porogaramu ya Shortcuts. Ibiganiro byinshi bigenzura bifungura menu itandukanye na buto yinyuma.";
+"settings.model_configuration" = "Icyitegererezo na API urufunguzo";
+"settings.default_model" = "Icyitegererezo";
+"settings.additional_model_options" = "Igenamiterere ry'inyongera";
+"settings.provider_instruction" = "Sisitemu amabwiriza ya %@";
+"settings.provider_reset_instruction" = "Kugarura sisitemu isanzwe ya %@";
+"call.openai_error" = "OpenAI ikosa %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live yaciwe.";
+"call.openai_invalid_response" = "GPT-Live yasubije igisubizo kitemewe.";

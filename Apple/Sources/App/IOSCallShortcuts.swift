@@ -39,6 +39,28 @@ enum IOSCallShortcutBridge {
     static let model = AppModel()
 }
 
+struct StartProactiviewConversation: AppIntent {
+    static var title: LocalizedStringResource = "home.start"
+    static var openAppWhenRun = true
+
+    @MainActor
+    func perform() async throws -> some IntentResult {
+        IOSCallShortcutBridge.model.shouldOpenCallFromShortcut = true
+        return .result()
+    }
+}
+
+struct ProactiviewShortcuts: AppShortcutsProvider {
+    static var appShortcuts: [AppShortcut] {
+        AppShortcut(
+            intent: StartProactiviewConversation(),
+            phrases: ["Start a conversation in \(.applicationName)"],
+            shortTitle: "home.start",
+            systemImageName: "waveform"
+        )
+    }
+}
+
 struct RunProactiviewCallShortcut: AppIntent {
     static var title: LocalizedStringResource = "settings.run_call_shortcut"
     static var openAppWhenRun = true

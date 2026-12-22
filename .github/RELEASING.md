@@ -2,6 +2,10 @@
 
 Production store releases remain manual. A version tag distributes test builds, prepares a GitHub Release draft, and builds the Android APK and Windows downloads in GitHub Actions.
 
+## Versioning policy
+
+Keep the public version unchanged while correcting and retesting the same planned release. Each replacement package must only receive a higher technical build number: `CFBundleVersion` for iOS and macOS, and `versionCode` for Android. Increase the public Apple marketing version and Android `versionName` only when starting a genuinely new release. For example, fixes made before publishing 5.0.5 remain 5.0.5 and are delivered as successive Apple builds and Android version codes.
+
 ## Release checklist
 
 1. Confirm that `main` contains the intended code and that Android, Apple, and Windows quality workflows are green.

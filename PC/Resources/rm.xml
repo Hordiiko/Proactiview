@@ -166,7 +166,7 @@
     <string name="whats_new">Tge è nov?</string>
     <string name="whats_new_version">Tge è nov tar {0}?</string>
     <string name="help_voice_examples">«Terminescha quest discurs.»&#10;«Fa ussa ina fotografia.»&#10;«Fa ina fotografia cur che mia fatscha è dal tuttafatg visibla en il maletg.»&#10;«Fa in maletg dal visur.»&#10;«Di a mai cur ch’il visur s’envida.»&#10;«Tschertga en l’internet nua che jau poss cumprar insatge sumegliant.»</string>
-    <string name="release_notes">Ulteriura protecziun da l’eco — Elements supplementars per diriger il discurs&#10;Controllar il credit da Google AI Studio.&#10;Controllar il credit da OpenAI Platform.</string>
+    <string name="release_notes">Il messadi per credits dad API da Gemini consumads è meglierà. La copia JSON mantegna l’instrucziun da sistem separada dad OpenAI da las opziuns da Apple.</string>
     <string name="call_message">Messadi</string>
     <string name="call_message_send">Emissiuns</string>
     <string name="call_message_error">Il messadi n’è betg vegnì emess.</string>

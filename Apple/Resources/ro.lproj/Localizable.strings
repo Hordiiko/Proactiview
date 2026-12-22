@@ -3,9 +3,9 @@
 "home.history" = "Istoricul conversațiilor";
 "home.settings" = "Setări";
 "home.favorites" = "Conversații preferate";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Discutați cu Gemini și auziți descrieri ale modificărilor semnificative ale imaginii camerei.";
-"home.no_key" = "Salvați mai întâi cheia Gemini API în Setări.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Vorbește în timp real cu Gemini 4 Live sau GPT-Live-1.2 și ascultă descrieri ale lucrurilor pe care le vede camera.";
+"home.no_key" = "Salvați mai întâi o cheie API în Setări.";
 "settings.api_key" = "Cheie API (Gemini)";
 "settings.save_key" = "Salvați cheia API";
 "settings.key_saved" = "Cheia API a fost salvată în siguranță în Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Eroare";
 "call.title" = "Conversaţie";
 "call.start" = "Începeți apelul";
-"call.start_hint" = "Se conectează la Gemini și pornește microfonul după ce se acordă permisiunea.";
+"call.start_hint" = "Se conectează la modelul selectat și pornește microfonul după ce acordați permisiunea.";
 "call.end" = "Încheiați conversația";
 "call.ended_notice" = "Conversația s-a încheiat.";
 "call.connection_lost_notice" = "Conexiunea pierdută.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Selectează vocea și redă eșantionul acesteia";
 "settings.voice_preview_progress" = "Pregătirea sau redarea probei. Dacă este atinsă limita de rată API, aceasta poate dura aproximativ un minut.";
 "settings.echo_protection" = "Protecție suplimentară împotriva ecourilor";
-"settings.echo_protection_info" = "Când este activat, sunetul microfonului nu este trimis în timpul redării Gemini. Întreruperea naturală a vocii este atunci indisponibilă.";
+"settings.echo_protection_info" = "Când este activat, sunetul microfonului nu este trimis în timpul redării Gemini / GPT. Întreruperea naturală a vocii este atunci indisponibilă.";
 "settings.gestures_section" = "Gesturi";
 "settings.shake_enabled" = "Agitați gestul în timpul unei conversații";
 "settings.shake_sensitivity" = "Agitați sensibilitatea";
@@ -108,7 +108,7 @@
 "settings.billing" = "Verificați soldul dvs. de credit în Google AI Studio";
 "settings.paste_key" = "Lipiți tasta din clipboard";
 "settings.api_key_hint" = "Introduceți cheia fără spații sau folosiți butonul Lipire din clipboard. Cheia este salvată în siguranță în Keychain când editarea se termină.";
-"settings.key_invalid" = "Introduceți o cheie Gemini API validă fără spații.";
+"settings.key_invalid" = "Introduceți o cheie API validă fără spații.";
 "settings.key_clipboard_error" = "Clipboard-ul nu conține o cheie API validă. Copiați cheia de pe Google AI Studio și încercați din nou.";
 "settings.shake_unavailable_macos" = "Gestul de scuturare este disponibil numai pe iPhone și iPad.";
 "settings.data_section" = "Date și backup";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Conectat la Gemini.";
 "call.state_reconnecting" = "Se reconecta la Gemini...";
 "call.state_ended" = "Conversația s-a încheiat.";
-"call.microphone_permission_error" = "Permiteți accesul la microfon în setările iOS pentru a vorbi cu Gemini.";
+"call.microphone_permission_error" = "Permiteți accesul la microfon în Setări pentru a începe o conversație.";
 "call.media_resumed" = "Reluarea.";
 "call.media_paused" = "Microfon, cameră și lumini stinse.";
 "call.default_name" = "Conversaţie";
@@ -172,7 +172,7 @@
 "openai_api_key" = "Cheie API (OpenAI)";
 "settings.key_use" = "Folosește această cheie";
 "call.options" = "Mai multe controale pentru conversație";
-"release_notes" = "Protecție suplimentară împotriva ecoului — Mai multe controale pentru conversație\nVerificați soldul creditului în Google AI Studio\nVerificați soldul creditului în OpenAI Platform";
+"release_notes" = "Gestionarea conexiunii GPT-Live și setările modelului îmbunătățite. Fiecare furnizor are propriile controale cheie API, setări de căutare și instrucțiuni de sistem. Etichete VoiceOver îmbunătățite și concentrare în opțiunile de apel și istoricul conversațiilor.";
 "welcome.description" = "Vorbește în timp real cu Gemini 4 Live sau GPT-Live-1.2 și ascultă descrieri ale lucrurilor pe care le vede camera.";
 "call.toggle_microphone" = "Dezactivați microfonul / Activați microfonul";
 "call.toggle_camera" = "Porniți camera / Opriți camera";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Comandă rapidă în conversație 1";
 "settings.call_shortcut_two" = "Comandă rapidă în conversație 2";
 "settings.run_call_shortcut" = "Comandă rapidă în conversație";
-"release_notes_ios" = "iPhone, iPad — Comandă rapidă în conversație 1, 2";
+"release_notes_ios" = "Începeți o conversație direct din aplicația Comenzi rapide. Mai multe comenzi de conversație deschide un meniu separat cu un buton Înapoi.";
+"settings.model_configuration" = "Modele și configurație cheie API";
+"settings.default_model" = "Model implicit";
+"settings.additional_model_options" = "Setări suplimentare";
+"settings.provider_instruction" = "Instrucțiuni de sistem pentru %@";
+"settings.provider_reset_instruction" = "Restaurați instrucțiunile implicite de sistem pentru %@";
+"call.openai_error" = "Eroare OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live deconectat.";
+"call.openai_invalid_response" = "GPT-Live a returnat un răspuns nevalid.";

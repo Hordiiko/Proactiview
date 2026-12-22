@@ -3,9 +3,9 @@
 "home.history" = "Hītori kōrero";
 "home.settings" = "Tautuhinga";
 "home.favorites" = "Ko nga korero tino pai";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Korero ki a Gemini ka whakarongo ki nga korero mo nga huringa whai kiko o te ahua o te kamera.";
-"home.no_key" = "Tiakina to matua Gemini API ki Tautuhinga i te tuatahi.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Kōrero mataora ki a Gemini 4 Live, ki a GPT-Live-1.2 rānei, ka whakarongo ki ngā whakamārama o tā te kāmera e kite ana.";
+"home.no_key" = "Tiakina he matua API ki Tautuhinga i te tuatahi.";
 "settings.api_key" = "API kī (Gemini)";
 "settings.save_key" = "Tiakina API kī";
 "settings.key_saved" = "I tiakina pai te kī API ki Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Hapa";
 "call.title" = "Kōrerorero";
 "call.start" = "Tīmata waea";
-"call.start_hint" = "Ka hono ki te Gemini ka timata te hopuoro i muri i te whakaaetanga.";
+"call.start_hint" = "Ka hono ki te tauira kua tohua ka timata te hopuoro i muri i to tuku whakaaetanga.";
 "call.end" = "Whakamutua te korerorero";
 "call.ended_notice" = "Ka mutu te korerorero.";
 "call.connection_lost_notice" = "Kua ngaro te hononga.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Ka kowhiri i te reo ka purei i tana tauira";
 "settings.voice_preview_progress" = "Te whakarite, te purei ranei i te tauira. Mena ka eke ki te rohe reiti API, ka roa pea te meneti.";
 "settings.echo_protection" = "He whakamarumaru paoro atu";
-"settings.echo_protection_info" = "Ina whakahohea, kaore e tukuna te ororongo hopuoro i te wa e purei ana a Gemini. Ka kore e waatea te aukati reo maori.";
+"settings.echo_protection_info" = "Ina whakahohea, kaore e tukuna te ororongo hopuoro i te wa e purei ana a Gemini / GPT. Ka kore e waatea te aukati reo maori.";
 "settings.gestures_section" = "Nga tohu";
 "settings.shake_enabled" = "Ruperupea te tohu i te wa e korerorero ana";
 "settings.shake_sensitivity" = "Ruperupea te tairongo";
@@ -108,7 +108,7 @@
 "settings.billing" = "Tirohia to toenga nama kei Google AI Studio";
 "settings.paste_key" = "Whakapirihia te taviri mai i te papatopenga";
 "settings.api_key_hint" = "Tāuruhia te kī me te kore mokowā, whakamahia te kī Whakapiri mai i te paatene papatopenga. Ka tiakina te matua ki te Keychain ka mutu te whakatika.";
-"settings.key_invalid" = "Tāuruhia he kī Gemini API whaimana me te kore mokowā.";
+"settings.key_invalid" = "Tāuruhia he kī API whaimana me te kore mokowā.";
 "settings.key_clipboard_error" = "Karekau he matua API i roto i te papatopenga. Tāruahia te kī mai i te Google AI Studio ka ngana ano.";
 "settings.shake_unavailable_macos" = "Kei te iPhone me te iPad anake te tohu wiri.";
 "settings.data_section" = "Raraunga me te taapiri";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Honoa ki Gemini.";
 "call.state_reconnecting" = "Kei te hono ano ki te Gemini…";
 "call.state_ended" = "Ka mutu te korerorero.";
-"call.microphone_permission_error" = "Whakaaetia te uru hopuoro ki nga tautuhinga iOS kia korero ki a Gemini.";
+"call.microphone_permission_error" = "Whakaaetia te uru hopuoro ki Tautuhinga hei timata korero.";
 "call.media_resumed" = "Te whakaara ano.";
 "call.media_paused" = "Ko te hopuoro, te kamera me nga rama ka weto.";
 "call.default_name" = "Kōrerorero";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API kī (OpenAI)";
 "settings.key_use" = "Whakamahia tēnei kī";
 "call.options" = "He maha atu nga mana whakahaere korero";
-"release_notes" = "He whakamarumaru paoro atu — He maha atu nga mana whakahaere korero\nTirohia te toenga nama kei Google AI Studio\nTirohia te toenga nama kei OpenAI Platform";
+"release_notes" = "Kua pai ake te whakahaere hononga GPT-Live me nga tautuhinga tauira. Kei ia kaiwhakarato ana ake mana matua API, tautuhinga rapu, me nga tohutohu punaha. Kua pai ake nga tapanga VoiceOver me te aro ki nga whiringa waea me te hitori korero.";
 "welcome.description" = "Kōrero mataora ki a Gemini 4 Live, ki a GPT-Live-1.2 rānei, ka whakarongo ki ngā whakamārama o tā te kāmera e kite ana.";
 "call.toggle_microphone" = "Wahangu hopuoro / Whakakā anō i te hopuoro";
 "call.toggle_camera" = "Whakakāhia te kāmera / Whakawetohia te kamera";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Pokatata kōrerorero 1";
 "settings.call_shortcut_two" = "Pokatata kōrerorero 2";
 "settings.run_call_shortcut" = "Pokatata kōrerorero";
-"release_notes_ios" = "iPhone, iPad — Pokatata kōrerorero 1, 2";
+"release_notes_ios" = "Tīmatahia he korerorero mai i te taupānga Pokatata. He maha ake nga mana korero ka whakatuwhera i tetahi tahua motuhake me te paatene Hoki.";
+"settings.model_configuration" = "Tauira me te whirihoranga matua API";
+"settings.default_model" = "Tauira taunoa";
+"settings.additional_model_options" = "Tautuhinga taapiri";
+"settings.provider_instruction" = "Nga tohutohu punaha mo %@";
+"settings.provider_reset_instruction" = "Whakahokia te tohutohu punaha taunoa mo %@";
+"call.openai_error" = "OpenAI hapa %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live kua momotu.";
+"call.openai_invalid_response" = "I whakahokia mai e GPT-Live he whakautu muhu.";

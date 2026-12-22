@@ -3,9 +3,9 @@
 "home.history" = "Vestluste ajalugu";
 "home.settings" = "Seaded";
 "home.favorites" = "Lemmikvestlused";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Rääkige Gemini-ga ja kuulake kaamerapildi tähenduslike muutuste kirjeldusi.";
-"home.no_key" = "Salvestage esmalt seadetes oma Gemini API võti.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Vestle reaalajas Gemini 4 Live’i või GPT-Live-1.2-ga ja kuula, mida kaamera näeb.";
+"home.no_key" = "Esmalt salvestage seadetes API võti.";
 "settings.api_key" = "API võti (Gemini)";
 "settings.save_key" = "Salvestage võti API";
 "settings.key_saved" = "Võti API salvestati turvaliselt kausta Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Viga";
 "call.title" = "Vestlus";
 "call.start" = "Alustage kõnet";
-"call.start_hint" = "Ühendub seadmega Gemini ja käivitab mikrofoni pärast loa andmist.";
+"call.start_hint" = "Loob ühenduse valitud mudeliga ja käivitab mikrofoni pärast loa andmist.";
 "call.end" = "Lõpeta vestlus";
 "call.ended_notice" = "Vestlus lõppes.";
 "call.connection_lost_notice" = "Ühendus katkes.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Valib hääle ja esitab selle näidise";
 "settings.voice_preview_progress" = "Proovi ettevalmistamine või esitamine. Kui API kiiruslimiit on saavutatud, võib selleks kuluda umbes minut.";
 "settings.echo_protection" = "Täiendav kajakaitse";
-"settings.echo_protection_info" = "Kui see on lubatud, ei saadeta mikrofoni heli Gemini esitamise ajal. Loomulik häälekatkestus pole siis saadaval.";
+"settings.echo_protection_info" = "Kui see on lubatud, ei saadeta mikrofoni heli Gemini / GPT esitamise ajal. Loomulik häälekatkestus pole siis saadaval.";
 "settings.gestures_section" = "Žestid";
 "settings.shake_enabled" = "Vestluse ajal raputage";
 "settings.shake_sensitivity" = "Raputamise tundlikkus";
@@ -108,7 +108,7 @@
 "settings.billing" = "Kontrollige oma krediidijääki dokumendis Google AI Studio";
 "settings.paste_key" = "Kleepige võti lõikelaualt";
 "settings.api_key_hint" = "Sisestage võti ilma tühikuteta või kasutage nuppu Kleebi lõikelaualt. Redigeerimise lõppedes salvestatakse võti turvaliselt kausta Keychain.";
-"settings.key_invalid" = "Sisestage kehtiv võti Gemini API ilma tühikuteta.";
+"settings.key_invalid" = "Sisestage kehtiv API-võti ilma tühikuteta.";
 "settings.key_clipboard_error" = "Lõikepuhver ei sisalda kehtivat võtit API. Kopeerige võti Google AI Studio-st ja proovige uuesti.";
 "settings.shake_unavailable_macos" = "Raputamisžest on saadaval ainult iPhone'is ja iPadis.";
 "settings.data_section" = "Andmed ja varundamine";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Ühendatud Gemini-ga.";
 "call.state_reconnecting" = "Uuesti ühendamine seadmega Gemini…";
 "call.state_ended" = "Vestlus lõppes.";
-"call.microphone_permission_error" = "Lubage iOS-i seadetes juurdepääs mikrofonile, et Gemini-ga rääkida.";
+"call.microphone_permission_error" = "Lubage vestluse alustamiseks seadetes juurdepääs mikrofonile.";
 "call.media_resumed" = "Jätkatakse.";
 "call.media_paused" = "Mikrofon, kaamera ja tuled väljas.";
 "call.default_name" = "Vestlus";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API võti (OpenAI)";
 "settings.key_use" = "Kasuta seda võtit";
 "call.options" = "Rohkem vestluse juhtelemente";
-"release_notes" = "Täiendav kajakaitse — Rohkem vestluse juhtelemente\nKontrollige krediidijääki dokumendis Google AI Studio\nKontrollige krediidijääki dokumendis OpenAI Platform";
+"release_notes" = "Täiustatud GPT-Live ühenduse käsitlemine ja mudeli seaded. Igal pakkujal on oma API võtme juhtelemendid, otsinguseaded ja süsteemijuhised. Täiustatud VoiceOveri sildid ja fookus kõnevalikutes ja vestluste ajaloos.";
 "welcome.description" = "Vestle reaalajas Gemini 4 Live’i või GPT-Live-1.2-ga ja kuula, mida kaamera näeb.";
 "call.toggle_microphone" = "Mikrofoni vaigistamine / Tühista mikrofoni vaigistus";
 "call.toggle_camera" = "Lülitage kaamera sisse / Lülitage kaamera välja";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Vestluse otsetee 1";
 "settings.call_shortcut_two" = "Vestluse otsetee 2";
 "settings.run_call_shortcut" = "Vestluse otsetee";
-"release_notes_ios" = "iPhone, iPad — Vestluse otsetee 1, 2";
+"release_notes_ios" = "Alustage vestlust otse otseteede rakendusest. Rohkem vestluse juhtelemente avab eraldi menüü koos nupuga Tagasi.";
+"settings.model_configuration" = "Mudelid ja API võtme konfiguratsioon";
+"settings.default_model" = "Vaikimisi mudel";
+"settings.additional_model_options" = "Lisaseaded";
+"settings.provider_instruction" = "Süsteemi juhised %@ile";
+"settings.provider_reset_instruction" = "Taastage %@ süsteemi vaikejuhised";
+"call.openai_error" = "OpenAI viga %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live on lahti ühendatud.";
+"call.openai_invalid_response" = "GPT-Live tagastas kehtetu vastuse.";

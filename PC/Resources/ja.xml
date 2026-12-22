@@ -163,7 +163,7 @@
     <string name="whats_new">新機能</string>
     <string name="whats_new_version">バージョン {0} の新機能</string>
     <string name="help_voice_examples">「この通話を終了して」&#10;「今すぐ写真を撮って」&#10;「私の顔全体が画面に入ったら写真を撮って」&#10;「スクリーンショットを撮って」&#10;「画面が明るくなったら教えて」&#10;「インターネットでこれと似たものが買える場所を調べて」</string>
-    <string name="release_notes">追加のエコー対策 — その他の会話操作&#10;Google AI Studio でクレジット残高を確認&#10;OpenAI Platform でクレジット残高を確認</string>
+    <string name="release_notes">Gemini API クレジットがなくなったときに表示されるメッセージを改善しました。 JSON バックアップには、Apple 設定からの個別の OpenAI システム命令が保存されます。</string>
     <string name="call_message">メッセージ</string>
     <string name="call_message_send">送信</string>
     <string name="call_message_error">メッセージを送信できませんでした。</string>

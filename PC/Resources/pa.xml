@@ -166,7 +166,7 @@
     <string name="whats_new">ਨਵਾਂ ਕੀ ਹੈ</string>
     <string name="whats_new_version">{0} ਵਿੱਚ ਨਵਾਂ ਕੀ ਹੈ</string>
     <string name="help_voice_examples">"ਇਸ ਕਾਲ ਨੂੰ ਖਤਮ ਕਰੋ।"&#10;"ਹੁਣ ਇੱਕ ਫੋਟੋ ਖਿੱਚੋ।"&#10;"ਜਦੋਂ ਮੇਰਾ ਪੂਰਾ ਚਿਹਰਾ ਫਰੇਮ ਵਿੱਚ ਹੋਵੇ ਤਾਂ ਇੱਕ ਫੋਟੋ ਖਿੱਚੋ।"&#10;"ਸਕਰੀਨਸ਼ਾਟ ਲਓ।"&#10;"ਮੈਨੂੰ ਦੱਸੋ ਜਦੋਂ ਸਕ੍ਰੀਨ ਲਾਈਟ ਹੁੰਦੀ ਹੈ।"&#10;"ਵੈੱਬ 'ਤੇ ਖੋਜ ਕਰੋ ਜਿੱਥੇ ਮੈਂ ਇਸ ਤਰ੍ਹਾਂ ਦੀ ਕੋਈ ਚੀਜ਼ ਖਰੀਦ ਸਕਦਾ ਹਾਂ।"</string>
-    <string name="release_notes">ਵਾਧੂ ਈਕੋ ਸੁਰੱਖਿਆ — ਹੋਰ ਗੱਲਬਾਤ ਕੰਟਰੋਲ&#10;Google AI Studio ਵਿੱਚ ਕ੍ਰੈਡਿਟ ਬਕਾਇਆ ਚੈੱਕ ਕਰੋ&#10;OpenAI Platform ਵਿੱਚ ਕ੍ਰੈਡਿਟ ਬਕਾਇਆ ਚੈੱਕ ਕਰੋ</string>
+    <string name="release_notes">Gemini API ਕ੍ਰੈਡਿਟ ਖਤਮ ਹੋਣ 'ਤੇ ਦਿਖਾਏ ਗਏ ਸੁਨੇਹੇ ਵਿੱਚ ਸੁਧਾਰ ਕੀਤਾ ਗਿਆ। JSON ਬੈਕਅੱਪ ਐਪਲ ਸੈਟਿੰਗਾਂ ਤੋਂ ਵੱਖਰੀ OpenAI ਸਿਸਟਮ ਹਦਾਇਤਾਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਰੱਖਦੇ ਹਨ।</string>
     <string name="call_message">ਸੁਨੇਹਾ</string>
     <string name="call_message_send">ਭੇਜੋ</string>
     <string name="call_message_error">ਸੁਨੇਹਾ ਭੇਜਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।</string>

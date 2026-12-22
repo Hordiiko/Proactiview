@@ -3,9 +3,9 @@
 "home.history" = "Povijest razgovora";
 "home.settings" = "Postavke";
 "home.favorites" = "Omiljeni razgovori";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Razgovarajte sa Gemini i poslušajte opise značajnih promjena u slici kamere.";
-"home.no_key" = "Prvo spremite svoj ključ Gemini API u Postavkama.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Razgovarajte uživo s Gemini 4 Live ili GPT-Live-1.2 i slušajte opise onoga što kamera vidi.";
+"home.no_key" = "Prvo spremite API ključ u Postavkama.";
 "settings.api_key" = "Ključ API (Gemini)";
 "settings.save_key" = "Spremite ključ API";
 "settings.key_saved" = "Ključ API je sigurno spremljen u Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Greška";
 "call.title" = "Razgovor";
 "call.start" = "Započni poziv";
-"call.start_hint" = "Spaja se na Gemini i pokreće mikrofon nakon odobrenja.";
+"call.start_hint" = "Povezuje se s odabranim modelom i pokreće mikrofon nakon što date dopuštenje.";
 "call.end" = "Završi razgovor";
 "call.ended_notice" = "Razgovor završen.";
 "call.connection_lost_notice" = "Veza izgubljena.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Odabire glas i reproducira njegov uzorak";
 "settings.voice_preview_progress" = "Priprema ili sviranje uzorka. Ako se dosegne ograničenje brzine API, to može potrajati otprilike minutu.";
 "settings.echo_protection" = "Dodatna zaštita od jeke";
-"settings.echo_protection_info" = "Kada je omogućeno, zvuk mikrofona se ne šalje dok Gemini svira. Prirodni glasovni prekid tada nije dostupan.";
+"settings.echo_protection_info" = "Kada je omogućeno, zvuk mikrofona se ne šalje dok Gemini / GPT svira. Prirodni glasovni prekid tada nije dostupan.";
 "settings.gestures_section" = "Geste";
 "settings.shake_enabled" = "Pokret protresanja tijekom razgovora";
 "settings.shake_sensitivity" = "Osjetljivost na tresti";
@@ -108,7 +108,7 @@
 "settings.billing" = "Provjerite svoje kreditno stanje u Google AI Studio";
 "settings.paste_key" = "Zalijepi ključ iz međuspremnika";
 "settings.api_key_hint" = "Unesite ključ bez razmaka ili upotrijebite gumb Zalijepi ključ iz međuspremnika. Ključ je sigurno spremljen u Keychain kada uređivanje završi.";
-"settings.key_invalid" = "Unesite važeći ključ Gemini API bez razmaka.";
+"settings.key_invalid" = "Unesite važeći API ključ bez razmaka.";
 "settings.key_clipboard_error" = "Međuspremnik ne sadrži važeći ključ API. Kopirajte ključ iz Google AI Studio i pokušajte ponovno.";
 "settings.shake_unavailable_macos" = "Pokret protresanja dostupan je samo na iPhoneu i iPadu.";
 "settings.data_section" = "Podaci i sigurnosna kopija";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Povezan na Gemini.";
 "call.state_reconnecting" = "Ponovno povezivanje na Gemini…";
 "call.state_ended" = "Razgovor završen.";
-"call.microphone_permission_error" = "Dopustite pristup mikrofonu u postavkama iOS-a da biste razgovarali sa Gemini.";
+"call.microphone_permission_error" = "Omogućite pristup mikrofonu u postavkama za početak razgovora.";
 "call.media_resumed" = "Nastavak.";
 "call.media_paused" = "Mikrofon, kamera i svjetla isključeni.";
 "call.default_name" = "Razgovor";
@@ -172,7 +172,7 @@
 "openai_api_key" = "Ključ API (OpenAI)";
 "settings.key_use" = "Upotrijebi ovaj ključ";
 "call.options" = "Više kontrola razgovora";
-"release_notes" = "Dodatna zaštita od jeke — Više kontrola razgovora\nProvjerite stanje kredita u Google AI Studio\nProvjerite stanje kredita u OpenAI Platform";
+"release_notes" = "Poboljšano rukovanje GPT-Live vezom i postavke modela. Svaki pružatelj usluga ima vlastite kontrole API ključa, postavke pretraživanja i upute sustava. Poboljšane oznake VoiceOvera i fokus u opcijama poziva i povijesti razgovora.";
 "welcome.description" = "Razgovarajte uživo s Gemini 4 Live ili GPT-Live-1.2 i slušajte opise onoga što kamera vidi.";
 "call.toggle_microphone" = "Isključi mikrofon / Uključi mikrofon";
 "call.toggle_camera" = "Uključi kameru / Isključite kameru";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Prečac za razgovor 1";
 "settings.call_shortcut_two" = "Prečac za razgovor 2";
 "settings.run_call_shortcut" = "Prečac za razgovor";
-"release_notes_ios" = "iPhone, iPad — Prečac za razgovor 1, 2";
+"release_notes_ios" = "Započnite razgovor izravno iz aplikacije Prečaci. Više kontrola razgovora otvara zasebni izbornik s gumbom Natrag.";
+"settings.model_configuration" = "Modeli i konfiguracija API ključa";
+"settings.default_model" = "Zadani model";
+"settings.additional_model_options" = "Dodatne postavke";
+"settings.provider_instruction" = "Upute sustava za %@";
+"settings.provider_reset_instruction" = "Vratite zadane upute sustava za %@";
+"call.openai_error" = "OpenAI pogreška %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live isključen.";
+"call.openai_invalid_response" = "GPT-Live je vratio nevažeći odgovor.";

@@ -3,9 +3,9 @@
 "home.history" = "د خبرو اترو تاریخ";
 "home.settings" = "ترتیبات";
 "home.favorites" = "د خوښې خبرې";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "د Gemini سره خبرې وکړئ او د کیمرې عکس کې د معنی بدلونونو توضیحات واورئ.";
-"home.no_key" = "خپل Gemini API کیلي لومړی په ترتیباتو کې خوندي کړئ.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "له Gemini 4 Live یا GPT-Live-1.2 سره ژوندۍ خبرې وکړئ او د هغه څه تشریح واورئ چې کمره یې ویني.";
+"home.no_key" = "لومړی په ترتیباتو کې د API کیلي خوندي کړئ.";
 "settings.api_key" = "API کیلي (Gemini)";
 "settings.save_key" = "د API کیلي خوندي کړئ";
 "settings.key_saved" = "د API کیلي په خوندي توګه په Keychain کې خوندي شوې.";
@@ -15,7 +15,7 @@
 "common.error" = "تېروتنه";
 "call.title" = "خبرې اترې";
 "call.start" = "تلیفون پیل کړئ";
-"call.start_hint" = "د Gemini سره وصل کیږي او د اجازې ترلاسه کولو وروسته مایکروفون پیل کوي.";
+"call.start_hint" = "ټاکل شوي ماډل سره وصل کیږي او مایکروفون پیل کوي وروسته له دې چې تاسو اجازه ورکړئ.";
 "call.end" = "خبرې اترې پای ته ورسوئ";
 "call.ended_notice" = "خبرې اترې پای ته ورسېدې.";
 "call.connection_lost_notice" = "اړیکه ورکه شوه.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "غږ غوره کوي او نمونه یې غږوي";
 "settings.voice_preview_progress" = "د نمونې چمتو کول یا لوبې کول. که د API نرخ حد ته رسیدلی وي، دا ممکن شاوخوا یوه دقیقه وخت ونیسي.";
 "settings.echo_protection" = "اضافي اکو محافظت";
-"settings.echo_protection_info" = "کله چې فعال شي، د مایکروفون آډیو نه لیږل کیږي پداسې حال کې چې Gemini پلی کیږي. د طبیعي غږ مداخله بیا شتون نلري.";
+"settings.echo_protection_info" = "کله چې فعال شي، د مایکروفون آډیو نه لیږل کیږي پداسې حال کې چې Gemini / GPT پلی کیږي. د طبیعي غږ مداخله بیا شتون نلري.";
 "settings.gestures_section" = "اشارې";
 "settings.shake_enabled" = "د خبرو اترو په جریان کې اشاره وکړئ";
 "settings.shake_sensitivity" = "حساسیت ټکان کړئ";
@@ -108,7 +108,7 @@
 "settings.billing" = "خپل کریډیټ بیلانس په Google AI Studio کې وګورئ";
 "settings.paste_key" = "د کلپ بورډ څخه کیلي پیسټ کړئ";
 "settings.api_key_hint" = "پرته له ځای څخه کیلي دننه کړئ یا د کلپ بورډ تڼۍ څخه د پیسټ کیلي وکاروئ. کیلي په خوندي ډول په Keychain کې خوندي کیږي کله چې ترمیم پای ته ورسیږي.";
-"settings.key_invalid" = "د ځای پرته د اعتبار وړ Gemini API کیلي دننه کړئ.";
+"settings.key_invalid" = "د ځای پرته د اعتبار وړ API کیلي دننه کړئ.";
 "settings.key_clipboard_error" = "کلیپبورډ د اعتبار وړ API کیلي نلري. کیلي د Google AI Studio څخه کاپي کړئ او بیا هڅه وکړئ.";
 "settings.shake_unavailable_macos" = "د شیک اشاره یوازې په iPhone او iPad کې شتون لري.";
 "settings.data_section" = "ډاټا او بیک اپ";
@@ -126,7 +126,7 @@
 "call.state_connected" = "د Gemini سره وصل دی.";
 "call.state_reconnecting" = "د Gemini سره بیا نښلول…";
 "call.state_ended" = "خبرې اترې پای ته ورسېدې.";
-"call.microphone_permission_error" = "په iOS ترتیباتو کې د مایکروفون لاسرسي ته اجازه ورکړئ چې Gemini سره خبرې وکړي.";
+"call.microphone_permission_error" = "د خبرو اترو پیل کولو لپاره په ترتیباتو کې د مایکروفون لاسرسي ته اجازه ورکړئ.";
 "call.media_resumed" = "بیا پیل کول.";
 "call.media_paused" = "مایکروفون، کیمره او څراغونه بند دي.";
 "call.default_name" = "خبرې اترې";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API کیلي (OpenAI)";
 "settings.key_use" = "دا کیلي وکاروئ";
 "call.options" = "د خبرو اترو نور کنټرولونه";
-"release_notes" = "د اکو اضافي محافظت — د خبرو اترو نور کنټرولونه\nپه Google AI Studio کې د کریډیټ بیلانس چیک کړئ\nپه OpenAI Platform کې د کریډیټ بیلانس چیک کړئ";
+"release_notes" = "د GPT-Live اتصال اداره کول او ماډل تنظیمات ښه شوي. هر برابرونکی خپل د API کلیدي کنټرولونه، د لټون ترتیب، او د سیسټم لارښوونې لري. د غږ اوور لیبلونه ښه شوي او د زنګ انتخابونو او د خبرو اترو تاریخ کې تمرکز.";
 "welcome.description" = "له Gemini 4 Live یا GPT-Live-1.2 سره ژوندۍ خبرې وکړئ او د هغه څه تشریح واورئ چې کمره یې ویني.";
 "call.toggle_microphone" = "مایکروفون خاموش کړئ / مایکروفون بېرته چالان کړئ";
 "call.toggle_camera" = "کیمره چالان کړئ / کیمره بنده کړئ";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "د خبرو لنډلار 1";
 "settings.call_shortcut_two" = "د خبرو لنډلار 2";
 "settings.run_call_shortcut" = "د خبرو لنډلار";
-"release_notes_ios" = "iPhone, iPad — د خبرو لنډلار 1, 2";
+"release_notes_ios" = "د شارټ کټ ایپ څخه مستقیم خبرې پیل کړئ. د خبرو اترو ډیر کنټرول د شا تڼۍ سره جلا مینو خلاصوي.";
+"settings.model_configuration" = "ماډلونه او د API کلیدي ترتیب";
+"settings.default_model" = "ډیفالټ ماډل";
+"settings.additional_model_options" = "اضافي ترتیبات";
+"settings.provider_instruction" = "د %@ لپاره د سیسټم لارښوونې";
+"settings.provider_reset_instruction" = "د %@ لپاره د ډیفالټ سیسټم لارښوونې بحال کړئ";
+"call.openai_error" = "OpenAI تېروتنه %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live منحل شو.";
+"call.openai_invalid_response" = "GPT-Live یو ناسم ځواب بیرته ورکړ.";

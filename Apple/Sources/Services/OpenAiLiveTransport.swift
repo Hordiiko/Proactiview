@@ -41,7 +41,7 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
 
     func start() throws {
         guard let resource = Bundle.main.url(forResource: "OpenAiMedia", withExtension: "html") else {
-            throw GeminiLiveError.disconnected
+            throw GeminiLiveError.openAiInvalidResponse
         }
         let config = WKWebViewConfiguration()
         config.websiteDataStore = .nonPersistent()
@@ -56,16 +56,17 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
         web = view
         view.loadHTMLString(try String(contentsOf: resource, encoding: .utf8), baseURL: Self.page)
         timeout = Task { [weak self] in
-            try? await Task.sleep(for: .seconds(30))
-            if !Task.isCancelled { self?.fail(GeminiLiveError.disconnected) }
+            try? await Task.sleep(for: .seconds(45))
+            if !Task.isCancelled { self?.fail(GeminiLiveError.openAiDisconnected) }
         }
     }
 
     static func attachMediaView(_ view: WKWebView) {
 #if os(iOS)
-        let window = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
-            .flatMap(\.windows).first { $0.isKeyWindow }
-        view.alpha = 0.01
+        let windows = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
+            .filter { $0.activationState != .background }
+            .flatMap(\.windows)
+        let window = windows.first { $0.isKeyWindow } ?? windows.first { !$0.isHidden }
         view.isUserInteractionEnabled = false
         view.accessibilityElementsHidden = true
         window?.insertSubview(view, at: 0)
@@ -84,7 +85,11 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
     }
 
     func webViewWebContentProcessDidTerminate(_ webView: WKWebView) {
-        fail(GeminiLiveError.disconnected)
+        fail(GeminiLiveError.openAiDisconnected)
+    }
+
+    func webView(_ webView: WKWebView, didFailProvisionalNavigation navigation: WKNavigation!, withError error: Error) {
+        fail(GeminiLiveError.openAiInvalidResponse)
     }
 
     func userContentController(_ controller: WKUserContentController, didReceive message: WKScriptMessage) {
@@ -110,7 +115,7 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
             }
         case "event":
             if let event = value["event"] as? [String: Any] { handle(event) }
-        case "failed": fail(GeminiLiveError.disconnected)
+        case "failed": fail(GeminiLiveError.openAiDisconnected)
         default: break
         }
     }
@@ -148,15 +153,26 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
             ])
             let (body, response) = try await URLSession.shared.data(for: request)
             guard !Task.isCancelled else { return }
-            guard let http = response as? HTTPURLResponse else { throw GeminiLiveError.disconnected }
+            guard let http = response as? HTTPURLResponse else { throw GeminiLiveError.openAiInvalidResponse }
             guard (200..<300).contains(http.statusCode) else {
-                throw GeminiLiveError.service(code: http.statusCode, status: "OpenAI", message: "")
+                throw Self.serviceError(code: http.statusCode, body: body)
             }
-            guard let json = try JSONSerialization.jsonObject(with: body) as? [String: Any],
+            guard let json = (try? JSONSerialization.jsonObject(with: body)) as? [String: Any],
                   let transport = json["transport"] as? [String: Any],
-                  let answer = transport["sdp"] as? String else { throw GeminiLiveError.disconnected }
+                  let answer = transport["sdp"] as? String, !answer.isEmpty
+            else { throw GeminiLiveError.openAiInvalidResponse }
             post(["kind": "answer", "sdp": answer])
         } catch { if !Task.isCancelled { fail(error) } }
+    }
+
+    static func serviceError(code: Int, body: Data) -> GeminiLiveError {
+        let response = (try? JSONSerialization.jsonObject(with: body)) as? [String: Any]
+        let error = response?["error"] as? [String: Any]
+        let candidate = (error?["code"] as? String) ?? (error?["type"] as? String) ?? ""
+        // API error messages can include part of a credential. Display only the machine-readable reason.
+        let allowed = CharacterSet(charactersIn: "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789_")
+        let reason = candidate.count <= 64 && candidate.unicodeScalars.allSatisfy(allowed.contains) ? candidate : ""
+        return .openAiService(code: code, reason: reason.isEmpty ? "HTTP \(code)" : reason)
     }
 
     private static func tool(_ name: String, _ description: String) -> [String: Any] {
@@ -172,8 +188,8 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
         case "error":
             let code = (event["error"] as? [String: Any])?["code"] as? String
             if code == "insufficient_quota" || code == "rate_limit_exceeded" {
-                fail(GeminiLiveError.service(code: 429, status: "OpenAI", message: ""))
-            } else if !ready { fail(GeminiLiveError.disconnected) }
+                fail(GeminiLiveError.openAiService(code: 429, reason: code ?? ""))
+            } else if !ready { fail(GeminiLiveError.openAiDisconnected) }
         case "session.input_transcript.delta", "session.output_transcript.delta":
             let output = event["type"] as? String == "session.output_transcript.delta"
             guard let text = event["delta"] as? String, !text.isEmpty else { return }
@@ -224,7 +240,7 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
     }
 
     func sendText(_ text: String) throws {
-        guard ready, text.utf8.count <= 1200 else { throw GeminiLiveError.disconnected }
+        guard ready, text.utf8.count <= 1200 else { throw GeminiLiveError.openAiDisconnected }
         send(["type": "session.thinking.append", "delegation_id": NSNull(),
               "content": "The caller typed the following. Answer aloud now: " + text])
     }
@@ -247,7 +263,7 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
             return
         }
         view.evaluateJavaScript("window.receiveLiveMedia(" + String(decoding: data, as: UTF8.self) + ")") { _, error in
-            if error != nil && completion == nil && !self.closed { self.fail(GeminiLiveError.disconnected) }
+            if error != nil && completion == nil && !self.closed { self.fail(GeminiLiveError.openAiInvalidResponse) }
             completion?()
         }
     }
@@ -270,6 +286,7 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
         web = nil
         Task { @MainActor in
             try? await Task.sleep(for: .milliseconds(500))
+            _ = try? await view.evaluateJavaScript("window.receiveLiveMedia?.({kind:'dispose'})")
             view.configuration.userContentController.removeScriptMessageHandler(forName: "liveMedia")
             view.stopLoading()
             view.removeFromSuperview()

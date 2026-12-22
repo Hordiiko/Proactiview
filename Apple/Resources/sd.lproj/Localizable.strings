@@ -3,9 +3,9 @@
 "home.history" = "گفتگو جي تاريخ";
 "home.settings" = "سيٽنگون";
 "home.favorites" = "پسنديده گفتگو";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Gemini سان ڳالهايو ۽ ڪئميرا جي تصوير ۾ بامعني تبديلين جا تفصيل ٻڌو.";
-"home.no_key" = "محفوظ ڪريو پنھنجي Gemini API کي پهرين سيٽنگن ۾.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Gemini 4 Live يا GPT-Live-1.2 سان سڌي ڳالهه ٻولهه ڪريو ۽ ڪئميرا جيڪو ڏسي ٿي ان جو بيان ٻڌو.";
+"home.no_key" = "پهرين سيٽنگون ۾ هڪ API چيڪ محفوظ ڪريو.";
 "settings.api_key" = "API چاٻي (Gemini)";
 "settings.save_key" = "محفوظ ڪريو API چيڪ";
 "settings.key_saved" = "API چيڪ محفوظ طور تي Keychain ۾ محفوظ ڪيو ويو.";
@@ -15,7 +15,7 @@
 "common.error" = "نقص";
 "call.title" = "ڳالهه ٻولهه";
 "call.start" = "ڪال شروع ڪريو";
-"call.start_hint" = "Gemini سان ڳنڍي ٿو ۽ اجازت ملڻ کان پوءِ مائڪروفون شروع ڪري ٿو.";
+"call.start_hint" = "منتخب ٿيل ماڊل سان ڳنڍيندو آهي ۽ توهان جي اجازت ڏيڻ کان پوءِ مائڪروفون شروع ڪندو آهي.";
 "call.end" = "گفتگو ختم ڪريو";
 "call.ended_notice" = "ڳالهه ٻولهه ختم ٿي وئي.";
 "call.connection_lost_notice" = "ڪنيڪشن گم ٿي ويو.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "آواز چونڊيو ۽ ان جو نمونو ادا ڪري ٿو";
 "settings.voice_preview_progress" = "نموني تيار ڪرڻ يا راند ڪرڻ. جيڪڏهن API جي شرح جي حد پهچي وئي آهي، اهو تقريبا هڪ منٽ وٺي سگھي ٿو.";
 "settings.echo_protection" = "اضافي گونج تحفظ";
-"settings.echo_protection_info" = "فعال ٿيڻ تي، Gemini کيڏڻ دوران مائڪروفون آڊيو نه موڪليو ويو. قدرتي آواز جي مداخلت وري دستياب ناهي.";
+"settings.echo_protection_info" = "فعال ٿيڻ تي، Gemini / GPT کيڏڻ دوران مائڪروفون آڊيو نه موڪليو ويو. قدرتي آواز جي مداخلت وري دستياب ناهي.";
 "settings.gestures_section" = "اشارا";
 "settings.shake_enabled" = "گفتگو دوران اشارو ڇڪيو";
 "settings.shake_sensitivity" = "ڇڪڻ جي حساسيت";
@@ -108,7 +108,7 @@
 "settings.billing" = "Google AI Studio ۾ پنهنجو ڪريڊٽ بيلنس چيڪ ڪريو";
 "settings.paste_key" = "ڪلپ بورڊ مان چيڪ پيسٽ ڪريو";
 "settings.api_key_hint" = "خالي جاءِ کان سواءِ ڪيچي داخل ڪريو يا ڪلپ بورڊ جي بٽڻ مان پيسٽ ڪريو استعمال ڪريو. ڪيڏي محفوظ طور تي محفوظ ڪئي وئي آهي Keychain ۾ جڏهن ترميم ختم ٿئي ٿي.";
-"settings.key_invalid" = "خالي جاءِ کان سواءِ صحيح Gemini API چيڪ داخل ڪريو.";
+"settings.key_invalid" = "خالي جاءِ کان سواءِ صحيح API چيڪ داخل ڪريو.";
 "settings.key_clipboard_error" = "ڪلپ بورڊ ۾ صحيح API چيڪ شامل ناهي. Google AI Studio مان چيڪ کي نقل ڪريو ۽ ٻيهر ڪوشش ڪريو.";
 "settings.shake_unavailable_macos" = "شيڪ اشارو صرف آئي فون ۽ iPad تي دستياب آهي.";
 "settings.data_section" = "ڊيٽا ۽ بيڪ اپ";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Gemini سان ڳنڍيل آهي.";
 "call.state_reconnecting" = "Gemini سان ٻيهر ڳنڍي رهيو آهي…";
 "call.state_ended" = "ڳالهه ٻولهه ختم ٿي وئي.";
-"call.microphone_permission_error" = "Gemini سان ڳالهائڻ لاءِ iOS سيٽنگن ۾ مائڪروفون جي رسائي جي اجازت ڏيو.";
+"call.microphone_permission_error" = "سيٽنگون ۾ مائڪروفون جي رسائي جي اجازت ڏيو گفتگو شروع ڪرڻ لاءِ.";
 "call.media_resumed" = "ٻيهر شروع ڪرڻ.";
 "call.media_paused" = "مائڪروفون، ڪئميرا ۽ بتيون بند.";
 "call.default_name" = "ڳالهه ٻولهه";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API چاٻي (OpenAI)";
 "settings.key_use" = "هيءَ چاٻي استعمال ڪريو";
 "call.options" = "وڌيڪ گفتگو ڪنٽرول";
-"release_notes" = "اضافي گونج تحفظ — وڌيڪ گفتگو ڪنٽرول\nGoogle AI Studio ۾ ڪريڊٽ بيلنس چيڪ ڪريو\nOpenAI Platform ۾ ڪريڊٽ بيلنس چيڪ ڪريو";
+"release_notes" = "بهتر ڪيل GPT-Live ڪنيڪشن هينڊلنگ ۽ ماڊل سيٽنگون. هر فراهم ڪندڙ وٽ پنهنجا API ڪيئي ڪنٽرول، ڳولا سيٽنگ، ۽ سسٽم جي هدايتون آهن. بهتر ڪيل وائس اوور ليبلز ۽ ڪال آپشنز ۽ گفتگو جي تاريخ ۾ فوڪس.";
 "welcome.description" = "Gemini 4 Live يا GPT-Live-1.2 سان سڌي ڳالهه ٻولهه ڪريو ۽ ڪئميرا جيڪو ڏسي ٿي ان جو بيان ٻڌو.";
 "call.toggle_microphone" = "مائڪروفون بند ڪريو / مائڪروفون جو آواز ٻيهر کوليو";
 "call.toggle_camera" = "ڪئميرا آن ڪريو / ڪئميرا بند ڪريو";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "ڳالهه ٻولهه جو شارٽ ڪٽ 1";
 "settings.call_shortcut_two" = "ڳالهه ٻولهه جو شارٽ ڪٽ 2";
 "settings.run_call_shortcut" = "ڳالهه ٻولهه جو شارٽ ڪٽ";
-"release_notes_ios" = "iPhone, iPad — ڳالهه ٻولهه جو شارٽ ڪٽ 1, 2";
+"release_notes_ios" = "شارٽ ڪٽ ايپ مان سڌو گفتگو شروع ڪريو. وڌيڪ گفتگو ڪنٽرول واپس بٽڻ سان هڪ الڳ مينيو کوليندو آهي.";
+"settings.model_configuration" = "ماڊلز ۽ API ڪنجي ترتيب";
+"settings.default_model" = "ڊفالٽ ماڊل";
+"settings.additional_model_options" = "اضافي سيٽنگون";
+"settings.provider_instruction" = "%@ لاءِ سسٽم ھدايتون";
+"settings.provider_reset_instruction" = "%@ لاءِ ڊفالٽ سسٽم هدايتون بحال ڪريو";
+"call.openai_error" = "OpenAI غلطي %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live ڌار ڪيو ويو.";
+"call.openai_invalid_response" = "GPT-Live هڪ غلط جواب ڏنو.";

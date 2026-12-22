@@ -166,7 +166,7 @@
     <string name="whats_new">नवीन काय आहे</string>
     <string name="whats_new_version">{0} मध्ये नवीन काय आहे</string>
     <string name="help_voice_examples">"हा कॉल संपवा."&#10;"आता एक फोटो काढा."&#10;"जेव्हा माझा संपूर्ण चेहरा फ्रेममध्ये असेल तेव्हा एक फोटो घ्या."&#10;"स्क्रीनशॉट घ्या."&#10;"स्क्रीन उजळेल तेव्हा मला सांगा."&#10;"मी असे काहीतरी कुठे खरेदी करू शकतो यासाठी वेबवर शोधा."</string>
-    <string name="release_notes">अतिरिक्त इको संरक्षण — अधिक संभाषण नियंत्रणे&#10;Google AI Studio मध्ये क्रेडिट शिल्लक तपासा&#10;OpenAI Platform मध्ये क्रेडिट शिल्लक तपासा</string>
+    <string name="release_notes">जेमिनी API क्रेडिट्स संपल्यावर दर्शविलेले संदेश सुधारित केले. JSON बॅकअप Apple सेटिंग्जमधील स्वतंत्र OpenAI सिस्टम सूचना जतन करतात.</string>
     <string name="call_message">संदेश</string>
     <string name="call_message_send">पाठवा</string>
     <string name="call_message_error">संदेश पाठवता आला नाही.</string>

@@ -18,22 +18,23 @@ on:
       runner:
         description: Apple build runner
         type: choice
-        options: [xcode-27, macos-26]
-        default: xcode-27
+        options: [self-hosted, xcode-27, macos-26]
+        default: self-hosted
   push:
     tags:
       - "v*"
+      - "!v5.1"
 
 permissions:
   contents: read
 
 concurrency:
-  group: apple-testflight
+  group: ${{ (inputs.existing_build_number == '' && (github.ref_type == 'tag' || inputs.runner == 'self-hosted')) && 'proactiview-apple-self-hosted' || 'apple-testflight-assignment' }}
   cancel-in-progress: false
 
 jobs:
   publish:
-    runs-on: ${{ inputs.existing_build_number == '' && (inputs.runner || 'xcode-27') || 'ubuntu-latest' }}
+    runs-on: ${{ inputs.existing_build_number != '' && 'ubuntu-latest' || ((github.ref_type == 'tag' || inputs.runner == 'self-hosted') && fromJSON('["self-hosted","macOS","ARM64","proactiview-apple"]') || (inputs.runner || 'xcode-27')) }}
     timeout-minutes: 60
     environment: app-store-testflight
     steps:
@@ -46,12 +47,20 @@ jobs:
         if: ${{ inputs.existing_build_number == '' }}
         shell: bash
         run: |
-          xcode_path="$(find /Applications -maxdepth 1 -type d -name 'Xcode_27*.app' -print | grep -E '^/Applications/Xcode_27(\.[0-9]+)*\.app$' | sort -V | tail -n 1)"
+          current_developer_dir="$(xcode-select -p 2>/dev/null || true)"
+          xcode_path=""
+          if [[ "$current_developer_dir" == /Applications/Xcode.app/Contents/Developer ]] \
+            && [[ -d /Applications/Xcode.app ]]; then
+            xcode_path=/Applications/Xcode.app
+          else
+            xcode_path="$(find /Applications -maxdepth 1 -type d -name 'Xcode_27*.app' -print | grep -E '^/Applications/Xcode_27(\.[0-9]+)*\.app$' | sort -V | tail -n 1)"
+          fi
           if [[ -z "$xcode_path" ]]; then
             echo "No stable Xcode 27 installation was found." >&2
             exit 1
           fi
-          sudo xcode-select --switch "$xcode_path/Contents/Developer"
+          echo "DEVELOPER_DIR=$xcode_path/Contents/Developer" >> "$GITHUB_ENV"
+          export DEVELOPER_DIR="$xcode_path/Contents/Developer"
           xcodebuild -version
           sdk_version="$(xcrun --sdk iphoneos --show-sdk-version)"
           sdk_major="${sdk_version%%.*}"
@@ -63,7 +72,11 @@ jobs:
 
       - name: Install XcodeGen
         if: ${{ inputs.existing_build_number == '' }}
-        run: brew install xcodegen
+        run: command -v xcodegen >/dev/null || brew install xcodegen
+
+      - name: Prepare isolated Apple build resources
+        if: ${{ inputs.existing_build_number == '' }}
+        run: bash .github/scripts/prepare_apple_runner.sh build
 
       - name: Import Apple distribution certificate
         if: ${{ inputs.existing_build_number == '' }}
@@ -149,6 +162,7 @@ jobs:
             -configuration Release \
             -destination 'generic/platform=iOS' \
             -archivePath "$RUNNER_TEMP/Proactiview-iOS.xcarchive" \
+            -derivedDataPath "$RUNNER_TEMP/Proactiview-DerivedData" \
             CURRENT_PROJECT_VERSION="$BUILD_NUMBER" \
             MARKETING_VERSION="$MARKETING_VERSION" \
             CODE_SIGN_IDENTITY=- \
@@ -176,6 +190,7 @@ jobs:
             -configuration Release \
             -destination 'generic/platform=macOS' \
             -archivePath "$RUNNER_TEMP/Proactiview-macOS.xcarchive" \
+            -derivedDataPath "$RUNNER_TEMP/Proactiview-DerivedData" \
             -allowProvisioningUpdates \
             -authenticationKeyPath "$KEY_PATH" \
             -authenticationKeyID "$APP_STORE_CONNECT_KEY_ID" \
@@ -215,3 +230,7 @@ jobs:
             echo
             cat "$RUNNER_TEMP/release-notes.txt"
           } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Clean isolated Apple runner resources
+        if: always() && inputs.existing_build_number == ''
+        run: bash .github/scripts/cleanup_apple_runner.sh

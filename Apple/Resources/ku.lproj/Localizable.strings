@@ -3,9 +3,9 @@
 "home.history" = "Dîroka axaftinê";
 "home.settings" = "Settings";
 "home.favorites" = "Axaftinên bijare";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Bi Gemini re bipeyivin û danasînên guhertinên watedar ên di wêneya kamerayê de bibihîzin.";
-"home.no_key" = "Pêşî mifteya Gemini API di Mîhengan de hilînin.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Bi Gemini 4 Live an GPT-Live-1.2 re zindî biaxive û guhdarî ravekirina tiştên ku kamera dibîne bike.";
+"home.no_key" = "Pêşî mifteyek API-ê di Mîhengan de hilînin.";
 "settings.api_key" = "API key (Gemini)";
 "settings.save_key" = "Bişkojka API tomar bike";
 "settings.key_saved" = "Bişkojka API bi ewlehî di Keychain de hate tomar kirin.";
@@ -15,7 +15,7 @@
 "common.error" = "Şaşî";
 "call.title" = "Kêfî";
 "call.start" = "Destpêkirina bangê";
-"call.start_hint" = "Bi Gemini ve girêdide û piştî destûr tê dayîn mîkrofonê dest pê dike.";
+"call.start_hint" = "Bi modela hilbijartî ve girêdide û piştî ku hûn destûr didin mîkrofonê dest pê dike.";
 "call.end" = "Danûstandin bi dawî bibe";
 "call.ended_notice" = "Sohbet bi dawî bû.";
 "call.connection_lost_notice" = "Têkilî winda bû.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Deng hildibijêre û nimûneya wê dileyze";
 "settings.voice_preview_progress" = "Amadekirin an lîstina nimûneyê. Ger sînorê rêjeya API bigihîje, dibe ku ev yek deqeyekê bigire.";
 "settings.echo_protection" = "Parastina echo Additional";
-"settings.echo_protection_info" = "Dema ku çalak be, dema ku Gemini dilîze, dengê mîkrofonê nayê şandin. Wê gavê qutkirina dengê xwezayî ne berdest e.";
+"settings.echo_protection_info" = "Dema ku çalak be, dema ku Gemini / GPT dilîze, dengê mîkrofonê nayê şandin. Wê gavê qutkirina dengê xwezayî ne berdest e.";
 "settings.gestures_section" = "Gestures";
 "settings.shake_enabled" = "Di dema axaftinê de îşaretan bihejînin";
 "settings.shake_sensitivity" = "Hesasiyetê dihejînin";
@@ -108,7 +108,7 @@
 "settings.billing" = "Balansa krediya xwe li Google AI Studio kontrol bikin";
 "settings.paste_key" = "Bişkojka ji clipboardê bixin";
 "settings.api_key_hint" = "Bişkojê bêyî valahiyê têkevin an jî bişkojka Paste ji bişkojka clipboard-ê bikar bînin. Dema ku guherandin bi dawî dibe, mift di Keychain de bi ewlehî tê hilanîn.";
-"settings.key_invalid" = "Mifteyek derbasdar Gemini API bêyî valahiyê binivîse.";
+"settings.key_invalid" = "Mifteyek API-ya derbasdar bêyî valahiyê têkevin.";
 "settings.key_clipboard_error" = "Klîpboard mifteyek derbasdar a API tune. Mifteya Google AI Studio kopî bikin û dîsa biceribînin.";
 "settings.shake_unavailable_macos" = "Hêza hejandinê tenê li ser iPhone û iPad-ê heye.";
 "settings.data_section" = "Dane û hilanînê";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Bi Gemini ve girêdayî ye.";
 "call.state_reconnecting" = "Ji nû ve bi Gemini ve tê girêdan…";
 "call.state_ended" = "Sohbet bi dawî bû.";
-"call.microphone_permission_error" = "Destûrê bide gihîştina mîkrofonê di mîhengên iOS-ê de ku bi Gemini re biaxive.";
+"call.microphone_permission_error" = "Destûrê bide gihîştina mîkrofonê di Mîhengan de da ku dest bi axaftinê bike.";
 "call.media_resumed" = "Resuming.";
 "call.media_paused" = "Mîkrofon, kamera û ronî vedimirin.";
 "call.default_name" = "Kêfî";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API key (OpenAI)";
 "settings.key_use" = "Vê kilîlê bi kar bîne";
 "call.options" = "Zêdetir kontrolên danûstendinê";
-"release_notes" = "Parastina echo Extra — Zêdetir kontrolên danûstendinê\nBalansa krediyê li Google AI Studio kontrol bikin\nBalansa krediyê li OpenAI Platform kontrol bikin";
+"release_notes" = "Desthilatdariya pêwendiya GPT-Live û mîhengên modelê çêtir kirin. Her pêşkêşker xwedan kontrolên mifteya API, mîhenga lêgerînê, û rêwerzên pergalê ye. Etîketên VoiceOver-ê çêtir kirin û di vebijarkên bang û dîroka danûstendinê de hûr dibin.";
 "welcome.description" = "Bi Gemini 4 Live an GPT-Live-1.2 re zindî biaxive û guhdarî ravekirina tiştên ku kamera dibîne bike.";
 "call.toggle_microphone" = "Mîkrofonê qut bike / Mîkrofonê vekin";
 "call.toggle_camera" = "Kamera veke / Kamera vemirînin";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Kurterêya axaftinê 1";
 "settings.call_shortcut_two" = "Kurterêya axaftinê 2";
 "settings.run_call_shortcut" = "Kurterêya axaftinê";
-"release_notes_ios" = "iPhone, iPad — Kurterêya axaftinê 1, 2";
+"release_notes_ios" = "Axaftinek rasterast ji sepana Shortcuts dest pê bikin. Zêdetir kontrolên danûstendinê bi bişkojka Vegerê menuyek cihê vedike.";
+"settings.model_configuration" = "Model û veavakirina mifteya API";
+"settings.default_model" = "Modela standard";
+"settings.additional_model_options" = "Mîhengên Additional";
+"settings.provider_instruction" = "Rêbernameya pergalê ji bo %@";
+"settings.provider_reset_instruction" = "Ji bo %@ talîmata pergalê ya xwerû vegerîne";
+"call.openai_error" = "OpenAI xelet %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live veqetandî.";
+"call.openai_invalid_response" = "GPT-Live bersivek nederbasdar vegerand.";

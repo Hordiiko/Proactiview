@@ -163,7 +163,7 @@
     <string name="whats_new">Nouveautés</string>
     <string name="whats_new_version">Nouveautés de la version {0}</string>
     <string name="help_voice_examples">« Termine cet appel. »&#10;« Prends une photo maintenant. »&#10;« Prends une photo quand tout mon visage est dans le cadre. »&#10;« Fais une capture d’écran. »&#10;« Préviens-moi quand l’écran s’allume. »&#10;« Cherche sur Internet où je peux acheter quelque chose comme ça. »</string>
-    <string name="release_notes">Protection supplémentaire contre l’écho — Autres commandes de conversation&#10;Consulter le solde de crédits dans Google AI Studio&#10;Consulter le solde de crédits dans OpenAI Platform</string>
+    <string name="release_notes">Amélioration du message affiché lorsque les crédits de l'API Gemini sont épuisés. Les sauvegardes JSON préservent les instructions système OpenAI distinctes des paramètres Apple.</string>
     <string name="call_message">Message</string>
     <string name="call_message_send">Envoyer</string>
     <string name="call_message_error">Impossible d’envoyer le message.</string>

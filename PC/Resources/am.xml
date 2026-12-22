@@ -166,7 +166,7 @@
     <string name="whats_new">ምን አዲስ ነገር አለ</string>
     <string name="whats_new_version">በ{0} ውስጥ ምን አዲስ ነገር አለ?</string>
     <string name="help_voice_examples">"ይህን ጥሪ ጨርስ።"&#10;"አሁን ፎቶ አንሳ"&#10;"ፊቴ በሙሉ ፍሬም ውስጥ ሲሆን ፎቶ አንሳ።"&#10;"ቅጽበታዊ ገጽ እይታ ያንሱ።"&#10;"ስክሪኑ ሲበራ ንገረኝ"&#10;"እንዲህ ያለ ነገር የት እንደምገዛ ድሩን ፈልግ።"</string>
-    <string name="release_notes">ተጨማሪ የማስተጋባት ጥበቃ — ተጨማሪ የውይይት መቆጣጠሪያዎች&#10;በGoogle AI Studio ውስጥ የብድር ቀሪ ሒሳብን ያረጋግጡ&#10;በOpenAI Platform ውስጥ የብድር ቀሪ ሒሳብን ያረጋግጡ</string>
+    <string name="release_notes">የጌሚኒ ኤፒአይ ክሬዲቶች ሲያልቅ የሚታየውን መልእክት አሻሽሏል። የJSON ምትኬዎች የተለየ የOpenAI ስርዓት መመሪያን ከአፕል መቼቶች ይጠብቃሉ።</string>
     <string name="call_message">መልእክት</string>
     <string name="call_message_send">ላክ</string>
     <string name="call_message_error">መልእክቱ መላክ አልተቻለም።</string>

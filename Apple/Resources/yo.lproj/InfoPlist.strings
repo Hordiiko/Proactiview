@@ -1,5 +1,5 @@
-"NSMicrophoneUsageDescription" = "Proactiview nlo gbohungbohun fun awọn ibaraẹnisọrọ ohun pẹlu Gemini.";
-"NSCameraUsageDescription" = "Proactiview nlo kamẹra ki Gemini le ṣe apejuwe agbegbe rẹ.";
+"NSMicrophoneUsageDescription" = "Proactiview nlo gbohungbohun fun awọn ibaraẹnisọrọ ohun pẹlu Gemini / GPT.";
+"NSCameraUsageDescription" = "Proactiview nlo kamẹra ki Gemini / GPT le ṣe apejuwe agbegbe rẹ.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview fipamọ awọn fọto ti o ya lakoko ibaraẹnisọrọ si awo orin Proactiview.";
-"NSScreenCaptureUsageDescription" = "Proactiview pin iboju rẹ pẹlu Gemini lati ṣe iranlọwọ fun ọ lati lo awọn ohun elo ati ṣe apejuwe ohun ti o han.";
+"NSScreenCaptureUsageDescription" = "Proactiview pin iboju rẹ pẹlu Gemini / GPT lati ṣe iranlọwọ fun ọ lati lo awọn ohun elo ati ṣe apejuwe ohun ti o han.";
 "NSPhotoLibraryUsageDescription" = "Ṣii awọn aworan ti o ya";

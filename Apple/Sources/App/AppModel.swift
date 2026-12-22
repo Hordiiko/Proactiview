@@ -5,6 +5,9 @@ import AVFoundation
 final class AppModel: ObservableObject {
     @Published private(set) var conversations: [Conversation] = []
     @Published var callState: CallState = .idle
+#if os(iOS)
+    @Published var shouldOpenCallFromShortcut = false
+#endif
     @Published private(set) var liveTranscript: [TranscriptEntry] = []
     @Published var presentedError: String?
     @Published var homeNotice: String?
@@ -105,6 +108,7 @@ final class AppModel: ObservableObject {
                 openAiApiKey: includeAPIKey ? try openAiKeyStore.read() : nil,
                 liveProvider: settings.liveProvider, openAiVoice: settings.openAiVoice,
                 allowOpenAiSearch: settings.allowOpenAiSearch,
+                openAiSystemInstruction: settings.openAiSystemInstruction,
                 callShortcutsMobile: .init(firstAction: settings.firstCallShortcut.rawValue,
                                            secondAction: settings.secondCallShortcut.rawValue,
                                            firstMessage: settings.firstCallShortcutMessage,
@@ -151,6 +155,8 @@ final class AppModel: ObservableObject {
             importedSettings.systemInstruction = importedInstruction.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
                 ? AppSettings.defaultSystemInstruction(for: importedSettings.languageCode)
                 : importedInstruction
+            importedSettings.openAiSystemInstruction = archive.settings.openAiSystemInstruction
+                ?? importedSettings.systemInstruction
             try await settingsStore.save(importedSettings)
             try await store.save(archive.conversations)
             AppLocalization.setLanguage(importedSettings.languageCode)
@@ -295,7 +301,7 @@ final class AppModel: ObservableObject {
     }
 
     func startConversation(continuing conversation: Conversation? = nil, switchTo: Bool? = nil) async {
-        guard callState == .idle || callState == .ended || switchTo != nil else { return }
+        guard !isCallActive || switchTo != nil else { return }
         let id = UUID()
         callID = id
         let previousCamera = isCameraRequestedEnabled
@@ -362,10 +368,11 @@ final class AppModel: ObservableObject {
                     await self.finishWithError(error)
                 }
             }
+            let instruction = usesOpenAi ? settings.openAiSystemInstruction : settings.systemInstruction
             let configuration = GeminiLiveConfiguration(
-                instruction: settings.systemInstruction.isEmpty
+                instruction: instruction.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
                     ? AppSettings.defaultSystemInstruction(for: settings.languageCode)
-                    : settings.systemInstruction,
+                    : instruction,
                 voiceName: usesOpenAi ? settings.openAiVoice : settings.voiceName,
                 history: conversation?.transcript ?? [],
                 videoEnabled: shouldStartCameraForSession || Self.screenSharingIsAvailable,
@@ -379,6 +386,18 @@ final class AppModel: ObservableObject {
         } catch {
             if callID == id { await finishWithError(error) }
         }
+    }
+
+    var isCallActive: Bool {
+        callState == .connecting || callState == .connected || callState == .reconnecting
+    }
+
+    var callStatusDescription: String {
+        applyingCallProvider(to: callState.accessibilityDescription)
+    }
+
+    private func applyingCallProvider(to message: String) -> String {
+        usesOpenAi ? message.replacingOccurrences(of: "Gemini", with: OpenAiLiveTransport.name) : message
     }
 
     func switchModel(automatic: Bool = false) async {

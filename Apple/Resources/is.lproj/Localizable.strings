@@ -3,9 +3,9 @@
 "home.history" = "Saga samtals";
 "home.settings" = "Stillingar";
 "home.favorites" = "Uppáhalds samtöl";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Talaðu við Gemini og heyrðu lýsingar á þýðingarmiklum breytingum á myndavélarmyndinni.";
-"home.no_key" = "Vistaðu Gemini API lykilinn þinn í Stillingar fyrst.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Talaðu í beinni við Gemini 4 Live eða GPT-Live-1.2 og fáðu lýsingar á því sem myndavélin sér.";
+"home.no_key" = "Vistaðu API lykil í stillingum fyrst.";
 "settings.api_key" = "API lykill (Gemini)";
 "settings.save_key" = "Vistaðu API lykilinn";
 "settings.key_saved" = "API lykillinn var vistaður á öruggan hátt í Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Villa";
 "call.title" = "Samtal";
 "call.start" = "Byrjaðu að hringja";
-"call.start_hint" = "Tengist Gemini og ræsir hljóðnemann eftir að leyfi hefur verið veitt.";
+"call.start_hint" = "Tengist valinni gerð og ræsir hljóðnemann eftir að þú hefur veitt leyfi.";
 "call.end" = "Ljúktu samtali";
 "call.ended_notice" = "Samtalinu lauk.";
 "call.connection_lost_notice" = "Tenging rofin.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Velur röddina og spilar sýnishorn hennar";
 "settings.voice_preview_progress" = "Að undirbúa eða spila sýnishornið. Ef API hraðamörkum er náð getur þetta tekið um eina mínútu.";
 "settings.echo_protection" = "Auka bergmálsvörn";
-"settings.echo_protection_info" = "Þegar virkt er hljóðnema ekki sent á meðan Gemini er í spilun. Eðlileg raddröskun er þá ekki tiltæk.";
+"settings.echo_protection_info" = "Þegar virkt er hljóðnema ekki sent á meðan Gemini / GPT er í spilun. Eðlileg raddröskun er þá ekki tiltæk.";
 "settings.gestures_section" = "Bendingar";
 "settings.shake_enabled" = "Hristu látbragði meðan á samtali stendur";
 "settings.shake_sensitivity" = "Hrist næmi";
@@ -108,7 +108,7 @@
 "settings.billing" = "Athugaðu inneign þína í Google AI Studio";
 "settings.paste_key" = "Límdu lykilinn af klemmuspjaldinu";
 "settings.api_key_hint" = "Sláðu inn lykilinn án bils eða notaðu hnappinn Líma af klemmuspjaldi. Lykillinn er vistaður á öruggan hátt í Keychain þegar klippingu lýkur.";
-"settings.key_invalid" = "Sláðu inn gildan Gemini API lykil án bils.";
+"settings.key_invalid" = "Sláðu inn gildan API lykil án bils.";
 "settings.key_clipboard_error" = "Klemmuspjaldið inniheldur ekki gildan API lykil. Afritaðu lykilinn frá Google AI Studio og reyndu aftur.";
 "settings.shake_unavailable_macos" = "Hristingarbendingin er aðeins fáanleg á iPhone og iPad.";
 "settings.data_section" = "Gögn og öryggisafrit";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Tengdur Gemini.";
 "call.state_reconnecting" = "Tengist aftur við Gemini...";
 "call.state_ended" = "Samtalinu lauk.";
-"call.microphone_permission_error" = "Leyfðu aðgang að hljóðnema í iOS stillingum til að tala við Gemini.";
+"call.microphone_permission_error" = "Leyfðu aðgang að hljóðnema í stillingum til að hefja samtal.";
 "call.media_resumed" = "Hefst aftur.";
 "call.media_paused" = "Hljóðnemi, myndavél og ljós slökkt.";
 "call.default_name" = "Samtal";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API lykill (OpenAI)";
 "settings.key_use" = "Nota þennan lykil";
 "call.options" = "Fleiri samtalsstýringar";
-"release_notes" = "Auka bergmálsvörn — Fleiri samtalsstýringar\nAthugaðu inneign í Google AI Studio\nAthugaðu inneign í OpenAI Platform";
+"release_notes" = "Bætt GPT-Live tengingarmeðhöndlun og módelstillingar. Hver veitandi hefur sína eigin API lykilstýringu, leitarstillingu og kerfisleiðbeiningar. Bætt VoiceOver merki og einbeiting í símtalavalkostum og samtalssögu.";
 "welcome.description" = "Talaðu í beinni við Gemini 4 Live eða GPT-Live-1.2 og fáðu lýsingar á því sem myndavélin sér.";
 "call.toggle_microphone" = "Slökkva á hljóðnema / Kveikja á hljóðnema";
 "call.toggle_camera" = "Kveiktu á myndavélinni / Slökktu á myndavélinni";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Flýtileið fyrir samtal 1";
 "settings.call_shortcut_two" = "Flýtileið fyrir samtal 2";
 "settings.run_call_shortcut" = "Flýtileið fyrir samtal";
-"release_notes_ios" = "iPhone, iPad — Flýtileið fyrir samtal 1, 2";
+"release_notes_ios" = "Byrjaðu samtal beint úr flýtileiðum appinu. Fleiri samtalsstýringar opna sérstaka valmynd með Til baka hnappi.";
+"settings.model_configuration" = "Líkön og API lykilstillingar";
+"settings.default_model" = "Sjálfgefin gerð";
+"settings.additional_model_options" = "Viðbótarstillingar";
+"settings.provider_instruction" = "Kerfisleiðbeiningar fyrir %@";
+"settings.provider_reset_instruction" = "Endurheimtu sjálfgefna kerfisleiðbeiningar fyrir %@";
+"call.openai_error" = "OpenAI villa %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live aftengdur.";
+"call.openai_invalid_response" = "GPT-Live skilaði ógildu svari.";

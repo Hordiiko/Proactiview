@@ -3,9 +3,9 @@
 "home.history" = "Sarunu vēsture";
 "home.settings" = "Iestatījumi";
 "home.favorites" = "Mīļākās sarunas";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Runājiet ar Gemini un klausieties aprakstus par jēgpilnām izmaiņām kameras attēlā.";
-"home.no_key" = "Vispirms saglabājiet savu Gemini API atslēgu sadaļā Iestatījumi.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Runā tiešraidē ar Gemini 4 Live vai GPT-Live-1.2 un klausies aprakstus par to, ko redz kamera.";
+"home.no_key" = "Vispirms iestatījumos saglabājiet API atslēgu.";
 "settings.api_key" = "API atslēga (Gemini)";
 "settings.save_key" = "Saglabājiet atslēgu API";
 "settings.key_saved" = "API atslēga tika droši saglabāta Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Kļūda";
 "call.title" = "Saruna";
 "call.start" = "Sāciet zvanu";
-"call.start_hint" = "Savieno ar Gemini un ieslēdz mikrofonu pēc atļaujas piešķiršanas.";
+"call.start_hint" = "Izveido savienojumu ar atlasīto modeli un ieslēdz mikrofonu pēc atļaujas piešķiršanas.";
 "call.end" = "Beigt sarunu";
 "call.ended_notice" = "Saruna beigusies.";
 "call.connection_lost_notice" = "Savienojums pazudis.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Atlasa balsi un atskaņo tās paraugu";
 "settings.voice_preview_progress" = "Parauga sagatavošana vai atskaņošana. Ja tiek sasniegts API ātruma ierobežojums, tas var ilgt aptuveni minūti.";
 "settings.echo_protection" = "Papildu atbalss aizsardzība";
-"settings.echo_protection_info" = "Ja ir iespējots, mikrofona audio netiek sūtīts, kamēr tiek atskaņots Gemini. Dabiskā balss pārtraukšana pēc tam nav pieejama.";
+"settings.echo_protection_info" = "Ja ir iespējots, mikrofona audio netiek sūtīts, kamēr tiek atskaņots Gemini / GPT. Dabiskā balss pārtraukšana pēc tam nav pieejama.";
 "settings.gestures_section" = "Žesti";
 "settings.shake_enabled" = "Kratīšanas žests sarunas laikā";
 "settings.shake_sensitivity" = "Kratīšanas jutība";
@@ -108,7 +108,7 @@
 "settings.billing" = "Pārbaudiet savu kredīta atlikumu Google AI Studio";
 "settings.paste_key" = "Ielīmējiet atslēgu no starpliktuves";
 "settings.api_key_hint" = "Ievadiet atslēgu bez atstarpēm vai izmantojiet pogu Ielīmēt no starpliktuves. Kad rediģēšana beidzas, atslēga tiek droši saglabāta Keychain.";
-"settings.key_invalid" = "Ievadiet derīgu Gemini API atslēgu bez atstarpēm.";
+"settings.key_invalid" = "Ievadiet derīgu API atslēgu bez atstarpēm.";
 "settings.key_clipboard_error" = "Starpliktuvē nav derīgas atslēgas API. Kopējiet atslēgu no Google AI Studio un mēģiniet vēlreiz.";
 "settings.shake_unavailable_macos" = "Kratīšanas žests ir pieejams tikai iPhone un iPad ierīcēs.";
 "settings.data_section" = "Dati un dublējums";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Savienots ar Gemini.";
 "call.state_reconnecting" = "Notiek atkārtota savienojuma izveide ar Gemini…";
 "call.state_ended" = "Saruna beigusies.";
-"call.microphone_permission_error" = "IOS iestatījumos atļaujiet piekļuvi mikrofonam, lai runātu ar Gemini.";
+"call.microphone_permission_error" = "Lai sāktu sarunu, sadaļā Iestatījumi atļaujiet piekļuvi mikrofonam.";
 "call.media_resumed" = "Atsākšana.";
 "call.media_paused" = "Mikrofons, kamera un gaismas izslēgtas.";
 "call.default_name" = "Saruna";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API atslēga (OpenAI)";
 "settings.key_use" = "Izmantot šo atslēgu";
 "call.options" = "Vairāk sarunu vadīklu";
-"release_notes" = "Papildu atbalss aizsardzība — Vairāk sarunu vadīklu\nPārbaudiet kredīta atlikumu Google AI Studio\nPārbaudiet kredīta atlikumu OpenAI Platform";
+"release_notes" = "Uzlabota GPT-Live savienojuma apstrāde un modeļa iestatījumi. Katram pakalpojumu sniedzējam ir savas API atslēgas vadīklas, meklēšanas iestatījumi un sistēmas norādījumi. Uzlabotas VoiceOver iezīmes un fokuss zvanu opcijās un sarunu vēsturē.";
 "welcome.description" = "Runā tiešraidē ar Gemini 4 Live vai GPT-Live-1.2 un klausies aprakstus par to, ko redz kamera.";
 "call.toggle_microphone" = "Izslēgt mikrofonu / Ieslēgt mikrofona skaņu";
 "call.toggle_camera" = "Ieslēdziet kameru / Izslēdziet kameru";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Sarunas saīsne 1";
 "settings.call_shortcut_two" = "Sarunas saīsne 2";
 "settings.run_call_shortcut" = "Sarunas saīsne";
-"release_notes_ios" = "iPhone, iPad — Sarunas saīsne 1, 2";
+"release_notes_ios" = "Sāciet sarunu tieši no lietotnes Īsceļi. Vairāk sarunu vadīklu atver atsevišķu izvēlni ar pogu Atpakaļ.";
+"settings.model_configuration" = "Modeļi un API atslēgas konfigurācija";
+"settings.default_model" = "Noklusējuma modelis";
+"settings.additional_model_options" = "Papildu iestatījumi";
+"settings.provider_instruction" = "Sistēmas instrukcija %@";
+"settings.provider_reset_instruction" = "Atjaunojiet %@ noklusējuma sistēmas norādījumus";
+"call.openai_error" = "OpenAI kļūda %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live ir atvienots.";
+"call.openai_invalid_response" = "GPT-Live atgrieza nederīgu atbildi.";

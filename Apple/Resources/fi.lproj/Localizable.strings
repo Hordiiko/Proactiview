@@ -3,9 +3,9 @@
 "home.history" = "Keskusteluhistoria";
 "home.settings" = "Asetukset";
 "home.favorites" = "Suosikkikeskustelut";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Keskustele Gemini:n kanssa ja kuule kuvauksia merkittävistä muutoksista kamerakuvassa.";
-"home.no_key" = "Tallenna Gemini API -avain ensin asetuksiin.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Keskustele reaaliajassa Gemini 4 Liven tai GPT-Live-1.2:n kanssa ja kuuntele kuvauksia siitä, mitä kamera näkee.";
+"home.no_key" = "Tallenna ensin API-avain asetuksiin.";
 "settings.api_key" = "API avain (Gemini)";
 "settings.save_key" = "Tallenna API-avain";
 "settings.key_saved" = "API-avain on tallennettu turvallisesti Keychain-kansioon.";
@@ -15,7 +15,7 @@
 "common.error" = "Virhe";
 "call.title" = "Keskustelu";
 "call.start" = "Aloita puhelu";
-"call.start_hint" = "Yhdistetään Gemini:ään ja käynnistää mikrofonin luvan myöntämisen jälkeen.";
+"call.start_hint" = "Yhdistää valittuun malliin ja käynnistää mikrofonin luvan myöntämisen jälkeen.";
 "call.end" = "Lopeta keskustelu";
 "call.ended_notice" = "Keskustelu päättyi.";
 "call.connection_lost_notice" = "Yhteys katkesi.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Valitsee äänen ja toistaa sen näytteen";
 "settings.voice_preview_progress" = "Näytteen valmistelu tai toistaminen. Jos API-nopeusraja saavutetaan, tämä voi kestää noin minuutin.";
 "settings.echo_protection" = "Lisäkaikusuojaus";
-"settings.echo_protection_info" = "Kun tämä on käytössä, mikrofonin ääntä ei lähetetä Gemini:n toiston aikana. Luonnollinen äänen keskeytys ei ole silloin käytettävissä.";
+"settings.echo_protection_info" = "Kun tämä on käytössä, mikrofonin ääntä ei lähetetä Gemini / GPT:n toiston aikana. Luonnollinen äänen keskeytys ei ole silloin käytettävissä.";
 "settings.gestures_section" = "Eleet";
 "settings.shake_enabled" = "Ravistelu ele keskustelun aikana";
 "settings.shake_sensitivity" = "Ravistusherkkyys";
@@ -108,7 +108,7 @@
 "settings.billing" = "Tarkista luottosaldosi muodossa Google AI Studio";
 "settings.paste_key" = "Liitä avain leikepöydältä";
 "settings.api_key_hint" = "Kirjoita avain ilman välilyöntejä tai käytä Liitä-näppäintä leikepöydältä -painiketta. Avain tallennetaan turvallisesti tiedostoon Keychain, kun muokkaus päättyy.";
-"settings.key_invalid" = "Anna kelvollinen Gemini API-avain ilman välilyöntejä.";
+"settings.key_invalid" = "Anna kelvollinen API-avain ilman välilyöntejä.";
 "settings.key_clipboard_error" = "Leikepöytä ei sisällä kelvollista API-avainta. Kopioi avain tiedostosta Google AI Studio ja yritä uudelleen.";
 "settings.shake_unavailable_macos" = "Ravistelu on käytettävissä vain iPhonessa ja iPadissa.";
 "settings.data_section" = "Tiedot ja varmuuskopiointi";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Yhdistetty liitäntään Gemini.";
 "call.state_reconnecting" = "Yhdistetään uudelleen laitteeseen Gemini…";
 "call.state_ended" = "Keskustelu päättyi.";
-"call.microphone_permission_error" = "Salli mikrofonin käyttö iOS-asetuksissa puhuaksesi Gemini:lle.";
+"call.microphone_permission_error" = "Aloita keskustelu sallimalla mikrofonin käyttö Asetuksissa.";
 "call.media_resumed" = "Jatketaan.";
 "call.media_paused" = "Mikrofoni, kamera ja valot pois päältä.";
 "call.default_name" = "Keskustelu";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API avain (OpenAI)";
 "settings.key_use" = "Käytä tätä avainta";
 "call.options" = "Lisää keskustelun ohjausta";
-"release_notes" = "Ylimääräinen kaikusuojaus — Lisää keskustelun ohjausta\nTarkista luottosaldo muodossa Google AI Studio\nTarkista luottosaldo muodossa OpenAI Platform";
+"release_notes" = "Parannettu GPT-Live-yhteyden käsittely ja malliasetukset. Jokaisella palveluntarjoajalla on omat API-avainohjaimet, hakuasetukset ja järjestelmäohjeet. Parannetut VoiceOver-tunnisteet ja keskittyminen puheluvaihtoehtoihin ja keskusteluhistoriaan.";
 "welcome.description" = "Keskustele reaaliajassa Gemini 4 Liven tai GPT-Live-1.2:n kanssa ja kuuntele kuvauksia siitä, mitä kamera näkee.";
 "call.toggle_microphone" = "Mykistä mikrofoni / Poista mikrofonin mykistys";
 "call.toggle_camera" = "Kytke kamera päälle / Sammuta kamera";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Puhelun pikakomento 1";
 "settings.call_shortcut_two" = "Puhelun pikakomento 2";
 "settings.run_call_shortcut" = "Puhelun pikakomento";
-"release_notes_ios" = "iPhone, iPad — Puhelun pikakomento 1, 2";
+"release_notes_ios" = "Aloita keskustelu suoraan Pikakuvakkeet-sovelluksesta. Lisää keskustelun ohjausobjekteja avaa erillisen valikon, jossa on Takaisin-painike.";
+"settings.model_configuration" = "Mallit ja API-avaimen kokoonpano";
+"settings.default_model" = "Oletusmalli";
+"settings.additional_model_options" = "Lisäasetukset";
+"settings.provider_instruction" = "Järjestelmäohjeet %@ille";
+"settings.provider_reset_instruction" = "Palauta %@in oletusjärjestelmän ohjeet";
+"call.openai_error" = "OpenAI-virhe %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live irrotettu.";
+"call.openai_invalid_response" = "GPT-Live palautti virheellisen vastauksen.";

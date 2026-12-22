@@ -166,7 +166,7 @@
     <string name="whats_new">Lu bees</string>
     <string name="whats_new_version">Lu bees ci {0}</string>
     <string name="help_voice_examples">"Jeexal woote bii."&#10;"Defal benn nataal leegi."&#10;"Defal foto bi sama kanam yépp nekk ci kaadar bi."&#10;"Jëlal ab nataalu ekraŋ."&#10;"Wax ma kañ la ekraŋ bi leer."&#10;"Seetal ci net bi fan laa mëna jëndee lu mel nii."</string>
-    <string name="release_notes">Aar echo bu gëna mag — Yeneen doxalinu waxtaan&#10;Saytu saldo leble bi ci Google AI Studio&#10;Saytu saldo leble bi ci OpenAI Platform</string>
+    <string name="release_notes">Yokkatal mesaas bi ñuy wane su Gemini API credit yi jeexee. Sauvegarde JSON dafay denc tegtali sistem OpenAI bu tàqaloo ak jekkal Apple.</string>
     <string name="call_message">Bataaxal</string>
     <string name="call_message_send">Yónnee</string>
     <string name="call_message_error">Mënu ñu yónnee mesaas bi.</string>

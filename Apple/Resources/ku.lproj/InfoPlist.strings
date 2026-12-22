@@ -1,5 +1,5 @@
-"NSMicrophoneUsageDescription" = "Proactiview mîkrofonê ji bo danûstendinên deng bi Gemini re bikar tîne.";
-"NSCameraUsageDescription" = "Proactiview kamerayê bikar tîne da ku Gemini dikare derdora we diyar bike.";
+"NSMicrophoneUsageDescription" = "Proactiview mîkrofonê ji bo danûstendinên deng bi Gemini / GPT re bikar tîne.";
+"NSCameraUsageDescription" = "Proactiview kamerayê bikar tîne da ku Gemini / GPT dikare derdora we diyar bike.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview wêneyên ku hûn di dema axaftinê de digirin di albûma Proactiview de hilîne.";
-"NSScreenCaptureUsageDescription" = "Proactiview dîmendera xwe bi Gemini re parve dike da ku ji we re bibe alîkar ku hûn sepanan bikar bînin û tiştê ku xuya ye diyar bikin.";
+"NSScreenCaptureUsageDescription" = "Proactiview dîmendera xwe bi Gemini / GPT re parve dike da ku ji we re bibe alîkar ku hûn sepanan bikar bînin û tiştê ku xuya ye diyar bikin.";
 "NSPhotoLibraryUsageDescription" = "Wêneyên hatine girtin vekin";

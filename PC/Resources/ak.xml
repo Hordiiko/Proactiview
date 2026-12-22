@@ -166,7 +166,7 @@
     <string name="whats_new">Nea ɛyɛ foforo</string>
     <string name="whats_new_version">Nea ɛyɛ foforo wɔ {0} mu</string>
     <string name="help_voice_examples">“Fa ɔfrɛ yi ba awiei.”&#10;“Twa mfonini mprempren.”&#10;“Twa mfonini bere a m’anim nyinaa wɔ frame no mu no.”&#10;“Twa mfonini a ɛwɔ screen so.”&#10;“Ka kyerɛ me bere a screen no hyerɛn.”&#10;“Hwehwɛ baabi a metumi atɔ biribi te sɛ eyi wɔ wɛbsaet no so.”</string>
-    <string name="release_notes">Echo ahobammɔ foforo — Nkɔmmɔbɔ so tumidi pii&#10;Hwɛ credit balance wɔ Google AI Studio mu&#10;Hwɛ credit balance wɔ OpenAI Platform mu</string>
+    <string name="release_notes">Wɔatu mpɔn wɔ nkrasɛm a wɔkyerɛ bere a Gemini API credits no awie no. JSON backups kora OpenAI nhyehyɛe akwankyerɛ a ɛyɛ soronko no so fi Apple nhyehyɛe mu.</string>
     <string name="call_message">Nkra</string>
     <string name="call_message_send">Mane</string>
     <string name="call_message_error">Wɔantumi amfa nkrasɛm no ankɔ.</string>

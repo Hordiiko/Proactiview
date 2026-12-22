@@ -3,9 +3,9 @@
 "home.history" = "ಸಂಭಾಷಣೆಯ ಇತಿಹಾಸ";
 "home.settings" = "ಸೆಟ್ಟಿಂಗ್‌ಗಳು";
 "home.favorites" = "ಮೆಚ್ಚಿನ ಸಂಭಾಷಣೆಗಳು";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Gemini ನೊಂದಿಗೆ ಮಾತನಾಡಿ ಮತ್ತು ಕ್ಯಾಮರಾ ಚಿತ್ರದಲ್ಲಿನ ಅರ್ಥಪೂರ್ಣ ಬದಲಾವಣೆಗಳ ವಿವರಣೆಯನ್ನು ಕೇಳಿ.";
-"home.no_key" = "ನಿಮ್ಮ Gemini API ಕೀಯನ್ನು ಮೊದಲು ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಉಳಿಸಿ.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Gemini 4 Live ಅಥವಾ GPT-Live-1.2 ಜೊತೆಗೆ ನೇರವಾಗಿ ಮಾತನಾಡಿ ಮತ್ತು ಕ್ಯಾಮೆರಾ ನೋಡುತ್ತಿರುವುದರ ವಿವರಣೆಗಳನ್ನು ಕೇಳಿ.";
+"home.no_key" = "ಮೊದಲು ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ API ಕೀಯನ್ನು ಉಳಿಸಿ.";
 "settings.api_key" = "API ಕೀ (Gemini)";
 "settings.save_key" = "API ಕೀಯನ್ನು ಉಳಿಸಿ";
 "settings.key_saved" = "API ಕೀಯನ್ನು Keychain ನಲ್ಲಿ ಸುರಕ್ಷಿತವಾಗಿ ಉಳಿಸಲಾಗಿದೆ.";
@@ -15,7 +15,7 @@
 "common.error" = "ದೋಷ";
 "call.title" = "ಸಂಭಾಷಣೆ";
 "call.start" = "ಕರೆಯನ್ನು ಪ್ರಾರಂಭಿಸಿ";
-"call.start_hint" = "Gemini ಗೆ ಸಂಪರ್ಕಿಸುತ್ತದೆ ಮತ್ತು ಅನುಮತಿ ನೀಡಿದ ನಂತರ ಮೈಕ್ರೊಫೋನ್ ಅನ್ನು ಪ್ರಾರಂಭಿಸುತ್ತದೆ.";
+"call.start_hint" = "ಆಯ್ಕೆಮಾಡಿದ ಮಾದರಿಗೆ ಸಂಪರ್ಕಿಸುತ್ತದೆ ಮತ್ತು ನೀವು ಅನುಮತಿ ನೀಡಿದ ನಂತರ ಮೈಕ್ರೊಫೋನ್ ಅನ್ನು ಪ್ರಾರಂಭಿಸುತ್ತದೆ.";
 "call.end" = "ಸಂಭಾಷಣೆಯನ್ನು ಕೊನೆಗೊಳಿಸಿ";
 "call.ended_notice" = "ಸಂಭಾಷಣೆ ಕೊನೆಗೊಂಡಿತು.";
 "call.connection_lost_notice" = "ಸಂಪರ್ಕ ಕಳೆದುಕೊಂಡಿದೆ.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "ಧ್ವನಿಯನ್ನು ಆಯ್ಕೆ ಮಾಡುತ್ತದೆ ಮತ್ತು ಅದರ ಮಾದರಿಯನ್ನು ಪ್ಲೇ ಮಾಡುತ್ತದೆ";
 "settings.voice_preview_progress" = "ಮಾದರಿಯನ್ನು ಸಿದ್ಧಪಡಿಸುವುದು ಅಥವಾ ಪ್ಲೇ ಮಾಡುವುದು. API ದರ ಮಿತಿಯನ್ನು ತಲುಪಿದರೆ, ಇದು ಸುಮಾರು ಒಂದು ನಿಮಿಷ ತೆಗೆದುಕೊಳ್ಳಬಹುದು.";
 "settings.echo_protection" = "ಹೆಚ್ಚುವರಿ ಪ್ರತಿಧ್ವನಿ ರಕ್ಷಣೆ";
-"settings.echo_protection_info" = "ಸಕ್ರಿಯಗೊಳಿಸಿದಾಗ, Gemini ಪ್ಲೇ ಆಗುತ್ತಿರುವಾಗ ಮೈಕ್ರೊಫೋನ್ ಆಡಿಯೊವನ್ನು ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ. ನೈಸರ್ಗಿಕ ಧ್ವನಿ ಅಡಚಣೆ ನಂತರ ಲಭ್ಯವಿರುವುದಿಲ್ಲ.";
+"settings.echo_protection_info" = "ಸಕ್ರಿಯಗೊಳಿಸಿದಾಗ, Gemini / GPT ಪ್ಲೇ ಆಗುತ್ತಿರುವಾಗ ಮೈಕ್ರೊಫೋನ್ ಆಡಿಯೊವನ್ನು ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ. ನೈಸರ್ಗಿಕ ಧ್ವನಿ ಅಡಚಣೆ ನಂತರ ಲಭ್ಯವಿರುವುದಿಲ್ಲ.";
 "settings.gestures_section" = "ಸನ್ನೆಗಳು";
 "settings.shake_enabled" = "ಸಂಭಾಷಣೆಯ ಸಮಯದಲ್ಲಿ ಗೆಸ್ಚರ್ ಅನ್ನು ಅಲ್ಲಾಡಿಸಿ";
 "settings.shake_sensitivity" = "ಶೇಕ್ ಸಂವೇದನೆ";
@@ -108,7 +108,7 @@
 "settings.billing" = "Google AI Studio ನಲ್ಲಿ ನಿಮ್ಮ ಕ್ರೆಡಿಟ್ ಬ್ಯಾಲೆನ್ಸ್ ಪರಿಶೀಲಿಸಿ";
 "settings.paste_key" = "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ನಿಂದ ಕೀಲಿಯನ್ನು ಅಂಟಿಸಿ";
 "settings.api_key_hint" = "ಸ್ಥಳಾವಕಾಶವಿಲ್ಲದೆ ಕೀಯನ್ನು ನಮೂದಿಸಿ ಅಥವಾ ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ಬಟನ್‌ನಿಂದ ಅಂಟಿಸಿ ಕೀಯನ್ನು ಬಳಸಿ. ಸಂಪಾದನೆ ಕೊನೆಗೊಂಡಾಗ ಕೀಲಿಯನ್ನು Keychain ನಲ್ಲಿ ಸುರಕ್ಷಿತವಾಗಿ ಉಳಿಸಲಾಗುತ್ತದೆ.";
-"settings.key_invalid" = "ಸ್ಥಳಾವಕಾಶವಿಲ್ಲದೆ ಮಾನ್ಯವಾದ Gemini API ಕೀಯನ್ನು ನಮೂದಿಸಿ.";
+"settings.key_invalid" = "ಸ್ಪೇಸ್‌ಗಳಿಲ್ಲದೆ ಮಾನ್ಯವಾದ API ಕೀಯನ್ನು ನಮೂದಿಸಿ.";
 "settings.key_clipboard_error" = "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ಮಾನ್ಯವಾದ API ಕೀಯನ್ನು ಹೊಂದಿಲ್ಲ. Google AI Studio ನಿಂದ ಕೀಲಿಯನ್ನು ನಕಲಿಸಿ ಮತ್ತು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.";
 "settings.shake_unavailable_macos" = "ಶೇಕ್ ಗೆಸ್ಚರ್ ಕೇವಲ iPhone ಮತ್ತು iPad ನಲ್ಲಿ ಲಭ್ಯವಿದೆ.";
 "settings.data_section" = "ಡೇಟಾ ಮತ್ತು ಬ್ಯಾಕಪ್";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Gemini ಗೆ ಸಂಪರ್ಕಿಸಲಾಗಿದೆ.";
 "call.state_reconnecting" = "Gemini ಗೆ ಮರುಸಂಪರ್ಕಿಸಲಾಗುತ್ತಿದೆ...";
 "call.state_ended" = "ಸಂಭಾಷಣೆ ಕೊನೆಗೊಂಡಿತು.";
-"call.microphone_permission_error" = "Gemini ಗೆ ಮಾತನಾಡಲು iOS ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಮೈಕ್ರೊಫೋನ್ ಪ್ರವೇಶವನ್ನು ಅನುಮತಿಸಿ.";
+"call.microphone_permission_error" = "ಸಂವಾದವನ್ನು ಪ್ರಾರಂಭಿಸಲು ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಮೈಕ್ರೊಫೋನ್ ಪ್ರವೇಶವನ್ನು ಅನುಮತಿಸಿ.";
 "call.media_resumed" = "ಪುನರಾರಂಭಿಸಲಾಗುತ್ತಿದೆ.";
 "call.media_paused" = "ಮೈಕ್ರೊಫೋನ್, ಕ್ಯಾಮರಾ ಮತ್ತು ದೀಪಗಳು ಆಫ್.";
 "call.default_name" = "ಸಂಭಾಷಣೆ";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API ಕೀ (OpenAI)";
 "settings.key_use" = "ಈ ಕೀಲಿಯನ್ನು ಬಳಸಿ";
 "call.options" = "ಹೆಚ್ಚಿನ ಸಂಭಾಷಣೆ ನಿಯಂತ್ರಣಗಳು";
-"release_notes" = "ಹೆಚ್ಚುವರಿ ಪ್ರತಿಧ್ವನಿ ರಕ್ಷಣೆ — ಹೆಚ್ಚಿನ ಸಂಭಾಷಣೆ ನಿಯಂತ್ರಣಗಳು\nGoogle AI Studio ನಲ್ಲಿ ಕ್ರೆಡಿಟ್ ಬ್ಯಾಲೆನ್ಸ್ ಪರಿಶೀಲಿಸಿ\nOpenAI Platform ನಲ್ಲಿ ಕ್ರೆಡಿಟ್ ಬ್ಯಾಲೆನ್ಸ್ ಪರಿಶೀಲಿಸಿ";
+"release_notes" = "ಸುಧಾರಿತ GPT-ಲೈವ್ ಸಂಪರ್ಕ ನಿರ್ವಹಣೆ ಮತ್ತು ಮಾದರಿ ಸೆಟ್ಟಿಂಗ್‌ಗಳು. ಪ್ರತಿ ಪೂರೈಕೆದಾರರು ತನ್ನದೇ ಆದ API ಕೀ ನಿಯಂತ್ರಣಗಳು, ಹುಡುಕಾಟ ಸೆಟ್ಟಿಂಗ್ ಮತ್ತು ಸಿಸ್ಟಮ್ ಸೂಚನೆಗಳನ್ನು ಹೊಂದಿದ್ದಾರೆ. ಸುಧಾರಿತ ವಾಯ್ಸ್‌ಓವರ್ ಲೇಬಲ್‌ಗಳು ಮತ್ತು ಕರೆ ಆಯ್ಕೆಗಳು ಮತ್ತು ಸಂಭಾಷಣೆ ಇತಿಹಾಸದಲ್ಲಿ ಕೇಂದ್ರೀಕರಿಸಿ.";
 "welcome.description" = "Gemini 4 Live ಅಥವಾ GPT-Live-1.2 ಜೊತೆಗೆ ನೇರವಾಗಿ ಮಾತನಾಡಿ ಮತ್ತು ಕ್ಯಾಮೆರಾ ನೋಡುತ್ತಿರುವುದರ ವಿವರಣೆಗಳನ್ನು ಕೇಳಿ.";
 "call.toggle_microphone" = "ಮೈಕ್ರೊಫೋನ್ ಅನ್ನು ಮ್ಯೂಟ್ ಮಾಡಿ / ಮೈಕ್ರೊಫೋನ್ ಅನ್ನು ಅನ್‌ಮ್ಯೂಟ್ ಮಾಡಿ";
 "call.toggle_camera" = "ಕ್ಯಾಮರಾ ಆನ್ ಮಾಡಿ / ಕ್ಯಾಮರಾ ಆಫ್ ಮಾಡಿ";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "ಸಂಭಾಷಣೆಯ ಶಾರ್ಟ್‌ಕಟ್ 1";
 "settings.call_shortcut_two" = "ಸಂಭಾಷಣೆಯ ಶಾರ್ಟ್‌ಕಟ್ 2";
 "settings.run_call_shortcut" = "ಸಂಭಾಷಣೆಯ ಶಾರ್ಟ್‌ಕಟ್";
-"release_notes_ios" = "iPhone, iPad — ಸಂಭಾಷಣೆಯ ಶಾರ್ಟ್‌ಕಟ್ 1, 2";
+"release_notes_ios" = "ಶಾರ್ಟ್‌ಕಟ್‌ಗಳ ಅಪ್ಲಿಕೇಶನ್‌ನಿಂದ ನೇರವಾಗಿ ಸಂಭಾಷಣೆಯನ್ನು ಪ್ರಾರಂಭಿಸಿ. ಹೆಚ್ಚಿನ ಸಂವಾದ ನಿಯಂತ್ರಣಗಳು ಹಿಂದಿನ ಬಟನ್‌ನೊಂದಿಗೆ ಪ್ರತ್ಯೇಕ ಮೆನುವನ್ನು ತೆರೆಯುತ್ತದೆ.";
+"settings.model_configuration" = "ಮಾದರಿಗಳು ಮತ್ತು API ಕೀ ಕಾನ್ಫಿಗರೇಶನ್";
+"settings.default_model" = "ಡೀಫಾಲ್ಟ್ ಮಾದರಿ";
+"settings.additional_model_options" = "ಹೆಚ್ಚುವರಿ ಸೆಟ್ಟಿಂಗ್‌ಗಳು";
+"settings.provider_instruction" = "%@ ಗಾಗಿ ಸಿಸ್ಟಂ ಸೂಚನೆ";
+"settings.provider_reset_instruction" = "%@ ಗಾಗಿ ಡೀಫಾಲ್ಟ್ ಸಿಸ್ಟಮ್ ಸೂಚನೆಯನ್ನು ಮರುಸ್ಥಾಪಿಸಿ";
+"call.openai_error" = "OpenAI ದೋಷ %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live ಸಂಪರ್ಕ ಕಡಿತಗೊಂಡಿದೆ.";
+"call.openai_invalid_response" = "GPT-Live ಅಮಾನ್ಯ ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು ಹಿಂತಿರುಗಿಸಿದೆ.";

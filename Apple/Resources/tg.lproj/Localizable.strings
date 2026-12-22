@@ -3,9 +3,9 @@
 "home.history" = "Таърихи сӯҳбат";
 "home.settings" = "Танзимотҳо";
 "home.favorites" = "Сӯҳбатҳои дӯстдошта";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Бо Gemini сӯҳбат кунед ва тавсифи тағироти пурмазмунро дар тасвири камера бишнавед.";
-"home.no_key" = "Аввал калиди Gemini API-и худро дар Танзимот захира кунед.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Бо Gemini 4 Live ё GPT-Live-1.2 мустақим суҳбат кунед ва шарҳи он чизеро, ки камера мебинад, гӯш кунед.";
+"home.no_key" = "Аввал калиди API-ро дар Танзимот захира кунед.";
 "settings.api_key" = "Калиди API (Gemini)";
 "settings.save_key" = "Калиди API-ро захира кунед";
 "settings.key_saved" = "Калиди API дар Keychain бехатар захира карда шуд.";
@@ -15,7 +15,7 @@
 "common.error" = "Хатогӣ";
 "call.title" = "Сухбат";
 "call.start" = "Зангро оғоз кунед";
-"call.start_hint" = "Ба Gemini пайваст мешавад ва пас аз додани иҷозат микрофонро оғоз мекунад.";
+"call.start_hint" = "Ба модели интихобшуда пайваст мешавад ва пас аз додани иҷозат микрофонро оғоз мекунад.";
 "call.end" = "Анҷом додани сӯҳбат";
 "call.ended_notice" = "Сухбат ба охир расид.";
 "call.connection_lost_notice" = "Пайвастшавӣ гум шуд.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Овозро интихоб мекунад ва намунаи онро менавозад";
 "settings.voice_preview_progress" = "Омода ё бозӣ кардани намуна. Агар ба ҳадди меъёри API расида бошад, ин метавонад тақрибан як дақиқа тӯл кашад.";
 "settings.echo_protection" = "Муҳофизати иловагии эхо";
-"settings.echo_protection_info" = "Вақте ки фаъол аст, садои микрофон ҳангоми навозиш Gemini фиристода намешавад. Қатъи овози табиӣ он гоҳ дастнорас аст.";
+"settings.echo_protection_info" = "Вақте ки фаъол аст, садои микрофон ҳангоми навозиш Gemini / GPT фиристода намешавад. Қатъи овози табиӣ он гоҳ дастнорас аст.";
 "settings.gestures_section" = "Ишораҳо";
 "settings.shake_enabled" = "Ҳангоми сӯҳбат имову ишораро ҷунбондан";
 "settings.shake_sensitivity" = "Ҳассосияти ларзиш";
@@ -108,7 +108,7 @@
 "settings.billing" = "Тавозуни кредитии худро дар Google AI Studio санҷед";
 "settings.paste_key" = "Калидро аз буфер часбонед";
 "settings.api_key_hint" = "Калидро бе фосила ворид кунед ё тугмаи Часбонданро аз буфер истифода баред. Ҳангоми анҷоми таҳрир калид дар Keychain бехатар захира карда мешавад.";
-"settings.key_invalid" = "Калиди дурусти Gemini API-ро бидуни хол ворид кунед.";
+"settings.key_invalid" = "Калиди дурусти API-ро бидуни фосила ворид кунед.";
 "settings.key_clipboard_error" = "Дар буфер калиди дурусти API мавҷуд нест. Калидро аз Google AI Studio нусхабардорӣ кунед ва дубора кӯшиш кунед.";
 "settings.shake_unavailable_macos" = "Ишораи ларзиш танҳо дар iPhone ва iPad дастрас аст.";
 "settings.data_section" = "Маълумот ва нусхабардорӣ";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Ба Gemini пайваст шудааст.";
 "call.state_reconnecting" = "Пайвасти дубора ба Gemini…";
 "call.state_ended" = "Сухбат ба охир расид.";
-"call.microphone_permission_error" = "Ба дастрасии микрофон дар танзимоти iOS иҷозат диҳед, то бо Gemini сӯҳбат кунад.";
+"call.microphone_permission_error" = "Барои оғози сӯҳбат дар Танзимот дастрасии микрофонро иҷозат диҳед.";
 "call.media_resumed" = "Давом дода мешавад.";
 "call.media_paused" = "Микрофон, камера ва чароғҳо хомӯш.";
 "call.default_name" = "Сухбат";
@@ -172,7 +172,7 @@
 "openai_api_key" = "Калиди API (OpenAI)";
 "settings.key_use" = "Ин калидро истифода баред";
 "call.options" = "Назорати бештари сӯҳбат";
-"release_notes" = "Муҳофизати иловагӣ — Назорати бештари сӯҳбат\nТавозуни қарзро дар Google AI Studio тафтиш кунед\nТавозуни қарзро дар OpenAI Platform тафтиш кунед";
+"release_notes" = "Муносибати беҳтаршудаи GPT-Live ва танзимоти модел. Ҳар як провайдер дорои идоракунии калиди API, танзимоти ҷустуҷӯ ва дастури система мебошад. Тамғакоғазҳои беҳтаршудаи VoiceOver ва тамаркуз ба имконоти занг ва таърихи сӯҳбат.";
 "welcome.description" = "Бо Gemini 4 Live ё GPT-Live-1.2 мустақим суҳбат кунед ва шарҳи он чизеро, ки камера мебинад, гӯш кунед.";
 "call.toggle_microphone" = "Микрофонро хомӯш кунед / Микрофонро аз нав фаъол кунед";
 "call.toggle_camera" = "Камераро фаъол кунед / Камераро хомӯш кунед";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Миёнабури суҳбат 1";
 "settings.call_shortcut_two" = "Миёнабури суҳбат 2";
 "settings.run_call_shortcut" = "Миёнабури суҳбат";
-"release_notes_ios" = "iPhone, iPad — Миёнабури суҳбат 1, 2";
+"release_notes_ios" = "Суҳбатро мустақиман аз барномаи миёнабурҳо оғоз кунед. Назорати бештари сӯҳбат менюи алоҳидаро бо тугмаи Бозгашт мекушояд.";
+"settings.model_configuration" = "Моделҳо ва конфигуратсияи калиди API";
+"settings.default_model" = "Модели пешфарз";
+"settings.additional_model_options" = "Танзимоти иловагӣ";
+"settings.provider_instruction" = "Дастури система барои %@";
+"settings.provider_reset_instruction" = "Дастури пешфарзии системаро барои %@ барқарор кунед";
+"call.openai_error" = "Хатои OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live ҷудо карда шудааст.";
+"call.openai_invalid_response" = "GPT-Live ҷавоби беэътибор баргардонд.";

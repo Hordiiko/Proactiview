@@ -166,7 +166,7 @@
     <string name="whats_new">ಹೊಸತೇನಿದೆ</string>
     <string name="whats_new_version">{0} ನಲ್ಲಿ ಹೊಸದೇನಿದೆ</string>
     <string name="help_voice_examples">"ಈ ಕರೆಯನ್ನು ಕೊನೆಗೊಳಿಸಿ."&#10;"ಈಗ ಫೋಟೋ ತೆಗೆಯಿರಿ."&#10;"ನನ್ನ ಸಂಪೂರ್ಣ ಮುಖವು ಚೌಕಟ್ಟಿನಲ್ಲಿದ್ದಾಗ ಫೋಟೋ ತೆಗೆದುಕೊಳ್ಳಿ."&#10;"ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ತೆಗೆದುಕೊಳ್ಳಿ."&#10;"ಸ್ಕ್ರೀನ್ ಯಾವಾಗ ಬೆಳಗುತ್ತದೆ ಎಂದು ಹೇಳಿ."&#10;"ನಾನು ಅಂತಹದನ್ನು ಎಲ್ಲಿ ಖರೀದಿಸಬಹುದು ಎಂದು ವೆಬ್‌ನಲ್ಲಿ ಹುಡುಕಿ."</string>
-    <string name="release_notes">ಹೆಚ್ಚುವರಿ ಪ್ರತಿಧ್ವನಿ ರಕ್ಷಣೆ — ಹೆಚ್ಚಿನ ಸಂಭಾಷಣೆ ನಿಯಂತ್ರಣಗಳು&#10;Google AI Studio ನಲ್ಲಿ ಕ್ರೆಡಿಟ್ ಬ್ಯಾಲೆನ್ಸ್ ಪರಿಶೀಲಿಸಿ&#10;OpenAI Platform ನಲ್ಲಿ ಕ್ರೆಡಿಟ್ ಬ್ಯಾಲೆನ್ಸ್ ಪರಿಶೀಲಿಸಿ</string>
+    <string name="release_notes">ಜೆಮಿನಿ API ಕ್ರೆಡಿಟ್‌ಗಳು ಖಾಲಿಯಾದಾಗ ತೋರಿಸುವ ಸಂದೇಶವನ್ನು ಸುಧಾರಿಸಲಾಗಿದೆ. JSON ಬ್ಯಾಕಪ್‌ಗಳು Apple ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಂದ ಪ್ರತ್ಯೇಕ OpenAI ಸಿಸ್ಟಮ್ ಸೂಚನೆಯನ್ನು ಸಂರಕ್ಷಿಸುತ್ತವೆ.</string>
     <string name="call_message">ಸಂದೇಶ</string>
     <string name="call_message_send">ಕಳುಹಿಸು</string>
     <string name="call_message_error">ಸಂದೇಶವನ್ನು ಕಳುಹಿಸಲಾಗಲಿಲ್ಲ.</string>

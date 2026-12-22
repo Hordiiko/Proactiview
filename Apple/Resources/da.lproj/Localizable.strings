@@ -3,9 +3,9 @@
 "home.history" = "Samtale historie";
 "home.settings" = "Indstillinger";
 "home.favorites" = "Yndlingssamtaler";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Tal med Gemini og hør beskrivelser af meningsfulde ændringer i kamerabilledet.";
-"home.no_key" = "Gem din Gemini API nøgle i Indstillinger først.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Tal med Gemini 4 Live eller GPT-Live-1.2 i realtid, og få beskrevet det, kameraet ser.";
+"home.no_key" = "Gem først en API-nøgle i Indstillinger.";
 "settings.api_key" = "API nøgle (Gemini)";
 "settings.save_key" = "Gem nøglen API";
 "settings.key_saved" = "API-nøglen blev sikkert gemt i Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Fejl";
 "call.title" = "Samtale";
 "call.start" = "Start opkald";
-"call.start_hint" = "Opretter forbindelse til Gemini og starter mikrofonen efter tilladelse er givet.";
+"call.start_hint" = "Opretter forbindelse til den valgte model og starter mikrofonen, når du har givet tilladelse.";
 "call.end" = "Afslut samtalen";
 "call.ended_notice" = "Samtalen sluttede.";
 "call.connection_lost_notice" = "Forbindelse mistet.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Vælger stemmen og afspiller dens sample";
 "settings.voice_preview_progress" = "Forberedelse eller afspilning af prøven. Hvis hastighedsgrænsen for API nås, kan dette tage omkring et minut.";
 "settings.echo_protection" = "Ekstra ekkobeskyttelse";
-"settings.echo_protection_info" = "Når den er aktiveret, sendes mikrofonlyd ikke, mens Gemini afspilles. Naturlig stemmeafbrydelse er så ikke tilgængelig.";
+"settings.echo_protection_info" = "Når den er aktiveret, sendes mikrofonlyd ikke, mens Gemini / GPT afspilles. Naturlig stemmeafbrydelse er så ikke tilgængelig.";
 "settings.gestures_section" = "Gestik";
 "settings.shake_enabled" = "Ryst gestus under en samtale";
 "settings.shake_sensitivity" = "Ryste følsomhed";
@@ -108,7 +108,7 @@
 "settings.billing" = "Tjek din kreditsaldo i Google AI Studio";
 "settings.paste_key" = "Indsæt nøgle fra udklipsholder";
 "settings.api_key_hint" = "Indtast nøglen uden mellemrum, eller brug knappen Indsæt fra udklipsholder. Nøglen er sikkert gemt i Keychain, når redigeringen afsluttes.";
-"settings.key_invalid" = "Indtast en gyldig Gemini API nøgle uden mellemrum.";
+"settings.key_invalid" = "Indtast en gyldig API-nøgle uden mellemrum.";
 "settings.key_clipboard_error" = "Udklipsholderen indeholder ikke en gyldig API-nøgle. Kopier nøglen fra Google AI Studio og prøv igen.";
 "settings.shake_unavailable_macos" = "Rystebevægelsen er kun tilgængelig på iPhone og iPad.";
 "settings.data_section" = "Data og backup";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Tilsluttet Gemini.";
 "call.state_reconnecting" = "Genopretter forbindelse til Gemini...";
 "call.state_ended" = "Samtalen sluttede.";
-"call.microphone_permission_error" = "Tillad mikrofonadgang i iOS-indstillinger for at tale med Gemini.";
+"call.microphone_permission_error" = "Tillad mikrofonadgang i Indstillinger for at starte en samtale.";
 "call.media_resumed" = "Genoptager.";
 "call.media_paused" = "Mikrofon, kamera og lys slukket.";
 "call.default_name" = "Samtale";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API nøgle (OpenAI)";
 "settings.key_use" = "Brug denne nøgle";
 "call.options" = "Flere samtalekontroller";
-"release_notes" = "Ekstra ekkobeskyttelse — Flere samtalekontroller\nTjek kreditsaldo i Google AI Studio\nTjek kreditsaldo i OpenAI Platform";
+"release_notes" = "Forbedret GPT-Live forbindelseshåndtering og modelindstillinger. Hver udbyder har sin egen API-nøglekontrol, søgeindstilling og systeminstruktion. Forbedrede VoiceOver-etiketter og fokus i opkaldsmulighederne og samtalehistorikken.";
 "welcome.description" = "Tal med Gemini 4 Live eller GPT-Live-1.2 i realtid, og få beskrevet det, kameraet ser.";
 "call.toggle_microphone" = "Slå mikrofon fra / Slå mikrofonen til";
 "call.toggle_camera" = "Tænd kameraet / Sluk kameraet";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Samtalegenvej 1";
 "settings.call_shortcut_two" = "Samtalegenvej 2";
 "settings.run_call_shortcut" = "Samtalegenvej";
-"release_notes_ios" = "iPhone, iPad — Samtalegenvej 1, 2";
+"release_notes_ios" = "Start en samtale direkte fra appen Genveje. Flere samtalekontroller åbner en separat menu med en Tilbage-knap.";
+"settings.model_configuration" = "Modeller og API-nøglekonfiguration";
+"settings.default_model" = "Standardmodel";
+"settings.additional_model_options" = "Yderligere indstillinger";
+"settings.provider_instruction" = "Systeminstruktion til %@";
+"settings.provider_reset_instruction" = "Gendan standard systeminstruktionen for %@";
+"call.openai_error" = "OpenAI fejl %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live afbrudt.";
+"call.openai_invalid_response" = "GPT-Live returnerede et ugyldigt svar.";

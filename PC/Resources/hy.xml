@@ -166,7 +166,7 @@
     <string name="whats_new">Ինչ նորություն կա</string>
     <string name="whats_new_version">Ինչ նորություն կա {0}-ում</string>
     <string name="help_voice_examples">«Վերջացրեք այս զանգը»:&#10;«Հիմա լուսանկարիր»:&#10;«Լուսանկարիր, երբ ամբողջ դեմքս կադրում է»:&#10;«Վերցրեք սքրինշոթ»:&#10;«Ասա ինձ, երբ էկրանը լուսավորվի»:&#10;«Որոնեք համացանցում, որտեղ կարող եմ նման բան գնել»:</string>
-    <string name="release_notes">Լրացուցիչ արձագանքային պաշտպանություն — Ավելի շատ խոսակցությունների կառավարում&#10;Ստուգեք վարկային մնացորդը Google AI Studio-ում&#10;Ստուգեք վարկային մնացորդը OpenAI Platform-ում</string>
+    <string name="release_notes">Բարելավել է հաղորդագրությունը, որը ցուցադրվում է, երբ սպառվում են Gemini API վարկերը: JSON կրկնօրինակները պահպանում են OpenAI համակարգի առանձին հրահանգները Apple-ի կարգավորումներից:</string>
     <string name="call_message">Հաղորդագրություն</string>
     <string name="call_message_send">Ուղարկել</string>
     <string name="call_message_error">Հաղորդագրությունը չհաջողվեց ուղարկել:</string>

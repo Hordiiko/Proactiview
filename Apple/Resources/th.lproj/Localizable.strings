@@ -3,9 +3,9 @@
 "home.history" = "ประวัติการสนทนา";
 "home.settings" = "การตั้งค่า";
 "home.favorites" = "บทสนทนาที่ชอบ";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "พูดคุยกับ Gemini และฟังคำอธิบายการเปลี่ยนแปลงที่สำคัญของภาพจากกล้อง";
-"home.no_key" = "บันทึกคีย์ Gemini API ของคุณในการตั้งค่าก่อน";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "สนทนาสดกับ Gemini 4 Live หรือ GPT-Live-1.2 และฟังคำบรรยายสิ่งที่กล้องมองเห็น";
+"home.no_key" = "บันทึกคีย์ API ในการตั้งค่าก่อน";
 "settings.api_key" = "กุญแจ API (Gemini)";
 "settings.save_key" = "บันทึกคีย์ API";
 "settings.key_saved" = "คีย์ API ได้รับการบันทึกอย่างปลอดภัยใน Keychain";
@@ -15,7 +15,7 @@
 "common.error" = "ข้อผิดพลาด";
 "call.title" = "การสนทนา";
 "call.start" = "เริ่มการโทร";
-"call.start_hint" = "เชื่อมต่อกับ Gemini และเริ่มไมโครโฟนหลังจากได้รับอนุญาต";
+"call.start_hint" = "เชื่อมต่อกับรุ่นที่เลือกและเริ่มไมโครโฟนหลังจากที่คุณให้สิทธิ์";
 "call.end" = "จบการสนทนา";
 "call.ended_notice" = "การสนทนาสิ้นสุดลง";
 "call.connection_lost_notice" = "การเชื่อมต่อขาดหายไป";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "เลือกเสียงและเล่นตัวอย่าง";
 "settings.voice_preview_progress" = "การเตรียมหรือการเล่นตัวอย่าง หากถึงขีดจำกัดอัตรา API อาจใช้เวลาประมาณหนึ่งนาที";
 "settings.echo_protection" = "การป้องกันเสียงสะท้อนเพิ่มเติม";
-"settings.echo_protection_info" = "เมื่อเปิดใช้งาน เสียงไมโครโฟนจะไม่ถูกส่งในขณะที่ Gemini กำลังเล่น การรบกวนด้วยเสียงตามธรรมชาติจะไม่สามารถใช้งานได้";
+"settings.echo_protection_info" = "เมื่อเปิดใช้งาน เสียงไมโครโฟนจะไม่ถูกส่งในขณะที่ Gemini / GPT กำลังเล่น การรบกวนด้วยเสียงตามธรรมชาติจะไม่สามารถใช้งานได้";
 "settings.gestures_section" = "ท่าทาง";
 "settings.shake_enabled" = "เขย่าท่าทางระหว่างการสนทนา";
 "settings.shake_sensitivity" = "เขย่าความไว";
@@ -108,7 +108,7 @@
 "settings.billing" = "ตรวจสอบยอดเครดิตของคุณใน Google AI Studio";
 "settings.paste_key" = "วางคีย์จากคลิปบอร์ด";
 "settings.api_key_hint" = "ป้อนคีย์โดยไม่ต้องเว้นวรรค หรือใช้ปุ่มวางจากคลิปบอร์ด คีย์จะถูกบันทึกอย่างปลอดภัยใน Keychain เมื่อการแก้ไขสิ้นสุดลง";
-"settings.key_invalid" = "ป้อนคีย์ Gemini API ที่ถูกต้องโดยไม่มีช่องว่าง";
+"settings.key_invalid" = "ป้อนคีย์ API ที่ถูกต้องโดยไม่มีช่องว่าง";
 "settings.key_clipboard_error" = "คลิปบอร์ดไม่มีคีย์ API ที่ถูกต้อง คัดลอกคีย์จาก Google AI Studio แล้วลองอีกครั้ง";
 "settings.shake_unavailable_macos" = "ท่าทางการเขย่าใช้ได้เฉพาะบน iPhone และ iPad เท่านั้น";
 "settings.data_section" = "ข้อมูลและการสำรองข้อมูล";
@@ -126,7 +126,7 @@
 "call.state_connected" = "เชื่อมต่อกับ Gemini.";
 "call.state_reconnecting" = "กำลังเชื่อมต่อกับ Gemini อีกครั้ง...";
 "call.state_ended" = "การสนทนาสิ้นสุดลง";
-"call.microphone_permission_error" = "อนุญาตให้เข้าถึงไมโครโฟนในการตั้งค่า iOS เพื่อพูดคุยกับ Gemini";
+"call.microphone_permission_error" = "อนุญาตให้เข้าถึงไมโครโฟนในการตั้งค่าเพื่อเริ่มการสนทนา";
 "call.media_resumed" = "กำลังดำเนินการต่อ";
 "call.media_paused" = "ไมโครโฟน กล้อง และไฟดับลง";
 "call.default_name" = "การสนทนา";
@@ -172,7 +172,7 @@
 "openai_api_key" = "กุญแจ API (OpenAI)";
 "settings.key_use" = "ใช้คีย์นี้";
 "call.options" = "การควบคุมการสนทนาเพิ่มเติม";
-"release_notes" = "ป้องกันเสียงสะท้อนเพิ่มเติม — การควบคุมการสนทนาเพิ่มเติม\nตรวจสอบยอดเครดิตใน Google AI Studio\nตรวจสอบยอดเครดิตใน OpenAI Platform";
+"release_notes" = "ปรับปรุงการจัดการการเชื่อมต่อและการตั้งค่าโมเดล GPT-Live ผู้ให้บริการแต่ละรายมีการควบคุมคีย์ API การตั้งค่าการค้นหา และคำสั่งระบบของตนเอง ปรับปรุงป้ายกำกับ VoiceOver และเน้นไปที่ตัวเลือกการโทรและประวัติการสนทนา";
 "welcome.description" = "สนทนาสดกับ Gemini 4 Live หรือ GPT-Live-1.2 และฟังคำบรรยายสิ่งที่กล้องมองเห็น";
 "call.toggle_microphone" = "ปิดเสียงไมโครโฟน / เปิดเสียงไมโครโฟน";
 "call.toggle_camera" = "เปิดกล้อง / ปิดกล้อง";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "คำสั่งลัดระหว่างสนทนา 1";
 "settings.call_shortcut_two" = "คำสั่งลัดระหว่างสนทนา 2";
 "settings.run_call_shortcut" = "คำสั่งลัดระหว่างสนทนา";
-"release_notes_ios" = "iPhone, iPad — คำสั่งลัดระหว่างสนทนา 1, 2";
+"release_notes_ios" = "เริ่มการสนทนาได้โดยตรงจากแอพคำสั่งลัด ส่วนควบคุมการสนทนาเพิ่มเติมจะเปิดเมนูแยกต่างหากพร้อมปุ่มย้อนกลับ";
+"settings.model_configuration" = "โมเดลและการกำหนดค่าคีย์ API";
+"settings.default_model" = "โมเดลเริ่มต้น";
+"settings.additional_model_options" = "การตั้งค่าเพิ่มเติม";
+"settings.provider_instruction" = "คำแนะนำระบบสำหรับ %@";
+"settings.provider_reset_instruction" = "คืนค่าคำสั่งระบบเริ่มต้นสำหรับ %@";
+"call.openai_error" = "ข้อผิดพลาด OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live ถูกตัดการเชื่อมต่อ";
+"call.openai_invalid_response" = "GPT-Live ส่งคืนการตอบกลับที่ไม่ถูกต้อง";

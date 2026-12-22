@@ -11,7 +11,7 @@
     <string name="help_voice">ڪال دوران وائس حڪم</string>
     <string name="help_voice_examples">\"اها ڪال ختم ڪريو.\"\n\"هاڻي هڪ فوٽو وٺو.\"\n\"هڪ فوٽو وٺو جڏهن منهنجو سڄو منهن فريم ۾ هجي.\"\n\"هڪ اسڪرين شاٽ وٺو.\"\n\"مون کي ٻڌاءِ جڏهن اسڪرين روشن ٿئي.\"\n\"ويب ڳولھيو جتي مان ڪجھ خريد ڪري سگھان ٿو ھن جھڙو.\"</string>
     <string name="help_voice_light">”ٽارچ لائٽ آن ڪر.\n\"ٽارچ بند ڪر.\"</string>
-    <string name="release_notes">آواز وڌائڻ وارو بٽڻ دٻائي رکو — فوٽو ڪڍو / اسڪرين شاٽ\nآواز گهٽائڻ وارو بٽڻ دٻائي رکو — گفتگو ختم ڪريو\n\nاضافي گونج تحفظ — وڌيڪ گفتگو ڪنٽرول\nGoogle AI Studio ۾ ڪريڊٽ بيلنس چيڪ ڪريو\nOpenAI Platform ۾ ڪريڊٽ بيلنس چيڪ ڪريو</string>
+    <string name="release_notes">ڏيکاريل پيغام کي بهتر ڪيو جڏهن Gemini API ڪريڊٽ ختم ٿي ويا آهن. JSON بيڪ اپ ايپل سيٽنگن کان الڳ OpenAI سسٽم جي هدايتن کي محفوظ ڪري ٿو.</string>
     <string name="call_message_open">نياپو لکو</string>
     <string name="call_message">Gemini ڏانهن پيغام</string>
     <string name="call_message_send">موڪليو</string>

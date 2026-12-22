@@ -11,7 +11,7 @@
     <string name="help_voice">Talskipanir undir samrøðu</string>
     <string name="help_voice_examples">„Enda hetta samrøðuna.“\n„Tak eina mynd nú.“\n“Tak eina mynd, tá alt andlitið hjá mær er í rammuni.”\n„Tak eina skermmynd.“\n„Sig mær, tá skermurin tendrar.“\n“Leita á netinum eftir, hvar eg kann keypa okkurt sovorðið.”</string>
     <string name="help_voice_light">„Tendra vasaljósina.“\n„Sløkk vasaljósina.“</string>
-    <string name="release_notes">Halt knøttin fyri hægri ljóðstyrki niðri — Tak mynd / skermmynd\nHalt knøttin fyri lægri ljóðstyrki niðri — Enda samrøðuna\n\nEyka ekkoverja — Fleiri samrøðustýringar\nKanna kredittsaldu í Google AI Studio .\nKanna kredittsaldu í OpenAI Platform .</string>
+    <string name="release_notes">Betrað um boðini, sum verða víst, tá Gemini API-eintøk eru troytt. JSON backups varðveita serstøku OpenAI skipanarleiðbeiningina frá Apple innstillingum.</string>
     <string name="call_message_open">Skriva eini boð</string>
     <string name="call_message">Boð til Gemini</string>
     <string name="call_message_send">Senda</string>

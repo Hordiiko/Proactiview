@@ -163,7 +163,7 @@
     <string name="whats_new">Neuigkeiten</string>
     <string name="whats_new_version">Neu in Version {0}</string>
     <string name="help_voice_examples">„Beende das Gespräch.“&#10;„Mach jetzt ein Foto.“&#10;„Mach ein Foto, sobald mein ganzes Gesicht im Bild ist.“&#10;„Mach einen Screenshot.“&#10;„Sag mir Bescheid, sobald der Bildschirm heller wird.“&#10;„Suche im Internet, wo ich so etwas kaufen kann.“</string>
-    <string name="release_notes">Zusätzlicher Echoschutz — Weitere Gesprächsaktionen&#10;Guthaben in Google AI Studio prüfen&#10;Guthaben in OpenAI Platform prüfen</string>
+    <string name="release_notes">Die Meldung, die angezeigt wird, wenn das Gemini-API-Guthaben aufgebraucht ist, wurde verbessert. JSON-Backups bewahren die separaten OpenAI-Systemanweisungen aus den Apple-Einstellungen.</string>
     <string name="call_message">Nachricht</string>
     <string name="call_message_send">Senden</string>
     <string name="call_message_error">Die Nachricht konnte nicht gesendet werden.</string>

@@ -3,9 +3,9 @@
 "home.history" = "Konuşma geçmişi";
 "home.settings" = "Ayarlar";
 "home.favorites" = "Favori konuşmalar";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Gemini ile konuşun ve kamera görüntüsündeki anlamlı değişikliklerin açıklamalarını dinleyin.";
-"home.no_key" = "Gemini API anahtarınızı önce Ayarlar'a kaydedin.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Gemini 4 Live veya GPT-Live-1.2 ile canlı konuşun ve kameranın gördüklerinin açıklamasını dinleyin.";
+"home.no_key" = "Önce Ayarlar'a bir API anahtarı kaydedin.";
 "settings.api_key" = "API anahtarı (Gemini)";
 "settings.save_key" = "API anahtarını kaydet";
 "settings.key_saved" = "API anahtarı güvenli bir şekilde Keychain'ye kaydedildi.";
@@ -15,7 +15,7 @@
 "common.error" = "Hata";
 "call.title" = "Konuşma";
 "call.start" = "Aramayı başlat";
-"call.start_hint" = "Gemini'ye bağlanır ve izin verildikten sonra mikrofonu başlatır.";
+"call.start_hint" = "Seçilen modele bağlanır ve izin verdikten sonra mikrofonu başlatır.";
 "call.end" = "Görüşmeyi sonlandır";
 "call.ended_notice" = "Konuşma sona erdi.";
 "call.connection_lost_notice" = "Bağlantı kesildi.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Sesi seçer ve örneğini çalar";
 "settings.voice_preview_progress" = "Örneği hazırlamak veya oynatmak. API hız sınırına ulaşılırsa bu işlem yaklaşık bir dakika sürebilir.";
 "settings.echo_protection" = "Ek yankı koruması";
-"settings.echo_protection_info" = "Etkinleştirildiğinde, Gemini oynatılırken mikrofon sesi gönderilmez. Bu durumda doğal ses kesintisi kullanılamaz.";
+"settings.echo_protection_info" = "Etkinleştirildiğinde, Gemini / GPT oynatılırken mikrofon sesi gönderilmez. Bu durumda doğal ses kesintisi kullanılamaz.";
 "settings.gestures_section" = "Hareketler";
 "settings.shake_enabled" = "Konuşma sırasında sallama hareketi";
 "settings.shake_sensitivity" = "Sarsıntı hassasiyeti";
@@ -108,7 +108,7 @@
 "settings.billing" = "Google AI Studio'deki kredi bakiyenizi kontrol edin";
 "settings.paste_key" = "Anahtarı panodan yapıştır";
 "settings.api_key_hint" = "Anahtarı boşluksuz girin veya Anahtarı panodan yapıştır düğmesini kullanın. Düzenleme bittiğinde anahtar güvenli bir şekilde Keychain'ye kaydedilir.";
-"settings.key_invalid" = "Geçerli bir Gemini API anahtarını boşluksuz girin.";
+"settings.key_invalid" = "Geçerli bir API anahtarını boşluksuz girin.";
 "settings.key_clipboard_error" = "Pano geçerli bir API anahtarı içermiyor. Anahtarı Google AI Studio'den kopyalayın ve tekrar deneyin.";
 "settings.shake_unavailable_macos" = "Sallama hareketi yalnızca iPhone ve iPad'de kullanılabilir.";
 "settings.data_section" = "Veri ve yedekleme";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Gemini'ye bağlandı.";
 "call.state_reconnecting" = "Gemini'ye yeniden bağlanılıyor…";
 "call.state_ended" = "Konuşma sona erdi.";
-"call.microphone_permission_error" = "Gemini ile konuşmak için iOS ayarlarında mikrofon erişimine izin verin.";
+"call.microphone_permission_error" = "Konuşma başlatmak için Ayarlar'da mikrofon erişimine izin verin.";
 "call.media_resumed" = "Devam ediliyor.";
 "call.media_paused" = "Mikrofon, kamera ve ışıklar kapalı.";
 "call.default_name" = "Konuşma";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API anahtarı (OpenAI)";
 "settings.key_use" = "Bu anahtarı kullan";
 "call.options" = "Daha fazla konuşma kontrolü";
-"release_notes" = "Ekstra yankı koruması — Daha fazla konuşma kontrolü\nGoogle AI Studio'deki kredi bakiyesini kontrol edin\nOpenAI Platform'deki kredi bakiyesini kontrol edin";
+"release_notes" = "Geliştirilmiş GPT-Live bağlantı yönetimi ve model ayarları. Her sağlayıcının kendi API anahtarı kontrolleri, arama ayarları ve sistem talimatları vardır. Geliştirilmiş VoiceOver etiketleri ve arama seçenekleri ile konuşma geçmişine odaklanma.";
 "welcome.description" = "Gemini 4 Live veya GPT-Live-1.2 ile canlı konuşun ve kameranın gördüklerinin açıklamasını dinleyin.";
 "call.toggle_microphone" = "Mikrofonun sesini kapat / Mikrofonun sesini aç";
 "call.toggle_camera" = "Kamerayı aç / Kamerayı kapat";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Görüşme kısayolu 1";
 "settings.call_shortcut_two" = "Görüşme kısayolu 2";
 "settings.run_call_shortcut" = "Görüşme kısayolu";
-"release_notes_ios" = "iPhone, iPad — Görüşme kısayolu 1, 2";
+"release_notes_ios" = "Doğrudan Kısayollar uygulamasından bir görüşme başlatın. Daha fazla konuşma kontrolü, Geri düğmesinin bulunduğu ayrı bir menü açar.";
+"settings.model_configuration" = "Modeller ve API anahtarı yapılandırması";
+"settings.default_model" = "Varsayılan model";
+"settings.additional_model_options" = "Ek ayarlar";
+"settings.provider_instruction" = "%@ için sistem talimatı";
+"settings.provider_reset_instruction" = "%@ için varsayılan sistem talimatını geri yükleyin";
+"call.openai_error" = "OpenAI hatası %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live'nin bağlantısı kesildi.";
+"call.openai_invalid_response" = "GPT-Live geçersiz bir yanıt döndürdü.";

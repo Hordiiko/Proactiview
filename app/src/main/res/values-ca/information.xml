@@ -11,7 +11,7 @@
     <string name="help_voice">Ordres de veu durant una trucada</string>
     <string name="help_voice_examples">«Acaba la trucada.»\n«Fes una foto ara.»\n«Fes una foto quan se’m vegi tota la cara a la imatge.»\n«Fes una captura de pantalla.»\n«Avisa’m quan s’encengui la pantalla.»\n«Busca a Internet on puc comprar una cosa semblant.»</string>
     <string name="help_voice_light">\"Enceneu la llanterna\".\n\"Apaga la llanterna\".</string>
-    <string name="release_notes">Mantén premut el botó d’apujar el volum — Fes una foto / captura de pantalla\nMantén premut el botó d’abaixar el volum — Finalitzar la conversa\n\nProtecció extra d\'eco — Més controls de conversa\nComproveu el saldo de crèdit a Google AI Studio\nComproveu el saldo de crèdit a OpenAI Platform</string>
+    <string name="release_notes">S\'ha millorat el missatge que es mostra quan s\'esgoten els crèdits de l\'API Gemini. Les còpies de seguretat JSON conserven les instruccions del sistema OpenAI separades de la configuració d\'Apple.</string>
     <string name="call_message_open">Escriu un missatge</string>
     <string name="call_message">Missatge per a Gemini</string>
     <string name="call_message_send">Enviar</string>

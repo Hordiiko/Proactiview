@@ -166,7 +166,7 @@
     <string name="whats_new">Me ke faruwa</string>
     <string name="whats_new_version">Menene sabo a cikin {0}</string>
     <string name="help_voice_examples">"Karshen wannan kiran."&#10;"Dauki hoto yanzu."&#10;"Ɗauki hoto lokacin da gaba ɗaya fuskata ke cikin firam."&#10;"Dauki screenshot."&#10;"Fada min lokacin da allon ya haskaka."&#10;"Bincika gidan yanar gizon inda zan iya siyan wani abu kamar wannan."</string>
-    <string name="release_notes">Kariyar amsawa — Ƙarin sarrafa tattaunawa&#10;Duba ma'aunin kiredit a cikin Google AI Studio&#10;Duba ma'aunin kiredit a cikin OpenAI Platform</string>
+    <string name="release_notes">Inganta saƙon da aka nuna lokacin da Gemini API credits ya ƙare. Ajiyayyen JSON yana adana umarnin tsarin OpenAI daban daga saitunan Apple.</string>
     <string name="call_message">Saƙo</string>
     <string name="call_message_send">Aika</string>
     <string name="call_message_error">Ba a iya aika saƙon ba.</string>

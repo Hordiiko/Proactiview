@@ -11,7 +11,7 @@
     <string name="help_voice">Codka amarrada inta lagu jiro wicitaanka</string>
     <string name="help_voice_examples">\"Dhamee wicitaankan.\"\n\"Hadda sawir qaad.\"\n\"Sawir ka qaad marka wejigayga oo dhan uu ku dhex jiro qaabka.\"\n“Ka qaad sawir shaashadda.”\n\"Ii sheeg marka ay shaashadu iftiimiso.\"\n\"Ka raadi shabakada meesha aan ka iibsan karo wax sidan oo kale ah.\"</string>
     <string name="help_voice_light">\"Daar tooshashka.\"\n\"Dami tooshashka.\"</string>
-    <string name="release_notes">Riix oo hay badhanka codka lagu kordhiyo — Sawir qaad / sawir qaade\nRiix oo hay badhanka codka lagu yareeyo — Jooji wada hadalka\n\nIlaalinta dhawaaqa dheeraadka ah — Koontaroolada wada hadalka oo badan\nKa hubi hadhaaga deynta Google AI Studio\nKa hubi hadhaaga deynta OpenAI Platform</string>
+    <string name="release_notes">Wanaajiyey fariinta la tusay marka Gemini API credits ay daalan yihiin. Kaydinta JSON waxay ilaalisaa tilmaamaha nidaamka OpenAI ee gaarka ah ee ka imanaya dejinta Apple.</string>
     <string name="call_message_open">Qor fariin</string>
     <string name="call_message">Fariinta ku socota Gemini</string>
     <string name="call_message_send">Dir</string>

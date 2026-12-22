@@ -166,7 +166,7 @@
     <string name="whats_new">Ano ang bago</string>
     <string name="whats_new_version">Ano ang bago sa {0}</string>
     <string name="help_voice_examples">"Tapusin mo ang tawag na ito."&#10;"Kumuha ng litrato ngayon."&#10;"Kumuha ng larawan kapag ang buong mukha ko ay nasa frame."&#10;"Kumuha ng screenshot."&#10;"Sabihin mo sa akin kapag umilaw ang screen."&#10;"Hanapin sa web kung saan ako makakabili ng ganito."</string>
-    <string name="release_notes">Karagdagang proteksyon ng echo — Higit pang mga kontrol sa pag-uusap&#10;Suriin ang balanse ng credit sa Google AI Studio&#10;Suriin ang balanse ng credit sa OpenAI Platform</string>
+    <string name="release_notes">Pinahusay ang mensaheng ipinapakita kapag naubos na ang mga kredito ng Gemini API. Pinapanatili ng mga backup ng JSON ang hiwalay na pagtuturo ng OpenAI system mula sa mga setting ng Apple.</string>
     <string name="call_message">Mensahe</string>
     <string name="call_message_send">Ipadala</string>
     <string name="call_message_error">Hindi maipadala ang mensahe.</string>

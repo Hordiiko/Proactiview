@@ -6,8 +6,8 @@ on:
       runner:
         description: Apple build runner
         type: choice
-        options: [xcode-27, macos-26]
-        default: xcode-27
+        options: [self-hosted, xcode-27, macos-26]
+        default: self-hosted
       media_only:
         description: Run the focused WebKit transport test
         type: boolean
@@ -40,14 +40,16 @@ permissions:
   contents: read
 
 concurrency:
-  group: apple-quality-${{ github.ref }}
-  cancel-in-progress: true
+  group: ${{ (github.event_name != 'pull_request' && (github.event_name == 'push' || inputs.runner == 'self-hosted')) && 'proactiview-apple-self-hosted' || format('apple-quality-{0}', github.ref) }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   verify:
     name: Apple quality
-    runs-on: ${{ inputs.runner || 'xcode-27' }}
-    timeout-minutes: 30
+    # Pull requests always stay on GitHub-hosted infrastructure. Only trusted
+    # main pushes and explicit workflow dispatches may reach the private Mac.
+    runs-on: ${{ (github.event_name != 'pull_request' && (github.event_name == 'push' || inputs.runner == 'self-hosted')) && fromJSON('["self-hosted","macOS","ARM64","proactiview-apple"]') || (inputs.runner || 'xcode-27') }}
+    timeout-minutes: 45
     steps:
       - name: Check out source
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
@@ -58,11 +60,17 @@ jobs:
       - name: Validate TestFlight automation syntax
         run: ruby -c .github/scripts/assign_testflight_builds.rb
 
+      - name: Validate private Apple runner boundaries
+        run: python3 .github/scripts/check_apple_runner_workflows.py
+
       - name: Validate TestFlight release notes
         run: python3 .github/scripts/release_notes.py --max-chars 4000 > /dev/null
 
       - name: Install XcodeGen
-        run: brew install xcodegen
+        run: command -v xcodegen >/dev/null || brew install xcodegen
+
+      - name: Prepare isolated Apple runner resources
+        run: bash .github/scripts/prepare_apple_runner.sh simulator
 
       - name: Generate the Xcode project
         working-directory: Apple
@@ -75,6 +83,7 @@ jobs:
           -scheme Proactiview-iOS
           -configuration Debug
           -destination 'generic/platform=iOS'
+          -derivedDataPath "$RUNNER_TEMP/Proactiview-DerivedData"
           CODE_SIGNING_ALLOWED=NO
           build
 
@@ -85,6 +94,7 @@ jobs:
           -scheme Proactiview-macOS
           -configuration Debug
           -destination 'platform=macOS'
+          -derivedDataPath "$RUNNER_TEMP/Proactiview-DerivedData"
           CODE_SIGNING_ALLOWED=NO
           build
 
@@ -93,7 +103,6 @@ jobs:
         env:
           MEDIA_ONLY: ${{ inputs.media_only }}
         run: |
-          simulator_id="$(xcrun simctl list devices available --json | python3 -c 'import json, sys; data = json.load(sys.stdin)["devices"]; print(next(device["udid"] for runtime in data.values() for device in runtime if device["name"].startswith("iPhone")))')"
           test_args=(
             -parallel-testing-enabled NO
             -test-timeouts-enabled YES
@@ -105,7 +114,8 @@ jobs:
           fi
           xcodebuild -project Proactiview.xcodeproj \
             -scheme Proactiview-iOS \
-            -destination "platform=iOS Simulator,id=${simulator_id}" \
+            -destination "platform=iOS Simulator,id=${PROACTIVIEW_CI_SIMULATOR_ID}" \
+            -derivedDataPath "$RUNNER_TEMP/Proactiview-DerivedData" \
             -resultBundlePath "$RUNNER_TEMP/AppleTests.xcresult" \
             "${test_args[@]}" \
             test
@@ -117,3 +127,7 @@ jobs:
           name: apple-test-results
           path: ${{ runner.temp }}/AppleTests.xcresult
           retention-days: 7
+
+      - name: Clean isolated Apple runner resources
+        if: always()
+        run: bash .github/scripts/cleanup_apple_runner.sh

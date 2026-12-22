@@ -11,7 +11,7 @@
     <string name="help_voice">کال کے دوران صوتی احکامات</string>
     <string name="help_voice_examples">”یہ کال ختم کرو۔“\n”ابھی تصویر کھینچو۔“\n”جب میرا پورا چہرہ فریم میں ہو تو تصویر کھینچو۔“\n”اسکرین شاٹ لو۔“\n”اسکرین روشن ہو جائے تو مجھے بتاؤ۔“\n”انٹرنیٹ پر تلاش کرو کہ ایسی چیز کہاں خرید سکتا ہوں۔“</string>
     <string name="help_voice_light">”ٹارچ آن کرو۔“\n”ٹارچ آف کرو۔“</string>
-    <string name="release_notes">آواز بڑھانے والا بٹن دبا کر رکھیں — تصویر لیں / اسکرین شاٹ\nآواز کم کرنے والا بٹن دبا کر رکھیں — گفتگو ختم کریں\n\nبازگشت سے اضافی تحفظ — گفتگو کے مزید اختیارات\nGoogle AI Studio میں باقی کریڈٹ دیکھیں\nOpenAI Platform میں باقی کریڈٹ دیکھیں</string>
+    <string name="release_notes">Gemini API کریڈٹس ختم ہونے پر دکھائے گئے پیغام کو بہتر بنایا۔ JSON بیک اپ ایپل کی ترتیبات سے علیحدہ OpenAI سسٹم کی ہدایات کو محفوظ رکھتے ہیں۔</string>
     <string name="call_message_open">پیغام لکھیں</string>
     <string name="call_message">Gemini کے لیے پیغام</string>
     <string name="call_message_send">بھیجیں</string>

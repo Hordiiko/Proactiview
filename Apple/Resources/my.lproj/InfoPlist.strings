@@ -1,5 +1,5 @@
-"NSMicrophoneUsageDescription" = "Proactiview သည် Gemini နှင့် အသံစကားပြောဆိုရန်အတွက် မိုက်ခရိုဖုန်းကို အသုံးပြုသည်။";
-"NSCameraUsageDescription" = "Proactiview ကင်မရာကို အသုံးပြုထားသောကြောင့် Gemini သည် သင့်ပတ်ဝန်းကျင်ကို ဖော်ပြနိုင်သည်။";
+"NSMicrophoneUsageDescription" = "Proactiview သည် Gemini / GPT နှင့် အသံစကားပြောဆိုရန်အတွက် မိုက်ခရိုဖုန်းကို အသုံးပြုသည်။";
+"NSCameraUsageDescription" = "Proactiview ကင်မရာကို အသုံးပြုထားသောကြောင့် Gemini / GPT သည် သင့်ပတ်ဝန်းကျင်ကို ဖော်ပြနိုင်သည်။";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview သည် Proactiview အယ်လ်ဘမ်သို့ စကားစမြည်ပြောဆိုစဉ် သင်ရိုက်ထားသော ဓာတ်ပုံများကို သိမ်းဆည်းသည်။";
-"NSScreenCaptureUsageDescription" = "Proactiview သည် အက်ပ်များကို အသုံးပြုပြီး မြင်နိုင်သောအရာများကို ဖော်ပြရန် သင့်စခရင်ကို Gemini နှင့် မျှဝေပါသည်။";
+"NSScreenCaptureUsageDescription" = "Proactiview သည် အက်ပ်များကို အသုံးပြုပြီး မြင်နိုင်သောအရာများကို ဖော်ပြရန် သင့်စခရင်ကို Gemini / GPT နှင့် မျှဝေပါသည်။";
 "NSPhotoLibraryUsageDescription" = "ရိုက်ကူးထားသောပုံများကိုဖွင့်ပါ။";

@@ -22,14 +22,14 @@ record PortableBackup(String apiKey, String voice, boolean echoProtection, Strin
         String windowsCameraId, Map<String, String> prompts, List<SavedConversation> conversations,
         Boolean friendlyCaptureNames, Boolean captureNameDateTime, Boolean allowGoogleSearch,
         String openAiApiKey, String liveProvider, String openAiVoice, Boolean allowOpenAiSearch,
-        CallShortcuts callShortcutsMobile) {
+        CallShortcuts callShortcutsMobile, String openAiSystemInstruction) {
     record CallShortcuts(String firstAction, String secondAction, String firstMessage, String secondMessage) {}
 
     PortableBackup(String apiKey, String voice, boolean echoProtection, String language,
             String windowsCameraId, Map<String, String> prompts, List<SavedConversation> conversations,
             Boolean friendlyCaptureNames, Boolean captureNameDateTime, Boolean allowGoogleSearch) {
         this(apiKey, voice, echoProtection, language, windowsCameraId, prompts, conversations,
-                friendlyCaptureNames, captureNameDateTime, allowGoogleSearch, null, null, null, null, null);
+                friendlyCaptureNames, captureNameDateTime, allowGoogleSearch, null, null, null, null, null, null);
     }
     private static final String FORMAT = "Proactiview";
     private static final int MAX_BYTES = 32 * 1024 * 1024;
@@ -55,6 +55,7 @@ record PortableBackup(String apiKey, String voice, boolean echoProtection, Strin
         if (liveProvider != null) settings.put("liveProvider", liveProvider);
         if (openAiVoice != null) settings.put("openAiVoice", openAiVoice);
         if (allowOpenAiSearch != null) settings.put("allowOpenAiSearch", allowOpenAiSearch);
+        if (openAiSystemInstruction != null) settings.put("openAiSystemInstruction", openAiSystemInstruction);
         if (friendlyCaptureNames != null) settings.put("friendlyCaptureNames", friendlyCaptureNames);
         if (captureNameDateTime != null) settings.put("captureNameDateTime", captureNameDateTime);
         if (allowGoogleSearch != null) settings.put("allowGoogleSearch", allowGoogleSearch);
@@ -135,7 +136,8 @@ record PortableBackup(String apiKey, String voice, boolean echoProtection, Strin
                 settings.has("liveProvider") ? string(settings, "liveProvider") : null,
                 settings.has("openAiVoice") ? string(settings, "openAiVoice") : null,
                 settings.has("allowOpenAiSearch") ? bool(settings, "allowOpenAiSearch") : null,
-                readCallShortcuts(settings.optJSONObject("callShortcutsMobile")));
+                readCallShortcuts(settings.optJSONObject("callShortcutsMobile")),
+                settings.has("openAiSystemInstruction") ? string(settings, "openAiSystemInstruction") : null);
     }
 
     private static CallShortcuts readCallShortcuts(JSONObject settings) throws JSONException {

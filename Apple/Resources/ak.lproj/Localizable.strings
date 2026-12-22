@@ -3,9 +3,9 @@
 "home.history" = "Nkɔmmɔbɔ abakɔsɛm";
 "home.settings" = "Nsiesiei a Wɔde Yɛ Adwuma";
 "home.favorites" = "Nkɔmmɔbɔ ahorow a m’ani gye ho";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Wo ne Gemini nkasa na tie nsakraeɛ a nteaseɛ wɔ mu wɔ mfoninitwa afiri mfonini no mu ho nkyerɛkyerɛmu.";
-"home.no_key" = "Fa wo Gemini API safoa no sie wɔ Nsiesiei mu kan.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Wo ne Gemini 4 Live anaa GPT-Live-1.2 nkasa tẽẽ na tie nea mfoninitwa mfiri no hu ho nkyerɛkyerɛmu.";
+"home.no_key" = "Fa API safoa bi sie wɔ Settings mu kan.";
 "settings.api_key" = "API safoa no (Gemini)";
 "settings.save_key" = "Sie API safoa no";
 "settings.key_saved" = "Wɔkoraa API safoa no so yiye wɔ Keychain mu.";
@@ -15,7 +15,7 @@
 "common.error" = "Mfomsoɔ";
 "call.title" = "Nkɔmmɔdie";
 "call.start" = "Fi ase frɛ";
-"call.start_hint" = "Ɛne Gemini na ɛhyɛ microphone no ase bere a wɔama ho kwan akyi.";
+"call.start_hint" = "Ɛka model a woapaw no ho na efi microphone no ase bere a woama ho kwan awie no.";
 "call.end" = "Fa nkɔmmɔbɔ no ba awiei";
 "call.ended_notice" = "Nkɔmmɔbɔ no baa awiei.";
 "call.connection_lost_notice" = "Nkitahodi no ayera.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Paw ɛnne no na ɔbɔ ne nhwɛsode no";
 "settings.voice_preview_progress" = "Nhwɛsode no a wosiesie anaa wɔbɔ. Sɛ wodu API rate anohyeto no ho a, eyi betumi agye bɛyɛ simma biako.";
 "settings.echo_protection" = "Echo ahobammɔ foforo";
-"settings.echo_protection_info" = "Sɛ wɔma ɛyɛ adwuma a, wɔmfa microphone audio nkɔ bere a Gemini rebɔ no. Afei abɔde mu nne a wɔde twa mu no nni hɔ.";
+"settings.echo_protection_info" = "Sɛ wɔma ɛyɛ adwuma a, wɔmfa microphone audio nkɔ bere a Gemini / GPT rebɔ no. Afei abɔde mu nne a wɔde twa mu no nni hɔ.";
 "settings.gestures_section" = "Nsɛnkyerɛnne a wɔde yɛ nsa";
 "settings.shake_enabled" = "Wosow nsaanodwuma bere a worebɔ nkɔmmɔ no";
 "settings.shake_sensitivity" = "Wosow nkate a ɛwɔ nipadua no mu";
@@ -108,7 +108,7 @@
 "settings.billing" = "Hwɛ wo credit balance wɔ Google AI Studio mu";
 "settings.paste_key" = "Fa safoa no hyɛ clipboard so";
 "settings.api_key_hint" = "Hyehyɛ safoa no mu a spaces nni mu anaa fa Paste key from clipboard button no di dwuma. Wɔde safoa no sie yiye wɔ Keychain mu bere a editing no aba awiei.";
-"settings.key_invalid" = "Hyehyɛ Gemini API safoa a ɛfata a enni ntam.";
+"settings.key_invalid" = "Hyehyɛ API safoa a ɛfata a enni ahunmu.";
 "settings.key_clipboard_error" = "Clipboard no nni API safoa a ɛfata. Kɔpi safoa no fi Google AI Studio na sɔ hwɛ bio.";
 "settings.shake_unavailable_macos" = "Shake gesture no wɔ iPhone ne iPad nkutoo so.";
 "settings.data_section" = "Data ne backup a wɔde yɛ adwuma";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Wɔde abɔ Gemini ho.";
 "call.state_reconnecting" = "Yɛresan abɔ Gemini...";
 "call.state_ended" = "Nkɔmmɔbɔ no baa awiei.";
-"call.microphone_permission_error" = "Ma kwan ma microphone nkɔ iOS nhyehyɛe mu na ɛnkasa ne Gemini.";
+"call.microphone_permission_error" = "Ma kwan ma microphone nkɔ Settings mu na fi nkɔmmɔbɔ ase.";
 "call.media_resumed" = "Wɔresan afi ase.";
 "call.media_paused" = "Microphone, camera ne akanea adum.";
 "call.default_name" = "Nkɔmmɔdie";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API safoa no (OpenAI)";
 "settings.key_use" = "Fa saa safoa yi di dwuma";
 "call.options" = "Nkɔmmɔbɔ so tumidi pii";
-"release_notes" = "Echo ahobammɔ foforo — Nkɔmmɔbɔ so tumidi pii\nHwɛ credit balance wɔ Google AI Studio mu\nHwɛ credit balance wɔ OpenAI Platform mu";
+"release_notes" = "GPT-Live nkitahodi ho dwumadie ne model nhyehyeɛ a wɔatu mpɔn. Ɔdemafoɔ biara wɔ n’ankasa API safoa sohwɛ, hwehwɛ nhyehyɛeɛ, ne nhyehyɛeɛ nkyerɛkyerɛ. VoiceOver labels a wɔatu mpɔn na wɔde wɔn adwene asi so wɔ frɛ a wɔpaw ne nkɔmmɔbɔ abakɔsɛm mu.";
 "welcome.description" = "Wo ne Gemini 4 Live anaa GPT-Live-1.2 nkasa tẽẽ na tie nea mfoninitwa mfiri no hu ho nkyerɛkyerɛmu.";
 "call.toggle_microphone" = "Fa afiri a wɔde kasa no yɛ mum / Sɔ afiri a wɔde kasa no bio";
 "call.toggle_camera" = "Dane mfoninitwa afiri no / Dum mfoninitwa afiri no";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Nkɔmmɔ kwan tiaa 1";
 "settings.call_shortcut_two" = "Nkɔmmɔ kwan tiaa 2";
 "settings.run_call_shortcut" = "Nkɔmmɔ kwan tiaa";
-"release_notes_ios" = "iPhone, iPad — Nkɔmmɔ kwan tiaa 1, 2";
+"release_notes_ios" = "Fi ase bɔ nkɔmmɔ tẽẽ fi Shortcuts app no ​​so. Nkɔmmɔbɔ sohwɛ pii bue menu a ɛyɛ soronko a ɛwɔ Back button.";
+"settings.model_configuration" = "Models ne API safoa nhyehyɛe";
+"settings.default_model" = "Default nhwɛsode";
+"settings.additional_model_options" = "Nsiesiei afoforo";
+"settings.provider_instruction" = "System nkyerɛkyerɛ ma %@";
+"settings.provider_reset_instruction" = "San fa nhyehyɛe akwankyerɛ a wɔahyɛ da ayɛ ama %@ no ba";
+"call.openai_error" = "OpenAI mfomso %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live a wɔatwa mu.";
+"call.openai_invalid_response" = "GPT-Live san de mmuae a ɛnteɛ bae.";

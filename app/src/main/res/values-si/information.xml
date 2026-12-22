@@ -11,7 +11,7 @@
     <string name="help_voice">ඇමතුමක් අතරතුර හඬ විධාන</string>
     <string name="help_voice_examples">\"මෙම ඇමතුම අවසන් කරන්න.\"\n\"දැන් ඡායාරූපයක් ගන්න.\"\n\"මගේ මුළු මුහුණම රාමුවේ ඇති විට ඡායාරූපයක් ගන්න.\"\n\"තිර රුවක් ගන්න.\"\n\"තිරය දැල්වෙන විට මට කියන්න.\"\n\"මට මෙවැනි දෙයක් මිලදී ගත හැක්කේ කොහිදැයි වෙබයේ සොයන්න.\"</string>
     <string name="help_voice_light">\"ෆ්ලෑෂ් ලයිට් එක ඔන් කරන්න.\"\n\"ෆ්ලෑෂ් ලයිට් එක නිවා දමන්න.\"</string>
-    <string name="release_notes">ශබ්දය වැඩි කරන බොත්තම ඔබාගෙන සිටින්න — ඡායාරූපය ගන්න / තිර රුවක්\nශබ්දය අඩු කරන බොත්තම ඔබාගෙන සිටින්න — සංවාදය අවසන් කරන්න\n\nඅමතර echo ආරක්ෂාව — තවත් සංවාද පාලන\nGoogle AI Studio හි ණය ශේෂය පරීක්ෂා කරන්න\nOpenAI Platform හි ණය ශේෂය පරීක්ෂා කරන්න</string>
+    <string name="release_notes">Gemini API ණය අවසන් වූ විට පෙන්වන පණිවිඩය වැඩි දියුණු කරන ලදී. JSON උපස්ථ ඇපල් සැකසුම් වලින් වෙනම OpenAI පද්ධති උපදෙස් ආරක්ෂා කරයි.</string>
     <string name="call_message_open">පණිවිඩයක් ලියන්න</string>
     <string name="call_message">Gemini වෙත පණිවිඩයක්</string>
     <string name="call_message_send">යවන්න</string>

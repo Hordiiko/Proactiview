@@ -94,6 +94,11 @@ def submit_for_beta_review(build_id, build_number, platform)
   request_with_404_retry(:post, "/v1/betaAppReviewSubmissions", body)
   puts "Submitted build #{build_number} (#{platform}) for Beta App Review"
 rescue RuntimeError => error
+  if error.message.include?("App Store Connect API 422") && error.message.include?("ANOTHER_BUILD_IN_REVIEW")
+    puts "Deferred Beta App Review for build #{build_number} (#{platform}): another build in this train is still under review"
+    return
+  end
+
   raise unless error.message.include?("App Store Connect API 409")
 
   submission = beta_review_submission(build_id)

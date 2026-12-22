@@ -1,5 +1,5 @@
-"NSMicrophoneUsageDescription" = "Proactiview 使用麦克风与 Gemini 进行语音对话。";
-"NSCameraUsageDescription" = "Proactiview 使用摄像头，因此 Gemini 可以描述您周围的环境。";
+"NSMicrophoneUsageDescription" = "Proactiview 使用麦克风与 Gemini / GPT 进行语音对话。";
+"NSCameraUsageDescription" = "Proactiview 使用摄像头，因此 Gemini / GPT 可以描述您周围的环境。";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview 将通话过程中拍摄的照片保存到 Proactiview 相册中。";
-"NSScreenCaptureUsageDescription" = "Proactiview 与 Gemini 共享您的屏幕，以帮助您使用应用程序并描述可见内容。";
+"NSScreenCaptureUsageDescription" = "Proactiview 与 Gemini / GPT 共享您的屏幕，以帮助您使用应用程序并描述可见内容。";
 "NSPhotoLibraryUsageDescription" = "打开已保存的图片";

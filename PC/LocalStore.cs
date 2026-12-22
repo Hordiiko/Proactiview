@@ -30,6 +30,8 @@ internal sealed record Settings
     [JsonIgnore] public bool HasAnyKey => ApiKey.Length != 0 || KeyFor(true).Length != 0;
     [JsonIgnore] public bool AvailableModelIsOpenAi => (UsesOpenAi || ApiKey.Length == 0) && KeyFor(true).Length != 0;
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? OpenAiApiKey { get; init; }
+    [JsonPropertyName("openAiSystemInstruction"), JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public string? OpenAiSystemInstruction { get; init; }
     public string KeyFor(bool openAi) => openAi ? OpenAiCredential.Read(ProtectedOpenAiKey) : ApiKey;
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? CaptureFolder { get; init; }
     public bool FriendlyCaptureNames { get; init; } = true;
@@ -180,6 +182,7 @@ internal sealed class LocalStore
                 CaptureFolder = current.Settings.CaptureFolder,
                 WindowsLiveProvider = incoming.Settings.WindowsLiveProvider ?? current.Settings.WindowsLiveProvider,
                 OpenAiVoice = incoming.Settings.OpenAiVoice ?? current.Settings.OpenAiVoice,
+                OpenAiSystemInstruction = incoming.Settings.OpenAiSystemInstruction ?? current.Settings.OpenAiSystemInstruction,
                 AllowOpenAiSearch = importedSettings.TryGetProperty("allowOpenAiSearch", out _)
                     ? incoming.Settings.AllowOpenAiSearch : current.Settings.AllowOpenAiSearch,
                 ProtectedOpenAiKey = incoming.Settings.OpenAiApiKey is { } openAiKey

@@ -3,9 +3,9 @@
 "home.history" = "Cronologia delle conversazioni";
 "home.settings" = "Impostazioni";
 "home.favorites" = "Conversazioni preferite";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Parla con Gemini e ascolta le descrizioni dei cambiamenti significativi nell'immagine della telecamera.";
-"home.no_key" = "Salva prima la chiave Gemini API in Impostazioni.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Parla in diretta con Gemini 4 Live o GPT-Live-1.2 e ascolta le descrizioni di ciò che vede la fotocamera.";
+"home.no_key" = "Salva prima una chiave API in Impostazioni.";
 "settings.api_key" = "Chiave API (Gemini)";
 "settings.save_key" = "Salva la chiave API";
 "settings.key_saved" = "La chiave API è stata salvata in modo sicuro in Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Errore";
 "call.title" = "Conversazione";
 "call.start" = "Inizia la chiamata";
-"call.start_hint" = "Si collega a Gemini e avvia il microfono dopo aver concesso l'autorizzazione.";
+"call.start_hint" = "Si connette al modello selezionato e avvia il microfono dopo aver concesso l'autorizzazione.";
 "call.end" = "Termina la conversazione";
 "call.ended_notice" = "La conversazione è terminata.";
 "call.connection_lost_notice" = "Connessione persa.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Seleziona la voce e ne riproduce il campione";
 "settings.voice_preview_progress" = "Preparare o riprodurre il campione. Se viene raggiunto il limite di velocità API, l'operazione potrebbe richiedere circa un minuto.";
 "settings.echo_protection" = "Protezione aggiuntiva contro l'eco";
-"settings.echo_protection_info" = "Se abilitato, l'audio del microfono non viene inviato durante la riproduzione di Gemini. L'interruzione naturale della voce non sarà quindi disponibile.";
+"settings.echo_protection_info" = "Se abilitato, l'audio del microfono non viene inviato durante la riproduzione di Gemini / GPT. L'interruzione naturale della voce non sarà quindi disponibile.";
 "settings.gestures_section" = "Gesti";
 "settings.shake_enabled" = "Agitare il gesto durante una conversazione";
 "settings.shake_sensitivity" = "Agitare la sensibilità";
@@ -108,7 +108,7 @@
 "settings.billing" = "Controlla il saldo del tuo credito in Google AI Studio";
 "settings.paste_key" = "Incolla la chiave dagli appunti";
 "settings.api_key_hint" = "Inserisci la chiave senza spazi oppure usa il pulsante Incolla la chiave dagli appunti. Al termine della modifica, la chiave viene salvata in modo sicuro nel Portachiavi.";
-"settings.key_invalid" = "Inserisci una chiave Gemini API valida senza spazi.";
+"settings.key_invalid" = "Inserisci una chiave API valida senza spazi.";
 "settings.key_clipboard_error" = "Gli appunti non contengono una chiave API valida. Copia la chiave da Google AI Studio e riprova.";
 "settings.shake_unavailable_macos" = "Il gesto di scuotimento è disponibile solo su iPhone e iPad.";
 "settings.data_section" = "Dati e backup";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Collegato a Gemini.";
 "call.state_reconnecting" = "Riconnessione a Gemini…";
 "call.state_ended" = "La conversazione è terminata.";
-"call.microphone_permission_error" = "Consenti l'accesso al microfono nelle impostazioni iOS per parlare con Gemini.";
+"call.microphone_permission_error" = "Consenti l'accesso al microfono nelle Impostazioni per avviare una conversazione.";
 "call.media_resumed" = "Riprendendo.";
 "call.media_paused" = "Microfono, telecamera e luci spente.";
 "call.default_name" = "Conversazione";
@@ -172,7 +172,7 @@
 "openai_api_key" = "Chiave API (OpenAI)";
 "settings.key_use" = "Usa questa chiave";
 "call.options" = "Più controlli di conversazione";
-"release_notes" = "Protezione extra dall'eco — Più controlli di conversazione\nControllare il saldo del credito in Google AI Studio\nControllare il saldo del credito in OpenAI Platform";
+"release_notes" = "Gestione della connessione GPT-Live e impostazioni del modello migliorate. Ogni fornitore ha i propri controlli della chiave API, impostazioni di ricerca e istruzioni di sistema. Etichette VoiceOver migliorate e focus nelle opzioni di chiamata e nella cronologia delle conversazioni.";
 "welcome.description" = "Parla in diretta con Gemini 4 Live o GPT-Live-1.2 e ascolta le descrizioni di ciò che vede la fotocamera.";
 "call.toggle_microphone" = "Microfono muto / Attiva il microfono";
 "call.toggle_camera" = "Accendi la fotocamera / Spegni la fotocamera";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Comando rapido di conversazione 1";
 "settings.call_shortcut_two" = "Comando rapido di conversazione 2";
 "settings.run_call_shortcut" = "Comando rapido di conversazione";
-"release_notes_ios" = "iPhone, iPad — Comando rapido di conversazione 1, 2";
+"release_notes_ios" = "Avvia una conversazione direttamente dall'app Scorciatoie. Altri controlli di conversazione aprono un menu separato con un pulsante Indietro.";
+"settings.model_configuration" = "Modelli e configurazione della chiave API";
+"settings.default_model" = "Modello predefinito";
+"settings.additional_model_options" = "Impostazioni aggiuntive";
+"settings.provider_instruction" = "Istruzioni di sistema per %@";
+"settings.provider_reset_instruction" = "Ripristinare le istruzioni di sistema predefinite per %@";
+"call.openai_error" = "Errore OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live disconnesso.";
+"call.openai_invalid_response" = "GPT-Live ha restituito una risposta non valida.";

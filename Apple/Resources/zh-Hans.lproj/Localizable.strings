@@ -8,9 +8,9 @@
 "home.history" = "对话记录";
 "home.settings" = "设置";
 "home.favorites" = "收藏的对话";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "与 Gemini 交谈，听它描述镜头中值得注意的变化。";
-"home.no_key" = "请输入 Gemini API 密钥才能开始对话。";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "与 Gemini 4 Live 或 GPT-Live-1.2 实时对话，并听取对摄像头所见内容的描述。";
+"home.no_key" = "首先在“设置”中保存 API 密钥。";
 "settings.api_key" = "API 密钥 (Gemini)";
 "settings.save_key" = "保存";
 "settings.key_saved" = "API 密钥已安全存入钥匙串。";
@@ -20,7 +20,7 @@
 "common.error" = "错误";
 "call.title" = "实时对话";
 "call.start" = "开始对话";
-"call.start_hint" = "开始对话";
+"call.start_hint" = "授予权限后，连接到所选型号并启动麦克风。";
 "call.end" = "结束对话";
 "call.ended_notice" = "对话已结束。";
 "call.connection_lost_notice" = "与 Gemini 的连接已断开。请检查网络连接，然后重试。";
@@ -96,7 +96,7 @@
 "settings.voice_choice_hint" = "助手语音";
 "settings.voice_preview_progress" = "正在加载你所用语言的语音。";
 "settings.echo_protection" = "额外的回声防护";
-"settings.echo_protection_info" = "如果 Gemini 反复打断自己的话，请在下次通话前开启此选项。Gemini 说话时，应用会暂停传输麦克风音频，等它说完后再恢复。";
+"settings.echo_protection_info" = "如果 Gemini / GPT 反复打断自己的话，请在下次通话前开启此选项。Gemini / GPT 说话时，应用会暂停传输麦克风音频，等它说完后再恢复。";
 "settings.gestures_section" = "通话中使用摇晃手势";
 "settings.shake_enabled" = "通话中使用摇晃手势";
 "settings.shake_sensitivity" = "摇晃灵敏度";
@@ -106,7 +106,7 @@
 "settings.billing" = "前往 Google AI Studio 查询额度余额";
 "settings.paste_key" = "从剪贴板粘贴密钥";
 "settings.api_key_hint" = "Gemini API 密钥";
-"settings.key_invalid" = "请输入有效的 Gemini API 密钥，且不要包含空格。";
+"settings.key_invalid" = "输入有效的 API 密钥（不带空格）。";
 "settings.key_clipboard_error" = "剪贴板中没有 API 密钥。请从 Google AI Studio 复制密钥，然后重试。";
 "settings.shake_unavailable_macos" = "摇晃手机可关闭麦克风、相机和灯光。再次摇晃即可恢复。";
 "settings.data_section" = "数据备份";
@@ -124,7 +124,7 @@
 "call.state_connected" = "已连接 Gemini。";
 "call.state_reconnecting" = "正在重新连接 Gemini…";
 "call.state_ended" = "对话已结束。";
-"call.microphone_permission_error" = "请在 iOS 设置中允许访问麦克风，以便与 Gemini 交谈。";
+"call.microphone_permission_error" = "在“设置”中允许访问麦克风以开始对话。";
 "call.media_resumed" = "正在恢复。";
 "call.media_paused" = "麦克风、相机和灯光已关闭。";
 "call.default_name" = "对话";
@@ -191,7 +191,7 @@
 "openai_api_key" = "API 密钥 (OpenAI)";
 "settings.key_use" = "使用此密钥";
 "call.options" = "更多对话控制";
-"release_notes" = "额外的回声防护 — 更多对话控制\n前往 Google AI Studio 查询额度余额\n前往 OpenAI Platform 查询额度余额";
+"release_notes" = "改进了 GPT-Live 连接处理和模型设置。每个提供商都有自己的 API 密钥控制、搜索设置和系统指令。改进了 VoiceOver 标签并重点关注通话选项和对话历史记录。";
 "welcome.description" = "与 Gemini 4 Live 或 GPT-Live-1.2 实时对话，并听取对摄像头所见内容的描述。";
 "call.toggle_microphone" = "将麦克风静音 / 取消麦克风静音";
 "call.toggle_camera" = "开启摄像头 / 关闭摄像头";
@@ -202,4 +202,12 @@
 "settings.call_shortcut_one" = "通话快捷指令 1";
 "settings.call_shortcut_two" = "通话快捷指令 2";
 "settings.run_call_shortcut" = "通话快捷指令";
-"release_notes_ios" = "iPhone, iPad — 通话快捷指令 1, 2";
+"release_notes_ios" = "直接从“快捷方式”应用程序开始对话。更多对话控件可打开带有后退按钮的单独菜单。";
+"settings.model_configuration" = "型号和 API 密钥配置";
+"settings.default_model" = "默认型号";
+"settings.additional_model_options" = "附加设置";
+"settings.provider_instruction" = "%@ 的系统指令";
+"settings.provider_reset_instruction" = "恢复%@默认系统指令";
+"call.openai_error" = "OpenAI 错误 %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live 已断开。";
+"call.openai_invalid_response" = "GPT-Live 返回无效响应。";

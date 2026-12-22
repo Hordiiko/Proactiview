@@ -166,7 +166,7 @@
     <string name="whats_new">Шта је ново</string>
     <string name="whats_new_version">Шта је ново у {0}</string>
     <string name="help_voice_examples">„Заврши позив.“&#10;„Сликај сада.“&#10;„Сликај кад ми цело лице буде у кадру.“&#10;„Направи снимак екрана.“&#10;„Јави ми кад се екран упали.“&#10;„Потражи на интернету где могу да купим нешто слично.“</string>
-    <string name="release_notes">Додатна заштита од еха — Више контрола разговора&#10;Проверите стање кредита у Google AI Studio&#10;Проверите стање кредита у OpenAI Platform</string>
+    <string name="release_notes">Побољшана порука која се приказује када су Гемини АПИ кредити исцрпљени. ЈСОН резервне копије чувају одвојено ОпенАИ системско упутство од Аппле подешавања.</string>
     <string name="call_message">Порука</string>
     <string name="call_message_send">Пошаљи</string>
     <string name="call_message_error">Порука није могла бити послата.</string>

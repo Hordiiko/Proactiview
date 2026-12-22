@@ -166,7 +166,7 @@
     <string name="whats_new">Unsa ang bag-o</string>
     <string name="whats_new_version">Unsa ang bag-o sa {0}</string>
     <string name="help_voice_examples">"Tapusa kini nga tawag."&#10;“Pagkuha ug litrato karon.”&#10;"Pagkuha og litrato kung ang akong tibuuk nga nawong naa sa frame."&#10;“Pagkuha ug screenshot.”&#10;“Sultihi ko kon mosiga na ang screen.”&#10;“Pangitaa sa web kon asa ko makapalit ug sama niini.”</string>
-    <string name="release_notes">Dugang nga proteksyon sa echo — Dugang nga kontrol sa panag-istoryahanay&#10;Susiha ang balanse sa kredito sa Google AI Studio&#10;Susiha ang balanse sa kredito sa OpenAI Platform</string>
+    <string name="release_notes">Gipauswag ang mensahe nga gipakita kung nahurot na ang mga kredito sa Gemini API. Ang mga backup sa JSON nagpreserbar sa bulag nga panudlo sa sistema sa OpenAI gikan sa mga setting sa Apple.</string>
     <string name="call_message">Mensahe</string>
     <string name="call_message_send">Ipadala</string>
     <string name="call_message_error">Ang mensahe dili mapadala.</string>

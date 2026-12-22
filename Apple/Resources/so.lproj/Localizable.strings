@@ -3,9 +3,9 @@
 "home.history" = "Taariikhda wada sheekeysiga";
 "home.settings" = "Dejinta";
 "home.favorites" = "Sheekada la jecelyahay";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Kala hadal Gemini oo maqal sharraxaadaha isbeddellada macnaha leh ee sawirka kamaradda.";
-"home.no_key" = "Ku keydi furahaaga Gemini API Settings marka hore.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Si toos ah ula hadal Gemini 4 Live ama GPT-Live-1.2 oo dhegayso sharraxaadda waxa kamaraddu aragto.";
+"home.no_key" = "Ku keydi furaha API Settings marka hore.";
 "settings.api_key" = "API furaha (Gemini)";
 "settings.save_key" = "Keydi furaha API";
 "settings.key_saved" = "Furaha API si ammaan ah ayaa loo keydiyay gudaha Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Khalad";
 "call.title" = "Wada sheekeysi";
 "call.start" = "Bilow wac";
-"call.start_hint" = "Waxa uu ku xidhaa Gemini oo bilaabaa makarafoonka kadib marka ogolaanshaha la bixiyo.";
+"call.start_hint" = "Waxa uu ku xidhaa qaabka la doortay oo waxa uu bilaabaa makarafoonka kadib marka aad ogolaasho siiso.";
 "call.end" = "Jooji wada hadalka";
 "call.ended_notice" = "Wadahadalkii wuu dhamaaday.";
 "call.connection_lost_notice" = "Xiriirkii lumay.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Wuxuu doortaa codka wuxuuna cayaaraa muunadiisa";
 "settings.voice_preview_progress" = "Diyaarinta ama ciyaarista muunada. Haddii xadka heerka API la gaaro, tani waxay qaadan kartaa ilaa hal daqiiqo.";
 "settings.echo_protection" = "Ilaalinta dhawaaqa dheeraadka ah";
-"settings.echo_protection_info" = "Marka la furo, maqalka makarafoonka lama dirin inta Gemini uu ciyaarayo. Joojinta codka dabiiciga ah markaa lama heli karo.";
+"settings.echo_protection_info" = "Marka la furo, maqalka makarafoonka lama dirin inta Gemini / GPT uu ciyaarayo. Joojinta codka dabiiciga ah markaa lama heli karo.";
 "settings.gestures_section" = "Tilmaamaha";
 "settings.shake_enabled" = "Rux dhaqdhaqaaqa inta lagu jiro wadahadalka";
 "settings.shake_sensitivity" = "Rux dareenka";
@@ -108,7 +108,7 @@
 "settings.billing" = "Ka hubi hadhaaga deynta Google AI Studio";
 "settings.paste_key" = "Ku dheji furaha kilibboodhka";
 "settings.api_key_hint" = "Geli furaha adoon meel bannaan ah ama isticmaal furaha Paste badhanka sabuuradda. Furaha si ammaan ah ayaa loo kaydiyaa Keychain marka tafatirtu dhammaato.";
-"settings.key_invalid" = "Geli furaha Gemini API oo sax ah iyada oo aan meelna bannaanayn.";
+"settings.key_invalid" = "Geli furaha API sax ah iyada oo aan meelo bannaan";
 "settings.key_clipboard_error" = "Sabuuraddu kuma jirto fure API sax ah. Ka guuri furaha Google AI Studio oo isku day mar kale.";
 "settings.shake_unavailable_macos" = "Tilmaamaha gariirku waxa kaliya oo laga heli karaa iPhone iyo iPad.";
 "settings.data_section" = "Xogta iyo kaydinta";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Ku xidhan Gemini.";
 "call.state_reconnecting" = "Dib ugu xidhidhiyaha Gemini…";
 "call.state_ended" = "Wadahadalkii wuu dhamaaday.";
-"call.microphone_permission_error" = "Oggolow gelitaanka makarafoonka ee goobaha iOS si aad ula hadasho Gemini.";
+"call.microphone_permission_error" = "Oggolow gelitaanka makarafoonka gudaha Settings si uu u bilaabo wada hadal.";
 "call.media_resumed" = "Dib u bilaabaya";
 "call.media_paused" = "Makarafoonka, kamarada iyo nalka damsan";
 "call.default_name" = "Wada sheekeysi";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API furaha (OpenAI)";
 "settings.key_use" = "Isticmaal furahan";
 "call.options" = "Koontaroolada wada hadalka oo badan";
-"release_notes" = "Ilaalinta dhawaaqa dheeraadka ah — Koontaroolada wada hadalka oo badan\nKa hubi hadhaaga deynta Google AI Studio\nKa hubi hadhaaga deynta OpenAI Platform";
+"release_notes" = "Hagaajinta isku xirka GPT-Live iyo habaynta moodeelka. Bixiye kastaa wuxuu leeyahay kontaroolada muhiimka ah ee API u gaar ah, goob goobid, iyo habka habraaca. Summada VoiceOver oo la hagaajiyay oo diiradda lagu saaray xulashada wicitaanka iyo taariikhda wada sheekaysiga.";
 "welcome.description" = "Si toos ah ula hadal Gemini 4 Live ama GPT-Live-1.2 oo dhegayso sharraxaadda waxa kamaraddu aragto.";
 "call.toggle_microphone" = "Aamus makarafoonka / Daar makarafoonka mar kale";
 "call.toggle_camera" = "Daar kamarada / Dami kamarada";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Jidka gaaban ee wada hadalka 1";
 "settings.call_shortcut_two" = "Jidka gaaban ee wada hadalka 2";
 "settings.run_call_shortcut" = "Jidka gaaban ee wada hadalka";
-"release_notes_ios" = "iPhone, iPad — Jidka gaaban ee wada hadalka 1, 2";
+"release_notes_ios" = "Si toos ah uga bilow wada hadalka abka Shortcuts Koontaroolo badan oo wada sheekaysigu waxay furaan menu gaar ah oo wata badhanka dhabarka.";
+"settings.model_configuration" = "Qaababka iyo qaabaynta furaha API";
+"settings.default_model" = "Qaabka caadiga ah";
+"settings.additional_model_options" = "Dejinta dheeraadka ah";
+"settings.provider_instruction" = "Tilmaamaha nidaamka ee %@";
+"settings.provider_reset_instruction" = "Soo celi tilmaamaha nidaamka caadiga ah ee %@";
+"call.openai_error" = "OpenAI qalad %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live waa go'ay.";
+"call.openai_invalid_response" = "GPT-Live waxay soo celisay jawaab aan sax ahayn.";

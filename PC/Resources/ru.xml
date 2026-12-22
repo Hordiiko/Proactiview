@@ -163,7 +163,7 @@
     <string name="whats_new">Что нового</string>
     <string name="whats_new_version">Что нового в версии {0}</string>
     <string name="help_voice_examples">«Заверши разговор».&#10;«Сделай фото сейчас».&#10;«Сделай фото, когда всё моё лицо будет видно».&#10;«Сделай снимок экрана».&#10;«Сообщи, когда экран загорится».&#10;«Найди в интернете, где можно купить что-то похожее».</string>
-    <string name="release_notes">Дополнительная защита от эха — Дополнительное управление разговором&#10;Проверить остаток средств в Google AI Studio&#10;Проверить остаток средств в OpenAI Platform</string>
+    <string name="release_notes">Улучшено сообщение, отображаемое при исчерпании кредитов Gemini API. Резервные копии JSON сохраняют отдельные системные инструкции OpenAI из настроек Apple.</string>
     <string name="call_message">Сообщение</string>
     <string name="call_message_send">Отправить</string>
     <string name="call_message_error">Не удалось отправить сообщение.</string>

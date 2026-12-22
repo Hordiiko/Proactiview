@@ -166,7 +166,7 @@
     <string name="whats_new">Què hi ha de nou</string>
     <string name="whats_new_version">Novetats a {0}</string>
     <string name="help_voice_examples">«Acaba la trucada.»&#10;«Fes una foto ara.»&#10;«Fes una foto quan se’m vegi tota la cara a la imatge.»&#10;«Fes una captura de pantalla.»&#10;«Avisa’m quan s’encengui la pantalla.»&#10;«Busca a Internet on puc comprar una cosa semblant.»</string>
-    <string name="release_notes">Protecció extra d'eco — Més controls de conversa&#10;Comproveu el saldo de crèdit a Google AI Studio&#10;Comproveu el saldo de crèdit a OpenAI Platform</string>
+    <string name="release_notes">S'ha millorat el missatge que es mostra quan s'esgoten els crèdits de l'API Gemini. Les còpies de seguretat JSON conserven les instruccions del sistema OpenAI separades de la configuració d'Apple.</string>
     <string name="call_message">Missatge</string>
     <string name="call_message_send">Enviar</string>
     <string name="call_message_error">No s'ha pogut enviar el missatge.</string>

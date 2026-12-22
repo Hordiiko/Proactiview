@@ -3,9 +3,9 @@
 "home.history" = "የውይይት ታሪክ";
 "home.settings" = "ቅንብሮች";
 "home.favorites" = "ተወዳጅ ንግግሮች";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "ከGemini ጋር ይነጋገሩ እና በካሜራ ምስል ላይ ትርጉም ያላቸው ለውጦች መግለጫዎችን ይስሙ።";
-"home.no_key" = "መጀመሪያ የGemini API ቁልፍዎን በቅንብሮች ውስጥ ያስቀምጡ።";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "ከGemini 4 Live ወይም GPT-Live-1.2 ጋር በቀጥታ ይነጋገሩ፣ ካሜራው የሚያየውንም መግለጫ ያዳምጡ።";
+"home.no_key" = "መጀመሪያ በቅንብሮች ውስጥ የኤፒአይ ቁልፍ ያስቀምጡ።";
 "settings.api_key" = "API ቁልፍ (Gemini)";
 "settings.save_key" = "የAPI ቁልፍን አስቀምጥ";
 "settings.key_saved" = "የAPI ቁልፍ በKeychain ውስጥ ደህንነቱ በተጠበቀ ሁኔታ ተቀምጧል።";
@@ -15,7 +15,7 @@
 "common.error" = "ስህተት";
 "call.title" = "ውይይት";
 "call.start" = "ጥሪ ጀምር";
-"call.start_hint" = "ከ Gemini ጋር ይገናኛል እና ፍቃድ ከተሰጠ በኋላ ማይክሮፎኑን ይጀምራል።";
+"call.start_hint" = "ከተመረጠው ሞዴል ጋር ይገናኛል እና ፍቃድ ከሰጡ በኋላ ማይክሮፎኑን ይጀምራል.";
 "call.end" = "ውይይቱን ጨርስ";
 "call.ended_notice" = "ውይይቱ አልቋል።";
 "call.connection_lost_notice" = "ግንኙነት ጠፍቷል።";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "ድምጹን ይመርጣል እና ናሙናውን ይጫወታል";
 "settings.voice_preview_progress" = "ናሙናውን በማዘጋጀት ወይም በመጫወት ላይ. የAPI ተመን ገደብ ላይ ከተደረሰ፣ ይህ አንድ ደቂቃ ያህል ሊወስድ ይችላል።";
 "settings.echo_protection" = "ተጨማሪ የማስተጋባት ጥበቃ";
-"settings.echo_protection_info" = "ሲነቃ Gemini በሚጫወትበት ጊዜ የማይክሮፎን ድምጽ አይላክም። ከዚያ በኋላ የተፈጥሮ የድምጽ መቆራረጥ አይገኝም።";
+"settings.echo_protection_info" = "ሲነቃ Gemini / GPT በሚጫወትበት ጊዜ የማይክሮፎን ድምጽ አይላክም። ከዚያ በኋላ የተፈጥሮ የድምጽ መቆራረጥ አይገኝም።";
 "settings.gestures_section" = "የእጅ ምልክቶች";
 "settings.shake_enabled" = "በውይይት ጊዜ የእጅ ምልክትን ያናውጡ";
 "settings.shake_sensitivity" = "ንቃተ ህሊና";
@@ -108,7 +108,7 @@
 "settings.billing" = "በGoogle AI Studio ውስጥ የክሬዲት ቀሪ ሒሳብዎን ያረጋግጡ";
 "settings.paste_key" = "ቁልፍን ከቅንጥብ ሰሌዳ ለጥፍ";
 "settings.api_key_hint" = "ቁልፉን ያለቦታ አስገባ ወይም ከቅንጥብ ሰሌዳው ላይ ለጥፍ ቁልፉን ተጠቀም። አርትዖቱ ሲያልቅ ቁልፉ ደህንነቱ በተጠበቀ ሁኔታ በKeychain ውስጥ ይቀመጣል።";
-"settings.key_invalid" = "ያለቦታ ቦታ የሚሰራ Gemini API ቁልፍ አስገባ።";
+"settings.key_invalid" = "ያለቦታ ቦታ የሚሰራ የኤፒአይ ቁልፍ አስገባ።";
 "settings.key_clipboard_error" = "ቅንጥብ ሰሌዳው የሚሰራ API ቁልፍ አልያዘም። ቁልፉን ከGoogle AI Studio ይቅዱ እና እንደገና ይሞክሩ።";
 "settings.shake_unavailable_macos" = "የመንቀጥቀጡ ምልክት የሚገኘው በiPhone እና iPad ላይ ብቻ ነው።";
 "settings.data_section" = "ውሂብ እና ምትኬ";
@@ -126,7 +126,7 @@
 "call.state_connected" = "ከ Gemini ጋር ተገናኝቷል።";
 "call.state_reconnecting" = "ከ Gemini ጋር እንደገና በመገናኘት ላይ…";
 "call.state_ended" = "ውይይቱ አልቋል።";
-"call.microphone_permission_error" = "ከGemini ጋር ለመነጋገር በiOS ቅንብሮች ውስጥ የማይክሮፎን መዳረሻ ፍቀድ።";
+"call.microphone_permission_error" = "ውይይት ለመጀመር የማይክሮፎን መዳረሻ በቅንብሮች ውስጥ ፍቀድ።";
 "call.media_resumed" = "ከቀጠለ።";
 "call.media_paused" = "ማይክሮፎን፣ ካሜራ እና መብራቶች ጠፍተዋል።";
 "call.default_name" = "ውይይት";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API ቁልፍ (OpenAI)";
 "settings.key_use" = "ይህን ቁልፍ ተጠቀም";
 "call.options" = "ተጨማሪ የውይይት መቆጣጠሪያዎች";
-"release_notes" = "ተጨማሪ የማስተጋባት ጥበቃ — ተጨማሪ የውይይት መቆጣጠሪያዎች\nበGoogle AI Studio ውስጥ የብድር ቀሪ ሒሳብን ያረጋግጡ\nበOpenAI Platform ውስጥ የብድር ቀሪ ሒሳብን ያረጋግጡ";
+"release_notes" = "የተሻሻለ የጂፒቲ-ቀጥታ ግንኙነት አያያዝ እና የሞዴል ቅንጅቶች። እያንዳንዱ አቅራቢ የራሱ የኤፒአይ ቁልፍ መቆጣጠሪያዎች፣ የፍለጋ ቅንብር እና የስርዓት መመሪያ አለው። የተሻሻለ VoiceOver መለያዎች እና በጥሪ አማራጮች እና በውይይት ታሪክ ውስጥ ያተኩሩ።";
 "welcome.description" = "ከGemini 4 Live ወይም GPT-Live-1.2 ጋር በቀጥታ ይነጋገሩ፣ ካሜራው የሚያየውንም መግለጫ ያዳምጡ።";
 "call.toggle_microphone" = "ማይክሮፎን ድምጸ-ከል አድርግ / የማይክሮፎን ድምጸ-ከል አንሳ";
 "call.toggle_camera" = "ካሜራውን ያብሩ / ካሜራውን ያጥፉ";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "የጥሪ አቋራጭ 1";
 "settings.call_shortcut_two" = "የጥሪ አቋራጭ 2";
 "settings.run_call_shortcut" = "የጥሪ አቋራጭ";
-"release_notes_ios" = "iPhone, iPad — የጥሪ አቋራጭ 1, 2";
+"release_notes_ios" = "በቀጥታ ከአቋራጭ መተግበሪያ ውይይት ይጀምሩ። ተጨማሪ የውይይት መቆጣጠሪያዎች በተመለስ አዝራር የተለየ ሜኑ ይከፍታል።";
+"settings.model_configuration" = "ሞዴሎች እና የኤፒአይ ቁልፍ ውቅር";
+"settings.default_model" = "ነባሪ ሞዴል";
+"settings.additional_model_options" = "ተጨማሪ ቅንብሮች";
+"settings.provider_instruction" = "ለ%@ የስርዓት መመሪያ";
+"settings.provider_reset_instruction" = "ለ%@ ነባሪውን የስርዓት መመሪያ ወደነበረበት ይመልሱ";
+"call.openai_error" = "OpenAI ስህተት %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live ተቋርጧል።";
+"call.openai_invalid_response" = "GPT-Live ልክ ያልሆነ ምላሽ መለሰ።";

@@ -163,7 +163,7 @@
     <string name="whats_new">नया क्या है</string>
     <string name="whats_new_version">संस्करण {0} में नया क्या है</string>
     <string name="help_voice_examples">“यह कॉल खत्म करो।”&#10;“अभी फ़ोटो लो।”&#10;“जब मेरा पूरा चेहरा फ़्रेम में हो, तब फ़ोटो लो।”&#10;“स्क्रीनशॉट लो।”&#10;“स्क्रीन रोशन हो जाए तो मुझे बताओ।”&#10;“इंटरनेट पर खोजो कि ऐसी चीज़ कहाँ खरीद सकते हैं।”</string>
-    <string name="release_notes">गूँज से अतिरिक्त सुरक्षा — बातचीत के और नियंत्रण&#10;Google AI Studio में बचा क्रेडिट देखें&#10;OpenAI Platform में बचा क्रेडिट देखें</string>
+    <string name="release_notes">जेमिनी एपीआई क्रेडिट समाप्त होने पर दिखाए गए संदेश में सुधार किया गया। JSON बैकअप Apple सेटिंग्स से अलग OpenAI सिस्टम निर्देश को सुरक्षित रखता है।</string>
     <string name="call_message">संदेश</string>
     <string name="call_message_send">भेजें</string>
     <string name="call_message_error">संदेश नहीं भेजा जा सका।</string>

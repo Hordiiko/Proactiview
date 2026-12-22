@@ -284,11 +284,24 @@ enum GeminiLiveError: LocalizedError, Sendable, Equatable {
     case missingAPIKey
     case invalidResponse
     case disconnected
+    case openAiInvalidResponse
+    case openAiDisconnected
+    case openAiService(code: Int, reason: String)
     case service(code: Int, status: String, message: String)
 
     var isQuotaOrBillingError: Bool {
-        guard case let .service(code, status, message) = self else { return false }
-        let details = "\(status) \(message)".lowercased()
+        let code: Int
+        let details: String
+        switch self {
+        case let .service(statusCode, status, message):
+            code = statusCode
+            details = "\(status) \(message)".lowercased()
+        case let .openAiService(statusCode, reason):
+            code = statusCode
+            details = reason.lowercased()
+        default:
+            return false
+        }
         return code == 402 || code == 429
             || details.contains("quota")
             || details.contains("resource_exhausted")
@@ -301,6 +314,13 @@ enum GeminiLiveError: LocalizedError, Sendable, Equatable {
         case .missingAPIKey: "Brakuje klucza API Gemini."
         case .invalidResponse: L("call.invalid_response")
         case .disconnected: L("call.disconnected")
+        case .openAiInvalidResponse: L("call.openai_invalid_response")
+        case .openAiDisconnected: L("call.openai_disconnected")
+        case let .openAiService(code, reason):
+            if isQuotaOrBillingError { L("call.quota_error") }
+            else {
+                String(format: L("call.openai_error"), String(code), reason)
+            }
         case let .service(code, status, message):
             if isQuotaOrBillingError { L("call.quota_error") }
             else {

@@ -3,9 +3,9 @@
 "home.history" = "Საუბრის ისტორია";
 "home.settings" = "Პარამეტრები";
 "home.favorites" = "Საყვარელი საუბრები";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Ესაუბრეთ Gemini-ს და მოისმინეთ კამერის გამოსახულების მნიშვნელოვანი ცვლილებების აღწერა.";
-"home.no_key" = "Ჯერ შეინახეთ თქვენი Gemini API გასაღები პარამეტრებში.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "პირდაპირ ესაუბრეთ Gemini 4 Live-ს ან GPT-Live-1.2-ს და მოისმინეთ აღწერა იმისა, რასაც კამერა ხედავს.";
+"home.no_key" = "ჯერ შეინახეთ API გასაღები პარამეტრებში.";
 "settings.api_key" = "API გასაღები (Gemini)";
 "settings.save_key" = "Შეინახეთ API გასაღები";
 "settings.key_saved" = "API გასაღები უსაფრთხოდ იყო შენახული Keychain-ში.";
@@ -15,7 +15,7 @@
 "common.error" = "Შეცდომა";
 "call.title" = "Საუბარი";
 "call.start" = "Ზარის დაწყება";
-"call.start_hint" = "Უკავშირდება Gemini-ს და ჩართავს მიკროფონს ნებართვის მინიჭების შემდეგ.";
+"call.start_hint" = "უკავშირდება არჩეულ მოდელს და ჩართავს მიკროფონს ნებართვის გაცემის შემდეგ.";
 "call.end" = "Დაასრულეთ საუბარი";
 "call.ended_notice" = "Საუბარი დასრულდა.";
 "call.connection_lost_notice" = "Კავშირი დაიკარგა.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Ირჩევს ხმას და უკრავს მის ნიმუშს";
 "settings.voice_preview_progress" = "Ნიმუშის მომზადება ან თამაში. თუ API განაკვეთის ლიმიტი მიღწეულია, ამას შეიძლება დაახლოებით ერთი წუთი დასჭირდეს.";
 "settings.echo_protection" = "Დამატებითი ექოს დაცვა";
-"settings.echo_protection_info" = "Როდესაც ჩართულია, მიკროფონის აუდიო არ იგზავნება Gemini დაკვრის დროს. ბუნებრივი ხმის შეწყვეტა მაშინ მიუწვდომელია.";
+"settings.echo_protection_info" = "Როდესაც ჩართულია, მიკროფონის აუდიო არ იგზავნება Gemini / GPT დაკვრის დროს. ბუნებრივი ხმის შეწყვეტა მაშინ მიუწვდომელია.";
 "settings.gestures_section" = "Ჟესტები";
 "settings.shake_enabled" = "Შეანჯღრიეთ ჟესტი საუბრის დროს";
 "settings.shake_sensitivity" = "Შეანჯღრიეთ მგრძნობელობა";
@@ -108,7 +108,7 @@
 "settings.billing" = "Შეამოწმეთ თქვენი საკრედიტო ბალანსი Google AI Studio-ში";
 "settings.paste_key" = "Ჩასვით გასაღები ბუფერიდან";
 "settings.api_key_hint" = "Შეიყვანეთ გასაღები სივრცეების გარეშე ან გამოიყენეთ ღილაკის ჩასმა ბუფერიდან. გასაღები უსაფრთხოდ ინახება Keychain-ში, როდესაც რედაქტირება დასრულდება.";
-"settings.key_invalid" = "Შეიყვანეთ მოქმედი Gemini API გასაღები სივრცეების გარეშე.";
+"settings.key_invalid" = "შეიყვანეთ მოქმედი API გასაღები სივრცეების გარეშე.";
 "settings.key_clipboard_error" = "Ბუფერში არ არის მოქმედი API გასაღები. დააკოპირეთ გასაღები Google AI Studio-დან და სცადეთ ხელახლა.";
 "settings.shake_unavailable_macos" = "Შერყევის ჟესტი ხელმისაწვდომია მხოლოდ iPhone-სა და iPad-ზე.";
 "settings.data_section" = "Მონაცემები და სარეზერვო";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Დაკავშირებულია Gemini-თან.";
 "call.state_reconnecting" = "Ხელახლა დაკავშირება Gemini-თან…";
 "call.state_ended" = "Საუბარი დასრულდა.";
-"call.microphone_permission_error" = "Დაუშვით მიკროფონზე წვდომა iOS-ის პარამეტრებში Gemini-თან სასაუბროდ.";
+"call.microphone_permission_error" = "დაუშვით მიკროფონზე წვდომა პარამეტრებში საუბრის დასაწყებად.";
 "call.media_resumed" = "Განახლება.";
 "call.media_paused" = "Მიკროფონი, კამერა და განათება გამორთულია.";
 "call.default_name" = "Საუბარი";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API გასაღები (OpenAI)";
 "settings.key_use" = "ამ გასაღების გამოყენება";
 "call.options" = "Მეტი საუბრის კონტროლი";
-"release_notes" = "Დამატებითი ექოს დაცვა — Მეტი საუბრის კონტროლი\nᲨეამოწმეთ საკრედიტო ბალანსი Google AI Studio-ში\nᲨეამოწმეთ საკრედიტო ბალანსი OpenAI Platform-ში";
+"release_notes" = "გაუმჯობესებული GPT-Live კავშირის მართვა და მოდელის პარამეტრები. თითოეულ პროვაიდერს აქვს საკუთარი API გასაღების კონტროლი, ძიების პარამეტრი და სისტემის ინსტრუქცია. გაუმჯობესებული VoiceOver ლეიბლები და ფოკუსირება ზარის ვარიანტებსა და საუბრის ისტორიაში.";
 "welcome.description" = "პირდაპირ ესაუბრეთ Gemini 4 Live-ს ან GPT-Live-1.2-ს და მოისმინეთ აღწერა იმისა, რასაც კამერა ხედავს.";
 "call.toggle_microphone" = "Მიკროფონის დადუმება / Მიკროფონის დადუმების მოხსნა";
 "call.toggle_camera" = "Ჩართეთ კამერა / Გამორთეთ კამერა";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "საუბრის მალსახმობი 1";
 "settings.call_shortcut_two" = "საუბრის მალსახმობი 2";
 "settings.run_call_shortcut" = "საუბრის მალსახმობი";
-"release_notes_ios" = "iPhone, iPad — საუბრის მალსახმობი 1, 2";
+"release_notes_ios" = "დაიწყეთ საუბარი პირდაპირ მალსახმობების აპიდან. საუბრის მეტი კონტროლი ხსნის ცალკე მენიუს უკან ღილაკით.";
+"settings.model_configuration" = "მოდელები და API გასაღების კონფიგურაცია";
+"settings.default_model" = "ნაგულისხმევი მოდელი";
+"settings.additional_model_options" = "დამატებითი პარამეტრები";
+"settings.provider_instruction" = "სისტემის ინსტრუქცია %@-ისთვის";
+"settings.provider_reset_instruction" = "აღადგინეთ ნაგულისხმევი სისტემის ინსტრუქცია %@-ისთვის";
+"call.openai_error" = "OpenAI შეცდომა %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live გათიშულია.";
+"call.openai_invalid_response" = "GPT-Live-მა დააბრუნა არასწორი პასუხი.";

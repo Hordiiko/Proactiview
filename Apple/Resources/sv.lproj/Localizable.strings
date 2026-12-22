@@ -3,9 +3,9 @@
 "home.history" = "Konversationshistorik";
 "home.settings" = "Inställningar";
 "home.favorites" = "Favoritkonversationer";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Prata med Gemini och hör beskrivningar av betydelsefulla förändringar i kamerabilden.";
-"home.no_key" = "Spara din Gemini API-nyckel i Inställningar först.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Prata i realtid med Gemini 4 Live eller GPT-Live-1.2 och hör beskrivningar av vad kameran ser.";
+"home.no_key" = "Spara en API-nyckel i Inställningar först.";
 "settings.api_key" = "API nyckel (Gemini)";
 "settings.save_key" = "Spara API-nyckeln";
 "settings.key_saved" = "API-nyckeln sparades säkert i Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Fel";
 "call.title" = "Konversation";
 "call.start" = "Starta samtalet";
-"call.start_hint" = "Ansluter till Gemini och startar mikrofonen efter att tillstånd har beviljats.";
+"call.start_hint" = "Ansluter till den valda modellen och startar mikrofonen efter att du har gett tillstånd.";
 "call.end" = "Avsluta konversationen";
 "call.ended_notice" = "Samtalet avslutades.";
 "call.connection_lost_notice" = "Anslutningen förlorad.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Väljer rösten och spelar dess sampel";
 "settings.voice_preview_progress" = "Förbereda eller spela provet. Om hastighetsgränsen för API nås kan detta ta ungefär en minut.";
 "settings.echo_protection" = "Ytterligare ekoskydd";
-"settings.echo_protection_info" = "När den är aktiverad skickas inte mikrofonljud medan Gemini spelas. Naturligt röstavbrott är då inte tillgängligt.";
+"settings.echo_protection_info" = "När den är aktiverad skickas inte mikrofonljud medan Gemini / GPT spelas. Naturligt röstavbrott är då inte tillgängligt.";
 "settings.gestures_section" = "Gester";
 "settings.shake_enabled" = "Skaka gest under en konversation";
 "settings.shake_sensitivity" = "Skaka känslighet";
@@ -108,7 +108,7 @@
 "settings.billing" = "Kontrollera ditt saldo i Google AI Studio";
 "settings.paste_key" = "Klistra in nyckel från urklipp";
 "settings.api_key_hint" = "Ange nyckeln utan mellanslag eller använd knappen Klistra in från urklipp. Nyckeln sparas säkert i Keychain när redigeringen avslutas.";
-"settings.key_invalid" = "Ange en giltig Gemini API-nyckel utan mellanslag.";
+"settings.key_invalid" = "Ange en giltig API-nyckel utan mellanslag.";
 "settings.key_clipboard_error" = "Urklippet innehåller inte en giltig API-nyckel. Kopiera nyckeln från Google AI Studio och försök igen.";
 "settings.shake_unavailable_macos" = "Skakgesten är endast tillgänglig på iPhone och iPad.";
 "settings.data_section" = "Data och backup";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Ansluten till Gemini.";
 "call.state_reconnecting" = "Återansluter till Gemini...";
 "call.state_ended" = "Samtalet avslutades.";
-"call.microphone_permission_error" = "Tillåt mikrofonåtkomst i iOS-inställningarna för att tala med Gemini.";
+"call.microphone_permission_error" = "Tillåt mikrofonåtkomst i Inställningar för att starta en konversation.";
 "call.media_resumed" = "Återupptar.";
 "call.media_paused" = "Mikrofon, kamera och lampor släckta.";
 "call.default_name" = "Konversation";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API nyckel (OpenAI)";
 "settings.key_use" = "Använd den här nyckeln";
 "call.options" = "Fler konversationskontroller";
-"release_notes" = "Extra ekoskydd — Fler konversationskontroller\nKontrollera saldot i Google AI Studio\nKontrollera saldot i OpenAI Platform";
+"release_notes" = "Förbättrad GPT-Live-anslutningshantering och modellinställningar. Varje leverantör har sina egna API-nyckelkontroller, sökinställningar och systeminstruktioner. Förbättrade VoiceOver-etiketter och fokus i samtalsalternativen och konversationshistoriken.";
 "welcome.description" = "Prata i realtid med Gemini 4 Live eller GPT-Live-1.2 och hör beskrivningar av vad kameran ser.";
 "call.toggle_microphone" = "Stäng av mikrofonen / Slå på mikrofonen";
 "call.toggle_camera" = "Slå på kameran / Stäng av kameran";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Samtalsgenväg 1";
 "settings.call_shortcut_two" = "Samtalsgenväg 2";
 "settings.run_call_shortcut" = "Samtalsgenväg";
-"release_notes_ios" = "iPhone, iPad — Samtalsgenväg 1, 2";
+"release_notes_ios" = "Starta en konversation direkt från appen Genvägar. Fler konversationskontroller öppnar en separat meny med en bakåtknapp.";
+"settings.model_configuration" = "Modeller och API-nyckelkonfiguration";
+"settings.default_model" = "Standardmodell";
+"settings.additional_model_options" = "Ytterligare inställningar";
+"settings.provider_instruction" = "Systeminstruktion för %@";
+"settings.provider_reset_instruction" = "Återställ standardsysteminstruktionen för %@";
+"call.openai_error" = "OpenAI-fel %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live frånkopplad.";
+"call.openai_invalid_response" = "GPT-Live returnerade ett ogiltigt svar.";

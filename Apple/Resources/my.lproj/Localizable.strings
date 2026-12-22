@@ -3,9 +3,9 @@
 "home.history" = "စကားဝိုင်းမှတ်တမ်း";
 "home.settings" = "ဆက်တင်များ";
 "home.favorites" = "အကြိုက်ဆုံး စကားဝိုင်းများ";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Gemini နှင့် စကားပြောပြီး ကင်မရာရုပ်ပုံရှိ အဓိပ္ပါယ်ရှိသော ပြောင်းလဲမှုများ၏ ဖော်ပြချက်များကို နားထောင်ပါ။";
-"home.no_key" = "သင်၏ Gemini API ကီးကို ဆက်တင်များတွင် ဦးစွာသိမ်းဆည်းပါ။";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Gemini 4 Live သို့မဟုတ် GPT-Live-1.2 နှင့် တိုက်ရိုက်စကားပြောပြီး ကင်မရာမြင်ရသည့်အရာ၏ ဖော်ပြချက်ကို နားထောင်ပါ။";
+"home.no_key" = "ပထမဦးစွာ ဆက်တင်များတွင် API ကီးကို သိမ်းဆည်းပါ။";
 "settings.api_key" = "API သော့ (Gemini)";
 "settings.save_key" = "API သော့ကို သိမ်းဆည်းပါ။";
 "settings.key_saved" = "API သော့ကို Keychain တွင် လုံခြုံစွာသိမ်းဆည်းထားသည်။";
@@ -15,7 +15,7 @@
 "common.error" = "အမှား";
 "call.title" = "စကားဝိုင်း";
 "call.start" = "စတင်ခေါ်ဆိုပါ။";
-"call.start_hint" = "Gemini သို့ ချိတ်ဆက်ပြီး ခွင့်ပြုချက်ရရှိပြီးနောက် မိုက်ခရိုဖုန်းကို စတင်သည်။";
+"call.start_hint" = "သင်ခွင့်ပြုချက်ပေးပြီးနောက် ရွေးချယ်ထားသောမော်ဒယ်သို့ ချိတ်ဆက်ပြီး မိုက်ခရိုဖုန်းကို စတင်သည်။";
 "call.end" = "စကားဝိုင်းကို အဆုံးသတ်ပါ။";
 "call.ended_notice" = "စကားဝိုင်း ပြီးသွားပါပြီ။";
 "call.connection_lost_notice" = "ချိတ်ဆက်မှု ပြတ်တောက်သွားသည်။";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "အသံကို ရွေးချယ်ပြီး ၎င်း၏နမူနာကို ဖွင့်ပါ။";
 "settings.voice_preview_progress" = "နမူနာကို ပြင်ဆင်ခြင်း သို့မဟုတ် ကစားခြင်း။ API နှုန်းကန့်သတ်ချက်ကို ပြည့်မီပါက၊ ၎င်းသည် တစ်မိနစ်ခန့် ကြာနိုင်သည်။";
 "settings.echo_protection" = "ထပ်လောင်းပဲ့တင်သံကာကွယ်မှု";
-"settings.echo_protection_info" = "ဖွင့်ထားသည့်အခါ Gemini ဖွင့်နေချိန်တွင် မိုက်ခရိုဖုန်းအသံကို မပို့ပါ။ ထို့နောက်တွင် သဘာဝအသံပြတ်တောက်မှု မရနိုင်ပါ။";
+"settings.echo_protection_info" = "ဖွင့်ထားသည့်အခါ Gemini / GPT ဖွင့်နေချိန်တွင် မိုက်ခရိုဖုန်းအသံကို မပို့ပါ။ ထို့နောက်တွင် သဘာဝအသံပြတ်တောက်မှု မရနိုင်ပါ။";
 "settings.gestures_section" = "ကြီးတယ်။";
 "settings.shake_enabled" = "စကားစမြည်ပြောနေစဉ် အမူအရာ လှုပ်ယမ်းပါ။";
 "settings.shake_sensitivity" = "တုန်လှုပ်ချောက်ချားခြင်း။";
@@ -108,7 +108,7 @@
 "settings.billing" = "Google AI Studio တွင် သင်၏ ခရက်ဒစ်လက်ကျန်ကို စစ်ဆေးပါ။";
 "settings.paste_key" = "ကီးဘုတ်ကို ကလစ်ဘုတ်မှ ကူးထည့်ပါ။";
 "settings.api_key_hint" = "နေရာလွတ်မရှိသောသော့ကို ရိုက်ထည့်ပါ သို့မဟုတ် ကလစ်ဘုတ်ခလုတ်မှ ကူးထည့်သည့်ခလုတ်ကို အသုံးပြုပါ။ တည်းဖြတ်မှုပြီးဆုံးသောအခါ သော့ကို Keychain တွင် လုံခြုံစွာသိမ်းဆည်းထားသည်။";
-"settings.key_invalid" = "နေရာလွတ်များမပါဘဲ တရားဝင် Gemini API သော့ကို ထည့်ပါ။";
+"settings.key_invalid" = "နေရာလွတ်များမပါဘဲ တရားဝင် API ကီးကို ထည့်ပါ။";
 "settings.key_clipboard_error" = "ကလစ်ဘုတ်တွင် တရားဝင် API သော့မပါဝင်ပါ။ Google AI Studio မှသော့ကို ကူးယူပြီး ထပ်စမ်းကြည့်ပါ။";
 "settings.shake_unavailable_macos" = "Shake gesture ကို iPhone နှင့် iPad တွင်သာ ရနိုင်သည်။";
 "settings.data_section" = "ဒေတာနှင့်အရန်ကူး";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Gemini သို့ ချိတ်ဆက်ထားသည်။";
 "call.state_reconnecting" = "Gemini သို့ ပြန်လည်ချိတ်ဆက်နေသည်…";
 "call.state_ended" = "စကားဝိုင်း ပြီးသွားပါပြီ။";
-"call.microphone_permission_error" = "Gemini အား စကားပြောရန် iOS ဆက်တင်များတွင် မိုက်ခရိုဖုန်းကို ဝင်ရောက်ခွင့်ပြုပါ။";
+"call.microphone_permission_error" = "စကားဝိုင်းတစ်ခုစတင်ရန် ဆက်တင်များတွင် မိုက်ခရိုဖုန်းကို ဝင်ရောက်ခွင့်ပြုပါ။";
 "call.media_resumed" = "ပြန်လည်စတင်နေပါသည်။";
 "call.media_paused" = "မိုက်ခရိုဖုန်း၊ ကင်မရာနှင့် မီးများပိတ်ပါ။";
 "call.default_name" = "စကားဝိုင်း";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API သော့ (OpenAI)";
 "settings.key_use" = "ဤကီးကို အသုံးပြုပါ";
 "call.options" = "နောက်ထပ် စကားဝိုင်း ထိန်းချုပ်မှုများ";
-"release_notes" = "အပိုသံယောင်ကာကွယ်ရေး — နောက်ထပ် စကားဝိုင်း ထိန်းချုပ်မှုများ\nGoogle AI Studio တွင် ခရက်ဒစ်လက်ကျန်ကို စစ်ဆေးပါ။\nOpenAI Platform တွင် ခရက်ဒစ်လက်ကျန်ကို စစ်ဆေးပါ။";
+"release_notes" = "GPT-Live ချိတ်ဆက်မှု ကိုင်တွယ်ခြင်းနှင့် မော်ဒယ်ဆက်တင်များကို ပိုမိုကောင်းမွန်အောင် ပြုလုပ်ထားသည်။ ဝန်ဆောင်မှုပေးသူတိုင်းတွင် ၎င်း၏ကိုယ်ပိုင် API သော့ထိန်းချုပ်မှုများ၊ ရှာဖွေမှုဆက်တင်နှင့် စနစ်ညွှန်ကြားချက်များရှိသည်။ ပိုမိုကောင်းမွန်သော VoiceOver အညွှန်းများနှင့် ခေါ်ဆိုမှုရွေးချယ်မှုများနှင့် စကားဝိုင်းမှတ်တမ်းတွင် အာရုံစိုက်ပါ။";
 "welcome.description" = "Gemini 4 Live သို့မဟုတ် GPT-Live-1.2 နှင့် တိုက်ရိုက်စကားပြောပြီး ကင်မရာမြင်ရသည့်အရာ၏ ဖော်ပြချက်ကို နားထောင်ပါ။";
 "call.toggle_microphone" = "မိုက်ခရိုဖုန်းကို အသံတိတ်ပါ။ / မိုက်ခရိုဖုန်းကို အသံပြန်ဖွင့်ပါ။";
 "call.toggle_camera" = "ကင်မရာကိုဖွင့်ပါ။ / ကင်မရာကို ပိတ်ပါ။";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "စကားပြော ဖြတ်လမ်း 1";
 "settings.call_shortcut_two" = "စကားပြော ဖြတ်လမ်း 2";
 "settings.run_call_shortcut" = "စကားပြော ဖြတ်လမ်း";
-"release_notes_ios" = "iPhone, iPad — စကားပြော ဖြတ်လမ်း 1, 2";
+"release_notes_ios" = "Shortcuts အက်ပ်မှ တိုက်ရိုက် စကားဝိုင်းတစ်ခုကို စတင်ပါ။ နောက်ထပ် စကားပြောဆိုမှု ထိန်းချုပ်မှုများသည် Back ခလုတ်ဖြင့် သီးခြားမီနူးကို ဖွင့်သည်။";
+"settings.model_configuration" = "မော်ဒယ်များနှင့် API သော့ပုံစံဖွဲ့စည်းမှု";
+"settings.default_model" = "ပုံသေမော်ဒယ်";
+"settings.additional_model_options" = "ထပ်လောင်းဆက်တင်များ";
+"settings.provider_instruction" = "%@ အတွက် စနစ်ညွှန်ကြားချက်";
+"settings.provider_reset_instruction" = "%@ အတွက် မူရင်းစနစ်ညွှန်ကြားချက်ကို ပြန်ယူပါ။";
+"call.openai_error" = "OpenAI အမှား %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live အဆက်အသွယ်ဖြတ်ထားသည်။";
+"call.openai_invalid_response" = "GPT-Live သည် မမှန်ကန်သော တုံ့ပြန်မှုကို ပြန်ပေးခဲ့သည်။";

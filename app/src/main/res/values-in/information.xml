@@ -11,7 +11,7 @@
     <string name="help_voice">Perintah suara saat panggilan</string>
     <string name="help_voice_examples">“Akhiri panggilan ini.”\n“Ambil foto sekarang.”\n“Ambil foto saat seluruh wajah saya terlihat.”\n“Ambil tangkapan layar.”\n“Beri tahu saya saat layar menyala.”\n“Cari di internet tempat membeli barang seperti ini.”</string>
     <string name="help_voice_light">“Nyalakan senter.”\n“Matikan senter.”</string>
-    <string name="release_notes">Tahan tombol volume naik — Ambil foto / tangkapan layar\nTahan tombol volume turun — Akhiri percakapan\n\nPerlindungan gema tambahan — Kontrol percakapan lainnya\nPeriksa saldo kredit di Google AI Studio\nPeriksa saldo kredit di OpenAI Platform</string>
+    <string name="release_notes">Memperbaiki pesan yang ditampilkan ketika kredit API Gemini habis. Pencadangan JSON mempertahankan instruksi sistem OpenAI yang terpisah dari pengaturan Apple.</string>
     <string name="call_message_open">Tulis pesan</string>
     <string name="call_message">Pesan untuk Gemini</string>
     <string name="call_message_send">Kirim</string>

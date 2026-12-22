@@ -3,9 +3,9 @@
 "home.history" = "Pokalbių istorija";
 "home.settings" = "Nustatymai";
 "home.favorites" = "Mėgstamiausi pokalbiai";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Kalbėkite su Gemini ir išgirskite reikšmingų fotoaparato vaizdo pokyčių aprašymus.";
-"home.no_key" = "Pirmiausia išsaugokite savo Gemini API raktą nustatymuose.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Tiesiogiai kalbėkitės su „Gemini 4 Live“ arba „GPT-Live-1.2“ ir klausykitės to, ką mato kamera, aprašymų.";
+"home.no_key" = "Pirmiausia išsaugokite API raktą nustatymuose.";
 "settings.api_key" = "API raktas (Gemini)";
 "settings.save_key" = "Išsaugokite API raktą";
 "settings.key_saved" = "Raktas API buvo saugiai išsaugotas Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Klaida";
 "call.title" = "Pokalbis";
 "call.start" = "Pradėti skambutį";
-"call.start_hint" = "Prisijungia prie Gemini ir paleidžia mikrofoną gavus leidimą.";
+"call.start_hint" = "Prisijungia prie pasirinkto modelio ir paleidžia mikrofoną, kai suteikiate leidimą.";
 "call.end" = "Baigti pokalbį";
 "call.ended_notice" = "Pokalbis baigėsi.";
 "call.connection_lost_notice" = "Ryšys nutrūko.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Parenka balsą ir paleidžia jo pavyzdį";
 "settings.voice_preview_progress" = "Mėginio paruošimas arba grojimas. Jei pasiekiama API greičio riba, tai gali užtrukti apie minutę.";
 "settings.echo_protection" = "Papildoma apsauga nuo aido";
-"settings.echo_protection_info" = "Kai įjungta, mikrofono garsas nesiunčiamas, kai groja Gemini. Natūralus balso pertraukimas tada nepasiekiamas.";
+"settings.echo_protection_info" = "Kai įjungta, mikrofono garsas nesiunčiamas, kai groja Gemini / GPT. Natūralus balso pertraukimas tada nepasiekiamas.";
 "settings.gestures_section" = "Gestai";
 "settings.shake_enabled" = "Purtymo gestas pokalbio metu";
 "settings.shake_sensitivity" = "Sukratymo jautrumas";
@@ -108,7 +108,7 @@
 "settings.billing" = "Patikrinkite savo kredito likutį Google AI Studio";
 "settings.paste_key" = "Įklijuokite raktą iš mainų srities";
 "settings.api_key_hint" = "Įveskite raktą be tarpų arba naudokite mygtuką Įklijuoti iš mainų srities. Pasibaigus redagavimui, raktas saugiai išsaugomas Keychain.";
-"settings.key_invalid" = "Įveskite galiojantį Gemini API raktą be tarpų.";
+"settings.key_invalid" = "Įveskite galiojantį API raktą be tarpų.";
 "settings.key_clipboard_error" = "Iškarpinėje nėra galiojančio API rakto. Nukopijuokite raktą iš Google AI Studio ir bandykite dar kartą.";
 "settings.shake_unavailable_macos" = "Purtymo gestas galimas tik „iPhone“ ir „iPad“.";
 "settings.data_section" = "Duomenys ir atsarginė kopija";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Prijungtas prie Gemini.";
 "call.state_reconnecting" = "Iš naujo prisijungiama prie Gemini…";
 "call.state_ended" = "Pokalbis baigėsi.";
-"call.microphone_permission_error" = "Suteikite prieigą prie mikrofono iOS nustatymuose, kad galėtumėte kalbėti su Gemini.";
+"call.microphone_permission_error" = "Suteikite prieigą prie mikrofono nustatymuose, kad galėtumėte pradėti pokalbį.";
 "call.media_resumed" = "Tęsiama.";
 "call.media_paused" = "Mikrofonas, kamera ir apšvietimas išjungtas.";
 "call.default_name" = "Pokalbis";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API raktas (OpenAI)";
 "settings.key_use" = "Naudoti šį raktą";
 "call.options" = "Daugiau pokalbio valdiklių";
-"release_notes" = "Papildoma apsauga nuo aido — Daugiau pokalbio valdiklių\nPatikrinkite kredito likutį Google AI Studio\nPatikrinkite kredito likutį OpenAI Platform";
+"release_notes" = "Patobulintas GPT-Live ryšio valdymas ir modelio nustatymai. Kiekvienas teikėjas turi savo API raktų valdiklius, paieškos nustatymus ir sistemos nurodymus. Patobulintos „VoiceOver“ etiketės ir dėmesys skambučių parinktyse bei pokalbių istorijoje.";
 "welcome.description" = "Tiesiogiai kalbėkitės su „Gemini 4 Live“ arba „GPT-Live-1.2“ ir klausykitės to, ką mato kamera, aprašymų.";
 "call.toggle_microphone" = "Nutildyti mikrofoną / Įjungti mikrofono garsą";
 "call.toggle_camera" = "Įjunkite fotoaparatą / Išjunkite fotoaparatą";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Pokalbio spartusis veiksmas 1";
 "settings.call_shortcut_two" = "Pokalbio spartusis veiksmas 2";
 "settings.run_call_shortcut" = "Pokalbio spartusis veiksmas";
-"release_notes_ios" = "iPhone, iPad — Pokalbio spartusis veiksmas 1, 2";
+"release_notes_ios" = "Pradėkite pokalbį tiesiai iš sparčiųjų klavišų programos. Daugiau pokalbio valdiklių atveria atskirą meniu su mygtuku Atgal.";
+"settings.model_configuration" = "Modeliai ir API rakto konfigūracija";
+"settings.default_model" = "Numatytasis modelis";
+"settings.additional_model_options" = "Papildomi nustatymai";
+"settings.provider_instruction" = "%@ sistemos instrukcija";
+"settings.provider_reset_instruction" = "Atkurkite numatytąją %@ sistemos instrukciją";
+"call.openai_error" = "OpenAI klaida %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live atjungtas.";
+"call.openai_invalid_response" = "GPT-Live pateikė neteisingą atsakymą.";

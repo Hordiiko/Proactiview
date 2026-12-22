@@ -1,5 +1,5 @@
-"NSMicrophoneUsageDescription" = "Proactiview juża l-mikrofonu għal konversazzjonijiet bil-vuċi ma' Gemini.";
-"NSCameraUsageDescription" = "Proactiview juża l-kamera sabiex Gemini ikun jista' jiddeskrivi l-inħawi tiegħek.";
+"NSMicrophoneUsageDescription" = "Proactiview juża l-mikrofonu għal konversazzjonijiet bil-vuċi ma' Gemini / GPT.";
+"NSCameraUsageDescription" = "Proactiview juża l-kamera sabiex Gemini / GPT ikun jista' jiddeskrivi l-inħawi tiegħek.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview jiffranka r-ritratti li tieħu waqt konverżazzjoni fl-album Proactiview.";
-"NSScreenCaptureUsageDescription" = "Proactiview jaqsam l-iskrin tiegħek ma' Gemini biex jgħinek tuża l-apps u tiddeskrivi dak li huwa viżibbli.";
+"NSScreenCaptureUsageDescription" = "Proactiview jaqsam l-iskrin tiegħek ma' Gemini / GPT biex jgħinek tuża l-apps u tiddeskrivi dak li huwa viżibbli.";
 "NSPhotoLibraryUsageDescription" = "Iftaħ immaġini maqbuda";

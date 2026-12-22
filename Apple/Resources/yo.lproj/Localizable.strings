@@ -3,9 +3,9 @@
 "home.history" = "Itan ibaraẹnisọrọ";
 "home.settings" = "Eto";
 "home.favorites" = "Awọn ibaraẹnisọrọ ayanfẹ";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Sọrọ pẹlu Gemini ki o gbọ awọn apejuwe ti awọn iyipada ti o nilari ninu aworan kamẹra.";
-"home.no_key" = "Ṣafipamọ bọtini Gemini API rẹ ni Eto akọkọ.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Bá Gemini 4 Live tàbí GPT-Live-1.2 sọ̀rọ̀ lójú ẹsẹ̀, kí o sì gbọ́ àpèjúwe ohun tí kámẹ́rà rí.";
+"home.no_key" = "Ṣafipamọ bọtini API ni Eto akọkọ.";
 "settings.api_key" = "API bọtini (Gemini)";
 "settings.save_key" = "Fipamọ bọtini API";
 "settings.key_saved" = "Bọtini API ti wa ni fipamọ ni aabo ni Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Asise";
 "call.title" = "Ifọrọwanilẹnuwo";
 "call.start" = "Bẹrẹ ipe";
-"call.start_hint" = "Sopọ si Gemini ati bẹrẹ gbohungbohun lẹhin igbanilaaye ti gba.";
+"call.start_hint" = "Sopọ si awoṣe ti o yan ati bẹrẹ gbohungbohun lẹhin ti o funni ni igbanilaaye.";
 "call.end" = "Pari ibaraẹnisọrọ";
 "call.ended_notice" = "Ibaraẹnisọrọ ti pari.";
 "call.connection_lost_notice" = "Asopọ ti sọnu.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Yan ohun naa o si ṣe apẹẹrẹ rẹ";
 "settings.voice_preview_progress" = "Ngbaradi tabi ti ndun apẹẹrẹ. Ti opin oṣuwọn API ba ti de, eyi le gba bii iṣẹju kan.";
 "settings.echo_protection" = "Afikun iwoyi Idaabobo";
-"settings.echo_protection_info" = "Nigbati o ba ṣiṣẹ, ohun gbohungbohun ko firanṣẹ lakoko ti Gemini n ṣiṣẹ. Idilọwọ ohun adayeba lẹhinna ko si.";
+"settings.echo_protection_info" = "Nigbati o ba ṣiṣẹ, ohun gbohungbohun ko firanṣẹ lakoko ti Gemini / GPT n ṣiṣẹ. Idilọwọ ohun adayeba lẹhinna ko si.";
 "settings.gestures_section" = "Awọn afarajuwe";
 "settings.shake_enabled" = "Gbọ idari lakoko ibaraẹnisọrọ kan";
 "settings.shake_sensitivity" = "Gbigbọn ifamọ";
@@ -108,7 +108,7 @@
 "settings.billing" = "Ṣayẹwo iwọntunwọnsi kirẹditi rẹ ni Google AI Studio";
 "settings.paste_key" = "Lẹẹmọ bọtini lati agekuru agekuru";
 "settings.api_key_hint" = "Tẹ bọtini sii laisi awọn alafo tabi lo bọtini Lẹẹ mọ lati bọtini agekuru agekuru. Bọtini naa ti wa ni ipamọ ni aabo ni Keychain nigbati ṣiṣatunṣe ba pari.";
-"settings.key_invalid" = "Tẹ bọtini Gemini API to wulo laisi awọn alafo.";
+"settings.key_invalid" = "Tẹ bọtini API to wulo laisi awọn alafo.";
 "settings.key_clipboard_error" = "Bọtini agekuru naa ko ni bọtini API to wulo ninu. Da bọtini kọ lati Google AI Studio ki o tun gbiyanju lẹẹkansi.";
 "settings.shake_unavailable_macos" = "Afarajuwe gbigbọn wa lori iPhone ati iPad nikan.";
 "settings.data_section" = "Data ati afẹyinti";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Ti sopọ si Gemini.";
 "call.state_reconnecting" = "Nsopọmọ si Gemini…";
 "call.state_ended" = "Ibaraẹnisọrọ ti pari.";
-"call.microphone_permission_error" = "Gba iraye si gbohungbohun ni awọn eto iOS lati ba Gemini sọrọ.";
+"call.microphone_permission_error" = "Gba iwọle si gbohungbohun ni Eto lati bẹrẹ ibaraẹnisọrọ kan.";
 "call.media_resumed" = "Ibẹrẹ bẹrẹ.";
 "call.media_paused" = "Gbohungbohun, kamẹra ati awọn ina ni pipa.";
 "call.default_name" = "Ifọrọwanilẹnuwo";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API bọtini (OpenAI)";
 "settings.key_use" = "Lo kọ́kọ́rọ́ yìí";
 "call.options" = "Awọn iṣakoso ibaraẹnisọrọ diẹ sii";
-"release_notes" = "Idaabobo iwoyi afikun — Awọn iṣakoso ibaraẹnisọrọ diẹ sii\nṢayẹwo iwọntunwọnsi kirẹditi ni Google AI Studio\nṢayẹwo iwọntunwọnsi kirẹditi ni OpenAI Platform";
+"release_notes" = "Imudara asopọ GPT-Live mimu ati awọn eto awoṣe. Olupese kọọkan ni awọn iṣakoso bọtini API tirẹ, eto wiwa, ati itọnisọna eto. Imudara awọn aami VoiceOver ati idojukọ ninu awọn aṣayan ipe ati itan-akọọlẹ ibaraẹnisọrọ.";
 "welcome.description" = "Bá Gemini 4 Live tàbí GPT-Live-1.2 sọ̀rọ̀ lójú ẹsẹ̀, kí o sì gbọ́ àpèjúwe ohun tí kámẹ́rà rí.";
 "call.toggle_microphone" = "Pa gbohungbohun dakẹ / Tan gbohungbohun padà";
 "call.toggle_camera" = "Tan kamẹra / Pa kamẹra kuro";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Ọ̀nà abuja ìjíròrò 1";
 "settings.call_shortcut_two" = "Ọ̀nà abuja ìjíròrò 2";
 "settings.run_call_shortcut" = "Ọ̀nà abuja ìjíròrò";
-"release_notes_ios" = "iPhone, iPad — Ọ̀nà abuja ìjíròrò 1, 2";
+"release_notes_ios" = "Bẹrẹ ibaraẹnisọrọ taara lati inu ohun elo Awọn ọna abuja. Awọn iṣakoso ibaraẹnisọrọ diẹ sii ṣii akojọ aṣayan lọtọ pẹlu bọtini Pada.";
+"settings.model_configuration" = "Awọn awoṣe ati iṣeto bọtini API";
+"settings.default_model" = "Awoṣe aiyipada";
+"settings.additional_model_options" = "Awọn eto afikun";
+"settings.provider_instruction" = "Ilana eto fun %@";
+"settings.provider_reset_instruction" = "Mu pada itọnisọna eto aiyipada fun %@";
+"call.openai_error" = "OpenAI aṣiṣe %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live ge asopọ.";
+"call.openai_invalid_response" = "GPT-Live da esi aiṣedeede pada.";

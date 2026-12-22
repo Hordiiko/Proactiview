@@ -3,9 +3,9 @@
 "home.history" = "Rimanakuymanta willakuy";
 "home.settings" = "Ajustes nisqa";
 "home.favorites" = "Munasqa rimanakuykuna";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Gemini kaqwan rimay chaymanta uyariy willakuykunata cámara siq'ipi significativo tikraykunamanta.";
-"home.no_key" = "Ñawpaqta Gemini API llaveykita Ajustes nisqapi waqaychay.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Gemini 4 Live utaq GPT-Live-1.2 nisqawan kikin pachapi rimay, hinaspa imatachus cámara rikun chaypa willakuyninta uyariy.";
+"home.no_key" = "Ñawpaqta huk API llaveta Ajustes kaqpi waqaychay.";
 "settings.api_key" = "API llave (Gemini)";
 "settings.save_key" = "Llave API waqaychay";
 "settings.key_saved" = "API llaveqa Keychain nisqapi allinta waqaychasqa karqan.";
@@ -15,7 +15,7 @@
 "common.error" = "Pantay";
 "call.title" = "Rimanakuy";
 "call.start" = "Llamada qallariy";
-"call.start_hint" = "Gemini kaqman tinkin chaymanta micrófonota qallarichin permiso qusqa kaptin.";
+"call.start_hint" = "Akllasqa modeloman tinkin chaymanta micrófonota qallarichin permisota qusqaykimanta.";
 "call.end" = "Rimanakuy tukuchiy";
 "call.ended_notice" = "Rimanakuy tukukurqa.";
 "call.connection_lost_notice" = "T’inkisqa chinkasqa.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Kunkata akllaspa muestranta tocan";
 "settings.voice_preview_progress" = "Muestrata wakichiy utaq pukllay. Sichus API tarifa límite kaqman chayasqa, kayqa yaqa huk minutota hap'inman.";
 "settings.echo_protection" = "Yapamanta eco hark’ay";
-"settings.echo_protection_info" = "Atichisqa kaqtin, micrófono uyariyqa mana apachisqachu Gemini pukllachkaptin. Chaymantaqa mana natural kunka interrupción nisqa kanchu.";
+"settings.echo_protection_info" = "Atichisqa kaqtin, micrófono uyariyqa mana apachisqachu Gemini / GPT pukllachkaptin. Chaymantaqa mana natural kunka interrupción nisqa kanchu.";
 "settings.gestures_section" = "Señas nisqawan ruway";
 "settings.shake_enabled" = "Rimachkaspa señaswan kuyuchiy";
 "settings.shake_sensitivity" = "Sensibilidadta kuyuchiy";
@@ -108,7 +108,7 @@
 "settings.billing" = "Google AI Studio nisqapi qullqi qusqaykita qhaway";
 "settings.paste_key" = "Portapapeles nisqamanta llaveta k’askachiy";
 "settings.api_key_hint" = "Llaveta mana espacioyuqta qillqay utaq llaveta Pegar de portapapeles nisqawan llamk'achiy. Llaveqa Keychain kaqpi waqaychasqa kachkan llamk'achiyta tukukuptin.";
-"settings.key_invalid" = "Huk allin Gemini API llaveta mana ch'usaqyuqta qillqay.";
+"settings.key_invalid" = "Huk allin API llaveta mana ch'usaqyuqta qillqay.";
 "settings.key_clipboard_error" = "Portapapeles nisqapiqa manam allin API llaveyuqchu. Google AI Studiomanta llaveta copiay hinaspa hukmanta kallpanchakuy.";
 "settings.shake_unavailable_macos" = "Chay shake gestoqa iPhone hinaspa iPad nisqakunallapim kachkan.";
 "settings.data_section" = "Datos y copia de seguridad";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Gemini nisqawan tinkisqa.";
 "call.state_reconnecting" = "Gemini nisqaman musuqmanta tinkispa...";
 "call.state_ended" = "Rimanakuy tukukurqa.";
-"call.microphone_permission_error" = "IOS churanakunapi micrófono yaykuyta saqiy Gemini kaqwan rimananpaq.";
+"call.microphone_permission_error" = "Ajustes nisqapi micrófono nisqaman yaykuyta saqiy rimayta qallarinanpaq.";
 "call.media_resumed" = "Wakmanta qallarispa.";
 "call.media_paused" = "Micrófono, cámara y luces apagasqa.";
 "call.default_name" = "Rimanakuy";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API llave (OpenAI)";
 "settings.key_use" = "Kay kichanata llamk’achiy";
 "call.options" = "Aswan rimanakuy kamachiy";
-"release_notes" = "Yapa eco hark’ay — Aswan rimanakuy kamachiy\nGoogle AI Studio nisqapi qullqimanta qullqita qhaway\nOpenAI Platform nisqapi qullqimanta qullqita qhaway";
+"release_notes" = "GPT-Live tinkiyta allinchasqa chaymanta modelo churanakuna. Sapa quq kikin API llave kamachiyniyuq, maskana churay chaymanta llamkana kamachiyniyuq. Allinchasqa VoiceOver etiquetakuna chaymanta enfoque waqyay akllanakunapi chaymanta rimanakuy historia kaqpi.";
 "welcome.description" = "Gemini 4 Live utaq GPT-Live-1.2 nisqawan kikin pachapi rimay, hinaspa imatachus cámara rikun chaypa willakuyninta uyariy.";
 "call.toggle_microphone" = "Micrófono upallachiy / Micrófonota mana upallachiy";
 "call.toggle_camera" = "Camarata llank’achiy / Camarata wañuchiy";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Rimaypa ñan uchuynin 1";
 "settings.call_shortcut_two" = "Rimaypa ñan uchuynin 2";
 "settings.run_call_shortcut" = "Rimaypa ñan uchuynin";
-"release_notes_ios" = "iPhone, iPad — Rimaypa ñan uchuynin 1, 2";
+"release_notes_ios" = "Huk rimayta qallariy chiqamanta Shortcuts app kaqmanta. Aswan rimanakuy kamachiqkuna huk sapaq menú kichan huk Atrás ñit'inawan.";
+"settings.model_configuration" = "Modelokuna chaymanta API llave ruway";
+"settings.default_model" = "Modelo predeterminado nisqa";
+"settings.additional_model_options" = "Yapamanta churanakuna";
+"settings.provider_instruction" = "%@ kaqpaq sistema kamachiy";
+"settings.provider_reset_instruction" = "%@ kaqpaq ñawpaqmanta ruwasqa llamkana kamachiyta kutichiy";
+"call.openai_error" = "OpenAI pantasqa %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live t'inkisqa.";
+"call.openai_invalid_response" = "GPT-Live mana allin kutichiyta kutichirqan.";

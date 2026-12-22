@@ -166,7 +166,7 @@
     <string name="whats_new">Mis on uut</string>
     <string name="whats_new_version">Mis on {0} uut?</string>
     <string name="help_voice_examples">„Lõpeta kõne.“&#10;„Tee kohe foto.“&#10;„Tee foto, kui kogu mu nägu on kaadris.“&#10;„Tee ekraanipilt.“&#10;„Anna teada, kui ekraan süttib.“&#10;„Otsi veebist, kust ma saaksin midagi sarnast osta.“</string>
-    <string name="release_notes">Täiendav kajakaitse — Rohkem vestluse juhtelemente&#10;Kontrollige krediidijääki dokumendis Google AI Studio&#10;Kontrollige krediidijääki dokumendis OpenAI Platform</string>
+    <string name="release_notes">Täiustatud teade, mis kuvatakse, kui Gemini API krediidid on ammendatud. JSON-i varukoopiad säilitavad Apple'i seadetest eraldiseisvad OpenAI-süsteemi juhised.</string>
     <string name="call_message">Sõnum</string>
     <string name="call_message_send">Saada</string>
     <string name="call_message_error">Sõnumit ei saanud saata.</string>

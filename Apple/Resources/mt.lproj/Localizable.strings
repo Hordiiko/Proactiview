@@ -3,9 +3,9 @@
 "home.history" = "Storja tal-konversazzjoni";
 "home.settings" = "Settings";
 "home.favorites" = "Konversazzjonijiet favoriti";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Tkellem ma 'Gemini u isma' deskrizzjonijiet ta' bidliet sinifikanti fl-immaġni tal-kamera.";
-"home.no_key" = "Issejvja ċ-ċavetta Gemini API tiegħek fis-Settings l-ewwel.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Tkellem direttament ma’ Gemini 4 Live jew GPT-Live-1.2 u isma’ deskrizzjonijiet ta’ dak li tara l-kamera.";
+"home.no_key" = "L-ewwel issejvja ċavetta API fis-Settings.";
 "settings.api_key" = "Ċavetta API (Gemini)";
 "settings.save_key" = "Ħlief API ċavetta";
 "settings.key_saved" = "Iċ-ċavetta API ġiet salvata b'mod sigur f'Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Żball";
 "call.title" = "Konversazzjoni";
 "call.start" = "Ibda sejħa";
-"call.start_hint" = "Jgħaqqad ma' Gemini u jibda l-mikrofonu wara li jingħata l-permess.";
+"call.start_hint" = "Tqabbad mal-mudell magħżul u jibda l-mikrofonu wara li tagħti l-permess.";
 "call.end" = "Tmiem il-konversazzjoni";
 "call.ended_notice" = "Intemmet il-konversazzjoni.";
 "call.connection_lost_notice" = "Konnessjoni mitlufa.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Jagħżel il-vuċi u jilgħab il-kampjun tiegħu";
 "settings.voice_preview_progress" = "Tħejjija jew daqq tal-kampjun. Jekk jintlaħaq il-limitu tar-rata API, dan jista' jieħu madwar minuta.";
 "settings.echo_protection" = "Protezzjoni eku addizzjonali";
-"settings.echo_protection_info" = "Meta jkun attivat, l-awdjo tal-mikrofonu ma jintbagħatx waqt li jkun qed jilgħab Gemini. L-interruzzjoni naturali tal-vuċi mbagħad ma tkunx disponibbli.";
+"settings.echo_protection_info" = "Meta jkun attivat, l-awdjo tal-mikrofonu ma jintbagħatx waqt li jkun qed jilgħab Gemini / GPT. L-interruzzjoni naturali tal-vuċi mbagħad ma tkunx disponibbli.";
 "settings.gestures_section" = "Ġesti";
 "settings.shake_enabled" = "Ħawwad ġest waqt konverżazzjoni";
 "settings.shake_sensitivity" = "Ħawwad is-sensittività";
@@ -108,7 +108,7 @@
 "settings.billing" = "Iċċekkja l-bilanċ tal-kreditu tiegħek f'Google AI Studio";
 "settings.paste_key" = "Paste ċavetta mill-clipboard";
 "settings.api_key_hint" = "Daħħal iċ-ċavetta mingħajr spazji jew uża l-buttuna Paste key from clipboard. Iċ-ċavetta tiġi salvata b'mod sigur f'Keychain meta tispiċċa l-editjar.";
-"settings.key_invalid" = "Daħħal ċavetta Gemini API valida mingħajr spazji.";
+"settings.key_invalid" = "Daħħal ċavetta API valida mingħajr spazji.";
 "settings.key_clipboard_error" = "Il-clipboard ma fihx ċavetta API valida. Ikkopja ċ-ċavetta minn Google AI Studio u erġa' pprova.";
 "settings.shake_unavailable_macos" = "Il-ġest tat-ħawwad huwa disponibbli biss fuq iPhone u iPad.";
 "settings.data_section" = "Dejta u backup";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Konness ma' Gemini.";
 "call.state_reconnecting" = "Qiegħed jerġa' jgħaqqad ma' Gemini...";
 "call.state_ended" = "Intemmet il-konversazzjoni.";
-"call.microphone_permission_error" = "Ħalli aċċess għall-mikrofonu fis-settings tal-iOS biex titkellem ma' Gemini.";
+"call.microphone_permission_error" = "Ħalli aċċess għall-mikrofonu fis-Settings biex tibda konverżazzjoni.";
 "call.media_resumed" = "Tkompli.";
 "call.media_paused" = "Mikrofonu, kamera u dwal mitfija.";
 "call.default_name" = "Konversazzjoni";
@@ -172,7 +172,7 @@
 "openai_api_key" = "Ċavetta API (OpenAI)";
 "settings.key_use" = "Uża din iċ-ċavetta";
 "call.options" = "Aktar kontrolli tal-konversazzjoni";
-"release_notes" = "Protezzjoni eku żejda — Aktar kontrolli tal-konversazzjoni\nIċċekkja l-bilanċ tal-kreditu f'Google AI Studio\nIċċekkja l-bilanċ tal-kreditu f'OpenAI Platform";
+"release_notes" = "Immaniġġjar tal-konnessjoni GPT-Live u settings tal-mudell imtejba. Kull fornitur għandu l-kontrolli taċ-ċavetta tal-API tiegħu stess, l-issettjar tat-tfittxija, u l-istruzzjoni tas-sistema. Tikketti ta' VoiceOver mtejba u fokus fl-għażliet tat-telefonati u l-istorja tal-konversazzjoni.";
 "welcome.description" = "Tkellem direttament ma’ Gemini 4 Live jew GPT-Live-1.2 u isma’ deskrizzjonijiet ta’ dak li tara l-kamera.";
 "call.toggle_microphone" = "Mikrofonu mute / Attiva l-mikrofonu";
 "call.toggle_camera" = "Ixgħel il-kamera / Itfi l-kamera";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Shortcut tal-konverżazzjoni 1";
 "settings.call_shortcut_two" = "Shortcut tal-konverżazzjoni 2";
 "settings.run_call_shortcut" = "Shortcut tal-konverżazzjoni";
-"release_notes_ios" = "iPhone, iPad — Shortcut tal-konverżazzjoni 1, 2";
+"release_notes_ios" = "Ibda konversazzjoni direttament mill-app Shortcuts. Aktar kontrolli tal-konversazzjoni jiftaħ menu separat b'buttuna Lura.";
+"settings.model_configuration" = "Mudelli u konfigurazzjoni taċ-ċavetta API";
+"settings.default_model" = "Mudell default";
+"settings.additional_model_options" = "Settings addizzjonali";
+"settings.provider_instruction" = "Istruzzjoni tas-sistema għal %@";
+"settings.provider_reset_instruction" = "Irrestawra l-istruzzjoni default tas-sistema għal %@";
+"call.openai_error" = "Żball OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live skonnettjat.";
+"call.openai_invalid_response" = "GPT-Live irritorna tweġiba invalida.";
