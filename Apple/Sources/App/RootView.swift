@@ -1036,6 +1036,7 @@ private struct SettingsView: View {
             }
 
             Section(L("settings.data_section")) {
+                if !confirmation.isEmpty { Text(confirmation) }
                 Button(L("settings.import")) {
                     showsImporter = true
                 }
