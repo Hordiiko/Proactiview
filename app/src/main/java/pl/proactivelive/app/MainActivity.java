@@ -52,6 +52,7 @@ import android.widget.ArrayAdapter;
 import android.widget.Button;
 import android.widget.CheckBox;
 import android.widget.EditText;
+import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.ListView;
 import android.widget.RadioButton;
@@ -2326,10 +2327,23 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
     private LinearLayout homeHeading() {
         LinearLayout group = column();
+        group.setOrientation(LinearLayout.HORIZONTAL);
+        group.setGravity(Gravity.TOP);
+
+        ImageView mark = new ImageView(this);
+        mark.setImageResource(R.drawable.ic_app);
+        mark.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+        LinearLayout.LayoutParams markLayout = new LinearLayout.LayoutParams(dp(54), dp(54));
+        markLayout.setMarginEnd(dp(14));
+        group.addView(mark, markLayout);
+
+        LinearLayout copy = column();
         TextView title = heading(R.string.app_name, 30);
         TextView description = label(R.string.welcome_description, 17);
-        add(group, title, 0);
-        add(group, description, 10);
+        description.setTextColor(SECONDARY_INK);
+        add(copy, title, 0);
+        add(copy, description, 8);
+        group.addView(copy, new LinearLayout.LayoutParams(0, -2, 1));
         for (TextView child : new TextView[]{title, description}) {
             child.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
         }

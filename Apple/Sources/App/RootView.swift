@@ -37,13 +37,19 @@ struct RootView: View {
     private var homeList: some View {
         List {
                 Section {
-                    VStack(alignment: .leading, spacing: 8) {
-                        Text(L("app.name"))
-                            .font(.largeTitle.bold())
-                        Text(L("welcome.description"))
-                            .foregroundStyle(.primary)
+                    HStack(alignment: .top, spacing: 14) {
+                        Image(systemName: "video.bubble.fill")
+                            .font(.system(size: 38, weight: .semibold))
+                            .foregroundStyle(Color.accentColor)
+                            .accessibilityHidden(true)
+                        VStack(alignment: .leading, spacing: 8) {
+                            Text(L("app.name"))
+                                .font(.largeTitle.bold())
+                            Text(L("welcome.description"))
+                                .foregroundStyle(.secondary)
+                        }
                     }
-                    .padding(.vertical, 8)
+                    .padding(.vertical, 10)
                     .accessibilityElement(children: .ignore)
                     .accessibilityLabel(
                         "\(L("app.name")). " + L("welcome.description")
@@ -61,7 +67,8 @@ struct RootView: View {
                     } label: {
                         HomeNavigationLabel(
                             title: isCallActive ? L("call.title") : L("home.start"),
-                            systemImage: "waveform"
+                            systemImage: "waveform",
+                            prominent: true
                         )
                     }
                     .accessibilityHint(isCallActive
@@ -297,13 +304,32 @@ private struct HomeNavigationLabel: View {
     let title: String
     let systemImage: String
     var alignment: Alignment = .leading
+    var prominent = false
 
     var body: some View {
-        Text(title)
-            .lineLimit(nil)
-            .multilineTextAlignment(.leading)
+        HStack(spacing: 12) {
+            Image(systemName: systemImage)
+                .font(.title3.weight(.semibold))
+                .foregroundStyle(prominent ? Color.white : Color.accentColor)
+                .frame(width: 28)
+                .accessibilityHidden(true)
+            Text(title)
+                .lineLimit(nil)
+                .multilineTextAlignment(.leading)
+                .foregroundStyle(prominent ? Color.white : Color.primary)
+                .frame(maxWidth: .infinity, alignment: alignment)
+        }
         .frame(maxWidth: .infinity, minHeight: 44, alignment: alignment)
-        .padding(.vertical, 4)
+        .padding(.horizontal, prominent ? 12 : 0)
+        .padding(.vertical, prominent ? 8 : 4)
+        .background {
+            if prominent {
+                RoundedRectangle(cornerRadius: 12, style: .continuous)
+                    .fill(Color.accentColor)
+            }
+        }
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(title)
     }
 }
 
@@ -903,9 +929,6 @@ private struct SettingsView: View {
                     Text("Gemini 4 Live").tag("gemini")
                     Text(OpenAiLiveTransport.name).tag("openai")
                 }
-            }
-
-            Section("Gemini") {
                 apiKeyField
                 ProviderKeyActions(key: $apiKey, openAi: false, didPaste: saveAPIKeyIfNeeded)
 
@@ -938,9 +961,10 @@ private struct SettingsView: View {
                     Text(confirmation)
                         .accessibilityLabel(confirmation)
                 }
-            }
 
-            Section("OpenAI") {
+                Divider()
+                    .accessibilityHidden(true)
+
                 ProviderKeyField(title: L("openai_api_key"), key: $openAiKey, openAi: true, didPaste: saveOpenAiKey)
                     .onSubmit { saveOpenAiKey() }
                 if !normalKey(openAiKey).isEmpty || (try? model.openAiKeyStore.read()) != nil {
