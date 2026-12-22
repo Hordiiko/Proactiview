@@ -14,4 +14,4 @@
 - Start a conversation directly from the Shortcuts app with the configured model.
 - More conversation controls opens a separate menu with a Back button.
 
-[Install the Apple beta through TestFlight](https://github.com/paoscripts/Proactiview/blob/main/Apple/README.md#install-the-apple-beta)
+The Apple changes in 5.1 are available in the source code.
