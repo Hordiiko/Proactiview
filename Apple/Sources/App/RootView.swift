@@ -1152,7 +1152,7 @@ private struct SettingsView: View {
         .sheet(isPresented: $showsVoicePicker) {
             VoicePickerView(selection: draft.liveProvider == "openai" ? $draft.openAiVoice : $draft.voiceName,
                             useOpenAi: draft.liveProvider == "openai",
-                            apiKey: normalKey(draft.liveProvider == "openai" ? openAiKey : apiKey))
+                            apiKey: voicePreviewAPIKey)
                 .environmentObject(model)
         }
         .sheet(isPresented: $showsLanguagePicker) {
@@ -1167,6 +1167,11 @@ private struct SettingsView: View {
         if draft.liveProvider == "openai" { return draft.openAiVoice.capitalized }
         guard !draft.voiceName.isEmpty else { return L("settings.voice_auto") }
         return model.assistantVoices.first(where: { $0.id == draft.voiceName })?.name ?? draft.voiceName
+    }
+
+    private var voicePreviewAPIKey: String {
+        let store = draft.liveProvider == "openai" ? model.openAiKeyStore : model.keyStore
+        return normalKey((try? store.read()) ?? "")
     }
 
     private var shakeSensitivityName: String {
