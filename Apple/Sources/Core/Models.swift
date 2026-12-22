@@ -56,6 +56,7 @@ struct PortableSettings: Codable, Equatable, Sendable {
     var liveProvider: String?
     var openAiVoice: String?
     var allowOpenAiSearch: Bool?
+    var openAiSystemInstruction: String?
     var voice: String?
     var language: String?
     var windowsCameraId: String?
@@ -76,6 +77,7 @@ struct PortableSettings: Codable, Equatable, Sendable {
         liveProvider: String? = nil,
         openAiVoice: String? = nil,
         allowOpenAiSearch: Bool? = nil,
+        openAiSystemInstruction: String? = nil,
         callShortcutsMobile: CallShortcuts? = nil
     ) {
         self.apiKey = apiKey
@@ -83,6 +85,7 @@ struct PortableSettings: Codable, Equatable, Sendable {
         self.liveProvider = liveProvider
         self.openAiVoice = openAiVoice
         self.allowOpenAiSearch = allowOpenAiSearch
+        self.openAiSystemInstruction = openAiSystemInstruction
         self.voice = voice
         self.language = language
         self.windowsCameraId = windowsCameraId

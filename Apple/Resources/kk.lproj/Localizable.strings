@@ -3,9 +3,9 @@
 "home.history" = "Әңгімелесу тарихы";
 "home.settings" = "Параметрлер";
 "home.favorites" = "Сүйікті сұхбаттар";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Gemini-мен сөйлесіңіз және камера кескініндегі маңызды өзгерістердің сипаттамаларын тыңдаңыз.";
-"home.no_key" = "Алдымен Параметрлерде Gemini API кілтін сақтаңыз.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Gemini 4 Live немесе GPT-Live-1.2 модельдерімен тікелей сөйлесіп, камера көріп тұрған нәрсенің сипаттамасын тыңдаңыз.";
+"home.no_key" = "Алдымен \"Параметрлер\" бөлімінде API кілтін сақтаңыз.";
 "settings.api_key" = "API кілті (Gemini)";
 "settings.save_key" = "API кілтін сақтаңыз";
 "settings.key_saved" = "API кілті Keychain ішінде қауіпсіз сақталды.";
@@ -15,7 +15,7 @@
 "common.error" = "Қате";
 "call.title" = "Әңгімелесу";
 "call.start" = "Қоңырауды бастау";
-"call.start_hint" = "Gemini желісіне қосылады және рұқсат берілгеннен кейін микрофонды іске қосады.";
+"call.start_hint" = "Таңдалған үлгіге қосылады және сіз рұқсат бергеннен кейін микрофонды іске қосады.";
 "call.end" = "Әңгімені аяқтау";
 "call.ended_notice" = "Әңгімелесу аяқталды.";
 "call.connection_lost_notice" = "Байланыс жоғалды.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Дауысты таңдап, оның үлгісін ойнатады";
 "settings.voice_preview_progress" = "Үлгіні дайындау немесе ойнату. API жылдамдығы шегіне жетсе, бұл шамамен бір минутқа созылуы мүмкін.";
 "settings.echo_protection" = "Қосымша жаңғырық қорғау";
-"settings.echo_protection_info" = "Қосылған кезде, Gemini ойнату кезінде микрофон дыбысы жіберілмейді. Табиғи дауысты үзу мүмкін емес.";
+"settings.echo_protection_info" = "Қосылған кезде, Gemini / GPT ойнату кезінде микрофон дыбысы жіберілмейді. Табиғи дауысты үзу мүмкін емес.";
 "settings.gestures_section" = "Қимылдар";
 "settings.shake_enabled" = "Әңгімелесу кезінде қимылды шайқаңыз";
 "settings.shake_sensitivity" = "Шайқау сезімталдығы";
@@ -108,7 +108,7 @@
 "settings.billing" = "Google AI Studio ішіндегі несие балансын тексеріңіз";
 "settings.paste_key" = "Алмасу буферінен пернені қойыңыз";
 "settings.api_key_hint" = "Пернені бос орынсыз енгізіңіз немесе алмасу буферінен Қою пернесін пайдаланыңыз. Өңдеу аяқталған кезде кілт Keychain ішінде қауіпсіз сақталады.";
-"settings.key_invalid" = "Жарамды Gemini API кілтін бос орынсыз енгізіңіз.";
+"settings.key_invalid" = "Жарамды API кілтін бос орынсыз енгізіңіз.";
 "settings.key_clipboard_error" = "Алмасу буферінде жарамды API пернесі жоқ. Google AI Studio кілтін көшіріп, әрекетті қайталаңыз.";
 "settings.shake_unavailable_macos" = "Шайқау қимылы тек iPhone және iPad құрылғыларында қол жетімді.";
 "settings.data_section" = "Деректер және сақтық көшірме";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Gemini желісіне қосылған.";
 "call.state_reconnecting" = "Gemini қайта қосылуда…";
 "call.state_ended" = "Әңгімелесу аяқталды.";
-"call.microphone_permission_error" = "Gemini телефонымен сөйлесу үшін iOS параметрлерінде микрофонға кіруге рұқсат беріңіз.";
+"call.microphone_permission_error" = "Әңгімелесуді бастау үшін \"Параметрлер\" бөлімінде микрофонды пайдалануға рұқсат беріңіз.";
 "call.media_resumed" = "Жалғастыруда.";
 "call.media_paused" = "Микрофон, камера және шамдар өшірулі.";
 "call.default_name" = "Әңгімелесу";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API кілті (OpenAI)";
 "settings.key_use" = "Осы кілтті пайдалану";
 "call.options" = "Қосымша сөйлесуді басқару элементтері";
-"release_notes" = "Қосымша жаңғырық қорғау — Қосымша сөйлесуді басқару элементтері\nGoogle AI Studio ішіндегі несие балансын тексеріңіз\nOpenAI Platform ішіндегі несие балансын тексеріңіз";
+"release_notes" = "Жақсартылған GPT-Live қосылымын өңдеу және үлгі параметрлері. Әрбір провайдердің өз API кілтін басқару элементтері, іздеу параметрі және жүйе нұсқаулары бар. Жетілдірілген VoiceOver белгілері және фокус қоңырау опциялары мен сөйлесу журналында.";
 "welcome.description" = "Gemini 4 Live немесе GPT-Live-1.2 модельдерімен тікелей сөйлесіп, камера көріп тұрған нәрсенің сипаттамасын тыңдаңыз.";
 "call.toggle_microphone" = "Микрофонның дыбысын өшіру / Микрофонның дыбысын қосу";
 "call.toggle_camera" = "Камераны қосыңыз / Камераны өшіріңіз";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Сөйлесу төте жолы 1";
 "settings.call_shortcut_two" = "Сөйлесу төте жолы 2";
 "settings.run_call_shortcut" = "Сөйлесу төте жолы";
-"release_notes_ios" = "iPhone, iPad — Сөйлесу төте жолы 1, 2";
+"release_notes_ios" = "Төте жолдар қолданбасынан сөйлесуді бастаңыз. Қосымша сөйлесуді басқару элементтері Артқа түймесі бар бөлек мәзірді ашады.";
+"settings.model_configuration" = "Модельдер және API кілт конфигурациясы";
+"settings.default_model" = "Әдепкі үлгі";
+"settings.additional_model_options" = "Қосымша параметрлер";
+"settings.provider_instruction" = "%@ жүйесіне арналған нұсқаулық";
+"settings.provider_reset_instruction" = "%@ үшін әдепкі жүйе нұсқаулығын қалпына келтіріңіз";
+"call.openai_error" = "OpenAI қатесі %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live ажыратылды.";
+"call.openai_invalid_response" = "GPT-Live жарамсыз жауапты қайтарды.";

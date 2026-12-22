@@ -3,9 +3,9 @@
 "home.history" = "Kasaysayan ng pag-uusap";
 "home.settings" = "Mga setting";
 "home.favorites" = "Mga paboritong pag-uusap";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Makipag-usap sa Gemini at marinig ang mga paglalarawan ng makabuluhang pagbabago sa larawan ng camera.";
-"home.no_key" = "I-save muna ang iyong Gemini API key sa Mga Setting.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Makipag-usap nang live sa Gemini 4 Live o GPT-Live-1.2 at pakinggan ang paglalarawan ng nakikita ng camera.";
+"home.no_key" = "Mag-save muna ng API key sa Mga Setting.";
 "settings.api_key" = "API key (Gemini)";
 "settings.save_key" = "I-save ang API key";
 "settings.key_saved" = "Ang API key ay ligtas na na-save sa Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Error";
 "call.title" = "Pag-uusap";
 "call.start" = "Simulan ang tawag";
-"call.start_hint" = "Kumokonekta sa Gemini at sinisimulan ang mikropono pagkatapos maibigay ang pahintulot.";
+"call.start_hint" = "Kumokonekta sa napiling modelo at sisimulan ang mikropono pagkatapos mong magbigay ng pahintulot.";
 "call.end" = "Tapusin ang pag-uusap";
 "call.ended_notice" = "Natapos ang pag-uusap.";
 "call.connection_lost_notice" = "Nawala ang koneksyon.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Pinipili ang boses at ipe-play ang sample nito";
 "settings.voice_preview_progress" = "Paghahanda o paglalaro ng sample. Kung naabot ang limitasyon sa rate ng API, maaaring tumagal ito nang humigit-kumulang isang minuto.";
 "settings.echo_protection" = "Karagdagang proteksyon ng echo";
-"settings.echo_protection_info" = "Kapag pinagana, hindi ipinapadala ang audio ng mikropono habang nagpe-play ang Gemini. Ang natural na pagkaantala ng boses ay hindi magagamit.";
+"settings.echo_protection_info" = "Kapag pinagana, hindi ipinapadala ang audio ng mikropono habang nagpe-play ang Gemini / GPT. Ang natural na pagkaantala ng boses ay hindi magagamit.";
 "settings.gestures_section" = "Mga galaw";
 "settings.shake_enabled" = "Kumpas ng iling habang nakikipag-usap";
 "settings.shake_sensitivity" = "Iling sensitivity";
@@ -108,7 +108,7 @@
 "settings.billing" = "Suriin ang iyong balanse sa kredito sa Google AI Studio";
 "settings.paste_key" = "I-paste ang key mula sa clipboard";
 "settings.api_key_hint" = "Ipasok ang key na walang mga puwang o gamitin ang I-paste key mula sa clipboard na buton. Ang susi ay ligtas na nai-save sa Keychain kapag natapos ang pag-edit.";
-"settings.key_invalid" = "Maglagay ng wastong Gemini API key na walang mga puwang.";
+"settings.key_invalid" = "Maglagay ng wastong API key na walang mga puwang.";
 "settings.key_clipboard_error" = "Ang clipboard ay hindi naglalaman ng wastong API key. Kopyahin ang key mula sa Google AI Studio at subukang muli.";
 "settings.shake_unavailable_macos" = "Available lang ang shake gesture sa iPhone at iPad.";
 "settings.data_section" = "Data at backup";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Nakakonekta sa Gemini.";
 "call.state_reconnecting" = "Kumokonekta muli sa Gemini…";
 "call.state_ended" = "Natapos ang pag-uusap.";
-"call.microphone_permission_error" = "Payagan ang pag-access ng mikropono sa mga setting ng iOS upang makipag-usap sa Gemini.";
+"call.microphone_permission_error" = "Payagan ang pag-access ng mikropono sa Mga Setting upang magsimula ng pag-uusap.";
 "call.media_resumed" = "Ipinagpapatuloy.";
 "call.media_paused" = "Nakapatay ang mikropono, camera at ilaw.";
 "call.default_name" = "Pag-uusap";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API key (OpenAI)";
 "settings.key_use" = "Gamitin ang susi na ito";
 "call.options" = "Higit pang mga kontrol sa pag-uusap";
-"release_notes" = "Karagdagang proteksyon ng echo — Higit pang mga kontrol sa pag-uusap\nSuriin ang balanse ng credit sa Google AI Studio\nSuriin ang balanse ng credit sa OpenAI Platform";
+"release_notes" = "Pinahusay na GPT-Live na paghawak ng koneksyon at mga setting ng modelo. Ang bawat provider ay may sariling mga kontrol sa key ng API, setting ng paghahanap, at pagtuturo ng system. Pinahusay na mga label ng VoiceOver at tumuon sa mga opsyon sa tawag at history ng pag-uusap.";
 "welcome.description" = "Makipag-usap nang live sa Gemini 4 Live o GPT-Live-1.2 at pakinggan ang paglalarawan ng nakikita ng camera.";
 "call.toggle_microphone" = "I-mute ang mikropono / I-unmute ang mikropono";
 "call.toggle_camera" = "I-on ang camera / I-off ang camera";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Shortcut sa tawag 1";
 "settings.call_shortcut_two" = "Shortcut sa tawag 2";
 "settings.run_call_shortcut" = "Shortcut sa tawag";
-"release_notes_ios" = "iPhone, iPad — Shortcut sa tawag 1, 2";
+"release_notes_ios" = "Magsimula ng pag-uusap nang direkta mula sa Shortcuts app. Mas maraming kontrol sa pag-uusap ang nagbubukas ng hiwalay na menu na may Back button.";
+"settings.model_configuration" = "Mga modelo at configuration ng API key";
+"settings.default_model" = "Default na modelo";
+"settings.additional_model_options" = "Mga karagdagang setting";
+"settings.provider_instruction" = "Sistema ng pagtuturo para sa %@";
+"settings.provider_reset_instruction" = "I-restore ang default system instruction para sa %@";
+"call.openai_error" = "Error sa OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "Nadiskonekta ang GPT-Live.";
+"call.openai_invalid_response" = "Nagbalik ang GPT-Live ng di-wastong tugon.";

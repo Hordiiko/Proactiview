@@ -166,7 +166,7 @@
     <string name="whats_new">Kas jauns</string>
     <string name="whats_new_version">Kas jauns {0}</string>
     <string name="help_voice_examples">“Pabeidz zvanu.”&#10;“Nofotografē tagad.”&#10;“Nofotografē, kad visa mana seja būs kadrā.”&#10;“Uzņem ekrānuzņēmumu.”&#10;“Pasaki, kad ekrāns iedegsies.”&#10;“Sameklē internetā, kur es varu nopirkt kaut ko līdzīgu.”</string>
-    <string name="release_notes">Papildu atbalss aizsardzība — Vairāk sarunu vadīklu&#10;Pārbaudiet kredīta atlikumu Google AI Studio&#10;Pārbaudiet kredīta atlikumu OpenAI Platform</string>
+    <string name="release_notes">Uzlabots ziņojums, kas tiek rādīts, kad Gemini API kredīti ir izsmelti. JSON dublējumkopijas saglabā atsevišķu OpenAI sistēmas norādījumu no Apple iestatījumiem.</string>
     <string name="call_message">Ziņojums</string>
     <string name="call_message_send">Sūtīt</string>
     <string name="call_message_error">Ziņojumu nevarēja nosūtīt.</string>

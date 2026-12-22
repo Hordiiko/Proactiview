@@ -3,9 +3,9 @@
 "home.history" = "Seenaa haasawa";
 "home.settings" = "Sajoo";
 "home.favorites" = "Haasaawwan jaallataman";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Gemini waliin haasa'aatii ibsa jijjiirama hiika qabu suuraa kaameraa irratti dhaga'aa.";
-"home.no_key" = "Dursa furtuu Gemini API kee Sajoo keessatti saagi.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Gemini 4 Live yookaan GPT-Live-1.2 waliin kallattiin haasa’i, ibsa waan kaameraan argus dhaggeeffadhu.";
+"home.no_key" = "Dursa furtuu API Sajoo keessatti saagi.";
 "settings.api_key" = "Furtuu API (Gemini)";
 "settings.save_key" = "Furtuu API saagi";
 "settings.key_saved" = "Furtuu API Keychain keessatti haala nageenya qabuun kuufame.";
@@ -15,7 +15,7 @@
 "common.error" = "Dogoggora";
 "call.title" = "Haasaa";
 "call.start" = "Bilbila jalqabaa";
-"call.start_hint" = "Gemini waliin wal qunnamsiisee erga hayyamni kennamee booda maaykiroofoonii jalqaba.";
+"call.start_hint" = "Moodeela filatame waliin walqabsiisa, erga hayyama kennitee booda maaykiroofoonii jalqaba.";
 "call.end" = "Haasaa xumuraa";
 "call.ended_notice" = "Haasaan xumurame.";
 "call.connection_lost_notice" = "Walitti hidhamiinsi bade.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Sagalee filatee sample isaa taphachiisa";
 "settings.voice_preview_progress" = "Saamuda qopheessuu ykn taphachuu. Yoo daangaa saffisa API irra gahe, kun gara daqiiqaa tokkoo fudhachuu danda'a.";
 "settings.echo_protection" = "Eegumsa sagalee dabalataa";
-"settings.echo_protection_info" = "Yeroo dandeessifamu sagalee maaykiroofoonii osoo Gemini taphachaa jiruu hin ergamu. Sana booda sagalee uumamaa addaan kutuun hin jiru.";
+"settings.echo_protection_info" = "Yeroo dandeessifamu sagalee maaykiroofoonii osoo Gemini / GPT taphachaa jiruu hin ergamu. Sana booda sagalee uumamaa addaan kutuun hin jiru.";
 "settings.gestures_section" = "Sochii qaamaa";
 "settings.shake_enabled" = "Yeroo haasawa sochii qaamaa raasaa";
 "settings.shake_sensitivity" = "Miira raasaa";
@@ -108,7 +108,7 @@
 "settings.billing" = "Hafnaan liqii keessanii Google AI Studio keessatti ilaalaa";
 "settings.paste_key" = "Furtuun gabatee kiliippii irraa maxxansi";
 "settings.api_key_hint" = "Furtuu bakka hin qabne galchi ykn furtuu qaree gabatee kiliiptii irraa maxxansi fayyadami. Furtuun yeroo gulaaluun xumuramu Keychain keessatti haala nageenya qabuun kuufameera.";
-"settings.key_invalid" = "Furtuu Gemini API sirrii ta'e bakka hin qabne galchi.";
+"settings.key_invalid" = "Furtuu API sirrii bakka hin qabne galchi.";
 "settings.key_clipboard_error" = "Gabatee muraa furtuu API sirrii hin qabu. Furtuu Google AI Studio irraa waraabii irra deebi'ii yaali.";
 "settings.shake_unavailable_macos" = "Sochiin raafamuu kun iPhone fi iPad qofa irratti argama.";
 "settings.data_section" = "Daataa fi duwwaa";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Gemini waliin walqabatee.";
 "call.state_reconnecting" = "Gemini waliin deebi'anii wal qunnamsiisuu...";
 "call.state_ended" = "Haasaan xumurame.";
-"call.microphone_permission_error" = "Gemini akka haasa'uuf qindaa'inoota iOS keessatti maaykiroofoonii hayyamuu.";
+"call.microphone_permission_error" = "Haasaa jalqabuuf Sajoo keessatti maaykiroofoonii akka fayyadamu hayyami.";
 "call.media_resumed" = "Irra deebiin jalqabuu.";
 "call.media_paused" = "Maaykiroofoonii, kaameraa fi ibsaa dhaamsa.";
 "call.default_name" = "Haasaa";
@@ -172,7 +172,7 @@
 "openai_api_key" = "Furtuu API (OpenAI)";
 "settings.key_use" = "Furtuu kana fayyadami";
 "call.options" = "To’annoo haasawa dabalataa";
-"release_notes" = "Eegumsa sagalee dabalataa — To’annoo haasawa dabalataa\nHafnaan liqii Google AI Studio keessatti ilaali\nHafnaan liqii OpenAI Platform keessatti ilaali";
+"release_notes" = "Qabduu walqabsiisaa GPT-Live fi qindaa'inoota moodeela fooyya'e. Tokkoon tokkoon dhiyeessaa too'annoo furtuu API mataa isaa, qindaa'ina barbaacha, fi qajeelfama sirnaa qaba. Filannoo bilbilaa fi seenaa haasawa keessatti asxaalee VoiceOver fi xiyyeeffannoo fooyya'e.";
 "welcome.description" = "Gemini 4 Live yookaan GPT-Live-1.2 waliin kallattiin haasa’i, ibsa waan kaameraan argus dhaggeeffadhu.";
 "call.toggle_microphone" = "Sagalee maaykiroofoonii cufi / Sagalee maaykiroofoonii deebisii bani";
 "call.toggle_camera" = "Kaameeraa ibsi / Kaameeraa cufaa";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Karaa gabaabaa marii 1";
 "settings.call_shortcut_two" = "Karaa gabaabaa marii 2";
 "settings.run_call_shortcut" = "Karaa gabaabaa marii";
-"release_notes_ios" = "iPhone, iPad — Karaa gabaabaa marii 1, 2";
+"release_notes_ios" = "Haasawa kallattiin appii Shortcuts irraa jalqabi. To'annoon haasawa dabalataa menu addaa kan qaree Duubatti bana.";
+"settings.model_configuration" = "Moodeelotaa fi qindeessaa furtuu API";
+"settings.default_model" = "Moodeela durtii";
+"settings.additional_model_options" = "Sajoo dabalataa";
+"settings.provider_instruction" = "Qajeelfama sirnaa %@";
+"settings.provider_reset_instruction" = "Qajeelfama sirna durtii %@ deebisi";
+"call.openai_error" = "Dogoggora OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live addaan cite.";
+"call.openai_invalid_response" = "GPT-Live deebii sirrii hin taane deebiseera.";

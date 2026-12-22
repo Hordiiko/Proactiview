@@ -11,7 +11,7 @@
     <string name="help_voice">دستورات صوتی در حین تماس</string>
     <string name="help_voice_examples">«این تماس را تمام کن.»\n«الان عکس بگیر.»\n«وقتی تمام صورتم در کادر بود، عکس بگیر.»\n«از صفحه عکس بگیر.»\n«وقتی صفحه روشن شد، به من خبر بده.»\n«در اینترنت بگرد و ببین از کجا می‌توانم چیزی شبیه این بخرم.»</string>
     <string name="help_voice_light">\"چراغ قوه را روشن کنید.\"\n\"چراغ قوه را خاموش کن.\"</string>
-    <string name="release_notes">نگه‌داشتن دکمهٔ افزایش صدا — عکس بگیرید / اسکرین شات\nنگه‌داشتن دکمهٔ کاهش صدا — پایان گفتگو\n\nحفاظت از اکو اضافی — کنترل‌های مکالمه بیشتر\nموجودی اعتبار را در Google AI Studio بررسی کنید\nموجودی اعتبار را در OpenAI Platform بررسی کنید</string>
+    <string name="release_notes">پیام نشان داده شده در زمانی که اعتبارات API Gemini تمام می شود بهبود یافته است. پشتیبان‌گیری‌های JSON دستورالعمل سیستم OpenAI جداگانه را از تنظیمات اپل حفظ می‌کنند.</string>
     <string name="call_message_open">پیام بنویس</string>
     <string name="call_message">به Gemini پیام دهید</string>
     <string name="call_message_send">ارسال کنید</string>

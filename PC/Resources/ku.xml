@@ -166,7 +166,7 @@
     <string name="whats_new">Çi nû ye</string>
     <string name="whats_new_version">Di {0} de çi nû ye</string>
     <string name="help_voice_examples">"Dawî li vê bangê bînin."&#10;"Niha wêneyek bikişînin."&#10;"Gava ku tevahiya rûyê min di çarçoveyê de ye wêneyek bigire."&#10;"Screenshotek bikişîne."&#10;"Kengî ekran ronî bibe ji min re bêje."&#10;"Ji bo ku ez dikarim tiştek bi vî rengî bikirim li tevnê bigerim."</string>
-    <string name="release_notes">Parastina echo Extra — Zêdetir kontrolên danûstendinê&#10;Balansa krediyê li Google AI Studio kontrol bikin&#10;Balansa krediyê li OpenAI Platform kontrol bikin</string>
+    <string name="release_notes">Dema ku krediyên API-ê yên Gemini qediyan, peyama ku tê xuyang kirin çêtir kir. Piştgirên JSON rêwerzên pergala OpenAI-ya veqetandî ji mîhengên Apple diparêzin.</string>
     <string name="call_message">Peyam</string>
     <string name="call_message_send">Şandin</string>
     <string name="call_message_error">Peyam nehat şandin.</string>

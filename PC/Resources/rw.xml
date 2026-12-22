@@ -166,7 +166,7 @@
     <string name="whats_new">Ni iki gishya</string>
     <string name="whats_new_version">Niki gishya muri {0}</string>
     <string name="help_voice_examples">“Kurangiza umuhamagaro.”&#10;“Fata ifoto ubu.”&#10;“Fata ifoto mugihe isura yanjye yose iri murwego.”&#10;“Fata ifoto y’ibiri kuri ecran.”&#10;“Mbwira igihe ecran yaka.”&#10;“Shakisha ku rubuga aho nshobora kugura ikintu nk'iki.”</string>
-    <string name="release_notes">Kurinda echo birenze — Ibiganiro byinshi bigenzura&#10;Reba amafaranga asigaye muri Google AI Studio&#10;Reba amafaranga asigaye muri OpenAI Platform</string>
+    <string name="release_notes">Kunoza ubutumwa bwerekanwe mugihe inguzanyo ya Gemini API irangiye. Ububiko bwa JSON bubika amabwiriza atandukanye ya sisitemu ya OpenAI uhereye kumiterere ya Apple.</string>
     <string name="call_message">Ubutumwa</string>
     <string name="call_message_send">Ohereza</string>
     <string name="call_message_error">Ubutumwa ntibushobora koherezwa.</string>

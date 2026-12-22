@@ -3,9 +3,9 @@
 "home.history" = "Taarixu waxtaan";
 "home.settings" = "Jekkal";
 "home.favorites" = "Waxtaan yi ma taamu";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Waxtaan ak Gemini te déglu ay leeral ci coppite yu am solo yi am ci nataalu kamera bi.";
-"home.no_key" = "Njëkkal nga denc sa caabi Gemini API ci Jekkal yi.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Waxtaanal ci saa si ak Gemini 4 Live walla GPT-Live-1.2 te déglu li kamera bi di gis.";
+"home.no_key" = "Dangay njëkka denc caabi API ci Jekkal yi.";
 "settings.api_key" = "Caabi API (Gemini)";
 "settings.save_key" = "Sanc caabi API";
 "settings.key_saved" = "Caabi API denc nañu ko bu baax ci Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Njuumte";
 "call.title" = "Waxtaan";
 "call.start" = "Tambali woote";
-"call.start_hint" = "Dafay boole Gemini ba noppi tàmbali mikro bi ginaaw buñu ko joxee ndigal.";
+"call.start_hint" = "Dafay boole ak model bi nga tànn ba noppi tàmbali mikro bi ginaaw boo ko joxee ndigal.";
 "call.end" = "Jeexal waxtaan wi";
 "call.ended_notice" = "Waxtaan wi jeex.";
 "call.connection_lost_notice" = "Koneksioŋ bi dafa ñàkk.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Tannal baat bi nga jouer sample bi";
 "settings.voice_preview_progress" = "Waajal wala jouer misaal bi. Sudee yegg nañu ci njëgu API, loolu mën na jël lu tollu ci benn simili.";
 "settings.echo_protection" = "Yokkateg aaru ci echo";
-"settings.echo_protection_info" = "Suñu ko tëye, audio mikro bi du yónnee Gemini di jouer. Kon dagg baat bu naturel mënul am.";
+"settings.echo_protection_info" = "Suñu ko tëye, audio mikro bi du yónnee Gemini / GPT di jouer. Kon dagg baat bu naturel mënul am.";
 "settings.gestures_section" = "Gestu";
 "settings.shake_enabled" = "Yëngal loxo ci biir waxtaan";
 "settings.shake_sensitivity" = "Sensitivite yëngal";
@@ -108,7 +108,7 @@
 "settings.billing" = "Saytu sa solde kredi ci Google AI Studio";
 "settings.paste_key" = "Teg butoŋu clipboard";
 "settings.api_key_hint" = "Bindal butoŋu bi te du am benn bayaal wala nga jëfandikoo butoŋu Teg ci clipboard bi. Caabi gi dañu koy denc bu baax ci Keychain su soppali bi jeexee.";
-"settings.key_invalid" = "Bindal ab caabi Gemini API bu baax te du am benn bayaal.";
+"settings.key_invalid" = "Bindal ab caabi API bu baax te du am benn bayaal.";
 "settings.key_clipboard_error" = "Clipboard bi amul caabi API bu baax. Kopieel caabi gi ci Google AI Studio nga jéemaat.";
 "settings.shake_unavailable_macos" = "Gestu yëngal bi amul ludul ci iPhone ak iPad.";
 "settings.data_section" = "Done ak sauvegarde";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Jokkoo ak Gemini am na.";
 "call.state_reconnecting" = "Konektewaat ci Gemini...";
 "call.state_ended" = "Waxtaan wi jeex.";
-"call.microphone_permission_error" = "May mikro bi dugg ci jekkal iOS ngir wax ak Gemini.";
+"call.microphone_permission_error" = "May mikro bi dugg ci Jekkal yi ngir tàmbali waxtaan.";
 "call.media_resumed" = "Dellu ci.";
 "call.media_paused" = "Mikro, kamera ak làmp yi fay.";
 "call.default_name" = "Waxtaan";
@@ -172,7 +172,7 @@
 "openai_api_key" = "Caabi API (OpenAI)";
 "settings.key_use" = "Jëfandikoo caabi bii";
 "call.options" = "Yeneen doxalinu waxtaan";
-"release_notes" = "Aar echo bu gëna mag — Yeneen doxalinu waxtaan\nSaytu saldo leble bi ci Google AI Studio\nSaytu saldo leble bi ci OpenAI Platform";
+"release_notes" = "Yokkateg jëfandikoo lëkkaloo GPT-Live ak jekkal model. Fournisseur bu nekk amna caabi API boppam, jekkal seetlu ak tegtali sistem bi. Yokkateg etiketu VoiceOver ak focus ci tànneefi woote ak jaar-jaaru waxtaan.";
 "welcome.description" = "Waxtaanal ci saa si ak Gemini 4 Live walla GPT-Live-1.2 te déglu li kamera bi di gis.";
 "call.toggle_microphone" = "Tëjal mikro bi / Ubbiwaat mikro bi";
 "call.toggle_camera" = "Taalal kamera bi / Fatt kamera bi";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Gàttalu waxtaan 1";
 "settings.call_shortcut_two" = "Gàttalu waxtaan 2";
 "settings.run_call_shortcut" = "Gàttalu waxtaan";
-"release_notes_ios" = "iPhone, iPad — Gàttalu waxtaan 1, 2";
+"release_notes_ios" = "Tambalil waxtaan ci aplikaasioŋu Gaawaay yi. Yeneen doxalinu waxtaan yi dina ñu ubbi beneen mënu bu am butoŋu Dellu.";
+"settings.model_configuration" = "Modèle yi ak tabb caabi API";
+"settings.default_model" = "Modèle biñ jagleel";
+"settings.additional_model_options" = "Yeneen jekkal";
+"settings.provider_instruction" = "Tegtal sistem ngir %@";
+"settings.provider_reset_instruction" = "Delloo tegtal sistem bi njëkk ngir %@";
+"call.openai_error" = "OpenAI njuumte %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live dafa tass.";
+"call.openai_invalid_response" = "GPT-Live delloo na tontu bu baaxul.";

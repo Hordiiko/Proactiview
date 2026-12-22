@@ -163,7 +163,7 @@
     <string name="whats_new">Yang baru</string>
     <string name="whats_new_version">Yang baru di versi {0}</string>
     <string name="help_voice_examples">“Akhiri panggilan ini.”&#10;“Ambil foto sekarang.”&#10;“Ambil foto saat seluruh wajah saya terlihat.”&#10;“Ambil tangkapan layar.”&#10;“Beri tahu saya saat layar menyala.”&#10;“Cari di internet tempat membeli barang seperti ini.”</string>
-    <string name="release_notes">Perlindungan gema tambahan — Kontrol percakapan lainnya&#10;Periksa saldo kredit di Google AI Studio&#10;Periksa saldo kredit di OpenAI Platform</string>
+    <string name="release_notes">Memperbaiki pesan yang ditampilkan ketika kredit API Gemini habis. Pencadangan JSON mempertahankan instruksi sistem OpenAI yang terpisah dari pengaturan Apple.</string>
     <string name="call_message">Pesan</string>
     <string name="call_message_send">Kirim</string>
     <string name="call_message_error">Pesan tidak dapat dikirim.</string>

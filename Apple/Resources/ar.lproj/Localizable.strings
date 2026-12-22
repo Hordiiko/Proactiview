@@ -8,9 +8,9 @@
 "home.history" = "سجل المحادثات";
 "home.settings" = "الإعدادات";
 "home.favorites" = "المحادثات المفضلة";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "تحدّث مع Gemini ودعه يصف التغييرات المهمة التي تظهر في صورة الكاميرا.";
-"home.no_key" = "أدخل مفتاح Gemini API لبدء محادثة.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "تحدّث مباشرة مع Gemini 4 Live أو GPT-Live-1.2 واستمع إلى وصف ما تلتقطه الكاميرا.";
+"home.no_key" = "احفظ مفتاح API في الإعدادات أولاً.";
 "settings.api_key" = "مفتاح واجهة برمجة التطبيقات (Gemini)";
 "settings.save_key" = "حفظ";
 "settings.key_saved" = "حُفظ مفتاح API بأمان في سلسلة المفاتيح.";
@@ -20,7 +20,7 @@
 "common.error" = "خطأ";
 "call.title" = "محادثة مباشرة";
 "call.start" = "بدء محادثة";
-"call.start_hint" = "بدء محادثة";
+"call.start_hint" = "يتصل بالنموذج المحدد ويبدأ تشغيل الميكروفون بعد منح الإذن.";
 "call.end" = "إنهاء المحادثة";
 "call.ended_notice" = "انتهت المحادثة.";
 "call.connection_lost_notice" = "انقطع الاتصال بـ Gemini. تحقّق من الاتصال بالإنترنت وحاول مرة أخرى.";
@@ -96,7 +96,7 @@
 "settings.voice_choice_hint" = "صوت المساعد";
 "settings.voice_preview_progress" = "جارٍ تحميل الأصوات بلغتك.";
 "settings.echo_protection" = "حماية إضافية من الصدى";
-"settings.echo_protection_info" = "إذا كان Gemini يقاطع نفسه، فعّل هذا الخيار قبل المكالمة التالية. يوقف التطبيق إرسال صوت الميكروفون مؤقتًا أثناء حديث Gemini ويستأنفه بعد انتهاء الحديث.";
+"settings.echo_protection_info" = "إذا كان Gemini / GPT يقاطع نفسه، فعّل هذا الخيار قبل المكالمة التالية. يوقف التطبيق إرسال صوت الميكروفون مؤقتًا أثناء حديث Gemini / GPT ويستأنفه بعد انتهاء الحديث.";
 "settings.gestures_section" = "إيماءة هز الهاتف أثناء المكالمات";
 "settings.shake_enabled" = "إيماءة هز الهاتف أثناء المكالمات";
 "settings.shake_sensitivity" = "حساسية الهز";
@@ -106,7 +106,7 @@
 "settings.billing" = "التحقّق من الرصيد في Google AI Studio";
 "settings.paste_key" = "لصق المفتاح من الحافظة";
 "settings.api_key_hint" = "مفتاح Gemini API";
-"settings.key_invalid" = "أدخل مفتاح Gemini API صالحًا من دون مسافات.";
+"settings.key_invalid" = "أدخل مفتاح API صالحًا بدون مسافات.";
 "settings.key_clipboard_error" = "لا يوجد مفتاح API في الحافظة. انسخ المفتاح من Google AI Studio وحاول مرة أخرى.";
 "settings.shake_unavailable_macos" = "هز الهاتف لإيقاف الميكروفون والكاميرا والإضاءة. هزه مرة أخرى لاستعادتها.";
 "settings.data_section" = "نسخة احتياطية";
@@ -124,7 +124,7 @@
 "call.state_connected" = "تم الاتصال بـ Gemini.";
 "call.state_reconnecting" = "جارٍ إعادة الاتصال بـ Gemini…";
 "call.state_ended" = "انتهت المحادثة.";
-"call.microphone_permission_error" = "اسمح بالوصول إلى الميكروفون في إعدادات iOS للتحدث مع Gemini.";
+"call.microphone_permission_error" = "السماح بالوصول إلى الميكروفون في الإعدادات لبدء محادثة.";
 "call.media_resumed" = "جارٍ الاستئناف.";
 "call.media_paused" = "الميكروفون والكاميرا والإضاءة متوقفة.";
 "call.default_name" = "محادثة";
@@ -191,7 +191,7 @@
 "openai_api_key" = "مفتاح واجهة برمجة التطبيقات (OpenAI)";
 "settings.key_use" = "استخدم هذا المفتاح";
 "call.options" = "المزيد من أدوات التحكم في المحادثة";
-"release_notes" = "حماية إضافية من الصدى — المزيد من أدوات التحكم في المحادثة\nالتحقّق من الرصيد في Google AI Studio\nالتحقّق من الرصيد في OpenAI Platform";
+"release_notes" = "تحسين التعامل مع اتصال GPT-Live وإعدادات النموذج. يتمتع كل مزود بعناصر التحكم في مفتاح واجهة برمجة التطبيقات (API) وإعدادات البحث وتعليمات النظام الخاصة به. تحسين تسميات VoiceOver والتركيز في خيارات الاتصال وسجل المحادثات.";
 "welcome.description" = "تحدّث مباشرة مع Gemini 4 Live أو GPT-Live-1.2 واستمع إلى وصف ما تلتقطه الكاميرا.";
 "call.toggle_microphone" = "كتم صوت الميكروفون / إلغاء كتم صوت الميكروفون";
 "call.toggle_camera" = "تشغيل الكاميرا / إيقاف الكاميرا";
@@ -202,4 +202,12 @@
 "settings.call_shortcut_one" = "اختصار المحادثة 1";
 "settings.call_shortcut_two" = "اختصار المحادثة 2";
 "settings.run_call_shortcut" = "اختصار المحادثة";
-"release_notes_ios" = "iPhone, iPad — اختصار المحادثة 1, 2";
+"release_notes_ios" = "ابدأ محادثة مباشرةً من تطبيق Shortcuts. المزيد من عناصر التحكم في المحادثة تفتح قائمة منفصلة تحتوي على زر الرجوع.";
+"settings.model_configuration" = "النماذج وتكوين مفتاح API";
+"settings.default_model" = "النموذج الافتراضي";
+"settings.additional_model_options" = "إعدادات إضافية";
+"settings.provider_instruction" = "تعليمات النظام لـ %@";
+"settings.provider_reset_instruction" = "استعادة تعليمات النظام الافتراضية لـ %@";
+"call.openai_error" = "خطأ OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "تم قطع اتصال GPT-Live.";
+"call.openai_invalid_response" = "قام GPT-Live بإرجاع استجابة غير صالحة.";

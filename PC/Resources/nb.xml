@@ -166,7 +166,7 @@
     <string name="whats_new">Hva er nytt</string>
     <string name="whats_new_version">Hva er nytt i {0}</string>
     <string name="help_voice_examples">“Avslutt samtalen.”&#10;“Ta et bilde nå.”&#10;“Ta et bilde når hele ansiktet mitt er med i bildet.”&#10;“Ta et skjermbilde.”&#10;“Si fra når skjermen lyser opp.”&#10;“Søk på nettet etter hvor jeg kan kjøpe noe lignende.”</string>
-    <string name="release_notes">Ekstra ekkobeskyttelse — Flere samtalekontroller&#10;Sjekk kredittsaldoen i Google AI Studio&#10;Sjekk kredittsaldoen i OpenAI Platform</string>
+    <string name="release_notes">Forbedret meldingen som vises når Gemini API-kreditter er oppbrukt. JSON-sikkerhetskopier bevarer den separate OpenAI-systeminstruksjonen fra Apple-innstillingene.</string>
     <string name="call_message">Melding</string>
     <string name="call_message_send">Sende</string>
     <string name="call_message_error">Meldingen kunne ikke sendes.</string>

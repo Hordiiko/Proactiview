@@ -3,9 +3,9 @@
 "home.history" = "Decurs da discurs";
 "home.settings" = "Parameters";
 "home.favorites" = "Discurs preferids";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Discurri cun Gemini e vegn a savair dapli davart las midadas signifitgantas dal maletg da la camera.";
-"home.no_key" = "Memorisescha l’emprim Vossa clav Gemini API en ils parameters.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Discurra directamain cun Gemini 4 Live u GPT-Live-1.2 e ta lascha descriver quai che la camera vesa.";
+"home.no_key" = "Memorisescha l’emprim ina clav API en las opziuns.";
 "settings.api_key" = "Clav API (Gemini)";
 "settings.save_key" = "Memorisar la clav API.";
 "settings.key_saved" = "La clav API è vegnida memorisada segiramain en Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Errurs";
 "call.title" = "Discurs";
 "call.start" = "Inoltrar in telefon";
-"call.start_hint" = "As collia cun Gemini ed activescha il microfon suenter che l’autorisaziun è vegnida concedida.";
+"call.start_hint" = "Connectescha cun il model tschernì ed activescha il microfon suenter tia permissiun.";
 "call.end" = "Finir il discurs.";
 "call.ended_notice" = "Terminà il discurs.";
 "call.connection_lost_notice" = "La colliaziun è interrutta.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Tscherna la vusch ed expona l’exempel da quella.";
 "settings.voice_preview_progress" = "Il muster vegn preparà u reproducì. Sche la limitaziun da las ratas per API è cuntanschida, po quai durar circa ina minuta.";
 "settings.echo_protection" = "Ulteriura protecziun da l’eco";
-"settings.echo_protection_info" = "Sche questa funcziun vegn activada, na vegn betg transmess in signal auditiv dal microfon durant la reproducziun da Gemini. L’interrupziun natirala da la lingua n’è alura betg disponibla.";
+"settings.echo_protection_info" = "Sche questa funcziun vegn activada, na vegn betg transmess in signal auditiv dal microfon durant la reproducziun da Gemini / GPT. L’interrupziun natirala da la lingua n’è alura betg disponibla.";
 "settings.gestures_section" = "Gests";
 "settings.shake_enabled" = "In gest, nua ch’ins scurlatta il chau durant in discurs.";
 "settings.shake_sensitivity" = "Sensibladad envers stremblidas";
@@ -108,7 +108,7 @@
 "settings.billing" = "Controllai Voss dabun a Google AI Studio.";
 "settings.paste_key" = "Inserir la clav da l’archiv provisoric.";
 "settings.api_key_hint" = "Endatai la clav senza segn vid u utilisai la funcziun «endatar or da l’archiv intermediar». Questa clav vegn memorisada segiramain en Keychain, uschespert che l’elavuraziun è finida.";
-"settings.key_invalid" = "Endatai ina clav da Gemini API valaivla senza segn vid.";
+"settings.key_invalid" = "Endatescha ina clav API valaivla senza spazis.";
 "settings.key_clipboard_error" = "L’archiv intermediar na cuntegna nagina clav da API valaivla. Copia la clav da Google AI Studio ed empruvai anc ina giada.";
 "settings.shake_unavailable_macos" = "Il gest per scurlattar è disponibel mo sin l’ iPhone e sin l’iPad.";
 "settings.data_section" = "Datas e segirezza da datas";
@@ -126,7 +126,7 @@
 "call.state_connected" = "La colliaziun cun Gemini è vegnida fatga.";
 "call.state_reconnecting" = "La colliaziun cun Gemini vegn restabilida ...";
 "call.state_ended" = "Terminà il discurs.";
-"call.microphone_permission_error" = "Permettai l’access al microfon en ils parameters d’iOS, per che Vus possias discurrer cun Gemini.";
+"call.microphone_permission_error" = "Permetta l’access al microfon en las opziuns per cumenzar ina conversaziun.";
 "call.media_resumed" = "Nus cuntinuain.";
 "call.media_paused" = "Microfon, camera e glisch.";
 "call.default_name" = "Discurs";
@@ -172,7 +172,7 @@
 "openai_api_key" = "Clav API (OpenAI)";
 "settings.key_use" = "Duvrar questa clav";
 "call.options" = "Elements supplementars per diriger il discurs";
-"release_notes" = "Ulteriura protecziun da l’eco — Elements supplementars per diriger il discurs\nControllar il credit da Google AI Studio.\nControllar il credit da OpenAI Platform.";
+"release_notes" = "La connexiun cun GPT-Live e las opziuns dals models èn meglieradas. Mintga purschider ha sias atgnas opziuns per la clav API, la tschertga e l’instrucziun da sistem. Las etichettas ed il focus da VoiceOver èn meglierads en las opziuns ed en l’istorgia da las conversaziuns.";
 "welcome.description" = "Discurra directamain cun Gemini 4 Live u GPT-Live-1.2 e ta lascha descriver quai che la camera vesa.";
 "call.toggle_microphone" = "Deactivar il microfon / Activar il microfon";
 "call.toggle_camera" = "Envidar la camera. / Envidai la camera.";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Scursanida da conversaziun 1";
 "settings.call_shortcut_two" = "Scursanida da conversaziun 2";
 "settings.run_call_shortcut" = "Scursanida da conversaziun";
-"release_notes_ios" = "iPhone, iPad — Scursanida da conversaziun 1, 2";
+"release_notes_ios" = "Cumenzescha ina conversaziun directamain en l’app da scursanidas. Las ulteriuras opziuns da conversaziun s’avran en in menu separà cun in buttun Enavos.";
+"settings.model_configuration" = "Configuraziun dals models e da las clavs API";
+"settings.default_model" = "Model da standard";
+"settings.additional_model_options" = "Ulteriuras opziuns";
+"settings.provider_instruction" = "Instrucziun da sistem per %@";
+"settings.provider_reset_instruction" = "Restabilir l’instrucziun da sistem da standard per %@";
+"call.openai_error" = "OpenAI-Fehler %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live è vegnì separà.";
+"call.openai_invalid_response" = "GPT-Live ha returnà ina resposta nunvalaivla.";

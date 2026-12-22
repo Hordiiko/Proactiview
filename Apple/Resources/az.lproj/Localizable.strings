@@ -3,9 +3,9 @@
 "home.history" = "Söhbət tarixçəsi";
 "home.settings" = "Parametrlər";
 "home.favorites" = "Sevimli söhbətlər";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Gemini ilə danışın və kamera təsvirindəki mənalı dəyişikliklərin təsvirlərini eşidin.";
-"home.no_key" = "Gemini API açarınızı əvvəlcə Parametrlərdə saxlayın.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Gemini 4 Live və ya GPT-Live-1.2 ilə canlı danışın və kameranın gördüklərinin təsvirini dinləyin.";
+"home.no_key" = "Əvvəlcə Parametrlərdə API açarını yadda saxlayın.";
 "settings.api_key" = "API açarı (Gemini)";
 "settings.save_key" = "API açarını yadda saxlayın";
 "settings.key_saved" = "API açarı Keychain-də təhlükəsiz şəkildə saxlanıldı.";
@@ -15,7 +15,7 @@
 "common.error" = "Xəta";
 "call.title" = "Söhbət";
 "call.start" = "Zəngə başlayın";
-"call.start_hint" = "Gemini-ə qoşulur və icazə verildikdən sonra mikrofonu işə salır.";
+"call.start_hint" = "Siz icazə verdikdən sonra seçilmiş modelə qoşulur və mikrofonu işə salır.";
 "call.end" = "Söhbəti bitir";
 "call.ended_notice" = "Söhbət bitdi.";
 "call.connection_lost_notice" = "Bağlantı itdi.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Səsi seçir və onun nümunəsini ifa edir";
 "settings.voice_preview_progress" = "Nümunənin hazırlanması və ya ifası. API tarif limitinə çatsanız, bu, təxminən bir dəqiqə çəkə bilər.";
 "settings.echo_protection" = "Əlavə əks-səda qorunması";
-"settings.echo_protection_info" = "Aktiv edildikdə, Gemini oxuduqda mikrofon səsi göndərilmir. Təbii səs kəsilməsi bundan sonra mümkün deyil.";
+"settings.echo_protection_info" = "Aktiv edildikdə, Gemini / GPT oxuduqda mikrofon səsi göndərilmir. Təbii səs kəsilməsi bundan sonra mümkün deyil.";
 "settings.gestures_section" = "Jestlər";
 "settings.shake_enabled" = "Söhbət zamanı jesti silkələyin";
 "settings.shake_sensitivity" = "Sarsıntı həssaslığı";
@@ -108,7 +108,7 @@
 "settings.billing" = "Google AI Studio-də kredit balansınızı yoxlayın";
 "settings.paste_key" = "Düyməni buferdən yapışdırın";
 "settings.api_key_hint" = "Açarı boşluq qoymadan daxil edin və ya Panodan Yapışdır düyməsini istifadə edin. Redaktə başa çatdıqda açar Keychain-də təhlükəsiz şəkildə saxlanılır.";
-"settings.key_invalid" = "Boşluq olmadan etibarlı Gemini API açarını daxil edin.";
+"settings.key_invalid" = "Boşluq olmadan etibarlı API açarını daxil edin.";
 "settings.key_clipboard_error" = "Mübadilə buferində etibarlı API açarı yoxdur. Açarı Google AI Studio-dən kopyalayın və yenidən cəhd edin.";
 "settings.shake_unavailable_macos" = "Sarsıntı jesti yalnız iPhone və iPad-də mövcuddur.";
 "settings.data_section" = "Məlumat və ehtiyat nüsxə";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Gemini-ə qoşulub.";
 "call.state_reconnecting" = "Gemini-ə yenidən qoşulur...";
 "call.state_ended" = "Söhbət bitdi.";
-"call.microphone_permission_error" = "Gemini ilə danışmaq üçün iOS ayarlarında mikrofona girişə icazə verin.";
+"call.microphone_permission_error" = "Söhbətə başlamaq üçün Parametrlərdə mikrofona girişə icazə verin.";
 "call.media_resumed" = "Davam edilir.";
 "call.media_paused" = "Mikrofon, kamera və işıqlar sönür.";
 "call.default_name" = "Söhbət";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API açarı (OpenAI)";
 "settings.key_use" = "Bu açardan istifadə et";
 "call.options" = "Daha çox söhbət nəzarəti";
-"release_notes" = "Əlavə əks-səda qorunması — Daha çox söhbət nəzarəti\nGoogle AI Studio-də kredit balansını yoxlayın\nOpenAI Platform-də kredit balansını yoxlayın";
+"release_notes" = "Təkmilləşdirilmiş GPT-Live əlaqə idarəsi və model parametrləri. Hər bir provayderin öz API açarı idarələri, axtarış parametrləri və sistem təlimatları var. Təkmilləşdirilmiş VoiceOver etiketləri və diqqəti zəng seçimlərində və söhbət tarixçəsində cəmləyin.";
 "welcome.description" = "Gemini 4 Live və ya GPT-Live-1.2 ilə canlı danışın və kameranın gördüklərinin təsvirini dinləyin.";
 "call.toggle_microphone" = "Mikrofonu susdur / Mikrofonun səsini açın";
 "call.toggle_camera" = "Kameranı yandırın / Kameranı söndürün";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Söhbət qısayolu 1";
 "settings.call_shortcut_two" = "Söhbət qısayolu 2";
 "settings.run_call_shortcut" = "Söhbət qısayolu";
-"release_notes_ios" = "iPhone, iPad — Söhbət qısayolu 1, 2";
+"release_notes_ios" = "Söhbətə birbaşa Qısayollar tətbiqindən başlayın. Daha çox danışıq nəzarəti Geri düyməsi ilə ayrıca menyu açır.";
+"settings.model_configuration" = "Modellər və API açarının konfiqurasiyası";
+"settings.default_model" = "Defolt model";
+"settings.additional_model_options" = "Əlavə parametrlər";
+"settings.provider_instruction" = "%@ üçün sistem təlimatı";
+"settings.provider_reset_instruction" = "%@ üçün standart sistem təlimatını bərpa edin";
+"call.openai_error" = "OpenAI xətası %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live əlaqəsi kəsildi.";
+"call.openai_invalid_response" = "GPT-Live yanlış cavab qaytardı.";

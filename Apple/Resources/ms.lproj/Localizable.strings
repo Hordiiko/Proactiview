@@ -3,9 +3,9 @@
 "home.history" = "Sejarah perbualan";
 "home.settings" = "Tetapan";
 "home.favorites" = "Perbualan kegemaran";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Bercakap dengan Gemini dan dengar penerangan tentang perubahan bermakna dalam imej kamera.";
-"home.no_key" = "Simpan kunci Gemini API anda dalam Tetapan dahulu.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Berbual secara langsung dengan Gemini 4 Live atau GPT-Live-1.2 dan dengar penerangan tentang apa yang dilihat kamera.";
+"home.no_key" = "Simpan kunci API dalam Tetapan dahulu.";
 "settings.api_key" = "Kunci API (Gemini)";
 "settings.save_key" = "Simpan kunci API";
 "settings.key_saved" = "Kunci API telah disimpan dengan selamat dalam Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Ralat";
 "call.title" = "Perbualan";
 "call.start" = "Mulakan panggilan";
-"call.start_hint" = "Menyambung ke Gemini dan memulakan mikrofon selepas kebenaran diberikan.";
+"call.start_hint" = "Menyambung kepada model yang dipilih dan memulakan mikrofon selepas anda memberikan kebenaran.";
 "call.end" = "Tamatkan perbualan";
 "call.ended_notice" = "Perbualan tamat.";
 "call.connection_lost_notice" = "Sambungan terputus.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Memilih suara dan memainkan sampelnya";
 "settings.voice_preview_progress" = "Menyediakan atau memainkan sampel. Jika had kadar API dicapai, ini mungkin mengambil masa kira-kira seminit.";
 "settings.echo_protection" = "Perlindungan gema tambahan";
-"settings.echo_protection_info" = "Apabila didayakan, audio mikrofon tidak dihantar semasa Gemini dimainkan. Gangguan suara semula jadi tidak tersedia.";
+"settings.echo_protection_info" = "Apabila didayakan, audio mikrofon tidak dihantar semasa Gemini / GPT dimainkan. Gangguan suara semula jadi tidak tersedia.";
 "settings.gestures_section" = "Gerak isyarat";
 "settings.shake_enabled" = "Goncang isyarat semasa perbualan";
 "settings.shake_sensitivity" = "Sensitiviti goncang";
@@ -108,7 +108,7 @@
 "settings.billing" = "Semak baki kredit anda dalam Google AI Studio";
 "settings.paste_key" = "Tampal kekunci dari papan keratan";
 "settings.api_key_hint" = "Masukkan kekunci tanpa ruang atau gunakan kekunci Tampal daripada butang papan keratan. Kunci disimpan dengan selamat dalam Keychain apabila pengeditan tamat.";
-"settings.key_invalid" = "Masukkan kunci Gemini API yang sah tanpa ruang.";
+"settings.key_invalid" = "Masukkan kunci API yang sah tanpa ruang.";
 "settings.key_clipboard_error" = "Papan keratan tidak mengandungi kunci API yang sah. Salin kekunci daripada Google AI Studio dan cuba lagi.";
 "settings.shake_unavailable_macos" = "Gerak isyarat goncang hanya tersedia pada iPhone dan iPad.";
 "settings.data_section" = "Data dan sandaran";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Disambungkan ke Gemini.";
 "call.state_reconnecting" = "Menyambung semula ke Gemini…";
 "call.state_ended" = "Perbualan tamat.";
-"call.microphone_permission_error" = "Benarkan akses mikrofon dalam tetapan iOS untuk bercakap dengan Gemini.";
+"call.microphone_permission_error" = "Benarkan akses mikrofon dalam Tetapan untuk memulakan perbualan.";
 "call.media_resumed" = "Menyambung semula.";
 "call.media_paused" = "Mikrofon, kamera dan lampu padam.";
 "call.default_name" = "Perbualan";
@@ -172,7 +172,7 @@
 "openai_api_key" = "Kunci API (OpenAI)";
 "settings.key_use" = "Gunakan kunci ini";
 "call.options" = "Lebih banyak kawalan perbualan";
-"release_notes" = "Perlindungan gema tambahan — Lebih banyak kawalan perbualan\nSemak baki kredit dalam Google AI Studio\nSemak baki kredit dalam OpenAI Platform";
+"release_notes" = "Pengendalian sambungan GPT-Live yang dipertingkatkan dan tetapan model. Setiap pembekal mempunyai kawalan kunci API sendiri, tetapan carian dan arahan sistem. Label VoiceOver dipertingkatkan dan fokus dalam pilihan panggilan dan sejarah perbualan.";
 "welcome.description" = "Berbual secara langsung dengan Gemini 4 Live atau GPT-Live-1.2 dan dengar penerangan tentang apa yang dilihat kamera.";
 "call.toggle_microphone" = "Redam mikrofon / Nyahredam mikrofon";
 "call.toggle_camera" = "Hidupkan kamera / Matikan kamera";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Pintasan perbualan 1";
 "settings.call_shortcut_two" = "Pintasan perbualan 2";
 "settings.run_call_shortcut" = "Pintasan perbualan";
-"release_notes_ios" = "iPhone, iPad — Pintasan perbualan 1, 2";
+"release_notes_ios" = "Mulakan perbualan terus daripada apl Pintasan. Lebih banyak kawalan perbualan membuka menu berasingan dengan butang Kembali.";
+"settings.model_configuration" = "Model dan konfigurasi kunci API";
+"settings.default_model" = "Model lalai";
+"settings.additional_model_options" = "Tetapan tambahan";
+"settings.provider_instruction" = "Arahan sistem untuk %@";
+"settings.provider_reset_instruction" = "Pulihkan arahan sistem lalai untuk %@";
+"call.openai_error" = "Ralat OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live terputus sambungan.";
+"call.openai_invalid_response" = "GPT-Live mengembalikan respons yang tidak sah.";

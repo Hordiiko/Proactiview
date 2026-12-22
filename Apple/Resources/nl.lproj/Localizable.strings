@@ -3,9 +3,9 @@
 "home.history" = "Gespreksgeschiedenis";
 "home.settings" = "Instellingen";
 "home.favorites" = "Favoriete gesprekken";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Praat met Gemini en hoor beschrijvingen van betekenisvolle veranderingen in het camerabeeld.";
-"home.no_key" = "Sla eerst uw Gemini API-sleutel op in Instellingen.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Praat live met Gemini 4 Live of GPT-Live-1.2 en hoor beschrijvingen van wat de camera ziet.";
+"home.no_key" = "Sla eerst een API-sleutel op in Instellingen.";
 "settings.api_key" = "API-sleutel (Gemini)";
 "settings.save_key" = "Bewaar de API-sleutel";
 "settings.key_saved" = "De API-sleutel is veilig opgeslagen in Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Fout";
 "call.title" = "Gesprek";
 "call.start" = "Bel starten";
-"call.start_hint" = "Maakt verbinding met Gemini en start de microfoon nadat toestemming is verleend.";
+"call.start_hint" = "Maakt verbinding met het geselecteerde model en start de microfoon nadat u toestemming heeft gegeven.";
 "call.end" = "Beëindig het gesprek";
 "call.ended_notice" = "Gesprek beëindigd.";
 "call.connection_lost_notice" = "Verbinding verbroken.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Selecteert de stem en speelt de sample af";
 "settings.voice_preview_progress" = "De sample voorbereiden of afspelen. Als de API-snelheidslimiet wordt bereikt, kan dit ongeveer een minuut duren.";
 "settings.echo_protection" = "Extra echobescherming";
-"settings.echo_protection_info" = "Indien ingeschakeld, wordt er geen microfoonaudio verzonden terwijl de Gemini afspeelt. Natuurlijke stemonderbreking is dan niet beschikbaar.";
+"settings.echo_protection_info" = "Indien ingeschakeld, wordt er geen microfoonaudio verzonden terwijl de Gemini / GPT afspeelt. Natuurlijke stemonderbreking is dan niet beschikbaar.";
 "settings.gestures_section" = "Gebaren";
 "settings.shake_enabled" = "Schudgebaar tijdens een gesprek";
 "settings.shake_sensitivity" = "Schudgevoeligheid";
@@ -108,7 +108,7 @@
 "settings.billing" = "Controleer uw tegoed in Google AI Studio";
 "settings.paste_key" = "Plak de sleutel vanaf het klembord";
 "settings.api_key_hint" = "Voer de sleutel in zonder spaties of gebruik de knop Plak sleutel vanaf klembord. De sleutel wordt veilig opgeslagen in Keychain wanneer het bewerken eindigt.";
-"settings.key_invalid" = "Voer een geldige Gemini API-sleutel in, zonder spaties.";
+"settings.key_invalid" = "Voer een geldige API-sleutel in, zonder spaties.";
 "settings.key_clipboard_error" = "Het klembord bevat geen geldige API-sleutel. Kopieer de sleutel van Google AI Studio en probeer het opnieuw.";
 "settings.shake_unavailable_macos" = "Het schudgebaar is alleen beschikbaar op iPhone en iPad.";
 "settings.data_section" = "Gegevens en back-up";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Aangesloten op Gemini.";
 "call.state_reconnecting" = "Opnieuw verbinding maken met Gemini…";
 "call.state_ended" = "Gesprek beëindigd.";
-"call.microphone_permission_error" = "Sta microfoontoegang toe in de iOS-instellingen om met Gemini te praten.";
+"call.microphone_permission_error" = "Sta microfoontoegang toe in Instellingen om een ​​gesprek te starten.";
 "call.media_resumed" = "Hervatten.";
 "call.media_paused" = "Microfoon, camera en lichten uit.";
 "call.default_name" = "Gesprek";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API-sleutel (OpenAI)";
 "settings.key_use" = "Deze sleutel gebruiken";
 "call.options" = "Meer gespreksbediening";
-"release_notes" = "Extra echobescherming — Meer gespreksbediening\nControleer het kredietsaldo in Google AI Studio\nControleer het kredietsaldo in OpenAI Platform";
+"release_notes" = "Verbeterde GPT-Live-verbindingsafhandeling en modelinstellingen. Elke provider heeft zijn eigen API-sleutelbediening, zoekinstellingen en systeeminstructie. Verbeterde VoiceOver-labels en focus in de belopties en gespreksgeschiedenis.";
 "welcome.description" = "Praat live met Gemini 4 Live of GPT-Live-1.2 en hoor beschrijvingen van wat de camera ziet.";
 "call.toggle_microphone" = "Microfoon dempen / Microfoon weer inschakelen";
 "call.toggle_camera" = "Zet de camera aan / Schakel de camera uit";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Gesprekssnelkoppeling 1";
 "settings.call_shortcut_two" = "Gesprekssnelkoppeling 2";
 "settings.run_call_shortcut" = "Gesprekssnelkoppeling";
-"release_notes_ios" = "iPhone, iPad — Gesprekssnelkoppeling 1, 2";
+"release_notes_ios" = "Start een gesprek rechtstreeks vanuit de Shortcuts-app. Meer gespreksopties openen een apart menu met een Terug-knop.";
+"settings.model_configuration" = "Modellen en API-sleutelconfiguratie";
+"settings.default_model" = "Standaardmodel";
+"settings.additional_model_options" = "Aanvullende instellingen";
+"settings.provider_instruction" = "Systeeminstructie voor %@";
+"settings.provider_reset_instruction" = "Herstel de standaardsysteeminstructie voor %@";
+"call.openai_error" = "OpenAI-fout %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live ontkoppeld.";
+"call.openai_invalid_response" = "GPT-Live heeft een ongeldig antwoord geretourneerd.";

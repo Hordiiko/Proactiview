@@ -3,9 +3,9 @@
 "home.history" = "היסטוריית שיחות";
 "home.settings" = "הגדרות";
 "home.favorites" = "שיחות אהובות";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "דבר עם Gemini ושמע תיאורים של שינויים משמעותיים בתמונת המצלמה.";
-"home.no_key" = "שמור תחילה את מפתח Gemini API בהגדרות.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "שוחחו בזמן אמת עם Gemini 4 Live או GPT-Live-1.2 והאזינו לתיאורים של מה שהמצלמה רואה.";
+"home.no_key" = "שמור מפתח API בהגדרות תחילה.";
 "settings.api_key" = "מפתח API (Gemini)";
 "settings.save_key" = "שמור מפתח API";
 "settings.key_saved" = "מפתח API נשמר בצורה מאובטחת ב-Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "שגיאה";
 "call.title" = "שִׂיחָה";
 "call.start" = "התחל שיחה";
-"call.start_hint" = "מתחבר ל-Gemini ומפעיל את המיקרופון לאחר מתן ההרשאה.";
+"call.start_hint" = "מתחבר לדגם הנבחר ומתחיל את המיקרופון לאחר מתן הרשאה.";
 "call.end" = "סיים שיחה";
 "call.ended_notice" = "השיחה הסתיימה.";
 "call.connection_lost_notice" = "החיבור אבד.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "בוחר את הקול ומשמיע את הדגימה שלו";
 "settings.voice_preview_progress" = "הכנה או השמעה של הדוגמה. אם תגיע למגבלת הקצב API, הדבר עשוי להימשך כדקה.";
 "settings.echo_protection" = "הגנת הד נוספת";
-"settings.echo_protection_info" = "כאשר מופעל, אודיו של המיקרופון לא נשלח בזמן ש-Gemini פועל. הפסקת קול טבעית אינה זמינה.";
+"settings.echo_protection_info" = "כאשר מופעל, אודיו של המיקרופון לא נשלח בזמן ש-Gemini / GPT פועל. הפסקת קול טבעית אינה זמינה.";
 "settings.gestures_section" = "מחוות";
 "settings.shake_enabled" = "תנועות תנועה במהלך שיחה";
 "settings.shake_sensitivity" = "לנער רגישות";
@@ -108,7 +108,7 @@
 "settings.billing" = "בדוק את יתרת האשראי שלך ב-Google AI Studio";
 "settings.paste_key" = "הדבק מקש מהלוח";
 "settings.api_key_hint" = "הזן את המקש ללא רווחים או השתמש בלחצן הדבק מהלוח. המפתח נשמר בצורה מאובטחת ב-Keychain עם סיום העריכה.";
-"settings.key_invalid" = "הזן מפתח Gemini API חוקי ללא רווחים.";
+"settings.key_invalid" = "הזן מפתח API חוקי ללא רווחים.";
 "settings.key_clipboard_error" = "הלוח אינו מכיל מפתח API חוקי. העתק את המפתח מ-Google AI Studio ונסה שוב.";
 "settings.shake_unavailable_macos" = "תנועת הניעור זמינה רק באייפון ובאייפד.";
 "settings.data_section" = "נתונים וגיבוי";
@@ -126,7 +126,7 @@
 "call.state_connected" = "מחובר ל-Gemini.";
 "call.state_reconnecting" = "מתחבר מחדש ל-Gemini...";
 "call.state_ended" = "השיחה הסתיימה.";
-"call.microphone_permission_error" = "אפשר גישה למיקרופון בהגדרות iOS כדי לדבר אל Gemini.";
+"call.microphone_permission_error" = "אפשר גישה למיקרופון בהגדרות כדי להתחיל שיחה.";
 "call.media_resumed" = "מתחדש.";
 "call.media_paused" = "מיקרופון, מצלמה ואורות כבויים.";
 "call.default_name" = "שִׂיחָה";
@@ -172,7 +172,7 @@
 "openai_api_key" = "מפתח API (OpenAI)";
 "settings.key_use" = "שימוש במפתח הזה";
 "call.options" = "יותר בקרות שיחה";
-"release_notes" = "הגנת הד נוסף — יותר בקרות שיחה\nבדוק את יתרת האשראי ב-Google AI Studio\nבדוק את יתרת האשראי ב-OpenAI Platform";
+"release_notes" = "טיפול משופר בחיבור GPT-Live והגדרות הדגם. לכל ספק יש בקרי מפתח API משלו, הגדרת חיפוש והוראת מערכת. תוויות VoiceOver משופרות והתמקדות באפשרויות השיחות ובהיסטוריית השיחות.";
 "welcome.description" = "שוחחו בזמן אמת עם Gemini 4 Live או GPT-Live-1.2 והאזינו לתיאורים של מה שהמצלמה רואה.";
 "call.toggle_microphone" = "השתקת מיקרופון / בטל השתקת המיקרופון";
 "call.toggle_camera" = "הפעל את המצלמה / כבה את המצלמה";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "קיצור דרך לשיחה 1";
 "settings.call_shortcut_two" = "קיצור דרך לשיחה 2";
 "settings.run_call_shortcut" = "קיצור דרך לשיחה";
-"release_notes_ios" = "iPhone, iPad — קיצור דרך לשיחה 1, 2";
+"release_notes_ios" = "התחל שיחה ישירות מאפליקציית קיצורי הדרך. פקדי שיחה נוספים פותחים תפריט נפרד עם לחצן 'הקודם'.";
+"settings.model_configuration" = "מודלים ותצורת מפתח API";
+"settings.default_model" = "דגם ברירת מחדל";
+"settings.additional_model_options" = "הגדרות נוספות";
+"settings.provider_instruction" = "הוראת מערכת עבור %@";
+"settings.provider_reset_instruction" = "שחזר את הוראת המערכת המוגדרת כברירת מחדל עבור %@";
+"call.openai_error" = "שגיאת OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live מנותק.";
+"call.openai_invalid_response" = "GPT-Live החזיר תגובה לא חוקית.";

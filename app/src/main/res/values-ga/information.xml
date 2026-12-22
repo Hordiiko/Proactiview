@@ -11,7 +11,7 @@
     <string name="help_voice">Orduithe gutha le linn glao</string>
     <string name="help_voice_examples">“Cuir deireadh leis an nglao seo.”\n“Glac grianghraf anois.”\n\"Glac grianghraf nuair atá m\'aghaidh iomlán sa fhráma.\"\n“Tóg seat scáileáin.”\n\"Inis dom nuair a lasann an scáileán.\"\n“Cuardaigh an gréasán áit ar féidir liom rud éigin mar seo a cheannach.”</string>
     <string name="help_voice_light">“Cuir an flashlight ar siúl.”\n“Múch an flashlight.”</string>
-    <string name="release_notes">Coinnigh an cnaipe chun an fhuaim a ardú brúite — Tóg grianghraf / scléip\nCoinnigh an cnaipe chun an fhuaim a ísliú brúite — Cuir deireadh leis an gcomhrá\n\nCosaint macalla breise — Tuilleadh rialuithe comhrá\nSeiceáil an t-iarmhéid creidmheasa i Google AI Studio\nSeiceáil an t-iarmhéid creidmheasa i OpenAI Platform</string>
+    <string name="release_notes">Feabhsaíodh an teachtaireacht a thaispeántar nuair a bhíonn creidmheasanna Gemini API ídithe. Caomhnaíonn cúltacaí JSON an teagasc córais OpenAI ar leithligh ó shocruithe Apple.</string>
     <string name="call_message_open">Scríobh teachtaireacht</string>
     <string name="call_message">Teachtaireacht chuig Gemini</string>
     <string name="call_message_send">Seol</string>

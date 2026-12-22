@@ -3,9 +3,9 @@
 "home.history" = "Զրույցի պատմություն";
 "home.settings" = "Կարգավորումներ";
 "home.favorites" = "Սիրված խոսակցություններ";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Խոսեք Gemini-ի հետ և լսեք տեսախցիկի պատկերի իմաստալից փոփոխությունների նկարագրությունները:";
-"home.no_key" = "Պահպանեք ձեր Gemini API բանալին նախ Կարգավորումներում:";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Ուղիղ զրուցեք Gemini 4 Live-ի կամ GPT-Live-1.2-ի հետ և լսեք, թե ինչ է տեսնում տեսախցիկը։";
+"home.no_key" = "Սկզբում պահեք API բանալի Կարգավորումներում:";
 "settings.api_key" = "API բանալի (Gemini)";
 "settings.save_key" = "Պահպանեք API բանալին";
 "settings.key_saved" = "API բանալին ապահով պահվել է Keychain-ում:";
@@ -15,7 +15,7 @@
 "common.error" = "Սխալ";
 "call.title" = "Զրույց";
 "call.start" = "Սկսել զանգը";
-"call.start_hint" = "Միանում է Gemini-ին և թույլտվություն ստանալուց հետո գործարկում է խոսափողը:";
+"call.start_hint" = "Միանում է ընտրված մոդելին և թույլտվություն տալուց հետո միանում է խոսափողը:";
 "call.end" = "Ավարտել զրույցը";
 "call.ended_notice" = "Զրույցն ավարտվեց.";
 "call.connection_lost_notice" = "Կապը կորել է:";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Ընտրում է ձայնը և նվագարկում դրա նմուշը";
 "settings.voice_preview_progress" = "Նմուշի պատրաստում կամ նվագարկում: Եթե ​​API տոկոսադրույքի սահմանաչափը լրացված է, դա կարող է տևել մոտ մեկ րոպե:";
 "settings.echo_protection" = "Լրացուցիչ արձագանքային պաշտպանություն";
-"settings.echo_protection_info" = "Երբ միացված է, խոսափողի ձայնը չի ուղարկվում Gemini-ի նվագարկման ժամանակ: Ձայնի բնական ընդհատումն այդ դեպքում անհասանելի է:";
+"settings.echo_protection_info" = "Երբ միացված է, խոսափողի ձայնը չի ուղարկվում Gemini / GPT-ի նվագարկման ժամանակ: Ձայնի բնական ընդհատումն այդ դեպքում անհասանելի է:";
 "settings.gestures_section" = "Ժեստեր";
 "settings.shake_enabled" = "Զրույցի ընթացքում թափահարեք ժեստը";
 "settings.shake_sensitivity" = "Թափահարել զգայունությունը";
@@ -108,7 +108,7 @@
 "settings.billing" = "Ստուգեք ձեր վարկային մնացորդը Google AI Studio-ում";
 "settings.paste_key" = "Տեղադրեք ստեղնը clipboard-ից";
 "settings.api_key_hint" = "Մուտքագրեք բանալին առանց բացատների կամ օգտագործեք Կպցնել ստեղնը clipboard-ից: Բանալին ապահով կերպով պահվում է Keychain-ում, երբ խմբագրումն ավարտվում է:";
-"settings.key_invalid" = "Մուտքագրեք վավեր Gemini API բանալի առանց բացատների:";
+"settings.key_invalid" = "Մուտքագրեք վավեր API բանալի առանց բացատների:";
 "settings.key_clipboard_error" = "Clipboard-ը չի պարունակում վավեր API բանալի: Պատճենեք բանալին Google AI Studio-ից և նորից փորձեք:";
 "settings.shake_unavailable_macos" = "Թափահարման ժեստը հասանելի է միայն iPhone-ում և iPad-ում:";
 "settings.data_section" = "Տվյալներ և կրկնօրինակում";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Միացված է Gemini-ին:";
 "call.state_reconnecting" = "Վերամիացում Gemini-ին…";
 "call.state_ended" = "Զրույցն ավարտվեց.";
-"call.microphone_permission_error" = "Թույլատրել խոսափողի մուտքը iOS-ի կարգավորումներում՝ խոսելու Gemini-ի հետ:";
+"call.microphone_permission_error" = "Խոսակցություն սկսելու համար Կարգավորումներում թույլատրեք խոսափողի հասանելիությունը:";
 "call.media_resumed" = "Վերսկսվում է.";
 "call.media_paused" = "Խոսափող, տեսախցիկ և լույսերն անջատված են։";
 "call.default_name" = "Զրույց";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API բանալի (OpenAI)";
 "settings.key_use" = "Օգտագործել այս բանալին";
 "call.options" = "Ավելի շատ խոսակցությունների կառավարում";
-"release_notes" = "Լրացուցիչ արձագանքային պաշտպանություն — Ավելի շատ խոսակցությունների կառավարում\nՍտուգեք վարկային մնացորդը Google AI Studio-ում\nՍտուգեք վարկային մնացորդը OpenAI Platform-ում";
+"release_notes" = "Բարելավված GPT-Live կապի կառավարում և մոդելի կարգավորումներ: Յուրաքանչյուր մատակարար ունի իր սեփական API բանալիների վերահսկումը, որոնման կարգավորումները և համակարգի հրահանգները: Բարելավված VoiceOver պիտակներ և կենտրոնացում զանգերի ընտրանքների և խոսակցությունների պատմության մեջ:";
 "welcome.description" = "Ուղիղ զրուցեք Gemini 4 Live-ի կամ GPT-Live-1.2-ի հետ և լսեք, թե ինչ է տեսնում տեսախցիկը։";
 "call.toggle_microphone" = "Անջատել խոսափողը / Միացնել խոսափողը";
 "call.toggle_camera" = "Միացնել տեսախցիկը / Անջատեք տեսախցիկը";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Զրույցի դյուրանցում 1";
 "settings.call_shortcut_two" = "Զրույցի դյուրանցում 2";
 "settings.run_call_shortcut" = "Զրույցի դյուրանցում";
-"release_notes_ios" = "iPhone, iPad — Զրույցի դյուրանցում 1, 2";
+"release_notes_ios" = "Սկսեք խոսակցություն անմիջապես Դյուրանցումներ հավելվածից: Զրույցի ավելի շատ կառավարներ բացում է առանձին ընտրացանկ՝ «Հետ» կոճակով:";
+"settings.model_configuration" = "Մոդելներ և API բանալիների կազմաձևում";
+"settings.default_model" = "Կանխադրված մոդել";
+"settings.additional_model_options" = "Լրացուցիչ կարգավորումներ";
+"settings.provider_instruction" = "Համակարգի հրահանգ %@-ի համար";
+"settings.provider_reset_instruction" = "Վերականգնել %@-ի կանխադրված համակարգի հրահանգը";
+"call.openai_error" = "OpenAI սխալ %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live-ն անջատված է:";
+"call.openai_invalid_response" = "GPT-Live-ը վերադարձրեց անվավեր պատասխան:";

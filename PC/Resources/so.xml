@@ -166,7 +166,7 @@
     <string name="whats_new">Maxaa cusub</string>
     <string name="whats_new_version">Maxaa ka cusub {0}</string>
     <string name="help_voice_examples">"Dhamee wicitaankan."&#10;"Hadda sawir qaad."&#10;"Sawir ka qaad marka wejigayga oo dhan uu ku dhex jiro qaabka."&#10;“Ka qaad sawir shaashadda.”&#10;"Ii sheeg marka ay shaashadu iftiimiso."&#10;"Ka raadi shabakada meesha aan ka iibsan karo wax sidan oo kale ah."</string>
-    <string name="release_notes">Ilaalinta dhawaaqa dheeraadka ah — Koontaroolada wada hadalka oo badan&#10;Ka hubi hadhaaga deynta Google AI Studio&#10;Ka hubi hadhaaga deynta OpenAI Platform</string>
+    <string name="release_notes">Wanaajiyey fariinta la tusay marka Gemini API credits ay daalan yihiin. Kaydinta JSON waxay ilaalisaa tilmaamaha nidaamka OpenAI ee gaarka ah ee ka imanaya dejinta Apple.</string>
     <string name="call_message">Farriin</string>
     <string name="call_message_send">Dir</string>
     <string name="call_message_error">Fariinta waa la diri waayay</string>

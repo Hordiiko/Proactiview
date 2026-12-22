@@ -1,5 +1,5 @@
-"NSMicrophoneUsageDescription" = "Proactiview এ Gemini ৰ সৈতে ভয়েচ কথোপকথনৰ বাবে মাইক্ৰ'ফোন ব্যৱহাৰ কৰে।";
-"NSCameraUsageDescription" = "Proactiview এ কেমেৰা ব্যৱহাৰ কৰে যাতে Gemini এ আপোনাৰ চৌপাশৰ বৰ্ণনা কৰিব পাৰে।";
+"NSMicrophoneUsageDescription" = "Proactiview এ Gemini / GPT ৰ সৈতে ভয়েচ কথোপকথনৰ বাবে মাইক্ৰ'ফোন ব্যৱহাৰ কৰে।";
+"NSCameraUsageDescription" = "Proactiview এ কেমেৰা ব্যৱহাৰ কৰে যাতে Gemini / GPT এ আপোনাৰ চৌপাশৰ বৰ্ণনা কৰিব পাৰে।";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview এ আপুনি এটা কথোপকথনৰ সময়ত লোৱা ফটোসমূহ Proactiview এলবামত সংৰক্ষণ কৰে।";
-"NSScreenCaptureUsageDescription" = "Proactiview এ আপোনাৰ পৰ্দা Gemini ৰ সৈতে অংশীদাৰী কৰে যাতে আপোনাক এপসমূহ ব্যৱহাৰ কৰাত সহায় কৰে আৰু কি দৃশ্যমান হয় তাক বৰ্ণনা কৰে।";
+"NSScreenCaptureUsageDescription" = "Proactiview এ আপোনাৰ পৰ্দা Gemini / GPT ৰ সৈতে অংশীদাৰী কৰে যাতে আপোনাক এপসমূহ ব্যৱহাৰ কৰাত সহায় কৰে আৰু কি দৃশ্যমান হয় তাক বৰ্ণনা কৰে।";
 "NSPhotoLibraryUsageDescription" = "ধৰা পৰা ছবিসমূহ খোলক";

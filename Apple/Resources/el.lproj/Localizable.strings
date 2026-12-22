@@ -3,9 +3,9 @@
 "home.history" = "Ιστορικό συνομιλίας";
 "home.settings" = "Ρυθμίσεις";
 "home.favorites" = "Αγαπημένες συνομιλίες";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Μιλήστε με τον Gemini και ακούστε περιγραφές σημαντικών αλλαγών στην εικόνα της κάμερας.";
-"home.no_key" = "Αποθηκεύστε πρώτα το κλειδί Gemini API στις Ρυθμίσεις.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Μιλήστε ζωντανά με το Gemini 4 Live ή το GPT-Live-1.2 και ακούστε περιγραφές για όσα βλέπει η κάμερα.";
+"home.no_key" = "Αποθηκεύστε πρώτα ένα κλειδί API στις Ρυθμίσεις.";
 "settings.api_key" = "Κλειδί API (Gemini)";
 "settings.save_key" = "Αποθήκευση κλειδιού API";
 "settings.key_saved" = "Το κλειδί API αποθηκεύτηκε με ασφάλεια στο Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Σφάλμα";
 "call.title" = "Συνομιλία";
 "call.start" = "Έναρξη κλήσης";
-"call.start_hint" = "Συνδέεται στο Gemini και ξεκινά το μικρόφωνο μετά τη χορήγηση άδειας.";
+"call.start_hint" = "Συνδέεται στο επιλεγμένο μοντέλο και ξεκινά το μικρόφωνο αφού χορηγήσετε την άδεια.";
 "call.end" = "Τέλος συνομιλίας";
 "call.ended_notice" = "Η συνομιλία τελείωσε.";
 "call.connection_lost_notice" = "Η σύνδεση χάθηκε.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Επιλέγει τη φωνή και παίζει το δείγμα της";
 "settings.voice_preview_progress" = "Προετοιμασία ή αναπαραγωγή του δείγματος. Εάν επιτευχθεί το όριο ρυθμού API, αυτό μπορεί να διαρκέσει περίπου ένα λεπτό.";
 "settings.echo_protection" = "Πρόσθετη προστασία ηχούς";
-"settings.echo_protection_info" = "Όταν είναι ενεργοποιημένο, ο ήχος του μικροφώνου δεν αποστέλλεται κατά την αναπαραγωγή του Gemini. Τότε η φυσική διακοπή φωνής δεν είναι διαθέσιμη.";
+"settings.echo_protection_info" = "Όταν είναι ενεργοποιημένο, ο ήχος του μικροφώνου δεν αποστέλλεται κατά την αναπαραγωγή του Gemini / GPT. Τότε η φυσική διακοπή φωνής δεν είναι διαθέσιμη.";
 "settings.gestures_section" = "Χειρονομίες";
 "settings.shake_enabled" = "Κουνήστε χειρονομία κατά τη διάρκεια μιας συνομιλίας";
 "settings.shake_sensitivity" = "Κουνήστε την ευαισθησία";
@@ -108,7 +108,7 @@
 "settings.billing" = "Ελέγξτε το πιστωτικό σας υπόλοιπο στο Google AI Studio";
 "settings.paste_key" = "Επικόλληση κλειδιού από το πρόχειρο";
 "settings.api_key_hint" = "Εισαγάγετε το κλειδί χωρίς κενά ή χρησιμοποιήστε το κουμπί Επικόλληση κλειδιού από το πρόχειρο. Το κλειδί αποθηκεύεται με ασφάλεια στο Keychain όταν τελειώνει η επεξεργασία.";
-"settings.key_invalid" = "Εισαγάγετε ένα έγκυρο κλειδί Gemini API χωρίς κενά.";
+"settings.key_invalid" = "Εισαγάγετε ένα έγκυρο κλειδί API χωρίς κενά.";
 "settings.key_clipboard_error" = "Το πρόχειρο δεν περιέχει έγκυρο κλειδί API. Αντιγράψτε το κλειδί από το Google AI Studio και δοκιμάστε ξανά.";
 "settings.shake_unavailable_macos" = "Η κίνηση ανακίνησης είναι διαθέσιμη μόνο σε iPhone και iPad.";
 "settings.data_section" = "Δεδομένα και αντίγραφα ασφαλείας";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Συνδέθηκε στο Gemini.";
 "call.state_reconnecting" = "Επανασύνδεση στο Gemini…";
 "call.state_ended" = "Η συνομιλία τελείωσε.";
-"call.microphone_permission_error" = "Επιτρέψτε την πρόσβαση στο μικρόφωνο στις ρυθμίσεις iOS για ομιλία στο Gemini.";
+"call.microphone_permission_error" = "Επιτρέψτε την πρόσβαση στο μικρόφωνο στις Ρυθμίσεις για την έναρξη μιας συνομιλίας.";
 "call.media_resumed" = "Συνέχιση.";
 "call.media_paused" = "Μικρόφωνο, κάμερα και φώτα σβηστά.";
 "call.default_name" = "Συνομιλία";
@@ -172,7 +172,7 @@
 "openai_api_key" = "Κλειδί API (OpenAI)";
 "settings.key_use" = "Χρήση αυτού του κλειδιού";
 "call.options" = "Περισσότερα στοιχεία ελέγχου συνομιλίας";
-"release_notes" = "Επιπλέον προστασία ηχούς — Περισσότερα στοιχεία ελέγχου συνομιλίας\nΕλέγξτε το πιστωτικό υπόλοιπο στο Google AI Studio\nΕλέγξτε το πιστωτικό υπόλοιπο στο OpenAI Platform";
+"release_notes" = "Βελτιωμένος χειρισμός σύνδεσης GPT-Live και ρυθμίσεις μοντέλου. Κάθε πάροχος έχει τα δικά του στοιχεία ελέγχου κλειδιού API, τη ρύθμιση αναζήτησης και τις οδηγίες συστήματος. Βελτιωμένες ετικέτες VoiceOver και εστίαση στις επιλογές κλήσεων και στο ιστορικό συνομιλιών.";
 "welcome.description" = "Μιλήστε ζωντανά με το Gemini 4 Live ή το GPT-Live-1.2 και ακούστε περιγραφές για όσα βλέπει η κάμερα.";
 "call.toggle_microphone" = "Σίγαση μικροφώνου / Κατάργηση σίγασης μικροφώνου";
 "call.toggle_camera" = "Ενεργοποιήστε την κάμερα / Απενεργοποιήστε την κάμερα";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Συντόμευση συνομιλίας 1";
 "settings.call_shortcut_two" = "Συντόμευση συνομιλίας 2";
 "settings.run_call_shortcut" = "Συντόμευση συνομιλίας";
-"release_notes_ios" = "iPhone, iPad — Συντόμευση συνομιλίας 1, 2";
+"release_notes_ios" = "Ξεκινήστε μια συνομιλία απευθείας από την εφαρμογή Συντομεύσεις. Περισσότερα στοιχεία ελέγχου συνομιλίας ανοίγει ένα ξεχωριστό μενού με ένα κουμπί Πίσω.";
+"settings.model_configuration" = "Μοντέλα και διαμόρφωση κλειδιού API";
+"settings.default_model" = "Προεπιλεγμένο μοντέλο";
+"settings.additional_model_options" = "Πρόσθετες ρυθμίσεις";
+"settings.provider_instruction" = "Οδηγίες συστήματος για %@";
+"settings.provider_reset_instruction" = "Επαναφέρετε την προεπιλεγμένη οδηγία συστήματος για το %@";
+"call.openai_error" = "Σφάλμα OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "Το GPT-Live αποσυνδέθηκε.";
+"call.openai_invalid_response" = "Το GPT-Live επέστρεψε μια μη έγκυρη απάντηση.";

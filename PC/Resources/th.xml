@@ -166,7 +166,7 @@
     <string name="whats_new">มีอะไรใหม่</string>
     <string name="whats_new_version">มีอะไรใหม่ใน {0}</string>
     <string name="help_voice_examples">“วางสายนี้”&#10;“ถ่ายรูปตอนนี้เลย”&#10;“ถ่ายภาพโดยที่ใบหน้าของฉันอยู่ในกรอบทั้งหมด”&#10;“จับภาพหน้าจอ”&#10;“บอกฉันเมื่อหน้าจอสว่างขึ้น”&#10;“ค้นหาเว็บว่าฉันสามารถซื้อของแบบนี้ได้ที่ไหน”</string>
-    <string name="release_notes">ป้องกันเสียงสะท้อนเพิ่มเติม — การควบคุมการสนทนาเพิ่มเติม&#10;ตรวจสอบยอดเครดิตใน Google AI Studio&#10;ตรวจสอบยอดเครดิตใน OpenAI Platform</string>
+    <string name="release_notes">ปรับปรุงข้อความที่แสดงเมื่อเครดิต Gemini API หมดลง การสำรองข้อมูล JSON จะรักษาคำสั่งระบบ OpenAI แยกต่างหากจากการตั้งค่าของ Apple</string>
     <string name="call_message">ข้อความ</string>
     <string name="call_message_send">ส่ง</string>
     <string name="call_message_error">ไม่สามารถส่งข้อความได้</string>

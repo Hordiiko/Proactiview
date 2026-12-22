@@ -163,7 +163,7 @@
     <string name="whats_new">Co nowego</string>
     <string name="whats_new_version">Co nowego w wersji {0}</string>
     <string name="help_voice_examples">„Zakończ rozmowę”.&#10;„Zrób zdjęcie teraz”.&#10;„Zrób zdjęcie, gdy cała moja twarz będzie w kadrze”.&#10;„Zrób zrzut ekranu”.&#10;„Daj znać, kiedy ekran się rozjaśni”.&#10;„Zobacz w internecie, gdzie mogę kupić coś takiego”.</string>
-    <string name="release_notes">Obok wypełnionych pól kluczy API znajdziesz linki do salda Gemini i OpenAI. Dodatkową ochronę przed echem możesz przełączyć w trakcie rozmowy. Ekran główny przedstawia oba modele.</string>
+    <string name="release_notes">Poprawiono komunikat o wyczerpaniu kredytów Gemini. Kopia JSON zachowuje osobną instrukcję dla OpenAI ustawioną na urządzeniu Apple.</string>
     <string name="call_message">Wiadomość</string>
     <string name="call_message_send">Wyślij</string>
     <string name="call_message_error">Nie udało się wysłać wiadomości.</string>

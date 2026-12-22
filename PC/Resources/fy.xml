@@ -166,7 +166,7 @@
     <string name="whats_new">Wat is nij</string>
     <string name="whats_new_version">Wat is nij yn {0}</string>
     <string name="help_voice_examples">"Beëinigje dizze oprop."&#10;"Nim in foto no."&#10;"Nim in foto as myn hiele gesicht yn it frame is."&#10;"Nim in skermôfbylding."&#10;"Fertel my as it skerm opljochtet."&#10;"Sykje op it web wêr't ik sa'n ding kin keapje."</string>
-    <string name="release_notes">Ekstra echo beskerming — Mear konversaasjekontrôles&#10;Kontrolearje kredytbalâns yn Google AI Studio&#10;Kontrolearje kredytbalâns yn OpenAI Platform</string>
+    <string name="release_notes">Ferbettere it berjocht werjûn as Gemini API-credits binne útput. JSON-backups behâlde de aparte OpenAI-systeemynstruksje fan Apple-ynstellingen.</string>
     <string name="call_message">Berjocht</string>
     <string name="call_message_send">Stjoere</string>
     <string name="call_message_error">It berjocht koe net ferstjoerd wurde.</string>

@@ -166,7 +166,7 @@
     <string name="whats_new">Yeni nə var</string>
     <string name="whats_new_version">{0}-də yeniliklər</string>
     <string name="help_voice_examples">"Bu zəngi bitir."&#10;"İndi şəkil çəkdirin."&#10;“Üzümün hər yeri kadrda görünəndə şəkil çək.”&#10;"Skrinşot çəkin."&#10;"Ekran işıqlananda mənə deyin."&#10;"Belə bir şey ala biləcəyim yer üçün internetdə axtarın."</string>
-    <string name="release_notes">Əlavə əks-səda qorunması — Daha çox söhbət nəzarəti&#10;Google AI Studio-də kredit balansını yoxlayın&#10;OpenAI Platform-də kredit balansını yoxlayın</string>
+    <string name="release_notes">Gemini API kreditləri tükəndikdə göstərilən mesaj təkmilləşdirildi. JSON ehtiyat nüsxələri Apple parametrlərindən ayrıca OpenAI sistem təlimatını qoruyur.</string>
     <string name="call_message">Mesaj</string>
     <string name="call_message_send">Göndər</string>
     <string name="call_message_error">Mesaj göndərilə bilmədi.</string>

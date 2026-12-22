@@ -1,5 +1,5 @@
-"NSMicrophoneUsageDescription" = "Proactiview ใช้ไมโครโฟนสำหรับการสนทนาด้วยเสียงกับ Gemini";
-"NSCameraUsageDescription" = "Proactiview ใช้กล้องเพื่อให้ Gemini สามารถอธิบายสภาพแวดล้อมของคุณได้";
+"NSMicrophoneUsageDescription" = "Proactiview ใช้ไมโครโฟนสำหรับการสนทนาด้วยเสียงกับ Gemini / GPT";
+"NSCameraUsageDescription" = "Proactiview ใช้กล้องเพื่อให้ Gemini / GPT สามารถอธิบายสภาพแวดล้อมของคุณได้";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview จะบันทึกรูปภาพที่คุณถ่ายระหว่างการสนทนาลงในอัลบั้ม Proactiview";
-"NSScreenCaptureUsageDescription" = "Proactiview แชร์หน้าจอของคุณกับ Gemini เพื่อช่วยคุณใช้แอปและอธิบายสิ่งที่มองเห็นได้";
+"NSScreenCaptureUsageDescription" = "Proactiview แชร์หน้าจอของคุณกับ Gemini / GPT เพื่อช่วยคุณใช้แอปและอธิบายสิ่งที่มองเห็นได้";
 "NSPhotoLibraryUsageDescription" = "เปิดภาพที่ถ่ายไว้";

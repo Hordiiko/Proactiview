@@ -11,7 +11,7 @@
     <string name="help_voice">Glasovne komande tokom poziva</string>
     <string name="help_voice_examples">\"Završi ovaj poziv.\"\n“Uslikaj sada.”\n“Fotografiraj kada mi je cijelo lice u kadru.”\n\"Napravi snimak ekrana.\"\n\"Reci mi kada se ekran upali.\"\n“Potražite na webu gdje mogu kupiti ovako nešto.”</string>
     <string name="help_voice_light">\"Upali baterijsku lampu.\"\n\"Ugasi baterijsku lampu.\"</string>
-    <string name="release_notes">Zadržite dugme za pojačavanje zvuka — Fotografiraj / screenshot\nZadržite dugme za stišavanje zvuka — Završi razgovor\n\nDodatna zaštita od eha — Više kontrola razgovora\nProvjerite stanje kredita u Google AI Studio\nProvjerite stanje kredita u OpenAI Platform</string>
+    <string name="release_notes">Poboljšana poruka koja se prikazuje kada su Gemini API krediti iscrpljeni. JSON sigurnosne kopije čuvaju odvojene OpenAI sistemske instrukcije od Apple postavki.</string>
     <string name="call_message_open">Napišite poruku</string>
     <string name="call_message">Poruka za Gemini</string>
     <string name="call_message_send">Pošalji</string>

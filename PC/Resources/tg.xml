@@ -166,7 +166,7 @@
     <string name="whats_new">Чӣ чизи нав</string>
     <string name="whats_new_version">Дар {0} чӣ нав аст</string>
     <string name="help_voice_examples">"Ин зангро хотима диҳед."&#10;"Ҳозир акс гиред."&#10;"Вақте ки тамоми чеҳраи ман дар чаҳорчӯба аст, акс гиред."&#10;"Скриншот гиред."&#10;"Ба ман бигӯед, ки экран кай фурӯзон мешавад."&#10;"Дар веб ҷустуҷӯ кунед, ки аз куҷо ман метавонам чунин чизе бихарам."</string>
-    <string name="release_notes">Муҳофизати иловагӣ — Назорати бештари сӯҳбат&#10;Тавозуни қарзро дар Google AI Studio тафтиш кунед&#10;Тавозуни қарзро дар OpenAI Platform тафтиш кунед</string>
+    <string name="release_notes">Паёмеро, ки ҳангоми тамом шудани кредитҳои API Gemini нишон дода мешавад, беҳтар карда шуд. Нусхаҳои эҳтиётии JSON дастури системаи алоҳидаи OpenAI-ро аз танзимоти Apple нигоҳ медоранд.</string>
     <string name="call_message">Паём</string>
     <string name="call_message_send">Ирсол</string>
     <string name="call_message_error">Паём фиристода нашуд.</string>

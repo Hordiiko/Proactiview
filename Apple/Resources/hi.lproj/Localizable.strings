@@ -8,9 +8,9 @@
 "home.history" = "बातचीत का इतिहास";
 "home.settings" = "सेटिंग";
 "home.favorites" = "पसंदीदा बातचीत";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Gemini से बात करें और कैमरे के दृश्य में होने वाले ज़रूरी बदलावों का वर्णन सुनें।";
-"home.no_key" = "बातचीत शुरू करने के लिए Gemini API कुंजी डालें।";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Gemini 4 Live या GPT-Live-1.2 से लाइव बात करें और सुनें कि कैमरे में क्या दिख रहा है।";
+"home.no_key" = "पहले सेटिंग्स में एक एपीआई कुंजी सहेजें।";
 "settings.api_key" = "API कुंजी (Gemini)";
 "settings.save_key" = "सहेजें";
 "settings.key_saved" = "API कुंजी सुरक्षित रूप से कीचेन में सहेजी गई।";
@@ -20,7 +20,7 @@
 "common.error" = "त्रुटि";
 "call.title" = "लाइव बातचीत";
 "call.start" = "बातचीत शुरू करें";
-"call.start_hint" = "बातचीत शुरू करें";
+"call.start_hint" = "चयनित मॉडल से कनेक्ट होता है और आपकी अनुमति देने के बाद माइक्रोफ़ोन प्रारंभ करता है।";
 "call.end" = "बातचीत समाप्त करें";
 "call.ended_notice" = "बातचीत समाप्त हो गई।";
 "call.connection_lost_notice" = "Gemini से कनेक्शन टूट गया। इंटरनेट कनेक्शन जाँचें और फिर कोशिश करें।";
@@ -96,7 +96,7 @@
 "settings.voice_choice_hint" = "असिस्टेंट की आवाज़";
 "settings.voice_preview_progress" = "आपकी भाषा की आवाज़ें लोड हो रही हैं।";
 "settings.echo_protection" = "गूँज से अतिरिक्त सुरक्षा";
-"settings.echo_protection_info" = "अगर Gemini बार-बार खुद की बात काटता है, तो अगली कॉल के लिए इसे चालू करें। Gemini के बोलते समय ऐप माइक्रोफ़ोन की आवाज़ भेजना रोकता है और बोलना खत्म होने पर फिर शुरू करता है।";
+"settings.echo_protection_info" = "अगर Gemini / GPT बार-बार खुद की बात काटता है, तो अगली कॉल के लिए इसे चालू करें। Gemini / GPT के बोलते समय ऐप माइक्रोफ़ोन की आवाज़ भेजना रोकता है और बोलना खत्म होने पर फिर शुरू करता है।";
 "settings.gestures_section" = "कॉल के दौरान फ़ोन हिलाने का जेस्चर";
 "settings.shake_enabled" = "कॉल के दौरान फ़ोन हिलाने का जेस्चर";
 "settings.shake_sensitivity" = "हिलाने की संवेदनशीलता";
@@ -106,7 +106,7 @@
 "settings.billing" = "Google AI Studio में बचा क्रेडिट देखें";
 "settings.paste_key" = "क्लिपबोर्ड से कुंजी चिपकाएँ";
 "settings.api_key_hint" = "Gemini API कुंजी";
-"settings.key_invalid" = "खाली जगहों के बिना मान्य Gemini API कुंजी डालें।";
+"settings.key_invalid" = "रिक्त स्थान के बिना एक वैध एपीआई कुंजी दर्ज करें।";
 "settings.key_clipboard_error" = "क्लिपबोर्ड में कोई API कुंजी नहीं है। Google AI Studio से कुंजी कॉपी करें और फिर कोशिश करें।";
 "settings.shake_unavailable_macos" = "माइक्रोफ़ोन, कैमरा और लाइट बंद करने के लिए फ़ोन हिलाएँ। वापस चालू करने के लिए फिर हिलाएँ।";
 "settings.data_section" = "डेटा बैकअप";
@@ -124,7 +124,7 @@
 "call.state_connected" = "Gemini से कनेक्ट हो गया।";
 "call.state_reconnecting" = "Gemini से फिर कनेक्ट हो रहा है…";
 "call.state_ended" = "बातचीत समाप्त हो गई।";
-"call.microphone_permission_error" = "Gemini से बात करने के लिए iOS सेटिंग में माइक्रोफ़ोन की अनुमति दें।";
+"call.microphone_permission_error" = "बातचीत शुरू करने के लिए सेटिंग्स में माइक्रोफ़ोन एक्सेस की अनुमति दें।";
 "call.media_resumed" = "फिर से शुरू हो रहा है।";
 "call.media_paused" = "माइक्रोफ़ोन, कैमरा और लाइट बंद हैं।";
 "call.default_name" = "बातचीत";
@@ -191,7 +191,7 @@
 "openai_api_key" = "API कुंजी (OpenAI)";
 "settings.key_use" = "इस कुंजी का इस्तेमाल करें";
 "call.options" = "बातचीत के और नियंत्रण";
-"release_notes" = "गूँज से अतिरिक्त सुरक्षा — बातचीत के और नियंत्रण\nGoogle AI Studio में बचा क्रेडिट देखें\nOpenAI Platform में बचा क्रेडिट देखें";
+"release_notes" = "बेहतर जीपीटी-लाइव कनेक्शन प्रबंधन और मॉडल सेटिंग्स। प्रत्येक प्रदाता के पास अपने स्वयं के एपीआई कुंजी नियंत्रण, खोज सेटिंग और सिस्टम निर्देश होते हैं। बेहतर वॉयसओवर लेबल और कॉल विकल्पों और वार्तालाप इतिहास पर फोकस।";
 "welcome.description" = "Gemini 4 Live या GPT-Live-1.2 से लाइव बात करें और सुनें कि कैमरे में क्या दिख रहा है।";
 "call.toggle_microphone" = "माइक्रोफ़ोन म्यूट करें / माइक्रोफ़ोन अनम्यूट करें";
 "call.toggle_camera" = "कैमरा चालू करें / कैमरा बंद करें";
@@ -202,4 +202,12 @@
 "settings.call_shortcut_one" = "बातचीत का शॉर्टकट 1";
 "settings.call_shortcut_two" = "बातचीत का शॉर्टकट 2";
 "settings.run_call_shortcut" = "बातचीत का शॉर्टकट";
-"release_notes_ios" = "iPhone, iPad — बातचीत का शॉर्टकट 1, 2";
+"release_notes_ios" = "शॉर्टकट ऐप से सीधे बातचीत शुरू करें। अधिक वार्तालाप नियंत्रण बैक बटन के साथ एक अलग मेनू खोलता है।";
+"settings.model_configuration" = "मॉडल और एपीआई कुंजी विन्यास";
+"settings.default_model" = "डिफ़ॉल्ट मॉडल";
+"settings.additional_model_options" = "अतिरिक्त सेटिंग्स";
+"settings.provider_instruction" = "%@ के लिए सिस्टम निर्देश";
+"settings.provider_reset_instruction" = "%@ के लिए डिफ़ॉल्ट सिस्टम निर्देश बहाल करें";
+"call.openai_error" = "OpenAI त्रुटि %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live डिस्कनेक्ट हो गया।";
+"call.openai_invalid_response" = "GPT-Live ने एक अमान्य प्रतिक्रिया दी।";

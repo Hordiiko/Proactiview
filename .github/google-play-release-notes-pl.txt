@@ -1,1 +1,1 @@
-Podczas rozmowy przytrzymaj przycisk zwiększania głośności, aby zapisać zdjęcie lub zrzut udostępnianego ekranu. Przytrzymaj przycisk zmniejszania głośności, aby się rozłączyć. Oba skróty można zmienić w Ustawieniach. Ochrona przed echem jest dostępna w opcjach rozmowy. Linki do salda Gemini i OpenAI znajdują się obok wypełnionych pól kluczy API.
+Poprawiono komunikat o wyczerpaniu kredytów Gemini i układ ekranu głównego. Kopie JSON zachowują osobną instrukcję dla OpenAI ustawioną na urządzeniu Apple.

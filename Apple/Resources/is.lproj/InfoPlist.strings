@@ -1,5 +1,5 @@
-"NSMicrophoneUsageDescription" = "Proactiview notar hljóðnemann fyrir raddsamtöl við Gemini.";
-"NSCameraUsageDescription" = "Proactiview notar myndavélina svo Gemini geti lýst umhverfi þínu.";
+"NSMicrophoneUsageDescription" = "Proactiview notar hljóðnemann fyrir raddsamtöl við Gemini / GPT.";
+"NSCameraUsageDescription" = "Proactiview notar myndavélina svo Gemini / GPT geti lýst umhverfi þínu.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview vistar myndirnar sem þú tekur í samtali í Proactiview albúmið.";
-"NSScreenCaptureUsageDescription" = "Proactiview deilir skjánum þínum með Gemini til að hjálpa þér að nota forrit og lýsa því sem er sýnilegt.";
+"NSScreenCaptureUsageDescription" = "Proactiview deilir skjánum þínum með Gemini / GPT til að hjálpa þér að nota forrit og lýsa því sem er sýnilegt.";
 "NSPhotoLibraryUsageDescription" = "Opnaðu teknar myndir";

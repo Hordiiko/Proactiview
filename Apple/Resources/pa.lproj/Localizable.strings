@@ -3,9 +3,9 @@
 "home.history" = "ਗੱਲਬਾਤ ਦਾ ਇਤਿਹਾਸ";
 "home.settings" = "ਸੈਟਿੰਗਾਂ";
 "home.favorites" = "ਮਨਪਸੰਦ ਗੱਲਬਾਤ";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Gemini ਨਾਲ ਗੱਲ ਕਰੋ ਅਤੇ ਕੈਮਰਾ ਚਿੱਤਰ ਵਿੱਚ ਅਰਥਪੂਰਨ ਤਬਦੀਲੀਆਂ ਦੇ ਵਰਣਨ ਸੁਣੋ।";
-"home.no_key" = "ਪਹਿਲਾਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਆਪਣੀ Gemini API ਕੁੰਜੀ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰੋ।";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Gemini 4 Live ਜਾਂ GPT-Live-1.2 ਨਾਲ ਲਾਈਵ ਗੱਲ ਕਰੋ ਅਤੇ ਕੈਮਰੇ ਵਿੱਚ ਦਿਸ ਰਹੇ ਦ੍ਰਿਸ਼ ਦਾ ਵੇਰਵਾ ਸੁਣੋ।";
+"home.no_key" = "ਪਹਿਲਾਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਇੱਕ API ਕੁੰਜੀ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰੋ।";
 "settings.api_key" = "API ਕੁੰਜੀ (Gemini)";
 "settings.save_key" = "API ਕੁੰਜੀ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰੋ";
 "settings.key_saved" = "API ਕੁੰਜੀ Keychain ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਰੂਪ ਨਾਲ ਸੁਰੱਖਿਅਤ ਕੀਤੀ ਗਈ ਸੀ।";
@@ -15,7 +15,7 @@
 "common.error" = "ਗਲਤੀ";
 "call.title" = "ਗੱਲਬਾਤ";
 "call.start" = "ਕਾਲ ਸ਼ੁਰੂ ਕਰੋ";
-"call.start_hint" = "Gemini ਨਾਲ ਕਨੈਕਟ ਕਰਦਾ ਹੈ ਅਤੇ ਇਜਾਜ਼ਤ ਮਿਲਣ ਤੋਂ ਬਾਅਦ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਚਾਲੂ ਕਰਦਾ ਹੈ।";
+"call.start_hint" = "ਚੁਣੇ ਗਏ ਮਾਡਲ ਨਾਲ ਜੁੜਦਾ ਹੈ ਅਤੇ ਤੁਹਾਡੇ ਵੱਲੋਂ ਇਜਾਜ਼ਤ ਦੇਣ ਤੋਂ ਬਾਅਦ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਚਾਲੂ ਕਰਦਾ ਹੈ।";
 "call.end" = "ਗੱਲਬਾਤ ਸਮਾਪਤ ਕਰੋ";
 "call.ended_notice" = "ਗੱਲਬਾਤ ਸਮਾਪਤ ਹੋਈ।";
 "call.connection_lost_notice" = "ਕਨੈਕਸ਼ਨ ਟੁੱਟ ਗਿਆ।";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "ਆਵਾਜ਼ ਚੁਣਦਾ ਹੈ ਅਤੇ ਇਸਦਾ ਨਮੂਨਾ ਚਲਾਉਂਦਾ ਹੈ";
 "settings.voice_preview_progress" = "ਨਮੂਨਾ ਤਿਆਰ ਕਰਨਾ ਜਾਂ ਖੇਡਣਾ। ਜੇਕਰ API ਦਰ ਸੀਮਾ ਪੂਰੀ ਹੋ ਜਾਂਦੀ ਹੈ, ਤਾਂ ਇਸ ਵਿੱਚ ਲਗਭਗ ਇੱਕ ਮਿੰਟ ਲੱਗ ਸਕਦਾ ਹੈ।";
 "settings.echo_protection" = "ਵਾਧੂ ਈਕੋ ਸੁਰੱਖਿਆ";
-"settings.echo_protection_info" = "ਸਮਰੱਥ ਹੋਣ 'ਤੇ, Gemini ਦੇ ਚੱਲਦੇ ਸਮੇਂ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਆਡੀਓ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ ਹੈ। ਕੁਦਰਤੀ ਵੌਇਸ ਰੁਕਾਵਟ ਤਦ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।";
+"settings.echo_protection_info" = "ਸਮਰੱਥ ਹੋਣ 'ਤੇ, Gemini / GPT ਦੇ ਚੱਲਦੇ ਸਮੇਂ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਆਡੀਓ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ ਹੈ। ਕੁਦਰਤੀ ਵੌਇਸ ਰੁਕਾਵਟ ਤਦ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।";
 "settings.gestures_section" = "ਇਸ਼ਾਰੇ";
 "settings.shake_enabled" = "ਗੱਲਬਾਤ ਦੌਰਾਨ ਸੰਕੇਤ ਹਿਲਾਓ";
 "settings.shake_sensitivity" = "ਹਿਲਾਓ ਸੰਵੇਦਨਸ਼ੀਲਤਾ";
@@ -108,7 +108,7 @@
 "settings.billing" = "Google AI Studio ਵਿੱਚ ਆਪਣੇ ਕ੍ਰੈਡਿਟ ਬੈਲੇਂਸ ਦੀ ਜਾਂਚ ਕਰੋ";
 "settings.paste_key" = "ਕਲਿੱਪਬੋਰਡ ਤੋਂ ਕੁੰਜੀ ਪੇਸਟ ਕਰੋ";
 "settings.api_key_hint" = "ਖਾਲੀ ਥਾਂ ਤੋਂ ਬਿਨਾਂ ਕੁੰਜੀ ਦਰਜ ਕਰੋ ਜਾਂ ਕਲਿੱਪਬੋਰਡ ਬਟਨ ਤੋਂ ਪੇਸਟ ਕੁੰਜੀ ਦੀ ਵਰਤੋਂ ਕਰੋ। ਸੰਪਾਦਨ ਖਤਮ ਹੋਣ 'ਤੇ ਕੁੰਜੀ ਨੂੰ Keychain ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਰੂਪ ਨਾਲ ਸੁਰੱਖਿਅਤ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।";
-"settings.key_invalid" = "ਖਾਲੀ ਥਾਂ ਤੋਂ ਬਿਨਾਂ ਇੱਕ ਵੈਧ Gemini API ਕੁੰਜੀ ਦਾਖਲ ਕਰੋ।";
+"settings.key_invalid" = "ਖਾਲੀ ਥਾਂਵਾਂ ਤੋਂ ਬਿਨਾਂ ਇੱਕ ਵੈਧ API ਕੁੰਜੀ ਦਰਜ ਕਰੋ।";
 "settings.key_clipboard_error" = "ਕਲਿੱਪਬੋਰਡ ਵਿੱਚ ਇੱਕ ਵੈਧ API ਕੁੰਜੀ ਨਹੀਂ ਹੈ। Google AI Studio ਤੋਂ ਕੁੰਜੀ ਨੂੰ ਕਾਪੀ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।";
 "settings.shake_unavailable_macos" = "ਸ਼ੇਕ ਸੰਕੇਤ ਸਿਰਫ਼ iPhone ਅਤੇ iPad 'ਤੇ ਉਪਲਬਧ ਹੈ।";
 "settings.data_section" = "ਡਾਟਾ ਅਤੇ ਬੈਕਅੱਪ";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Gemini ਨਾਲ ਕਨੈਕਟ ਕੀਤਾ ਗਿਆ।";
 "call.state_reconnecting" = "Gemini ਨਾਲ ਮੁੜ ਕਨੈਕਟ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ...";
 "call.state_ended" = "ਗੱਲਬਾਤ ਸਮਾਪਤ ਹੋਈ।";
-"call.microphone_permission_error" = "Gemini ਨਾਲ ਗੱਲ ਕਰਨ ਲਈ iOS ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਪਹੁੰਚ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ।";
+"call.microphone_permission_error" = "ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਪਹੁੰਚ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ।";
 "call.media_resumed" = "ਮੁੜ ਸ਼ੁਰੂ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ।";
 "call.media_paused" = "ਮਾਈਕ੍ਰੋਫ਼ੋਨ, ਕੈਮਰਾ ਅਤੇ ਲਾਈਟਾਂ ਬੰਦ।";
 "call.default_name" = "ਗੱਲਬਾਤ";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API ਕੁੰਜੀ (OpenAI)";
 "settings.key_use" = "ਇਹ ਕੁੰਜੀ ਵਰਤੋ";
 "call.options" = "ਹੋਰ ਗੱਲਬਾਤ ਕੰਟਰੋਲ";
-"release_notes" = "ਵਾਧੂ ਈਕੋ ਸੁਰੱਖਿਆ — ਹੋਰ ਗੱਲਬਾਤ ਕੰਟਰੋਲ\nGoogle AI Studio ਵਿੱਚ ਕ੍ਰੈਡਿਟ ਬਕਾਇਆ ਚੈੱਕ ਕਰੋ\nOpenAI Platform ਵਿੱਚ ਕ੍ਰੈਡਿਟ ਬਕਾਇਆ ਚੈੱਕ ਕਰੋ";
+"release_notes" = "ਸੁਧਾਰਿਆ ਗਿਆ GPT-ਲਾਈਵ ਕਨੈਕਸ਼ਨ ਹੈਂਡਲਿੰਗ ਅਤੇ ਮਾਡਲ ਸੈਟਿੰਗਾਂ। ਹਰੇਕ ਪ੍ਰਦਾਤਾ ਦੇ ਆਪਣੇ API ਕੁੰਜੀ ਨਿਯੰਤਰਣ, ਖੋਜ ਸੈਟਿੰਗ, ਅਤੇ ਸਿਸਟਮ ਨਿਰਦੇਸ਼ ਹੁੰਦੇ ਹਨ। ਕਾਲ ਵਿਕਲਪਾਂ ਅਤੇ ਗੱਲਬਾਤ ਇਤਿਹਾਸ ਵਿੱਚ ਵੌਇਸਓਵਰ ਲੇਬਲ ਅਤੇ ਫੋਕਸ ਵਿੱਚ ਸੁਧਾਰ ਕੀਤਾ ਗਿਆ ਹੈ।";
 "welcome.description" = "Gemini 4 Live ਜਾਂ GPT-Live-1.2 ਨਾਲ ਲਾਈਵ ਗੱਲ ਕਰੋ ਅਤੇ ਕੈਮਰੇ ਵਿੱਚ ਦਿਸ ਰਹੇ ਦ੍ਰਿਸ਼ ਦਾ ਵੇਰਵਾ ਸੁਣੋ।";
 "call.toggle_microphone" = "ਮਾਈਕਰੋਫੋਨ ਮਿਊਟ ਕਰੋ / ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਅਣਮਿਊਟ ਕਰੋ";
 "call.toggle_camera" = "ਕੈਮਰਾ ਚਾਲੂ ਕਰੋ / ਕੈਮਰਾ ਬੰਦ ਕਰੋ";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "ਗੱਲਬਾਤ ਦਾ ਸ਼ਾਰਟਕੱਟ 1";
 "settings.call_shortcut_two" = "ਗੱਲਬਾਤ ਦਾ ਸ਼ਾਰਟਕੱਟ 2";
 "settings.run_call_shortcut" = "ਗੱਲਬਾਤ ਦਾ ਸ਼ਾਰਟਕੱਟ";
-"release_notes_ios" = "iPhone, iPad — ਗੱਲਬਾਤ ਦਾ ਸ਼ਾਰਟਕੱਟ 1, 2";
+"release_notes_ios" = "ਸ਼ਾਰਟਕੱਟ ਐਪ ਤੋਂ ਸਿੱਧਾ ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰੋ। ਵਧੇਰੇ ਗੱਲਬਾਤ ਨਿਯੰਤਰਣ ਇੱਕ ਬੈਕ ਬਟਨ ਨਾਲ ਇੱਕ ਵੱਖਰਾ ਮੀਨੂ ਖੋਲ੍ਹਦਾ ਹੈ।";
+"settings.model_configuration" = "ਮਾਡਲ ਅਤੇ API ਕੁੰਜੀ ਸੰਰਚਨਾ";
+"settings.default_model" = "ਪੂਰਵ-ਨਿਰਧਾਰਤ ਮਾਡਲ";
+"settings.additional_model_options" = "ਵਧੀਕ ਸੈਟਿੰਗਾਂ";
+"settings.provider_instruction" = "%@ ਲਈ ਸਿਸਟਮ ਨਿਰਦੇਸ਼";
+"settings.provider_reset_instruction" = "%@ ਲਈ ਪੂਰਵ-ਨਿਰਧਾਰਤ ਸਿਸਟਮ ਹਦਾਇਤਾਂ ਨੂੰ ਰੀਸਟੋਰ ਕਰੋ";
+"call.openai_error" = "OpenAI ਗਲਤੀ %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live ਡਿਸਕਨੈਕਟ ਕੀਤਾ ਗਿਆ।";
+"call.openai_invalid_response" = "GPT-Live ਨੇ ਇੱਕ ਅਵੈਧ ਜਵਾਬ ਵਾਪਸ ਕੀਤਾ।";

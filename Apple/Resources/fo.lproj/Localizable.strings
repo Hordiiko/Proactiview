@@ -3,9 +3,9 @@
 "home.history" = "Samrøðusøga";
 "home.settings" = "Innstillingar";
 "home.favorites" = "Yndis samrøður";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Tosa við Gemini og hoyr lýsingar av týðandi broytingum í myndatólsmyndini.";
-"home.no_key" = "Goym tín Gemini API lykil í Innstillingum fyrst.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Tosa beinleiðis við Gemini 4 Live ella GPT-Live-1.2 og hoyr lýsingar av tí, sum myndatólið sær.";
+"home.no_key" = "Goym ein API lykil í Innstillingum fyrst.";
 "settings.api_key" = "API lykil (Gemini)";
 "settings.save_key" = "Goym API lykilin";
 "settings.key_saved" = "API lykilin varð trygt goymdur í Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Feilur";
 "call.title" = "Samrøða";
 "call.start" = "Byrja samrøðuna";
-"call.start_hint" = "Setur samband við Gemini og byrjar mikrofonina eftir at loyvi er givið.";
+"call.start_hint" = "Setur samband við valda modellið og setur mikrofonina í gongd, eftir at tú hevur givið loyvi.";
 "call.end" = "Enda samrøðuna";
 "call.ended_notice" = "Samrøðan endaði.";
 "call.connection_lost_notice" = "Sambandið er mist.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Velur røddina og spælir sýnið hjá henni .";
 "settings.voice_preview_progress" = "At fyrireika ella spæla sýnið. Um API rentumarkið er nátt, kann hetta taka umleið ein minutt.";
 "settings.echo_protection" = "Eyka ekkoverja";
-"settings.echo_protection_info" = "Tá tað er virkið, verður mikrofonljóð ikki sent, meðan Gemini spælir. Natúrligt røddaravbjóðing er tá ikki tøkt.";
+"settings.echo_protection_info" = "Tá tað er virkið, verður mikrofonljóð ikki sent, meðan Gemini / GPT spælir. Natúrligt røddaravbjóðing er tá ikki tøkt.";
 "settings.gestures_section" = "Bendingar";
 "settings.shake_enabled" = "Rista bending undir samrøðu.";
 "settings.shake_sensitivity" = "Ristingarviðkvæmi";
@@ -108,7 +108,7 @@
 "settings.billing" = "Kanna tína kredittsaldu í Google AI Studio .";
 "settings.paste_key" = "Líma lykil inn frá útklippiborði";
 "settings.api_key_hint" = "Skriva lykilin uttan millumrúm ella brúka knøttin Líma lykilin frá útklippiborðinum. Lykilin er trygt goymdur í Keychain tá rættingin endar.";
-"settings.key_invalid" = "Skriva ein gyldugan Gemini API lykil uttan millumrúm.";
+"settings.key_invalid" = "Skriva ein gyldugan API lykil uttan millumrúm.";
 "settings.key_clipboard_error" = "Í útklippiborðinum er ikki ein gyldugur API lykil. Avrita lykilin frá Google AI Studio og royn aftur.";
 "settings.shake_unavailable_macos" = "Ristingarbendingin fæst bert á iPhone og iPad.";
 "settings.data_section" = "Dátur og backup";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Samband við Gemini er fingið.";
 "call.state_reconnecting" = "Endursamband til Gemini...";
 "call.state_ended" = "Samrøðan endaði.";
-"call.microphone_permission_error" = "Loyva mikrofon atgongd í iOS innstillingum fyri at tosa við Gemini.";
+"call.microphone_permission_error" = "Loyva mikrofon atgongd í Innstillingum fyri at byrja eina samrøðu.";
 "call.media_resumed" = "At taka uppaftur.";
 "call.media_paused" = "Mikrofon, myndatól og ljós sløkt.";
 "call.default_name" = "Samrøða";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API lykil (OpenAI)";
 "settings.key_use" = "Brúka henda lykilin";
 "call.options" = "Fleiri samrøðustýringar";
-"release_notes" = "Eyka ekkoverja — Fleiri samrøðustýringar\nKanna kredittsaldu í Google AI Studio .\nKanna kredittsaldu í OpenAI Platform .";
+"release_notes" = "Betrað GPT-Live sambandshandfaring og modellinnstillingar. Hvør veitari hevur sínar egnu API lyklastýringar, leitiinnstillingar og skipanarvegleiðing. Betrað VoiceOver merki og fokus í samrøðumøguleikunum og samrøðusøguni.";
 "welcome.description" = "Tosa beinleiðis við Gemini 4 Live ella GPT-Live-1.2 og hoyr lýsingar av tí, sum myndatólið sær.";
 "call.toggle_microphone" = "Sløkk mikrofonina / Tendra mikrofonina aftur";
 "call.toggle_camera" = "Tendra myndatólið / Sløkk myndatólið";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Samrøðusnarvegur 1";
 "settings.call_shortcut_two" = "Samrøðusnarvegur 2";
 "settings.run_call_shortcut" = "Samrøðusnarvegur";
-"release_notes_ios" = "iPhone, iPad — Samrøðusnarvegur 1, 2";
+"release_notes_ios" = "Byrja eina samrøðu beinleiðis frá snarvegir appini. Fleiri samrøðustýringar lata upp eina serstaka valmynd við einum Aftur-knøtti.";
+"settings.model_configuration" = "Modell og API lykla uppseting";
+"settings.default_model" = "Forsett modell";
+"settings.additional_model_options" = "Eyka innstillingar";
+"settings.provider_instruction" = "Skipanarvegleiðing til %@";
+"settings.provider_reset_instruction" = "Endurstovna sjálvgefnu skipanarvegleiðingina til %@";
+"call.openai_error" = "OpenAI feilur %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live er slitið.";
+"call.openai_invalid_response" = "GPT-Live gav eitt ógyldugt svar aftur.";

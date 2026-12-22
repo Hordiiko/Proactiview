@@ -3,9 +3,9 @@
 "home.history" = "Hisitori ya motlotlo";
 "home.settings" = "Diseting";
 "home.favorites" = "Dipuisano tse ke di ratang";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Bua le Gemini mme o utlwe ditlhaloso tsa diphetogo tse di nang le bokao mo setshwantshong sa khamera.";
-"home.no_key" = "Boloka senotlolo sa gago sa Gemini API mo Diseting pele.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Bua ka tlhamalalo le Gemini 4 Live kgotsa GPT-Live-1.2 mme o reetse tlhaloso ya se khamera e se bonang.";
+"home.no_key" = "Boloka senotlolo sa API mo Diseting pele.";
 "settings.api_key" = "Senotlolo sa API (Gemini)";
 "settings.save_key" = "Boloka senotlolo sa API";
 "settings.key_saved" = "Senotlolo sa API se ne se bolokilwe ka pabalesego mo Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Phoso";
 "call.title" = "Motlotlo";
 "call.start" = "Simolola mogala";
-"call.start_hint" = "E golagana le Gemini mme e simolola maekerofouno morago ga gore tetlelelo e newe.";
+"call.start_hint" = "E golagana le sekao se se tlhophilweng mme e simolole maekerofouno morago ga gore o neele tetlelelo.";
 "call.end" = "Khutlisa motlotlo";
 "call.ended_notice" = "Motlotlo o ne wa fela.";
 "call.connection_lost_notice" = "Kgolagano e latlhegile.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Tlhopha lentswe le go tshameka sekao sa lone";
 "settings.voice_preview_progress" = "Go baakanyetsa kgotsa go tshameka sampole. Fa tekanyetso ya seelo sa API e fitlhelelwa, seno se ka tsaya mo e ka nnang motsotso.";
 "settings.echo_protection" = "Tshireletso ya tlaleletso ya modumo";
-"settings.echo_protection_info" = "Fa e kgontshitswe, modumo wa maekerofouno ga o romelwe fa Gemini e ntse e tshameka. Go kgaotsa ga lentswe ka tlholego ga go tlhole go le teng.";
+"settings.echo_protection_info" = "Fa e kgontshitswe, modumo wa maekerofouno ga o romelwe fa Gemini / GPT e ntse e tshameka. Go kgaotsa ga lentswe ka tlholego ga go tlhole go le teng.";
 "settings.gestures_section" = "Ditshupo";
 "settings.shake_enabled" = "Go tshikinya ka nako ya motlotlo";
 "settings.shake_sensitivity" = "Bosisi jwa go tshikhinyega";
@@ -108,7 +108,7 @@
 "settings.billing" = "Tlhola balanse ya gago ya sekoloto mo Google AI Studio";
 "settings.paste_key" = "Kgomaretsa senotlolo go tswa mo lebokosong la peeletso";
 "settings.api_key_hint" = "Tsenya konopo kwantle ga diphatlha kgotsa dirisa konopo ya Kgomaretsa go tswa mo lebokosong la peeletso. Senotlolo se bolokilwe ka pabalesego mo Keychain fa go tseleganya go fela.";
-"settings.key_invalid" = "Tsenya senotlolo sa Gemini API se se dirang kwantle ga diphatlha.";
+"settings.key_invalid" = "Tsenya selotlolo sa API se se dirang kwantle ga diphatlha.";
 "settings.key_clipboard_error" = "Boto ya peeletso ga e na senotlolo se se dirang sa API. Kopolola senotlolo go tswa mo Google AI Studio mme o leke gape.";
 "settings.shake_unavailable_macos" = "Boitshupo jwa go tshikinya bo teng fela mo iPhone le iPad.";
 "settings.data_section" = "Tshedimosetso le bekapo";
@@ -126,7 +126,7 @@
 "call.state_connected" = "E golagantswe le Gemini.";
 "call.state_reconnecting" = "Go golagana gape le Gemini...";
 "call.state_ended" = "Motlotlo o ne wa fela.";
-"call.microphone_permission_error" = "Letla phitlhelelo ya maekerofouno mo dipeakanyong tsa iOS go bua le Gemini.";
+"call.microphone_permission_error" = "Letla phitlhelelo ya maekerofouno mo Diseting go simolola motlotlo.";
 "call.media_resumed" = "Go simolola gape.";
 "call.media_paused" = "Maekerofouno, khamera le dipone di timilwe.";
 "call.default_name" = "Motlotlo";
@@ -172,7 +172,7 @@
 "openai_api_key" = "Senotlolo sa API (OpenAI)";
 "settings.key_use" = "Dirisa senotlolo seno";
 "call.options" = "Ditaolo tse dingwe tsa motlotlo";
-"release_notes" = "Tshireletso e e oketsegileng ya modumo — Ditaolo tse dingwe tsa motlotlo\nTlhola balanse ya sekoloto mo Google AI Studio\nTlhola balanse ya sekoloto mo OpenAI Platform";
+"release_notes" = "Go tshwara kgolagano ya GPT-Live go go tokafaditsweng le dipeakanyo tsa sekao. Motlamedi mongwe le mongwe o na le ditaolo tsa gagwe tsa selotlolo sa API, thulaganyo ya patlo, le ditaelo tsa tsamaiso. Dileibole tsa VoiceOver tse di tokafaditsweng le go tsepamisa mogopolo mo dikgethong tsa mogala le mo hisitoring ya motlotlo.";
 "welcome.description" = "Bua ka tlhamalalo le Gemini 4 Live kgotsa GPT-Live-1.2 mme o reetse tlhaloso ya se khamera e se bonang.";
 "call.toggle_microphone" = "Didimatsa maekerofouno / Busetsa modumo wa maekerofouno";
 "call.toggle_camera" = "Tobetsa khamera / Tima khamera";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Tsela e khutshwane ya motlotlo 1";
 "settings.call_shortcut_two" = "Tsela e khutshwane ya motlotlo 2";
 "settings.run_call_shortcut" = "Tsela e khutshwane ya motlotlo";
-"release_notes_ios" = "iPhone, iPad — Tsela e khutshwane ya motlotlo 1, 2";
+"release_notes_ios" = "Simolola motlotlo ka tlhamalalo go tswa mo tirisong ya Dikgaoganyo. Ditaolo tse dingwe tsa motlotlo di bula menyu o o farologaneng ka konopo ya Boela morago.";
+"settings.model_configuration" = "Dimotlolo le thulaganyo ya senotlolo sa API";
+"settings.default_model" = "Sekao sa thulaganyetsoruri";
+"settings.additional_model_options" = "Diseting tsa tlaleletso";
+"settings.provider_instruction" = "Taelo ya tsamaiso ya %@";
+"settings.provider_reset_instruction" = "Busetsa taelo ya tsamaiso ya %@ e e tlwaelegileng";
+"call.openai_error" = "Phoso ya OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live e kgaotswe.";
+"call.openai_invalid_response" = "GPT-Live e busitse karabo e e sa direng.";

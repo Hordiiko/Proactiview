@@ -3,9 +3,9 @@
 "home.history" = "Beszélgetés előzményei";
 "home.settings" = "Beállítások elemre";
 "home.favorites" = "Kedvenc beszélgetések";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Beszéljen a Gemini-vel, és hallgassa meg a kamerakép jelentős változásainak leírását.";
-"home.no_key" = "Először mentse el a Gemini API kulcsot a Beállításokban.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Beszélgess élőben a Gemini 4 Live vagy a GPT-Live-1.2 modellel, és hallgasd meg, mit lát a kamera.";
+"home.no_key" = "Először mentsen el egy API-kulcsot a Beállításokban.";
 "settings.api_key" = "API kulcs (Gemini)";
 "settings.save_key" = "Mentse el a API kulcsot";
 "settings.key_saved" = "A API kulcs biztonságosan el lett mentve a Keychain mappába.";
@@ -15,7 +15,7 @@
 "common.error" = "Hiba";
 "call.title" = "Beszélgetés";
 "call.start" = "Hívás indítása";
-"call.start_hint" = "Csatlakozik a Gemini-hez, és az engedély megadása után elindítja a mikrofont.";
+"call.start_hint" = "Csatlakozik a kiválasztott modellhez, és az engedély megadása után elindítja a mikrofont.";
 "call.end" = "Beszélgetés befejezése";
 "call.ended_notice" = "A beszélgetés véget ért.";
 "call.connection_lost_notice" = "Megszakadt a kapcsolat.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Kiválasztja a hangot, és lejátssza a mintáját";
 "settings.voice_preview_progress" = "A minta előkészítése vagy lejátszása. Ha eléri a API sebességhatárt, ez körülbelül egy percig is eltarthat.";
 "settings.echo_protection" = "Kiegészítő visszhangvédelem";
-"settings.echo_protection_info" = "Ha engedélyezve van, a mikrofon hangját nem küldi el a Gemini lejátszása közben. A természetes hangmegszakítás ekkor nem érhető el.";
+"settings.echo_protection_info" = "Ha engedélyezve van, a mikrofon hangját nem küldi el a Gemini / GPT lejátszása közben. A természetes hangmegszakítás ekkor nem érhető el.";
 "settings.gestures_section" = "Gesztusok";
 "settings.shake_enabled" = "Rázási gesztus beszélgetés közben";
 "settings.shake_sensitivity" = "Rázási érzékenység";
@@ -108,7 +108,7 @@
 "settings.billing" = "Ellenőrizze hitelegyenlegét a Google AI Studio-ben";
 "settings.paste_key" = "Kulcs beillesztése a vágólapról";
 "settings.api_key_hint" = "Írja be a kulcsot szóközök nélkül, vagy használja a Beillesztés a vágólapról gombot. A kulcs biztonságosan mentésre kerül a Keychain fájlba, amikor a szerkesztés véget ér.";
-"settings.key_invalid" = "Adjon meg egy érvényes Gemini API kulcsot szóközök nélkül.";
+"settings.key_invalid" = "Adjon meg egy érvényes API-kulcsot szóközök nélkül.";
 "settings.key_clipboard_error" = "A vágólap nem tartalmaz érvényes API kulcsot. Másolja ki a kulcsot a Google AI Studio-ből, és próbálja újra.";
 "settings.shake_unavailable_macos" = "A rázás gesztus csak iPhone-on és iPaden érhető el.";
 "settings.data_section" = "Adatok és biztonsági mentés";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Csatlakoztatva a Gemini-hez.";
 "call.state_reconnecting" = "Újracsatlakozás a Gemini-hez…";
 "call.state_ended" = "A beszélgetés véget ért.";
-"call.microphone_permission_error" = "Engedélyezze a mikrofon-hozzáférést az iOS beállításaiban, hogy beszéljen a Gemini-vel.";
+"call.microphone_permission_error" = "Beszélgetés indításához engedélyezze a mikrofonhoz való hozzáférést a Beállításokban.";
 "call.media_resumed" = "Folytatás.";
 "call.media_paused" = "Mikrofon, kamera és világítás kikapcsolva.";
 "call.default_name" = "Beszélgetés";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API kulcs (OpenAI)";
 "settings.key_use" = "Kulcs használata";
 "call.options" = "További beszélgetésvezérlők";
-"release_notes" = "Extra visszhangvédelem — További beszélgetésvezérlők\nEllenőrizze a hitelegyenleget a Google AI Studio\nEllenőrizze a hitelegyenleget a OpenAI Platform";
+"release_notes" = "Továbbfejlesztett GPT-Live kapcsolatkezelés és modellbeállítások. Minden szolgáltató saját API-kulcs-vezérlőkkel, keresési beállítással és rendszerutasítással rendelkezik. Továbbfejlesztett VoiceOver-címkék és fókusz a hívási beállításokban és a beszélgetési előzményekben.";
 "welcome.description" = "Beszélgess élőben a Gemini 4 Live vagy a GPT-Live-1.2 modellel, és hallgasd meg, mit lát a kamera.";
 "call.toggle_microphone" = "Mikrofon némítása / Mikrofon némításának feloldása";
 "call.toggle_camera" = "Kapcsolja be a kamerát / Kapcsolja ki a kamerát";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Beszélgetési parancs 1";
 "settings.call_shortcut_two" = "Beszélgetési parancs 2";
 "settings.run_call_shortcut" = "Beszélgetési parancs";
-"release_notes_ios" = "iPhone, iPad — Beszélgetési parancs 1, 2";
+"release_notes_ios" = "Indítson beszélgetést közvetlenül a Parancsikonok alkalmazásból. További beszélgetésvezérlők külön menüt nyitnak meg a Vissza gombbal.";
+"settings.model_configuration" = "Modellek és API-kulcs-konfiguráció";
+"settings.default_model" = "Alapértelmezett modell";
+"settings.additional_model_options" = "További beállítások";
+"settings.provider_instruction" = "Rendszerutasítás a %@ számára";
+"settings.provider_reset_instruction" = "Állítsa vissza a %@ alapértelmezett rendszerutasítását";
+"call.openai_error" = "OpenAI hiba %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live leválasztva.";
+"call.openai_invalid_response" = "A GPT-Live érvénytelen választ adott vissza.";

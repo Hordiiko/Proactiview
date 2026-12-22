@@ -93,6 +93,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private static final String OPEN_AI_VOICE = "openAiVoice";
     private static final String LIVE_PROVIDER = "liveProvider";
     private static final String OPEN_AI_SEARCH = "allowOpenAiSearch";
+    private static final String OPEN_AI_SYSTEM_INSTRUCTION = "openAiSystemInstruction";
     private static final String ECHO_PROTECTION_PREFERENCE = "echo_protection";
     private static final String ALLOW_GOOGLE_SEARCH = "allow_google_search";
     private static final String SETTINGS_MIGRATED = "app_settings_migrated";
@@ -1222,7 +1223,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 preferences.getBoolean(OPEN_AI_SEARCH, false), new PortableBackup.CallShortcuts(
                         CallShortcut.preference(preferences, true).id, CallShortcut.preference(preferences, false).id,
                         preferences.getString(CallShortcut.messageKey(true), ""),
-                        preferences.getString(CallShortcut.messageKey(false), "")));
+                        preferences.getString(CallShortcut.messageKey(false), "")),
+                preferences.getString(OPEN_AI_SYSTEM_INSTRUCTION, null));
     }
 
     private void importBackup(PortableBackup backup) throws Exception {
@@ -1242,6 +1244,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         if (backup.captureNameDateTime() != null) editor.putBoolean(CallPhoto.DATE_PREFERENCE, backup.captureNameDateTime());
         if (backup.allowGoogleSearch() != null) editor.putBoolean(ALLOW_GOOGLE_SEARCH, backup.allowGoogleSearch());
         if (backup.allowOpenAiSearch() != null) editor.putBoolean(OPEN_AI_SEARCH, backup.allowOpenAiSearch());
+        if (backup.openAiSystemInstruction() != null)
+            editor.putString(OPEN_AI_SYSTEM_INSTRUCTION, backup.openAiSystemInstruction());
         if ("openai".equals(backup.liveProvider()) || "gemini".equals(backup.liveProvider()))
             editor.putString(LIVE_PROVIDER, backup.liveProvider());
         if (java.util.Arrays.asList(OpenAiLive.VOICES).contains(backup.openAiVoice()))

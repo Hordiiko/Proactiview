@@ -3,9 +3,9 @@
 "home.history" = "Kasaysayan sa panag-istoryahanay";
 "home.settings" = "Mga setting";
 "home.favorites" = "Paboritong panag-istoryahanay";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Pakigsulti sa Gemini ug paminawa ang mga deskripsyon sa makahuluganon nga mga pagbag-o sa imahe sa camera.";
-"home.no_key" = "I-save una ang imong Gemini API key sa Settings.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Pakigsulti sa Gemini 4 Live o GPT-Live-1.2 sa aktuwal nga oras ug paminawa ang paghulagway sa makita sa kamera.";
+"home.no_key" = "I-save una ang API key sa Settings.";
 "settings.api_key" = "API yawe (Gemini)";
 "settings.save_key" = "I-save ang API nga yawe";
 "settings.key_saved" = "Ang API nga yawe luwas nga gitipigan sa Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Sayop";
 "call.title" = "Pag-istoryahanay";
 "call.start" = "Pagsugod sa pagtawag";
-"call.start_hint" = "Nagkonektar sa Gemini ug gisugdan ang mikropono pagkahuman gihatag ang pagtugot.";
+"call.start_hint" = "Mokonektar sa pinili nga modelo ug magsugod sa mikropono human nimo ihatag ang pagtugot.";
 "call.end" = "Tapusa ang panag-istoryahanay";
 "call.ended_notice" = "Natapos ang panag-istoryahanay.";
 "call.connection_lost_notice" = "Nawala ang koneksyon.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Gipili ang tingog ug gipatugtog ang sample niini";
 "settings.voice_preview_progress" = "Pag-andam o pagdula sa sample. Kung ang API nga limitasyon sa rate maabot, kini mahimong molungtad ug usa ka minuto.";
 "settings.echo_protection" = "Dugang nga proteksyon sa echo";
-"settings.echo_protection_info" = "Kung gipagana, ang audio sa mikropono dili ipadala samtang nagdula ang Gemini. Ang natural nga paghunong sa tingog dili na magamit.";
+"settings.echo_protection_info" = "Kung gipagana, ang audio sa mikropono dili ipadala samtang nagdula ang Gemini / GPT. Ang natural nga paghunong sa tingog dili na magamit.";
 "settings.gestures_section" = "Mga lihok";
 "settings.shake_enabled" = "Pag-uyog nga lihok panahon sa panag-istoryahanay";
 "settings.shake_sensitivity" = "Pagkasensitibo sa pag-uyog";
@@ -108,7 +108,7 @@
 "settings.billing" = "Susiha ang imong balanse sa kredito sa Google AI Studio";
 "settings.paste_key" = "Idikit ang yawe gikan sa clipboard";
 "settings.api_key_hint" = "Pagsulod sa yawe nga walay mga luna o gamita ang Paste key gikan sa clipboard button. Ang yawe luwas nga gitipig sa Keychain kung matapos ang pag-edit.";
-"settings.key_invalid" = "Pagsulod ug balido nga Gemini API nga yawe nga walay mga luna.";
+"settings.key_invalid" = "Pagsulod ug balido nga yawe sa API nga walay mga luna.";
 "settings.key_clipboard_error" = "Ang clipboard walay balido nga API nga yawe. Kopyaha ang yawe gikan sa Google AI Studio ug sulayi pag-usab.";
 "settings.shake_unavailable_macos" = "Ang lihok sa pag-uyog anaa ra sa iPhone ug iPad.";
 "settings.data_section" = "Data ug backup";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Konektado sa Gemini.";
 "call.state_reconnecting" = "Pagkonektar pag-usab sa Gemini…";
 "call.state_ended" = "Natapos ang panag-istoryahanay.";
-"call.microphone_permission_error" = "Tugoti ang pag-access sa mikropono sa mga setting sa iOS aron makasulti sa Gemini.";
+"call.microphone_permission_error" = "Tugoti ang mikropono nga maka-access sa Settings aron makasugod og panag-istoryahanay.";
 "call.media_resumed" = "Nagpadayon.";
 "call.media_paused" = "Gipatay ang mikropono, camera ug suga.";
 "call.default_name" = "Pag-istoryahanay";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API yawe (OpenAI)";
 "settings.key_use" = "Gamita kini nga yawe";
 "call.options" = "Dugang nga kontrol sa panag-istoryahanay";
-"release_notes" = "Dugang nga proteksyon sa echo — Dugang nga kontrol sa panag-istoryahanay\nSusiha ang balanse sa kredito sa Google AI Studio\nSusiha ang balanse sa kredito sa OpenAI Platform";
+"release_notes" = "Gipauswag ang pagdumala sa koneksyon sa GPT-Live ug mga setting sa modelo. Ang matag provider adunay kaugalingong API key controls, search setting, ug system instruction. Gipauswag nga mga label sa VoiceOver ug pag-focus sa mga kapilian sa tawag ug kasaysayan sa panag-istoryahanay.";
 "welcome.description" = "Pakigsulti sa Gemini 4 Live o GPT-Live-1.2 sa aktuwal nga oras ug paminawa ang paghulagway sa makita sa kamera.";
 "call.toggle_microphone" = "Ihilum ang mikropono / I-unmute ang mikropono";
 "call.toggle_camera" = "I-on ang camera / I-off ang camera";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Shortcut sa tawag 1";
 "settings.call_shortcut_two" = "Shortcut sa tawag 2";
 "settings.run_call_shortcut" = "Shortcut sa tawag";
-"release_notes_ios" = "iPhone, iPad — Shortcut sa tawag 1, 2";
+"release_notes_ios" = "Pagsugod ug panag-istoryahanay direkta gikan sa Shortcuts app. Dugang nga mga kontrol sa panag-istoryahanay nagbukas sa usa ka bulag nga menu nga adunay usa ka Back button.";
+"settings.model_configuration" = "Mga modelo ug pag-configure sa yawe sa API";
+"settings.default_model" = "Default nga modelo";
+"settings.additional_model_options" = "Dugang nga mga setting";
+"settings.provider_instruction" = "Instruksyon sa sistema para sa %@";
+"settings.provider_reset_instruction" = "Ibalik ang default nga instruksyon sa sistema para sa %@";
+"call.openai_error" = "OpenAI sayop %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live nadiskonekta.";
+"call.openai_invalid_response" = "Ang GPT-Live mibalik ug dili balido nga tubag.";

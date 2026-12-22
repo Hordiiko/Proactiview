@@ -166,7 +166,7 @@
     <string name="whats_new">Wat is nuut</string>
     <string name="whats_new_version">Wat is nuut in {0}</string>
     <string name="help_voice_examples">"Beëindig hierdie oproep."&#10;"Neem nou 'n foto."&#10;"Neem 'n foto wanneer my hele gesig in die raam is."&#10;"Neem 'n skermskoot."&#10;"Sê vir my wanneer die skerm lig."&#10;"Soek op die web waar ek so iets kan koop."</string>
-    <string name="release_notes">Ekstra eggo beskerming — Meer gesprekkontroles&#10;Kontroleer kredietsaldo in Google AI Studio&#10;Kontroleer kredietsaldo in OpenAI Platform</string>
+    <string name="release_notes">Verbeter die boodskap wat gewys word wanneer Gemini API-krediete uitgeput is. JSON-rugsteun behou die aparte OpenAI-stelselinstruksie van Apple-instellings.</string>
     <string name="call_message">Boodskap</string>
     <string name="call_message_send">Stuur</string>
     <string name="call_message_error">Die boodskap kon nie gestuur word nie.</string>

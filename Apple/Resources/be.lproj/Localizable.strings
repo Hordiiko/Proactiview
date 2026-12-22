@@ -3,9 +3,9 @@
 "home.history" = "Гісторыя размоў";
 "home.settings" = "Налады";
 "home.favorites" = "Любімыя размовы";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Пагаворыце з Gemini і пачуйце апісанне значных змен у выяве камеры.";
-"home.no_key" = "Спачатку захавайце ключ Gemini API у Наладах.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Размаўляйце ўжывую з Gemini 4 Live або GPT-Live-1.2 і слухайце апісанне таго, што бачыць камера.";
+"home.no_key" = "Спачатку захавайце ключ API ў наладах.";
 "settings.api_key" = "Ключ API (Gemini)";
 "settings.save_key" = "Захаваць ключ API";
 "settings.key_saved" = "Ключ API быў надзейна захаваны ў Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Памылка";
 "call.title" = "Гутарка";
 "call.start" = "Пачаць выклік";
-"call.start_hint" = "Падключаецца да Gemini і запускае мікрафон пасля атрымання дазволу.";
+"call.start_hint" = "Падключаецца да абранай мадэлі і запускае мікрафон пасля таго, як вы дасце дазвол.";
 "call.end" = "Скончыць размову";
 "call.ended_notice" = "Размова скончылася.";
 "call.connection_lost_notice" = "Злучэнне страчана.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Выбірае голас і прайгравае яго ўзор";
 "settings.voice_preview_progress" = "Падрыхтоўка або прайграванне сэмпла. Калі ліміт хуткасці API дасягнуты, гэта можа заняць каля хвіліны.";
 "settings.echo_protection" = "Дадатковая абарона ад рэха";
-"settings.echo_protection_info" = "Калі ўключана, гук з мікрафона не адпраўляецца падчас прайгравання Gemini. Натуральнае галасавое перапыненне тады недаступна.";
+"settings.echo_protection_info" = "Калі ўключана, гук з мікрафона не адпраўляецца падчас прайгравання Gemini / GPT. Натуральнае галасавое перапыненне тады недаступна.";
 "settings.gestures_section" = "Жэсты";
 "settings.shake_enabled" = "Устрэсванне падчас размовы";
 "settings.shake_sensitivity" = "Страсянуць адчувальнасць";
@@ -108,7 +108,7 @@
 "settings.billing" = "Праверце свой крэдытны баланс у Google AI Studio";
 "settings.paste_key" = "Уставіць ключ з буфера абмену";
 "settings.api_key_hint" = "Увядзіце ключ без прабелаў або выкарыстоўвайце кнопку «Уставіць з буфера абмену». Пасля завяршэння рэдагавання ключ надзейна захоўваецца ў Keychain.";
-"settings.key_invalid" = "Увядзіце сапраўдны ключ Gemini API без прабелаў.";
+"settings.key_invalid" = "Увядзіце сапраўдны ключ API без прабелаў.";
 "settings.key_clipboard_error" = "Буфер абмену не змяшчае сапраўдны ключ API. Скапіруйце ключ з Google AI Studio і паўтарыце спробу.";
 "settings.shake_unavailable_macos" = "Жэст устрэсвання даступны толькі на iPhone і iPad.";
 "settings.data_section" = "Дадзеныя і рэзервовае капіраванне";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Падключаны да Gemini.";
 "call.state_reconnecting" = "Паўторнае падключэнне да Gemini…";
 "call.state_ended" = "Размова скончылася.";
-"call.microphone_permission_error" = "Каб размаўляць з Gemini, дазвольце доступ да мікрафона ў наладах iOS.";
+"call.microphone_permission_error" = "Каб пачаць размову, дазвольце доступ да мікрафона ў наладах.";
 "call.media_resumed" = "Аднаўленне.";
 "call.media_paused" = "Мікрафон, камера і святло выключаны.";
 "call.default_name" = "Гутарка";
@@ -172,7 +172,7 @@
 "openai_api_key" = "Ключ API (OpenAI)";
 "settings.key_use" = "Выкарыстаць гэты ключ";
 "call.options" = "Больш элементаў кіравання размовай";
-"release_notes" = "Дадатковая абарона ад рэха — Больш элементаў кіравання размовай\nПраверце крэдытны баланс у Google AI Studio\nПраверце крэдытны баланс у OpenAI Platform";
+"release_notes" = "Палепшаная апрацоўка злучэння GPT-Live і налады мадэлі. Кожны пастаўшчык мае свае ўласныя элементы кіравання ключамі API, налады пошуку і сістэмныя інструкцыі. Палепшаныя меткі VoiceOver і фокус у опцыях выклікаў і гісторыі размоў.";
 "welcome.description" = "Размаўляйце ўжывую з Gemini 4 Live або GPT-Live-1.2 і слухайце апісанне таго, што бачыць камера.";
 "call.toggle_microphone" = "Выключыць мікрафон / Уключыць мікрафон";
 "call.toggle_camera" = "Уключыце камеру / Выключыце камеру";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Спалучэнне клавіш для размовы 1";
 "settings.call_shortcut_two" = "Спалучэнне клавіш для размовы 2";
 "settings.run_call_shortcut" = "Спалучэнне клавіш для размовы";
-"release_notes_ios" = "iPhone, iPad — Спалучэнне клавіш для размовы 1, 2";
+"release_notes_ios" = "Пачніце размову непасрэдна з праграмы \"Ярлыкі\". Дадатковыя элементы кіравання размовай адкрываюць асобнае меню з кнопкай \"Назад\".";
+"settings.model_configuration" = "Мадэлі і канфігурацыя ключа API";
+"settings.default_model" = "Мадэль па змаўчанні";
+"settings.additional_model_options" = "Дадатковыя налады";
+"settings.provider_instruction" = "Сістэмная інструкцыя для %@";
+"settings.provider_reset_instruction" = "Аднавіць сістэмныя інструкцыі па змаўчанні для %@";
+"call.openai_error" = "Памылка OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live адключаны.";
+"call.openai_invalid_response" = "GPT-Live вярнуў няправільны адказ.";

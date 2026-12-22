@@ -166,7 +166,7 @@
     <string name="whats_new">Šta ima novo</string>
     <string name="whats_new_version">Šta je novo u {0}</string>
     <string name="help_voice_examples">"Završi ovaj poziv."&#10;“Uslikaj sada.”&#10;“Fotografiraj kada mi je cijelo lice u kadru.”&#10;"Napravi snimak ekrana."&#10;"Reci mi kada se ekran upali."&#10;“Potražite na webu gdje mogu kupiti ovako nešto.”</string>
-    <string name="release_notes">Dodatna zaštita od eha — Više kontrola razgovora&#10;Provjerite stanje kredita u Google AI Studio&#10;Provjerite stanje kredita u OpenAI Platform</string>
+    <string name="release_notes">Poboljšana poruka koja se prikazuje kada su Gemini API krediti iscrpljeni. JSON sigurnosne kopije čuvaju odvojene OpenAI sistemske instrukcije od Apple postavki.</string>
     <string name="call_message">Poruka</string>
     <string name="call_message_send">Pošalji</string>
     <string name="call_message_error">Poruka nije mogla biti poslana.</string>

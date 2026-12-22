@@ -3,9 +3,9 @@
 "home.history" = "සංවාද ඉතිහාසය";
 "home.settings" = "සැකසීම්";
 "home.favorites" = "ප්රියතම සංවාද";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Gemini සමඟ කතා කර කැමරා රූපයේ අර්ථවත් වෙනස්කම් පිළිබඳ විස්තර අසන්න.";
-"home.no_key" = "ඔබගේ Gemini API යතුර පළමුව සැකසීම් තුළ සුරකින්න.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Gemini 4 Live හෝ GPT-Live-1.2 සමඟ සජීවීව කතා කර කැමරාවට පෙනෙන දේ පිළිබඳ විස්තර අසන්න.";
+"home.no_key" = "පළමුව Settings තුළ API යතුරක් සුරකින්න.";
 "settings.api_key" = "API යතුර (Gemini)";
 "settings.save_key" = "API යතුර සුරකින්න";
 "settings.key_saved" = "API යතුර Keychain හි ආරක්ෂිතව සුරකින ලදී.";
@@ -15,7 +15,7 @@
 "common.error" = "දෝෂයකි";
 "call.title" = "සංවාදය";
 "call.start" = "ඇමතුම අරඹන්න";
-"call.start_hint" = "Gemini වෙත සම්බන්ධ වන අතර අවසරය ලබා දීමෙන් පසු මයික්‍රෆෝනය ආරම්භ කරයි.";
+"call.start_hint" = "තෝරාගත් ආකෘතියට සම්බන්ධ වන අතර ඔබ අවසර ලබා දීමෙන් පසු මයික්‍රෆෝනය ආරම්භ කරයි.";
 "call.end" = "සංවාදය අවසන් කරන්න";
 "call.ended_notice" = "සංවාදය අවසන් විය.";
 "call.connection_lost_notice" = "සම්බන්ධතාවය නැති විය.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "හඬ තෝරා එහි නියැදිය වාදනය කරයි";
 "settings.voice_preview_progress" = "නියැදිය සකස් කිරීම හෝ වාදනය කිරීම. API අනුපාත සීමාව ළඟා වී ඇත්නම්, මෙය විනාඩියක් පමණ ගත විය හැක.";
 "settings.echo_protection" = "අතිරේක echo ආරක්ෂාව";
-"settings.echo_protection_info" = "සබල කළ විට, Gemini වාදනය වන අතරතුර මයික්‍රෆෝන ශ්‍රව්‍ය නොයවනු ලැබේ. එවිට ස්වභාවික හඬ බාධාවක් නොමැත.";
+"settings.echo_protection_info" = "සබල කළ විට, Gemini / GPT වාදනය වන අතරතුර මයික්‍රෆෝන ශ්‍රව්‍ය නොයවනු ලැබේ. එවිට ස්වභාවික හඬ බාධාවක් නොමැත.";
 "settings.gestures_section" = "අභිනයන්";
 "settings.shake_enabled" = "සංවාදයක් අතරතුර අභිනය සොලවන්න";
 "settings.shake_sensitivity" = "සෙලවීමේ සංවේදීතාව";
@@ -108,7 +108,7 @@
 "settings.billing" = "Google AI Studio හි ඔබගේ ණය ශේෂය පරීක්ෂා කරන්න";
 "settings.paste_key" = "පසුරු පුවරුවෙන් යතුර අලවන්න";
 "settings.api_key_hint" = "හිස්තැන් නොමැතිව යතුර ඇතුල් කරන්න හෝ ක්ලිප්බෝඩ් බොත්තමෙන් පේස්ට් යතුර භාවිතා කරන්න. සංස්කරණය අවසන් වන විට යතුර Keychain හි ආරක්ෂිතව සුරැකේ.";
-"settings.key_invalid" = "හිස්තැන් නොමැතිව වලංගු Gemini API යතුරක් ඇතුළු කරන්න.";
+"settings.key_invalid" = "හිස්තැන් නොමැතිව වලංගු API යතුරක් ඇතුළු කරන්න.";
 "settings.key_clipboard_error" = "පසුරු පුවරුවේ වලංගු API යතුරක් අඩංගු නොවේ. Google AI Studio වෙතින් යතුර පිටපත් කර නැවත උත්සාහ කරන්න.";
 "settings.shake_unavailable_macos" = "සොලවන අභිනය iPhone සහ iPad මත පමණක් ලබා ගත හැක.";
 "settings.data_section" = "දත්ත සහ උපස්ථ";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Gemini වෙත සම්බන්ධ කර ඇත.";
 "call.state_reconnecting" = "Gemini වෙත නැවත සම්බන්ධ වෙමින්...";
 "call.state_ended" = "සංවාදය අවසන් විය.";
-"call.microphone_permission_error" = "Gemini වෙත කථා කිරීමට iOS සැකසීම් තුළ මයික්‍රෆෝන ප්‍රවේශයට ඉඩ දෙන්න.";
+"call.microphone_permission_error" = "සංවාදයක් ආරම්භ කිරීමට සැකසීම් තුළ මයික්‍රෆෝන ප්‍රවේශයට ඉඩ දෙන්න.";
 "call.media_resumed" = "නැවත ආරම්භ කිරීම.";
 "call.media_paused" = "මයික්‍රෆෝනය, කැමරාව සහ ලයිට් අක්‍රියයි.";
 "call.default_name" = "සංවාදය";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API යතුර (OpenAI)";
 "settings.key_use" = "මෙම යතුර භාවිත කරන්න";
 "call.options" = "තවත් සංවාද පාලන";
-"release_notes" = "අමතර echo ආරක්ෂාව — තවත් සංවාද පාලන\nGoogle AI Studio හි ණය ශේෂය පරීක්ෂා කරන්න\nOpenAI Platform හි ණය ශේෂය පරීක්ෂා කරන්න";
+"release_notes" = "වැඩිදියුණු කළ GPT-සජීවී සම්බන්ධතා හැසිරවීම සහ ආකෘති සැකසුම්. සෑම සැපයුම්කරුවෙකුටම තමන්ගේම API යතුරු පාලන, සෙවුම් සැකසීම් සහ පද්ධති උපදෙස් ඇත. වැඩිදියුණු කළ VoiceOver ලේබල සහ ඇමතුම් විකල්ප සහ සංවාද ඉතිහාසය තුළ අවධානය යොමු කරන්න.";
 "welcome.description" = "Gemini 4 Live හෝ GPT-Live-1.2 සමඟ සජීවීව කතා කර කැමරාවට පෙනෙන දේ පිළිබඳ විස්තර අසන්න.";
 "call.toggle_microphone" = "මයික්‍රෆෝනය නිශ්ශබ්ද කරන්න / මයික්‍රෆෝනයේ ශබ්දය යළි සක්‍රිය කරන්න";
 "call.toggle_camera" = "කැමරාව ක්‍රියාත්මක කරන්න / කැමරාව ක්‍රියා විරහිත කරන්න";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "සංවාද කෙටිමඟ 1";
 "settings.call_shortcut_two" = "සංවාද කෙටිමඟ 2";
 "settings.run_call_shortcut" = "සංවාද කෙටිමඟ";
-"release_notes_ios" = "iPhone, iPad — සංවාද කෙටිමඟ 1, 2";
+"release_notes_ios" = "කෙටිමං යෙදුමෙන් සෘජුවම සංවාදයක් ආරම්භ කරන්න. තවත් සංවාද පාලන ආපසු බොත්තමක් සමඟ වෙනම මෙනුවක් විවෘත කරයි.";
+"settings.model_configuration" = "ආකෘති සහ API යතුරු වින්‍යාසය";
+"settings.default_model" = "පෙරනිමි ආකෘතිය";
+"settings.additional_model_options" = "අමතර සැකසුම්";
+"settings.provider_instruction" = "%@ සඳහා පද්ධති උපදෙස්";
+"settings.provider_reset_instruction" = "%@ සඳහා පෙරනිමි පද්ධති උපදෙස් ප්‍රතිසාධනය කරන්න";
+"call.openai_error" = "OpenAI දෝෂය %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live විසන්ධි විය.";
+"call.openai_invalid_response" = "GPT-Live අවලංගු ප්‍රතිචාරයක් ලබා දුන්නේය.";

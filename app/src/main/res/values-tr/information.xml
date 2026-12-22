@@ -11,7 +11,7 @@
     <string name="help_voice">Arama sırasında sesli komutlar</string>
     <string name="help_voice_examples">“Bu görüşmeyi bitir.”\n“Şimdi bir fotoğraf çek.”\n“Yüzümün tamamı kadraja girince fotoğraf çek.”\n“Ekran görüntüsü al.”\n“Ekran aydınlanınca bana haber ver.”\n“Buna benzer bir şeyi nereden alabileceğimi internette ara.”</string>
     <string name="help_voice_light">\"El fenerini aç.\"\n\"El fenerini kapat.\"</string>
-    <string name="release_notes">Ses açma düğmesini basılı tut — Fotoğraf çek / ekran görüntüsü\nSes kısma düğmesini basılı tut — Görüşmeyi sonlandır\n\nEkstra yankı koruması — Daha fazla konuşma kontrolü\nGoogle AI Studio\'deki kredi bakiyesini kontrol edin\nOpenAI Platform\'deki kredi bakiyesini kontrol edin</string>
+    <string name="release_notes">Gemini API kredileri bittiğinde gösterilen mesaj iyileştirildi. JSON yedeklemeleri, Apple ayarlarından ayrı OpenAI sistem talimatlarını korur.</string>
     <string name="call_message_open">Bir mesaj yaz</string>
     <string name="call_message">Gemini\'ye mesaj</string>
     <string name="call_message_send">Göndermek</string>

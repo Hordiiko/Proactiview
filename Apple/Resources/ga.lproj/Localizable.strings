@@ -3,9 +3,9 @@
 "home.history" = "Stair comhrá";
 "home.settings" = "Socruithe";
 "home.favorites" = "Comhráite is fearr leat";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Labhair le Gemini agus éist le tuairiscí ar athruithe suntasacha san íomhá ceamara.";
-"home.no_key" = "Sábháil d'eochair Gemini API sna Socruithe ar dtús.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Labhair beo le Gemini 4 Live nó GPT-Live-1.2 agus éist le cur síos ar a bhfeiceann an ceamara.";
+"home.no_key" = "Sábháil eochair API sna Socruithe ar dtús.";
 "settings.api_key" = "API eochair (Gemini)";
 "settings.save_key" = "Sábháil eochair API";
 "settings.key_saved" = "Sábháladh an eochair API go daingean i Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Earráid";
 "call.title" = "Comhrá";
 "call.start" = "Tosaigh glao";
-"call.start_hint" = "Nascann sé le Gemini agus tosaíonn sé an micreafón tar éis cead a dheonú.";
+"call.start_hint" = "Nascann sé leis an tsamhail roghnaithe agus tosaíonn an micreafón tar éis duit cead a thabhairt.";
 "call.end" = "Cuir deireadh leis an gcomhrá";
 "call.ended_notice" = "Cuireadh deireadh leis an gcomhrá.";
 "call.connection_lost_notice" = "Ceangal caillte.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Roghnaíonn sé an guth agus imríonn sé a shampla";
 "settings.voice_preview_progress" = "An sampla a ullmhú nó a sheinm. Má shroichtear an teorainn ráta API, seans go dtógfaidh sé seo thart ar nóiméad.";
 "settings.echo_protection" = "Cosaint macalla breise";
-"settings.echo_protection_info" = "Nuair atá sé cumasaithe, ní sheoltar fuaim an mhicreafóin agus Gemini á sheinm. Níl briseadh gutha nádúrtha ar fáil ansin.";
+"settings.echo_protection_info" = "Nuair atá sé cumasaithe, ní sheoltar fuaim an mhicreafóin agus Gemini / GPT á sheinm. Níl briseadh gutha nádúrtha ar fáil ansin.";
 "settings.gestures_section" = "Gothaí";
 "settings.shake_enabled" = "Croith gothaí le linn comhrá";
 "settings.shake_sensitivity" = "Íogaireacht shake";
@@ -108,7 +108,7 @@
 "settings.billing" = "Seiceáil d'iarmhéid creidmheasa i Google AI Studio";
 "settings.paste_key" = "Greamaigh eochair ón ngearrthaisce";
 "settings.api_key_hint" = "Cuir isteach an eochair gan spásanna nó úsáid an eochair Greamaigh ón gcnaipe gearrthaisce. Sábháiltear an eochair go slán i Keychain nuair a chríochnaíonn an eagarthóireacht.";
-"settings.key_invalid" = "Cuir isteach eochair bhailí Gemini API gan spásanna.";
+"settings.key_invalid" = "Cuir isteach eochair API bhailí gan spásanna.";
 "settings.key_clipboard_error" = "Níl eochair bhailí API sa ghearrthaisce. Cóipeáil an eochair ó Google AI Studio agus bain triail eile as.";
 "settings.shake_unavailable_macos" = "Níl an comhartha croithe ar fáil ach ar iPhone agus iPad.";
 "settings.data_section" = "Sonraí agus cúltaca";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Ceangailte le Gemini.";
 "call.state_reconnecting" = "Ag athcheangal le Gemini…";
 "call.state_ended" = "Cuireadh deireadh leis an gcomhrá.";
-"call.microphone_permission_error" = "Ceadaigh rochtain ar mhicreafón i socruithe iOS chun labhairt le Gemini.";
+"call.microphone_permission_error" = "Ceadaigh rochtain micreafón sna Socruithe chun comhrá a thosú.";
 "call.media_resumed" = "Ag filleadh.";
 "call.media_paused" = "Micreafón, ceamara agus soilse múchta.";
 "call.default_name" = "Comhrá";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API eochair (OpenAI)";
 "settings.key_use" = "Úsáid an eochair seo";
 "call.options" = "Tuilleadh rialuithe comhrá";
-"release_notes" = "Cosaint macalla breise — Tuilleadh rialuithe comhrá\nSeiceáil an t-iarmhéid creidmheasa i Google AI Studio\nSeiceáil an t-iarmhéid creidmheasa i OpenAI Platform";
+"release_notes" = "Láimhseáil nasc GPT-Live feabhsaithe agus socruithe samhail. Tá a eochair-rialuithe API féin, socrú cuardaigh agus teagasc córais féin ag gach soláthraí. Lipéid VoiceOver feabhsaithe agus fócas sna roghanna glaonna agus sa stair comhrá.";
 "welcome.description" = "Labhair beo le Gemini 4 Live nó GPT-Live-1.2 agus éist le cur síos ar a bhfeiceann an ceamara.";
 "call.toggle_microphone" = "Balbhaigh micreafón / Díbhalbhaigh micreafón";
 "call.toggle_camera" = "Cuir an ceamara ar siúl / Múch an ceamara";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Aicearra comhrá 1";
 "settings.call_shortcut_two" = "Aicearra comhrá 2";
 "settings.run_call_shortcut" = "Aicearra comhrá";
-"release_notes_ios" = "iPhone, iPad — Aicearra comhrá 1, 2";
+"release_notes_ios" = "Cuir tús le comhrá go díreach ón aip Aicearraí. Osclaíonn tuilleadh rialuithe comhrá roghchlár ar leith le cnaipe Ar Ais.";
+"settings.model_configuration" = "Múnlaí agus cumraíocht eochair API";
+"settings.default_model" = "Múnla réamhshocraithe";
+"settings.additional_model_options" = "Socruithe breise";
+"settings.provider_instruction" = "Treoir córais le haghaidh %@";
+"settings.provider_reset_instruction" = "Athchóirigh an treoir réamhshocraithe chórais le haghaidh %@";
+"call.openai_error" = "Earráid OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live dícheangailte.";
+"call.openai_invalid_response" = "Thug GPT-Live freagra neamhbhailí ar ais.";

@@ -166,7 +166,7 @@
     <string name="whats_new">Cad atá nua</string>
     <string name="whats_new_version">Cad atá nua i {0}</string>
     <string name="help_voice_examples">“Cuir deireadh leis an nglao seo.”&#10;“Glac grianghraf anois.”&#10;"Glac grianghraf nuair atá m'aghaidh iomlán sa fhráma."&#10;“Tóg seat scáileáin.”&#10;"Inis dom nuair a lasann an scáileán."&#10;“Cuardaigh an gréasán áit ar féidir liom rud éigin mar seo a cheannach.”</string>
-    <string name="release_notes">Cosaint macalla breise — Tuilleadh rialuithe comhrá&#10;Seiceáil an t-iarmhéid creidmheasa i Google AI Studio&#10;Seiceáil an t-iarmhéid creidmheasa i OpenAI Platform</string>
+    <string name="release_notes">Feabhsaíodh an teachtaireacht a thaispeántar nuair a bhíonn creidmheasanna Gemini API ídithe. Caomhnaíonn cúltacaí JSON an teagasc córais OpenAI ar leithligh ó shocruithe Apple.</string>
     <string name="call_message">Teachtaireacht</string>
     <string name="call_message_send">Seol</string>
     <string name="call_message_error">Níorbh fhéidir an teachtaireacht a sheoladh.</string>

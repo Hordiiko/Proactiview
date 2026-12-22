@@ -14,6 +14,7 @@ const host = globalThis.chrome?.webview ?? {
     }
 };
 const tell = (kind, fields = {}) => host.postMessage({ kind, ...fields });
+const isWebKit = Boolean(globalThis.webkit?.messageHandlers?.liveMedia);
 let peer, channel, context, microphone, micBus, micSender, video, canvas, picture, videoTrack;
 let reporter, remoteAudio, remotePlayback;
 let outputModule;
@@ -60,16 +61,18 @@ async function open() {
     micBus.connect(silentMonitor).connect(context.destination);
     micSender = peer.addTrack(microphone.stream.getAudioTracks()[0], microphone.stream);
 
-    const codecs = RTCRtpSender.getCapabilities?.("video")?.codecs
-        .filter(codec => codec.mimeType.toLowerCase() === "video/h264") ?? [];
-    if (codecs.length) {
-        video = peer.addTransceiver("video", { direction: "sendonly" });
-        video.setCodecPreferences?.(codecs);
-        canvas = document.createElement("canvas");
-        canvas.width = 640;
-        canvas.height = 480;
-        picture = canvas.getContext("2d", { alpha: false });
-        videoTrack = canvas.captureStream(5).getVideoTracks()[0];
+    if (isWebKit) {
+        // WebKit can reject canvas capture or codec preferences independently of audio.
+        // Let the caller start a voice session even when the optional video track is unavailable.
+        try { configureVideo(); }
+        catch {
+            video?.stop();
+            video = null;
+            videoTrack?.stop();
+            videoTrack = null;
+        }
+    } else {
+        configureVideo();
     }
 
     peer.addEventListener("track", async event => {
@@ -79,7 +82,7 @@ async function open() {
         remotePlayback ??= new Audio();
         remotePlayback.muted = true;
         remotePlayback.srcObject = stream;
-        remotePlayback.play().catch(() => { if (!closing) tell("failed"); });
+        remotePlayback.play().catch(() => { if (!closing && !isWebKit) tell("failed"); });
         remoteAudio?.disconnect();
         reporter?.disconnect();
         await outputModule;
@@ -131,6 +134,19 @@ async function open() {
     }
     tell("offer", { sdp: peer.localDescription.sdp });
     globalThis.liveMediaPhase = "offer sent";
+}
+
+function configureVideo() {
+    const codecs = RTCRtpSender.getCapabilities?.("video")?.codecs
+        .filter(codec => codec.mimeType.toLowerCase() === "video/h264") ?? [];
+    if (!codecs.length) return;
+    canvas = document.createElement("canvas");
+    canvas.width = 640;
+    canvas.height = 480;
+    picture = canvas.getContext("2d", { alpha: false });
+    videoTrack = canvas.captureStream(5).getVideoTracks()[0];
+    video = peer.addTransceiver("video", { direction: "sendonly" });
+    video.setCodecPreferences?.(codecs);
 }
 
 async function loadOutputProcessor() {

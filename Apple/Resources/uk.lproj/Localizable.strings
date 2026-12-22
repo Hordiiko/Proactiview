@@ -3,9 +3,9 @@
 "home.history" = "Історія розмов";
 "home.settings" = "Налаштування";
 "home.favorites" = "Улюблені розмови";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Поговоріть із Gemini і почуйте описи значущих змін у зображенні камери.";
-"home.no_key" = "Спочатку збережіть ключ Gemini API у налаштуваннях.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Розмовляйте наживо з Gemini 4 Live або GPT-Live-1.2 і слухайте опис того, що бачить камера.";
+"home.no_key" = "Спочатку збережіть ключ API в налаштуваннях.";
 "settings.api_key" = "Ключ API (Gemini)";
 "settings.save_key" = "Збережіть ключ API";
 "settings.key_saved" = "Ключ API було надійно збережено в Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Помилка";
 "call.title" = "Розмова";
 "call.start" = "Розпочати виклик";
-"call.start_hint" = "Підключається до Gemini і запускає мікрофон після отримання дозволу.";
+"call.start_hint" = "Підключається до вибраної моделі та запускає мікрофон після надання дозволу.";
 "call.end" = "Закінчити розмову";
 "call.ended_notice" = "Розмова закінчилася.";
 "call.connection_lost_notice" = "З'єднання втрачено.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Вибирає голос і відтворює його зразок";
 "settings.voice_preview_progress" = "Підготовка або відтворення зразка. Якщо досягнуто обмеження швидкості API, це може зайняти близько хвилини.";
 "settings.echo_protection" = "Додатковий захист від відлуння";
-"settings.echo_protection_info" = "Якщо ввімкнено, аудіо з мікрофона не надсилається під час відтворення Gemini. Тоді природне переривання голосу буде недоступним.";
+"settings.echo_protection_info" = "Якщо ввімкнено, аудіо з мікрофона не надсилається під час відтворення Gemini / GPT. Тоді природне переривання голосу буде недоступним.";
 "settings.gestures_section" = "Жести";
 "settings.shake_enabled" = "Жест струшування під час розмови";
 "settings.shake_sensitivity" = "Чутливість до тремтіння";
@@ -108,7 +108,7 @@
 "settings.billing" = "Перевірте свій кредитний баланс у Google AI Studio";
 "settings.paste_key" = "Вставити ключ із буфера обміну";
 "settings.api_key_hint" = "Введіть ключ без пробілів або скористайтеся кнопкою Вставити ключ із буфера обміну. Після завершення редагування ключ надійно зберігається в Keychain.";
-"settings.key_invalid" = "Введіть дійсний ключ Gemini API без пробілів.";
+"settings.key_invalid" = "Введіть дійсний ключ API без пробілів.";
 "settings.key_clipboard_error" = "Буфер обміну не містить дійсного ключа API. Скопіюйте ключ із Google AI Studio і повторіть спробу.";
 "settings.shake_unavailable_macos" = "Жест струшування доступний лише на iPhone та iPad.";
 "settings.data_section" = "Дані та резервне копіювання";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Підключено до Gemini.";
 "call.state_reconnecting" = "Повторне підключення до Gemini…";
 "call.state_ended" = "Розмова закінчилася.";
-"call.microphone_permission_error" = "Дозвольте доступ до мікрофона в налаштуваннях iOS, щоб розмовляти з Gemini.";
+"call.microphone_permission_error" = "Щоб почати розмову, надайте доступ до мікрофона в налаштуваннях.";
 "call.media_resumed" = "Відновлення.";
 "call.media_paused" = "Вимкнено мікрофон, камеру та світло.";
 "call.default_name" = "Розмова";
@@ -172,7 +172,7 @@
 "openai_api_key" = "Ключ API (OpenAI)";
 "settings.key_use" = "Використати цей ключ";
 "call.options" = "Більше елементів керування розмовами";
-"release_notes" = "Додатковий захист від відлуння — Більше елементів керування розмовами\nПеревірте баланс кредиту в Google AI Studio\nПеревірте баланс кредиту в OpenAI Platform";
+"release_notes" = "Покращена обробка з’єднань GPT-Live і налаштування моделі. Кожен постачальник має власні елементи керування ключами API, налаштування пошуку та системні інструкції. Покращено мітки VoiceOver і фокус у параметрах виклику та історії розмов.";
 "welcome.description" = "Розмовляйте наживо з Gemini 4 Live або GPT-Live-1.2 і слухайте опис того, що бачить камера.";
 "call.toggle_microphone" = "Вимкнути мікрофон / Увімкнути мікрофон";
 "call.toggle_camera" = "Увімкніть камеру / Вимкніть камеру";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Скорочена дія для розмови 1";
 "settings.call_shortcut_two" = "Скорочена дія для розмови 2";
 "settings.run_call_shortcut" = "Скорочена дія для розмови";
-"release_notes_ios" = "iPhone, iPad — Скорочена дія для розмови 1, 2";
+"release_notes_ios" = "Почніть розмову безпосередньо з програми «Ярлики». Більше елементів керування бесідою відкриває окреме меню з кнопкою «Назад».";
+"settings.model_configuration" = "Моделі та налаштування ключа API";
+"settings.default_model" = "Модель за замовчуванням";
+"settings.additional_model_options" = "Додаткові налаштування";
+"settings.provider_instruction" = "Системна інструкція для %@";
+"settings.provider_reset_instruction" = "Відновити стандартну системну інструкцію для %@";
+"call.openai_error" = "Помилка OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live відключено.";
+"call.openai_invalid_response" = "GPT-Live повернув недійсну відповідь.";

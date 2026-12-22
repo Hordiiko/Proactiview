@@ -3,9 +3,9 @@
 "home.history" = "Suhbat tarixi";
 "home.settings" = "Sozlamalar";
 "home.favorites" = "Sevimli suhbatlar";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Gemini bilan suhbatlashing va kamera tasviridagi mazmunli o'zgarishlarning tavsiflarini tinglang.";
-"home.no_key" = "Avval Gemini API kalitingizni Sozlamalarda saqlang.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Gemini 4 Live yoki GPT-Live-1.2 bilan jonli suhbatlashing va kamera koʻrayotgan narsalar tavsifini tinglang.";
+"home.no_key" = "Avval API kalitini Sozlamalarda saqlang.";
 "settings.api_key" = "API kaliti (Gemini)";
 "settings.save_key" = "API kalitini saqlang";
 "settings.key_saved" = "API kaliti Keychain da xavfsiz tarzda saqlangan.";
@@ -15,7 +15,7 @@
 "common.error" = "Xato";
 "call.title" = "Suhbat";
 "call.start" = "Qo'ng'iroqni boshlash";
-"call.start_hint" = "Gemini ga ulanadi va ruxsat berilganidan keyin mikrofonni ishga tushiradi.";
+"call.start_hint" = "Tanlangan modelga ulanadi va ruxsat berganingizdan keyin mikrofonni ishga tushiradi.";
 "call.end" = "Suhbatni tugatish";
 "call.ended_notice" = "Suhbat tugadi.";
 "call.connection_lost_notice" = "Ulanish uzildi.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Ovozni tanlaydi va uning namunasini ijro etadi";
 "settings.voice_preview_progress" = "Namunani tayyorlash yoki o'ynash. Agar API tezligi chegarasiga erishilsa, bu bir daqiqa vaqt olishi mumkin.";
 "settings.echo_protection" = "Qo'shimcha aks sado himoyasi";
-"settings.echo_protection_info" = "Yoqilgan bo‘lsa, Gemini o‘ynalayotganda mikrofon ovozi yuborilmaydi. Tabiiy ovozli uzilish mavjud bo'lmaydi.";
+"settings.echo_protection_info" = "Yoqilgan bo‘lsa, Gemini / GPT o‘ynalayotganda mikrofon ovozi yuborilmaydi. Tabiiy ovozli uzilish mavjud bo'lmaydi.";
 "settings.gestures_section" = "Imo-ishoralar";
 "settings.shake_enabled" = "Suhbat davomida imo-ishorani silkiting";
 "settings.shake_sensitivity" = "Tebranish sezgirligi";
@@ -108,7 +108,7 @@
 "settings.billing" = "Google AI Studio da kredit balansingizni tekshiring";
 "settings.paste_key" = "Kalitni vaqtinchalik xotiradan joylang";
 "settings.api_key_hint" = "Kalitni bo'sh joy qoldirmasdan kiriting yoki clipboarddan joylashtirish tugmasidan foydalaning. Tahrirlash tugashi bilan kalit Keychain da xavfsiz tarzda saqlanadi.";
-"settings.key_invalid" = "Bo‘sh joy qoldirmasdan yaroqli Gemini API kalitini kiriting.";
+"settings.key_invalid" = "Boʻsh joy qoldirmasdan toʻgʻri API kalitini kiriting.";
 "settings.key_clipboard_error" = "Buferda yaroqli API kaliti mavjud emas. Kalitni Google AI Studio dan nusxa oling va qayta urinib ko'ring.";
 "settings.shake_unavailable_macos" = "Tebranish ishorasi faqat iPhone va iPad’da mavjud.";
 "settings.data_section" = "Ma'lumotlar va zaxira";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Gemini ga ulangan.";
 "call.state_reconnecting" = "Gemini ga qayta ulanmoqda…";
 "call.state_ended" = "Suhbat tugadi.";
-"call.microphone_permission_error" = "Gemini bilan gaplashish uchun iOS sozlamalarida mikrofondan foydalanishga ruxsat bering.";
+"call.microphone_permission_error" = "Suhbatni boshlash uchun Sozlamalar orqali mikrofondan foydalanishga ruxsat bering.";
 "call.media_resumed" = "Davom etilmoqda.";
 "call.media_paused" = "Mikrofon, kamera va chiroqlar o'chdi.";
 "call.default_name" = "Suhbat";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API kaliti (OpenAI)";
 "settings.key_use" = "Bu kalitdan foydalanish";
 "call.options" = "Koʻproq suhbat boshqaruvlari";
-"release_notes" = "Qo'shimcha aks sado himoyasi — Koʻproq suhbat boshqaruvlari\nGoogle AI Studio kredit balansini tekshiring\nOpenAI Platform kredit balansini tekshiring";
+"release_notes" = "GPT-Live ulanishini boshqarish va model sozlamalari yaxshilandi. Har bir provayder o'zining API kalit boshqaruviga, qidiruv sozlamalariga va tizim ko'rsatmalariga ega. Yaxshilangan VoiceOver yorliqlari va diqqatni qo‘ng‘iroqlar opsiyalari va suhbatlar tarixiga qaratish.";
 "welcome.description" = "Gemini 4 Live yoki GPT-Live-1.2 bilan jonli suhbatlashing va kamera koʻrayotgan narsalar tavsifini tinglang.";
 "call.toggle_microphone" = "Mikrofon ovozini o'chirish / Mikrofon ovozini yoqish";
 "call.toggle_camera" = "Kamerani yoqing / Kamerani o'chiring";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Suhbat yorligʻi 1";
 "settings.call_shortcut_two" = "Suhbat yorligʻi 2";
 "settings.run_call_shortcut" = "Suhbat yorligʻi";
-"release_notes_ios" = "iPhone, iPad — Suhbat yorligʻi 1, 2";
+"release_notes_ios" = "Suhbatni to'g'ridan-to'g'ri Yorliqlar ilovasidan boshlang. Ko'proq suhbat boshqaruvlari Orqaga tugmasi bilan alohida menyuni ochadi.";
+"settings.model_configuration" = "Modellar va API kalit konfiguratsiyasi";
+"settings.default_model" = "Standart model";
+"settings.additional_model_options" = "Qo'shimcha sozlamalar";
+"settings.provider_instruction" = "%@ uchun tizim ko'rsatmalari";
+"settings.provider_reset_instruction" = "%@ uchun standart tizim yo'riqnomasini tiklang";
+"call.openai_error" = "OpenAI xatosi %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live uzildi.";
+"call.openai_invalid_response" = "GPT-Live yaroqsiz javob qaytardi.";

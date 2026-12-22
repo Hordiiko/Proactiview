@@ -11,7 +11,7 @@
     <string name="help_voice">ਕਾਲ ਦੌਰਾਨ ਵੌਇਸ ਕਮਾਂਡਾਂ</string>
     <string name="help_voice_examples">\"ਇਸ ਕਾਲ ਨੂੰ ਖਤਮ ਕਰੋ।\"\n\"ਹੁਣ ਇੱਕ ਫੋਟੋ ਖਿੱਚੋ।\"\n\"ਜਦੋਂ ਮੇਰਾ ਪੂਰਾ ਚਿਹਰਾ ਫਰੇਮ ਵਿੱਚ ਹੋਵੇ ਤਾਂ ਇੱਕ ਫੋਟੋ ਖਿੱਚੋ।\"\n\"ਸਕਰੀਨਸ਼ਾਟ ਲਓ।\"\n\"ਮੈਨੂੰ ਦੱਸੋ ਜਦੋਂ ਸਕ੍ਰੀਨ ਲਾਈਟ ਹੁੰਦੀ ਹੈ।\"\n\"ਵੈੱਬ \'ਤੇ ਖੋਜ ਕਰੋ ਜਿੱਥੇ ਮੈਂ ਇਸ ਤਰ੍ਹਾਂ ਦੀ ਕੋਈ ਚੀਜ਼ ਖਰੀਦ ਸਕਦਾ ਹਾਂ।\"</string>
     <string name="help_voice_light">\"ਫਲੈਸ਼ਲਾਈਟ ਚਾਲੂ ਕਰੋ।\"\n\"ਫਲੈਸ਼ਲਾਈਟ ਬੰਦ ਕਰੋ।\"</string>
-    <string name="release_notes">ਆਵਾਜ਼ ਵਧਾਉਣ ਵਾਲਾ ਬਟਨ ਦਬਾ ਕੇ ਰੱਖੋ — ਫੋਟੋ ਖਿੱਚੋ / ਸਕਰੀਨਸ਼ਾਟ\nਆਵਾਜ਼ ਘਟਾਉਣ ਵਾਲਾ ਬਟਨ ਦਬਾ ਕੇ ਰੱਖੋ — ਗੱਲਬਾਤ ਸਮਾਪਤ ਕਰੋ\n\nਵਾਧੂ ਈਕੋ ਸੁਰੱਖਿਆ — ਹੋਰ ਗੱਲਬਾਤ ਕੰਟਰੋਲ\nGoogle AI Studio ਵਿੱਚ ਕ੍ਰੈਡਿਟ ਬਕਾਇਆ ਚੈੱਕ ਕਰੋ\nOpenAI Platform ਵਿੱਚ ਕ੍ਰੈਡਿਟ ਬਕਾਇਆ ਚੈੱਕ ਕਰੋ</string>
+    <string name="release_notes">Gemini API ਕ੍ਰੈਡਿਟ ਖਤਮ ਹੋਣ \'ਤੇ ਦਿਖਾਏ ਗਏ ਸੁਨੇਹੇ ਵਿੱਚ ਸੁਧਾਰ ਕੀਤਾ ਗਿਆ। JSON ਬੈਕਅੱਪ ਐਪਲ ਸੈਟਿੰਗਾਂ ਤੋਂ ਵੱਖਰੀ OpenAI ਸਿਸਟਮ ਹਦਾਇਤਾਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਰੱਖਦੇ ਹਨ।</string>
     <string name="call_message_open">ਇੱਕ ਸੁਨੇਹਾ ਲਿਖੋ</string>
     <string name="call_message">Gemini ਨੂੰ ਸੁਨੇਹਾ</string>
     <string name="call_message_send">ਭੇਜੋ</string>

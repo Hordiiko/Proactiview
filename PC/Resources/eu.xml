@@ -166,7 +166,7 @@
     <string name="whats_new">Zer berri</string>
     <string name="whats_new_version">Zer berri dago {0}-n</string>
     <string name="help_voice_examples">"Amaitu dei hau".&#10;"Atera argazki bat orain".&#10;"Atera argazki bat nire aurpegi osoa markoan dagoenean".&#10;"Hartu pantaila-argazkia".&#10;"Esadazu pantaila noiz pizten den".&#10;"Bilatu sarean non erosi dezakedan horrelako zerbait".</string>
-    <string name="release_notes">Oihartzunaren babes gehigarria — Elkarrizketa-kontrol gehiago&#10;Egiaztatu kreditu-saldoa Google AI Studio-n&#10;Egiaztatu kreditu-saldoa OpenAI Platform-n</string>
+    <string name="release_notes">Gemini API kredituak agortzen direnean erakusten den mezua hobetu da. JSON babeskopiek OpenAI sistemaren jarraibide bereiziak gordetzen dituzte Apple ezarpenetatik.</string>
     <string name="call_message">Mezua</string>
     <string name="call_message_send">Bidali</string>
     <string name="call_message_error">Ezin izan da mezua bidali.</string>

@@ -3,9 +3,9 @@
 "home.history" = "대화 기록";
 "home.settings" = "설정";
 "home.favorites" = "좋아하는 대화";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Gemini와 대화하고 카메라 이미지의 의미 있는 변화에 대한 설명을 들어보세요.";
-"home.no_key" = "먼저 설정에서 Gemini API 키를 저장하세요.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Gemini 4 Live 또는 GPT-Live-1.2와 실시간으로 대화하고 카메라에 보이는 장면에 대한 설명을 들어 보세요.";
+"home.no_key" = "먼저 설정에서 API 키를 저장하세요.";
 "settings.api_key" = "API 키 (Gemini)";
 "settings.save_key" = "API 키 저장";
 "settings.key_saved" = "API 키는 Keychain에 안전하게 저장되었습니다.";
@@ -15,7 +15,7 @@
 "common.error" = "오류";
 "call.title" = "대화";
 "call.start" = "통화 시작";
-"call.start_hint" = "Gemini에 연결하고 권한이 부여된 후 마이크를 시작합니다.";
+"call.start_hint" = "권한 부여 후 선택한 모델에 연결하고 마이크를 시작합니다.";
 "call.end" = "대화 종료";
 "call.ended_notice" = "대화가 종료되었습니다.";
 "call.connection_lost_notice" = "연결이 끊겼습니다.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "음성을 선택하고 해당 샘플을 재생합니다.";
 "settings.voice_preview_progress" = "샘플을 준비하거나 재생합니다. API 속도 제한에 도달하면 약 1분 정도 걸릴 수 있습니다.";
 "settings.echo_protection" = "추가 에코 보호";
-"settings.echo_protection_info" = "활성화되면 Gemini가 재생되는 동안 마이크 오디오가 전송되지 않습니다. 그러면 자연스러운 음성 중단을 사용할 수 없습니다.";
+"settings.echo_protection_info" = "활성화되면 Gemini / GPT가 재생되는 동안 마이크 오디오가 전송되지 않습니다. 그러면 자연스러운 음성 중단을 사용할 수 없습니다.";
 "settings.gestures_section" = "제스처";
 "settings.shake_enabled" = "대화 중 흔들기 동작";
 "settings.shake_sensitivity" = "흔들림 감도";
@@ -108,7 +108,7 @@
 "settings.billing" = "Google AI Studio에서 크레딧 잔액을 확인하세요.";
 "settings.paste_key" = "클립보드에서 키 붙여넣기";
 "settings.api_key_hint" = "공백 없이 키를 입력하거나 클립보드 버튼에서 붙여넣기 키를 사용하세요. 편집이 끝나면 키는 Keychain에 안전하게 저장됩니다.";
-"settings.key_invalid" = "공백 없이 유효한 Gemini API 키를 입력하세요.";
+"settings.key_invalid" = "공백 없이 유효한 API 키를 입력하세요.";
 "settings.key_clipboard_error" = "클립보드에 유효한 API 키가 포함되어 있지 않습니다. Google AI Studio에서 키를 복사하고 다시 시도하세요.";
 "settings.shake_unavailable_macos" = "흔들기 동작은 iPhone 및 iPad에서만 사용할 수 있습니다.";
 "settings.data_section" = "데이터 및 백업";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Gemini에 연결되었습니다.";
 "call.state_reconnecting" = "Gemini에 다시 연결하는 중…";
 "call.state_ended" = "대화가 종료되었습니다.";
-"call.microphone_permission_error" = "Gemini와 대화하려면 iOS 설정에서 마이크 액세스를 허용하세요.";
+"call.microphone_permission_error" = "대화를 시작하려면 설정에서 마이크 액세스를 허용하세요.";
 "call.media_resumed" = "재개합니다.";
 "call.media_paused" = "마이크, 카메라, 조명이 꺼졌습니다.";
 "call.default_name" = "대화";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API 키 (OpenAI)";
 "settings.key_use" = "이 키 사용";
 "call.options" = "더 많은 대화 제어 기능";
-"release_notes" = "추가 에코 보호 — 더 많은 대화 제어 기능\nGoogle AI Studio에서 크레딧 잔액을 확인하세요.\nOpenAI Platform에서 크레딧 잔액을 확인하세요.";
+"release_notes" = "GPT-Live 연결 처리 및 모델 설정이 개선되었습니다. 각 공급자에는 자체 API 키 제어, 검색 설정 및 시스템 지침이 있습니다. 통화 옵션 및 대화 기록의 VoiceOver 레이블 및 초점이 개선되었습니다.";
 "welcome.description" = "Gemini 4 Live 또는 GPT-Live-1.2와 실시간으로 대화하고 카메라에 보이는 장면에 대한 설명을 들어 보세요.";
 "call.toggle_microphone" = "마이크 음소거 / 마이크 음소거 해제";
 "call.toggle_camera" = "카메라 켜기 / 카메라 끄기";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "통화 단축 동작 1";
 "settings.call_shortcut_two" = "통화 단축 동작 2";
 "settings.run_call_shortcut" = "통화 단축 동작";
-"release_notes_ios" = "iPhone, iPad — 통화 단축 동작 1, 2";
+"release_notes_ios" = "바로가기 앱에서 직접 대화를 시작하세요. 추가 대화 컨트롤은 뒤로 버튼이 있는 별도의 메뉴를 엽니다.";
+"settings.model_configuration" = "모델 및 API 키 구성";
+"settings.default_model" = "기본 모델";
+"settings.additional_model_options" = "추가 설정";
+"settings.provider_instruction" = "%@ 시스템 지침";
+"settings.provider_reset_instruction" = "%@에 대한 기본 시스템 지침을 복원합니다.";
+"call.openai_error" = "OpenAI 오류 %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live 연결이 끊어졌습니다.";
+"call.openai_invalid_response" = "GPT-Live가 잘못된 응답을 반환했습니다.";

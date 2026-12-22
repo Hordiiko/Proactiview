@@ -166,7 +166,7 @@
     <string name="whats_new">Nini kipya</string>
     <string name="whats_new_version">Nini kipya katika {0}</string>
     <string name="help_voice_examples">“Katisha simu hii.”&#10;"Piga picha sasa."&#10;"Piga picha uso wangu wote ukiwa kwenye fremu."&#10;"Piga picha ya skrini."&#10;"Niambie wakati skrini inawaka."&#10;"Tafuta kwenye wavuti mahali naweza kununua kitu kama hiki."</string>
-    <string name="release_notes">Kinga ya ziada ya mwangwi — Vidhibiti zaidi vya mazungumzo&#10;Angalia salio la mkopo katika Google AI Studio&#10;Angalia salio la mkopo katika OpenAI Platform</string>
+    <string name="release_notes">Imeboresha ujumbe unaoonyeshwa wakati salio la Gemini API limeisha. Hifadhi nakala za JSON huhifadhi maagizo tofauti ya mfumo wa OpenAI kutoka kwa mipangilio ya Apple.</string>
     <string name="call_message">Ujumbe</string>
     <string name="call_message_send">Tuma</string>
     <string name="call_message_error">Ujumbe haukuweza kutumwa.</string>

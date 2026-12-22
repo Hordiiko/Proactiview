@@ -166,7 +166,7 @@
     <string name="whats_new">Ke eng se sesha</string>
     <string name="whats_new_version">Ke eng se sesha mo {0}</string>
     <string name="help_voice_examples">“Fedisa pitso ena.”&#10;“Tsaya senepe jaanong.”&#10;“Tsaya senepe fa sefatlhego sa me sotlhe se le mo foreimeng.”&#10;“Tsaya senepe sa sekerini.”&#10;“Mpolelele gore sekerini se bonesa leng.”&#10;“Batla mo webong gore nka reka kae sengwe se se tshwanang le seno.”</string>
-    <string name="release_notes">Tshireletso e e oketsegileng ya modumo — Ditaolo tse dingwe tsa motlotlo&#10;Tlhola balanse ya sekoloto mo Google AI Studio&#10;Tlhola balanse ya sekoloto mo OpenAI Platform</string>
+    <string name="release_notes">E tokafaditse molaetsa o o bontshiwang fa dikrediti tsa Gemini API di fedile. Dibekapo tsa JSON di boloka taelo e e farologaneng ya tsamaiso ya OpenAI go tswa mo dipeakanyong tsa Apple.</string>
     <string name="call_message">Molaetsa</string>
     <string name="call_message_send">Romela</string>
     <string name="call_message_error">Molaetsa ga o a kgona go romelwa.</string>

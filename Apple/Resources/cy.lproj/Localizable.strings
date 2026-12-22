@@ -3,9 +3,9 @@
 "home.history" = "Hanes sgwrs";
 "home.settings" = "Gosodiadau";
 "home.favorites" = "Hoff sgyrsiau";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Siaradwch â Gemini a chlywed disgrifiadau o newidiadau ystyrlon yn delwedd y camera.";
-"home.no_key" = "Arbedwch eich allwedd Gemini API yn y Gosodiadau yn gyntaf.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Sgwrsiwch yn fyw â Gemini 4 Live neu GPT-Live-1.2 a gwrandewch ar ddisgrifiadau o'r hyn y mae'r camera'n ei weld.";
+"home.no_key" = "Arbedwch allwedd API yn y Gosodiadau yn gyntaf.";
 "settings.api_key" = "Allwedd API (Gemini)";
 "settings.save_key" = "Arbedwch allwedd API";
 "settings.key_saved" = "Arbedwyd allwedd API yn ddiogel yn Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Gwall";
 "call.title" = "Sgwrs";
 "call.start" = "Dechrau galwad";
-"call.start_hint" = "Yn cysylltu â Gemini ac yn cychwyn y meicroffon ar ôl rhoi caniatâd.";
+"call.start_hint" = "Yn cysylltu â'r model a ddewiswyd ac yn cychwyn y meicroffon ar ôl i chi roi caniatâd.";
 "call.end" = "Gorffen sgwrs";
 "call.ended_notice" = "Daeth y sgwrs i ben.";
 "call.connection_lost_notice" = "Cysylltiad wedi'i golli.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Yn dewis y llais ac yn chwarae ei sampl";
 "settings.voice_preview_progress" = "Paratoi neu chwarae'r sampl. Os cyrhaeddir terfyn cyfradd API, gall hyn gymryd tua munud.";
 "settings.echo_protection" = "Amddiffyniad adlais ychwanegol";
-"settings.echo_protection_info" = "Pan fydd wedi'i alluogi, nid yw sain meicroffon yn cael ei anfon tra bod Gemini yn chwarae. Nid yw ymyrraeth llais naturiol ar gael wedyn.";
+"settings.echo_protection_info" = "Pan fydd wedi'i alluogi, nid yw sain meicroffon yn cael ei anfon tra bod Gemini / GPT yn chwarae. Nid yw ymyrraeth llais naturiol ar gael wedyn.";
 "settings.gestures_section" = "Ystumiau";
 "settings.shake_enabled" = "Ysgwyd ystum yn ystod sgwrs";
 "settings.shake_sensitivity" = "Ysgwyd sensitifrwydd";
@@ -108,7 +108,7 @@
 "settings.billing" = "Gwiriwch eich balans credyd yn Google AI Studio";
 "settings.paste_key" = "Gludo'r allwedd o'r clipfwrdd";
 "settings.api_key_hint" = "Rhowch yr allwedd heb fylchau neu defnyddiwch y botwm Gludo o'r clipfwrdd. Mae'r allwedd yn cael ei chadw'n ddiogel yn Keychain pan ddaw'r golygu i ben.";
-"settings.key_invalid" = "Rhowch allwedd Gemini API dilys heb fylchau.";
+"settings.key_invalid" = "Rhowch allwedd API ddilys heb fylchau.";
 "settings.key_clipboard_error" = "Nid yw'r clipfwrdd yn cynnwys allwedd API dilys. Copïwch yr allwedd o Google AI Studio a cheisiwch eto.";
 "settings.shake_unavailable_macos" = "Mae'r ystum ysgwyd ar gael ar iPhone ac iPad yn unig.";
 "settings.data_section" = "Data a gwneud copi wrth gefn";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Wedi'i gysylltu â Gemini.";
 "call.state_reconnecting" = "Wrthi'n ailgysylltu â Gemini…";
 "call.state_ended" = "Daeth y sgwrs i ben.";
-"call.microphone_permission_error" = "Caniatáu mynediad meicroffon mewn gosodiadau iOS i siarad â Gemini.";
+"call.microphone_permission_error" = "Caniatáu mynediad meicroffon yn y Gosodiadau i ddechrau sgwrs.";
 "call.media_resumed" = "Ailddechrau.";
 "call.media_paused" = "Meicroffon, camera a goleuadau i ffwrdd.";
 "call.default_name" = "Sgwrs";
@@ -172,7 +172,7 @@
 "openai_api_key" = "Allwedd API (OpenAI)";
 "settings.key_use" = "Defnyddio’r allwedd hon";
 "call.options" = "Mwy o reolaethau sgwrs";
-"release_notes" = "Amddiffyniad adlais ychwanegol — Mwy o reolaethau sgwrs\nGwiriwch y balans credyd yn Google AI Studio\nGwiriwch y balans credyd yn OpenAI Platform";
+"release_notes" = "Gwell trin cysylltiad GPT-Live a gosodiadau model. Mae gan bob darparwr ei reolaethau allwedd API ei hun, gosodiad chwilio, a chyfarwyddyd system. Gwell labeli VoiceOver a ffocws yn yr opsiynau galwadau a hanes sgwrsio.";
 "welcome.description" = "Sgwrsiwch yn fyw â Gemini 4 Live neu GPT-Live-1.2 a gwrandewch ar ddisgrifiadau o'r hyn y mae'r camera'n ei weld.";
 "call.toggle_microphone" = "Tewi meicroffon / Dad-dewi meicroffon";
 "call.toggle_camera" = "Trowch y camera ymlaen / Trowch y camera i ffwrdd";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Llwybr byr sgwrs 1";
 "settings.call_shortcut_two" = "Llwybr byr sgwrs 2";
 "settings.run_call_shortcut" = "Llwybr byr sgwrs";
-"release_notes_ios" = "iPhone, iPad — Llwybr byr sgwrs 1, 2";
+"release_notes_ios" = "Dechreuwch sgwrs yn uniongyrchol o'r app Shortcuts. Mae mwy o reolaethau sgwrs yn agor dewislen ar wahân gyda botwm Yn ôl.";
+"settings.model_configuration" = "Modelau a chyfluniad allwedd API";
+"settings.default_model" = "Model diofyn";
+"settings.additional_model_options" = "Gosodiadau ychwanegol";
+"settings.provider_instruction" = "Cyfarwyddyd system ar gyfer %@";
+"settings.provider_reset_instruction" = "Adfer y cyfarwyddyd system rhagosodedig ar gyfer %@";
+"call.openai_error" = "Gwall OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live datgysylltu.";
+"call.openai_invalid_response" = "Dychwelodd GPT-Live ymateb annilys.";

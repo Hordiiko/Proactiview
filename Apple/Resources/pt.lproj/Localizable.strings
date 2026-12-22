@@ -8,9 +8,9 @@
 "home.history" = "Histórico de conversas";
 "home.settings" = "Configurações";
 "home.favorites" = "Conversas favoritas";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Converse com o Gemini e deixe que ele descreva mudanças relevantes na imagem da câmera.";
-"home.no_key" = "Insira uma chave de API do Gemini para iniciar uma conversa.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Converse ao vivo com Gemini 4 Live ou GPT-Live-1.2 e ouça descrições do que a câmera vê.";
+"home.no_key" = "Salve primeiro uma chave de API em Configurações.";
 "settings.api_key" = "Chave de API (Gemini)";
 "settings.save_key" = "Salvar";
 "settings.key_saved" = "A chave da API foi salva com segurança nas Chaves.";
@@ -20,7 +20,7 @@
 "common.error" = "Erro";
 "call.title" = "Conversa ao vivo";
 "call.start" = "Iniciar conversa";
-"call.start_hint" = "Iniciar conversa";
+"call.start_hint" = "Conecta-se ao modelo selecionado e inicia o microfone após você conceder permissão.";
 "call.end" = "Encerrar conversa";
 "call.ended_notice" = "Conversa encerrada.";
 "call.connection_lost_notice" = "A conexão com o Gemini foi perdida. Verifique a conexão com a Internet e tente novamente.";
@@ -96,7 +96,7 @@
 "settings.voice_choice_hint" = "Voz do assistente";
 "settings.voice_preview_progress" = "Carregando vozes para o seu idioma.";
 "settings.echo_protection" = "Proteção extra contra eco";
-"settings.echo_protection_info" = "Se o Gemini interromper a própria fala, ative esta opção para a próxima chamada. O app pausa o envio do áudio do microfone enquanto o Gemini fala e o retoma depois.";
+"settings.echo_protection_info" = "Se o Gemini / GPT interromper a própria fala, ative esta opção para a próxima chamada. O app pausa o envio do áudio do microfone enquanto o Gemini / GPT fala e o retoma depois.";
 "settings.gestures_section" = "Gesto de agitar durante chamadas";
 "settings.shake_enabled" = "Gesto de agitar durante chamadas";
 "settings.shake_sensitivity" = "Sensibilidade ao agitar";
@@ -106,7 +106,7 @@
 "settings.billing" = "Consultar saldo de créditos no Google AI Studio";
 "settings.paste_key" = "Colar chave da área de transferência";
 "settings.api_key_hint" = "Chave de API do Gemini";
-"settings.key_invalid" = "Insira uma chave de API do Gemini válida, sem espaços.";
+"settings.key_invalid" = "Insira uma chave de API válida sem espaços.";
 "settings.key_clipboard_error" = "Não há uma chave de API na área de transferência. Copie a chave do Google AI Studio e tente novamente.";
 "settings.shake_unavailable_macos" = "Agite para desligar o microfone, a câmera e as luzes. Agite novamente para restaurá-los.";
 "settings.data_section" = "Backup de dados";
@@ -124,7 +124,7 @@
 "call.state_connected" = "Conexão com o Gemini estabelecida.";
 "call.state_reconnecting" = "Reconectando ao Gemini…";
 "call.state_ended" = "Conversa encerrada.";
-"call.microphone_permission_error" = "Permita o acesso ao microfone nas configurações do iOS para conversar com o Gemini.";
+"call.microphone_permission_error" = "Permita o acesso ao microfone nas configurações para iniciar uma conversa.";
 "call.media_resumed" = "Retomando.";
 "call.media_paused" = "Microfone, câmera e luzes desligados.";
 "call.default_name" = "Conversa";
@@ -191,7 +191,7 @@
 "openai_api_key" = "Chave de API (OpenAI)";
 "settings.key_use" = "Usar esta chave";
 "call.options" = "Mais controles da conversa";
-"release_notes" = "Proteção extra contra eco — Mais controles da conversa\nConsultar saldo de créditos no Google AI Studio\nConsultar saldo de créditos no OpenAI Platform";
+"release_notes" = "Melhor manipulação de conexão GPT-Live e configurações de modelo. Cada provedor tem seus próprios controles de chave de API, configuração de pesquisa e instruções do sistema. Rótulos VoiceOver aprimorados e foco nas opções de chamada e histórico de conversas.";
 "welcome.description" = "Converse ao vivo com Gemini 4 Live ou GPT-Live-1.2 e ouça descrições do que a câmera vê.";
 "call.toggle_microphone" = "Silenciar microfone / Ativar microfone";
 "call.toggle_camera" = "Ativar câmera / Desativar câmera";
@@ -202,4 +202,12 @@
 "settings.call_shortcut_one" = "Atalho de conversa 1";
 "settings.call_shortcut_two" = "Atalho de conversa 2";
 "settings.run_call_shortcut" = "Atalho de conversa";
-"release_notes_ios" = "iPhone, iPad — Atalho de conversa 1, 2";
+"release_notes_ios" = "Inicie uma conversa diretamente no aplicativo Atalhos. Mais controles de conversa abrem um menu separado com um botão Voltar.";
+"settings.model_configuration" = "Configuração de modelos e chave de API";
+"settings.default_model" = "Modelo padrão";
+"settings.additional_model_options" = "Configurações adicionais";
+"settings.provider_instruction" = "Instruções do sistema para %@";
+"settings.provider_reset_instruction" = "Restaure as instruções padrão do sistema para %@";
+"call.openai_error" = "Erro OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live desconectado.";
+"call.openai_invalid_response" = "GPT-Live retornou uma resposta inválida.";

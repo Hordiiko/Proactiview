@@ -3,9 +3,9 @@
 "home.history" = "Харилцааны түүх";
 "home.settings" = "Тохиргоо";
 "home.favorites" = "Дуртай ярианууд";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Gemini-тэй ярилцаж, камерын дүрс дэх мэдэгдэхүйц өөрчлөлтүүдийн тайлбарыг сонсоорой.";
-"home.no_key" = "Эхлээд \"Тохиргоо\" хэсэгт Gemini API түлхүүрээ хадгална уу.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Gemini 4 Live эсвэл GPT-Live-1.2-той шууд ярилцаж, камер юу харж байгааг сонсоорой.";
+"home.no_key" = "Эхлээд Тохиргоо хэсэгт API түлхүүрээ хадгална уу.";
 "settings.api_key" = "API түлхүүр (Gemini)";
 "settings.save_key" = "API түлхүүрийг хадгал";
 "settings.key_saved" = "API түлхүүрийг Keychain-д найдвартай хадгалсан.";
@@ -15,7 +15,7 @@
 "common.error" = "Алдаа";
 "call.title" = "Яриа";
 "call.start" = "Дуудлага эхлүүлэх";
-"call.start_hint" = "Gemini-д холбогдож зөвшөөрөл авсны дараа микрофоныг эхлүүлнэ.";
+"call.start_hint" = "Сонгосон загварт холбогдож, зөвшөөрөл өгсний дараа микрофоныг ажиллуулна.";
 "call.end" = "Ярилцлагыг дуусгах";
 "call.ended_notice" = "Яриа дууслаа.";
 "call.connection_lost_notice" = "Холболт тасарсан.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Дууг сонгож, дээжийг нь тоглодог";
 "settings.voice_preview_progress" = "Дээж бэлтгэх эсвэл тоглуулах. Хэрэв API хурдны хязгаарт хүрсэн бол энэ нь нэг минут орчим болно.";
 "settings.echo_protection" = "Нэмэлт цуурай хамгаалалт";
-"settings.echo_protection_info" = "Идэвхжүүлсэн үед Gemini тоглож байх үед микрофоны дууг илгээхгүй. Байгалийн дуу хоолойн тасалдал боломжгүй болно.";
+"settings.echo_protection_info" = "Идэвхжүүлсэн үед Gemini / GPT тоглож байх үед микрофоны дууг илгээхгүй. Байгалийн дуу хоолойн тасалдал боломжгүй болно.";
 "settings.gestures_section" = "Дохио зангаа";
 "settings.shake_enabled" = "Ярилцлагын үеэр дохио зангаа сэгсэрнэ үү";
 "settings.shake_sensitivity" = "Сэгсрэх мэдрэмж";
@@ -108,7 +108,7 @@
 "settings.billing" = "Google AI Studio дахь зээлийн үлдэгдлээ шалгана уу";
 "settings.paste_key" = "Түр санах ойноос товчлуурыг буулгана уу";
 "settings.api_key_hint" = "Түлхүүрийг хоосон зайгүйгээр оруулна уу эсвэл санах ойноос буулгах товчийг ашиглана уу. Түлхүүрийг засварлаж дуусах үед Keychain-д найдвартай хадгална.";
-"settings.key_invalid" = "Хүчинтэй Gemini API түлхүүрийг хоосон зайгүйгээр оруулна уу.";
+"settings.key_invalid" = "Хүчинтэй API түлхүүрийг хоосон зайгүйгээр оруулна уу.";
 "settings.key_clipboard_error" = "Түр санах ойд хүчинтэй API түлхүүр байхгүй байна. Google AI Studio-аас түлхүүрийг хуулаад дахин оролдоно уу.";
 "settings.shake_unavailable_macos" = "Сэгсрэх дохиог зөвхөн iPhone болон iPad дээр ашиглах боломжтой.";
 "settings.data_section" = "Өгөгдөл ба нөөцлөлт";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Gemini-д холбогдсон.";
 "call.state_reconnecting" = "Gemini-д дахин холбогдож байна…";
 "call.state_ended" = "Яриа дууслаа.";
-"call.microphone_permission_error" = "Gemini-тай ярихын тулд iOS тохиргоонд микрофонд хандахыг зөвшөөрнө үү.";
+"call.microphone_permission_error" = "Харилцаа эхлүүлэхийн тулд Тохиргоо хэсэгт микрофонд хандахыг зөвшөөрнө үү.";
 "call.media_resumed" = "Үргэлжлүүлж байна.";
 "call.media_paused" = "Микрофон, камер, гэрэл унтарсан.";
 "call.default_name" = "Яриа";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API түлхүүр (OpenAI)";
 "settings.key_use" = "Энэ түлхүүрийг ашиглах";
 "call.options" = "Илүү олон харилцан ярианы хяналт";
-"release_notes" = "Нэмэлт цуурай хамгаалалт — Илүү олон харилцан ярианы хяналт\nGoogle AI Studio дахь зээлийн үлдэгдлийг шалгана уу\nOpenAI Platform дахь зээлийн үлдэгдлийг шалгана уу";
+"release_notes" = "GPT-Live холболтын зохицуулалт болон загварын тохиргоог сайжруулсан. Үйлчилгээ үзүүлэгч бүр өөрийн API түлхүүрийн удирдлага, хайлтын тохиргоо, системийн заавартай байдаг. Сайжруулсан VoiceOver шошго, дуудлагын сонголт болон харилцан ярианы түүхэнд анхаарлаа төвлөрүүл.";
 "welcome.description" = "Gemini 4 Live эсвэл GPT-Live-1.2-той шууд ярилцаж, камер юу харж байгааг сонсоорой.";
 "call.toggle_microphone" = "Микрофоны дууг хаах / Микрофоны дууг нээх";
 "call.toggle_camera" = "Камерыг асаана уу / Камерыг унтраа";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Ярианы товчлол 1";
 "settings.call_shortcut_two" = "Ярианы товчлол 2";
 "settings.run_call_shortcut" = "Ярианы товчлол";
-"release_notes_ios" = "iPhone, iPad — Ярианы товчлол 1, 2";
+"release_notes_ios" = "Shortcuts програмаас шууд харилцан яриа эхлүүлнэ үү. Илүү олон харилцан ярианы удирдлага нь Буцах товчлуур бүхий тусдаа цэсийг нээнэ.";
+"settings.model_configuration" = "Загварууд болон API түлхүүрийн тохиргоо";
+"settings.default_model" = "Өгөгдмөл загвар";
+"settings.additional_model_options" = "Нэмэлт тохиргоо";
+"settings.provider_instruction" = "%@-д зориулсан системийн заавар";
+"settings.provider_reset_instruction" = "%@-д зориулсан өгөгдмөл системийн зааврыг сэргээнэ үү";
+"call.openai_error" = "OpenAI алдаа %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live салгагдсан.";
+"call.openai_invalid_response" = "GPT-Live буруу хариултыг буцаасан.";

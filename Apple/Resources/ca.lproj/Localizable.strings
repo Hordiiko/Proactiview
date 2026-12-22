@@ -3,9 +3,9 @@
 "home.history" = "Historial de converses";
 "home.settings" = "Configuració";
 "home.favorites" = "Converses preferides";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Parleu amb Gemini i escolteu descripcions de canvis significatius a la imatge de la càmera.";
-"home.no_key" = "Deseu primer la vostra clau Gemini API a Configuració.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Parla en directe amb Gemini 4 Live o GPT-Live-1.2 i escolta la descripció del que veu la càmera.";
+"home.no_key" = "Deseu primer una clau d'API a Configuració.";
 "settings.api_key" = "Clau API (Gemini)";
 "settings.save_key" = "Desa la clau API";
 "settings.key_saved" = "La clau API s'ha desat de forma segura a Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Error";
 "call.title" = "Conversa";
 "call.start" = "Inicia la trucada";
-"call.start_hint" = "Es connecta a Gemini i s'inicia el micròfon després de concedir el permís.";
+"call.start_hint" = "Es connecta al model seleccionat i inicia el micròfon després de concedir permís.";
 "call.end" = "Finalitzar la conversa";
 "call.ended_notice" = "S'ha acabat la conversa.";
 "call.connection_lost_notice" = "Connexió perduda.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Selecciona la veu i reprodueix la seva mostra";
 "settings.voice_preview_progress" = "Preparant o reproduint la mostra. Si s'arriba al límit de velocitat API, això pot trigar aproximadament un minut.";
 "settings.echo_protection" = "Protecció d'eco addicional";
-"settings.echo_protection_info" = "Quan està activat, l'àudio del micròfon no s'envia mentre es reprodueix Gemini. Aleshores, la interrupció natural de la veu no està disponible.";
+"settings.echo_protection_info" = "Quan està activat, l'àudio del micròfon no s'envia mentre es reprodueix Gemini / GPT. Aleshores, la interrupció natural de la veu no està disponible.";
 "settings.gestures_section" = "Gestos";
 "settings.shake_enabled" = "Gesto de sacsejar durant una conversa";
 "settings.shake_sensitivity" = "Agitar la sensibilitat";
@@ -108,7 +108,7 @@
 "settings.billing" = "Comproveu el vostre saldo de crèdit a Google AI Studio";
 "settings.paste_key" = "Enganxa la tecla del porta-retalls";
 "settings.api_key_hint" = "Introduïu la clau sense espais o utilitzeu el botó Enganxa des del porta-retalls. La clau es desa de forma segura a Keychain quan finalitzi l'edició.";
-"settings.key_invalid" = "Introduïu una clau Gemini API vàlida sense espais.";
+"settings.key_invalid" = "Introduïu una clau API vàlida sense espais.";
 "settings.key_clipboard_error" = "El porta-retalls no conté cap clau API vàlida. Copieu la clau de Google AI Studio i torneu-ho a provar.";
 "settings.shake_unavailable_macos" = "El gest de sacsejar només està disponible a iPhone i iPad.";
 "settings.data_section" = "Dades i còpia de seguretat";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Connectat a Gemini.";
 "call.state_reconnecting" = "S'està tornant a connectar a Gemini...";
 "call.state_ended" = "S'ha acabat la conversa.";
-"call.microphone_permission_error" = "Permet l'accés al micròfon a la configuració d'iOS per parlar amb Gemini.";
+"call.microphone_permission_error" = "Permet l'accés al micròfon a Configuració per iniciar una conversa.";
 "call.media_resumed" = "Reprenent.";
 "call.media_paused" = "Micròfon, càmera i llums apagats.";
 "call.default_name" = "Conversa";
@@ -172,7 +172,7 @@
 "openai_api_key" = "Clau API (OpenAI)";
 "settings.key_use" = "Fes servir aquesta clau";
 "call.options" = "Més controls de conversa";
-"release_notes" = "Protecció extra d'eco — Més controls de conversa\nComproveu el saldo de crèdit a Google AI Studio\nComproveu el saldo de crèdit a OpenAI Platform";
+"release_notes" = "S'ha millorat el maneig de la connexió GPT-Live i la configuració del model. Cada proveïdor té els seus propis controls de clau de l'API, configuració de cerca i instruccions del sistema. Etiquetes de VoiceOver millorades i enfocament a les opcions de trucada i a l'historial de converses.";
 "welcome.description" = "Parla en directe amb Gemini 4 Live o GPT-Live-1.2 i escolta la descripció del que veu la càmera.";
 "call.toggle_microphone" = "Silencia el micròfon / Activa el micròfon";
 "call.toggle_camera" = "Enceneu la càmera / Apagueu la càmera";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Drecera de conversa 1";
 "settings.call_shortcut_two" = "Drecera de conversa 2";
 "settings.run_call_shortcut" = "Drecera de conversa";
-"release_notes_ios" = "iPhone, iPad — Drecera de conversa 1, 2";
+"release_notes_ios" = "Inicieu una conversa directament des de l'aplicació Dreceres. Més controls de conversa obre un menú independent amb un botó Enrere.";
+"settings.model_configuration" = "Models i configuració de claus API";
+"settings.default_model" = "Model per defecte";
+"settings.additional_model_options" = "Configuracions addicionals";
+"settings.provider_instruction" = "Instruccions del sistema per a %@";
+"settings.provider_reset_instruction" = "Restaura la instrucció predeterminada del sistema per a %@";
+"call.openai_error" = "Error OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live desconnectat.";
+"call.openai_invalid_response" = "GPT-Live ha retornat una resposta no vàlida.";

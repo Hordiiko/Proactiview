@@ -166,7 +166,7 @@
     <string name="whats_new">Imataq musuq</string>
     <string name="whats_new_version">Imataq musuq kachkan {0} nisqapi</string>
     <string name="help_voice_examples">“Kay waqyakuyta tukuchiy”.&#10;“Kunanqa fotota horqoy”, nispa.&#10;“Lliw uyay marcopi kachkaptin fotota hurquy”.&#10;“Pantallapa fotonta hurquy.”&#10;“Pantalla k’anchariqtin willaway”, nispa.&#10;“Web nisqapi maskhay maymantachus kay hinata rantiyman chayta”.</string>
-    <string name="release_notes">Yapa eco hark’ay — Aswan rimanakuy kamachiy&#10;Google AI Studio nisqapi qullqimanta qullqita qhaway&#10;OpenAI Platform nisqapi qullqimanta qullqita qhaway</string>
+    <string name="release_notes">Gemini API qullqi quykuna tukusqa kaptin rikuchisqa willayta allinchasqa. JSON waqaychasqakuna sapaq OpenAI llamkana kamachiyta Apple churanakunamanta waqaychan.</string>
     <string name="call_message">Willay</string>
     <string name="call_message_send">Apachiy</string>
     <string name="call_message_error">Chay willakuytaqa manam apachiyta atirqakuchu.</string>

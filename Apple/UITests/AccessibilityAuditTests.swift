@@ -66,9 +66,16 @@ final class AccessibilityAuditTests: XCTestCase {
         XCTAssertTrue(ustawienia.isHittable)
 
         ustawienia.tap()
+        let configuration = app.buttons["Konfiguracja modeli i kluczy API"]
+        XCTAssertTrue(configuration.waitForExistence(timeout: 3))
+        configuration.tap()
         XCTAssertTrue(app.textFields["Klucz API (Gemini)"].waitForExistence(timeout: 3))
         XCTAssertTrue(app.textFields["Klucz API (OpenAI)"].exists)
+        XCTAssertFalse(app.buttons["Wklej klucz ze schowka · Gemini"].exists)
+        XCTAssertTrue(app.buttons["Wklej klucz ze schowka · OpenAI"].exists)
 
+        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertTrue(configuration.waitForExistence(timeout: 3))
         app.navigationBars.buttons.firstMatch.tap()
         dismissNotificationBannerIfNeeded()
         historia.tap()

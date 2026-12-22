@@ -3,9 +3,9 @@
 "home.history" = "Historia e bisedave";
 "home.settings" = "Cilësimet";
 "home.favorites" = "Bisedat e preferuara";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Flisni me Gemini dhe dëgjoni përshkrime të ndryshimeve domethënëse në imazhin e kamerës.";
-"home.no_key" = "Ruani fillimisht çelësin tuaj Gemini API te \"Cilësimet\".";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Bisedo në kohë reale me Gemini 4 Live ose GPT-Live-1.2 dhe dëgjo përshkrime të asaj që sheh kamera.";
+"home.no_key" = "Ruani fillimisht një çelës API te \"Cilësimet\".";
 "settings.api_key" = "Çelësi API (Gemini)";
 "settings.save_key" = "Ruani çelësin API";
 "settings.key_saved" = "Çelësi API u ruajt në mënyrë të sigurt në Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Gabim";
 "call.title" = "Bashkëbisedim";
 "call.start" = "Filloni thirrjen";
-"call.start_hint" = "Lidhet me Gemini dhe nis mikrofonin pasi të jepet leja.";
+"call.start_hint" = "Lidhet me modelin e zgjedhur dhe nis mikrofonin pasi të jepni lejen.";
 "call.end" = "Përfundoni bisedën";
 "call.ended_notice" = "Biseda përfundoi.";
 "call.connection_lost_notice" = "Lidhja humbi.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Zgjedh zërin dhe luan mostrën e tij";
 "settings.voice_preview_progress" = "Përgatitja ose luajtja e mostrës. Nëse arrihet kufiri i normës API, kjo mund të zgjasë rreth një minutë.";
 "settings.echo_protection" = "Mbrojtje shtesë nga jehona";
-"settings.echo_protection_info" = "Kur aktivizohet, audioja e mikrofonit nuk dërgohet gjatë riprodhimit të Gemini. Ndërprerja natyrale e zërit atëherë nuk ofrohet.";
+"settings.echo_protection_info" = "Kur aktivizohet, audioja e mikrofonit nuk dërgohet gjatë riprodhimit të Gemini / GPT. Ndërprerja natyrale e zërit atëherë nuk ofrohet.";
 "settings.gestures_section" = "Gjestet";
 "settings.shake_enabled" = "Shkundni gjestin gjatë një bisede";
 "settings.shake_sensitivity" = "Shkundni ndjeshmërinë";
@@ -108,7 +108,7 @@
 "settings.billing" = "Kontrolloni gjendjen tuaj të kreditit në Google AI Studio";
 "settings.paste_key" = "Ngjit tastin nga kujtesa";
 "settings.api_key_hint" = "Futni çelësin pa hapësira ose përdorni butonin Paste nga clipboard. Çelësi ruhet në mënyrë të sigurt në Keychain kur redaktimi përfundon.";
-"settings.key_invalid" = "Fut një çelës të vlefshëm Gemini API pa hapësira.";
+"settings.key_invalid" = "Fut një çelës të vlefshëm API pa hapësira.";
 "settings.key_clipboard_error" = "Clipboard nuk përmban një çelës të vlefshëm API. Kopjo çelësin nga Google AI Studio dhe provo sërish.";
 "settings.shake_unavailable_macos" = "Gjesti i tundjes ofrohet vetëm në iPhone dhe iPad.";
 "settings.data_section" = "Të dhëna dhe kopje rezervë";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Lidhur me Gemini.";
 "call.state_reconnecting" = "Po rilidhet me Gemini…";
 "call.state_ended" = "Biseda përfundoi.";
-"call.microphone_permission_error" = "Lejo qasjen e mikrofonit në cilësimet e iOS për të folur me Gemini.";
+"call.microphone_permission_error" = "Lejo qasjen e mikrofonit te \"Cilësimet\" për të nisur një bisedë.";
 "call.media_resumed" = "Rifillimi.";
 "call.media_paused" = "Mikrofoni, kamera dhe dritat e fikur.";
 "call.default_name" = "Bashkëbisedim";
@@ -172,7 +172,7 @@
 "openai_api_key" = "Çelësi API (OpenAI)";
 "settings.key_use" = "Përdor këtë çelës";
 "call.options" = "Më shumë kontrolle bisedash";
-"release_notes" = "Mbrojtje shtesë nga jehona — Më shumë kontrolle bisedash\nKontrolloni gjendjen e kredisë në Google AI Studio\nKontrolloni gjendjen e kredisë në OpenAI Platform";
+"release_notes" = "Trajtimi i përmirësuar i lidhjes GPT-Live dhe cilësimet e modelit. Çdo ofrues ka kontrollet e veta të çelësave API, cilësimet e kërkimit dhe udhëzimet e sistemit. Etiketat dhe fokusi i përmirësuar i VoiceOver në opsionet e telefonatave dhe historikun e bisedave.";
 "welcome.description" = "Bisedo në kohë reale me Gemini 4 Live ose GPT-Live-1.2 dhe dëgjo përshkrime të asaj që sheh kamera.";
 "call.toggle_microphone" = "Çaktivizo mikrofonin / Riaktivizo mikrofonin";
 "call.toggle_camera" = "Aktivizo kamerën / Fike kamerën";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Shkurtore bisede 1";
 "settings.call_shortcut_two" = "Shkurtore bisede 2";
 "settings.run_call_shortcut" = "Shkurtore bisede";
-"release_notes_ios" = "iPhone, iPad — Shkurtore bisede 1, 2";
+"release_notes_ios" = "Filloni një bisedë direkt nga aplikacioni Shortcuts. Më shumë kontrolle të bisedës hap një meny të veçantë me një buton Prapa.";
+"settings.model_configuration" = "Modelet dhe konfigurimi i çelësit API";
+"settings.default_model" = "Modeli i parazgjedhur";
+"settings.additional_model_options" = "Cilësimet shtesë";
+"settings.provider_instruction" = "Udhëzimet e sistemit për %@";
+"settings.provider_reset_instruction" = "Rivendos udhëzimin e parazgjedhur të sistemit për %@";
+"call.openai_error" = "Gabim OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live u shkëput.";
+"call.openai_invalid_response" = "GPT-Live ktheu një përgjigje të pavlefshme.";

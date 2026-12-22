@@ -3,9 +3,9 @@
 "home.history" = "Elkarrizketa historia";
 "home.settings" = "Ezarpenak";
 "home.favorites" = "Elkarrizketa gogokoenak";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Hitz egin Gemini-rekin eta entzun kameraren irudian aldaketa esanguratsuen deskribapenak.";
-"home.no_key" = "Gorde lehenik Gemini API gakoa Ezarpenak atalean.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Hitz egin zuzenean Gemini 4 Live edo GPT-Live-1.2-rekin eta entzun kamerak ikusten duenaren deskribapena.";
+"home.no_key" = "Gorde lehenik API gako bat Ezarpenak atalean.";
 "settings.api_key" = "API tekla (Gemini)";
 "settings.save_key" = "Gorde API gakoa";
 "settings.key_saved" = "API gakoa modu seguruan gorde da Keychain-n.";
@@ -15,7 +15,7 @@
 "common.error" = "Errorea";
 "call.title" = "Elkarrizketa";
 "call.start" = "Hasi deia";
-"call.start_hint" = "Gemini-era konektatzen da eta mikrofonoa abiarazten du baimena eman ondoren.";
+"call.start_hint" = "Hautatutako modelora konektatzen da eta mikrofonoa abiarazten du baimena eman ondoren.";
 "call.end" = "Amaitu elkarrizketa";
 "call.ended_notice" = "Elkarrizketa amaitu da.";
 "call.connection_lost_notice" = "Konexioa galdu da.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Ahotsa hautatzen du eta bere lagina erreproduzitzen du";
 "settings.voice_preview_progress" = "Lagina prestatzea edo erreproduzitzea. API tasa-mugara iristen bada, minutu bat inguru iraun dezake.";
 "settings.echo_protection" = "Oihartzun babes gehigarria";
-"settings.echo_protection_info" = "Gaituta dagoenean, mikrofonoaren audioa ez da bidaltzen Gemini erreproduzitzen ari den bitartean. Orduan, ahots-etendura naturala ez dago erabilgarri.";
+"settings.echo_protection_info" = "Gaituta dagoenean, mikrofonoaren audioa ez da bidaltzen Gemini / GPT erreproduzitzen ari den bitartean. Orduan, ahots-etendura naturala ez dago erabilgarri.";
 "settings.gestures_section" = "Keinuak";
 "settings.shake_enabled" = "Astindu keinua elkarrizketa batean zehar";
 "settings.shake_sensitivity" = "Astindu sentsibilitatea";
@@ -108,7 +108,7 @@
 "settings.billing" = "Egiaztatu zure kreditu-saldoa Google AI Studio-n";
 "settings.paste_key" = "Itsatsi tekla arbeletik";
 "settings.api_key_hint" = "Sartu tekla zuriunerik gabe edo erabili Itsatsi tekla arbeletik botoia. Gakoa modu seguruan gordetzen da Keychain-en editatzea amaitzen denean.";
-"settings.key_invalid" = "Idatzi baliozko Gemini API gako bat zuriunerik gabe.";
+"settings.key_invalid" = "Sartu baliozko API gako bat zuriunerik gabe.";
 "settings.key_clipboard_error" = "Arbelak ez du baliozko API gakorik. Kopiatu gakoa Google AI Studio-tik eta saiatu berriro.";
 "settings.shake_unavailable_macos" = "Astindu keinua iPhone eta iPad-en soilik dago erabilgarri.";
 "settings.data_section" = "Datuak eta babeskopia";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Gemini-ra konektatuta.";
 "call.state_reconnecting" = "Gemini-ra berriro konektatzen…";
 "call.state_ended" = "Elkarrizketa amaitu da.";
-"call.microphone_permission_error" = "Baimendu mikrofonorako sarbidea iOS ezarpenetan Gemini-rekin hitz egiteko.";
+"call.microphone_permission_error" = "Baimendu mikrofonorako sarbidea Ezarpenak atalean elkarrizketa bat hasteko.";
 "call.media_resumed" = "Berrekiten.";
 "call.media_paused" = "Mikrofonoa, kamera eta argiak itzalita.";
 "call.default_name" = "Elkarrizketa";
@@ -172,7 +172,7 @@
 "openai_api_key" = "API tekla (OpenAI)";
 "settings.key_use" = "Erabili gako hau";
 "call.options" = "Elkarrizketa-kontrol gehiago";
-"release_notes" = "Oihartzunaren babes gehigarria — Elkarrizketa-kontrol gehiago\nEgiaztatu kreditu-saldoa Google AI Studio-n\nEgiaztatu kreditu-saldoa OpenAI Platform-n";
+"release_notes" = "GPT-Live konexioen kudeaketa eta ereduaren ezarpenak hobetu dira. Hornitzaile bakoitzak bere API gakoen kontrolak, bilaketa ezarpenak eta sistemaren instrukzioak ditu. VoiceOver-en etiketak hobetu dira eta fokua deien aukeretan eta elkarrizketen historian.";
 "welcome.description" = "Hitz egin zuzenean Gemini 4 Live edo GPT-Live-1.2-rekin eta entzun kamerak ikusten duenaren deskribapena.";
 "call.toggle_microphone" = "Isilarazi mikrofonoa / Aktibatu mikrofonoa berriro";
 "call.toggle_camera" = "Piztu kamera / Itzali kamera";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Elkarrizketaren lasterbidea 1";
 "settings.call_shortcut_two" = "Elkarrizketaren lasterbidea 2";
 "settings.run_call_shortcut" = "Elkarrizketaren lasterbidea";
-"release_notes_ios" = "iPhone, iPad — Elkarrizketaren lasterbidea 1, 2";
+"release_notes_ios" = "Hasi elkarrizketa zuzenean Lasterbideak aplikaziotik. Elkarrizketa-kontrol gehiagok aparteko menu bat irekitzen du Atzera botoi batekin.";
+"settings.model_configuration" = "Ereduak eta API gakoen konfigurazioa";
+"settings.default_model" = "Eredu lehenetsia";
+"settings.additional_model_options" = "Ezarpen gehigarriak";
+"settings.provider_instruction" = "%@ sistemaren argibideak";
+"settings.provider_reset_instruction" = "Berrezarri %@ sistemaren instrukzio lehenetsia";
+"call.openai_error" = "OpenAI errorea %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live deskonektatu da.";
+"call.openai_invalid_response" = "GPT-Live-k erantzun baliogabea itzuli du.";

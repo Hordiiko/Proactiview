@@ -2,6 +2,22 @@ import XCTest
 @testable import Proactiview
 
 final class PortableArchiveTests: XCTestCase {
+    func testLegacySystemInstructionIsKeptForBothProviders() throws {
+        let data = Data(#"{"languageCode":"en","systemInstruction":"Keep my instruction."}"#.utf8)
+        let settings = try JSONDecoder().decode(AppSettings.self, from: data)
+        XCTAssertEqual(settings.systemInstruction, "Keep my instruction.")
+        XCTAssertEqual(settings.openAiSystemInstruction, "Keep my instruction.")
+    }
+
+    @MainActor
+    func testOpenAiServiceKeepsTheProviderAndRedactsErrorMessage() {
+        let body = Data(#"{"error":{"code":"invalid_api_key","message":"The credential was rejected."}}"#.utf8)
+        let failure = OpenAiLiveTransport.serviceError(code: 401, body: body)
+        XCTAssertEqual(failure, .openAiService(code: 401, reason: "invalid_api_key"))
+        XCTAssertFalse(failure.isQuotaOrBillingError)
+        XCTAssertTrue(GeminiLiveError.openAiService(code: 429, reason: "insufficient_quota").isQuotaOrBillingError)
+    }
+
     func testWyczerpaneKredytySaRozpoznawaneJakoBladRozliczen() {
         let error = GeminiLiveError.service(
             code: 1011,

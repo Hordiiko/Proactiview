@@ -3,9 +3,9 @@
 "home.history" = "Historie konverzace";
 "home.settings" = "Nastavení";
 "home.favorites" = "Oblíbené rozhovory";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Mluvte se Gemini a poslouchejte popisy smysluplných změn v obrazu kamery.";
-"home.no_key" = "Nejprve uložte klíč Gemini API do Nastavení.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Mluvte živě s Gemini 4 Live nebo GPT-Live-1.2 a poslechněte si popis toho, co vidí kamera.";
+"home.no_key" = "Nejprve uložte klíč API v Nastavení.";
 "settings.api_key" = "Klíč API (Gemini)";
 "settings.save_key" = "Uložit klíč API";
 "settings.key_saved" = "Klíč API byl bezpečně uložen v Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Chyba";
 "call.title" = "Konverzace";
 "call.start" = "Zahájit hovor";
-"call.start_hint" = "Připojí se k Gemini a spustí mikrofon po udělení oprávnění.";
+"call.start_hint" = "Po udělení oprávnění se připojí k vybranému modelu a spustí mikrofon.";
 "call.end" = "Ukončete konverzaci";
 "call.ended_notice" = "Konverzace skončila.";
 "call.connection_lost_notice" = "Spojení ztraceno.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Vybere hlas a přehraje jeho ukázku";
 "settings.voice_preview_progress" = "Příprava nebo přehrávání ukázky. Pokud je dosaženo limitu rychlosti API, může to trvat asi minutu.";
 "settings.echo_protection" = "Dodatečná ochrana proti ozvěně";
-"settings.echo_protection_info" = "Když je povoleno, zvuk mikrofonu se při přehrávání Gemini neodesílá. Přirozené přerušení hlasu pak není k dispozici.";
+"settings.echo_protection_info" = "Když je povoleno, zvuk mikrofonu se při přehrávání Gemini / GPT neodesílá. Přirozené přerušení hlasu pak není k dispozici.";
 "settings.gestures_section" = "Gesta";
 "settings.shake_enabled" = "Gesto zatřesení během konverzace";
 "settings.shake_sensitivity" = "Citlivost třesu";
@@ -108,7 +108,7 @@
 "settings.billing" = "Zkontrolujte zůstatek svého kreditu v Google AI Studio";
 "settings.paste_key" = "Vložte klíč ze schránky";
 "settings.api_key_hint" = "Zadejte klíč bez mezer nebo použijte tlačítko Vložit ze schránky. Po ukončení úprav je klíč bezpečně uložen v Keychain.";
-"settings.key_invalid" = "Zadejte platný klíč Gemini API bez mezer.";
+"settings.key_invalid" = "Zadejte platný klíč API bez mezer.";
 "settings.key_clipboard_error" = "Schránka neobsahuje platný klíč API. Zkopírujte klíč ze Google AI Studio a zkuste to znovu.";
 "settings.shake_unavailable_macos" = "Gesto zatřesení je dostupné pouze na iPhonu a iPadu.";
 "settings.data_section" = "Data a zálohování";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Připojeno k Gemini.";
 "call.state_reconnecting" = "Opětovné připojování k Gemini…";
 "call.state_ended" = "Konverzace skončila.";
-"call.microphone_permission_error" = "Chcete-li mluvit se Gemini, povolte v nastavení iOS přístup k mikrofonu.";
+"call.microphone_permission_error" = "Chcete-li zahájit konverzaci, povolte v Nastavení přístup k mikrofonu.";
 "call.media_resumed" = "Obnovování.";
 "call.media_paused" = "Mikrofon, kamera a světla vypnutá.";
 "call.default_name" = "Konverzace";
@@ -172,7 +172,7 @@
 "openai_api_key" = "Klíč API (OpenAI)";
 "settings.key_use" = "Použít tento klíč";
 "call.options" = "Více ovládacích prvků konverzace";
-"release_notes" = "Extra ochrana proti ozvěně — Více ovládacích prvků konverzace\nZkontrolujte zůstatek kreditu v Google AI Studio\nZkontrolujte zůstatek kreditu v OpenAI Platform";
+"release_notes" = "Vylepšené zpracování připojení GPT-Live a nastavení modelu. Každý poskytovatel má vlastní ovládací prvky klíče API, nastavení vyhledávání a systémové instrukce. Vylepšené štítky VoiceOver a zaměření v možnostech volání a historii konverzací.";
 "welcome.description" = "Mluvte živě s Gemini 4 Live nebo GPT-Live-1.2 a poslechněte si popis toho, co vidí kamera.";
 "call.toggle_microphone" = "Ztlumit mikrofon / Zapnout mikrofon";
 "call.toggle_camera" = "Zapněte fotoaparát / Vypněte fotoaparát";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Zkratka pro hovor 1";
 "settings.call_shortcut_two" = "Zkratka pro hovor 2";
 "settings.run_call_shortcut" = "Zkratka pro hovor";
-"release_notes_ios" = "iPhone, iPad — Zkratka pro hovor 1, 2";
+"release_notes_ios" = "Zahajte konverzaci přímo z aplikace Zkratky. Další ovládací prvky konverzace otevře samostatnou nabídku s tlačítkem Zpět.";
+"settings.model_configuration" = "Modely a konfigurace klíče API";
+"settings.default_model" = "Výchozí model";
+"settings.additional_model_options" = "Další nastavení";
+"settings.provider_instruction" = "Systémové instrukce pro %@";
+"settings.provider_reset_instruction" = "Obnovte výchozí systémové instrukce pro %@";
+"call.openai_error" = "Chyba OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live odpojeno.";
+"call.openai_invalid_response" = "GPT-Live vrátil neplatnou odpověď.";

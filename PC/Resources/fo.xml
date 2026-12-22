@@ -166,7 +166,7 @@
     <string name="whats_new">Hvat er nýtt</string>
     <string name="whats_new_version">Hvat er nýtt í {0}</string>
     <string name="help_voice_examples">„Enda hetta samrøðuna.“&#10;„Tak eina mynd nú.“&#10;“Tak eina mynd, tá alt andlitið hjá mær er í rammuni.”&#10;„Tak eina skermmynd.“&#10;„Sig mær, tá skermurin tendrar.“&#10;“Leita á netinum eftir, hvar eg kann keypa okkurt sovorðið.”</string>
-    <string name="release_notes">Eyka ekkoverja — Fleiri samrøðustýringar&#10;Kanna kredittsaldu í Google AI Studio .&#10;Kanna kredittsaldu í OpenAI Platform .</string>
+    <string name="release_notes">Betrað um boðini, sum verða víst, tá Gemini API-eintøk eru troytt. JSON backups varðveita serstøku OpenAI skipanarleiðbeiningina frá Apple innstillingum.</string>
     <string name="call_message">Boð</string>
     <string name="call_message_send">Senda</string>
     <string name="call_message_error">Boðini kundu ikki sendast.</string>

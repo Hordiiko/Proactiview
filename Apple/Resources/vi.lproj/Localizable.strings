@@ -3,9 +3,9 @@
 "home.history" = "Lịch sử cuộc trò chuyện";
 "home.settings" = "Cài đặt";
 "home.favorites" = "Cuộc trò chuyện yêu thích";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Trò chuyện với Gemini và nghe mô tả về những thay đổi có ý nghĩa trong hình ảnh camera.";
-"home.no_key" = "Trước tiên, hãy lưu khóa Gemini API của bạn trong Cài đặt.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Trò chuyện trực tiếp với Gemini 4 Live hoặc GPT-Live-1.2 và nghe mô tả những gì camera nhìn thấy.";
+"home.no_key" = "Trước tiên hãy lưu khóa API trong Cài đặt.";
 "settings.api_key" = "Phím API (Gemini)";
 "settings.save_key" = "Lưu khóa API";
 "settings.key_saved" = "Khóa API đã được lưu an toàn trong Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Lỗi";
 "call.title" = "Cuộc hội thoại";
 "call.start" = "Bắt đầu cuộc gọi";
-"call.start_hint" = "Kết nối với Gemini và khởi động micrô sau khi được cấp phép.";
+"call.start_hint" = "Kết nối với kiểu máy đã chọn và khởi động micrô sau khi bạn cấp quyền.";
 "call.end" = "Kết thúc cuộc trò chuyện";
 "call.ended_notice" = "Cuộc trò chuyện kết thúc.";
 "call.connection_lost_notice" = "Mất kết nối.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Chọn giọng nói và phát mẫu của nó";
 "settings.voice_preview_progress" = "Chuẩn bị hoặc chơi mẫu. Nếu đạt đến giới hạn tốc độ API, quá trình này có thể mất khoảng một phút.";
 "settings.echo_protection" = "Bảo vệ tiếng vang bổ sung";
-"settings.echo_protection_info" = "Khi được bật, âm thanh micrô sẽ không được gửi khi Gemini đang phát. Khi đó, gián đoạn giọng nói tự nhiên sẽ không khả dụng.";
+"settings.echo_protection_info" = "Khi được bật, âm thanh micrô sẽ không được gửi khi Gemini / GPT đang phát. Khi đó, gián đoạn giọng nói tự nhiên sẽ không khả dụng.";
 "settings.gestures_section" = "Cử chỉ";
 "settings.shake_enabled" = "Cử chỉ lắc trong cuộc trò chuyện";
 "settings.shake_sensitivity" = "Độ nhạy lắc";
@@ -108,7 +108,7 @@
 "settings.billing" = "Kiểm tra số dư tín dụng của bạn trong Google AI Studio";
 "settings.paste_key" = "Dán khóa từ bảng nhớ tạm";
 "settings.api_key_hint" = "Nhập khóa không có dấu cách hoặc sử dụng nút Dán phím từ bảng nhớ tạm. Khóa được lưu an toàn trong Keychain khi quá trình chỉnh sửa kết thúc.";
-"settings.key_invalid" = "Nhập khóa Gemini API hợp lệ không có dấu cách.";
+"settings.key_invalid" = "Nhập khóa API hợp lệ không có dấu cách.";
 "settings.key_clipboard_error" = "Bảng nhớ tạm không chứa khóa API hợp lệ. Sao chép khóa từ Google AI Studio và thử lại.";
 "settings.shake_unavailable_macos" = "Cử chỉ lắc chỉ khả dụng trên iPhone và iPad.";
 "settings.data_section" = "Dữ liệu và sao lưu";
@@ -126,7 +126,7 @@
 "call.state_connected" = "Đã kết nối với Gemini.";
 "call.state_reconnecting" = "Đang kết nối lại với Gemini…";
 "call.state_ended" = "Cuộc trò chuyện kết thúc.";
-"call.microphone_permission_error" = "Cho phép truy cập micrô trong cài đặt iOS để nói chuyện với Gemini.";
+"call.microphone_permission_error" = "Cho phép truy cập micrô trong Cài đặt để bắt đầu cuộc trò chuyện.";
 "call.media_resumed" = "Đang tiếp tục.";
 "call.media_paused" = "Microphone, camera và đèn tắt.";
 "call.default_name" = "Cuộc hội thoại";
@@ -172,7 +172,7 @@
 "openai_api_key" = "Phím API (OpenAI)";
 "settings.key_use" = "Dùng khóa này";
 "call.options" = "Nhiều điều khiển cuộc trò chuyện hơn";
-"release_notes" = "Bảo vệ tiếng vang bổ sung — Nhiều điều khiển cuộc trò chuyện hơn\nKiểm tra số dư tín dụng trong Google AI Studio\nKiểm tra số dư tín dụng trong OpenAI Platform";
+"release_notes" = "Cải thiện cài đặt mô hình và xử lý kết nối GPT-Live. Mỗi nhà cung cấp có các điều khiển khóa API, cài đặt tìm kiếm và hướng dẫn hệ thống riêng. Cải thiện nhãn và tiêu điểm của VoiceOver trong các tùy chọn cuộc gọi và lịch sử hội thoại.";
 "welcome.description" = "Trò chuyện trực tiếp với Gemini 4 Live hoặc GPT-Live-1.2 và nghe mô tả những gì camera nhìn thấy.";
 "call.toggle_microphone" = "Tắt tiếng micrô / Bật tiếng micrô";
 "call.toggle_camera" = "Bật máy ảnh / Tắt máy ảnh";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Phím tắt cuộc trò chuyện 1";
 "settings.call_shortcut_two" = "Phím tắt cuộc trò chuyện 2";
 "settings.run_call_shortcut" = "Phím tắt cuộc trò chuyện";
-"release_notes_ios" = "iPhone, iPad — Phím tắt cuộc trò chuyện 1, 2";
+"release_notes_ios" = "Bắt đầu cuộc trò chuyện trực tiếp từ ứng dụng Phím tắt. Các điều khiển cuộc trò chuyện khác sẽ mở ra một menu riêng biệt bằng nút Quay lại.";
+"settings.model_configuration" = "Cấu hình mô hình và khóa API";
+"settings.default_model" = "Mô hình mặc định";
+"settings.additional_model_options" = "Cài đặt bổ sung";
+"settings.provider_instruction" = "Hướng dẫn hệ thống cho %@";
+"settings.provider_reset_instruction" = "Khôi phục hướng dẫn hệ thống mặc định cho %@";
+"call.openai_error" = "Lỗi OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live bị ngắt kết nối.";
+"call.openai_invalid_response" = "GPT-Live trả về phản hồi không hợp lệ.";

@@ -166,7 +166,7 @@
     <string name="whats_new">什麼是新的</string>
     <string name="whats_new_version">{0} 的新功能</string>
     <string name="help_voice_examples">「結束通話。」&#10;「現在拍一張照片。」&#10;「等我的整張臉都入鏡時再拍照。」&#10;「擷取螢幕畫面。」&#10;「螢幕亮起時告訴我。」&#10;「上網查一下哪裡能買到類似的東西。」</string>
-    <string name="release_notes">額外的迴聲保護 — 更多對話控制&#10;檢查Google AI Studio中的貸方餘額&#10;檢查OpenAI Platform中的貸方餘額</string>
+    <string name="release_notes">改進了 Gemini API 積分耗盡時顯示的訊息。 JSON 備份保留來自 Apple 設定的單獨 OpenAI 系統指令。</string>
     <string name="call_message">訊息</string>
     <string name="call_message_send">傳送</string>
     <string name="call_message_error">訊息無法發送。</string>

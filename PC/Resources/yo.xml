@@ -166,7 +166,7 @@
     <string name="whats_new">Kini tuntun</string>
     <string name="whats_new_version">Kini tuntun ni {0}</string>
     <string name="help_voice_examples">"Pari ipe yii."&#10;"Ya fọto ni bayi."&#10;“Ya fọ́tò nígbà tí gbogbo ojú mi bá hàn nínú àwòrán.”&#10;"Ya sikirinifoto."&#10;"Sọ fun mi nigbati iboju ba tan."&#10;"Ṣawari aaye ayelujara fun ibiti mo ti le ra nkan bii eyi."</string>
-    <string name="release_notes">Idaabobo iwoyi afikun — Awọn iṣakoso ibaraẹnisọrọ diẹ sii&#10;Ṣayẹwo iwọntunwọnsi kirẹditi ni Google AI Studio&#10;Ṣayẹwo iwọntunwọnsi kirẹditi ni OpenAI Platform</string>
+    <string name="release_notes">Imudara ifiranṣẹ ti o han nigbati awọn kirẹditi Gemini API ti rẹ. Awọn afẹyinti JSON ṣe itọju itọnisọna eto OpenAI lọtọ lati awọn eto Apple.</string>
     <string name="call_message">Ìfiránṣẹ́</string>
     <string name="call_message_send">Firanṣẹ</string>
     <string name="call_message_error">A ko le fi ifiranṣẹ ranṣẹ.</string>

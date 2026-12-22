@@ -3,9 +3,9 @@
 "home.history" = "تاریخچه مکالمه";
 "home.settings" = "تنظیمات";
 "home.favorites" = "گفتگوهای مورد علاقه";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "با Gemini صحبت کنید و توضیحاتی در مورد تغییرات معنی دار در تصویر دوربین بشنوید.";
-"home.no_key" = "ابتدا کلید Gemini API خود را در تنظیمات ذخیره کنید.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "با Gemini 4 Live یا GPT-Live-1.2 زنده گفت‌وگو کنید و توضیح آنچه را دوربین می‌بیند بشنوید.";
+"home.no_key" = "ابتدا یک کلید API را در تنظیمات ذخیره کنید.";
 "settings.api_key" = "کلید API (Gemini)";
 "settings.save_key" = "کلید API را ذخیره کنید";
 "settings.key_saved" = "کلید API به طور ایمن در Keychain ذخیره شد.";
@@ -15,7 +15,7 @@
 "common.error" = "خطا";
 "call.title" = "گفتگو";
 "call.start" = "تماس را شروع کنید";
-"call.start_hint" = "به Gemini متصل می شود و پس از اعطای مجوز، میکروفون را راه اندازی می کند.";
+"call.start_hint" = "به مدل انتخابی متصل می شود و پس از اعطای مجوز، میکروفون را راه اندازی می کند.";
 "call.end" = "پایان گفتگو";
 "call.ended_notice" = "گفتگو تمام شد.";
 "call.connection_lost_notice" = "اتصال قطع شد.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "صدا را انتخاب می کند و نمونه آن را پخش می کند";
 "settings.voice_preview_progress" = "آماده سازی یا پخش نمونه. اگر به حد مجاز نرخ API رسیده باشد، ممکن است حدود یک دقیقه طول بکشد.";
 "settings.echo_protection" = "حفاظت اکو اضافی";
-"settings.echo_protection_info" = "در صورت فعال بودن، صدای میکروفون هنگام پخش Gemini ارسال نمی شود. پس از آن قطع صدای طبیعی در دسترس نیست.";
+"settings.echo_protection_info" = "در صورت فعال بودن، صدای میکروفون هنگام پخش Gemini / GPT ارسال نمی شود. پس از آن قطع صدای طبیعی در دسترس نیست.";
 "settings.gestures_section" = "حرکات";
 "settings.shake_enabled" = "در حین مکالمه ژست تکان دهید";
 "settings.shake_sensitivity" = "حساسیت را تکان دهید";
@@ -108,7 +108,7 @@
 "settings.billing" = "موجودی اعتبار خود را در Google AI Studio بررسی کنید";
 "settings.paste_key" = "چسباندن کلید از کلیپ بورد";
 "settings.api_key_hint" = "کلید را بدون فاصله وارد کنید یا از دکمه Paste from clipboard استفاده کنید. هنگامی که ویرایش به پایان می رسد، کلید به طور ایمن در Keychain ذخیره می شود.";
-"settings.key_invalid" = "یک کلید معتبر Gemini API بدون فاصله وارد کنید.";
+"settings.key_invalid" = "یک کلید API معتبر بدون فاصله وارد کنید.";
 "settings.key_clipboard_error" = "کلیپ بورد حاوی یک کلید معتبر API نیست. کلید Google AI Studio را کپی کنید و دوباره امتحان کنید.";
 "settings.shake_unavailable_macos" = "حرکت لرزش فقط در iPhone و iPad در دسترس است.";
 "settings.data_section" = "داده ها و پشتیبان گیری";
@@ -126,7 +126,7 @@
 "call.state_connected" = "به Gemini متصل است.";
 "call.state_reconnecting" = "در حال اتصال مجدد به Gemini…";
 "call.state_ended" = "گفتگو تمام شد.";
-"call.microphone_permission_error" = "به میکروفون در تنظیمات iOS اجازه دهید تا با Gemini صحبت کند.";
+"call.microphone_permission_error" = "برای شروع مکالمه، به میکروفون در تنظیمات اجازه دهید.";
 "call.media_resumed" = "از سرگیری.";
 "call.media_paused" = "میکروفون، دوربین و چراغ خاموش.";
 "call.default_name" = "گفتگو";
@@ -172,7 +172,7 @@
 "openai_api_key" = "کلید API (OpenAI)";
 "settings.key_use" = "از این کلید استفاده کنید";
 "call.options" = "کنترل‌های مکالمه بیشتر";
-"release_notes" = "حفاظت از اکو اضافی — کنترل‌های مکالمه بیشتر\nموجودی اعتبار را در Google AI Studio بررسی کنید\nموجودی اعتبار را در OpenAI Platform بررسی کنید";
+"release_notes" = "بهبود مدیریت اتصال GPT-Live و تنظیمات مدل. هر ارائه دهنده کنترل های کلید API، تنظیمات جستجو و دستورالعمل های سیستم خود را دارد. برچسب‌های VoiceOver بهبود یافته و تمرکز در گزینه‌های تماس و تاریخچه مکالمه.";
 "welcome.description" = "با Gemini 4 Live یا GPT-Live-1.2 زنده گفت‌وگو کنید و توضیح آنچه را دوربین می‌بیند بشنوید.";
 "call.toggle_microphone" = "میکروفون را بی صدا کنید / میکروفون را باصدا کنید";
 "call.toggle_camera" = "دوربین را روشن کنید / دوربین را خاموش کنید";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "میان‌بُر مکالمه 1";
 "settings.call_shortcut_two" = "میان‌بُر مکالمه 2";
 "settings.run_call_shortcut" = "میان‌بُر مکالمه";
-"release_notes_ios" = "iPhone, iPad — میان‌بُر مکالمه 1, 2";
+"release_notes_ios" = "یک مکالمه را مستقیماً از برنامه Shortcuts شروع کنید. کنترل‌های بیشتر مکالمه یک منوی جداگانه با دکمه بازگشت باز می‌کند.";
+"settings.model_configuration" = "مدل ها و پیکربندی کلید API";
+"settings.default_model" = "مدل پیش فرض";
+"settings.additional_model_options" = "تنظیمات اضافی";
+"settings.provider_instruction" = "دستورالعمل سیستم برای %@";
+"settings.provider_reset_instruction" = "دستورالعمل سیستم پیش فرض را برای %@ بازیابی کنید";
+"call.openai_error" = "خطای OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "GPT-Live قطع شد.";
+"call.openai_invalid_response" = "GPT-Live یک پاسخ نامعتبر برگرداند.";

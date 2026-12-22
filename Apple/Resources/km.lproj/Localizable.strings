@@ -3,9 +3,9 @@
 "home.history" = "ប្រវត្តិនៃការសន្ទនា";
 "home.settings" = "ការកំណត់";
 "home.favorites" = "ការសន្ទនាដែលចូលចិត្ត";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "និយាយជាមួយ Gemini ហើយស្តាប់ការពិពណ៌នាអំពីការផ្លាស់ប្តូរដ៏មានអត្ថន័យនៅក្នុងរូបភាពកាមេរ៉ា។";
-"home.no_key" = "រក្សាទុកសោ Gemini API របស់អ្នកនៅក្នុងការកំណត់ជាមុនសិន។";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "ជជែកផ្ទាល់ជាមួយ Gemini 4 Live ឬ GPT-Live-1.2 ហើយស្ដាប់ការពិពណ៌នាអំពីអ្វីដែលកាមេរ៉ាមើលឃើញ។";
+"home.no_key" = "រក្សាទុកសោ API នៅក្នុងការកំណត់ជាមុនសិន។";
 "settings.api_key" = "គ្រាប់ចុច API (Gemini)";
 "settings.save_key" = "រក្សាទុកគ្រាប់ចុច API";
 "settings.key_saved" = "គ្រាប់ចុច API ត្រូវបានរក្សាទុកដោយសុវត្ថិភាពនៅក្នុង Keychain ។";
@@ -15,7 +15,7 @@
 "common.error" = "កំហុស";
 "call.title" = "ការសន្ទនា";
 "call.start" = "ចាប់ផ្តើមការហៅទូរសព្ទ";
-"call.start_hint" = "ភ្ជាប់ទៅ Gemini ហើយចាប់ផ្តើមមីក្រូហ្វូនបន្ទាប់ពីការអនុញ្ញាតត្រូវបានផ្តល់។";
+"call.start_hint" = "ភ្ជាប់ទៅម៉ូដែលដែលបានជ្រើសរើស ហើយចាប់ផ្តើមមីក្រូហ្វូន បន្ទាប់ពីអ្នកផ្តល់ការអនុញ្ញាត។";
 "call.end" = "បញ្ចប់ការសន្ទនា";
 "call.ended_notice" = "ការសន្ទនាបានបញ្ចប់។";
 "call.connection_lost_notice" = "ការតភ្ជាប់ត្រូវបានបាត់បង់។";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "ជ្រើសរើសសំឡេង និងចាក់គំរូរបស់វា។";
 "settings.voice_preview_progress" = "កំពុងរៀបចំឬលេងគំរូ។ ប្រសិនបើដែនកំណត់អត្រា API ត្រូវបានឈានដល់ វាអាចចំណាយពេលប្រហែលមួយនាទី។";
 "settings.echo_protection" = "ការការពារអេកូបន្ថែម";
-"settings.echo_protection_info" = "នៅពេលបើក សំឡេងមីក្រូហ្វូនមិនត្រូវបានផ្ញើទេ ខណៈពេលដែល Gemini កំពុងចាក់។ បន្ទាប់មកការរំខានដោយសំឡេងធម្មជាតិគឺមិនអាចប្រើបានទេ។";
+"settings.echo_protection_info" = "នៅពេលបើក សំឡេងមីក្រូហ្វូនមិនត្រូវបានផ្ញើទេ ខណៈពេលដែល Gemini / GPT កំពុងចាក់។ បន្ទាប់មកការរំខានដោយសំឡេងធម្មជាតិគឺមិនអាចប្រើបានទេ។";
 "settings.gestures_section" = "កាយវិការ";
 "settings.shake_enabled" = "អ្រងួនកាយវិការកំឡុងពេលសន្ទនា";
 "settings.shake_sensitivity" = "ភាពរសើបញ័រ";
@@ -108,7 +108,7 @@
 "settings.billing" = "ពិនិត្យសមតុល្យឥណទានរបស់អ្នកនៅក្នុង Google AI Studio";
 "settings.paste_key" = "បិទភ្ជាប់គន្លឹះពីក្តារតម្បៀតខ្ទាស់";
 "settings.api_key_hint" = "បញ្ចូលសោដោយគ្មានដកឃ្លា ឬប្រើគ្រាប់ចុចបិទភ្ជាប់ពីប៊ូតុងក្ដារតម្បៀតខ្ទាស់។ សោត្រូវបានរក្សាទុកដោយសុវត្ថិភាពនៅក្នុង Keychain នៅពេលការកែសម្រួលបញ្ចប់។";
-"settings.key_invalid" = "បញ្ចូលសោ Gemini API ត្រឹមត្រូវដោយគ្មានដកឃ្លា។";
+"settings.key_invalid" = "បញ្ចូលសោ API ត្រឹមត្រូវដោយគ្មានដកឃ្លា។";
 "settings.key_clipboard_error" = "ក្ដារតម្បៀតខ្ទាស់មិនមានសោ API ត្រឹមត្រូវទេ។ ចម្លងគន្លឹះពី Google AI Studio ហើយព្យាយាមម្តងទៀត។";
 "settings.shake_unavailable_macos" = "កាយវិការញ័រមាននៅលើ iPhone និង iPad ប៉ុណ្ណោះ។";
 "settings.data_section" = "ទិន្នន័យ និងការបម្រុងទុក";
@@ -126,7 +126,7 @@
 "call.state_connected" = "បានភ្ជាប់ទៅ Gemini ។";
 "call.state_reconnecting" = "កំពុងភ្ជាប់ទៅ Gemini ឡើងវិញ…";
 "call.state_ended" = "ការសន្ទនាបានបញ្ចប់។";
-"call.microphone_permission_error" = "អនុញ្ញាតឱ្យចូលប្រើមីក្រូហ្វូននៅក្នុងការកំណត់ iOS ដើម្បីនិយាយទៅកាន់ Gemini ។";
+"call.microphone_permission_error" = "អនុញ្ញាតឱ្យចូលប្រើមីក្រូហ្វូននៅក្នុងការកំណត់ ដើម្បីចាប់ផ្តើមការសន្ទនា។";
 "call.media_resumed" = "កំពុងបន្ត។";
 "call.media_paused" = "មីក្រូហ្វូន កាមេរ៉ា និងភ្លើងបិទ។";
 "call.default_name" = "ការសន្ទនា";
@@ -172,7 +172,7 @@
 "openai_api_key" = "គ្រាប់ចុច API (OpenAI)";
 "settings.key_use" = "ប្រើសោនេះ";
 "call.options" = "ការគ្រប់គ្រងការសន្ទនាច្រើនទៀត";
-"release_notes" = "ការការពារអេកូបន្ថែម — ការគ្រប់គ្រងការសន្ទនាច្រើនទៀត\nពិនិត្យសមតុល្យឥណទានក្នុង Google AI Studio\nពិនិត្យសមតុល្យឥណទានក្នុង OpenAI Platform";
+"release_notes" = "ធ្វើឱ្យប្រសើរឡើងនូវការគ្រប់គ្រងការតភ្ជាប់ GPT-Live និងការកំណត់ម៉ូដែល។ អ្នកផ្តល់សេវានីមួយៗមានការគ្រប់គ្រងសោ API ផ្ទាល់ខ្លួន ការកំណត់ការស្វែងរក និងការណែនាំប្រព័ន្ធ។ កែលម្អស្លាក VoiceOver និងផ្តោតលើជម្រើសការហៅទូរសព្ទ និងប្រវត្តិសន្ទនា។";
 "welcome.description" = "ជជែកផ្ទាល់ជាមួយ Gemini 4 Live ឬ GPT-Live-1.2 ហើយស្ដាប់ការពិពណ៌នាអំពីអ្វីដែលកាមេរ៉ាមើលឃើញ។";
 "call.toggle_microphone" = "បិទមីក្រូហ្វូន / បើកមីក្រូហ្វូន";
 "call.toggle_camera" = "បើកកាមេរ៉ា / បិទកាមេរ៉ា";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "ផ្លូវកាត់សម្រាប់ការសន្ទនា 1";
 "settings.call_shortcut_two" = "ផ្លូវកាត់សម្រាប់ការសន្ទនា 2";
 "settings.run_call_shortcut" = "ផ្លូវកាត់សម្រាប់ការសន្ទនា";
-"release_notes_ios" = "iPhone, iPad — ផ្លូវកាត់សម្រាប់ការសន្ទនា 1, 2";
+"release_notes_ios" = "ចាប់ផ្តើមការសន្ទនាដោយផ្ទាល់ពីកម្មវិធីផ្លូវកាត់។ ការគ្រប់គ្រងការសន្ទនាបន្ថែមទៀតបើកម៉ឺនុយដាច់ដោយឡែកដោយប្រើប៊ូតុងថយក្រោយ។";
+"settings.model_configuration" = "ម៉ូដែល និងការកំណត់រចនាសម្ព័ន្ធគន្លឹះ API";
+"settings.default_model" = "គំរូលំនាំដើម";
+"settings.additional_model_options" = "ការកំណត់បន្ថែម";
+"settings.provider_instruction" = "ការណែនាំអំពីប្រព័ន្ធសម្រាប់ %@";
+"settings.provider_reset_instruction" = "ស្តារការណែនាំប្រព័ន្ធលំនាំដើមសម្រាប់ %@";
+"call.openai_error" = "កំហុស OpenAI %1$@៖ %2$@";
+"call.openai_disconnected" = "GPT-Live ត្រូវបានផ្តាច់។";
+"call.openai_invalid_response" = "GPT-Live ត្រឡប់ការឆ្លើយតបមិនត្រឹមត្រូវ។";

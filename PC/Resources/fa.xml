@@ -166,7 +166,7 @@
     <string name="whats_new">چه چیزی جدید است</string>
     <string name="whats_new_version">آنچه در {0} جدید است</string>
     <string name="help_voice_examples">«این تماس را تمام کن.»&#10;«الان عکس بگیر.»&#10;«وقتی تمام صورتم در کادر بود، عکس بگیر.»&#10;«از صفحه عکس بگیر.»&#10;«وقتی صفحه روشن شد، به من خبر بده.»&#10;«در اینترنت بگرد و ببین از کجا می‌توانم چیزی شبیه این بخرم.»</string>
-    <string name="release_notes">حفاظت از اکو اضافی — کنترل‌های مکالمه بیشتر&#10;موجودی اعتبار را در Google AI Studio بررسی کنید&#10;موجودی اعتبار را در OpenAI Platform بررسی کنید</string>
+    <string name="release_notes">پیام نشان داده شده در زمانی که اعتبارات API Gemini تمام می شود بهبود یافته است. پشتیبان‌گیری‌های JSON دستورالعمل سیستم OpenAI جداگانه را از تنظیمات اپل حفظ می‌کنند.</string>
     <string name="call_message">پیام</string>
     <string name="call_message_send">ارسال کنید</string>
     <string name="call_message_error">پیام ارسال نشد.</string>

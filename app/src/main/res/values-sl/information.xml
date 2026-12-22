@@ -11,7 +11,7 @@
     <string name="help_voice">Glasovni ukazi med klicem</string>
     <string name="help_voice_examples">»Končaj klic.«\n»Zdaj posnemi fotografijo.«\n»Posnemi fotografijo, ko bo moj obraz v celoti v kadru.«\n»Zajemi posnetek zaslona.«\n»Povej mi, ko zaslon zasveti.«\n»Poišči na spletu, kje lahko kupim kaj podobnega.«</string>
     <string name="help_voice_light">\"Vklopi svetilko.\"\n\"Izklopi svetilko.\"</string>
-    <string name="release_notes">Pridržite tipko za povečanje glasnosti — Posnemi fotografijo / posnetek zaslona\nPridržite tipko za zmanjšanje glasnosti — Končaj pogovor\n\nDodatna zaščita pred odmevom — Več kontrolnikov za pogovor\nPreverite dobroimetje v Google AI Studio\nPreverite dobroimetje v OpenAI Platform</string>
+    <string name="release_notes">Izboljšano sporočilo, prikazano, ko so krediti Gemini API izčrpani. Varnostne kopije JSON ohranjajo sistemska navodila OpenAI, ločena od Applovih nastavitev.</string>
     <string name="call_message_open">Napišite sporočilo</string>
     <string name="call_message">Sporočilo za Gemini</string>
     <string name="call_message_send">Pošlji</string>

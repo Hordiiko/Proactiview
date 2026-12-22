@@ -1,5 +1,5 @@
-"NSMicrophoneUsageDescription" = "Proactiview Geminiతో వాయిస్ సంభాషణల కోసం మైక్రోఫోన్‌ని ఉపయోగిస్తుంది.";
-"NSCameraUsageDescription" = "Proactiview కెమెరాను ఉపయోగిస్తుంది కాబట్టి Gemini మీ పరిసరాలను వివరించగలదు.";
+"NSMicrophoneUsageDescription" = "Proactiview Gemini / GPTతో వాయిస్ సంభాషణల కోసం మైక్రోఫోన్‌ని ఉపయోగిస్తుంది.";
+"NSCameraUsageDescription" = "Proactiview కెమెరాను ఉపయోగిస్తుంది కాబట్టి Gemini / GPT మీ పరిసరాలను వివరించగలదు.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview సంభాషణ సమయంలో మీరు తీసిన ఫోటోలను Proactiview ఆల్బమ్‌లో సేవ్ చేస్తుంది.";
-"NSScreenCaptureUsageDescription" = "Proactiview మీ స్క్రీన్‌ని Geminiతో షేర్ చేస్తుంది, యాప్‌లను ఉపయోగించడంలో మీకు సహాయం చేయడానికి మరియు కనిపించే వాటిని వివరించడానికి.";
+"NSScreenCaptureUsageDescription" = "Proactiview మీ స్క్రీన్‌ని Gemini / GPTతో షేర్ చేస్తుంది, యాప్‌లను ఉపయోగించడంలో మీకు సహాయం చేయడానికి మరియు కనిపించే వాటిని వివరించడానికి.";
 "NSPhotoLibraryUsageDescription" = "సంగ్రహించిన చిత్రాలను తెరవండి";

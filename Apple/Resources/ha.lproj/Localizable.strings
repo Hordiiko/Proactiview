@@ -3,9 +3,9 @@
 "home.history" = "Tarihin tattaunawa";
 "home.settings" = "Saituna";
 "home.favorites" = "Tattaunawar da aka fi so";
-"home.subtitle" = "Gemini 4 Live";
-"home.description" = "Yi magana da Gemini kuma ku ji kwatancen canje-canje masu ma'ana a cikin hoton kamara.";
-"home.no_key" = "Ajiye maɓallin Gemini API naka a cikin Saitunan farko.";
+"home.subtitle" = "Gemini 4 Live · GPT-Live-1.2";
+"home.description" = "Yi hira kai tsaye da Gemini 4 Live ko GPT-Live-1.2, ka saurari bayanin abin da kyamara take gani.";
+"home.no_key" = "Ajiye maɓallin API a cikin Saituna da farko.";
 "settings.api_key" = "Maɓallin API (Gemini)";
 "settings.save_key" = "Ajiye maɓallin API";
 "settings.key_saved" = "An adana maɓallin API a amintaccen Keychain.";
@@ -15,7 +15,7 @@
 "common.error" = "Kuskure";
 "call.title" = "Tattaunawa";
 "call.start" = "Fara kira";
-"call.start_hint" = "Yana haɗi zuwa Gemini kuma yana kunna makirufo bayan an ba da izini.";
+"call.start_hint" = "Yana haɗi zuwa samfurin da aka zaɓa kuma yana fara makirufo bayan kun ba da izini.";
 "call.end" = "Ƙarshen magana";
 "call.ended_notice" = "Tattaunawa ta ƙare.";
 "call.connection_lost_notice" = "Haɗin kai ya ɓace.";
@@ -98,7 +98,7 @@
 "settings.voice_choice_hint" = "Yana zaɓar muryar kuma yana kunna samfurin sa";
 "settings.voice_preview_progress" = "Ana shirya ko kunna samfurin. Idan an kai iyakar ƙimar API, wannan na iya ɗaukar kusan minti ɗaya.";
 "settings.echo_protection" = "Ƙarin kariyar amsawa";
-"settings.echo_protection_info" = "Lokacin da aka kunna, ba a aika sautin makirufo yayin da Gemini ke kunne. Babu katsewar murya ta dabi'a sannan babu.";
+"settings.echo_protection_info" = "Lokacin da aka kunna, ba a aika sautin makirufo yayin da Gemini / GPT ke kunne. Babu katsewar murya ta dabi'a sannan babu.";
 "settings.gestures_section" = "Hannun hannu";
 "settings.shake_enabled" = "Girgiza alama yayin zance";
 "settings.shake_sensitivity" = "Girgiza hankali";
@@ -108,7 +108,7 @@
 "settings.billing" = "Bincika ma'auni na kiredit a cikin Google AI Studio";
 "settings.paste_key" = "Manna maɓalli daga allo";
 "settings.api_key_hint" = "Shigar da maɓallin ba tare da sarari ba ko amfani da maɓallin Manna daga maɓallin allo. Ana adana maɓalli amintacce a cikin Keychain lokacin da gyara ya ƙare.";
-"settings.key_invalid" = "Shigar da ingantaccen maɓallin Gemini API ba tare da sarari ba.";
+"settings.key_invalid" = "Shigar da maɓallin API mai aiki ba tare da sarari ba.";
 "settings.key_clipboard_error" = "Alloton ba ya ƙunshe da maɓallin API mai aiki. Kwafi maɓallin daga Google AI Studio kuma a sake gwadawa.";
 "settings.shake_unavailable_macos" = "Alamar girgiza tana samuwa kawai akan iPhone da iPad.";
 "settings.data_section" = "Data da madadin";
@@ -126,7 +126,7 @@
 "call.state_connected" = "An haɗa zuwa Gemini.";
 "call.state_reconnecting" = "Ana sake haɗawa zuwa Gemini…";
 "call.state_ended" = "Tattaunawa ta ƙare.";
-"call.microphone_permission_error" = "Bada damar makirufo a cikin saitunan iOS don yin magana da Gemini.";
+"call.microphone_permission_error" = "Bada damar makirufo a cikin Saituna don fara tattaunawa.";
 "call.media_resumed" = "Ci gaba";
 "call.media_paused" = "Makirifo, kamara da hasken wuta.";
 "call.default_name" = "Tattaunawa";
@@ -172,7 +172,7 @@
 "openai_api_key" = "Maɓallin API (OpenAI)";
 "settings.key_use" = "Yi amfani da wannan maɓalli";
 "call.options" = "Ƙarin sarrafa tattaunawa";
-"release_notes" = "Kariyar amsawa — Ƙarin sarrafa tattaunawa\nDuba ma'aunin kiredit a cikin Google AI Studio\nDuba ma'aunin kiredit a cikin OpenAI Platform";
+"release_notes" = "Ingantattun kulawar haɗin GPT-Live da saitunan ƙira. Kowane mai bayarwa yana da nasa sarrafa maɓalli na API, saitin bincike, da koyarwar tsarin. Ingantattun alamun VoiceOver da mayar da hankali a cikin zaɓuɓɓukan kira da tarihin tattaunawa.";
 "welcome.description" = "Yi hira kai tsaye da Gemini 4 Live ko GPT-Live-1.2, ka saurari bayanin abin da kyamara take gani.";
 "call.toggle_microphone" = "A kashe makirufo / Kunna makirufo ɗin";
 "call.toggle_camera" = "Kunna kamara / Kashe kamara";
@@ -183,4 +183,12 @@
 "settings.call_shortcut_one" = "Gajeriyar hanyar hira 1";
 "settings.call_shortcut_two" = "Gajeriyar hanyar hira 2";
 "settings.run_call_shortcut" = "Gajeriyar hanyar hira";
-"release_notes_ios" = "iPhone, iPad — Gajeriyar hanyar hira 1, 2";
+"release_notes_ios" = "Fara tattaunawa kai tsaye daga aikace-aikacen Gajerun hanyoyi. Ƙarin sarrafa tattaunawa yana buɗe menu daban tare da maɓallin Baya.";
+"settings.model_configuration" = "Samfura da saitin maɓallin API";
+"settings.default_model" = "Tsoho samfurin";
+"settings.additional_model_options" = "Ƙarin saituna";
+"settings.provider_instruction" = "Umarnin tsarin don %@";
+"settings.provider_reset_instruction" = "Mayar da tsoffin umarnin tsarin don %@";
+"call.openai_error" = "Kuskuren OpenAI %1$@: %2$@";
+"call.openai_disconnected" = "An katse GPT-Live.";
+"call.openai_invalid_response" = "GPT-Live ya mayar da martani mara inganci.";

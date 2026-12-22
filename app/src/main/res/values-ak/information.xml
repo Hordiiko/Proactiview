@@ -11,7 +11,7 @@
     <string name="help_voice">Ɛnne ahyɛde bere a wɔrefrɛ no</string>
     <string name="help_voice_examples">“Fa ɔfrɛ yi ba awiei.”\n“Twa mfonini mprempren.”\n“Twa mfonini bere a m’anim nyinaa wɔ frame no mu no.”\n“Twa mfonini a ɛwɔ screen so.”\n“Ka kyerɛ me bere a screen no hyerɛn.”\n“Hwehwɛ baabi a metumi atɔ biribi te sɛ eyi wɔ wɛbsaet no so.”</string>
     <string name="help_voice_light">“Dan kanea a wɔde tow tow no.”\n“Dum kanea a wɔde tow tow no.”</string>
-    <string name="release_notes">Mia nne a ɛkɔ soro no kyɛ — Twa mfonini / screenshot a wɔde kyerɛw nsɛm\nMia nne a ɛba fam no kyɛ — Fa nkɔmmɔbɔ no ba awiei\n\nEcho ahobammɔ foforo — Nkɔmmɔbɔ so tumidi pii\nHwɛ credit balance wɔ Google AI Studio mu\nHwɛ credit balance wɔ OpenAI Platform mu</string>
+    <string name="release_notes">Wɔatu mpɔn wɔ nkrasɛm a wɔkyerɛ bere a Gemini API credits no awie no. JSON backups kora OpenAI nhyehyɛe akwankyerɛ a ɛyɛ soronko no so fi Apple nhyehyɛe mu.</string>
     <string name="call_message_open">Kyerɛw nkrasɛm bi</string>
     <string name="call_message">Nkrasɛm a wɔde kɔma Gemini</string>
     <string name="call_message_send">Mane</string>
