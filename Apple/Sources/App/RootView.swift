@@ -344,13 +344,13 @@ private struct HomeNavigationLabel: View {
         HStack(spacing: 12) {
             Image(systemName: systemImage)
                 .font(.title3.weight(.semibold))
-                .foregroundStyle(prominent ? Color.white : Color.accentColor)
+                .foregroundStyle(prominent ? Color.primary : Color.accentColor)
                 .frame(width: 28)
                 .accessibilityHidden(true)
             Text(title)
                 .lineLimit(nil)
                 .multilineTextAlignment(.leading)
-                .foregroundStyle(prominent ? Color.white : Color.primary)
+                .foregroundStyle(Color.primary)
                 .frame(maxWidth: .infinity, alignment: alignment)
         }
         .frame(maxWidth: .infinity, minHeight: 44, alignment: alignment)
@@ -359,7 +359,7 @@ private struct HomeNavigationLabel: View {
         .background {
             if prominent {
                 RoundedRectangle(cornerRadius: 12, style: .continuous)
-                    .fill(Color.accentColor)
+                    .fill(Color.accentColor.opacity(0.16))
             }
         }
     }
