@@ -314,6 +314,7 @@ private struct CallView: View {
     let conversationToContinue: Conversation?
     @State private var didAttemptAutomaticStart = false
     @State private var showsMessageComposer = false
+    @State private var areMoreControlsExpanded = false
 #if os(iOS)
     @State private var shakeDetector = ShakeDetector()
 #elseif os(macOS)
@@ -441,25 +442,12 @@ private struct CallView: View {
     private var controls: some View {
         VStack(spacing: 8) {
             primaryControls
-#if os(iOS)
-            Menu {
-                moreControlItems
-            } label: {
-                Label(L("call.options"), systemImage: "ellipsis.circle")
-                    .frame(maxWidth: .infinity, minHeight: 44)
-            }
-            .accessibilityLabel(L("call.options"))
-            .accessibilityActions {
-                callControlAccessibilityActions
-            }
-#else
-            DisclosureGroup(L("call.options")) {
+            DisclosureGroup(L("call.options"), isExpanded: $areMoreControlsExpanded) {
                 moreControls
             }
             .accessibilityActions {
                 callControlAccessibilityActions
             }
-#endif
         }
         .buttonStyle(.bordered)
     }
@@ -915,25 +903,14 @@ private struct SettingsView: View {
                     Text("Gemini 4 Live").tag("gemini")
                     Text(OpenAiLiveTransport.name).tag("openai")
                 }
+            }
+
+            Section("Gemini") {
                 apiKeyField
                 ProviderKeyActions(key: $apiKey, openAi: false, didPaste: saveAPIKeyIfNeeded)
 
-                ProviderKeyField(title: L("openai_api_key"), key: $openAiKey, openAi: true, didPaste: saveOpenAiKey)
-                    .onSubmit { saveOpenAiKey() }
-                if !normalKey(openAiKey).isEmpty || (try? model.openAiKeyStore.read()) != nil {
-                    Button(role: .destructive) {
-                        do {
-                            try model.openAiKeyStore.delete()
-                            openAiKey = ""
-                            model.refreshKeys()
-                        } catch { model.presentedError = error.localizedDescription }
-                    } label: {
-                        Text(L("settings.delete_key") + " (OpenAI)")
-                    }
-                }
-
                 if hasStoredAPIKey {
-                    Button(L("settings.delete_key"), role: .destructive) {
+                    Button("\(L("settings.delete_key")) Gemini", role: .destructive) {
                         showsDeleteConfirmation = true
                     }
                     .frame(minHeight: 44)
@@ -960,6 +937,22 @@ private struct SettingsView: View {
                 if !confirmation.isEmpty {
                     Text(confirmation)
                         .accessibilityLabel(confirmation)
+                }
+            }
+
+            Section("OpenAI") {
+                ProviderKeyField(title: L("openai_api_key"), key: $openAiKey, openAi: true, didPaste: saveOpenAiKey)
+                    .onSubmit { saveOpenAiKey() }
+                if !normalKey(openAiKey).isEmpty || (try? model.openAiKeyStore.read()) != nil {
+                    Button(role: .destructive) {
+                        do {
+                            try model.openAiKeyStore.delete()
+                            openAiKey = ""
+                            model.refreshKeys()
+                        } catch { model.presentedError = error.localizedDescription }
+                    } label: {
+                        Text("\(L("settings.delete_key")) OpenAI")
+                    }
                 }
             }
 
