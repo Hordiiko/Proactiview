@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">ਇੱਕ ਸਹਾਇਕ ਨਾਲ ਲਾਈਵ ਗੱਲ ਕਰੋ ਅਤੇ ਕੈਮਰੇ ਵਿੱਚ ਦਿਸ ਰਹੇ ਦ੍ਰਿਸ਼ ਦਾ ਵੇਰਵਾ ਸੁਣੋ। ਮਾਡਲ \'ਤੇ ਨਿਰਭਰ ਕਰਦਿਆਂ, ਤੁਸੀਂ ਬਿਨਾਂ ਪੁੱਛੇ ਮਹੱਤਵਪੂਰਨ ਤਬਦੀਲੀਆਂ ਬਾਰੇ ਵੀ ਸੁਣ ਸਕਦੇ ਹੋ।</string>
     <string name="start_call">ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰੋ</string>
     <string name="shortcut_short">ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰੋ</string>
     <string name="settings">ਸੈਟਿੰਗਾਂ</string>
@@ -48,9 +47,9 @@
     <string name="save">ਸੇਵ ਕਰੋ</string>
     <string name="history_error">ਐਪ ਗੱਲਬਾਤ ਇਤਿਹਾਸ ਤੱਕ ਪਹੁੰਚ ਨਹੀਂ ਕਰ ਸਕਿਆ।</string>
     <string name="call_heading">ਲਾਈਵ ਗੱਲਬਾਤ</string>
-    <string name="call_connecting">ਮਾਡਲ ਨਾਲ ਕਨੈਕਟ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ...</string>
+    <string name="call_connecting">ਮਾਡਲ ਨਾਲ ਕਨੈਕਟ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ…</string>
     <string name="call_connected">ਮਾਡਲ ਨਾਲ ਜੁੜਿਆ ਹੋਇਆ ਹੈ।</string>
-    <string name="call_reconnecting">ਮਾਡਲ ਨਾਲ ਮੁੜ ਕਨੈਕਟ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ...</string>
+    <string name="call_reconnecting">ਮਾਡਲ ਨਾਲ ਮੁੜ ਕਨੈਕਟ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ…</string>
     <string name="call_end">ਗੱਲਬਾਤ ਸਮਾਪਤ ਕਰੋ</string>
     <string name="call_ended">ਗੱਲਬਾਤ ਸਮਾਪਤ ਹੋਈ।</string>
     <string name="call_background_notification">ਪਿਛੋਕੜ ਵਿੱਚ ਗੱਲਬਾਤ ਜਾਰੀ ਹੈ</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">ਕੈਟਾਲਾਗ ਵਿੱਚ ਤੁਹਾਡੀ ਭਾਸ਼ਾ ਲਈ ਟੈਗ ਕੀਤੀਆਂ ਕੋਈ ਆਵਾਜ਼ਾਂ ਨਹੀਂ ਹਨ। ਮਿਆਰੀ ਆਵਾਜ਼ਾਂ ਉਪਲਬਧ ਹਨ।</string>
     <string name="voice_catalog_error">ਵੌਇਸ ਕੈਟਾਲਾਗ ਲੋਡ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। ਮਿਆਰੀ ਆਵਾਜ਼ਾਂ ਉਪਲਬਧ ਹਨ।</string>
     <string name="voice_sample_text">ਸਤ ਸ੍ਰੀ ਅਕਾਲ. Proactiview ਵਿੱਚ ਮੇਰੀ ਆਵਾਜ਼ ਇਸ ਤਰ੍ਹਾਂ ਆਉਂਦੀ ਹੈ।</string>
-    <string name="settings_unsaved">ਕੀ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਤਬਦੀਲੀਆਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰਨਾ ਹੈ?</string>
-    <string name="settings_discard">ਤਬਦੀਲੀਆਂ ਨੂੰ ਰੱਦ ਕਰੋ</string>
     <string name="shake_enabled">ਕਾਲਾਂ ਦੌਰਾਨ ਸੰਕੇਤ ਹਿਲਾਓ</string>
     <string name="shake_sensitivity">ਹਿਲਾਓ ਸੰਵੇਦਨਸ਼ੀਲਤਾ</string>
     <string name="shake_sensitivity_low">ਘੱਟ</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">ਕੈਪਚਰ ਕੀਤੀਆਂ ਤਸਵੀਰਾਂ ਖੋਲ੍ਹੋ</string>
     <string name="capture_change">ਕੈਪਚਰ ਫੋਲਡਰ ਬਦਲੋ</string>
     <string name="capture_default">ਡਿਫੌਲਟ ਕੈਪਚਰ ਫੋਲਡਰ ਦੀ ਵਰਤੋਂ ਕਰੋ</string>
-    <string name="capture_folder_selected">ਫੋਲਡਰ ਚੁਣਿਆ ਗਿਆ। ਲਾਗੂ ਕਰਨ ਲਈ ਸੁਰੱਖਿਅਤ ਕਰੋ।</string>
     <string name="capture_folder_error">ਕੈਪਚਰ ਫੋਲਡਰ ਨੂੰ ਖੋਲ੍ਹਿਆ ਜਾਂ ਬਦਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।</string>
     <string name="capture_photo_kind">ਫੋਟੋ</string>
     <string name="capture_screen_kind">ਸਕਰੀਨਸ਼ਾਟ</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">ਸਕ੍ਰੀਨ ਨੂੰ ਸਾਂਝਾ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ।</string>
     <string name="capture_friendly_names">ਫੋਟੋਆਂ ਅਤੇ ਸਕ੍ਰੀਨਸ਼ੌਟਸ ਲਈ ਦੋਸਤਾਨਾ ਨਾਮ ਵਰਤੋ</string>
     <string name="capture_date_name">ਕੈਪਚਰ ਨਾਵਾਂ ਵਿੱਚ ਮਿਤੀ ਅਤੇ ਸਮਾਂ ਸ਼ਾਮਲ ਕਰੋ</string>
-    <string name="update_open_error">ਡਾਊਨਲੋਡ ਕੀਤੇ ਅੱਪਡੇਟ ਨੂੰ ਖੋਲ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।</string>
     <string name="capture_path">ਫੋਲਡਰ ਕੈਪਚਰ ਕਰੋ\n%1$s</string>
     <string name="call_option_unavailable">ਇਹ ਕਾਰਵਾਈ ਇਸ ਸਮੇਂ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।</string>
     <string name="close">ਬੰਦ ਕਰੋ</string>
-    <string name="update_ready">%1$s ਅੱਪਡੇਟ ਤਿਆਰ ਹੈ। ਅੱਪਡੇਟ ਖੋਲ੍ਹੋ</string>
-    <string name="update_install_permission">Proactiview ਨੂੰ ਇਸ ਸਰੋਤ ਤੋਂ ਐਪਸ ਸਥਾਪਤ ਕਰਨ ਦਿਓ, ਫਿਰ ਅੱਪਡੇਟ ਨੂੰ ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ।</string>
     <string name="flashlight_toggle">ਫਲੈਸ਼ਲਾਈਟ ਨੂੰ ਟੌਗਲ ਕਰੋ</string>
     <string name="screen_share_toggle">ਸਕ੍ਰੀਨ ਸ਼ੇਅਰਿੰਗ ਨੂੰ ਟੌਗਲ ਕਰੋ</string>
     <string name="report_response">ਜਵਾਬ ਦੀ ਰਿਪੋਰਟ ਕਰੋ</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">ਹੋਰ</string>
     <string name="report_comment">ਵਿਕਲਪਿਕ ਟਿੱਪਣੀ</string>
     <string name="report_send">ਰਿਪੋਰਟ ਭੇਜੋ</string>
-    <string name="report_sending">ਰਿਪੋਰਟ ਭੇਜੀ ਜਾ ਰਹੀ ਹੈ...</string>
+    <string name="report_sending">ਰਿਪੋਰਟ ਭੇਜੀ ਜਾ ਰਹੀ ਹੈ…</string>
     <string name="report_sent">ਰਿਪੋਰਟ ਭੇਜ ਦਿੱਤੀ ਹੈ। ਤੁਹਾਡਾ ਧੰਨਵਾਦ.</string>
     <string name="report_error">ਰਿਪੋਰਟ ਨਹੀਂ ਭੇਜੀ ਜਾ ਸਕੀ। ਆਪਣੇ ਕਨੈਕਸ਼ਨ ਦੀ ਜਾਂਚ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
     <string name="report_unavailable">ਇਸ ਬਿਲਡ ਵਿੱਚ ਰਿਪੋਰਟਿੰਗ ਅਸਥਾਈ ਤੌਰ \'ਤੇ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।</string>
     <string name="report_reason_required">ਕੋਈ ਕਾਰਨ ਚੁਣੋ।</string>
-    <string name="live_model">ਲਾਈਵ ਗੱਲਬਾਤ ਦਾ ਮਾਡਲ</string>
     <string name="switch_model">ਮਾਡਲ ਬਦਲੋ</string>
     <string name="model_switched">ਮਾਡਲ ਬਦਲ ਦਿੱਤਾ ਗਿਆ</string>
     <string name="allow_openai_search">ਵੈੱਬ ਖੋਜ ਦੀ ਆਗਿਆ ਦਿਓ</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">ਮਾਈਕਰੋਫੋਨ ਮਿਊਟ ਕਰੋ / ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਅਣਮਿਊਟ ਕਰੋ</string>
     <string name="call_toggle_camera">ਕੈਮਰਾ ਚਾਲੂ ਕਰੋ / ਕੈਮਰਾ ਬੰਦ ਕਰੋ</string>
     <string name="call_capture_view">ਫੋਟੋ ਖਿੱਚੋ / ਸਕਰੀਨਸ਼ਾਟ</string>
-    <string name="call_control_on">\'ਤੇ</string>
-    <string name="call_control_off">ਬੰਦ</string>
     <string name="model_configuration">ਮਾਡਲ ਅਤੇ API ਕੁੰਜੀ ਸੰਰਚਨਾ</string>
     <string name="call_controls_linked">ਹੋਰ ਕਾਲ ਨਿਯੰਤਰਣ ਬਟਨ \'ਤੇ ਸਕ੍ਰੀਨ ਰੀਡਰ ਕਿਰਿਆਵਾਂ ਬਟਨ ਦੁਆਰਾ ਖੋਲ੍ਹੇ ਗਏ ਮੀਨੂ ਨਾਲ ਮੇਲ ਖਾਂਦੀਆਂ ਹਨ</string>
     <string name="call_controls_edit">ਕਾਲ ਨਿਯੰਤਰਣ ਸੰਪਾਦਿਤ ਕਰੋ</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">ਮਾਡਲ ਆਰਡਰ</string>
     <string name="order_info">ਗੱਲਬਾਤ ਸੂਚੀ ਵਿੱਚ ਪਹਿਲੇ ਮਾਡਲ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ। ਜੇਕਰ API ਕਨੈਕਸ਼ਨ ਅਸਫਲ ਹੋ ਜਾਂਦਾ ਹੈ, Proactivew ਅਗਲੇ ਮਾਡਲ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰਦਾ ਹੈ, ਫਿਰ ਸੂਚੀ ਨੂੰ ਹੇਠਾਂ ਜਾਰੀ ਰੱਖਦਾ ਹੈ। ਪ੍ਰਮਾਣ ਪੱਤਰਾਂ ਤੋਂ ਬਿਨਾਂ ਮਾਡਲਾਂ ਨੂੰ ਛੱਡ ਦਿੱਤਾ ਗਿਆ ਹੈ।</string>
-    <string name="order_keys">ਚੁਣੇ ਹੋਏ ਮਾਡਲ ਨੂੰ ਮੂਵ ਕਰਨ ਲਈ Shift+Up ਜਾਂ Shift+Down ਦੀ ਵਰਤੋਂ ਕਰੋ।</string>
     <string name="move_up">ਉੱਪਰ ਜਾਓ</string>
     <string name="move_down">ਹੇਠਾਂ ਚਲੇ ਜਾਓ</string>
     <string name="home_tab">ਘਰ</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">ਇੱਕ ਕਾਲ ਦੇ ਦੌਰਾਨ, ਚੁਣਿਆ ਗਿਆ AI ਮਾਡਲ ਤੁਹਾਡੇ ਐਨਕਾਂ ਤੋਂ ਚਿੱਤਰ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ। ਜੇਕਰ ਤੁਸੀਂ ਕਨੈਕਸ਼ਨ ਗੁਆ ​​ਦਿੰਦੇ ਹੋ, ਤਾਂ ਐਪ ਫ਼ੋਨ ਕੈਮਰੇ ਦੀ ਵਰਤੋਂ ਕਰ ਸਕਦੀ ਹੈ।</string>
     <string name="rayban_active">ਰੇ-ਬੈਨ ਗਲਾਸ ਕੈਮਰਾ</string>
     <string name="rayban_fallback">ਐਨਕਾਂ ਦੀ ਵੀਡੀਓ ਗੁੰਮ ਹੋ ਗਈ। ਫ਼ੋਨ ਕੈਮਰੇ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ।</string>
-    <string name="rayban_connect_first">ਪਹਿਲਾਂ ਮੈਟਾ ਨਾਲ ਜੁੜੋ।</string>
     <string name="rayban_denied">Meta AI ਨੇ ਗਲਾਸ ਕੈਮਰੇ ਤੱਕ ਪਹੁੰਚ ਨਹੀਂ ਦਿੱਤੀ।</string>
-    <string name="rayban_retry">ਐਨਕਾਂ ਵਾਲੇ ਕੈਮਰੇ ਤੱਕ ਪਹੁੰਚ ਕਰਨ ਦਿਓ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
     <string name="rayban_failed">ਐਨਕਾਂ ਨਾਲ ਕਨੈਕਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। Meta AI ਦੀ ਜਾਂਚ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
     <string name="rayban_unavailable">ਐਨਕਾਂ ਜਾਂ ਫ਼ੋਨ ਕੈਮਰੇ ਤੋਂ ਕੋਈ ਵੀਡੀਓ ਨਹੀਂ।</string>
     <string name="rayban_bluetooth">ਆਪਣੇ ਐਨਕਾਂ ਨੂੰ ਕਨੈਕਟ ਕਰਨ ਲਈ ਨੇੜਲੇ ਡਿਵਾਈਸਾਂ ਤੱਕ ਪਹੁੰਚ ਦੀ ਆਗਿਆ ਦਿਓ।</string>
     <string name="call_switch_camera">ਕੈਮਰਾ ਬਦਲੋ</string>
     <string name="call_toggle_transcript">ਲਾਈਵ ਪ੍ਰਤੀਲਿਪੀ ਨੂੰ ਟੌਗਲ ਕਰੋ</string>
+    <string name="show_call_tabs">ਗੱਲਬਾਤ ਦੌਰਾਨ ਟੈਬਾਂ ਦਿਖਾਓ</string>
+    <string name="show_call_tabs_info">ਕਿਸੇ ਹੋਰ ਟੈਬ ’ਤੇ ਜਾਣ ਨਾਲ ਗੱਲਬਾਤ ਆਪਣੇ ਆਪ ਰੁਕ ਜਾਂਦੀ ਹੈ। ਮੁੱਖ ਪੰਨੇ ’ਤੇ ਪਰਤਣ ਨਾਲ ਇਹ ਮੁੜ ਸ਼ੁਰੂ ਹੋ ਜਾਂਦੀ ਹੈ।</string>
+    <string name="call_state_paused">ਗੱਲਬਾਤ ਕੁਝ ਸਮੇਂ ਲਈ ਰੋਕੀ ਗਈ ਹੈ</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s। %2$s</string>
 </resources>

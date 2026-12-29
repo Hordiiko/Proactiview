@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Converse em direto com um assistente e ouça descrições do que a câmara vê. O assistente pode descrever alterações importantes na imagem sem ter de perguntar.</string>
     <string name="start_call">Iniciar conversa</string>
     <string name="shortcut_short">Iniciar conversa</string>
     <string name="settings">Configurações</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">O catálogo não tem vozes marcadas para o seu idioma. Vozes padrão estão disponíveis.</string>
     <string name="voice_catalog_error">Não foi possível carregar o catálogo de voz. Vozes padrão estão disponíveis.</string>
     <string name="voice_sample_text">Olá. É assim que soa a minha voz em Proactiview.</string>
-    <string name="settings_unsaved">Guardar alterações nas definições?</string>
-    <string name="settings_discard">Descartar alterações</string>
     <string name="shake_enabled">Agite o gesto durante as chamadas</string>
     <string name="shake_sensitivity">Sensibilidade de agitação</string>
     <string name="shake_sensitivity_low">Baixo</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Abrir imagens captadas</string>
     <string name="capture_change">Alterar pasta de captura</string>
     <string name="capture_default">Utilize a pasta de captura padrão</string>
-    <string name="capture_folder_selected">Pasta selecionada. Guarde para aplicar.</string>
     <string name="capture_folder_error">Não foi possível abrir ou alterar a pasta de captura.</string>
     <string name="capture_photo_kind">fotografia</string>
     <string name="capture_screen_kind">captura de ecrã</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Não foi possível partilhar o ecrã.</string>
     <string name="capture_friendly_names">Use nomes amigáveis ​​para fotos e capturas de ecrã</string>
     <string name="capture_date_name">Incluir a data e hora nos nomes de captura</string>
-    <string name="update_open_error">Não foi possível abrir a atualização descarregada.</string>
     <string name="capture_path">Pasta de captura\n%1$s</string>
     <string name="call_option_unavailable">Esta ação não está disponível de momento.</string>
     <string name="close">Perto</string>
-    <string name="update_ready">A atualização %1$s está pronta. Abrir atualização</string>
-    <string name="update_install_permission">Permita que Proactiview instale aplicações a partir desta fonte e abra a atualização novamente.</string>
     <string name="flashlight_toggle">Alternar lanterna</string>
     <string name="screen_share_toggle">Alternar partilha de ecrã</string>
     <string name="report_response">Relatar resposta</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Não foi possível enviar o relatório. Verifique sua conexão e tente novamente.</string>
     <string name="report_unavailable">Os relatórios estão temporariamente indisponíveis nesta versão.</string>
     <string name="report_reason_required">Escolha um motivo.</string>
-    <string name="live_model">Modelo de conversação em direto</string>
     <string name="switch_model">Mudar de modelo</string>
     <string name="model_switched">Modelo alterado</string>
     <string name="allow_openai_search">Permitir pesquisa na web</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Microfone mudo / Ativar microfone</string>
     <string name="call_toggle_camera">Ligue a câmara / Desligue a câmara</string>
     <string name="call_capture_view">Tirar foto / captura de ecrã</string>
-    <string name="call_control_on">Em</string>
-    <string name="call_control_off">Desligado</string>
     <string name="model_configuration">Configuração de modelos e chave API</string>
     <string name="call_controls_linked">As ações do leitor de ecrã no botão Mais controlos de chamada correspondem ao menu aberto pelo botão</string>
     <string name="call_controls_edit">Editar os controlos de chamada</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Ordem do modelo</string>
     <string name="order_info">A conversa começa com o primeiro modelo da lista. Se a ligação da API falhar, o Proactivview tenta o modelo seguinte e continua na lista. Os modelos sem credenciais são ignorados.</string>
-    <string name="order_keys">Utilize Shift+Up ou Shift+Down para mover o modelo selecionado.</string>
     <string name="move_up">Subir</string>
     <string name="move_down">Mover para baixo</string>
     <string name="home_tab">Casa</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Durante uma chamada, o modelo de IA selecionado recebe imagens dos seus óculos. Se perder a ligação, a aplicação poderá usar a câmara do telefone.</string>
     <string name="rayban_active">Câmara com óculos Ray-Ban</string>
     <string name="rayban_fallback">Vídeo dos óculos perdido. Utilizando a câmara do telefone.</string>
-    <string name="rayban_connect_first">Ligue-se ao Meta primeiro.</string>
     <string name="rayban_denied">A Meta AI não concedeu acesso à câmara dos óculos.</string>
-    <string name="rayban_retry">Permita o acesso à câmara dos óculos e tente novamente.</string>
     <string name="rayban_failed">Não foi possível ligar aos óculos. Verifique o Meta AI e tente novamente.</string>
     <string name="rayban_unavailable">Sem vídeo dos óculos ou da câmara do telefone.</string>
     <string name="rayban_bluetooth">Permita o acesso a dispositivos próximos para ligar os seus óculos.</string>
     <string name="call_switch_camera">Trocar câmara</string>
     <string name="call_toggle_transcript">Alternar transcrição ao vivo</string>
+    <string name="show_call_tabs">Mostrar separadores durante a conversa</string>
+    <string name="show_call_tabs_info">Quando muda de separador, a conversa é interrompida automaticamente. É retomada quando regressa à página inicial.</string>
+    <string name="call_state_paused">Conversa em pausa</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

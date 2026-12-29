@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "ውይይት ለመጀመር የማይክሮፎን መዳረሻ በቅንብሮች ውስጥ ፍቀድ።";
 "call.media_resumed" = "ከቀጠለ።";
 "call.media_paused" = "ማይክሮፎን፣ ቪዲዮ እና መብራቶች ጠፍተዋል። ረዳቱ የአሁኑን ምላሽ ይጨርሳል፣ ከዚያ ዝም ይበሉ።";
+"call.state_paused" = "ውይይቱ ለጊዜው ቆሟል";
+"settings.show_call_tabs" = "በውይይት ጊዜ ትሮችን አሳይ";
+"settings.show_call_tabs_info" = "ወደ ሌላ ትር ሲቀይሩ ውይይቱ በራስ ሰር ለጊዜው ይቆማል። ወደ መነሻ ገጹ ሲመለሱ ይቀጥላል።";
 "call.default_name" = "ውይይት";
 "call.state_failed" = "ስህተት፡ %@";
 "call.screen_start" = "ዋናውን ማያ ገጽ አጋራ";

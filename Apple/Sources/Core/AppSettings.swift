@@ -70,6 +70,27 @@ struct AppSettings: Codable, Equatable, Sendable {
     var allowDuplexSearch = true
     var duplexVoice = ""
 
+    // Tylko parametry faktycznie przekazywane przy otwieraniu danej sesji.
+    struct LiveOptions: Equatable, Sendable {
+        let instruction: String
+        let voice: String
+        let search: Bool
+        let usesSharedKey: Bool
+    }
+
+    func liveOptions(for provider: String) -> LiveOptions {
+        let duplex = provider == "duplex" && !duplexUseGemini
+        let openAI = provider == "openai"
+        let prompt = duplex ? duplexSystemInstruction : openAI ? openAiSystemInstruction : systemInstruction
+        return LiveOptions(
+            instruction: prompt.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+                ? Self.defaultSystemInstruction(for: languageCode) : prompt,
+            voice: duplex ? duplexVoice : openAI ? (openAiVoice.isEmpty ? "marin" : openAiVoice) : voiceName,
+            search: duplex ? allowDuplexSearch : openAI ? allowOpenAiSearch : allowGoogleSearch,
+            usesSharedKey: provider == "duplex" && duplexUseGemini
+        )
+    }
+
     static func normalizedOrder(_ order: [String]?, preferred: String = "gemini") -> [String] {
         let supported = ["gemini", "openai", "duplex"]
         var result: [String] = []
@@ -100,6 +121,7 @@ struct AppSettings: Codable, Equatable, Sendable {
     var secondCallShortcut = IOSCallShortcutAction.end
     var firstCallShortcutMessage = ""
     var secondCallShortcutMessage = ""
+    var showTabsDuringCall = false
     var callControlListsLinked = true
     var callControlMenuCommands = CallControlCommand.defaultCommands
     var callControlActionCommands = CallControlCommand.defaultCommands
@@ -121,7 +143,7 @@ struct AppSettings: Codable, Equatable, Sendable {
         case liveProvider, openAiVoice, openAiSystemInstruction, allowOpenAiSearch, openAiSearchDefaultMigrated,
              welcomeCompleted
         case firstCallShortcut, secondCallShortcut, firstCallShortcutMessage, secondCallShortcutMessage
-        case callControlListsLinked, callControlMenuCommands, callControlActionCommands, callControlPreparedMessage
+        case showTabsDuringCall, callControlListsLinked, callControlMenuCommands, callControlActionCommands, callControlPreparedMessage
         case iosScreenCommandMigrated
     }
 
@@ -174,6 +196,7 @@ struct AppSettings: Codable, Equatable, Sendable {
         secondCallShortcut = (try? values.decode(IOSCallShortcutAction.self, forKey: .secondCallShortcut)) ?? .end
         firstCallShortcutMessage = try values.decodeIfPresent(String.self, forKey: .firstCallShortcutMessage) ?? ""
         secondCallShortcutMessage = try values.decodeIfPresent(String.self, forKey: .secondCallShortcutMessage) ?? ""
+        showTabsDuringCall = try values.decodeIfPresent(Bool.self, forKey: .showTabsDuringCall) ?? false
         callControlListsLinked = try values.decodeIfPresent(Bool.self, forKey: .callControlListsLinked) ?? true
         callControlMenuCommands = Self.normalizedCommands(
             try values.decodeIfPresent([CallControlCommand].self, forKey: .callControlMenuCommands)

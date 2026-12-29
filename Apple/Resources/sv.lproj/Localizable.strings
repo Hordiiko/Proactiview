@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Tillåt mikrofonåtkomst i Inställningar för att starta en konversation.";
 "call.media_resumed" = "Återupptar.";
 "call.media_paused" = "Mikrofon, video och lampor släckta. Assistenten avslutar sitt nuvarande svar och håller sedan tyst.";
+"call.state_paused" = "Samtalet är pausat";
+"settings.show_call_tabs" = "Visa flikar under samtalet";
+"settings.show_call_tabs_info" = "Samtalet pausas automatiskt när du byter flik. Det fortsätter när du går tillbaka till startsidan.";
 "call.default_name" = "Konversation";
 "call.state_failed" = "Fel: %@";
 "call.screen_start" = "Dela primär skärm";

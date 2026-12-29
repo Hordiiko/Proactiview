@@ -139,6 +139,9 @@
 "call.microphone_permission_error" = "Erlauben Sie den Mikrofonzugriff in den Einstellungen, um ein Gespräch zu beginnen.";
 "call.media_resumed" = "Wird fortgesetzt.";
 "call.media_paused" = "Mikrofon, Video und Licht aus. Der Assistent beendet seine aktuelle Antwort und bleibt dann still.";
+"call.state_paused" = "Gespräch pausiert";
+"settings.show_call_tabs" = "Tabs während des Gesprächs anzeigen";
+"settings.show_call_tabs_info" = "Beim Wechsel zu einem anderen Tab wird das Gespräch automatisch angehalten. Es wird fortgesetzt, wenn du zur Startseite zurückkehrst.";
 "call.default_name" = "Gespräch";
 "call.state_failed" = "Fehler: %@";
 "settings.about_section" = "Über die App";

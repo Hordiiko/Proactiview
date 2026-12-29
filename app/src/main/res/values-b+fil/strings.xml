@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Makipag-usap nang live sa isang katulong at pakinggan ang paglalarawan ng nakikita ng camera. Depende sa modelo, maaari mo ring marinig ang tungkol sa mahahalagang pagbabago nang hindi nagtatanong.</string>
     <string name="start_call">Simulan ang pag-uusap</string>
     <string name="shortcut_short">Simulan ang pag-uusap</string>
     <string name="settings">Mga setting</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Ang catalog ay walang mga boses na naka-tag para sa iyong wika. Available ang mga karaniwang boses.</string>
     <string name="voice_catalog_error">Hindi ma-load ang voice catalog. Available ang mga karaniwang boses.</string>
     <string name="voice_sample_text">Hello. Ganito ang tunog ng boses ko sa Proactiview.</string>
-    <string name="settings_unsaved">I-save ang mga pagbabago sa mga setting?</string>
-    <string name="settings_discard">Itapon ang mga pagbabago</string>
     <string name="shake_enabled">Kumpas ng iling habang tumatawag</string>
     <string name="shake_sensitivity">Iling sensitivity</string>
     <string name="shake_sensitivity_low">Mababa</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Buksan ang mga nakunan na larawan</string>
     <string name="capture_change">Baguhin ang folder ng pagkuha</string>
     <string name="capture_default">Gamitin ang default na folder ng pagkuha</string>
-    <string name="capture_folder_selected">Pinili ang folder. I-save para mag-apply.</string>
     <string name="capture_folder_error">Hindi mabuksan o mapalitan ang capture folder.</string>
     <string name="capture_photo_kind">larawan</string>
     <string name="capture_screen_kind">screenshot</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Hindi maibahagi ang screen.</string>
     <string name="capture_friendly_names">Gumamit ng mga friendly na pangalan para sa mga larawan at screenshot</string>
     <string name="capture_date_name">Isama ang petsa at oras sa mga pangalan ng pagkuha</string>
-    <string name="update_open_error">Hindi mabuksan ang na-download na update.</string>
     <string name="capture_path">Kunan ang folder\n%1$s</string>
     <string name="call_option_unavailable">Ang pagkilos na ito ay hindi magagamit sa ngayon.</string>
     <string name="close">Isara</string>
-    <string name="update_ready">Ang pag-update ng %1$s ay handa na. Buksan ang update</string>
-    <string name="update_install_permission">Payagan ang Proactiview na mag-install ng mga app mula sa pinagmulang ito, pagkatapos ay buksan muli ang update.</string>
     <string name="flashlight_toggle">I-toggle ang flashlight</string>
     <string name="screen_share_toggle">I-toggle ang pagbabahagi ng screen</string>
     <string name="report_response">Iulat ang tugon</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">Iba pa</string>
     <string name="report_comment">Opsyonal na komento</string>
     <string name="report_send">Magpadala ng ulat</string>
-    <string name="report_sending">Nagpapadala ng ulat...</string>
+    <string name="report_sending">Nagpapadala ng ulat…</string>
     <string name="report_sent">Ipinadala ang ulat. salamat po.</string>
     <string name="report_error">Hindi maipadala ang ulat. Suriin ang iyong koneksyon at subukang muli.</string>
     <string name="report_unavailable">Pansamantalang hindi available ang pag-uulat sa build na ito.</string>
     <string name="report_reason_required">Pumili ng dahilan.</string>
-    <string name="live_model">Modelo para sa live na pag-uusap</string>
     <string name="switch_model">Palitan ang modelo</string>
     <string name="model_switched">Pinalitan ang modelo</string>
     <string name="allow_openai_search">Payagan ang paghahanap sa web</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">I-mute ang mikropono / I-unmute ang mikropono</string>
     <string name="call_toggle_camera">I-on ang camera / I-off ang camera</string>
     <string name="call_capture_view">Kumuha ng larawan / screenshot</string>
-    <string name="call_control_on">Naka-on</string>
-    <string name="call_control_off">Naka-off</string>
     <string name="model_configuration">Mga modelo at configuration ng API key</string>
     <string name="call_controls_linked">Ang mga pagkilos ng screen reader sa button na Higit pang mga kontrol sa tawag ay tumutugma sa menu na binuksan ng button</string>
     <string name="call_controls_edit">I-edit ang mga kontrol sa tawag</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Pagkakasunod-sunod ng modelo</string>
     <string name="order_info">Ang pag-uusap ay nagsisimula sa unang modelo sa listahan. Kung nabigo ang koneksyon ng API, susubukan ng Proactiview ang susunod na modelo, pagkatapos ay magpapatuloy sa listahan. Nilaktawan ang mga modelong walang kredensyal.</string>
-    <string name="order_keys">Gamitin ang Shift+Up o Shift+Down para ilipat ang napiling modelo.</string>
     <string name="move_up">Umakyat</string>
     <string name="move_down">Ilipat pababa</string>
     <string name="home_tab">Bahay</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Sa panahon ng isang tawag, ang napiling modelo ng AI ay tumatanggap ng mga larawan mula sa iyong salamin. Kung mawalan ka ng koneksyon, maaaring gamitin ng app ang camera ng telepono.</string>
     <string name="rayban_active">Camera ng salamin ng Ray-Ban</string>
     <string name="rayban_fallback">Nawala ang video sa salamin. Gamit ang camera ng telepono.</string>
-    <string name="rayban_connect_first">Kumonekta muna sa Meta.</string>
     <string name="rayban_denied">Hindi nagbigay ng access ang Meta AI sa glasses camera.</string>
-    <string name="rayban_retry">Payagan ang access sa camera ng salamin at subukang muli.</string>
     <string name="rayban_failed">Hindi makakonekta sa salamin. Suriin ang Meta AI at subukang muli.</string>
     <string name="rayban_unavailable">Walang video mula sa salamin o camera ng telepono.</string>
     <string name="rayban_bluetooth">Payagan ang access sa mga kalapit na device para ikonekta ang iyong salamin.</string>
     <string name="call_switch_camera">Lumipat ng camera</string>
     <string name="call_toggle_transcript">I-toggle ang live na transcript</string>
+    <string name="show_call_tabs">Ipakita ang mga tab habang nakikipag-usap</string>
+    <string name="show_call_tabs_info">Awtomatikong pansamantalang hihinto ang pag-uusap kapag lumipat ka sa ibang tab. Magpapatuloy ito pagbalik mo sa Home.</string>
+    <string name="call_state_paused">Pansamantalang itinigil ang pag-uusap</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Runā tiešraidē ar asistentu un klausies aprakstus par to, ko redz kamera. Atkarībā no modeļa par svarīgām izmaiņām varat dzirdēt arī bez prasīšanas.</string>
     <string name="start_call">Sāciet sarunu</string>
     <string name="shortcut_short">Sāciet sarunu</string>
     <string name="settings">Iestatījumi</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Katalogā nav nevienas balss, kas atzīmēta jūsu valodai. Ir pieejamas standarta balsis.</string>
     <string name="voice_catalog_error">Nevarēja ielādēt balss katalogu. Ir pieejamas standarta balsis.</string>
     <string name="voice_sample_text">Sveiki. Šādi skan mana balss Proactiview.</string>
-    <string name="settings_unsaved">Vai saglabāt iestatījumu izmaiņas?</string>
-    <string name="settings_discard">Atmest izmaiņas</string>
     <string name="shake_enabled">Kratīšanas žests zvanu laikā</string>
     <string name="shake_sensitivity">Kratīšanas jutība</string>
     <string name="shake_sensitivity_low">Zems</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Atveriet uzņemtos attēlus</string>
     <string name="capture_change">Mainīt uztveršanas mapi</string>
     <string name="capture_default">Izmantojiet noklusējuma uzņemšanas mapi</string>
-    <string name="capture_folder_selected">Atlasīta mape. Saglabājiet, lai pieteiktos.</string>
     <string name="capture_folder_error">Nevarēja atvērt vai mainīt uzņemšanas mapi.</string>
     <string name="capture_photo_kind">foto</string>
     <string name="capture_screen_kind">ekrānuzņēmums</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Nevarēja kopīgot ekrānu.</string>
     <string name="capture_friendly_names">Izmantojiet draudzīgus nosaukumus fotoattēliem un ekrānuzņēmumiem</string>
     <string name="capture_date_name">Iekļaujiet datumu un laiku uzņemšanas nosaukumos</string>
-    <string name="update_open_error">Nevarēja atvērt lejupielādēto atjauninājumu.</string>
     <string name="capture_path">Uzņemšanas mape\n%1$s</string>
     <string name="call_option_unavailable">Šī darbība šobrīd nav pieejama.</string>
     <string name="close">Aizvērt</string>
-    <string name="update_ready">Atjauninājums %1$s ir gatavs. Atveriet atjauninājumu</string>
-    <string name="update_install_permission">Ļaujiet Proactiview instalēt lietotnes no šī avota, pēc tam vēlreiz atveriet atjauninājumu.</string>
     <string name="flashlight_toggle">Pārslēgt lukturīti</string>
     <string name="screen_share_toggle">Pārslēgt ekrāna kopīgošanu</string>
     <string name="report_response">Ziņot par atbildi</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Pārskatu nevarēja nosūtīt. Pārbaudiet savienojumu un mēģiniet vēlreiz.</string>
     <string name="report_unavailable">Šajā būvniecībā pārskatu sniegšana īslaicīgi nav pieejama.</string>
     <string name="report_reason_required">Izvēlieties iemeslu.</string>
-    <string name="live_model">Tiešsaistes sarunas modelis</string>
     <string name="switch_model">Mainīt modeli</string>
     <string name="model_switched">Modelis nomainīts</string>
     <string name="allow_openai_search">Atļaut meklēšanu tīmeklī</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Izslēgt mikrofonu / Ieslēgt mikrofona skaņu</string>
     <string name="call_toggle_camera">Ieslēdziet kameru / Izslēdziet kameru</string>
     <string name="call_capture_view">Uzņemiet fotoattēlu / ekrānuzņēmums</string>
-    <string name="call_control_on">Ieslēgts</string>
-    <string name="call_control_off">Izslēgts</string>
     <string name="model_configuration">Modeļi un API atslēgas konfigurācija</string>
     <string name="call_controls_linked">Ekrāna lasītāja darbības uz pogas Citas zvanu vadīklas atbilst izvēlnei, kas atvērta ar pogu</string>
     <string name="call_controls_edit">Rediģēt zvanu vadīklas</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Modeļa pasūtījums</string>
     <string name="order_info">Saruna sākas ar pirmo modeli sarakstā. Ja API savienojums neizdodas, Proactiview izmēģina nākamo modeli un pēc tam turpina sarakstu uz leju. Modeļi bez akreditācijas datiem tiek izlaisti.</string>
-    <string name="order_keys">Izmantojiet Shift+Up vai Shift+Uz leju, lai pārvietotu atlasīto modeli.</string>
     <string name="move_up">Pārvietojieties uz augšu</string>
     <string name="move_down">Pārvietojieties uz leju</string>
     <string name="home_tab">Sākums</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Sarunas laikā atlasītais AI modelis saņem attēlus no jūsu brillēm. Ja savienojums pazūd, lietotne var izmantot tālruņa kameru.</string>
     <string name="rayban_active">Ray-Ban briļļu kamera</string>
     <string name="rayban_fallback">Briļļu video pazaudēts. Izmantojot tālruņa kameru.</string>
-    <string name="rayban_connect_first">Vispirms izveidojiet savienojumu ar Meta.</string>
     <string name="rayban_denied">Meta AI nepiešķīra piekļuvi briļļu kamerai.</string>
-    <string name="rayban_retry">Atļaujiet piekļuvi briļļu kamerai un mēģiniet vēlreiz.</string>
     <string name="rayban_failed">Nevarēja izveidot savienojumu ar brillēm. Pārbaudiet Meta AI un mēģiniet vēlreiz.</string>
     <string name="rayban_unavailable">Nav video no brillēm vai tālruņa kameras.</string>
     <string name="rayban_bluetooth">Atļaujiet piekļuvi tuvumā esošām ierīcēm, lai savienotu brilles.</string>
     <string name="call_switch_camera">Pārslēgt kameru</string>
     <string name="call_toggle_transcript">Pārslēgt reāllaika atšifrējumu</string>
+    <string name="show_call_tabs">Sarunas laikā rādīt cilnes</string>
+    <string name="show_call_tabs_info">Pārejot uz citu cilni, saruna tiek automātiski pauzēta. Atgriežoties sākumlapā, saruna turpinās.</string>
+    <string name="call_state_paused">Saruna apturēta</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

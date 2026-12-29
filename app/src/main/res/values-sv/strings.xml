@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Prata i realtid med en assistent och hör beskrivningar av vad kameran ser. Beroende på modell kan du också höra om viktiga förändringar utan att fråga.</string>
     <string name="start_call">Starta konversation</string>
     <string name="shortcut_short">Starta konversation</string>
     <string name="settings">Inställningar</string>
@@ -48,9 +47,9 @@
     <string name="save">Spara</string>
     <string name="history_error">Appen kunde inte komma åt konversationshistoriken.</string>
     <string name="call_heading">Livekonversation</string>
-    <string name="call_connecting">Ansluter till modellen...</string>
+    <string name="call_connecting">Ansluter till modellen…</string>
     <string name="call_connected">Ansluts till modellen.</string>
-    <string name="call_reconnecting">Återansluter till modellen...</string>
+    <string name="call_reconnecting">Återansluter till modellen…</string>
     <string name="call_end">Avsluta konversationen</string>
     <string name="call_ended">Samtalet avslutades.</string>
     <string name="call_background_notification">Samtalet fortsätter i bakgrunden</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Katalogen har inga röster taggade för ditt språk. Standardröster är tillgängliga.</string>
     <string name="voice_catalog_error">Det gick inte att ladda röstkatalogen. Standardröster är tillgängliga.</string>
     <string name="voice_sample_text">Hej. Så här låter min röst i Proactiview.</string>
-    <string name="settings_unsaved">Vill du spara ändringar i inställningarna?</string>
-    <string name="settings_discard">Släng ändringar</string>
     <string name="shake_enabled">Skaka gest under samtal</string>
     <string name="shake_sensitivity">Skaka känslighet</string>
     <string name="shake_sensitivity_low">Låg</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Öppna tagna bilder</string>
     <string name="capture_change">Byt inspelningsmapp</string>
     <string name="capture_default">Använd standardmappen för inspelning</string>
-    <string name="capture_folder_selected">Mapp vald. Spara för att ansöka.</string>
     <string name="capture_folder_error">Det gick inte att öppna eller ändra inspelningsmappen.</string>
     <string name="capture_photo_kind">bild</string>
     <string name="capture_screen_kind">skärmdump</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Det gick inte att dela skärmen.</string>
     <string name="capture_friendly_names">Använd vänliga namn för foton och skärmdumpar</string>
     <string name="capture_date_name">Inkludera datum och tid i fångstnamnen</string>
-    <string name="update_open_error">Det gick inte att öppna den nedladdade uppdateringen.</string>
     <string name="capture_path">Fånga mappen\n%1$s</string>
     <string name="call_option_unavailable">Den här åtgärden är inte tillgänglig just nu.</string>
     <string name="close">Nära</string>
-    <string name="update_ready">Uppdatering %1$s är klar. Öppna uppdatering</string>
-    <string name="update_install_permission">Tillåt Proactiview att installera appar från den här källan och öppna sedan uppdateringen igen.</string>
     <string name="flashlight_toggle">Växla ficklampa</string>
     <string name="screen_share_toggle">Växla skärmdelning</string>
     <string name="report_response">Rapportera svar</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">Annat</string>
     <string name="report_comment">Valfri kommentar</string>
     <string name="report_send">Skicka rapport</string>
-    <string name="report_sending">Skickar rapport...</string>
+    <string name="report_sending">Skickar rapport…</string>
     <string name="report_sent">Rapport skickad. Tack.</string>
     <string name="report_error">Rapporten kunde inte skickas. Kontrollera din anslutning och försök igen.</string>
     <string name="report_unavailable">Rapportering är tillfälligt otillgänglig i den här versionen.</string>
     <string name="report_reason_required">Välj en anledning.</string>
-    <string name="live_model">Modell för livesamtal</string>
     <string name="switch_model">Byt modell</string>
     <string name="model_switched">Modellen har bytts</string>
     <string name="allow_openai_search">Tillåt webbsökning</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Stäng av mikrofonen / Slå på mikrofonen</string>
     <string name="call_toggle_camera">Slå på kameran / Stäng av kameran</string>
     <string name="call_capture_view">Ta foto / skärmdump</string>
-    <string name="call_control_on">På</string>
-    <string name="call_control_off">Av</string>
     <string name="model_configuration">Modeller och API-nyckelkonfiguration</string>
     <string name="call_controls_linked">Skärmläsaråtgärder på knappen Fler samtalskontroller matchar menyn som öppnas av knappen</string>
     <string name="call_controls_edit">Redigera samtalskontroller</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Modellbeställning</string>
     <string name="order_info">Samtalet börjar med den första modellen på listan. Om API-anslutningen misslyckas, provar Proactiview nästa modell och fortsätter sedan ner i listan. Modeller utan referenser hoppas över.</string>
-    <string name="order_keys">Använd Skift+Upp eller Skift+Ner för att flytta den valda modellen.</string>
     <string name="move_up">Flytta upp</string>
     <string name="move_down">Flytta ner</string>
     <string name="home_tab">Hem</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Under ett samtal tar den valda AI-modellen emot bilder från dina glasögon. Om du förlorar anslutningen kan appen använda telefonens kamera.</string>
     <string name="rayban_active">Ray-Ban glasögonkamera</string>
     <string name="rayban_fallback">Glasögonvideo förlorad. Använda telefonens kamera.</string>
-    <string name="rayban_connect_first">Anslut till Meta först.</string>
     <string name="rayban_denied">Meta AI gav inte åtkomst till glasögonkameran.</string>
-    <string name="rayban_retry">Tillåt åtkomst till glasögonkameran och försök igen.</string>
     <string name="rayban_failed">Kunde inte ansluta till glasögonen. Kontrollera Meta AI och försök igen.</string>
     <string name="rayban_unavailable">Ingen video från glasögonen eller telefonkameran.</string>
     <string name="rayban_bluetooth">Tillåt åtkomst till enheter i närheten för att ansluta dina glasögon.</string>
     <string name="call_switch_camera">Byt kamera</string>
     <string name="call_toggle_transcript">Växla direktavskrift</string>
+    <string name="show_call_tabs">Visa flikar under samtalet</string>
+    <string name="show_call_tabs_info">Samtalet pausas automatiskt när du byter flik. Det fortsätter när du går tillbaka till startsidan.</string>
+    <string name="call_state_paused">Samtalet är pausat</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

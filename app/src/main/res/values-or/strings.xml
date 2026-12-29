@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">ଜଣେ ସହାୟକଙ୍କ ସହିତ ସିଧାସଳଖ କଥା ହୁଅନ୍ତୁ ଏବଂ କ୍ୟାମେରାରେ ଯାହା ଦେଖାଯାଏ ତାହାର ବର୍ଣ୍ଣନା ଶୁଣନ୍ତୁ। ଆପଣ ନ ପଚାରିଲେ ମଧ୍ୟ ସହାୟକ ଚିତ୍ରର ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ପରିବର୍ତ୍ତନ ବିଷୟରେ କହିପାରିବେ।</string>
     <string name="start_call">ବାର୍ତ୍ତାଳାପ ଆରମ୍ଭ କରନ୍ତୁ |</string>
     <string name="shortcut_short">ବାର୍ତ୍ତାଳାପ ଆରମ୍ଭ କରନ୍ତୁ |</string>
     <string name="settings">ସେଟିଂସମୂହ</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">କାଟାଲଗ୍ ରେ ଆପଣଙ୍କର ଭାଷା ପାଇଁ ଟ୍ୟାଗ୍ ହୋଇଥିବା କ vo ଣସି ସ୍ୱର ନାହିଁ | ମାନକ ସ୍ୱର ଉପଲବ୍ଧ |</string>
     <string name="voice_catalog_error">ଭଏସ୍ କାଟାଲଗ୍ ଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ | ମାନକ ସ୍ୱର ଉପଲବ୍ଧ |</string>
     <string name="voice_sample_text">ନମସ୍କାର ଏହିପରି ମୋର ସ୍ୱର Proactiview ରେ ଶବ୍ଦ ହୁଏ |</string>
-    <string name="settings_unsaved">ସେଟିଂସମୂହରେ ପରିବର୍ତ୍ତନ ସଞ୍ଚୟ କରିବେ କି?</string>
-    <string name="settings_discard">ପରିବର୍ତ୍ତନଗୁଡିକ ପରିତ୍ୟାଗ କରନ୍ତୁ |</string>
     <string name="shake_enabled">କଲ୍ ସମୟରେ ଅଙ୍ଗଭଙ୍ଗୀ ହଲାନ୍ତୁ |</string>
     <string name="shake_sensitivity">ସମ୍ବେଦନଶୀଳତା ହଲାନ୍ତୁ |</string>
     <string name="shake_sensitivity_low">ନିମ୍ନ</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">କଏଦ ହୋଇଥିବା ପ୍ରତିଛବିଗୁଡିକ ଖୋଲନ୍ତୁ |</string>
     <string name="capture_change">କ୍ୟାପଚର ଫୋଲ୍ଡର ପରିବର୍ତ୍ତନ କରନ୍ତୁ |</string>
     <string name="capture_default">ଡିଫଲ୍ଟ କ୍ୟାପଚର ଫୋଲ୍ଡର ବ୍ୟବହାର କରନ୍ତୁ |</string>
-    <string name="capture_folder_selected">ଫୋଲ୍ଡର ଚୟନ କରାଯାଇଛି | ଆବେଦନ କରିବାକୁ ସଞ୍ଚୟ କରନ୍ତୁ |</string>
     <string name="capture_folder_error">କ୍ୟାପଚର ଫୋଲ୍ଡର ଖୋଲି କିମ୍ବା ପରିବର୍ତ୍ତନ କରିପାରିବ ନାହିଁ |</string>
     <string name="capture_photo_kind">ଫଟୋ</string>
     <string name="capture_screen_kind">ସ୍କ୍ରିନ୍ ସଟ୍</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">ସ୍କ୍ରିନ୍ ଅଂଶୀଦାର କରିପାରିଲା ନାହିଁ |</string>
     <string name="capture_friendly_names">ଫଟୋ ଏବଂ ସ୍କ୍ରିନସଟ ପାଇଁ ବନ୍ଧୁତ୍ୱପୂର୍ଣ୍ଣ ନାମ ବ୍ୟବହାର କରନ୍ତୁ |</string>
     <string name="capture_date_name">କ୍ୟାପଚର ନାମରେ ତାରିଖ ଏବଂ ସମୟ ଅନ୍ତର୍ଭୂକ୍ତ କରନ୍ତୁ |</string>
-    <string name="update_open_error">ଡାଉନଲୋଡ୍ ହୋଇଥିବା ଅପଡେଟ୍ ଖୋଲିପାରିଲା ନାହିଁ |</string>
     <string name="capture_path">ଫୋଲ୍ଡର କ୍ୟାପଚର କରନ୍ତୁ |\n%1$s</string>
     <string name="call_option_unavailable">ଏହି କାର୍ଯ୍ୟ ବର୍ତ୍ତମାନ ଉପଲବ୍ଧ ନାହିଁ |</string>
     <string name="close">ବନ୍ଦ</string>
-    <string name="update_ready">%1$s ଅଦ୍ୟତନ କରନ୍ତୁ | ଅଦ୍ୟତନ ଖୋଲନ୍ତୁ |</string>
-    <string name="update_install_permission">Proactiview କୁ ଏହି ଉତ୍ସରୁ ଆପ୍ ସଂସ୍ଥାପନ କରିବାକୁ ଅନୁମତି ଦିଅନ୍ତୁ, ତାପରେ ପୁନର୍ବାର ଅଦ୍ୟତନ ଖୋଲନ୍ତୁ |</string>
     <string name="flashlight_toggle">ଫ୍ଲାସ୍ ଲାଇଟ୍ ଟୋଗଲ୍ କରନ୍ତୁ |</string>
     <string name="screen_share_toggle">ସ୍କ୍ରିନ୍ ସେୟାର୍ ଟୋଗଲ୍ କରନ୍ତୁ |</string>
     <string name="report_response">ପ୍ରତିକ୍ରିୟା ରିପୋର୍ଟ କରନ୍ତୁ |</string>
@@ -157,7 +150,6 @@
     <string name="report_error">ରିପୋର୍ଟ ପଠାଯାଇ ପାରିଲା ନାହିଁ | ଆପଣଙ୍କର ସଂଯୋଗ ଯାଞ୍ଚ କରନ୍ତୁ ଏବଂ ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ |</string>
     <string name="report_unavailable">ଏହି ବିଲ୍ଡରେ ରିପୋର୍ଟ କରିବା ସାମୟିକ ଭାବରେ ଉପଲବ୍ଧ ନାହିଁ |</string>
     <string name="report_reason_required">ଏକ କାରଣ ବାଛନ୍ତୁ |</string>
-    <string name="live_model">ଲାଇଭ୍ କଥାବାର୍ତ୍ତାର ମଡେଲ୍</string>
     <string name="switch_model">ମଡେଲ୍ ବଦଳାନ୍ତୁ</string>
     <string name="model_switched">ମଡେଲ୍ ବଦଳିଛି</string>
     <string name="allow_openai_search">ୱେବ୍ ସନ୍ଧାନକୁ ଅନୁମତି ଦିଅନ୍ତୁ |</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">ମାଇକ୍ରୋଫୋନ୍ ଚୁପ୍ କର | / ମାଇକ୍ରୋଫୋନ୍ ପୁଣି ଚାଲୁ କରନ୍ତୁ</string>
     <string name="call_toggle_camera">କ୍ୟାମେରା ଅନ୍ କରନ୍ତୁ | / କ୍ୟାମେରା ବନ୍ଦ କର |</string>
     <string name="call_capture_view">ଫଟୋ ନିଅନ୍ତୁ | / ସ୍କ୍ରିନ୍ ସଟ୍</string>
-    <string name="call_control_on">ଅନ୍</string>
-    <string name="call_control_off">ବନ୍ଦ</string>
     <string name="model_configuration">ମଡେଲ ଏବଂ API କି ସଂରଚନା</string>
     <string name="call_controls_linked">ଅଧିକ କଲ୍ କଣ୍ଟ୍ରୋଲ୍ ବଟନ୍ ଉପରେ ସ୍କ୍ରିନ୍ ରିଡର୍ କ୍ରିୟାଗୁଡ଼ିକ ବଟନ୍ ଦ୍ୱାରା ଖୋଲାଯାଇଥିବା ମେନୁ ସହିତ ମେଳ ଖାଏ |</string>
     <string name="call_controls_edit">କଲ୍ କଣ୍ଟ୍ରୋଲ୍ ସଂପାଦନ କରନ୍ତୁ |</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">ମଡେଲ୍ କ୍ରମ |</string>
     <string name="order_info">ବାର୍ତ୍ତାଳାପ ତାଲିକାର ପ୍ରଥମ ମଡେଲରୁ ଆରମ୍ଭ | ଯଦି API ସଂଯୋଗ ବିଫଳ ହୁଏ, ପ୍ରାକ୍ଟିଭ୍ୟୁ ପରବର୍ତ୍ତୀ ମଡେଲକୁ ଚେଷ୍ଟା କରେ, ତେବେ ତାଲିକାକୁ ଜାରି ରଖେ | ପରିଚୟପତ୍ର ବିନା ମଡେଲଗୁଡିକ ଏଡ଼ାଇ ଦିଆଯାଏ |</string>
-    <string name="order_keys">ମନୋନୀତ ମଡେଲକୁ ଘୁଞ୍ଚାଇବା ପାଇଁ Shift + Up କିମ୍ବା Shift + Down ବ୍ୟବହାର କରନ୍ତୁ |</string>
     <string name="move_up">ଉପରକୁ ଯାଅ |</string>
     <string name="move_down">ତଳକୁ ଯାଅ |</string>
     <string name="home_tab">ଘର</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">ଏକ କଲ୍ ସମୟରେ, ମନୋନୀତ AI ମଡେଲ୍ ଆପଣଙ୍କ ଚଷମା ଠାରୁ ପ୍ରତିଛବି ଗ୍ରହଣ କରେ | ଯଦି ଆପଣ ସଂଯୋଗ ହରାନ୍ତି, ଆପ୍ ଫୋନ୍ କ୍ୟାମେରା ବ୍ୟବହାର କରିପାରେ |</string>
     <string name="rayban_active">ରାଇ-ବ୍ୟାନ୍ ଗ୍ଲାସ୍ କ୍ୟାମେରା |</string>
     <string name="rayban_fallback">ଚଷମା ଭିଡିଓ ହଜିଯାଇଛି | ଫୋନ୍ କ୍ୟାମେରା ବ୍ୟବହାର କରିବା |</string>
-    <string name="rayban_connect_first">ପ୍ରଥମେ ମେଟା ସହିତ ସଂଯୋଗ କରନ୍ତୁ |</string>
     <string name="rayban_denied">ମେଟା ଏଇ ଗ୍ଲାସ୍ କ୍ୟାମେରାକୁ ପ୍ରବେଶ ଅନୁମତି ଦେଇନାହିଁ |</string>
-    <string name="rayban_retry">ଗ୍ଲାସ୍ କ୍ୟାମେରାକୁ ପ୍ରବେଶ ଅନୁମତି ଦିଅନ୍ତୁ ଏବଂ ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ |</string>
     <string name="rayban_failed">ଚଷମା ସହିତ ସଂଯୋଗ ହୋଇପାରିଲା ନାହିଁ | ମେଟା AI ଯାଞ୍ଚ କରନ୍ତୁ ଏବଂ ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ |</string>
     <string name="rayban_unavailable">ଚଷମା କିମ୍ବା ଫୋନ୍ କ୍ୟାମେରାରୁ କ video ଣସି ଭିଡିଓ ନାହିଁ |</string>
     <string name="rayban_bluetooth">ଆପଣଙ୍କ ଚଷମାକୁ ସଂଯୋଗ କରିବା ପାଇଁ ନିକଟସ୍ଥ ଉପକରଣଗୁଡ଼ିକୁ ପ୍ରବେଶ ଅନୁମତି ଦିଅନ୍ତୁ |</string>
     <string name="call_switch_camera">କ୍ୟାମେରା ସୁଇଚ୍ କରନ୍ତୁ |</string>
     <string name="call_toggle_transcript">ଲାଇଭ୍ ଟ୍ରାନ୍ସକ୍ରିପ୍ଟ ଟୋଗଲ୍ କରନ୍ତୁ |</string>
+    <string name="show_call_tabs">କଥାବାର୍ତ୍ତା ସମୟରେ ଟ୍ୟାବ୍ ଦେଖାନ୍ତୁ</string>
+    <string name="show_call_tabs_info">ଅନ୍ୟ ଟ୍ୟାବ୍‌କୁ ଗଲେ କଥାବାର୍ତ୍ତା ଆପେଆପେ କିଛି ସମୟ ପାଇଁ ବନ୍ଦ ହୁଏ। ମୂଳ ପୃଷ୍ଠାକୁ ଫେରିଲେ ଏହା ପୁଣି ଆରମ୍ଭ ହୁଏ।</string>
+    <string name="call_state_paused">କଥୋପକଥନ ସାମୟିକ ଭାବେ ବନ୍ଦ ଅଛି</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s। %2$s</string>
 </resources>

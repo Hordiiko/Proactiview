@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Oggolow gelitaanka makarafoonka gudaha Settings si uu u bilaabo wada hadal.";
 "call.media_resumed" = "Dib u bilaabaya";
 "call.media_paused" = "Makarafoonka, muqaalka iyo nalka damsan Kaaliyaha ayaa dhamayn doona jawaabtiisa hadda, ka dibna iska aamus.";
+"call.state_paused" = "Wadahadalka si ku meel gaar ah ayaa loo hakiyey";
+"settings.show_call_tabs" = "Muuji tabyada inta wada sheekaysigu socdo";
+"settings.show_call_tabs_info" = "Markaad u wareegto tab kale, wada sheekaysigu si toos ah ayuu u hakadaa. Wuxuu sii socdaa markaad ku soo noqoto bogga hore.";
 "call.default_name" = "Wada sheekeysi";
 "call.state_failed" = "Khaladka: %@";
 "call.screen_start" = "La wadaag shaashadda koowaad";

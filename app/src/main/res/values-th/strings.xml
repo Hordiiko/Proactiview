@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">สนทนาสดกับผู้ช่วยและฟังคำบรรยายสิ่งที่กล้องมองเห็น ผู้ช่วยสามารถบอกการเปลี่ยนแปลงสำคัญในภาพได้เองโดยไม่ต้องถาม</string>
     <string name="start_call">เริ่มการสนทนา</string>
     <string name="shortcut_short">เริ่มการสนทนา</string>
     <string name="settings">การตั้งค่า</string>
@@ -48,9 +47,9 @@
     <string name="save">บันทึก</string>
     <string name="history_error">แอปไม่สามารถเข้าถึงประวัติการสนทนา</string>
     <string name="call_heading">สนทนาสด</string>
-    <string name="call_connecting">กำลังเชื่อมต่อกับโมเดล...</string>
+    <string name="call_connecting">กำลังเชื่อมต่อกับโมเดล…</string>
     <string name="call_connected">เชื่อมต่อกับโมเดลแล้ว</string>
-    <string name="call_reconnecting">กำลังเชื่อมต่อกับโมเดลอีกครั้ง...</string>
+    <string name="call_reconnecting">กำลังเชื่อมต่อกับโมเดลอีกครั้ง…</string>
     <string name="call_end">จบการสนทนา</string>
     <string name="call_ended">การสนทนาสิ้นสุดลง</string>
     <string name="call_background_notification">การสนทนาดำเนินต่อไปในเบื้องหลัง</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">แค็ตตาล็อกไม่มีเสียงที่แท็กไว้สำหรับภาษาของคุณ เสียงมาตรฐานที่มีอยู่</string>
     <string name="voice_catalog_error">ไม่สามารถโหลดแคตตาล็อกเสียงได้ เสียงมาตรฐานที่มีอยู่</string>
     <string name="voice_sample_text">สวัสดี นี่คือเสียงของฉันใน Proactiview</string>
-    <string name="settings_unsaved">บันทึกการเปลี่ยนแปลงการตั้งค่าหรือไม่</string>
-    <string name="settings_discard">ยกเลิกการเปลี่ยนแปลง</string>
     <string name="shake_enabled">เขย่าท่าทางระหว่างการโทร</string>
     <string name="shake_sensitivity">เขย่าความไว</string>
     <string name="shake_sensitivity_low">ต่ำ</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">เปิดภาพที่ถ่ายไว้</string>
     <string name="capture_change">เปลี่ยนโฟลเดอร์จับภาพ</string>
     <string name="capture_default">ใช้โฟลเดอร์จับภาพเริ่มต้น</string>
-    <string name="capture_folder_selected">เลือกโฟลเดอร์แล้ว บันทึกเพื่อนำไปใช้</string>
     <string name="capture_folder_error">ไม่สามารถเปิดหรือเปลี่ยนโฟลเดอร์จับภาพได้</string>
     <string name="capture_photo_kind">รูปถ่าย</string>
     <string name="capture_screen_kind">ภาพหน้าจอ</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">ไม่สามารถแชร์หน้าจอได้</string>
     <string name="capture_friendly_names">ใช้ชื่อที่จำง่ายสำหรับรูปภาพและภาพหน้าจอ</string>
     <string name="capture_date_name">รวมวันที่และเวลาไว้ในชื่อการจับ</string>
-    <string name="update_open_error">ไม่สามารถเปิดการอัพเดตที่ดาวน์โหลดมาได้</string>
     <string name="capture_path">จับภาพโฟลเดอร์\n%1$s</string>
     <string name="call_option_unavailable">การดำเนินการนี้ไม่สามารถใช้งานได้ในขณะนี้</string>
     <string name="close">ปิด</string>
-    <string name="update_ready">อัพเดต %1$s พร้อมแล้ว เปิดการอัปเดต</string>
-    <string name="update_install_permission">อนุญาตให้ Proactiview ติดตั้งแอปจากแหล่งนี้ จากนั้นเปิดการอัปเดตอีกครั้ง</string>
     <string name="flashlight_toggle">สลับไฟฉาย</string>
     <string name="screen_share_toggle">สลับการแชร์หน้าจอ</string>
     <string name="report_response">รายงานการตอบสนอง</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">อื่นๆ</string>
     <string name="report_comment">ความคิดเห็นเพิ่มเติม</string>
     <string name="report_send">ส่งรายงาน</string>
-    <string name="report_sending">กำลังส่งรายงาน...</string>
+    <string name="report_sending">กำลังส่งรายงาน…</string>
     <string name="report_sent">ส่งรายงานแล้ว ขอบคุณ</string>
     <string name="report_error">ไม่สามารถส่งรายงานได้ ตรวจสอบการเชื่อมต่อของคุณแล้วลองอีกครั้ง</string>
     <string name="report_unavailable">การรายงานไม่พร้อมใช้งานชั่วคราวในรุ่นนี้</string>
     <string name="report_reason_required">เลือกเหตุผล</string>
-    <string name="live_model">โมเดลสนทนาแบบสด</string>
     <string name="switch_model">สลับโมเดล</string>
     <string name="model_switched">สลับโมเดลแล้ว</string>
     <string name="allow_openai_search">อนุญาตให้ค้นหาเว็บ</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">ปิดเสียงไมโครโฟน / เปิดเสียงไมโครโฟน</string>
     <string name="call_toggle_camera">เปิดกล้อง / ปิดกล้อง</string>
     <string name="call_capture_view">ถ่ายรูป / ภาพหน้าจอ</string>
-    <string name="call_control_on">บน</string>
-    <string name="call_control_off">ปิด</string>
     <string name="model_configuration">โมเดลและการกำหนดค่าคีย์ API</string>
     <string name="call_controls_linked">การทำงานของโปรแกรมอ่านหน้าจอบนปุ่มควบคุมการโทรเพิ่มเติมจะตรงกับเมนูที่เปิดโดยปุ่มนั้น</string>
     <string name="call_controls_edit">แก้ไขการควบคุมการโทร</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">สั่งรุ่น</string>
     <string name="order_info">บทสนทนาเริ่มต้นด้วยโมเดลแรกในรายการ หากการเชื่อมต่อ API ล้มเหลว Proactiview จะลองใช้โมเดลถัดไป จากนั้นจึงดำเนินการต่อในรายการ โมเดลที่ไม่มีข้อมูลประจำตัวจะถูกข้ามไป</string>
-    <string name="order_keys">ใช้ Shift+Up หรือ Shift+Down เพื่อย้ายโมเดลที่เลือก</string>
     <string name="move_up">เลื่อนขึ้น</string>
     <string name="move_down">เลื่อนลง</string>
     <string name="home_tab">บ้าน</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">ในระหว่างการโทร โมเดล AI ที่เลือกจะรับภาพจากแว่นตาของคุณ หากคุณขาดการเชื่อมต่อ แอปอาจใช้กล้องในโทรศัพท์</string>
     <string name="rayban_active">กล้องแว่นเรย์แบน</string>
     <string name="rayban_fallback">วิดีโอแว่นตาหายไป การใช้กล้องโทรศัพท์</string>
-    <string name="rayban_connect_first">เชื่อมต่อกับ Meta ก่อน</string>
     <string name="rayban_denied">Meta AI ไม่อนุญาตให้เข้าถึงกล้องแว่นตา</string>
-    <string name="rayban_retry">อนุญาตให้เข้าถึงกล้องแว่นตาแล้วลองอีกครั้ง</string>
     <string name="rayban_failed">ไม่สามารถเชื่อมต่อกับแว่นตาได้ ตรวจสอบ Meta AI แล้วลองอีกครั้ง</string>
     <string name="rayban_unavailable">ไม่มีวิดีโอจากแว่นตาหรือกล้องโทรศัพท์</string>
     <string name="rayban_bluetooth">อนุญาตให้เข้าถึงอุปกรณ์ใกล้เคียงเพื่อเชื่อมต่อแว่นตาของคุณ</string>
     <string name="call_switch_camera">สลับกล้อง</string>
     <string name="call_toggle_transcript">สลับการถอดเสียงสด</string>
+    <string name="show_call_tabs">แสดงแท็บระหว่างการสนทนา</string>
+    <string name="show_call_tabs_info">เมื่อเปลี่ยนไปที่แท็บอื่น การสนทนาจะหยุดชั่วคราวโดยอัตโนมัติ และจะดำเนินต่อเมื่อกลับไปที่หน้าแรก</string>
+    <string name="call_state_paused">หยุดการสนทนาชั่วคราว</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s – %2$s</string>
 </resources>

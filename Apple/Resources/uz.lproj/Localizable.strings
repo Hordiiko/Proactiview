@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Suhbatni boshlash uchun Sozlamalar orqali mikrofondan foydalanishga ruxsat bering.";
 "call.media_resumed" = "Davom etilmoqda.";
 "call.media_paused" = "Mikrofon, video va chiroqlar o'chirilgan. Yordamchi hozirgi javobini tugatadi, keyin jim bo'ladi.";
+"call.state_paused" = "Suhbat vaqtincha toʻxtatildi";
+"settings.show_call_tabs" = "Suhbat paytida varaqlarni koʻrsatish";
+"settings.show_call_tabs_info" = "Boshqa varaqqa oʻtganingizda suhbat avtomatik ravishda toʻxtatib turiladi. Bosh sahifaga qaytganingizda suhbat davom etadi.";
 "call.default_name" = "Suhbat";
 "call.state_failed" = "Xato: %@";
 "call.screen_start" = "Asosiy ekranni ulashing";

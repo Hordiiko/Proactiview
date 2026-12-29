@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Destûrê bide gihîştina mîkrofonê di Mîhengan de da ku dest bi axaftinê bike.";
 "call.media_resumed" = "Resuming.";
 "call.media_paused" = "Mîkrofon, vîdeo û ronî vedimirin. Alîkar dê bersiva xwe ya heyî biqedîne, paşê bêdeng bimîne.";
+"call.state_paused" = "Axaftin demkî hatiye rawestandin";
+"settings.show_call_tabs" = "Di dema axaftinê de hilpekînan nîşan bide";
+"settings.show_call_tabs_info" = "Dema ku hûn derbasî hilpekîneke din dibin, axaftin bixweber raweste. Dema ku hûn vedigerin rûpela sereke, ew berdewam dike.";
 "call.default_name" = "Kêfî";
 "call.state_failed" = "Çewtî: %@";
 "call.screen_start" = "Ekrana bingehîn parve bikin";

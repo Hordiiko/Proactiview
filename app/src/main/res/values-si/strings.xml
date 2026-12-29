@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">සහායකයෙකු සමඟ සජීවීව කතා කර කැමරාවට පෙනෙන දේ පිළිබඳ විස්තර අසන්න. ආකෘතිය අනුව, ඔබට විමසීමකින් තොරව වැදගත් වෙනස්කම් ගැන ද ඇසීමට හැකිය.</string>
     <string name="start_call">සංවාදය ආරම්භ කරන්න</string>
     <string name="shortcut_short">සංවාදය ආරම්භ කරන්න</string>
     <string name="settings">සැකසීම්</string>
@@ -48,9 +47,9 @@
     <string name="save">සුරකින්න</string>
     <string name="history_error">යෙදුමට සංවාද ඉතිහාසයට ප්‍රවේශ විය නොහැක.</string>
     <string name="call_heading">සජීවී සංවාදය</string>
-    <string name="call_connecting">ආකෘතියට සම්බන්ධ වෙමින්...</string>
+    <string name="call_connecting">ආකෘතියට සම්බන්ධ වෙමින්…</string>
     <string name="call_connected">ආකෘතියට සම්බන්ධයි.</string>
-    <string name="call_reconnecting">ආකෘතියට නැවත සම්බන්ධ වෙමින්...</string>
+    <string name="call_reconnecting">ආකෘතියට නැවත සම්බන්ධ වෙමින්…</string>
     <string name="call_end">සංවාදය අවසන් කරන්න</string>
     <string name="call_ended">සංවාදය අවසන් විය.</string>
     <string name="call_background_notification">සංවාදය පසුබිමේ දිගටම පවතී</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">නාමාවලියෙහි ඔබේ භාෂාව සඳහා ටැග් කර ඇති හඬක් නොමැත. සම්මත හඬවල් තිබේ.</string>
     <string name="voice_catalog_error">හඬ නාමාවලිය පූරණය කළ නොහැකි විය. සම්මත හඬවල් තිබේ.</string>
     <string name="voice_sample_text">ආයුබෝවන්. Proactiview හි මගේ හඬ ඇසෙන ආකාරය මෙයයි.</string>
-    <string name="settings_unsaved">සැකසීම් වෙත වෙනස්කම් සුරකින්නද?</string>
-    <string name="settings_discard">වෙනස්කම් ඉවතලන්න</string>
     <string name="shake_enabled">ඇමතුම් අතරතුර ඉංගිතය සොලවන්න</string>
     <string name="shake_sensitivity">සෙලවීමේ සංවේදීතාව</string>
     <string name="shake_sensitivity_low">අඩුයි</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">අල්ලා ගත් පින්තූර විවෘත කරන්න</string>
     <string name="capture_change">ග්‍රහණ ෆෝල්ඩරය වෙනස් කරන්න</string>
     <string name="capture_default">පෙරනිමි ග්‍රහණ ෆෝල්ඩරය භාවිතා කරන්න</string>
-    <string name="capture_folder_selected">ෆෝල්ඩරය තෝරා ඇත. අයදුම් කිරීමට සුරකින්න.</string>
     <string name="capture_folder_error">ග්‍රහණ ෆෝල්ඩරය විවෘත කිරීමට හෝ වෙනස් කිරීමට නොහැකි විය.</string>
     <string name="capture_photo_kind">ඡායාරූපය</string>
     <string name="capture_screen_kind">තිර රුවක්</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">තිරය ​​බෙදා ගැනීමට නොහැකි විය.</string>
     <string name="capture_friendly_names">ඡායාරූප සහ තිරපිටපත් සඳහා හිතකාමී නම් භාවිතා කරන්න</string>
     <string name="capture_date_name">ග්‍රහණ නාමවල දිනය සහ වේලාව ඇතුළත් කරන්න</string>
-    <string name="update_open_error">බාගත කළ යාවත්කාලීන විවෘත කිරීමට නොහැකි විය.</string>
     <string name="capture_path">ෆෝල්ඩරය ග්‍රහණය කරන්න\n%1$s</string>
     <string name="call_option_unavailable">මෙම ක්‍රියාව දැන් නොමැත.</string>
     <string name="close">වසන්න</string>
-    <string name="update_ready">යාවත්කාලීන %1$s සූදානම්. යාවත්කාලීන විවෘත කරන්න</string>
-    <string name="update_install_permission">Proactiview හට මෙම මූලාශ්‍රයෙන් යෙදුම් ස්ථාපනය කිරීමට ඉඩ දෙන්න, ඉන්පසු යාවත්කාලීනය නැවත විවෘත කරන්න.</string>
     <string name="flashlight_toggle">ෆ්ලෑෂ් ලයිට් ටොගල් කරන්න</string>
     <string name="screen_share_toggle">තිර බෙදාගැනීම ටොගල් කරන්න</string>
     <string name="report_response">ප්රතිචාරය වාර්තා කරන්න</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">වෙනත්</string>
     <string name="report_comment">විකල්ප අදහස් දැක්වීම</string>
     <string name="report_send">වාර්තාව යවන්න</string>
-    <string name="report_sending">වාර්තාව යවමින්...</string>
+    <string name="report_sending">වාර්තාව යවමින්…</string>
     <string name="report_sent">වාර්තාව යවා ඇත. ඔයාට ස්තූතියි.</string>
     <string name="report_error">වාර්තාව යැවීමට නොහැකි විය. ඔබගේ සම්බන්ධතාවය පරීක්ෂා කර නැවත උත්සාහ කරන්න.</string>
     <string name="report_unavailable">මෙම ගොඩනැගීමේ වාර්තා කිරීම තාවකාලිකව නොමැත.</string>
     <string name="report_reason_required">හේතුවක් තෝරන්න.</string>
-    <string name="live_model">සජීවී සංවාද ආකෘතිය</string>
     <string name="switch_model">ආකෘතිය මාරු කරන්න</string>
     <string name="model_switched">ආකෘතිය මාරු කෙරිණි</string>
     <string name="allow_openai_search">වෙබ් සෙවීමට ඉඩ දෙන්න</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">මයික්‍රෆෝනය නිශ්ශබ්ද කරන්න / මයික්‍රෆෝනයේ ශබ්දය යළි සක්‍රිය කරන්න</string>
     <string name="call_toggle_camera">කැමරාව ක්‍රියාත්මක කරන්න / කැමරාව ක්‍රියා විරහිත කරන්න</string>
     <string name="call_capture_view">ඡායාරූපය ගන්න / තිර රුවක්</string>
-    <string name="call_control_on">ක්‍රියාත්මකයි</string>
-    <string name="call_control_off">අක්රියයි</string>
     <string name="model_configuration">ආකෘති සහ API යතුරු වින්‍යාසය</string>
     <string name="call_controls_linked">තවත් ඇමතුම් පාලන බොත්තම මත ඇති තිර කියවනය ක්‍රියා බොත්තම මඟින් විවෘත කරන ලද මෙනුවට ගැලපේ</string>
     <string name="call_controls_edit">ඇමතුම් පාලන සංස්කරණය කරන්න</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">ආදර්ශ අනුපිළිවෙල</string>
     <string name="order_info">සංවාදය ආරම්භ වන්නේ ලැයිස්තුවේ පළමු ආකෘතියෙනි. API සම්බන්ධතාවය අසාර්ථක වුවහොත්, Proactiview මීළඟ මාදිලිය උත්සාහ කරයි, ඉන්පසු ලැයිස්තුවෙන් පහළට ගමන් කරයි. අක්තපත්‍ර නොමැති ආකෘති මඟ හරිනු ලැබේ.</string>
-    <string name="order_keys">තෝරාගත් ආකෘතිය ගෙන යාමට Shift+Up හෝ Shift+Down භාවිතා කරන්න.</string>
     <string name="move_up">ඉහළට ගමන් කරන්න</string>
     <string name="move_down">පහළට ගමන් කරන්න</string>
     <string name="home_tab">නිවස</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">ඇමතුමක් අතරතුර, තෝරාගත් AI ආකෘතියට ඔබේ කණ්ණාඩියෙන් රූප ලැබේ. ඔබට සම්බන්ධතාවය නැති වුවහොත්, යෙදුම දුරකථන කැමරාව භාවිත කළ හැක.</string>
     <string name="rayban_active">රේ-බෑන් වීදුරු කැමරාව</string>
     <string name="rayban_fallback">කණ්නාඩි වීඩියෝව නැති විය. දුරකථන කැමරාව භාවිතා කිරීම.</string>
-    <string name="rayban_connect_first">පළමුව Meta වෙත සම්බන්ධ වන්න.</string>
     <string name="rayban_denied">Meta AI වීදුරු කැමරාවට ප්‍රවේශය ලබා දුන්නේ නැත.</string>
-    <string name="rayban_retry">වීදුරු කැමරාවට ප්‍රවේශ වීමට ඉඩ දී නැවත උත්සාහ කරන්න.</string>
     <string name="rayban_failed">වීදුරුවලට සම්බන්ධ වීමට නොහැකි විය. Meta AI පරීක්ෂා කර නැවත උත්සාහ කරන්න.</string>
     <string name="rayban_unavailable">වීදුරුවලින් හෝ දුරකථන කැමරාවෙන් වීඩියෝ නොමැත.</string>
     <string name="rayban_bluetooth">ඔබගේ වීදුරු සම්බන්ධ කිරීමට අවට උපාංග වෙත ප්‍රවේශ වීමට ඉඩ දෙන්න.</string>
     <string name="call_switch_camera">කැමරාව මාරු කරන්න</string>
     <string name="call_toggle_transcript">සජීවී පිටපත ටොගල් කරන්න</string>
+    <string name="show_call_tabs">සංවාදය අතරතුර ටැබ් පෙන්වන්න</string>
+    <string name="show_call_tabs_info">වෙනත් ටැබයකට මාරු වූ විට සංවාදය ස්වයංක්‍රීයව විරාම ගැන්වේ. මුල් පිටුවට ආපසු පැමිණි විට එය යළි ඇරඹේ.</string>
+    <string name="call_state_paused">සංවාදය තාවකාලිකව නවත්වා ඇත</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Lejo qasjen e mikrofonit te \"Cilësimet\" për të nisur një bisedë.";
 "call.media_resumed" = "Rifillimi.";
 "call.media_paused" = "Mikrofoni, video dhe dritat e fikur. Asistenti do të përfundojë përgjigjen e tij aktuale, më pas do të qëndrojë i heshtur.";
+"call.state_paused" = "Biseda është pezulluar përkohësisht";
+"settings.show_call_tabs" = "Shfaq skedat gjatë bisedës";
+"settings.show_call_tabs_info" = "Kur kaloni në një skedë tjetër, biseda ndalet përkohësisht në mënyrë automatike. Ajo vazhdon kur ktheheni te faqja kryesore.";
 "call.default_name" = "Bashkëbisedim";
 "call.state_failed" = "Gabim: %@";
 "call.screen_start" = "Ndani ekranin primar";

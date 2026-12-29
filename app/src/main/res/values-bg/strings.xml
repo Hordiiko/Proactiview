@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Разговаряйте на живо с асистент и слушайте описания на това, което вижда камерата. В зависимост от модела можете също да чуете за важни промени, без да питате.</string>
     <string name="start_call">Започнете разговор</string>
     <string name="shortcut_short">Започнете разговор</string>
     <string name="settings">Настройки</string>
@@ -48,9 +47,9 @@
     <string name="save">Запазване</string>
     <string name="history_error">Приложението не можа да получи достъп до хронологията на разговорите.</string>
     <string name="call_heading">Разговор на живо</string>
-    <string name="call_connecting">Свързване към модела...</string>
+    <string name="call_connecting">Свързване към модела…</string>
     <string name="call_connected">Свързан с модела.</string>
-    <string name="call_reconnecting">Повторно свързване с модела...</string>
+    <string name="call_reconnecting">Повторно свързване с модела…</string>
     <string name="call_end">Край на разговора</string>
     <string name="call_ended">Разговорът приключи.</string>
     <string name="call_background_notification">Разговорът продължава на заден план</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">В каталога няма гласове, маркирани за вашия език. Предлагат се стандартни гласове.</string>
     <string name="voice_catalog_error">Гласовият каталог не можа да се зареди. Предлагат се стандартни гласове.</string>
     <string name="voice_sample_text">Здравей Ето как звучи гласът ми в Proactiview.</string>
-    <string name="settings_unsaved">Запазване на промените в настройките?</string>
-    <string name="settings_discard">Отхвърляне на промените</string>
     <string name="shake_enabled">Жест на разклащане по време на разговори</string>
     <string name="shake_sensitivity">Чувствителност при разклащане</string>
     <string name="shake_sensitivity_low">Ниско</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Отворете заснетите изображения</string>
     <string name="capture_change">Промяна на папката за заснемане</string>
     <string name="capture_default">Използвайте папката за заснемане по подразбиране</string>
-    <string name="capture_folder_selected">Избрана папка. Запазете, за да приложите.</string>
     <string name="capture_folder_error">Не може да се отвори или промени папката за заснемане.</string>
     <string name="capture_photo_kind">снимка</string>
     <string name="capture_screen_kind">екранна снимка</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Екранът не можа да се сподели.</string>
     <string name="capture_friendly_names">Използвайте приятелски имена за снимки и екранни снимки</string>
     <string name="capture_date_name">Включете датата и часа в имената на заснемането</string>
-    <string name="update_open_error">Изтеглената актуализация не можа да се отвори.</string>
     <string name="capture_path">Папка за заснемане\n%1$s</string>
     <string name="call_option_unavailable">Това действие не е налично в момента.</string>
     <string name="close">Затвори</string>
-    <string name="update_ready">Актуализацията %1$s е готова. Отворете актуализацията</string>
-    <string name="update_install_permission">Разрешете на Proactiview да инсталира приложения от този източник, след което отворете актуализацията отново.</string>
     <string name="flashlight_toggle">Превключване на фенерчето</string>
     <string name="screen_share_toggle">Превключване на споделянето на екрана</string>
     <string name="report_response">Докладвайте отговор</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">други</string>
     <string name="report_comment">Коментар по избор</string>
     <string name="report_send">Изпрати доклад</string>
-    <string name="report_sending">Докладът се изпраща...</string>
+    <string name="report_sending">Докладът се изпраща…</string>
     <string name="report_sent">Докладът е изпратен. благодаря</string>
     <string name="report_error">Докладът не можа да бъде изпратен. Проверете връзката си и опитайте отново.</string>
     <string name="report_unavailable">Отчитането временно не е налично в тази компилация.</string>
     <string name="report_reason_required">Изберете причина.</string>
-    <string name="live_model">Модел за разговор на живо</string>
     <string name="switch_model">Смени модела</string>
     <string name="model_switched">Моделът е сменен</string>
     <string name="allow_openai_search">Разрешаване на търсене в мрежата</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Изключване на микрофона / Включване на микрофона</string>
     <string name="call_toggle_camera">Включете камерата / Изключете камерата</string>
     <string name="call_capture_view">Направете снимка / екранна снимка</string>
-    <string name="call_control_on">Включено</string>
-    <string name="call_control_off">Изкл</string>
     <string name="model_configuration">Модели и конфигурация на API ключ</string>
     <string name="call_controls_linked">Действията на екранния четец върху бутона Още контроли за повикване съответстват на менюто, отворено от бутона</string>
     <string name="call_controls_edit">Редактирайте контролите за повикване</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Моделна поръчка</string>
     <string name="order_info">Разговорът започва с първия модел в списъка. Ако API връзката е неуспешна, Proactiview опитва следващия модел, след което продължава надолу в списъка. Моделите без идентификационни данни се пропускат.</string>
-    <string name="order_keys">Използвайте Shift+Up или Shift+Down, за да преместите избрания модел.</string>
     <string name="move_up">Придвижете се нагоре</string>
     <string name="move_down">Придвижете се надолу</string>
     <string name="home_tab">Начало</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">По време на разговор избраният AI модел получава изображения от вашите очила. Ако загубите връзката, приложението може да използва камерата на телефона.</string>
     <string name="rayban_active">Камера за очила Ray-Ban</string>
     <string name="rayban_fallback">Изгубено видео с очила. Използване на камерата на телефона.</string>
-    <string name="rayban_connect_first">Първо се свържете с Meta.</string>
     <string name="rayban_denied">Meta AI не даде достъп до камерата на очилата.</string>
-    <string name="rayban_retry">Разрешете достъп до камерата на очилата и опитайте отново.</string>
     <string name="rayban_failed">Не можа да се свърже с очилата. Проверете Meta AI и опитайте отново.</string>
     <string name="rayban_unavailable">Няма видео от очилата или камерата на телефона.</string>
     <string name="rayban_bluetooth">Разрешете достъп до устройства наблизо, за да свържете очилата си.</string>
     <string name="call_switch_camera">Превключване на камерата</string>
     <string name="call_toggle_transcript">Превключване на препис на живо</string>
+    <string name="show_call_tabs">Показване на разделите по време на разговор</string>
+    <string name="show_call_tabs_info">При преминаване към друг раздел разговорът автоматично се поставя на пауза. При връщане на началната страница той се възобновява.</string>
+    <string name="call_state_paused">Разговорът е на пауза</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

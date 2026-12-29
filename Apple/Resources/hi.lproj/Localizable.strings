@@ -139,6 +139,9 @@
 "call.microphone_permission_error" = "बातचीत शुरू करने के लिए सेटिंग्स में माइक्रोफ़ोन एक्सेस की अनुमति दें।";
 "call.media_resumed" = "फिर से शुरू हो रहा है।";
 "call.media_paused" = "माइक्रोफोन, वीडियो और लाइटें बंद। सहायक अपना वर्तमान उत्तर समाप्त कर देगा, फिर चुप रहेगा।";
+"call.state_paused" = "बातचीत कुछ समय के लिए रोकी गई है";
+"settings.show_call_tabs" = "बातचीत के दौरान टैब दिखाएँ";
+"settings.show_call_tabs_info" = "दूसरे टैब पर जाने से बातचीत अपने आप रुक जाती है। होम पेज पर लौटने पर यह फिर से शुरू हो जाती है।";
 "call.default_name" = "बातचीत";
 "call.state_failed" = "त्रुटि: %@";
 "settings.about_section" = "ऐप के बारे में";

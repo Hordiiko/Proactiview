@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Ma kwan ma microphone nkɔ Settings mu na fi nkɔmmɔbɔ ase.";
 "call.media_resumed" = "Wɔresan afi ase.";
 "call.media_paused" = "Microphone, video ne akanea adum. Ɔboafo no bewie ne mprempren mmuae no, afei wayɛ komm.";
+"call.state_paused" = "Wɔagyina nkɔmmɔbɔ no kakra";
+"settings.show_call_tabs" = "Kyerɛ tab ahorow no wɔ nkɔmmɔbɔ mu";
+"settings.show_call_tabs_info" = "Sɛ wokɔ kratafa foforo so a, nkɔmmɔbɔ no gyina kakra. Sɛ wosan kɔ kratafa titiriw no so a, ɛtoa so.";
 "call.default_name" = "Nkɔmmɔdie";
 "call.state_failed" = "Mfomso: %@";
 "call.screen_start" = "Kyɛ mfitiase screen";

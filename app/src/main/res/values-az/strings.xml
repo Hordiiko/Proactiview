@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">köməkçi ilə canlı danışın və kameranın gördüklərinin təsvirini dinləyin. Modeldən asılı olaraq, vacib dəyişiklikləri soruşmadan da eşidə bilərsiniz.</string>
     <string name="start_call">Söhbətə başlayın</string>
     <string name="shortcut_short">Söhbətə başlayın</string>
     <string name="settings">Parametrlər</string>
@@ -48,9 +47,9 @@
     <string name="save">Saxla</string>
     <string name="history_error">Tətbiq söhbət tarixçəsinə daxil ola bilmədi.</string>
     <string name="call_heading">Canlı söhbət</string>
-    <string name="call_connecting">Modelə qoşulur...</string>
+    <string name="call_connecting">Modelə qoşulur…</string>
     <string name="call_connected">Modelə qoşulub.</string>
-    <string name="call_reconnecting">Modelə yenidən qoşulur...</string>
+    <string name="call_reconnecting">Modelə yenidən qoşulur…</string>
     <string name="call_end">Söhbəti bitir</string>
     <string name="call_ended">Söhbət bitdi.</string>
     <string name="call_background_notification">Söhbət arxa planda davam edir</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Kataloqda diliniz üçün işarələnmiş səs yoxdur. Standart səslər mövcuddur.</string>
     <string name="voice_catalog_error">Səs kataloqunu yükləmək mümkün olmadı. Standart səslər mövcuddur.</string>
     <string name="voice_sample_text">Salam. Proactiview-də səsim belə səslənir.</string>
-    <string name="settings_unsaved">Parametrlərdə dəyişikliklər yadda saxlanılsın?</string>
-    <string name="settings_discard">Dəyişiklikləri ləğv edin</string>
     <string name="shake_enabled">Zənglər zamanı jesti silkələyin</string>
     <string name="shake_sensitivity">Sarsıntı həssaslığı</string>
     <string name="shake_sensitivity_low">Aşağı</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Çəkilmiş şəkilləri açın</string>
     <string name="capture_change">Çəkmə qovluğunu dəyişdirin</string>
     <string name="capture_default">Defolt çəkmə qovluğundan istifadə edin</string>
-    <string name="capture_folder_selected">Qovluq seçildi. Müraciət etmək üçün yadda saxlayın.</string>
     <string name="capture_folder_error">Çəkmə qovluğunu açmaq və ya dəyişdirmək mümkün olmadı.</string>
     <string name="capture_photo_kind">foto</string>
     <string name="capture_screen_kind">ekran görüntüsü</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Ekranı paylaşmaq mümkün olmadı.</string>
     <string name="capture_friendly_names">Fotoşəkillər və ekran görüntüləri üçün dost adlardan istifadə edin</string>
     <string name="capture_date_name">Çəkmə adlarına tarix və vaxtı daxil edin</string>
-    <string name="update_open_error">Endirilmiş yeniləməni açmaq mümkün olmadı.</string>
     <string name="capture_path">Qovluğu çəkin\n%1$s</string>
     <string name="call_option_unavailable">Bu əməliyyat hazırda əlçatan deyil.</string>
     <string name="close">Bağlayın</string>
-    <string name="update_ready">%1$s yeniləməsi hazırdır. Yeniləməni açın</string>
-    <string name="update_install_permission">Proactiview-yə bu mənbədən proqramlar quraşdırmaq icazəsi verin, sonra yeniləməni yenidən açın.</string>
     <string name="flashlight_toggle">Fənəri dəyişin</string>
     <string name="screen_share_toggle">Ekran paylaşımını dəyişin</string>
     <string name="report_response">Cavab bildirin</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">Digər</string>
     <string name="report_comment">Könüllü şərh</string>
     <string name="report_send">Hesabat göndərin</string>
-    <string name="report_sending">Hesabat göndərilir...</string>
+    <string name="report_sending">Hesabat göndərilir…</string>
     <string name="report_sent">Hesabat göndərildi. təşəkkür edirəm.</string>
     <string name="report_error">Hesabatı göndərmək mümkün olmadı. Bağlantınızı yoxlayın və yenidən cəhd edin.</string>
     <string name="report_unavailable">Hesabat bu quruluşda müvəqqəti olaraq əlçatan deyil.</string>
     <string name="report_reason_required">Səbəb seçin.</string>
-    <string name="live_model">Canlı söhbət modeli</string>
     <string name="switch_model">Modeli dəyişdir</string>
     <string name="model_switched">Model dəyişdirildi</string>
     <string name="allow_openai_search">Veb axtarışına icazə verin</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Mikrofonu susdur / Mikrofonun səsini açın</string>
     <string name="call_toggle_camera">Kameranı yandırın / Kameranı söndürün</string>
     <string name="call_capture_view">Şəkil çəkin / ekran görüntüsü</string>
-    <string name="call_control_on">Aktiv</string>
-    <string name="call_control_off">Söndür</string>
     <string name="model_configuration">Modellər və API açarının konfiqurasiyası</string>
     <string name="call_controls_linked">Daha çox zəngə nəzarət düyməsindəki ekran oxuyucu hərəkətləri düymənin açdığı menyuya uyğun gəlir</string>
     <string name="call_controls_edit">Zəng nəzarətlərini redaktə edin</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Model sifarişi</string>
     <string name="order_info">Söhbət siyahıdakı ilk modeldən başlayır. API bağlantısı uğursuz olarsa, Proactiview növbəti modeli sınayır, sonra siyahıda davam edir. Etibarnaməsiz modellər atlanır.</string>
-    <string name="order_keys">Seçilmiş modeli hərəkət etdirmək üçün Shift+Up və ya Shift+Down düymələrindən istifadə edin.</string>
     <string name="move_up">Yuxarı hərəkət edin</string>
     <string name="move_down">Aşağı hərəkət edin</string>
     <string name="home_tab">Ev</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Zəng zamanı seçilmiş AI modeli eynəklərinizdən şəkilləri qəbul edir. Bağlantını itirsəniz, proqram telefon kamerasından istifadə edə bilər.</string>
     <string name="rayban_active">Ray-Ban eynək kamerası</string>
     <string name="rayban_fallback">Eynək videosu itdi. Telefon kamerasından istifadə.</string>
-    <string name="rayban_connect_first">Əvvəlcə Meta-ya qoşulun.</string>
     <string name="rayban_denied">Meta AI eynək kamerasına giriş icazəsi vermədi.</string>
-    <string name="rayban_retry">Eynək kamerasına girişə icazə verin və yenidən cəhd edin.</string>
     <string name="rayban_failed">Eynəklərə qoşulmaq mümkün olmadı. Meta AI-ni yoxlayın və yenidən cəhd edin.</string>
     <string name="rayban_unavailable">Eynəkdən və ya telefon kamerasından video yoxdur.</string>
     <string name="rayban_bluetooth">Eynəklərinizi birləşdirmək üçün yaxınlıqdakı cihazlara girişə icazə verin.</string>
     <string name="call_switch_camera">Kameranı dəyişdirin</string>
     <string name="call_toggle_transcript">Canlı transkripti dəyişin</string>
+    <string name="show_call_tabs">Söhbət zamanı vərəqləri göstər</string>
+    <string name="show_call_tabs_info">Başqa vərəqə keçəndə söhbət avtomatik dayandırılır. Əsas səhifəyə qayıdanda söhbət davam edir.</string>
+    <string name="call_state_paused">Söhbət müvəqqəti dayandırılıb</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

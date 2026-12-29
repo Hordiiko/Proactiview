@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">လက်ထောက်နှင့် တိုက်ရိုက်စကားပြောပြီး ကင်မရာမြင်ရသည့်အရာ၏ ဖော်ပြချက်ကို နားထောင်ပါ။ မေးစရာမလိုဘဲ ပုံထဲက အရေးကြီးတဲ့ အပြောင်းအလဲတွေကိုလည်း လက်ထောက်က ပြောပြနိုင်ပါတယ်။</string>
     <string name="start_call">စကားဝိုင်းကို စတင်ပါ။</string>
     <string name="shortcut_short">စကားဝိုင်းကို စတင်ပါ။</string>
     <string name="settings">ဆက်တင်များ</string>
@@ -50,7 +49,7 @@
     <string name="call_heading">တိုက်ရိုက်စကားပြောဆိုမှု</string>
     <string name="call_connecting">မော်ဒယ်သို့ ချိတ်ဆက်နေသည်…</string>
     <string name="call_connected">မော်ဒယ်နှင့်ချိတ်ဆက်ထားသည်။</string>
-    <string name="call_reconnecting">မော်ဒယ်သို့ ပြန်လည်ချိတ်ဆက်နေသည်...</string>
+    <string name="call_reconnecting">မော်ဒယ်သို့ ပြန်လည်ချိတ်ဆက်နေသည်…</string>
     <string name="call_end">စကားဝိုင်းကို အဆုံးသတ်ပါ။</string>
     <string name="call_ended">စကားဝိုင်း ပြီးသွားပါပြီ။</string>
     <string name="call_background_notification">စကားဝိုင်းသည် နောက်ခံတွင် ဆက်နေသည်။</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">ကတ်တလောက်တွင် သင့်ဘာသာစကားအတွက် တဂ်လုပ်ထားသော အသံများ မရှိပါ။ ပုံမှန်အသံများ ရရှိနိုင်ပါပြီ။</string>
     <string name="voice_catalog_error">အသံကတ်တလောက်ကို တင်၍မရပါ။ ပုံမှန်အသံများ ရရှိနိုင်ပါပြီ။</string>
     <string name="voice_sample_text">မင်္ဂလာပါ။ Proactiview တွင် ကျွန်ုပ်၏အသံသည် ဤအတိုင်းဖြစ်သည်။</string>
-    <string name="settings_unsaved">အပြောင်းအလဲများကို ဆက်တင်များတွင် သိမ်းဆည်းမလား။</string>
-    <string name="settings_discard">အပြောင်းအလဲများကို စွန့်ပစ်ပါ။</string>
     <string name="shake_enabled">ဖုန်းခေါ်ဆိုနေစဉ် လက်ဟန်ခြေဟန်ကို လှုပ်ပါ။</string>
     <string name="shake_sensitivity">တုန်လှုပ်ချောက်ချားခြင်း။</string>
     <string name="shake_sensitivity_low">နိမ့်သည်။</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">ရိုက်ကူးထားသောပုံများကိုဖွင့်ပါ။</string>
     <string name="capture_change">ရိုက်ကူးရေးဖိုင်တွဲကို ပြောင်းပါ။</string>
     <string name="capture_default">ပုံသေရိုက်ကူးမှုဖိုင်တွဲကို အသုံးပြုပါ။</string>
-    <string name="capture_folder_selected">ဖိုင်တွဲကို ရွေးထားသည်။ လျှောက်ထားရန် သိမ်းဆည်းပါ။</string>
     <string name="capture_folder_error">ဖမ်းယူထားသည့်ဖိုင်တွဲကို ဖွင့်ခြင်း သို့မဟုတ် မပြောင်းလဲနိုင်ပါ။</string>
     <string name="capture_photo_kind">ဓာတ်ပုံ</string>
     <string name="capture_screen_kind">စခရင်ရှော့</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">မျက်နှာပြင်ကို မျှဝေ၍မရပါ။</string>
     <string name="capture_friendly_names">ဓာတ်ပုံများနှင့် ဖန်သားပြင်ဓာတ်ပုံများအတွက် ဖော်ရွေသောအမည်များကို အသုံးပြုပါ။</string>
     <string name="capture_date_name">ရိုက်ကူးအမည်များတွင် ရက်စွဲနှင့် အချိန်ကို ထည့်သွင်းပါ။</string>
-    <string name="update_open_error">ဒေါင်းလုဒ်လုပ်ထားသော အပ်ဒိတ်ကို ဖွင့်၍မရပါ။</string>
     <string name="capture_path">ဖိုင်တွဲရိုက်ပါ။\n%1$s</string>
     <string name="call_option_unavailable">ဤလုပ်ဆောင်ချက်ကို ယခုမရနိုင်ပါ။</string>
     <string name="close">ပိတ်လိုက်</string>
-    <string name="update_ready">အပ်ဒိတ် %1$s အဆင်သင့်ဖြစ်ပါပြီ။ အပ်ဒိတ်ကိုဖွင့်ပါ။</string>
-    <string name="update_install_permission">Proactiview အား ဤရင်းမြစ်မှ အက်ပ်များကို ထည့်သွင်းခွင့်ပြုပါ၊ ထို့နောက် အပ်ဒိတ်ကို ထပ်မံဖွင့်ပါ။</string>
     <string name="flashlight_toggle">ဓာတ်မီးခလုတ်</string>
     <string name="screen_share_toggle">မျက်နှာပြင်မျှဝေခြင်းကို ပြောင်းရန်</string>
     <string name="report_response">တုံ့ပြန်မှုကို သတင်းပို့ပါ။</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">တခြား</string>
     <string name="report_comment">ရွေးချယ်နိုင်သော မှတ်ချက်</string>
     <string name="report_send">အစီရင်ခံစာပေးပို့ပါ။</string>
-    <string name="report_sending">အစီရင်ခံစာပို့နေသည်...</string>
+    <string name="report_sending">အစီရင်ခံစာပို့နေသည်…</string>
     <string name="report_sent">ပေးပို့တိုင်ကြားထားသည်။ ကျေးဇူးတင်ပါသည်။</string>
     <string name="report_error">အစီရင်ခံစာ မပို့နိုင်ခဲ့ပါ။ သင့်ချိတ်ဆက်မှုကို စစ်ဆေးပြီး ထပ်စမ်းကြည့်ပါ။</string>
     <string name="report_unavailable">အစီရင်ခံခြင်းအား ဤတည်ဆောက်မှုတွင် ခေတ္တမရနိုင်ပါ။</string>
     <string name="report_reason_required">အကြောင်းပြချက်ကို ရွေးပါ။</string>
-    <string name="live_model">တိုက်ရိုက် စကားပြောမော်ဒယ်</string>
     <string name="switch_model">မော်ဒယ်ပြောင်းရန်</string>
     <string name="model_switched">မော်ဒယ်ကို ပြောင်းပြီးပါပြီ</string>
     <string name="allow_openai_search">ဝဘ်ရှာဖွေမှုကို ခွင့်ပြုပါ။</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">မိုက်ခရိုဖုန်းကို အသံတိတ်ပါ။ / မိုက်ခရိုဖုန်းကို အသံပြန်ဖွင့်ပါ။</string>
     <string name="call_toggle_camera">ကင်မရာကိုဖွင့်ပါ။ / ကင်မရာကို ပိတ်ပါ။</string>
     <string name="call_capture_view">ဓာတ်ပုံရိုက်ပါ။ / စခရင်ရှော့</string>
-    <string name="call_control_on">ဂရန်</string>
-    <string name="call_control_off">ပိတ်သည်။</string>
     <string name="model_configuration">မော်ဒယ်များနှင့် API သော့ပုံစံဖွဲ့စည်းမှု</string>
     <string name="call_controls_linked">\'နောက်ထပ်ခေါ်ဆိုမှု ထိန်းချုပ်မှု\' ခလုတ်ရှိ မျက်နှာပြင်ဖတ်သူ လုပ်ဆောင်ချက်များသည် ခလုတ်မှဖွင့်ထားသော မီနူးနှင့် ကိုက်ညီပါသည်။</string>
     <string name="call_controls_edit">ခေါ်ဆိုမှုထိန်းချုပ်မှုများကို တည်းဖြတ်ပါ။</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">မော်ဒယ်အော်ဒါ</string>
     <string name="order_info">စကားဝိုင်းသည် စာရင်းရှိ ပထမပုံစံဖြင့် စတင်သည်။ API ချိတ်ဆက်မှု မအောင်မြင်ပါက Proactiview သည် နောက်မော်ဒယ်ကို စမ်းကြည့်ပြီးနောက် စာရင်းကို ဆက်လက်လုပ်ဆောင်သည်။ အထောက်အထားမရှိသော မော်ဒယ်များကို ကျော်သွားပါသည်။</string>
-    <string name="order_keys">ရွေးချယ်ထားသောမော်ဒယ်ကိုရွှေ့ရန် Shift+Up သို့မဟုတ် Shift+Down ကိုသုံးပါ။</string>
     <string name="move_up">အပေါ်ကိုရွှေ့ပါ။</string>
     <string name="move_down">အောက်သို့ရွှေ့ပါ။</string>
     <string name="home_tab">အိမ်</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">ခေါ်ဆိုမှုတစ်ခုအတွင်း၊ ရွေးချယ်ထားသော AI မော်ဒယ်သည် သင့်မျက်မှန်မှပုံများကို လက်ခံရရှိမည်ဖြစ်သည်။ ချိတ်ဆက်မှုပြတ်တောက်ပါက အက်ပ်သည် ဖုန်းကင်မရာကို အသုံးပြုနိုင်သည်။</string>
     <string name="rayban_active">Ray-Ban မျက်မှန်ကင်မရာ</string>
     <string name="rayban_fallback">မျက်မှန်ပျောက် ဗီဒီယို။ ဖုန်းကင်မရာကိုအသုံးပြုခြင်း။</string>
-    <string name="rayban_connect_first">Meta သို့ ဦးစွာချိတ်ဆက်ပါ။</string>
     <string name="rayban_denied">Meta AI သည် မျက်မှန်ကင်မရာကို အသုံးပြုခွင့် မပြုပါ။</string>
-    <string name="rayban_retry">မျက်မှန်ကင်မရာကို အသုံးပြုခွင့်ပေးပြီး ထပ်စမ်းကြည့်ပါ။</string>
     <string name="rayban_failed">မျက်မှန်နှင့် ချိတ်ဆက်၍မရပါ။ Meta AI ကိုစစ်ဆေးပြီး ထပ်စမ်းကြည့်ပါ။</string>
     <string name="rayban_unavailable">မျက်မှန် သို့မဟုတ် ဖုန်းကင်မရာမှ ဗီဒီယိုမရှိပါ။</string>
     <string name="rayban_bluetooth">သင့်မျက်မှန်ကို ချိတ်ဆက်ရန် အနီးနားရှိ စက်ပစ္စည်းများသို့ ဝင်ရောက်ခွင့်ပြုပါ။</string>
     <string name="call_switch_camera">ကင်မရာပြောင်းပါ။</string>
     <string name="call_toggle_transcript">တိုက်ရိုက်စာသားမှတ်တမ်းကို ပြောင်းပါ။</string>
+    <string name="show_call_tabs">စကားပြောနေစဉ် တဘ်များကို ပြပါ</string>
+    <string name="show_call_tabs_info">အခြားတဘ်သို့ ပြောင်းသည့်အခါ စကားဝိုင်းကို အလိုအလျောက် ခေတ္တရပ်ပါမည်။ ပင်မစာမျက်နှာသို့ ပြန်ရောက်သည့်အခါ ဆက်လက်ပြောဆိုနိုင်ပါမည်။</string>
+    <string name="call_state_paused">စကားပြောဆိုမှုကို ခေတ္တရပ်ထားသည်</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s – %2$s</string>
 </resources>

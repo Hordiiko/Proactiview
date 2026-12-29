@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Konuşma başlatmak için Ayarlar'da mikrofon erişimine izin verin.";
 "call.media_resumed" = "Devam ediliyor.";
 "call.media_paused" = "Mikrofon, video ve ışıklar kapalı. Asistan mevcut cevabını bitirecek ve sessiz kalacaktır.";
+"call.state_paused" = "Görüşme duraklatıldı";
+"settings.show_call_tabs" = "Görüşme sırasında sekmeleri göster";
+"settings.show_call_tabs_info" = "Başka bir sekmeye geçtiğinizde görüşme otomatik olarak duraklatılır. Ana sayfaya döndüğünüzde devam eder.";
 "call.default_name" = "Konuşma";
 "call.state_failed" = "Hata: %@";
 "call.screen_start" = "Birincil ekranı paylaş";

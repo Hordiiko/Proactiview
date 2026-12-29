@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Tkellem direttament ma’ assistent u isma’ deskrizzjonijiet ta’ dak li tara l-kamera. Skont il-mudell, tista \'wkoll tisma\' dwar bidliet importanti mingħajr ma tistaqsi.</string>
     <string name="start_call">Ibda konversazzjoni</string>
     <string name="shortcut_short">Ibda konversazzjoni</string>
     <string name="settings">Settings</string>
@@ -48,9 +47,9 @@
     <string name="save">Ħlief</string>
     <string name="history_error">L-app ma setgħetx taċċessa l-istorja tal-konversazzjoni.</string>
     <string name="call_heading">Konverżazzjoni ħajjin</string>
-    <string name="call_connecting">Konnessjoni mal-mudell...</string>
+    <string name="call_connecting">Konnessjoni mal-mudell…</string>
     <string name="call_connected">Konnessi mal-mudell.</string>
-    <string name="call_reconnecting">Qiegħed jerġa\' jgħaqqad mal-mudell...</string>
+    <string name="call_reconnecting">Qiegħed jerġa\' jgħaqqad mal-mudell…</string>
     <string name="call_end">Tmiem il-konversazzjoni</string>
     <string name="call_ended">Intemmet il-konversazzjoni.</string>
     <string name="call_background_notification">Il-konversazzjoni tkompli fl-isfond</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Il-katalgu m\'għandux vuċijiet immarkati għal-lingwa tiegħek. Ilħna standard huma disponibbli.</string>
     <string name="voice_catalog_error">Ma setax jgħabbi l-katalgu tal-vuċi. Ilħna standard huma disponibbli.</string>
     <string name="voice_sample_text">Hello. Dan huwa kif il-vuċi tiegħi ħsejjes f\'Proactiview.</string>
-    <string name="settings_unsaved">Tissejvja l-bidliet fis-settings?</string>
-    <string name="settings_discard">Armi l-bidliet</string>
     <string name="shake_enabled">Ħawwad ġest waqt telefonati</string>
     <string name="shake_sensitivity">Ħawwad is-sensittività</string>
     <string name="shake_sensitivity_low">Baxx</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Iftaħ immaġini maqbuda</string>
     <string name="capture_change">Ibdel il-folder tal-qbid</string>
     <string name="capture_default">Uża l-folder tal-qbid default</string>
-    <string name="capture_folder_selected">Folder magħżul. Ħlief biex tapplika.</string>
     <string name="capture_folder_error">Ma setgħetx tiftaħ jew tibdel il-folder tal-qbid.</string>
     <string name="capture_photo_kind">ritratt</string>
     <string name="capture_screen_kind">screenshot</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Ma setgħetx taqsam l-iskrin.</string>
     <string name="capture_friendly_names">Uża ismijiet ta\' ħbiberija għal ritratti u screenshots</string>
     <string name="capture_date_name">Inkludi d-data u l-ħin fl-ismijiet tal-qbid</string>
-    <string name="update_open_error">Ma setgħetx tiftaħ l-aġġornament imniżżel.</string>
     <string name="capture_path">Qbid folder\n%1$s</string>
     <string name="call_option_unavailable">Din l-azzjoni mhix disponibbli bħalissa.</string>
     <string name="close">Agħlaq</string>
-    <string name="update_ready">L-aġġornament %1$s huwa lest. Aġġornament miftuħ</string>
-    <string name="update_install_permission">Ħalli Proactiview jinstalla apps minn dan is-sors, imbagħad iftaħ l-aġġornament mill-ġdid.</string>
     <string name="flashlight_toggle">Toggle flashlight</string>
     <string name="screen_share_toggle">Ixgħel jew itfi l-qsim tal-iskrin</string>
     <string name="report_response">Ir-rispons tar-rapport</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">Oħrajn</string>
     <string name="report_comment">Kumment fakultattiv</string>
     <string name="report_send">Ibgħat rapport</string>
-    <string name="report_sending">Nibgħat ir-rapport...</string>
+    <string name="report_sending">Nibgħat ir-rapport…</string>
     <string name="report_sent">Rapport mibgħut. Grazzi.</string>
     <string name="report_error">Ir-rapport ma setax jintbagħat. Iċċekkja l-konnessjoni tiegħek u erġa\' pprova.</string>
     <string name="report_unavailable">Ir-rappurtar huwa temporanjament mhux disponibbli f\'din il-bini.</string>
     <string name="report_reason_required">Agħżel raġuni.</string>
-    <string name="live_model">Mudell għal konverżazzjoni diretta</string>
     <string name="switch_model">Ibdel il-mudell</string>
     <string name="model_switched">Il-mudell inbidel</string>
     <string name="allow_openai_search">Ħalli t-tfittxija fuq il-web</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Mikrofonu mute / Attiva l-mikrofonu</string>
     <string name="call_toggle_camera">Ixgħel il-kamera / Itfi l-kamera</string>
     <string name="call_capture_view">Ħu ritratt / screenshot</string>
-    <string name="call_control_on">Fuq</string>
-    <string name="call_control_off">Mitfi</string>
     <string name="model_configuration">Mudelli u konfigurazzjoni taċ-ċavetta API</string>
     <string name="call_controls_linked">L-azzjonijiet tal-qarrej tal-iskrin fuq il-buttuna Aktar kontrolli tas-sejħa jaqblu mal-menu miftuħ mill-buttuna</string>
     <string name="call_controls_edit">Editja l-kontrolli tas-sejħiet</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Mudell ta\' ordni</string>
     <string name="order_info">Il-konversazzjoni tibda bl-ewwel mudell fuq il-lista. Jekk il-konnessjoni API tfalli, Proactiview jipprova l-mudell li jmiss, imbagħad ikompli \'l isfel fil-lista. Mudelli mingħajr kredenzjali jinqabżu.</string>
-    <string name="order_keys">Uża Shift+Up jew Shift+Down biex iċċaqlaq il-mudell magħżul.</string>
     <string name="move_up">Nimxu \'l fuq</string>
     <string name="move_down">Nimxu \'l isfel</string>
     <string name="home_tab">Dar</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Waqt sejħa, il-mudell AI magħżul jirċievi immaġini min-nuċċalijiet tiegħek. Jekk titlef il-konnessjoni, l-app tista\' tuża l-kamera tat-telefon.</string>
     <string name="rayban_active">Kamera tan-nuċċalijiet Ray-Ban</string>
     <string name="rayban_fallback">Video nuċċali mitluf. Uża l-kamera tat-telefon.</string>
-    <string name="rayban_connect_first">Qabbad mal-Meta l-ewwel.</string>
     <string name="rayban_denied">Meta AI ma tatx aċċess għall-kamera tan-nuċċalijiet.</string>
-    <string name="rayban_retry">Ħalli aċċess għall-kamera tan-nuċċalijiet u erġa\' pprova.</string>
     <string name="rayban_failed">Ma setgħetx tikkonnettja mal-nuċċalijiet. Iċċekkja Meta AI u erġa\' pprova.</string>
     <string name="rayban_unavailable">L-ebda vidjo mill-nuċċalijiet jew mill-kamera tat-telefon.</string>
     <string name="rayban_bluetooth">Ħalli aċċess għal apparati fil-qrib biex tgħaqqad in-nuċċalijiet tiegħek.</string>
     <string name="call_switch_camera">Aqleb kamera</string>
     <string name="call_toggle_transcript">Aqleb traskrizzjoni diretta</string>
+    <string name="show_call_tabs">Uri t-tabs waqt il-konversazzjoni</string>
+    <string name="show_call_tabs_info">Meta taqleb għal tab oħra, il-konversazzjoni tieqaf temporanjament b’mod awtomatiku. Tkompli meta terġa’ lura għall-paġna ewlenija.</string>
+    <string name="call_state_paused">Il-konverżazzjoni twaqqfet għal ftit</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Разговарајте во живо со асистент и слушајте описи на она што го гледа камерата. Во зависност од моделот, можете да слушнете и за важни промени без да прашате.</string>
     <string name="start_call">Започнете разговор</string>
     <string name="shortcut_short">Започнете разговор</string>
     <string name="settings">Поставки</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Каталогот нема гласови означени за вашиот јазик. Достапни се стандардни гласови.</string>
     <string name="voice_catalog_error">Не може да се вчита гласовниот каталог. Достапни се стандардни гласови.</string>
     <string name="voice_sample_text">Здраво. Вака звучи мојот глас во Proactiview.</string>
-    <string name="settings_unsaved">Да се ​​зачуваат промените во поставките?</string>
-    <string name="settings_discard">Отфрли ги промените</string>
     <string name="shake_enabled">Протресете гест за време на повиците</string>
     <string name="shake_sensitivity">Протресете чувствителност</string>
     <string name="shake_sensitivity_low">Ниско</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Отворете ги снимените слики</string>
     <string name="capture_change">Променете ја папката за снимање</string>
     <string name="capture_default">Користете ја стандардната папка за снимање</string>
-    <string name="capture_folder_selected">Избрана е папка. Зачувајте за да аплицирате.</string>
     <string name="capture_folder_error">Не може да се отвори или промени папката за снимање.</string>
     <string name="capture_photo_kind">фотографија</string>
     <string name="capture_screen_kind">скриншот</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Не може да се сподели екранот.</string>
     <string name="capture_friendly_names">Користете пријателски имиња за фотографии и слики од екранот</string>
     <string name="capture_date_name">Вклучете го датумот и времето во имињата на снимањето</string>
-    <string name="update_open_error">Не може да се отвори преземеното ажурирање.</string>
     <string name="capture_path">Снимајте папка\n%1$s</string>
     <string name="call_option_unavailable">Оваа акција е недостапна во моментов.</string>
     <string name="close">Затвори</string>
-    <string name="update_ready">Ажурирањето %1$s е подготвено. Отворете го ажурирањето</string>
-    <string name="update_install_permission">Дозволете Proactiview да инсталира апликации од овој извор, а потоа повторно отворете го ажурирањето.</string>
     <string name="flashlight_toggle">Вклучи фенерче</string>
     <string name="screen_share_toggle">Вклучете го споделувањето на екранот</string>
     <string name="report_response">Пријавете одговор</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Извештајот не можеше да се испрати. Проверете ја врската и обидете се повторно.</string>
     <string name="report_unavailable">Известувањето е привремено недостапно во оваа верзија.</string>
     <string name="report_reason_required">Изберете причина.</string>
-    <string name="live_model">Модел за разговор во живо</string>
     <string name="switch_model">Смени модел</string>
     <string name="model_switched">Моделот е сменет</string>
     <string name="allow_openai_search">Дозволете пребарување на интернет</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Исклучи звук на микрофонот / Вклучи звук на микрофонот</string>
     <string name="call_toggle_camera">Вклучете ја камерата / Исклучете ја камерата</string>
     <string name="call_capture_view">Фотографирајте / скриншот</string>
-    <string name="call_control_on">Вклучено</string>
-    <string name="call_control_off">Исклучено</string>
     <string name="model_configuration">Модели и конфигурација на клучеви на API</string>
     <string name="call_controls_linked">Дејствата на читачот на екран на копчето Повеќе контроли за повици се совпаѓаат со менито отворено со копчето</string>
     <string name="call_controls_edit">Уредете ги контролите за повици</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Нарачка на модел</string>
     <string name="order_info">Разговорот започнува со првиот модел на списокот. Ако врската со API не успее, Proactiview го испроба следниот модел, а потоа продолжува надолу на листата. Моделите без акредитиви се прескокнуваат.</string>
-    <string name="order_keys">Користете Shift+Up или Shift+Down за да го преместите избраниот модел.</string>
     <string name="move_up">Движете се нагоре</string>
     <string name="move_down">Движете се надолу</string>
     <string name="home_tab">Дома</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">За време на повик, избраниот модел со вештачка интелигенција добива слики од вашите очила. Ако ја изгубите врската, апликацијата може да ја користи камерата на телефонот.</string>
     <string name="rayban_active">Реј-бан камера за очила</string>
     <string name="rayban_fallback">Изгубено видео за очила. Користење на камерата на телефонот.</string>
-    <string name="rayban_connect_first">Прво поврзете се со Мета.</string>
     <string name="rayban_denied">Мета вештачката интелигенција не дозволи пристап до камерата на очилата.</string>
-    <string name="rayban_retry">Дозволете пристап до камерата на очилата и обидете се повторно.</string>
     <string name="rayban_failed">Не можеше да се поврзе со очилата. Проверете ја Meta AI и обидете се повторно.</string>
     <string name="rayban_unavailable">Нема видео од очилата или камерата на телефонот.</string>
     <string name="rayban_bluetooth">Дозволете пристап до уредите во близина за да ги поврзете вашите очила.</string>
     <string name="call_switch_camera">Префрли ја камерата</string>
     <string name="call_toggle_transcript">Вклучете го транскриптот во живо</string>
+    <string name="show_call_tabs">Прикажувај ги картичките за време на разговор</string>
+    <string name="show_call_tabs_info">Кога ќе преминете на друга картичка, разговорот автоматски се паузира. Продолжува кога ќе се вратите на почетната страница.</string>
+    <string name="call_state_paused">Разговорот е паузиран</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

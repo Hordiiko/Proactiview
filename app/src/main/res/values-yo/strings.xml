@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Bá olùrànlọ́wọ́ sọ̀rọ̀ lójú ẹsẹ̀, kí o sì gbọ́ àpèjúwe ohun tí kámẹ́rà rí. Ti o da lori awoṣe, o tun le gbọ nipa awọn ayipada pataki lai beere.</string>
     <string name="start_call">Bẹrẹ ibaraẹnisọrọ</string>
     <string name="shortcut_short">Bẹrẹ ibaraẹnisọrọ</string>
     <string name="settings">Eto</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Katalogi naa ko ni awọn ohun ti a samisi fun ede rẹ. Awọn ohun boṣewa wa.</string>
     <string name="voice_catalog_error">Ko le gbe katalogi ohun silẹ. Awọn ohun boṣewa wa.</string>
     <string name="voice_sample_text">Pẹlẹ o. Eyi ni bi ohun mi ṣe dun ni Proactiview.</string>
-    <string name="settings_unsaved">Fi awọn ayipada pamọ si eto?</string>
-    <string name="settings_discard">Jabọ awọn ayipada</string>
     <string name="shake_enabled">Gbigbọn idari lakoko awọn ipe</string>
     <string name="shake_sensitivity">Gbigbọn ifamọ</string>
     <string name="shake_sensitivity_low">Kekere</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Ṣii awọn aworan ti o ya</string>
     <string name="capture_change">Yi folda gbigba pada</string>
     <string name="capture_default">Lo folda Yaworan aiyipada</string>
-    <string name="capture_folder_selected">A yan folda. Fipamọ lati lo.</string>
     <string name="capture_folder_error">Ko le ṣii tabi yi folda gbigba pada.</string>
     <string name="capture_photo_kind">Fọto</string>
     <string name="capture_screen_kind">sikirinifoto</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Ko le pin iboju naa.</string>
     <string name="capture_friendly_names">Lo awọn orukọ ore fun awọn fọto ati awọn sikirinisoti</string>
     <string name="capture_date_name">Fi ọjọ ati aago kun ninu awọn orukọ gbigba</string>
-    <string name="update_open_error">Ko le ṣii imudojuiwọn ti a gbasile.</string>
     <string name="capture_path">Yaworan folda\n%1$s</string>
     <string name="call_option_unavailable">Iṣe yii ko si ni bayi.</string>
     <string name="close">Sunmọ</string>
-    <string name="update_ready">Imudojuiwọn %1$s ti šetan. Ṣii imudojuiwọn</string>
-    <string name="update_install_permission">Gba Proactiview laaye lati fi sori ẹrọ awọn ohun elo lati orisun yii, lẹhinna ṣii imudojuiwọn lẹẹkansii.</string>
     <string name="flashlight_toggle">Yipada flashlight</string>
     <string name="screen_share_toggle">Yipada pinpin iboju</string>
     <string name="report_response">Idahun Iroyin</string>
@@ -157,7 +150,6 @@
     <string name="report_error">A ko le fi ijabọ naa ranṣẹ. Ṣayẹwo asopọ rẹ ki o tun gbiyanju lẹẹkansi.</string>
     <string name="report_unavailable">Ijabọ ko si fun igba diẹ ninu kikọ yii.</string>
     <string name="report_reason_required">Yan idi kan.</string>
-    <string name="live_model">Àwòṣe ìjíròrò lójú ẹsẹ̀</string>
     <string name="switch_model">Yí àwòṣe padà</string>
     <string name="model_switched">A ti yí àwòṣe padà</string>
     <string name="allow_openai_search">Gba wiwa wẹẹbu laaye</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Pa gbohungbohun dakẹ / Tan gbohungbohun padà</string>
     <string name="call_toggle_camera">Tan kamẹra / Pa kamẹra kuro</string>
     <string name="call_capture_view">Ya fọto / sikirinifoto</string>
-    <string name="call_control_on">Tan-an</string>
-    <string name="call_control_off">Paa</string>
     <string name="model_configuration">Awọn awoṣe ati iṣeto bọtini API</string>
     <string name="call_controls_linked">Awọn iṣe oluka iboju lori bọtini iṣakoso ipe diẹ sii baramu akojọ aṣayan ti o ṣii nipasẹ bọtini naa</string>
     <string name="call_controls_edit">Ṣatunkọ awọn idari ipe</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Ilana awoṣe</string>
     <string name="order_info">Ibaraẹnisọrọ bẹrẹ pẹlu awoṣe akọkọ lori atokọ naa. Ti asopọ API ba kuna, Proactiview gbiyanju awoṣe atẹle, lẹhinna tẹsiwaju si isalẹ atokọ naa. Awọn awoṣe laisi awọn iwe-ẹri ti wa ni fo.</string>
-    <string name="order_keys">Lo Shift + Up tabi Shift + Down lati gbe awoṣe ti o yan.</string>
     <string name="move_up">Gbe soke</string>
     <string name="move_down">Yi lọ si isalẹ</string>
     <string name="home_tab">Ile</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Lakoko ipe, awoṣe AI ti o yan gba awọn aworan lati awọn gilaasi rẹ. Ti o ba padanu asopọ, app le lo kamẹra foonu.</string>
     <string name="rayban_active">Ray-Ban gilaasi kamẹra</string>
     <string name="rayban_fallback">Fidio gilaasi ti sọnu. Lilo kamẹra foonu.</string>
-    <string name="rayban_connect_first">Sopọ si Meta akọkọ.</string>
     <string name="rayban_denied">Meta AI ko funni ni iwọle si kamẹra gilaasi.</string>
-    <string name="rayban_retry">Gba wiwọle si kamẹra gilaasi ki o tun gbiyanju lẹẹkansi.</string>
     <string name="rayban_failed">Ko le sopọ si awọn gilaasi. Ṣayẹwo Meta AI ki o tun gbiyanju lẹẹkansi.</string>
     <string name="rayban_unavailable">Ko si fidio lati awọn gilaasi tabi kamẹra foonu.</string>
     <string name="rayban_bluetooth">Gba wiwọle si awọn ẹrọ nitosi lati so awọn gilaasi rẹ pọ.</string>
     <string name="call_switch_camera">Yipada kamẹra</string>
     <string name="call_toggle_transcript">Yipada ifiweransikiripiti</string>
+    <string name="show_call_tabs">Fi àwọn táàbù hàn nígbà ìjíròrò</string>
+    <string name="show_call_tabs_info">Tí o bá yí sí táàbù mìíràn, ìjíròrò náà á dúró fún ìgbà díẹ̀ fúnra rẹ̀. Yóò tẹ̀ síwájú tí o bá padà sí ojú ìwé àkọ́kọ́.</string>
+    <string name="call_state_paused">A ti dá ìjíròrò dúró fún ìgbà díẹ̀</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

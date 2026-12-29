@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Ուղիղ զրուցեք օգնականի հետ և լսեք, թե ինչ է տեսնում տեսախցիկը։ Օգնականը կարող է ինքնուրույն նկարագրել պատկերի կարևոր փոփոխությունները, նույնիսկ եթե հարց չեք տալիս։</string>
     <string name="start_call">Սկսել խոսակցությունը</string>
     <string name="shortcut_short">Սկսել խոսակցությունը</string>
     <string name="settings">Կարգավորումներ</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Կատալոգը չունի ձեր լեզվի համար հատկորոշված ​​ձայներ: Ստանդարտ ձայները հասանելի են:</string>
     <string name="voice_catalog_error">Չհաջողվեց բեռնել ձայնային կատալոգը: Ստանդարտ ձայները հասանելի են:</string>
     <string name="voice_sample_text">Ողջույն։ Ահա թե ինչպես է հնչում իմ ձայնը Proactiview-ում։</string>
-    <string name="settings_unsaved">Պահե՞լ փոփոխությունները կարգավորումներում:</string>
-    <string name="settings_discard">Չեղարկել փոփոխությունները</string>
     <string name="shake_enabled">Զանգերի ժամանակ թափահարեք ժեստը</string>
     <string name="shake_sensitivity">Թափահարել զգայունությունը</string>
     <string name="shake_sensitivity_low">Ցածր</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Բացեք նկարահանված պատկերները</string>
     <string name="capture_change">Փոխել նկարահանման թղթապանակը</string>
     <string name="capture_default">Օգտագործեք կանխադրված նկարահանման պանակը</string>
-    <string name="capture_folder_selected">Ընտրված է թղթապանակ: Պահպանեք՝ դիմելու համար:</string>
     <string name="capture_folder_error">Չհաջողվեց բացել կամ փոխել նկարահանման թղթապանակը:</string>
     <string name="capture_photo_kind">լուսանկար</string>
     <string name="capture_screen_kind">սքրինշոթ</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Չհաջողվեց համօգտագործել էկրանը:</string>
     <string name="capture_friendly_names">Օգտագործեք բարեկամական անուններ լուսանկարների և սքրինշոթերի համար</string>
     <string name="capture_date_name">Ներառեք ամսաթիվը և ժամը նկարների անուններում</string>
-    <string name="update_open_error">Չհաջողվեց բացել ներբեռնված թարմացումը:</string>
     <string name="capture_path">Գրավել թղթապանակը\n%1$s</string>
     <string name="call_option_unavailable">Այս գործողությունն այս պահին անհասանելի է:</string>
     <string name="close">Փակել</string>
-    <string name="update_ready">%1$s թարմացումը պատրաստ է: Բացեք թարմացումը</string>
-    <string name="update_install_permission">Թույլ տվեք Proactiview-ին տեղադրել հավելվածներ այս աղբյուրից, ապա նորից բացեք թարմացումը:</string>
     <string name="flashlight_toggle">Միացնել լապտերը</string>
     <string name="screen_share_toggle">Միացնել էկրանի համօգտագործումը</string>
     <string name="report_response">Հաղորդել պատասխանի մասին</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Զեկույցը չհաջողվեց ուղարկել: Ստուգեք ձեր կապը և նորից փորձեք:</string>
     <string name="report_unavailable">Այս նախագծում հաշվետվությունը ժամանակավորապես անհասանելի է:</string>
     <string name="report_reason_required">Պատճառ ընտրեք։</string>
-    <string name="live_model">Ուղիղ զրույցի մոդել</string>
     <string name="switch_model">Փոխել մոդելը</string>
     <string name="model_switched">Մոդելը փոխվել է</string>
     <string name="allow_openai_search">Թույլատրել վեբ որոնումը</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Անջատել խոսափողը / Միացնել խոսափողը</string>
     <string name="call_toggle_camera">Միացնել տեսախցիկը / Անջատեք տեսախցիկը</string>
     <string name="call_capture_view">Լուսանկարեք / սքրինշոթ</string>
-    <string name="call_control_on">Միացված է</string>
-    <string name="call_control_off">Անջատված</string>
     <string name="model_configuration">Մոդելներ և API բանալիների կազմաձևում</string>
     <string name="call_controls_linked">Էկրանի ընթերցիչի գործողությունները «Լրացուցիչ զանգերի կառավարում» կոճակի վրա համընկնում են կոճակով բացված ընտրացանկի հետ</string>
     <string name="call_controls_edit">Խմբագրել զանգերի կառավարումը</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Մոդելի պատվեր</string>
     <string name="order_info">Զրույցը սկսվում է ցուցակի առաջին մոդելից։ Եթե ​​API-ի կապը ձախողվի, Proactiview-ը փորձում է հաջորդ մոդելը, այնուհետև շարունակում է ցուցակը: Առանց հավատարմագրերի մոդելները բաց են թողնվում:</string>
-    <string name="order_keys">Ընտրված մոդելը տեղափոխելու համար օգտագործեք Shift+Up կամ Shift+Down:</string>
     <string name="move_up">Շարժվեք վերև</string>
     <string name="move_down">Տեղափոխեք ներքև</string>
     <string name="home_tab">Տուն</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Զանգի ժամանակ ընտրված AI մոդելը պատկերներ է ստանում ձեր ակնոցներից: Եթե ​​կորցնեք կապը, հավելվածը կարող է օգտագործել հեռախոսի տեսախցիկը:</string>
     <string name="rayban_active">Ray-Ban ակնոցի տեսախցիկ</string>
     <string name="rayban_fallback">Ակնոցների տեսանյութը կորել է. Օգտագործելով հեռախոսի տեսախցիկը:</string>
-    <string name="rayban_connect_first">Նախ միացեք Meta-ին:</string>
     <string name="rayban_denied">Meta AI-ն թույլ չի տվել մուտք գործել ակնոցի տեսախցիկ:</string>
-    <string name="rayban_retry">Թույլ տվեք մուտք գործել ակնոցի տեսախցիկ և նորից փորձեք:</string>
     <string name="rayban_failed">Չհաջողվեց միանալ ակնոցներին: Ստուգեք Meta AI-ն և նորից փորձեք:</string>
     <string name="rayban_unavailable">Ակնոցներից կամ հեռախոսի տեսախցիկից տեսագրություն չկա:</string>
     <string name="rayban_bluetooth">Թույլ տվեք մուտք գործել մոտակա սարքեր՝ ձեր ակնոցները միացնելու համար:</string>
     <string name="call_switch_camera">Փոխարկել տեսախցիկը</string>
     <string name="call_toggle_transcript">Միացնել ուղիղ հեռարձակումը</string>
+    <string name="show_call_tabs">Զրույցի ընթացքում ցուցադրել ներդիրները</string>
+    <string name="show_call_tabs_info">Այլ ներդիր անցնելիս զրույցն ինքնաբերաբար դադարեցվում է։ Գլխավոր էջ վերադառնալիս այն շարունակվում է։</string>
+    <string name="call_state_paused">Զրույցը ժամանակավորապես դադարեցված է</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s – %2$s</string>
 </resources>

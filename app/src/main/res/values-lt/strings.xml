@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Tiesiogiai kalbėkitės su asistentu ir klausykitės to, ką mato kamera, aprašymų. Priklausomai nuo modelio, be klausimo galite išgirsti apie svarbius pakeitimus.</string>
     <string name="start_call">Pradėkite pokalbį</string>
     <string name="shortcut_short">Pradėkite pokalbį</string>
     <string name="settings">Nustatymai</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Kataloge nėra balsų, pažymėtų jūsų kalba. Galimi standartiniai balsai.</string>
     <string name="voice_catalog_error">Nepavyko įkelti balso katalogo. Galimi standartiniai balsai.</string>
     <string name="voice_sample_text">Sveiki. Štai kaip mano balsas skamba Proactiview.</string>
-    <string name="settings_unsaved">Išsaugoti nustatymų pakeitimus?</string>
-    <string name="settings_discard">Atmesti pakeitimus</string>
     <string name="shake_enabled">Purtymo gestas skambučio metu</string>
     <string name="shake_sensitivity">Sukratymo jautrumas</string>
     <string name="shake_sensitivity_low">Žemas</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Atidarykite užfiksuotus vaizdus</string>
     <string name="capture_change">Pakeiskite fiksavimo aplanką</string>
     <string name="capture_default">Naudokite numatytąjį fiksavimo aplanką</string>
-    <string name="capture_folder_selected">Pasirinktas aplankas. Išsaugokite, kad galėtumėte taikyti.</string>
     <string name="capture_folder_error">Nepavyko atidaryti arba pakeisti fiksavimo aplanko.</string>
     <string name="capture_photo_kind">nuotrauka</string>
     <string name="capture_screen_kind">ekrano kopija</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Nepavyko bendrinti ekrano.</string>
     <string name="capture_friendly_names">Nuotraukoms ir ekrano kopijoms naudokite draugiškus pavadinimus</string>
     <string name="capture_date_name">Įtraukite datą ir laiką į fotografavimo pavadinimus</string>
-    <string name="update_open_error">Nepavyko atidaryti atsisiųsto naujinimo.</string>
     <string name="capture_path">Užfiksuoti aplanką\n%1$s</string>
     <string name="call_option_unavailable">Šis veiksmas šiuo metu negalimas.</string>
     <string name="close">Uždaryti</string>
-    <string name="update_ready">Atnaujinimas %1$s paruoštas. Atidaryti naujinimą</string>
-    <string name="update_install_permission">Leiskite Proactiview įdiegti programas iš šio šaltinio, tada vėl atidarykite naujinimą.</string>
     <string name="flashlight_toggle">Perjungti žibintuvėlį</string>
     <string name="screen_share_toggle">Perjungti ekrano bendrinimą</string>
     <string name="report_response">Pranešti apie atsakymą</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Ataskaitos išsiųsti nepavyko. Patikrinkite ryšį ir bandykite dar kartą.</string>
     <string name="report_unavailable">Šioje versijoje ataskaitų teikimas laikinai nepasiekiamas.</string>
     <string name="report_reason_required">Pasirinkite priežastį.</string>
-    <string name="live_model">Pokalbių tiesiogiai modelis</string>
     <string name="switch_model">Keisti modelį</string>
     <string name="model_switched">Modelis pakeistas</string>
     <string name="allow_openai_search">Leisti žiniatinklio paiešką</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Nutildyti mikrofoną / Įjungti mikrofono garsą</string>
     <string name="call_toggle_camera">Įjunkite fotoaparatą / Išjunkite fotoaparatą</string>
     <string name="call_capture_view">Fotografuoti / ekrano kopija</string>
-    <string name="call_control_on">Įjungta</string>
-    <string name="call_control_off">Išjungta</string>
     <string name="model_configuration">Modeliai ir API rakto konfigūracija</string>
     <string name="call_controls_linked">Ekrano skaitytuvo veiksmai mygtuke Daugiau skambučių valdiklių atitinka mygtuku atidarytą meniu</string>
     <string name="call_controls_edit">Redaguoti skambučių valdiklius</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Modelio užsakymas</string>
     <string name="order_info">Pokalbis prasideda nuo pirmojo sąrašo modelio. Jei nepavyksta užmegzti API ryšio, „Proactiview“ išbando kitą modelį, tada tęsia sąrašą. Modeliai be kredencialų praleidžiami.</string>
-    <string name="order_keys">Norėdami perkelti pasirinktą modelį, naudokite Shift + Aukštyn arba Shift + Down.</string>
     <string name="move_up">Judėti aukštyn</string>
     <string name="move_down">Judėti žemyn</string>
     <string name="home_tab">Pradžia</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Pokalbio metu pasirinktas AI modelis gauna vaizdus iš jūsų akinių. Jei nutrūksta ryšys, programa gali naudoti telefono kamerą.</string>
     <string name="rayban_active">Ray-Ban akinių kamera</string>
     <string name="rayban_fallback">Pamestas akinių vaizdo įrašas. Naudojant telefono kamerą.</string>
-    <string name="rayban_connect_first">Pirmiausia prisijunkite prie Meta.</string>
     <string name="rayban_denied">Meta AI nesuteikė prieigos prie akinių kameros.</string>
-    <string name="rayban_retry">Leiskite pasiekti akinių kamerą ir bandykite dar kartą.</string>
     <string name="rayban_failed">Nepavyko prisijungti prie akinių. Patikrinkite Meta AI ir bandykite dar kartą.</string>
     <string name="rayban_unavailable">Nėra vaizdo iš akinių ar telefono kameros.</string>
     <string name="rayban_bluetooth">Leiskite pasiekti netoliese esančius įrenginius, kad galėtumėte prijungti akinius.</string>
     <string name="call_switch_camera">Perjungti kamerą</string>
     <string name="call_toggle_transcript">Perjungti tiesioginį nuorašą</string>
+    <string name="show_call_tabs">Rodyti korteles pokalbio metu</string>
+    <string name="show_call_tabs_info">Perėjus į kitą kortelę pokalbis automatiškai pristabdomas. Grįžus į pradžios puslapį pokalbis tęsiamas.</string>
+    <string name="call_state_paused">Pokalbis pristabdytas</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

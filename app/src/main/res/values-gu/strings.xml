@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">સહાયક સાથે લાઇવ વાત કરો અને કૅમેરા જે જુએ તેનું વર્ણન સાંભળો. મોડેલના આધારે, તમે પૂછ્યા વિના મહત્વપૂર્ણ ફેરફારો વિશે પણ સાંભળી શકો છો.</string>
     <string name="start_call">વાતચીત શરૂ કરો</string>
     <string name="shortcut_short">વાતચીત શરૂ કરો</string>
     <string name="settings">સેટિંગ્સ</string>
@@ -48,9 +47,9 @@
     <string name="save">સાચવો</string>
     <string name="history_error">એપ્લિકેશન વાતચીત ઇતિહાસને ઍક્સેસ કરી શકી નથી.</string>
     <string name="call_heading">જીવંત વાર્તાલાપ</string>
-    <string name="call_connecting">મોડેલ સાથે કનેક્ટ કરી રહ્યાં છીએ...</string>
+    <string name="call_connecting">મોડેલ સાથે કનેક્ટ કરી રહ્યાં છીએ…</string>
     <string name="call_connected">મોડેલ સાથે જોડાયેલ છે.</string>
-    <string name="call_reconnecting">મોડલ સાથે ફરીથી કનેક્ટ કરી રહ્યાં છીએ...</string>
+    <string name="call_reconnecting">મોડલ સાથે ફરીથી કનેક્ટ કરી રહ્યાં છીએ…</string>
     <string name="call_end">વાતચીત સમાપ્ત કરો</string>
     <string name="call_ended">વાતચીત સમાપ્ત થઈ.</string>
     <string name="call_background_notification">પૃષ્ઠભૂમિમાં વાતચીત ચાલુ રહે છે</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">કૅટેલોગમાં તમારી ભાષા માટે કોઈ વૉઇસ ટૅગ કરેલ નથી. માનક અવાજો ઉપલબ્ધ છે.</string>
     <string name="voice_catalog_error">વૉઇસ કૅટેલોગ લોડ કરી શકાયું નથી. માનક અવાજો ઉપલબ્ધ છે.</string>
     <string name="voice_sample_text">હેલો. Proactiview માં મારો અવાજ આ રીતે સંભળાય છે.</string>
-    <string name="settings_unsaved">સેટિંગ્સમાં ફેરફારો સાચવીએ?</string>
-    <string name="settings_discard">ફેરફારો કાઢી નાખો</string>
     <string name="shake_enabled">કૉલ દરમિયાન હાવભાવ હલાવો</string>
     <string name="shake_sensitivity">શેક સંવેદનશીલતા</string>
     <string name="shake_sensitivity_low">નીચું</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">કેપ્ચર કરેલી છબીઓ ખોલો</string>
     <string name="capture_change">કેપ્ચર ફોલ્ડર બદલો</string>
     <string name="capture_default">ડિફૉલ્ટ કેપ્ચર ફોલ્ડરનો ઉપયોગ કરો</string>
-    <string name="capture_folder_selected">ફોલ્ડર પસંદ કર્યું. અરજી કરવા માટે સાચવો.</string>
     <string name="capture_folder_error">કેપ્ચર ફોલ્ડર ખોલી અથવા બદલી શકાયું નથી.</string>
     <string name="capture_photo_kind">ફોટો</string>
     <string name="capture_screen_kind">સ્ક્રીનશોટ</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">સ્ક્રીન શેર કરી શકાઈ નથી.</string>
     <string name="capture_friendly_names">ફોટા અને સ્ક્રીનશોટ માટે મૈત્રીપૂર્ણ નામોનો ઉપયોગ કરો</string>
     <string name="capture_date_name">કેપ્ચર નામોમાં તારીખ અને સમયનો સમાવેશ કરો</string>
-    <string name="update_open_error">ડાઉનલોડ કરેલ અપડેટ ખોલી શકાયું નથી.</string>
     <string name="capture_path">કેપ્ચર ફોલ્ડર\n%1$s</string>
     <string name="call_option_unavailable">આ ક્રિયા અત્યારે અનુપલબ્ધ છે.</string>
     <string name="close">બંધ કરો</string>
-    <string name="update_ready">%1$s અપડેટ તૈયાર છે. અપડેટ ખોલો</string>
-    <string name="update_install_permission">Proactiview ને આ સ્રોતમાંથી એપ્લિકેશન્સ ઇન્સ્ટોલ કરવાની મંજૂરી આપો, પછી અપડેટ ફરીથી ખોલો.</string>
     <string name="flashlight_toggle">ફ્લેશલાઇટ ટૉગલ કરો</string>
     <string name="screen_share_toggle">સ્ક્રીન શેરિંગને ટૉગલ કરો</string>
     <string name="report_response">પ્રતિભાવની જાણ કરો</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">અન્ય</string>
     <string name="report_comment">વૈકલ્પિક ટિપ્પણી</string>
     <string name="report_send">રિપોર્ટ મોકલો</string>
-    <string name="report_sending">રિપોર્ટ મોકલી રહ્યું છે...</string>
+    <string name="report_sending">રિપોર્ટ મોકલી રહ્યું છે…</string>
     <string name="report_sent">રિપોર્ટ મોકલ્યો. આભાર.</string>
     <string name="report_error">રિપોર્ટ મોકલી શકાયો નથી. તમારું કનેક્શન તપાસો અને ફરી પ્રયાસ કરો.</string>
     <string name="report_unavailable">આ બિલ્ડમાં રિપોર્ટિંગ અસ્થાયી રૂપે અનુપલબ્ધ છે.</string>
     <string name="report_reason_required">એક કારણ પસંદ કરો.</string>
-    <string name="live_model">લાઇવ વાતચીતનું મોડેલ</string>
     <string name="switch_model">મોડેલ બદલો</string>
     <string name="model_switched">મોડેલ બદલાયું</string>
     <string name="allow_openai_search">વેબ શોધની મંજૂરી આપો</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">માઇક્રોફોન મ્યૂટ કરો / માઇક્રોફોનને અનમ્યૂટ કરો</string>
     <string name="call_toggle_camera">કેમેરા ચાલુ કરો / કેમેરા બંધ કરો</string>
     <string name="call_capture_view">ફોટો લો / સ્ક્રીનશોટ</string>
-    <string name="call_control_on">ચાલુ</string>
-    <string name="call_control_off">બંધ</string>
     <string name="model_configuration">મોડલ્સ અને API કી રૂપરેખાંકન</string>
     <string name="call_controls_linked">વધુ કૉલ નિયંત્રણો બટન પર સ્ક્રીન રીડર ક્રિયાઓ બટન દ્વારા ખોલવામાં આવેલા મેનૂ સાથે મેળ ખાય છે</string>
     <string name="call_controls_edit">કૉલ નિયંત્રણો સંપાદિત કરો</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">મોડલ ઓર્ડર</string>
     <string name="order_info">વાર્તાલાપ સૂચિ પરના પ્રથમ મોડેલથી શરૂ થાય છે. જો API કનેક્શન નિષ્ફળ જાય, તો પ્રોએક્ટિવ્યુ આગલા મોડેલનો પ્રયાસ કરે છે, પછી સૂચિ નીચે ચાલુ રાખે છે. ઓળખપત્રો વિનાના મૉડલ છોડવામાં આવે છે.</string>
-    <string name="order_keys">પસંદ કરેલ મોડેલને ખસેડવા માટે Shift+Up અથવા Shift+Down નો ઉપયોગ કરો.</string>
     <string name="move_up">ઉપર ખસેડો</string>
     <string name="move_down">નીચે ખસેડો</string>
     <string name="home_tab">ઘર</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">કૉલ દરમિયાન, પસંદ કરેલ AI મોડેલ તમારા ચશ્મામાંથી છબીઓ મેળવે છે. જો તમે કનેક્શન ગુમાવો છો, તો એપ્લિકેશન ફોન કેમેરાનો ઉપયોગ કરી શકે છે.</string>
     <string name="rayban_active">રે-બાન ચશ્મા કેમેરા</string>
     <string name="rayban_fallback">ચશ્માનો વીડિયો ખોવાઈ ગયો. ફોન કેમેરાનો ઉપયોગ કરીને.</string>
-    <string name="rayban_connect_first">પહેલા મેટાથી કનેક્ટ કરો.</string>
     <string name="rayban_denied">Meta AI એ ચશ્મા કેમેરાની ઍક્સેસની મંજૂરી આપી નથી.</string>
-    <string name="rayban_retry">ચશ્માના કેમેરાને ઍક્સેસ કરવાની મંજૂરી આપો અને ફરી પ્રયાસ કરો.</string>
     <string name="rayban_failed">ચશ્મા સાથે કનેક્ટ કરી શકાયું નથી. Meta AI તપાસો અને ફરી પ્રયાસ કરો.</string>
     <string name="rayban_unavailable">ચશ્મા અથવા ફોન કેમેરામાંથી કોઈ વિડિયો નથી.</string>
     <string name="rayban_bluetooth">તમારા ચશ્માને કનેક્ટ કરવા માટે નજીકના ઉપકરણોને ઍક્સેસ કરવાની મંજૂરી આપો.</string>
     <string name="call_switch_camera">કેમેરા સ્વિચ કરો</string>
     <string name="call_toggle_transcript">લાઇવ ટ્રાન્સક્રિપ્ટ ટૉગલ કરો</string>
+    <string name="show_call_tabs">વાતચીત દરમિયાન ટૅબ બતાવો</string>
+    <string name="show_call_tabs_info">બીજી ટૅબ પર જતાં વાતચીત આપમેળે થોભે છે. હોમ પેજ પર પાછા ફરતાં તે ફરી શરૂ થાય છે.</string>
+    <string name="call_state_paused">વાતચીત થોડી વાર માટે રોકવામાં આવી છે</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

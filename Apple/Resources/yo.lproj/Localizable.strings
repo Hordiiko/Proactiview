@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Gba iwọle si gbohungbohun ni Eto lati bẹrẹ ibaraẹnisọrọ kan.";
 "call.media_resumed" = "Ibẹrẹ bẹrẹ.";
 "call.media_paused" = "Gbohungbohun, fidio ati ina si pa. Oluranlọwọ yoo pari esi lọwọlọwọ, lẹhinna dakẹ.";
+"call.state_paused" = "A ti dá ìjíròrò dúró fún ìgbà díẹ̀";
+"settings.show_call_tabs" = "Fi àwọn táàbù hàn nígbà ìjíròrò";
+"settings.show_call_tabs_info" = "Tí o bá yí sí táàbù mìíràn, ìjíròrò náà á dúró fún ìgbà díẹ̀ fúnra rẹ̀. Yóò tẹ̀ síwájú tí o bá padà sí ojú ìwé àkọ́kọ́.";
 "call.default_name" = "Ifọrọwanilẹnuwo";
 "call.state_failed" = "Aṣiṣe: %@";
 "call.screen_start" = "Pin iboju akọkọ";

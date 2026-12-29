@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">與助理即時對話，並聆聽對相機所見內容的描述。助理也能主動描述畫面中的重要變化，無需你提問。</string>
     <string name="start_call">開始對話</string>
     <string name="shortcut_short">開始對話</string>
     <string name="settings">設定</string>
@@ -48,9 +47,9 @@
     <string name="save">節省</string>
     <string name="history_error">該應用程式無法存取對話歷史記錄。</string>
     <string name="call_heading">現場對話</string>
-    <string name="call_connecting">連接到模型...</string>
+    <string name="call_connecting">連接到模型…</string>
     <string name="call_connected">連接到模型。</string>
-    <string name="call_reconnecting">重新連接到模型...</string>
+    <string name="call_reconnecting">重新連接到模型…</string>
     <string name="call_end">結束對話</string>
     <string name="call_ended">談話結束。</string>
     <string name="call_background_notification">對話在後台繼續進行</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">該目錄沒有為您的語言標記的語音。提供標準語音。</string>
     <string name="voice_catalog_error">無法載入語音目錄。提供標準語音。</string>
     <string name="voice_sample_text">你好。這就是我在 Proactiview 中的聲音。</string>
-    <string name="settings_unsaved">儲存對設定的變更？</string>
-    <string name="settings_discard">放棄更改</string>
     <string name="shake_enabled">通話時搖動手勢</string>
     <string name="shake_sensitivity">震動靈敏度</string>
     <string name="shake_sensitivity_low">低的</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">打開捕捉的影像</string>
     <string name="capture_change">更改捕獲資料夾</string>
     <string name="capture_default">使用預設捕獲資料夾</string>
-    <string name="capture_folder_selected">已選擇資料夾。保存即可申請。</string>
     <string name="capture_folder_error">無法開啟或變更捕獲資料夾。</string>
     <string name="capture_photo_kind">照片</string>
     <string name="capture_screen_kind">螢幕截圖</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">無法分享螢幕。</string>
     <string name="capture_friendly_names">對照片和螢幕截圖使用友善的名稱</string>
     <string name="capture_date_name">在捕獲名稱中包含日期和時間</string>
-    <string name="update_open_error">無法開啟下載的更新。</string>
     <string name="capture_path">捕獲資料夾\n%1$s</string>
     <string name="call_option_unavailable">此操作目前不可用。</string>
     <string name="close">關閉</string>
-    <string name="update_ready">更新 %1$s 已準備就緒。開啟更新</string>
-    <string name="update_install_permission">允許 Proactiview 安裝來自此來源的應用程序，然後再次開啟更新。</string>
     <string name="flashlight_toggle">切換手電筒</string>
     <string name="screen_share_toggle">切換螢幕分享</string>
     <string name="report_response">報告回應</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">其他</string>
     <string name="report_comment">可選評論</string>
     <string name="report_send">發送報告</string>
-    <string name="report_sending">正在發送報告...</string>
+    <string name="report_sending">正在發送報告…</string>
     <string name="report_sent">報告已發送。謝謝。</string>
     <string name="report_error">無法發送報告。檢查您的連線並重試。</string>
     <string name="report_unavailable">報告在此版本中暫時無法使用。</string>
     <string name="report_reason_required">選擇一個理由。</string>
-    <string name="live_model">即時對話模型</string>
     <string name="switch_model">切換模型</string>
     <string name="model_switched">已切換模型</string>
     <string name="allow_openai_search">允許網路搜尋</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">麥克風靜音 / 取消麥克風靜音</string>
     <string name="call_toggle_camera">開啟相機 / 關閉相機</string>
     <string name="call_capture_view">拍照 / 螢幕截圖</string>
-    <string name="call_control_on">在</string>
-    <string name="call_control_off">離開</string>
     <string name="model_configuration">型號和 API 金鑰配置</string>
     <string name="call_controls_linked">「更多呼叫控制」按鈕上的螢幕閱讀器操作與該按鈕開啟的選單相符</string>
     <string name="call_controls_edit">編輯通話控制</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">型號訂購</string>
     <string name="order_info">對話從清單中的第一個模型開始。如果 API 連線失敗，Proactiview 會嘗試下一個模型，然後繼續沿著清單向下移動。沒有憑證的模型將被跳過。</string>
-    <string name="order_keys">使用 Shift+Up 或 Shift+Down 移動選定的模型。</string>
     <string name="move_up">向上移動</string>
     <string name="move_down">下移</string>
     <string name="home_tab">家</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">在通話過程中，選定的 AI 模型會從您的眼鏡接收影像。如果您失去連接，該應用程式可能會使用手機相機。</string>
     <string name="rayban_active">雷朋眼鏡相機</string>
     <string name="rayban_fallback">眼鏡視訊遺失。使用手機相機。</string>
-    <string name="rayban_connect_first">首先連接到 Meta。</string>
     <string name="rayban_denied">Meta AI 未授予對眼鏡攝影機的存取權限。</string>
-    <string name="rayban_retry">允許存取眼鏡相機並重試。</string>
     <string name="rayban_failed">無法連接到眼鏡。檢查 Meta AI 並重試。</string>
     <string name="rayban_unavailable">眼鏡或手機相機沒有視訊。</string>
     <string name="rayban_bluetooth">允許存取附近的設備以連接您的眼鏡。</string>
     <string name="call_switch_camera">切換相機</string>
     <string name="call_toggle_transcript">切換即時轉錄</string>
+    <string name="show_call_tabs">對話時顯示分頁</string>
+    <string name="show_call_tabs_info">切換到其他分頁時，對話會自動暫停。返回首頁後，對話會繼續。</string>
+    <string name="call_state_paused">對話已暫停</string>
+    <string name="provider_action">%1$s（%2$s）</string>
+    <string name="model_option">%1$s。%2$s</string>
 </resources>

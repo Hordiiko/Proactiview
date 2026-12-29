@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">პირდაპირ ესაუბრეთ ასისტენტს და მოისმინეთ აღწერა იმისა, რასაც კამერა ხედავს. მოდელიდან გამომდინარე, ასევე შეგიძლიათ მოისმინოთ მნიშვნელოვანი ცვლილებების შესახებ კითხვის გარეშე.</string>
     <string name="start_call">Დაიწყეთ საუბარი</string>
     <string name="shortcut_short">Დაიწყეთ საუბარი</string>
     <string name="settings">Პარამეტრები</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Კატალოგში არ არის ხმები დანიშნულები თქვენი ენისთვის. ხელმისაწვდომია სტანდარტული ხმები.</string>
     <string name="voice_catalog_error">Ხმოვანი კატალოგი ვერ ჩაიტვირთა. ხელმისაწვდომია სტანდარტული ხმები.</string>
     <string name="voice_sample_text">Გამარჯობა. ასე ჟღერს ჩემი ხმა Proactiview-ში.</string>
-    <string name="settings_unsaved">Გსურთ ცვლილებების შენახვა პარამეტრებში?</string>
-    <string name="settings_discard">Ცვლილებების გაუქმება</string>
     <string name="shake_enabled">Ჟესტის შერყევა ზარების დროს</string>
     <string name="shake_sensitivity">Შეანჯღრიეთ მგრძნობელობა</string>
     <string name="shake_sensitivity_low">Დაბალი</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Გახსენით გადაღებული სურათები</string>
     <string name="capture_change">Გადაღების საქაღალდის შეცვლა</string>
     <string name="capture_default">Გამოიყენეთ ნაგულისხმევი გადაღების საქაღალდე</string>
-    <string name="capture_folder_selected">Საქაღალდე არჩეულია. შეინახეთ განაცხადისთვის.</string>
     <string name="capture_folder_error">Გადაღების საქაღალდის გახსნა ან შეცვლა ვერ მოხერხდა.</string>
     <string name="capture_photo_kind">ფოტო</string>
     <string name="capture_screen_kind">ეკრანის ანაბეჭდი</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Ეკრანის გაზიარება ვერ მოხერხდა.</string>
     <string name="capture_friendly_names">Გამოიყენეთ მეგობრული სახელები ფოტოებისა და ეკრანის ანაბეჭდებისთვის</string>
     <string name="capture_date_name">Ჩართეთ თარიღი და დრო გადაღების სახელებში</string>
-    <string name="update_open_error">Ჩამოტვირთული განახლების გახსნა ვერ მოხერხდა.</string>
     <string name="capture_path">Საქაღალდის გადაღება\n%1$s</string>
     <string name="call_option_unavailable">Ეს ქმედება ამჟამად მიუწვდომელია.</string>
     <string name="close">Დახურვა</string>
-    <string name="update_ready">%1$s განახლება მზად არის. გახსენით განახლება</string>
-    <string name="update_install_permission">Ნება მიეცით Proactiview-ს დააინსტალიროს აპები ამ წყაროდან, შემდეგ კვლავ გახსენით განახლება.</string>
     <string name="flashlight_toggle">Ფანრის გადართვა</string>
     <string name="screen_share_toggle">Ეკრანის გაზიარების გადართვა</string>
     <string name="report_response">შეატყობინეთ პასუხს</string>
@@ -157,7 +150,6 @@
     <string name="report_error">ანგარიშის გაგზავნა ვერ მოხერხდა. შეამოწმეთ თქვენი კავშირი და სცადეთ ხელახლა.</string>
     <string name="report_unavailable">მოხსენება დროებით მიუწვდომელია ამ build-ში.</string>
     <string name="report_reason_required">აირჩიეთ მიზეზი.</string>
-    <string name="live_model">ცოცხალი საუბრის მოდელი</string>
     <string name="switch_model">მოდელის შეცვლა</string>
     <string name="model_switched">მოდელი შეიცვალა</string>
     <string name="allow_openai_search">ვებ ძიების დაშვება</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Მიკროფონის დადუმება / Მიკროფონის დადუმების მოხსნა</string>
     <string name="call_toggle_camera">Ჩართეთ კამერა / Გამორთეთ კამერა</string>
     <string name="call_capture_view">Ფოტოს გადაღება / ეკრანის ანაბეჭდი</string>
-    <string name="call_control_on">Ჩართულია</string>
-    <string name="call_control_off">Გამორთულია</string>
     <string name="model_configuration">მოდელები და API გასაღების კონფიგურაცია</string>
     <string name="call_controls_linked">ეკრანის წამკითხველის მოქმედებები მეტი ზარის მართვის ღილაკზე ემთხვევა ღილაკით გახსნილ მენიუს</string>
     <string name="call_controls_edit">ზარის კონტროლის რედაქტირება</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">მოდელის შეკვეთა</string>
     <string name="order_info">საუბარი სიის პირველი მოდელით იწყება. თუ API კავშირი ვერ ხერხდება, Proactiview ცდის შემდეგ მოდელს, შემდეგ აგრძელებს სიას. მოდელები სერთიფიკატების გარეშე გამოტოვებულია.</string>
-    <string name="order_keys">გამოიყენეთ Shift+Up ან Shift+Down არჩეული მოდელის გადასატანად.</string>
     <string name="move_up">ზევით გადაადგილება</string>
     <string name="move_down">ქვევით გადაადგილება</string>
     <string name="home_tab">მთავარი</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">ზარის დროს შერჩეული AI მოდელი იღებს სურათებს თქვენი სათვალეებიდან. თუ კავშირი დაკარგეთ, აპს შეუძლია გამოიყენოს ტელეფონის კამერა.</string>
     <string name="rayban_active">Ray-Ban სათვალე კამერა</string>
     <string name="rayban_fallback">სათვალეების ვიდეო დაიკარგა. ტელეფონის კამერის გამოყენებით.</string>
-    <string name="rayban_connect_first">ჯერ დაუკავშირდით Meta-ს.</string>
     <string name="rayban_denied">Meta AI-მ არ მისცა წვდომა სათვალეების კამერაზე.</string>
-    <string name="rayban_retry">დაუშვით წვდომა სათვალეების კამერაზე და სცადეთ ხელახლა.</string>
     <string name="rayban_failed">სათვალეებთან დაკავშირება ვერ მოხერხდა. შეამოწმეთ Meta AI და სცადეთ ხელახლა.</string>
     <string name="rayban_unavailable">არ არის ვიდეო სათვალეებიდან ან ტელეფონის კამერიდან.</string>
     <string name="rayban_bluetooth">მიეცით წვდომა ახლომდებარე მოწყობილობებზე თქვენი სათვალეების დასაკავშირებლად.</string>
     <string name="call_switch_camera">კამერის შეცვლა</string>
     <string name="call_toggle_transcript">პირდაპირი ტრანსკრიპტის გადართვა</string>
+    <string name="show_call_tabs">საუბრისას ჩანართების ჩვენება</string>
+    <string name="show_call_tabs_info">სხვა ჩანართზე გადასვლისას საუბარი ავტომატურად შეჩერდება. მთავარ გვერდზე დაბრუნებისას საუბარი გაგრძელდება.</string>
+    <string name="call_state_paused">საუბარი დროებით შეჩერებულია</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s – %2$s</string>
 </resources>

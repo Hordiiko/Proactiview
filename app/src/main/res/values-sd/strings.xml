@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">مددگار سان سڌي ڳالهه ٻولهه ڪريو ۽ ڪئميرا جيڪو ڏسي ٿي ان جو بيان ٻڌو. ماڊل تي مدار رکندي، توهان پڇڻ کان سواء اهم تبديلين بابت پڻ ٻڌي سگهو ٿا.</string>
     <string name="start_call">گفتگو شروع ڪريو</string>
     <string name="shortcut_short">گفتگو شروع ڪريو</string>
     <string name="settings">سيٽنگون</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">ڪيٽلاگ ۾ توهان جي ٻولي لاءِ ڪي به آواز ٽيگ ٿيل نه آهن. معياري آواز موجود آهن.</string>
     <string name="voice_catalog_error">آواز جي فهرست لوڊ نه ٿي سگھي. معياري آواز موجود آهن.</string>
     <string name="voice_sample_text">سلام. اهڙي طرح منهنجو آواز Proactiview ۾ آهي.</string>
-    <string name="settings_unsaved">سيٽنگون ۾ تبديليون محفوظ ڪريو؟</string>
-    <string name="settings_discard">تبديلين کي رد ڪريو</string>
     <string name="shake_enabled">ڪالن دوران اشارو ڇڪيو</string>
     <string name="shake_sensitivity">ڇڪڻ جي حساسيت</string>
     <string name="shake_sensitivity_low">گھٽ</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">قبضو ڪيل تصويرون کوليو</string>
     <string name="capture_change">ڪيپچر فولڊر تبديل ڪريو</string>
     <string name="capture_default">ڊفالٽ ڪيپچر فولڊر استعمال ڪريو</string>
-    <string name="capture_folder_selected">فولڊر چونڊيو. لاڳو ڪرڻ لاء محفوظ ڪريو.</string>
     <string name="capture_folder_error">ڪيپچر فولڊر کوليو يا تبديل نه ٿي سگھيو.</string>
     <string name="capture_photo_kind">ڦوٽو</string>
     <string name="capture_screen_kind">اسڪرين شاٽ</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">اسڪرين شيئر نه ٿي سگھيو.</string>
     <string name="capture_friendly_names">فوٽوز ۽ اسڪرين شاٽ لاء دوستانه نالا استعمال ڪريو</string>
     <string name="capture_date_name">نالن ۾ تاريخ ۽ وقت شامل ڪريو</string>
-    <string name="update_open_error">ڊائون لوڊ ٿيل اپڊيٽ نه ٿي سگهي.</string>
     <string name="capture_path">ڪيپچر فولڊر\n%1$s</string>
     <string name="call_option_unavailable">هي عمل في الحال دستياب ناهي.</string>
     <string name="close">بند</string>
-    <string name="update_ready">تازه ڪاري %1$s تيار آهي. اوپن اپڊيٽ</string>
-    <string name="update_install_permission">Proactiview کي اجازت ڏيو ته هن ماخذ کان ايپس انسٽال ڪريو، پوءِ وري اپڊيٽ کوليو.</string>
     <string name="flashlight_toggle">ٽارچ کي ٽوگل ڪريو</string>
     <string name="screen_share_toggle">اسڪرين شيئرنگ کي ٽوگل ڪريو</string>
     <string name="report_response">رپورٽ جو جواب</string>
@@ -157,7 +150,6 @@
     <string name="report_error">رپورٽ نه اچي سگهي آهي. پنهنجو ڪنيڪشن چيڪ ڪريو ۽ ٻيهر ڪوشش ڪريو.</string>
     <string name="report_unavailable">رپورٽنگ هن تعمير ۾ عارضي طور تي دستياب ناهي.</string>
     <string name="report_reason_required">ھڪڙو سبب چونڊيو.</string>
-    <string name="live_model">سڌي ڳالهه ٻولهه جو ماڊل</string>
     <string name="switch_model">ماڊل مٽايو</string>
     <string name="model_switched">ماڊل مٽجي ويو</string>
     <string name="allow_openai_search">ويب ڳولا جي اجازت ڏيو</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">مائڪروفون بند ڪريو / مائڪروفون جو آواز ٻيهر کوليو</string>
     <string name="call_toggle_camera">ڪئميرا آن ڪريو / ڪئميرا بند ڪريو</string>
     <string name="call_capture_view">فوٽو ڪڍو / اسڪرين شاٽ</string>
-    <string name="call_control_on">تي</string>
-    <string name="call_control_off">بند</string>
     <string name="model_configuration">ماڊلز ۽ API ڪنجي ترتيب</string>
     <string name="call_controls_linked">وڌيڪ ڪال ڪنٽرول بٽڻ تي اسڪرين ريڊر جي عملن کي بٽڻ سان کوليو مينيو سان ملندو آهي</string>
     <string name="call_controls_edit">ڪال ڪنٽرولز ۾ ترميم ڪريو</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">ماڊل آرڊر</string>
     <string name="order_info">گفتگو شروع ٿئي ٿي لسٽ تي پهرين ماڊل سان. جيڪڏهن API ڪنيڪشن ناڪام ٿئي ٿي، Proactiview ايندڙ ماڊل کي آزمائي ٿو، پوء لسٽ جاري رکي ٿو. بغير سندن جا ماڊل ڇڏيا ويا آھن.</string>
-    <string name="order_keys">منتخب ٿيل ماڊل کي منتقل ڪرڻ لاءِ Shift+Up يا Shift+Down استعمال ڪريو.</string>
     <string name="move_up">مٿي چڙهڻ</string>
     <string name="move_down">ھيٺ لھي وڃو</string>
     <string name="home_tab">گهر</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">ڪال دوران، منتخب ٿيل AI ماڊل توهان جي شيشي مان تصويرون حاصل ڪري ٿو. جيڪڏهن توهان ڪنيڪشن وڃائي ڇڏيو، ايپ شايد فون ڪئميرا استعمال ڪري سگهي ٿي.</string>
     <string name="rayban_active">Ray-Ban چشما ڪئميرا</string>
     <string name="rayban_fallback">شيشي جي وڊيو گم ٿي وئي. فون ڪئميرا استعمال ڪندي.</string>
-    <string name="rayban_connect_first">پهرين ميٽا سان ڳنڍيو.</string>
     <string name="rayban_denied">Meta AI چشمي جي ڪئميرا تائين رسائي نه ڏني.</string>
-    <string name="rayban_retry">شيشي جي ڪئميرا تائين رسائي جي اجازت ڏيو ۽ ٻيهر ڪوشش ڪريو.</string>
     <string name="rayban_failed">چشمي سان ڳنڍي نه سگهيو. چيڪ ڪريو Meta AI ۽ ٻيهر ڪوشش ڪريو.</string>
     <string name="rayban_unavailable">شيشي يا فون جي ڪئميرا مان ڪابه وڊيو ناهي.</string>
     <string name="rayban_bluetooth">توهان جي شيشي کي ڳنڍڻ لاء ويجهي ڊوائيسز تائين رسائي جي اجازت ڏيو.</string>
     <string name="call_switch_camera">ڪئميرا تبديل ڪريو</string>
     <string name="call_toggle_transcript">لائيو ٽرانسڪرپٽ ٽوگل ڪريو</string>
+    <string name="show_call_tabs">ڳالهه ٻولهه دوران ٽيب ڏيکاريو</string>
+    <string name="show_call_tabs_info">ٻي ٽيب تي وڃڻ سان ڳالهه ٻولهه پاڻمرادو عارضي طور رڪجي ويندي. هوم پيج تي واپس اچڻ سان اها ٻيهر شروع ٿيندي.</string>
+    <string name="call_state_paused">ڳالهه ٻولهه عارضي طور روڪيل آهي</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s، %2$s</string>
 </resources>

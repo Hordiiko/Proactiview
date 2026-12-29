@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">सहायकसँग प्रत्यक्ष कुराकानी गर्नुहोस् र क्यामेराले देखेको कुराको वर्णन सुन्नुहोस्। मोडेलमा निर्भर गर्दै, तपाईले महत्त्वपूर्ण परिवर्तनहरू बिना सोधी सुन्न सक्नुहुन्छ।</string>
     <string name="start_call">कुराकानी सुरु गर्नुहोस्</string>
     <string name="shortcut_short">कुराकानी सुरु गर्नुहोस्</string>
     <string name="settings">सेटिङहरू</string>
@@ -48,9 +47,9 @@
     <string name="save">बचत गर्नुहोस्</string>
     <string name="history_error">एपले कुराकानीको इतिहास पहुँच गर्न सकेन।</string>
     <string name="call_heading">प्रत्यक्ष कुराकानी</string>
-    <string name="call_connecting">मोडेलमा जडान गर्दै...</string>
+    <string name="call_connecting">मोडेलमा जडान गर्दै…</string>
     <string name="call_connected">मोडेलमा जोडिएको छ।</string>
-    <string name="call_reconnecting">मोडेलमा पुन: जडान गर्दै...</string>
+    <string name="call_reconnecting">मोडेलमा पुन: जडान गर्दै…</string>
     <string name="call_end">कुराकानी अन्त्य गर्नुहोस्</string>
     <string name="call_ended">वार्ता समाप्त भयो।</string>
     <string name="call_background_notification">पृष्ठभूमिमा कुराकानी जारी छ</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">क्याटलगमा तपाईंको भाषाको लागि ट्याग गरिएको कुनै आवाज छैन। मानक आवाजहरू उपलब्ध छन्।</string>
     <string name="voice_catalog_error">भ्वाइस क्याटलग लोड गर्न सकिएन। मानक आवाजहरू उपलब्ध छन्।</string>
     <string name="voice_sample_text">नमस्ते। Proactiview मा मेरो आवाज यसरी सुनिन्छ।</string>
-    <string name="settings_unsaved">सेटिङ्हरूमा परिवर्तनहरू सुरक्षित गर्ने हो?</string>
-    <string name="settings_discard">परिवर्तनहरू खारेज गर्नुहोस्</string>
     <string name="shake_enabled">कल गर्दा इशारा हल्लाउनुहोस्</string>
     <string name="shake_sensitivity">हल्लाउनुहोस् संवेदनशीलता</string>
     <string name="shake_sensitivity_low">कम</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">खिचिएका तस्बिरहरू खोल्नुहोस्</string>
     <string name="capture_change">क्याप्चर फोल्डर परिवर्तन गर्नुहोस्</string>
     <string name="capture_default">पूर्वनिर्धारित क्याप्चर फोल्डर प्रयोग गर्नुहोस्</string>
-    <string name="capture_folder_selected">फोल्डर चयन गरियो। आवेदन गर्न बचत गर्नुहोस्।</string>
     <string name="capture_folder_error">क्याप्चर फोल्डर खोल्न वा परिवर्तन गर्न सकिएन।</string>
     <string name="capture_photo_kind">फोटो</string>
     <string name="capture_screen_kind">स्क्रिनसट</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">स्क्रिन सेयर गर्न सकिएन।</string>
     <string name="capture_friendly_names">फोटो र स्क्रिनसटहरूको लागि अनुकूल नामहरू प्रयोग गर्नुहोस्</string>
     <string name="capture_date_name">क्याप्चर नामहरूमा मिति र समय समावेश गर्नुहोस्</string>
-    <string name="update_open_error">डाउनलोड गरिएको अद्यावधिक खोल्न सकिएन।</string>
     <string name="capture_path">क्याप्चर फोल्डर\n%1$s</string>
     <string name="call_option_unavailable">यो कार्य अहिले अनुपलब्ध छ।</string>
     <string name="close">बन्द गर्नुहोस्</string>
-    <string name="update_ready">%1$s अपडेट तयार छ। अपडेट खोल्नुहोस्</string>
-    <string name="update_install_permission">Proactiview लाई यस स्रोतबाट एपहरू स्थापना गर्न अनुमति दिनुहोस्, त्यसपछि फेरि अद्यावधिक खोल्नुहोस्।</string>
     <string name="flashlight_toggle">टर्चलाइट टगल गर्नुहोस्</string>
     <string name="screen_share_toggle">स्क्रिन साझेदारी टगल गर्नुहोस्</string>
     <string name="report_response">प्रतिक्रिया रिपोर्ट गर्नुहोस्</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">अन्य</string>
     <string name="report_comment">वैकल्पिक टिप्पणी</string>
     <string name="report_send">रिपोर्ट पठाउनुहोस्</string>
-    <string name="report_sending">रिपोर्ट पठाउँदै...</string>
+    <string name="report_sending">रिपोर्ट पठाउँदै…</string>
     <string name="report_sent">रिपोर्ट पठाइयो। धन्यवाद।</string>
     <string name="report_error">प्रतिवेदन पठाउन सकिएन। आफ्नो जडान जाँच गर्नुहोस् र फेरि प्रयास गर्नुहोस्।</string>
     <string name="report_unavailable">यस निर्माणमा रिपोर्टिङ अस्थायी रूपमा अनुपलब्ध छ।</string>
     <string name="report_reason_required">कारण छान्नुहोस्।</string>
-    <string name="live_model">प्रत्यक्ष कुराकानीको मोडेल</string>
     <string name="switch_model">मोडेल बदल्नुहोस्</string>
     <string name="model_switched">मोडेल बदलियो</string>
     <string name="allow_openai_search">वेब खोज अनुमति दिनुहोस्</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">माइक्रोफोन म्युट गर्नुहोस् / माइक्रोफोन अनम्युट गर्नुहोस्</string>
     <string name="call_toggle_camera">क्यामेरा अन गर्नुहोस् / क्यामेरा बन्द गर्नुहोस्</string>
     <string name="call_capture_view">फोटो खिच्नुहोस् / स्क्रिनसट</string>
-    <string name="call_control_on">अन</string>
-    <string name="call_control_off">बन्द</string>
     <string name="model_configuration">मोडेल र API कुञ्जी कन्फिगरेसन</string>
     <string name="call_controls_linked">थप कल नियन्त्रण बटनमा स्क्रिन रिडर कार्यहरू बटनद्वारा खोलिएको मेनुसँग मेल खान्छ</string>
     <string name="call_controls_edit">कल नियन्त्रणहरू सम्पादन गर्नुहोस्</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">मोडेल अर्डर</string>
     <string name="order_info">कुराकानी सूचीमा पहिलो मोडेल संग सुरु हुन्छ। यदि API जडान असफल भयो भने, Proactiview ले अर्को मोडेल प्रयास गर्छ, त्यसपछि सूची तल जारी राख्छ। प्रमाणहरू बिना मोडेलहरू छोडिएका छन्।</string>
-    <string name="order_keys">चयन गरिएको मोडेल सार्न Shift+Up वा Shift+Down प्रयोग गर्नुहोस्।</string>
     <string name="move_up">माथि सार्नुहोस्</string>
     <string name="move_down">तल सार्नुहोस्</string>
     <string name="home_tab">घर</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">कलको समयमा, चयन गरिएको AI मोडेलले तपाईंको चश्माबाट छविहरू प्राप्त गर्दछ। यदि तपाईंले जडान गुमाउनुभयो भने, एपले फोनको क्यामेरा प्रयोग गर्न सक्छ।</string>
     <string name="rayban_active">रे-बान चश्मा क्यामेरा</string>
     <string name="rayban_fallback">चश्मा भिडियो हरायो। फोन क्यामेरा प्रयोग गर्दै।</string>
-    <string name="rayban_connect_first">पहिले मेटामा जडान गर्नुहोस्।</string>
     <string name="rayban_denied">Meta AI ले चश्मा क्यामेरामा पहुँच प्रदान गरेन।</string>
-    <string name="rayban_retry">चश्मा क्यामेरामा पहुँच अनुमति दिनुहोस् र फेरि प्रयास गर्नुहोस्।</string>
     <string name="rayban_failed">चश्मा जडान गर्न सकिएन। Meta AI जाँच गर्नुहोस् र फेरि प्रयास गर्नुहोस्।</string>
     <string name="rayban_unavailable">चश्मा वा फोन क्यामेराबाट कुनै भिडियो छैन।</string>
     <string name="rayban_bluetooth">आफ्नो चश्मा जडान गर्न नजिकैका उपकरणहरूमा पहुँच अनुमति दिनुहोस्।</string>
     <string name="call_switch_camera">क्यामेरा स्विच गर्नुहोस्</string>
     <string name="call_toggle_transcript">लाइभ ट्रान्सक्रिप्ट टगल गर्नुहोस्</string>
+    <string name="show_call_tabs">कुराकानीका क्रममा ट्याबहरू देखाउनुहोस्</string>
+    <string name="show_call_tabs_info">अर्को ट्याबमा जाँदा कुराकानी स्वतः रोकिन्छ। गृहपृष्ठमा फर्किँदा कुराकानी फेरि सुरु हुन्छ।</string>
+    <string name="call_state_paused">कुराकानी अस्थायी रूपमा रोकिएको छ</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s। %2$s</string>
 </resources>

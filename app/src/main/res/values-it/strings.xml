@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Parla in diretta con un assistente e ascolta le descrizioni di ciò che vede la fotocamera. L’assistente può descrivere i cambiamenti importanti nell’immagine anche senza una domanda.</string>
     <string name="start_call">Inizia la conversazione</string>
     <string name="shortcut_short">Inizia la conversazione</string>
     <string name="settings">Impostazioni</string>
@@ -48,7 +47,7 @@
     <string name="save">Salva</string>
     <string name="history_error">L\'app non è riuscita ad accedere alla cronologia delle conversazioni.</string>
     <string name="call_heading">Conversazione dal vivo</string>
-    <string name="call_connecting">Collegamento al modello...</string>
+    <string name="call_connecting">Collegamento al modello…</string>
     <string name="call_connected">Connesso al modello.</string>
     <string name="call_reconnecting">Riconnessione al modello…</string>
     <string name="call_end">Termina la conversazione</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Il catalogo non ha voci taggate per la tua lingua. Sono disponibili voci standard.</string>
     <string name="voice_catalog_error">Impossibile caricare il catalogo vocale. Sono disponibili voci standard.</string>
     <string name="voice_sample_text">Ciao. Ecco come suona la mia voce in Proactiview.</string>
-    <string name="settings_unsaved">Vuoi salvare le modifiche alle impostazioni?</string>
-    <string name="settings_discard">Annulla modifiche</string>
     <string name="shake_enabled">Agita il gesto durante le chiamate</string>
     <string name="shake_sensitivity">Agitare la sensibilità</string>
     <string name="shake_sensitivity_low">Basso</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Apri le immagini catturate</string>
     <string name="capture_change">Cambia cartella di acquisizione</string>
     <string name="capture_default">Utilizza la cartella di acquisizione predefinita</string>
-    <string name="capture_folder_selected">Cartella selezionata. Salva per applicare.</string>
     <string name="capture_folder_error">Impossibile aprire o modificare la cartella di acquisizione.</string>
     <string name="capture_photo_kind">foto</string>
     <string name="capture_screen_kind">schermata</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Impossibile condividere lo schermo.</string>
     <string name="capture_friendly_names">Utilizza nomi descrittivi per foto e screenshot</string>
     <string name="capture_date_name">Includere la data e l\'ora nei nomi delle acquisizioni</string>
-    <string name="update_open_error">Impossibile aprire l\'aggiornamento scaricato.</string>
     <string name="capture_path">Cartella di cattura\n%1$s</string>
     <string name="call_option_unavailable">Questa azione non è al momento disponibile.</string>
     <string name="close">Vicino</string>
-    <string name="update_ready">L\'aggiornamento %1$s è pronto. Apri aggiornamento</string>
-    <string name="update_install_permission">Consenti a Proactiview di installare app da questa fonte, quindi apri nuovamente l\'aggiornamento.</string>
     <string name="flashlight_toggle">Attiva/disattiva la torcia</string>
     <string name="screen_share_toggle">Attiva/disattiva la condivisione dello schermo</string>
     <string name="report_response">Segnala la risposta</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">Altro</string>
     <string name="report_comment">Commento facoltativo</string>
     <string name="report_send">Invia rapporto</string>
-    <string name="report_sending">Invio rapporto...</string>
+    <string name="report_sending">Invio rapporto…</string>
     <string name="report_sent">Rapporto inviato. Grazie.</string>
     <string name="report_error">Impossibile inviare il rapporto. Controlla la connessione e riprova.</string>
     <string name="report_unavailable">I rapporti non sono temporaneamente disponibili in questa build.</string>
     <string name="report_reason_required">Scegli un motivo.</string>
-    <string name="live_model">Modello di conversazione in tempo reale</string>
     <string name="switch_model">Cambia modello</string>
     <string name="model_switched">Modello cambiato</string>
     <string name="allow_openai_search">Consenti ricerca web</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Microfono muto / Attiva il microfono</string>
     <string name="call_toggle_camera">Accendi la fotocamera / Spegni la fotocamera</string>
     <string name="call_capture_view">Scatta una foto / schermata</string>
-    <string name="call_control_on">SU</string>
-    <string name="call_control_off">Spento</string>
     <string name="model_configuration">Modelli e configurazione della chiave API</string>
     <string name="call_controls_linked">Le azioni dell\'utilità per la lettura dello schermo sul pulsante Altri controlli chiamata corrispondono al menu aperto dal pulsante</string>
     <string name="call_controls_edit">Modifica i controlli delle chiamate</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Ordine del modello</string>
     <string name="order_info">La conversazione inizia con il primo modello dell\'elenco. Se la connessione API fallisce, Proactiview prova il modello successivo, quindi continua l\'elenco. I modelli senza credenziali vengono saltati.</string>
-    <string name="order_keys">Utilizzare Maiusc+Su o Maiusc+Giù per spostare il modello selezionato.</string>
     <string name="move_up">Vai su</string>
     <string name="move_down">Spostati giù</string>
     <string name="home_tab">Casa</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Durante una chiamata, il modello AI selezionato riceve le immagini dai tuoi occhiali. Se perdi la connessione, l\'app potrebbe utilizzare la fotocamera del telefono.</string>
     <string name="rayban_active">Fotocamera per occhiali Ray-Ban</string>
     <string name="rayban_fallback">Video sugli occhiali perso. Utilizzando la fotocamera del telefono.</string>
-    <string name="rayban_connect_first">Connettiti prima a Meta.</string>
     <string name="rayban_denied">Meta AI non ha consentito l\'accesso alla fotocamera degli occhiali.</string>
-    <string name="rayban_retry">Consenti l\'accesso alla fotocamera degli occhiali e riprova.</string>
     <string name="rayban_failed">Impossibile connettersi agli occhiali. Controlla Meta AI e riprova.</string>
     <string name="rayban_unavailable">Nessun video dagli occhiali o dalla fotocamera del telefono.</string>
     <string name="rayban_bluetooth">Consenti l\'accesso ai dispositivi vicini per connettere i tuoi occhiali.</string>
     <string name="call_switch_camera">Cambia fotocamera</string>
     <string name="call_toggle_transcript">Attiva/disattiva la trascrizione live</string>
+    <string name="show_call_tabs">Mostra le schede durante la conversazione</string>
+    <string name="show_call_tabs_info">Quando passi a un’altra scheda, la conversazione viene messa in pausa automaticamente. Riprende quando torni alla pagina iniziale.</string>
+    <string name="call_state_paused">Conversazione in pausa</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

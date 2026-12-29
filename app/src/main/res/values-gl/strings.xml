@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Fala en directo cun asistente e escoita descricións do que ve a cámara. Segundo o modelo, tamén podes escoitar sobre cambios importantes sen preguntar.</string>
     <string name="start_call">Iniciar conversa</string>
     <string name="shortcut_short">Iniciar conversa</string>
     <string name="settings">Configuración</string>
@@ -48,9 +47,9 @@
     <string name="save">Gardar</string>
     <string name="history_error">A aplicación non puido acceder ao historial de conversas.</string>
     <string name="call_heading">Conversa en directo</string>
-    <string name="call_connecting">Conectando co modelo...</string>
+    <string name="call_connecting">Conectando co modelo…</string>
     <string name="call_connected">Conectado ao modelo.</string>
-    <string name="call_reconnecting">Volvendo conectar co modelo...</string>
+    <string name="call_reconnecting">Volvendo conectar co modelo…</string>
     <string name="call_end">Finalizar a conversa</string>
     <string name="call_ended">Rematou a conversa.</string>
     <string name="call_background_notification">A conversa continúa en segundo plano</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">O catálogo non ten voces etiquetadas para o teu idioma. As voces estándar están dispoñibles.</string>
     <string name="voice_catalog_error">Non se puido cargar o catálogo de voz. As voces estándar están dispoñibles.</string>
     <string name="voice_sample_text">Ola. Así soa a miña voz en Proactiview.</string>
-    <string name="settings_unsaved">Queres gardar os cambios na configuración?</string>
-    <string name="settings_discard">Descartar os cambios</string>
     <string name="shake_enabled">Axita o xesto durante as chamadas</string>
     <string name="shake_sensitivity">Axitar a sensibilidade</string>
     <string name="shake_sensitivity_low">Baixo</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Abrir imaxes capturadas</string>
     <string name="capture_change">Cambiar cartafol de captura</string>
     <string name="capture_default">Use o cartafol de captura predeterminado</string>
-    <string name="capture_folder_selected">Cartafol seleccionado. Gardar para aplicar.</string>
     <string name="capture_folder_error">Non se puido abrir nin cambiar o cartafol de captura.</string>
     <string name="capture_photo_kind">foto</string>
     <string name="capture_screen_kind">captura de pantalla</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Non se puido compartir a pantalla.</string>
     <string name="capture_friendly_names">Usa nomes amigables para fotos e capturas de pantalla</string>
     <string name="capture_date_name">Inclúe a data e a hora nos nomes das capturas</string>
-    <string name="update_open_error">Non se puido abrir a actualización descargada.</string>
     <string name="capture_path">Cartafol de captura\n%1$s</string>
     <string name="call_option_unavailable">Esta acción non está dispoñible neste momento.</string>
     <string name="close">Pechar</string>
-    <string name="update_ready">A actualización %1$s está lista. Abrir actualización</string>
-    <string name="update_install_permission">Permite que Proactiview instale aplicacións desde esta fonte e, a continuación, abra a actualización de novo.</string>
     <string name="flashlight_toggle">Cambia a lanterna</string>
     <string name="screen_share_toggle">Activa/desactiva o uso compartido da pantalla</string>
     <string name="report_response">Informe a resposta</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">Outros</string>
     <string name="report_comment">Comentario opcional</string>
     <string name="report_send">Enviar informe</string>
-    <string name="report_sending">Enviando informe...</string>
+    <string name="report_sending">Enviando informe…</string>
     <string name="report_sent">Informe enviado. Grazas.</string>
     <string name="report_error">Non se puido enviar o informe. Comproba a túa conexión e téntao de novo.</string>
     <string name="report_unavailable">Os informes non están dispoñibles temporalmente nesta compilación.</string>
     <string name="report_reason_required">Escolle un motivo.</string>
-    <string name="live_model">Modelo de conversa en directo</string>
     <string name="switch_model">Cambiar de modelo</string>
     <string name="model_switched">Cambiouse o modelo</string>
     <string name="allow_openai_search">Permitir a busca na web</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Silenciar o micrófono / Activar o micrófono</string>
     <string name="call_toggle_camera">Acende a cámara / Apague a cámara</string>
     <string name="call_capture_view">Fai unha foto / captura de pantalla</string>
-    <string name="call_control_on">Activado</string>
-    <string name="call_control_off">Desactivado</string>
     <string name="model_configuration">Modelos e configuración da clave API</string>
     <string name="call_controls_linked">As accións do lector de pantalla no botón Máis controis de chamada coinciden co menú aberto polo botón</string>
     <string name="call_controls_edit">Editar controis de chamada</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Orde do modelo</string>
     <string name="order_info">A conversa comeza co primeiro modelo da lista. Se a conexión da API falla, Proactiview proba o seguinte modelo e, a continuación, continúa na lista. Os modelos sen credenciais omítense.</string>
-    <string name="order_keys">Use Maiús+Arriba ou Maiús+Abaixo para mover o modelo seleccionado.</string>
     <string name="move_up">Moverse cara arriba</string>
     <string name="move_down">Mover cara abaixo</string>
     <string name="home_tab">Casa</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Durante unha chamada, o modelo de IA seleccionado recibe imaxes das túas lentes. Se perde a conexión, a aplicación pode usar a cámara do teléfono.</string>
     <string name="rayban_active">Cámara de gafas Ray-Ban</string>
     <string name="rayban_fallback">Vídeo de lentes perdido. Usando a cámara do teléfono.</string>
-    <string name="rayban_connect_first">Conéctate a Meta primeiro.</string>
     <string name="rayban_denied">Meta AI non concedeu acceso á cámara das lentes.</string>
-    <string name="rayban_retry">Permite o acceso á cámara das lentes e téntao de novo.</string>
     <string name="rayban_failed">Non se puido conectar ás lentes. Comproba Meta AI e téntao de novo.</string>
     <string name="rayban_unavailable">Non hai vídeo das lentes nin da cámara do teléfono.</string>
     <string name="rayban_bluetooth">Permite o acceso aos dispositivos próximos para conectar as túas lentes.</string>
     <string name="call_switch_camera">Cambia de cámara</string>
     <string name="call_toggle_transcript">Cambiar a transcrición en directo</string>
+    <string name="show_call_tabs">Amosar as lapelas durante a conversa</string>
+    <string name="show_call_tabs_info">Ao cambiar de lapela, a conversa ponse en pausa automaticamente. Continúa ao volver á páxina de inicio.</string>
+    <string name="call_state_paused">Conversa en pausa</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

@@ -139,6 +139,9 @@
 "call.microphone_permission_error" = "Izinkan akses mikrofon di Pengaturan untuk memulai percakapan.";
 "call.media_resumed" = "Melanjutkan.";
 "call.media_paused" = "Mikrofon, video, dan lampu mati. Asisten akan menyelesaikan balasannya saat ini, lalu diam.";
+"call.state_paused" = "Percakapan dijeda";
+"settings.show_call_tabs" = "Tampilkan tab selama percakapan";
+"settings.show_call_tabs_info" = "Percakapan otomatis dijeda saat Anda beralih ke tab lain. Percakapan dilanjutkan saat Anda kembali ke Beranda.";
 "call.default_name" = "Percakapan";
 "call.state_failed" = "Kesalahan: %@";
 "settings.about_section" = "Tentang aplikasi";

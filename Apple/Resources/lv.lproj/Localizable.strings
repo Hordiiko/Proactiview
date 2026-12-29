@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Lai sāktu sarunu, sadaļā Iestatījumi atļaujiet piekļuvi mikrofonam.";
 "call.media_resumed" = "Atsākšana.";
 "call.media_paused" = "Mikrofons, video un gaismas izslēgtas. Asistents pabeigs savu pašreizējo atbildi un pēc tam klusēs.";
+"call.state_paused" = "Saruna apturēta";
+"settings.show_call_tabs" = "Sarunas laikā rādīt cilnes";
+"settings.show_call_tabs_info" = "Pārejot uz citu cilni, saruna tiek automātiski pauzēta. Atgriežoties sākumlapā, saruna turpinās.";
 "call.default_name" = "Saruna";
 "call.state_failed" = "Kļūda: %@";
 "call.screen_start" = "Kopīgojiet galveno ekrānu";

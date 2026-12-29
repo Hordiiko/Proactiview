@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Bir asistanla canlı konuşun ve kameranın gördüklerinin açıklamasını dinleyin. Modele bağlı olarak önemli değişiklikleri sormadan da duyabilirsiniz.</string>
     <string name="start_call">Konuşmayı başlat</string>
     <string name="shortcut_short">Konuşmayı başlat</string>
     <string name="settings">Ayarlar</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Katalogda diliniz için etiketlenmiş ses yok. Standart sesler mevcuttur.</string>
     <string name="voice_catalog_error">Ses kataloğu yüklenemedi. Standart sesler mevcuttur.</string>
     <string name="voice_sample_text">Merhaba. Proactiview\'de sesim böyle çıkıyor.</string>
-    <string name="settings_unsaved">Ayarlardaki değişiklikler kaydedilsin mi?</string>
-    <string name="settings_discard">Değişiklikleri sil</string>
     <string name="shake_enabled">Aramalar sırasında hareketi sallayın</string>
     <string name="shake_sensitivity">Sarsıntı hassasiyeti</string>
     <string name="shake_sensitivity_low">Düşük</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Yakalanan görüntüleri aç</string>
     <string name="capture_change">Yakalama klasörünü değiştir</string>
     <string name="capture_default">Varsayılan yakalama klasörünü kullan</string>
-    <string name="capture_folder_selected">Klasör seçildi. Başvurmak için kaydedin.</string>
     <string name="capture_folder_error">Yakalama klasörü açılamadı veya değiştirilemedi.</string>
     <string name="capture_photo_kind">fotoğraf</string>
     <string name="capture_screen_kind">ekran görüntüsü</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Ekran paylaşılamadı.</string>
     <string name="capture_friendly_names">Fotoğraflar ve ekran görüntüleri için kolay adlar kullanın</string>
     <string name="capture_date_name">Yakalama adlarına tarih ve saati ekleyin</string>
-    <string name="update_open_error">İndirilen güncelleme açılamadı.</string>
     <string name="capture_path">Klasörü yakala\n%1$s</string>
     <string name="call_option_unavailable">Bu işlem şu anda kullanılamıyor.</string>
     <string name="close">Kapalı</string>
-    <string name="update_ready">%1$s güncellemesi hazır. Güncellemeyi aç</string>
-    <string name="update_install_permission">Proactiview\'nin bu kaynaktan uygulama yüklemesine izin verin, ardından güncellemeyi tekrar açın.</string>
     <string name="flashlight_toggle">El fenerini aç/kapat</string>
     <string name="screen_share_toggle">Ekran paylaşımını değiştir</string>
     <string name="report_response">Yanıtı bildir</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Rapor gönderilemedi. Bağlantınızı kontrol edip tekrar deneyin.</string>
     <string name="report_unavailable">Bu yapıda raporlama geçici olarak kullanılamıyor.</string>
     <string name="report_reason_required">Bir neden seçin.</string>
-    <string name="live_model">Canlı görüşme modeli</string>
     <string name="switch_model">Modeli değiştir</string>
     <string name="model_switched">Model değiştirildi</string>
     <string name="allow_openai_search">Web aramasına izin ver</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Mikrofonun sesini kapat / Mikrofonun sesini aç</string>
     <string name="call_toggle_camera">Kamerayı aç / Kamerayı kapat</string>
     <string name="call_capture_view">Fotoğraf çek / ekran görüntüsü</string>
-    <string name="call_control_on">Açık</string>
-    <string name="call_control_off">Kapalı</string>
     <string name="model_configuration">Modeller ve API anahtarı yapılandırması</string>
     <string name="call_controls_linked">Diğer çağrı kontrolleri düğmesindeki ekran okuyucu eylemleri, düğmenin açtığı menüyle eşleşiyor</string>
     <string name="call_controls_edit">Çağrı kontrollerini düzenle</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Model sırası</string>
     <string name="order_info">Konuşma listedeki ilk modelle başlıyor. API bağlantısı başarısız olursa Proactiview sonraki modeli dener ve ardından listede aşağıya doğru devam eder. Kimlik bilgileri olmayan modeller atlanır.</string>
-    <string name="order_keys">Seçilen modeli taşımak için Shift+Yukarı veya Shift+Aşağı tuşlarını kullanın.</string>
     <string name="move_up">Yukarı taşı</string>
     <string name="move_down">Aşağı taşı</string>
     <string name="home_tab">Ev</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Bir çağrı sırasında seçilen AI modeli gözlüğünüzden görüntüler alır. Bağlantıyı kaybederseniz uygulama telefon kamerasını kullanabilir.</string>
     <string name="rayban_active">Ray-Ban gözlüklü kamera</string>
     <string name="rayban_fallback">Gözlük videosu kayboldu. Telefon kamerasını kullanma.</string>
-    <string name="rayban_connect_first">Önce Meta\'ya bağlanın.</string>
     <string name="rayban_denied">Meta AI, gözlük kamerasına erişim izni vermedi.</string>
-    <string name="rayban_retry">Gözlük kamerasına erişime izin verin ve tekrar deneyin.</string>
     <string name="rayban_failed">Gözlüklere bağlanılamadı. Meta AI\'yi kontrol edin ve tekrar deneyin.</string>
     <string name="rayban_unavailable">Gözlüklerden veya telefon kamerasından görüntü gelmiyor.</string>
     <string name="rayban_bluetooth">Gözlüklerinizi bağlamak için yakındaki cihazlara erişime izin verin.</string>
     <string name="call_switch_camera">Kamerayı değiştir</string>
     <string name="call_toggle_transcript">Canlı transkripti değiştir</string>
+    <string name="show_call_tabs">Görüşme sırasında sekmeleri göster</string>
+    <string name="show_call_tabs_info">Başka bir sekmeye geçtiğinizde görüşme otomatik olarak duraklatılır. Ana sayfaya döndüğünüzde devam eder.</string>
+    <string name="call_state_paused">Görüşme duraklatıldı</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

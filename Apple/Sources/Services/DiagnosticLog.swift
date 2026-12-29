@@ -5,6 +5,7 @@ enum DiagnosticEvent: String, Sendable {
     case appStart, gemini4Live, geminiLiveDuplex1, gptLive12
     case connectedMs, firstAudioAfterConnectMs, reconnecting, switchModel, automaticSwitch
     case callEnd, interrupted, phonePause, phoneResume, microphoneStreaming, microphoneOn, microphoneOff
+    case tabPause, tabResume
     case cameraReady, cameraOff, cameraFront, cameraBack, screenOn, screenOff, audioDropped, videoDropped
     case keyError, apiError, quotaError, networkError, timeout, invalidResponse, disconnected
     case microphoneError, cameraError, screenError, audioError, historyError, otherError

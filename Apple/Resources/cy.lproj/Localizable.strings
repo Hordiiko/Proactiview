@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Caniatáu mynediad meicroffon yn y Gosodiadau i ddechrau sgwrs.";
 "call.media_resumed" = "Ailddechrau.";
 "call.media_paused" = "Meicroffon, fideo a goleuadau i ffwrdd. Bydd y cynorthwyydd yn gorffen ei ateb presennol, yna aros yn dawel.";
+"call.state_paused" = "Sgwrs wedi’i seibio";
+"settings.show_call_tabs" = "Dangos tabiau yn ystod sgwrs";
+"settings.show_call_tabs_info" = "Mae newid i dab arall yn oedi’r sgwrs yn awtomatig. Mae’r sgwrs yn ailddechrau pan fyddwch yn dychwelyd i’r hafan.";
 "call.default_name" = "Sgwrs";
 "call.state_failed" = "Gwall: %@";
 "call.screen_start" = "Rhannu sgrin gynradd";

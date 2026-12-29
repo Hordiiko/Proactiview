@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Consenti l'accesso al microfono nelle Impostazioni per avviare una conversazione.";
 "call.media_resumed" = "Riprendendo.";
 "call.media_paused" = "Microfono, video e luci spente. L'assistente finirà la risposta corrente e poi resterà in silenzio.";
+"call.state_paused" = "Conversazione in pausa";
+"settings.show_call_tabs" = "Mostra le schede durante la conversazione";
+"settings.show_call_tabs_info" = "Quando passi a un’altra scheda, la conversazione viene messa in pausa automaticamente. Riprende quando torni alla pagina iniziale.";
 "call.default_name" = "Conversazione";
 "call.state_failed" = "Errore: %@";
 "call.screen_start" = "Condividi la schermata principale";

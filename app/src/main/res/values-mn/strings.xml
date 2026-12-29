@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">туслахтай шууд ярилцаж, камер юу харж байгааг сонсоорой. Загвараас хамааран чухал өөрчлөлтүүдийн талаар асуухгүйгээр сонсох боломжтой.</string>
     <string name="start_call">Яриа эхлүүлэх</string>
     <string name="shortcut_short">Яриа эхлүүлэх</string>
     <string name="settings">Тохиргоо</string>
@@ -50,7 +49,7 @@
     <string name="call_heading">Шууд яриа</string>
     <string name="call_connecting">Загвартай холбогдож байна…</string>
     <string name="call_connected">Загвартай холбогдсон.</string>
-    <string name="call_reconnecting">Загварт дахин холбогдож байна...</string>
+    <string name="call_reconnecting">Загварт дахин холбогдож байна…</string>
     <string name="call_end">Ярилцлагыг дуусгах</string>
     <string name="call_ended">Яриа дууслаа.</string>
     <string name="call_background_notification">Цаана нь яриа үргэлжилж байна</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Каталогт таны хэлээр тэмдэглэсэн дуу хоолой байхгүй. Стандарт дуу хоолой боломжтой.</string>
     <string name="voice_catalog_error">Дуут каталогийг ачаалж чадсангүй. Стандарт дуу хоолой боломжтой.</string>
     <string name="voice_sample_text">Сайн уу. Proactiview дээр миний хоолой ингэж сонсогддог.</string>
-    <string name="settings_unsaved">Өөрчлөлтүүдийг тохиргоонд хадгалах уу?</string>
-    <string name="settings_discard">Өөрчлөлтүүдийг цуцлах</string>
     <string name="shake_enabled">Дуудлагын үеэр дохио зангаа сэгсэрнэ үү</string>
     <string name="shake_sensitivity">Сэгсрэх мэдрэмж</string>
     <string name="shake_sensitivity_low">Бага</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Авсан зургуудыг нээх</string>
     <string name="capture_change">Зураг авах хавтсыг өөрчлөх</string>
     <string name="capture_default">Өгөгдмөл зураг авах хавтсыг ашиглана уу</string>
-    <string name="capture_folder_selected">Фолдер сонгосон. Өргөдөл гаргахын тулд хадгална уу.</string>
     <string name="capture_folder_error">Зурах фолдерыг нээж эсвэл өөрчилж чадсангүй.</string>
     <string name="capture_photo_kind">гэрэл зураг</string>
     <string name="capture_screen_kind">дэлгэцийн агшин</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Дэлгэцийг хуваалцаж чадсангүй.</string>
     <string name="capture_friendly_names">Зураг болон дэлгэцийн агшинд ээлтэй нэрсийг ашигла</string>
     <string name="capture_date_name">Зураг авах нэрэнд огноо, цагийг оруулна уу</string>
-    <string name="update_open_error">Татаж авсан шинэчлэлтийг нээж чадсангүй.</string>
     <string name="capture_path">Хавтас авах\n%1$s</string>
     <string name="call_option_unavailable">Энэ үйлдэл одоогоор боломжгүй байна.</string>
     <string name="close">Хаах</string>
-    <string name="update_ready">%1$s шинэчлэлт бэлэн боллоо. Шинэчлэлтийг нээх</string>
-    <string name="update_install_permission">Proactiview-д энэ эх сурвалжаас програм суулгахыг зөвшөөрч, шинэчлэлтийг дахин нээнэ үү.</string>
     <string name="flashlight_toggle">Гар чийдэнг асаах/унтраах</string>
     <string name="screen_share_toggle">Дэлгэц хуваалцахыг асаах/унтраах</string>
     <string name="report_response">Хариултыг мэдээлэх</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">Бусад</string>
     <string name="report_comment">Нэмэлт сэтгэгдэл</string>
     <string name="report_send">Тайлан илгээх</string>
-    <string name="report_sending">Тайлан илгээж байна...</string>
+    <string name="report_sending">Тайлан илгээж байна…</string>
     <string name="report_sent">Тайлан илгээсэн. Баярлалаа.</string>
     <string name="report_error">Тайланг илгээх боломжгүй байна. Холболтоо шалгаад дахин оролдоно уу.</string>
     <string name="report_unavailable">Энэ бүтээцэд тайлагнах нь түр хугацаанд боломжгүй байна.</string>
     <string name="report_reason_required">Шалтгааныг сонгоно уу.</string>
-    <string name="live_model">Шууд ярианы загвар</string>
     <string name="switch_model">Загвар солих</string>
     <string name="model_switched">Загварыг сольсон</string>
     <string name="allow_openai_search">Вэб хайлтыг зөвшөөрөх</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Микрофоны дууг хаах / Микрофоны дууг нээх</string>
     <string name="call_toggle_camera">Камерыг асаана уу / Камерыг унтраа</string>
     <string name="call_capture_view">Зураг авах / дэлгэцийн агшин</string>
-    <string name="call_control_on">Асаалттай</string>
-    <string name="call_control_off">Унтраах</string>
     <string name="model_configuration">Загварууд болон API түлхүүрийн тохиргоо</string>
     <string name="call_controls_linked">Дэлгэц уншигчийн "Дэлгэрэнгүй дуудлагын удирдлага" товчлуурын үйлдэл нь товчлуурын нээсэн цэстэй таарч байна</string>
     <string name="call_controls_edit">Дуудлагын удирдлагыг засах</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Загвар захиалга</string>
     <string name="order_info">Жагсаалтын эхний загвараас яриа эхэлдэг. Хэрэв API холболт амжилтгүй болбол Proactiview дараагийн загварыг туршиж үзээд жагсаалтын доод хэсэгт үргэлжлүүлнэ. Итгэмжлэлгүй загваруудыг алгассан.</string>
-    <string name="order_keys">Сонгосон загварыг зөөхийн тулд Shift+Up эсвэл Shift+Down товчийг ашиглана уу.</string>
     <string name="move_up">Дээш хөдөл</string>
     <string name="move_down">Доош хөдөл</string>
     <string name="home_tab">Гэр</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Дуудлагын үеэр сонгосон AI загвар нь таны нүдний шилнээс зургийг хүлээн авдаг. Хэрэв та холболтоо алдвал апп нь утасны камерыг ашиглаж болзошгүй.</string>
     <string name="rayban_active">Рэй-Бан нүдний шилний камер</string>
     <string name="rayban_fallback">Нүдний шилний видео алдагдсан. Утасны камер ашиглах.</string>
-    <string name="rayban_connect_first">Эхлээд Мета руу холбогдоно уу.</string>
     <string name="rayban_denied">Meta AI нь нүдний шилний камерт хандах эрх өгөөгүй.</string>
-    <string name="rayban_retry">Нүдний шилний камерт хандахыг зөвшөөрөөд дахин оролдоно уу.</string>
     <string name="rayban_failed">Нүдний шилтэй холбогдож чадсангүй. Meta AI-г шалгаад дахин оролдоно уу.</string>
     <string name="rayban_unavailable">Нүдний шил эсвэл утасны камераас ямар ч видео байхгүй.</string>
     <string name="rayban_bluetooth">Нүдний шилээ холбохын тулд ойролцоох төхөөрөмжүүдэд хандахыг зөвшөөрнө үү.</string>
     <string name="call_switch_camera">Камер солих</string>
     <string name="call_toggle_transcript">Шууд хуулбарыг асаах/унтраах</string>
+    <string name="show_call_tabs">Ярилцаж байхдаа табуудыг харуулах</string>
+    <string name="show_call_tabs_info">Өөр таб руу шилжихэд яриа автоматаар түр зогсоно. Нүүр хуудас руу буцахад яриа үргэлжилнэ.</string>
+    <string name="call_state_paused">Яриаг түр зогсоосон</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

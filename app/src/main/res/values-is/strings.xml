@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Talaðu í beinni við aðstoðarmann og fáðu lýsingar á því sem myndavélin sér. Það fer eftir líkaninu, þú getur líka heyrt um mikilvægar breytingar án þess að spyrja.</string>
     <string name="start_call">Byrjaðu samtal</string>
     <string name="shortcut_short">Byrjaðu samtal</string>
     <string name="settings">Stillingar</string>
@@ -48,9 +47,9 @@
     <string name="save">Vista</string>
     <string name="history_error">Forritið gat ekki nálgast samtalsferilinn.</string>
     <string name="call_heading">Lifandi samtal</string>
-    <string name="call_connecting">Tengist líkaninu...</string>
+    <string name="call_connecting">Tengist líkaninu…</string>
     <string name="call_connected">Tengdur líkaninu.</string>
-    <string name="call_reconnecting">Tengist aftur við líkanið...</string>
+    <string name="call_reconnecting">Tengist aftur við líkanið…</string>
     <string name="call_end">Ljúktu samtali</string>
     <string name="call_ended">Samtalinu lauk.</string>
     <string name="call_background_notification">Samtalið heldur áfram í bakgrunninum</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Í vörulistanum eru engar raddir merktar fyrir tungumálið þitt. Staðlaðar raddir eru í boði.</string>
     <string name="voice_catalog_error">Gat ekki hlaðið raddskrá. Staðlaðar raddir eru í boði.</string>
     <string name="voice_sample_text">Halló. Svona hljómar rödd mín í Proactiview.</string>
-    <string name="settings_unsaved">Vista breytingar á stillingum?</string>
-    <string name="settings_discard">Fleygðu breytingum</string>
     <string name="shake_enabled">Hristu látbragði meðan á símtölum stendur</string>
     <string name="shake_sensitivity">Hrist næmi</string>
     <string name="shake_sensitivity_low">Lágt</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Opnaðu teknar myndir</string>
     <string name="capture_change">Breyta handtaka möppu</string>
     <string name="capture_default">Notaðu sjálfgefna myndatökumöppuna</string>
-    <string name="capture_folder_selected">Mappa valin. Vistaðu til að sækja um.</string>
     <string name="capture_folder_error">Gat ekki opnað eða breytt myndatökumöppunni.</string>
     <string name="capture_photo_kind">mynd</string>
     <string name="capture_screen_kind">skjáskot</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Gat ekki deilt skjánum.</string>
     <string name="capture_friendly_names">Notaðu vinaleg nöfn fyrir myndir og skjámyndir</string>
     <string name="capture_date_name">Láttu dagsetningu og tíma fylgja með í myndatökunöfnum</string>
-    <string name="update_open_error">Gat ekki opnað niðurhalaða uppfærslu.</string>
     <string name="capture_path">Handtaka mappa\n%1$s</string>
     <string name="call_option_unavailable">Þessi aðgerð er ekki tiltæk eins og er.</string>
     <string name="close">Loka</string>
-    <string name="update_ready">Uppfærsla %1$s er tilbúin. Opna uppfærslu</string>
-    <string name="update_install_permission">Leyfðu Proactiview að setja upp forrit frá þessum uppruna, opnaðu síðan uppfærsluna aftur.</string>
     <string name="flashlight_toggle">Skiptu um vasaljós</string>
     <string name="screen_share_toggle">Skiptu um skjádeilingu</string>
     <string name="report_response">Tilkynna svar</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">Annað</string>
     <string name="report_comment">Valfrjáls athugasemd</string>
     <string name="report_send">Senda skýrslu</string>
-    <string name="report_sending">Sendir skýrslu...</string>
+    <string name="report_sending">Sendir skýrslu…</string>
     <string name="report_sent">Skýrsla send. Þakka þér fyrir.</string>
     <string name="report_error">Ekki tókst að senda skýrsluna. Athugaðu tenginguna þína og reyndu aftur.</string>
     <string name="report_unavailable">Skýrslugerð er tímabundið ekki tiltæk í þessari byggingu.</string>
     <string name="report_reason_required">Veldu ástæðu.</string>
-    <string name="live_model">Líkan fyrir samtöl í rauntíma</string>
     <string name="switch_model">Skipta um líkan</string>
     <string name="model_switched">Skipt var um líkan</string>
     <string name="allow_openai_search">Leyfa vefleit</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Slökkva á hljóðnema / Kveikja á hljóðnema</string>
     <string name="call_toggle_camera">Kveiktu á myndavélinni / Slökktu á myndavélinni</string>
     <string name="call_capture_view">Taktu mynd / skjáskot</string>
-    <string name="call_control_on">Á</string>
-    <string name="call_control_off">Slökkt</string>
     <string name="model_configuration">Líkön og API lykilstillingar</string>
     <string name="call_controls_linked">Skjálesaraaðgerðir á hnappinum Fleiri símtalastýringar passa við valmyndina sem hnappurinn opnar</string>
     <string name="call_controls_edit">Breyta símtalastýringum</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Fyrirmyndarpöntun</string>
     <string name="order_info">Samtalið byrjar á fyrstu gerðinni á listanum. Ef API tengingin mistekst reynir Proactiview næsta líkan og heldur síðan áfram niður listann. Módel án skilríkja er sleppt.</string>
-    <string name="order_keys">Notaðu Shift+Upp eða Shift+Niður til að færa valið líkan.</string>
     <string name="move_up">Færðu þig upp</string>
     <string name="move_down">Færðu þig niður</string>
     <string name="home_tab">Heim</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Meðan á símtali stendur fær valin gervigreind líkan myndir af gleraugunum þínum. Ef þú missir sambandið gæti appið notað myndavél símans.</string>
     <string name="rayban_active">Ray-Ban gleraugu myndavél</string>
     <string name="rayban_fallback">Gleraugu myndband glatað. Að nota myndavél símans.</string>
-    <string name="rayban_connect_first">Tengstu við Meta fyrst.</string>
     <string name="rayban_denied">Meta AI veitti ekki aðgang að gleraugnamyndavélinni.</string>
-    <string name="rayban_retry">Leyfðu aðgang að gleraugnamyndavélinni og reyndu aftur.</string>
     <string name="rayban_failed">Gat ekki tengt við gleraugun. Athugaðu Meta AI og reyndu aftur.</string>
     <string name="rayban_unavailable">Ekkert myndband frá gleraugunum eða myndavél símans.</string>
     <string name="rayban_bluetooth">Leyfðu aðgangi að nálægum tækjum til að tengja gleraugun þín.</string>
     <string name="call_switch_camera">Skiptu um myndavél</string>
     <string name="call_toggle_transcript">Skiptu um lifandi afrit</string>
+    <string name="show_call_tabs">Sýna flipa meðan á samtali stendur</string>
+    <string name="show_call_tabs_info">Samtalið fer sjálfkrafa í bið þegar þú skiptir um flipa. Það heldur áfram þegar þú ferð aftur á heimasíðuna.</string>
+    <string name="call_state_paused">Samtal í bið</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

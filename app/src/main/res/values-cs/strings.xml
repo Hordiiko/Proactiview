@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Mluvte živě s asistentem a poslechněte si popis toho, co vidí kamera. V závislosti na modelu můžete také bez ptaní slyšet o důležitých změnách.</string>
     <string name="start_call">Zahajte konverzaci</string>
     <string name="shortcut_short">Zahajte konverzaci</string>
     <string name="settings">Nastavení</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Katalog neobsahuje žádné hlasy označené pro váš jazyk. K dispozici jsou standardní hlasy.</string>
     <string name="voice_catalog_error">Hlasový katalog nelze načíst. K dispozici jsou standardní hlasy.</string>
     <string name="voice_sample_text">Ahoj. Takto zní můj hlas v Proactiview.</string>
-    <string name="settings_unsaved">Uložit změny nastavení?</string>
-    <string name="settings_discard">Zahodit změny</string>
     <string name="shake_enabled">Gesto zatřesení během hovorů</string>
     <string name="shake_sensitivity">Citlivost třesu</string>
     <string name="shake_sensitivity_low">Nízký</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Otevřete zachycené obrázky</string>
     <string name="capture_change">Změnit složku pro zachycení</string>
     <string name="capture_default">Použijte výchozí složku pro zachycení</string>
-    <string name="capture_folder_selected">Složka vybrána. Chcete-li použít, uložte.</string>
     <string name="capture_folder_error">Nelze otevřít nebo změnit složku pro zachycení.</string>
     <string name="capture_photo_kind">fotografie</string>
     <string name="capture_screen_kind">snímek obrazovky</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Obrazovku nelze sdílet.</string>
     <string name="capture_friendly_names">Pro fotografie a snímky obrazovky používejte přátelská jména</string>
     <string name="capture_date_name">Do názvů zachycených snímků zahrňte datum a čas</string>
-    <string name="update_open_error">Staženou aktualizaci nelze otevřít.</string>
     <string name="capture_path">Složka zachycení\n%1$s</string>
     <string name="call_option_unavailable">Tato akce je momentálně nedostupná.</string>
     <string name="close">Blízko</string>
-    <string name="update_ready">Aktualizace %1$s je připravena. Otevřít aktualizaci</string>
-    <string name="update_install_permission">Povolte Proactiview instalovat aplikace z tohoto zdroje a poté znovu otevřete aktualizaci.</string>
     <string name="flashlight_toggle">Přepnout baterku</string>
     <string name="screen_share_toggle">Přepnout sdílení obrazovky</string>
     <string name="report_response">Nahlásit odpověď</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Hlášení se nepodařilo odeslat. Zkontrolujte připojení a zkuste to znovu.</string>
     <string name="report_unavailable">Přehledy jsou v tomto sestavení dočasně nedostupné.</string>
     <string name="report_reason_required">Vyberte důvod.</string>
-    <string name="live_model">Model pro živou konverzaci</string>
     <string name="switch_model">Přepnout model</string>
     <string name="model_switched">Model byl přepnut</string>
     <string name="allow_openai_search">Povolit vyhledávání na webu</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Ztlumit mikrofon / Zapnout mikrofon</string>
     <string name="call_toggle_camera">Zapněte fotoaparát / Vypněte fotoaparát</string>
     <string name="call_capture_view">Vyfotit / snímek obrazovky</string>
-    <string name="call_control_on">Na</string>
-    <string name="call_control_off">Vypnuto</string>
     <string name="model_configuration">Modely a konfigurace klíče API</string>
     <string name="call_controls_linked">Akce čtečky obrazovky na tlačítku Další ovládací prvky hovoru odpovídají nabídce otevřené tímto tlačítkem</string>
     <string name="call_controls_edit">Upravit ovládací prvky hovorů</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Objednávka modelu</string>
     <string name="order_info">Rozhovor začíná prvním modelem na seznamu. Pokud se připojení API nezdaří, Proactiview zkusí další model a poté pokračuje v seznamu dolů. Modely bez přihlašovacích údajů jsou přeskočeny.</string>
-    <string name="order_keys">Pomocí Shift+Up nebo Shift+Down přesunete vybraný model.</string>
     <string name="move_up">Posuňte se nahoru</string>
     <string name="move_down">Posuňte se dolů</string>
     <string name="home_tab">Domov</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Během hovoru přijímá vybraný model AI obrázky z vašich brýlí. Pokud ztratíte připojení, aplikace může používat fotoaparát telefonu.</string>
     <string name="rayban_active">Kamera s brýlemi Ray-Ban</string>
     <string name="rayban_fallback">Video brýlí ztraceno. Použití fotoaparátu telefonu.</string>
-    <string name="rayban_connect_first">Nejprve se připojte k Meta.</string>
     <string name="rayban_denied">Meta AI neudělila přístup k fotoaparátu s brýlemi.</string>
-    <string name="rayban_retry">Povolte přístup ke kameře brýlí a zkuste to znovu.</string>
     <string name="rayban_failed">Nelze se připojit k brýlím. Zkontrolujte Meta AI a zkuste to znovu.</string>
     <string name="rayban_unavailable">Žádné video z brýlí ani z fotoaparátu telefonu.</string>
     <string name="rayban_bluetooth">Povolte přístup k blízkým zařízením pro připojení vašich brýlí.</string>
     <string name="call_switch_camera">Přepnout fotoaparát</string>
     <string name="call_toggle_transcript">Přepnout živý přepis</string>
+    <string name="show_call_tabs">Zobrazovat karty během hovoru</string>
+    <string name="show_call_tabs_info">Při přechodu na jinou kartu se hovor automaticky pozastaví. Po návratu na hlavní stránku bude pokračovat.</string>
+    <string name="call_state_paused">Konverzace pozastavena</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

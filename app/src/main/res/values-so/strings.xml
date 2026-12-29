@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Si toos ah ula hadal kaaliye oo dhegayso sharraxaadda waxa kamaraddu aragto. Iyadoo ku xiran qaabka, waxaad sidoo kale maqli kartaa isbeddellada muhiimka ah adigoon weydiin.</string>
     <string name="start_call">Bilow wada hadalka</string>
     <string name="shortcut_short">Bilow wada hadalka</string>
     <string name="settings">Dejinta</string>
@@ -48,9 +47,9 @@
     <string name="save">Badbaadin</string>
     <string name="history_error">Abka ma geli karo taariikhda wada sheekaysiga</string>
     <string name="call_heading">Sheeko toos ah</string>
-    <string name="call_connecting">Ku xidhida qaabka...</string>
+    <string name="call_connecting">Ku xidhida qaabka…</string>
     <string name="call_connected">Ku xidhan qaabka.</string>
-    <string name="call_reconnecting">Dib ugu xidhidhiyaha moodeelka...</string>
+    <string name="call_reconnecting">Dib ugu xidhidhiyaha moodeelka…</string>
     <string name="call_end">Jooji wada hadalka</string>
     <string name="call_ended">Wadahadalkii wuu dhamaaday.</string>
     <string name="call_background_notification">Sheekadu waxay ku socotaa gadaasha</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Buug-yaraha ma laha codad loogu calaamadeeyay luqadaada. Codadka caadiga ah waa la heli karaa.</string>
     <string name="voice_catalog_error">Waa la rari waayay liiska codka Codadka caadiga ah waa la heli karaa.</string>
     <string name="voice_sample_text">Hello. Sidan waa sida codkaygu ugu dhawaaqo Proactiview.</string>
-    <string name="settings_unsaved">Ku keydi isbedelada goobaha?</string>
-    <string name="settings_discard">Iska tuur isbedelada</string>
     <string name="shake_enabled">Rux dhaqdhaqaaqa inta lagu jiro wicitaanada</string>
     <string name="shake_sensitivity">Rux dareenka</string>
     <string name="shake_sensitivity_low">Hoose</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Fur sawirada la qabtay</string>
     <string name="capture_change">Beddel gal qabsashada</string>
     <string name="capture_default">Isticmaal galka qabashada caadiga ah</string>
-    <string name="capture_folder_selected">Folder la doortay Kaydi si aad u codsato</string>
     <string name="capture_folder_error">Ma furi karo ama ma beddeli karo galka qabashada</string>
     <string name="capture_photo_kind">sawir</string>
     <string name="capture_screen_kind">sawir qaade</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Waa la wadaagi kari waayay shaashadda</string>
     <string name="capture_friendly_names">U isticmaal magacyo saaxiibtinimo sawiro iyo sawirro</string>
     <string name="capture_date_name">Ku dar taariikhda iyo wakhtiga magacyada qabashada</string>
-    <string name="update_open_error">Ma furi karo cusboonaysiinta la soo dejiyay</string>
     <string name="capture_path">Qabo gal\n%1$s</string>
     <string name="call_option_unavailable">Tallaabadan hadda lama heli karo</string>
     <string name="close">Xir</string>
-    <string name="update_ready">Cusbooneysii %1$s waa diyaar. Cusboonaysiinta furan</string>
-    <string name="update_install_permission">Oggolow Proactiview inuu ku rakibo abka ishan, ka dibna dib u fur cusboonaysiinta.</string>
     <string name="flashlight_toggle">Dabool toosh</string>
     <string name="screen_share_toggle">Beddel wadaagista shaashadda</string>
     <string name="report_response">Ka warbixi jawaabta</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Warbixinta waa la diri waayay Hubi xidhiidhkaaga oo isku day mar kale.</string>
     <string name="report_unavailable">Ka warbixinta si ku meel gaar ah ayaan looga heli karin dhismahan.</string>
     <string name="report_reason_required">Dooro sabab.</string>
-    <string name="live_model">Moodeelka wada hadalka tooska ah</string>
     <string name="switch_model">Beddel moodeelka</string>
     <string name="model_switched">Moodeelka waa la beddelay</string>
     <string name="allow_openai_search">Oggolow raadinta shabakada</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Aamus makarafoonka / Daar makarafoonka mar kale</string>
     <string name="call_toggle_camera">Daar kamarada / Dami kamarada</string>
     <string name="call_capture_view">Sawir qaad / sawir qaade</string>
-    <string name="call_control_on">Daar</string>
-    <string name="call_control_off">Demin</string>
     <string name="model_configuration">Qaababka iyo qaabaynta furaha API</string>
     <string name="call_controls_linked">Ficilada akhristaha shaashadda ee badhanka kontaroolada wicitaanka oo badan ayaa u dhigma liiska uu furay badhanka</string>
     <string name="call_controls_edit">Tafatir kontaroolada wacitaanka</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Dalabka qaabka</string>
     <string name="order_info">Wadahadalku wuxuu ka bilaabmaa qaabka ugu horreeya ee liiska. Haddii xidhiidhka API uu fashilmo, Proactiview waxay tijaabinaysaa moodalka xiga, ka dibna hoos ayuu uga sii socdaa liiska. Moodooyinka aan lahayn shahaadooyinka waa la booday.</string>
-    <string name="order_keys">Isticmaal Shift+Up ama Shift+Down si aad u dhaqaajiso qaabka la doortay.</string>
     <string name="move_up">Kor u dhaqaaq</string>
     <string name="move_down">Hoos u dhaqaaq</string>
     <string name="home_tab">Guriga</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Inta lagu jiro wicitaanka, qaabka AI ee la doortay wuxuu ka helayaa sawirada muraayadahaaga. Haddii aad lumiso xidhiidhka, abka waxa laga yaabaa inuu isticmaalo kamaradda taleefanka.</string>
     <string name="rayban_active">Kaamirada muraayadaha Ray-Ban</string>
     <string name="rayban_fallback">Muqaal muraayadaha ayaa lumay. Isticmaalka kamarada telefoonka.</string>
-    <string name="rayban_connect_first">Marka hore ku xidh Meta</string>
     <string name="rayban_denied">Meta AI ma aysan siinin gelitaanka kamarada muraayadaha.</string>
-    <string name="rayban_retry">Oggolow gelitaanka kamarada muraayadaha oo isku day mar kale.</string>
     <string name="rayban_failed">Waa lagu xidhi waayey muraayadaha Hubi Meta AI oo isku day mar kale.</string>
     <string name="rayban_unavailable">Ma jiro muuqaal ka soo baxay muraayadaha ama kamarada taleefanka.</string>
     <string name="rayban_bluetooth">Oggolow gelitaanka aaladaha kuu dhow si aad ugu xidho muraayadahaaga.</string>
     <string name="call_switch_camera">Bedel kamarada</string>
     <string name="call_toggle_transcript">Beddel qoraalka tooska ah</string>
+    <string name="show_call_tabs">Muuji tabyada inta wada sheekaysigu socdo</string>
+    <string name="show_call_tabs_info">Markaad u wareegto tab kale, wada sheekaysigu si toos ah ayuu u hakadaa. Wuxuu sii socdaa markaad ku soo noqoto bogga hore.</string>
+    <string name="call_state_paused">Wadahadalka si ku meel gaar ah ayaa loo hakiyey</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

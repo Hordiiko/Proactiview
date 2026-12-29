@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Wo ne ɔboafo nkasa tẽẽ na tie nea mfoninitwa mfiri no hu ho nkyerɛkyerɛmu. Ɛdenam nhwɛso no so no, wubetumi ate nsakrae a ɛho hia nso ho asɛm a wummisa.</string>
     <string name="start_call">Fi ase bɔ nkɔmmɔ</string>
     <string name="shortcut_short">Fi ase bɔ nkɔmmɔ</string>
     <string name="settings">Nsiesiei a Wɔde Yɛ Adwuma</string>
@@ -48,9 +47,9 @@
     <string name="save">Kora</string>
     <string name="history_error">App no ​​antumi ankɔ nkɔmmɔbɔ abakɔsɛm no mu.</string>
     <string name="call_heading">Nkɔmmɔbɔ a wɔbɔ no tee</string>
-    <string name="call_connecting">Nkitahodi a ɛkɔ model no so...</string>
+    <string name="call_connecting">Nkitahodi a ɛkɔ model no so…</string>
     <string name="call_connected">Wɔde abɔ model no ho.</string>
-    <string name="call_reconnecting">Reconnecting to model no...</string>
+    <string name="call_reconnecting">Reconnecting to model no…</string>
     <string name="call_end">Fa nkɔmmɔbɔ no ba awiei</string>
     <string name="call_ended">Nkɔmmɔbɔ no baa awiei.</string>
     <string name="call_background_notification">Nkɔmmɔbɔ kɔ so wɔ akyi</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Katalog no nni nne biara a wɔde ahyɛ wo kasa no agyirae. Nne ahorow a wɔahyɛ da ayɛ no wɔ hɔ.</string>
     <string name="voice_catalog_error">Entumi mfa nne katalog no nhyɛ mu. Nne ahorow a wɔahyɛ da ayɛ no wɔ hɔ.</string>
     <string name="voice_sample_text">Hɛlo. Eyi ne sɛnea me nne te wɔ Proactiview mu.</string>
-    <string name="settings_unsaved">Fa nsakrae ahorow sie nhyehyɛe ahorow mu?</string>
-    <string name="settings_discard">Tow nsakrae ahorow gu</string>
     <string name="shake_enabled">Wosow nsateaa bere a worefrɛ no</string>
     <string name="shake_sensitivity">Wosow nkate a ɛwɔ nipadua no mu</string>
     <string name="shake_sensitivity_low">Fam</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Bue mfonini ahorow a wɔakyere no</string>
     <string name="capture_change">Sesa capture folda no</string>
     <string name="capture_default">Fa default capture folda no di dwuma</string>
-    <string name="capture_folder_selected">Folda a wɔapaw. Fa sie na fa di dwuma.</string>
     <string name="capture_folder_error">Entumi mmue anaasɛ ɛnsesa capture folda no.</string>
     <string name="capture_photo_kind">mfoni</string>
     <string name="capture_screen_kind">screenshot a wɔde kyerɛw nsɛm</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Entumi nkyɛ screen no.</string>
     <string name="capture_friendly_names">Fa adamfofa din di dwuma ma mfonini ne screenshots</string>
     <string name="capture_date_name">Fa da ne bere no ka din ahorow a wɔde kyere nneɛma ho</string>
-    <string name="update_open_error">Entumi mmue update a wɔatwe no.</string>
     <string name="capture_path">Capture folda no\n%1$s na ɔkyerɛwee</string>
     <string name="call_option_unavailable">Saa adeyɛ yi nni hɔ mprempren.</string>
     <string name="close">To mu</string>
-    <string name="update_ready">Update %1$s ayɛ krado. Bue update no</string>
-    <string name="update_install_permission">Ma Proactiview kwan ma ɔmfa apps mfi saa fibea yi nhyɛ mu, afei bue update no bio.</string>
     <string name="flashlight_toggle">Toggle kanea a wɔde tow kanea</string>
     <string name="screen_share_toggle">Toggle screen kyɛfa a wɔde kyɛ</string>
     <string name="report_response">Bɔ mmuae ho amanneɛ</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">Foforɔ</string>
     <string name="report_comment">Nsɛm a wopɛ sɛ woka</string>
     <string name="report_send">Fa amanneɛbɔ mena</string>
-    <string name="report_sending">Amanneɛbɔ a wɔde remena...</string>
+    <string name="report_sending">Amanneɛbɔ a wɔde remena…</string>
     <string name="report_sent">Amanneɛbɔ a wɔde kɔmaa. Meda wo ase.</string>
     <string name="report_error">Wɔantumi ankɔma amanneɛbɔ no. Hwɛ wo nkitahodi no na sɔ hwɛ bio.</string>
     <string name="report_unavailable">Amanneɛbɔ nni hɔ bere tiaa bi wɔ saa ɔdansi yi mu.</string>
     <string name="report_reason_required">Paw nea enti a ɛte saa.</string>
-    <string name="live_model">Nkɔmmɔbɔ mfonini</string>
     <string name="switch_model">Sesa mfonini</string>
     <string name="model_switched">Wɔasesa mfonini no</string>
     <string name="allow_openai_search">Ma kwan ma wɔhwehwɛ wɛb so</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Fa afiri a wɔde kasa no yɛ mum / Sɔ afiri a wɔde kasa no bio</string>
     <string name="call_toggle_camera">Dane mfoninitwa afiri no / Dum mfoninitwa afiri no</string>
     <string name="call_capture_view">Twa mfonini / screenshot a wɔde kyerɛw nsɛm</string>
-    <string name="call_control_on">So</string>
-    <string name="call_control_off">Adum</string>
     <string name="model_configuration">Models ne API safoa nhyehyɛe</string>
     <string name="call_controls_linked">Screen reader nneyɛe a ɛwɔ More call controls button no so no ne menu a button no abue no hyia</string>
     <string name="call_controls_edit">Sesa ɔfrɛ sohwɛ ahorow</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Model nhyehyɛe</string>
     <string name="order_info">Nkɔmmɔbɔ no fi ase wɔ nhwɛso a edi kan a ɛwɔ din no mu no so. Sɛ API nkitahodi no di nkogu a, Proactiview sɔ model a edi hɔ no hwɛ, afei ɛtoa so kɔ fam wɔ list no mu. Wɔhuruw models a enni credentials no so.</string>
-    <string name="order_keys">Fa Shift+Up anaa Shift+Down di dwuma de fa model a woapaw no kɔ baabi foforo.</string>
     <string name="move_up">Tu kɔ soro</string>
     <string name="move_down">Fa wo ho kɔ fam</string>
     <string name="home_tab">Fie</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Bere a worefrɛ no, AI mfonini a woapaw no nya mfonini ahorow fi w’aniwa ahwehwɛ no mu. Sɛ wohwere nkitahodi no a, ebia app no ​​de telefon no mfoninitwa afiri no bedi dwuma.</string>
     <string name="rayban_active">Ray-Ban ahwehwɛ mfoninitwa afiri</string>
     <string name="rayban_fallback">Glasses video ayera. Sɛ wode telefon so mfoninitwa afiri no di dwuma.</string>
-    <string name="rayban_connect_first">Di kan kɔ Meta so.</string>
     <string name="rayban_denied">Meta AI amma kwan amma wɔankɔ ahwehwɛ mfoninitwa afiri no so.</string>
-    <string name="rayban_retry">Ma kwan ma wokɔ ahwehwɛ mfoninitwa afiri no so na sɔ hwɛ bio.</string>
     <string name="rayban_failed">Antumi ankɔka ahwehwɛ no ho. Hwɛ Meta AI na sɔ hwɛ bio.</string>
     <string name="rayban_unavailable">Video biara nni hɔ a efi ahwehwɛ anaa telefon so mfoninitwa afiri no mu.</string>
     <string name="rayban_bluetooth">Ma kwan ma wokɔ mfiri a ɛbɛn wo so na fa w’aniwa ahwehwɛ no nkɔ.</string>
     <string name="call_switch_camera">Sesa mfoninitwa afiri</string>
     <string name="call_toggle_transcript">Toggle live transcript no mu</string>
+    <string name="show_call_tabs">Kyerɛ tab ahorow no wɔ nkɔmmɔbɔ mu</string>
+    <string name="show_call_tabs_info">Sɛ wokɔ kratafa foforo so a, nkɔmmɔbɔ no gyina kakra. Sɛ wosan kɔ kratafa titiriw no so a, ɛtoa so.</string>
+    <string name="call_state_paused">Wɔagyina nkɔmmɔbɔ no kakra</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

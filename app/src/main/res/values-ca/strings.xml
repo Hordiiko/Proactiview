@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Parla en directe amb un assistent i escolta la descripció del que veu la càmera. Depenent del model, també podeu escoltar canvis importants sense demanar-los.</string>
     <string name="start_call">Inicia la conversa</string>
     <string name="shortcut_short">Inicia la conversa</string>
     <string name="settings">Configuració</string>
@@ -48,9 +47,9 @@
     <string name="save">Desa</string>
     <string name="history_error">L\'aplicació no ha pogut accedir a l\'historial de converses.</string>
     <string name="call_heading">Conversa en directe</string>
-    <string name="call_connecting">S\'està connectant al model...</string>
+    <string name="call_connecting">S\'està connectant al model…</string>
     <string name="call_connected">Connectat al model.</string>
-    <string name="call_reconnecting">S\'està tornant a connectar al model...</string>
+    <string name="call_reconnecting">S\'està tornant a connectar al model…</string>
     <string name="call_end">Finalitzar la conversa</string>
     <string name="call_ended">S\'ha acabat la conversa.</string>
     <string name="call_background_notification">La conversa continua en segon pla</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">El catàleg no té veus etiquetades per al vostre idioma. Hi ha veus estàndard disponibles.</string>
     <string name="voice_catalog_error">No s\'ha pogut carregar el catàleg de veu. Hi ha veus estàndard disponibles.</string>
     <string name="voice_sample_text">Hola. Així és com sona la meva veu a Proactiview.</string>
-    <string name="settings_unsaved">Vols desar els canvis a la configuració?</string>
-    <string name="settings_discard">Descartar els canvis</string>
     <string name="shake_enabled">Agitar el gest durant les trucades</string>
     <string name="shake_sensitivity">Agitar la sensibilitat</string>
     <string name="shake_sensitivity_low">Baixa</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Obriu les imatges capturades</string>
     <string name="capture_change">Canvia la carpeta de captura</string>
     <string name="capture_default">Utilitzeu la carpeta de captura predeterminada</string>
-    <string name="capture_folder_selected">Carpeta seleccionada. Desa per aplicar.</string>
     <string name="capture_folder_error">No s\'ha pogut obrir ni canviar la carpeta de captura.</string>
     <string name="capture_photo_kind">foto</string>
     <string name="capture_screen_kind">captura de pantalla</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">No s\'ha pogut compartir la pantalla.</string>
     <string name="capture_friendly_names">Utilitzeu noms amigables per a fotos i captures de pantalla</string>
     <string name="capture_date_name">Incloeu la data i l\'hora als noms de captura</string>
-    <string name="update_open_error">No s\'ha pogut obrir l\'actualització baixada.</string>
     <string name="capture_path">Carpeta de captura\n%1$s</string>
     <string name="call_option_unavailable">Aquesta acció no està disponible en aquest moment.</string>
     <string name="close">Tancar</string>
-    <string name="update_ready">L\'actualització %1$s està preparada. Obre l\'actualització</string>
-    <string name="update_install_permission">Permet que Proactiview instal·li aplicacions des d\'aquesta font i, a continuació, torni a obrir l\'actualització.</string>
     <string name="flashlight_toggle">Commuta la llanterna</string>
     <string name="screen_share_toggle">Commuta la compartició de pantalla</string>
     <string name="report_response">Informe de resposta</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">Altres</string>
     <string name="report_comment">Comentari opcional</string>
     <string name="report_send">Enviar informe</string>
-    <string name="report_sending">S\'està enviant l\'informe...</string>
+    <string name="report_sending">S\'està enviant l\'informe…</string>
     <string name="report_sent">Informe enviat. Gràcies.</string>
     <string name="report_error">No s\'ha pogut enviar l\'informe. Comprova la teva connexió i torna-ho a provar.</string>
     <string name="report_unavailable">Els informes no estan disponibles temporalment en aquesta compilació.</string>
     <string name="report_reason_required">Trieu un motiu.</string>
-    <string name="live_model">Model de conversa en directe</string>
     <string name="switch_model">Canvia de model</string>
     <string name="model_switched">S’ha canviat de model</string>
     <string name="allow_openai_search">Permet la cerca web</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Silencia el micròfon / Activa el micròfon</string>
     <string name="call_toggle_camera">Enceneu la càmera / Apagueu la càmera</string>
     <string name="call_capture_view">Fes una foto / captura de pantalla</string>
-    <string name="call_control_on">Encès</string>
-    <string name="call_control_off">Apagat</string>
     <string name="model_configuration">Models i configuració de claus API</string>
     <string name="call_controls_linked">Les accions del lector de pantalla al botó Més controls de trucada coincideixen amb el menú obert pel botó</string>
     <string name="call_controls_edit">Edita els controls de trucada</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Model d\'ordre</string>
     <string name="order_info">La conversa comença amb el primer model de la llista. Si la connexió de l\'API falla, Proactiview prova el següent model i després continua a la llista. Els models sense credencials es salten.</string>
-    <string name="order_keys">Utilitzeu Maj+Amunt o Maj+Avall per moure el model seleccionat.</string>
     <string name="move_up">Mou cap amunt</string>
     <string name="move_down">Mou cap avall</string>
     <string name="home_tab">Casa</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Durant una trucada, el model d\'IA seleccionat rep imatges de les ulleres. Si perds la connexió, l\'aplicació pot utilitzar la càmera del telèfon.</string>
     <string name="rayban_active">Càmera d\'ulleres Ray-Ban</string>
     <string name="rayban_fallback">Vídeo de les ulleres perdut. Ús de la càmera del telèfon.</string>
-    <string name="rayban_connect_first">Connecteu-vos primer a Meta.</string>
     <string name="rayban_denied">Meta AI no va concedir accés a la càmera de les ulleres.</string>
-    <string name="rayban_retry">Permet l\'accés a la càmera de les ulleres i torna-ho a provar.</string>
     <string name="rayban_failed">No s\'ha pogut connectar a les ulleres. Comprova Meta AI i torna-ho a provar.</string>
     <string name="rayban_unavailable">No hi ha vídeo de les ulleres ni de la càmera del telèfon.</string>
     <string name="rayban_bluetooth">Permet l\'accés als dispositius propers per connectar les ulleres.</string>
     <string name="call_switch_camera">Canvia de càmera</string>
     <string name="call_toggle_transcript">Commuta la transcripció en directe</string>
+    <string name="show_call_tabs">Mostra les pestanyes durant la conversa</string>
+    <string name="show_call_tabs_info">En canviar de pestanya, la conversa es posa en pausa automàticament. Es reprèn quan tornes a l’inici.</string>
+    <string name="call_state_paused">Conversa en pausa</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

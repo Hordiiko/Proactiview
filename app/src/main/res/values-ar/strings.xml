@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">تحدّث مباشرة مع مساعد واستمع إلى وصف ما تلتقطه الكاميرا. اعتمادًا على الطراز، يمكنك أيضًا سماع التغييرات المهمة دون أن تطلب ذلك.</string>
     <string name="start_call">بدء محادثة</string>
     <string name="shortcut_short">بدء محادثة</string>
     <string name="settings">الإعدادات</string>
@@ -50,7 +49,7 @@
     <string name="call_heading">محادثة مباشرة</string>
     <string name="call_connecting">جارٍ الاتصال بالنموذج…</string>
     <string name="call_connected">متصل بالنموذج.</string>
-    <string name="call_reconnecting">جارٍ إعادة الاتصال بالنموذج...</string>
+    <string name="call_reconnecting">جارٍ إعادة الاتصال بالنموذج…</string>
     <string name="call_end">إنهاء المحادثة</string>
     <string name="call_ended">انتهت المحادثة.</string>
     <string name="call_background_notification">تستمر المحادثة في الخلفية</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">لا توجد أصوات مصنفة بلغتك في الكتالوج. الأصوات القياسية متاحة.</string>
     <string name="voice_catalog_error">تعذر تحميل كتالوج الأصوات. الأصوات القياسية متاحة.</string>
     <string name="voice_sample_text">مرحبًا. هكذا يبدو صوتي في تطبيق Proactiview.</string>
-    <string name="settings_unsaved">هل تريد حفظ تغييرات الإعدادات؟</string>
-    <string name="settings_discard">تجاهل التغييرات</string>
     <string name="shake_enabled">إيماءة هز الهاتف أثناء المكالمات</string>
     <string name="shake_sensitivity">حساسية الهز</string>
     <string name="shake_sensitivity_low">منخفضة</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">فتح الصور المحفوظة</string>
     <string name="capture_change">تغيير مجلد حفظ الصور</string>
     <string name="capture_default">استخدام مجلد الحفظ الافتراضي</string>
-    <string name="capture_folder_selected">تم اختيار المجلد. احفظ لتطبيق التغيير.</string>
     <string name="capture_folder_error">تعذّر فتح مجلد الصور أو تغييره.</string>
     <string name="capture_photo_kind">صورة</string>
     <string name="capture_screen_kind">لقطة شاشة</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">تعذّرت مشاركة الشاشة.</string>
     <string name="capture_friendly_names">استخدام أسماء وصفية للصور ولقطات الشاشة</string>
     <string name="capture_date_name">إضافة التاريخ والوقت إلى أسماء الصور</string>
-    <string name="update_open_error">تعذّر فتح التحديث الذي تم تنزيله.</string>
     <string name="capture_path">مجلد الحفظ\n%1$s</string>
     <string name="call_option_unavailable">هذا الإجراء غير متاح الآن.</string>
     <string name="close">إغلاق</string>
-    <string name="update_ready">التحديث %1$s جاهز. فتح التحديث</string>
-    <string name="update_install_permission">اسمح لـ Proactiview بتثبيت التطبيقات من هذا المصدر، ثم افتح التحديث مرة أخرى.</string>
     <string name="flashlight_toggle">تبديل تشغيل المصباح</string>
     <string name="screen_share_toggle">تبديل مشاركة الشاشة</string>
     <string name="report_response">الإبلاغ عن الرد</string>
@@ -157,7 +150,6 @@
     <string name="report_error">تعذر إرسال البلاغ. تحقق من الاتصال وحاول مرة أخرى.</string>
     <string name="report_unavailable">الإبلاغ غير متاح مؤقتًا في هذا الإصدار.</string>
     <string name="report_reason_required">اختر سببًا.</string>
-    <string name="live_model">نموذج المحادثة المباشرة</string>
     <string name="switch_model">تبديل النموذج</string>
     <string name="model_switched">تم تبديل النموذج</string>
     <string name="allow_openai_search">السماح بالبحث على شبكة الإنترنت</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">كتم صوت الميكروفون / إلغاء كتم صوت الميكروفون</string>
     <string name="call_toggle_camera">تشغيل الكاميرا / إيقاف الكاميرا</string>
     <string name="call_capture_view">التقاط صورة / لقطة شاشة</string>
-    <string name="call_control_on">تم تشغيل الضوء.</string>
-    <string name="call_control_off">تم إطفاء الضوء.</string>
     <string name="model_configuration">النماذج وتكوين مفتاح API</string>
     <string name="call_controls_linked">تتطابق إجراءات قارئ الشاشة على زر المزيد من عناصر التحكم في المكالمات مع القائمة المفتوحة بواسطة الزر</string>
     <string name="call_controls_edit">تحرير عناصر التحكم في المكالمات</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">ترتيب النموذج</string>
     <string name="order_info">تبدأ المحادثة بالنموذج الأول في القائمة. إذا فشل اتصال واجهة برمجة التطبيقات (API)، فسيقوم Proactivview بتجربة النموذج التالي، ثم يستمر في أسفل القائمة. يتم تخطي النماذج التي لا تحتوي على بيانات اعتماد.</string>
-    <string name="order_keys">استخدم Shift+Up أو Shift+Down لتحريك النموذج المحدد.</string>
     <string name="move_up">تحرك للأعلى</string>
     <string name="move_down">تحرك للأسفل</string>
     <string name="home_tab">بيت</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">أثناء المكالمة، يتلقى نموذج الذكاء الاصطناعي المحدد الصور من نظارتك. إذا فقدت الاتصال، فقد يستخدم التطبيق كاميرا الهاتف.</string>
     <string name="rayban_active">كاميرا نظارة راي بان</string>
     <string name="rayban_fallback">فقدت نظارات الفيديو. استخدام كاميرا الهاتف.</string>
-    <string name="rayban_connect_first">اتصل بـ Meta أولاً.</string>
     <string name="rayban_denied">لم يمنح Meta AI إمكانية الوصول إلى كاميرا النظارات.</string>
-    <string name="rayban_retry">اسمح بالوصول إلى كاميرا النظارات وحاول مرة أخرى.</string>
     <string name="rayban_failed">لا يمكن الاتصال بالنظارات. تحقق من Meta AI وحاول مرة أخرى.</string>
     <string name="rayban_unavailable">لا يوجد فيديو من النظارة أو كاميرا الهاتف.</string>
     <string name="rayban_bluetooth">السماح بالوصول إلى الأجهزة القريبة لتوصيل نظارتك.</string>
     <string name="call_switch_camera">تبديل الكاميرا</string>
     <string name="call_toggle_transcript">تبديل النص المباشر</string>
+    <string name="show_call_tabs">إظهار علامات التبويب أثناء المحادثة</string>
+    <string name="show_call_tabs_info">عند الانتقال إلى علامة تبويب أخرى، تتوقف المحادثة مؤقتًا بشكل تلقائي. وتُستأنف عند العودة إلى الصفحة الرئيسية.</string>
+    <string name="call_state_paused">تم إيقاف المحادثة مؤقتًا</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s، %2$s</string>
 </resources>

@@ -139,6 +139,9 @@
 "call.microphone_permission_error" = "在“设置”中允许访问麦克风以开始对话。";
 "call.media_resumed" = "正在恢复。";
 "call.media_paused" = "麦克风、视频和灯关闭。助理将完成当前的回复，然后保持安静。";
+"call.state_paused" = "对话已暂停";
+"settings.show_call_tabs" = "对话时显示标签页";
+"settings.show_call_tabs_info" = "切换到其他标签页时，对话会自动暂停。返回首页后，对话会继续。";
 "call.default_name" = "对话";
 "call.state_failed" = "错误: %@";
 "settings.about_section" = "关于";

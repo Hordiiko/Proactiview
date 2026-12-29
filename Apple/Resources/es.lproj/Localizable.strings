@@ -139,6 +139,9 @@
 "call.microphone_permission_error" = "Permita el acceso al micrófono en Configuración para iniciar una conversación.";
 "call.media_resumed" = "Reanudando.";
 "call.media_paused" = "Micrófono, vídeo y luces apagadas. El asistente finalizará su respuesta actual y luego permanecerá en silencio.";
+"call.state_paused" = "Conversación en pausa";
+"settings.show_call_tabs" = "Mostrar pestañas durante la conversación";
+"settings.show_call_tabs_info" = "Al cambiar de pestaña, la conversación se pausa automáticamente. Se reanuda al volver a Inicio.";
 "call.default_name" = "Conversación";
 "call.state_failed" = "Error: %@";
 "settings.about_section" = "Acerca de la app";

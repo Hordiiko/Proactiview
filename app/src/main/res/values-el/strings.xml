@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Μιλήστε ζωντανά με έναν βοηθό και ακούστε περιγραφές για όσα βλέπει η κάμερα. Ανάλογα με το μοντέλο, μπορείτε επίσης να ακούσετε για σημαντικές αλλαγές χωρίς να ρωτήσετε.</string>
     <string name="start_call">Ξεκινήστε τη συνομιλία</string>
     <string name="shortcut_short">Ξεκινήστε τη συνομιλία</string>
     <string name="settings">Ρυθμίσεις</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Ο κατάλογος δεν έχει φωνές με ετικέτα για τη γλώσσα σας. Διατίθενται τυπικές φωνές.</string>
     <string name="voice_catalog_error">Δεν ήταν δυνατή η φόρτωση του φωνητικού καταλόγου. Διατίθενται τυπικές φωνές.</string>
     <string name="voice_sample_text">Γειά σου. Έτσι ακούγεται η φωνή μου στο Proactiview.</string>
-    <string name="settings_unsaved">Αποθήκευση αλλαγών στις ρυθμίσεις;</string>
-    <string name="settings_discard">Απόρριψη αλλαγών</string>
     <string name="shake_enabled">Κουνήστε χειρονομία κατά τη διάρκεια των κλήσεων</string>
     <string name="shake_sensitivity">Κουνήστε την ευαισθησία</string>
     <string name="shake_sensitivity_low">Χαμηλός</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Ανοίξτε τις εικόνες που τραβήξατε</string>
     <string name="capture_change">Αλλαγή φακέλου λήψης</string>
     <string name="capture_default">Χρησιμοποιήστε τον προεπιλεγμένο φάκελο λήψης</string>
-    <string name="capture_folder_selected">Επιλέχθηκε ο φάκελος. Αποθήκευση για εφαρμογή.</string>
     <string name="capture_folder_error">Δεν ήταν δυνατό το άνοιγμα ή η αλλαγή του φακέλου λήψης.</string>
     <string name="capture_photo_kind">φωτογραφία</string>
     <string name="capture_screen_kind">στιγμιότυπο οθόνης</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Δεν ήταν δυνατή η κοινή χρήση της οθόνης.</string>
     <string name="capture_friendly_names">Χρησιμοποιήστε φιλικά ονόματα για φωτογραφίες και στιγμιότυπα οθόνης</string>
     <string name="capture_date_name">Συμπεριλάβετε την ημερομηνία και την ώρα στα ονόματα λήψης</string>
-    <string name="update_open_error">Δεν ήταν δυνατό το άνοιγμα της ληφθείσας ενημέρωσης.</string>
     <string name="capture_path">Λήψη φακέλου\n%1$s</string>
     <string name="call_option_unavailable">Αυτή η ενέργεια δεν είναι διαθέσιμη αυτήν τη στιγμή.</string>
     <string name="close">Κοντά</string>
-    <string name="update_ready">Η ενημέρωση %1$s είναι έτοιμη. Ανοίξτε την ενημέρωση</string>
-    <string name="update_install_permission">Επιτρέψτε στο Proactiview να εγκαταστήσει εφαρμογές από αυτήν την πηγή και, στη συνέχεια, ανοίξτε ξανά την ενημέρωση.</string>
     <string name="flashlight_toggle">Εναλλαγή φακού</string>
     <string name="screen_share_toggle">Εναλλαγή κοινής χρήσης οθόνης</string>
     <string name="report_response">Αναφορά απάντησης</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Δεν ήταν δυνατή η αποστολή της αναφοράς. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά.</string>
     <string name="report_unavailable">Η αναφορά δεν είναι προσωρινά διαθέσιμη σε αυτήν την έκδοση.</string>
     <string name="report_reason_required">Επιλέξτε έναν λόγο.</string>
-    <string name="live_model">Μοντέλο ζωντανής συνομιλίας</string>
     <string name="switch_model">Αλλαγή μοντέλου</string>
     <string name="model_switched">Το μοντέλο άλλαξε</string>
     <string name="allow_openai_search">Να επιτρέπεται η αναζήτηση ιστού</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Σίγαση μικροφώνου / Κατάργηση σίγασης μικροφώνου</string>
     <string name="call_toggle_camera">Ενεργοποιήστε την κάμερα / Απενεργοποιήστε την κάμερα</string>
     <string name="call_capture_view">Τραβήξτε φωτογραφία / στιγμιότυπο οθόνης</string>
-    <string name="call_control_on">Επί</string>
-    <string name="call_control_off">Μακριά από</string>
     <string name="model_configuration">Μοντέλα και διαμόρφωση κλειδιού API</string>
     <string name="call_controls_linked">Οι ενέργειες του προγράμματος ανάγνωσης οθόνης στο κουμπί Περισσότερα στοιχεία ελέγχου κλήσεων αντιστοιχούν στο μενού που ανοίγει από το κουμπί</string>
     <string name="call_controls_edit">Επεξεργασία στοιχείων ελέγχου κλήσεων</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Παραγγελία μοντέλου</string>
     <string name="order_info">Η συζήτηση ξεκινά με το πρώτο μοντέλο της λίστας. Εάν η σύνδεση API αποτύχει, το Proactiview δοκιμάζει το επόμενο μοντέλο και, στη συνέχεια, συνεχίζει στη λίστα. Τα μοντέλα χωρίς διαπιστευτήρια παραλείπονται.</string>
-    <string name="order_keys">Χρησιμοποιήστε Shift+Up ή Shift+Down για να μετακινήσετε το επιλεγμένο μοντέλο.</string>
     <string name="move_up">Μετακινηθείτε προς τα πάνω</string>
     <string name="move_down">Μετακίνηση προς τα κάτω</string>
     <string name="home_tab">Σπίτι</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Κατά τη διάρκεια μιας κλήσης, το επιλεγμένο μοντέλο AI λαμβάνει εικόνες από τα γυαλιά σας. Εάν χάσετε τη σύνδεση, η εφαρμογή μπορεί να χρησιμοποιήσει την κάμερα του τηλεφώνου.</string>
     <string name="rayban_active">Κάμερα γυαλιών Ray-Ban</string>
     <string name="rayban_fallback">Το βίντεο με τα γυαλιά χάθηκε. Χρήση της κάμερας του τηλεφώνου.</string>
-    <string name="rayban_connect_first">Συνδεθείτε πρώτα στο Meta.</string>
     <string name="rayban_denied">Η Meta AI δεν παραχώρησε πρόσβαση στην κάμερα των γυαλιών.</string>
-    <string name="rayban_retry">Επιτρέψτε την πρόσβαση στην κάμερα των γυαλιών και δοκιμάστε ξανά.</string>
     <string name="rayban_failed">Δεν ήταν δυνατή η σύνδεση με τα γυαλιά. Ελέγξτε το Meta AI και δοκιμάστε ξανά.</string>
     <string name="rayban_unavailable">Κανένα βίντεο από τα γυαλιά ή την κάμερα του τηλεφώνου.</string>
     <string name="rayban_bluetooth">Επιτρέψτε την πρόσβαση σε κοντινές συσκευές για τη σύνδεση των γυαλιών σας.</string>
     <string name="call_switch_camera">Εναλλαγή κάμερας</string>
     <string name="call_toggle_transcript">Εναλλαγή ζωντανής μεταγραφής</string>
+    <string name="show_call_tabs">Εμφάνιση καρτελών κατά τη συνομιλία</string>
+    <string name="show_call_tabs_info">Η μετάβαση σε άλλη καρτέλα διακόπτει προσωρινά τη συνομιλία. Η συνομιλία συνεχίζεται αυτόματα όταν επιστρέφετε στην αρχική σελίδα.</string>
+    <string name="call_state_paused">Η συνομιλία τέθηκε σε παύση</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

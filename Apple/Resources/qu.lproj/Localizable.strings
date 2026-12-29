@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Ajustes nisqapi micrófono nisqaman yaykuyta saqiy rimayta qallarinanpaq.";
 "call.media_resumed" = "Wakmanta qallarispa.";
 "call.media_paused" = "Micrófono, video hinaspa llimpikuna wañusqa. Yanapakuqmi kunan kutichiyninta tukunqa, chaymantataq upallalla kanqa.";
+"call.state_paused" = "Rimanakuyqa huk ratulla sayasqa";
+"settings.show_call_tabs" = "Rimanakushaspa tablata rikuchiy";
+"settings.show_call_tabs_info" = "Huk tablaman riptikiqa rimanakuy kikinmanta ratulla sayan. Qallariy rap’iman kutiptikiqa rimanakuy qatillan.";
 "call.default_name" = "Rimanakuy";
 "call.state_failed" = "Pantasqa: %@";
 "call.screen_start" = "Pantalla primaria nisqa rakinakuy";

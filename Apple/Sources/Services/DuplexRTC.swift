@@ -20,6 +20,7 @@ final class DuplexRTC: NSObject, WKScriptMessageHandler, WKUIDelegate, WKNavigat
     private var setup: Task<Void, Never>?
     private var closed = false
     private var ready = false
+    private var pageLoaded = false
     private var enabled = false
     private var paused = false
     private var duplexTranscripts: [String: (model: Bool, text: String)] = [:]
@@ -119,7 +120,10 @@ final class DuplexRTC: NSObject, WKScriptMessageHandler, WKUIDelegate, WKNavigat
         guard !closed, message.frameInfo.isMainFrame, let value = message.body as? [String: Any],
               let kind = value["kind"] as? String else { return }
         switch kind {
-        case "loaded": post(["kind": "open"])
+        case "loaded":
+            pageLoaded = true
+            syncAudio()
+            post(["kind": "open"])
         case "offer":
             guard let sdp = value["sdp"] as? String else { return }
             setup = Task { [weak self] in await self?.negotiate(sdp) }
@@ -176,15 +180,20 @@ final class DuplexRTC: NSObject, WKScriptMessageHandler, WKUIDelegate, WKNavigat
     }
 
     func microphone(_ value: Bool) { enabled = value; syncAudio() }
-    func suspend(_ value: Bool) { paused = value; syncAudio() }
+    func suspendMedia() { paused = true; syncAudio() }
+    func resumeMedia(microphoneEnabled: Bool) {
+        enabled = microphoneEnabled
+        paused = false
+        syncAudio()
+    }
     func setReplyPaused(_ paused: Bool) {
         if ready { post(["kind": "reply-pause", "paused": paused]) }
     }
     private func syncAudio() {
-        if ready { post(["kind": "audio", "enabled": enabled, "paused": paused]) }
+        if pageLoaded && !closed { post(["kind": "audio", "enabled": enabled, "paused": paused]) }
     }
     func video(_ data: Data) {
-        if ready { post(["kind": "frame", "data": data.base64EncodedString()]) }
+        if ready && !paused { post(["kind": "frame", "data": data.base64EncodedString()]) }
     }
     func stopVideo() { if ready { post(["kind": "stopVideo"]) } }
     func send(_ data: Data) throws {

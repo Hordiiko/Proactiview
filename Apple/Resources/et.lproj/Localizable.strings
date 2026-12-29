@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Lubage vestluse alustamiseks seadetes juurdepääs mikrofonile.";
 "call.media_resumed" = "Jätkatakse.";
 "call.media_paused" = "Mikrofon, video ja tuled väljas. Assistent lõpetab oma praeguse vastuse ja jääb seejärel vaikseks.";
+"call.state_paused" = "Vestlus on peatatud";
+"settings.show_call_tabs" = "Näita vestluse ajal vahekaarte";
+"settings.show_call_tabs_info" = "Teisele vahekaardile minnes peatub vestlus automaatselt. Avalehele naastes vestlus jätkub.";
 "call.default_name" = "Vestlus";
 "call.state_failed" = "Viga: %@";
 "call.screen_start" = "Põhiekraani jagamine";

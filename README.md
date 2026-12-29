@@ -89,7 +89,9 @@ The data file is UTF-8 JSON, up to 32 MiB. Its top-level fields are `format` (`"
 
 ### Android
 
-Install JDK 17 and Android SDK 35. From the repository root, run `gradlew.bat :app:assembleDebug :app:lintDebug` on Windows or `./gradlew :app:assembleDebug :app:lintDebug` on macOS and Linux. The APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
+Use the JDK LTS version in [`.java-version`](.java-version) and install Android SDK Platform 37 with Build Tools 36.0.0. The Gradle wrapper verifies the distribution checksum. The Android Gradle plugin compiles Java and Kotlin for JVM 17.
+
+From the repository root, run `gradlew.bat :app:testDebugUnitTest :app:assembleDebug :app:lintDebug` on Windows or `./gradlew :app:testDebugUnitTest :app:assembleDebug :app:lintDebug` on macOS and Linux. The APK is written to `app/build/outputs/apk/debug/app-debug.apk`. The debug app installs alongside the Google Play app.
 
 ### Windows
 

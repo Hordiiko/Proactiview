@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Bisedo në kohë reale me një asistent dhe dëgjo përshkrime të asaj që sheh kamera. Në varësi të modelit, mund të dëgjoni edhe për ndryshime të rëndësishme pa pyetur.</string>
     <string name="start_call">Filloni bisedën</string>
     <string name="shortcut_short">Filloni bisedën</string>
     <string name="settings">Cilësimet</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Katalogu nuk ka zëra të etiketuar për gjuhën tuaj. Zërat standardë janë të disponueshëm.</string>
     <string name="voice_catalog_error">Katalogu i zërit nuk mund të ngarkohej. Zërat standardë janë të disponueshëm.</string>
     <string name="voice_sample_text">Pershendetje. Kështu tingëllon zëri im në Proactiview.</string>
-    <string name="settings_unsaved">Të ruhen ndryshimet në cilësime?</string>
-    <string name="settings_discard">Hiq ndryshimet</string>
     <string name="shake_enabled">Shkundni gjestin gjatë telefonatave</string>
     <string name="shake_sensitivity">Shkundni ndjeshmërinë</string>
     <string name="shake_sensitivity_low">E ulët</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Hapni imazhet e kapura</string>
     <string name="capture_change">Ndrysho dosjen e kapjes</string>
     <string name="capture_default">Përdorni dosjen e paracaktuar të kapjes</string>
-    <string name="capture_folder_selected">Dosja e zgjedhur. Ruaj për të aplikuar.</string>
     <string name="capture_folder_error">Dosja e fotografimit nuk mund të hapej ose ndryshohej.</string>
     <string name="capture_photo_kind">foto</string>
     <string name="capture_screen_kind">pamje nga ekrani</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Ekrani nuk mund të ndahej.</string>
     <string name="capture_friendly_names">Përdorni emra miqësorë për fotot dhe pamjet e ekranit</string>
     <string name="capture_date_name">Përfshi datën dhe orën në emrat e kapjes</string>
-    <string name="update_open_error">Përditësimi i shkarkuar nuk mund të hapej.</string>
     <string name="capture_path">Dosja e kapjes\n%1$s</string>
     <string name="call_option_unavailable">Ky veprim është i padisponueshëm për momentin.</string>
     <string name="close">Mbylle</string>
-    <string name="update_ready">Përditësimi %1$s është gati. Hap përditësimin</string>
-    <string name="update_install_permission">Lejo Proactiview të instalojë aplikacione nga ky burim, më pas hape përditësimin përsëri.</string>
     <string name="flashlight_toggle">Ndrysho elektrik dore</string>
     <string name="screen_share_toggle">Ndrysho ndarjen e ekranit</string>
     <string name="report_response">Raportoni përgjigjen</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Raporti nuk mund të dërgohej. Kontrollo lidhjen tënde dhe provo sërish.</string>
     <string name="report_unavailable">Raportimi është përkohësisht i padisponueshëm në këtë version.</string>
     <string name="report_reason_required">Zgjidhni një arsye.</string>
-    <string name="live_model">Modeli i bisedës në kohë reale</string>
     <string name="switch_model">Ndërro modelin</string>
     <string name="model_switched">Modeli u ndërrua</string>
     <string name="allow_openai_search">Lejo kërkimin në ueb</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Çaktivizo mikrofonin / Riaktivizo mikrofonin</string>
     <string name="call_toggle_camera">Aktivizo kamerën / Fike kamerën</string>
     <string name="call_capture_view">Bëj foto / pamje nga ekrani</string>
-    <string name="call_control_on">Aktiv</string>
-    <string name="call_control_off">Joaktiv</string>
     <string name="model_configuration">Modelet dhe konfigurimi i çelësit API</string>
     <string name="call_controls_linked">Veprimet e lexuesit të ekranit në butonin Më shumë kontrolle të thirrjeve përputhen me menynë e hapur nga butoni</string>
     <string name="call_controls_edit">Redakto kontrollet e thirrjeve</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Rendi model</string>
     <string name="order_info">Biseda nis me modelin e parë në listë. Nëse lidhja API dështon, Proactiview provon modelin tjetër dhe më pas vazhdon poshtë listës. Modelet pa kredenciale janë anashkaluar.</string>
-    <string name="order_keys">Përdorni Shift+Lart ose Shift+Down për të lëvizur modelin e zgjedhur.</string>
     <string name="move_up">Lëvizni lart</string>
     <string name="move_down">Lëvizni poshtë</string>
     <string name="home_tab">Shtëpi</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Gjatë një telefonate, modeli i zgjedhur i AI merr imazhe nga syzet tuaja. Nëse e humbet lidhjen, aplikacioni mund të përdorë kamerën e telefonit.</string>
     <string name="rayban_active">Kamera e syzeve Ray-Ban</string>
     <string name="rayban_fallback">Videoja e syzeve humbi. Duke përdorur kamerën e telefonit.</string>
-    <string name="rayban_connect_first">Lidhu me Meta fillimisht.</string>
     <string name="rayban_denied">Meta AI nuk dha akses në kamerën e syzeve.</string>
-    <string name="rayban_retry">Lejo qasjen te kamera e syzeve dhe provo sërish.</string>
     <string name="rayban_failed">Nuk mund të lidhej me syzet. Kontrolloni Meta AI dhe provoni përsëri.</string>
     <string name="rayban_unavailable">Asnjë video nga syzet apo kamera e telefonit.</string>
     <string name="rayban_bluetooth">Lejo qasjen në pajisjet në afërsi për të lidhur syzet.</string>
     <string name="call_switch_camera">Ndërro kamerën</string>
     <string name="call_toggle_transcript">Ndrysho transkriptin e drejtpërdrejtë</string>
+    <string name="show_call_tabs">Shfaq skedat gjatë bisedës</string>
+    <string name="show_call_tabs_info">Kur kaloni në një skedë tjetër, biseda ndalet përkohësisht në mënyrë automatike. Ajo vazhdon kur ktheheni te faqja kryesore.</string>
+    <string name="call_state_paused">Biseda është pezulluar përkohësisht</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

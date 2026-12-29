@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Whakaaetia te uru hopuoro ki Tautuhinga hei timata korero.";
 "call.media_resumed" = "Te whakaara ano.";
 "call.media_paused" = "Ko te hopuoro, te ataata me nga rama ka weto. Ka whakaoti te kaiawhina i tana whakautu o naianei, ka noho puku.";
+"call.state_paused" = "Kua whakatārewatia te kōrerorero";
+"settings.show_call_tabs" = "Whakaaturia ngā ripa i te wā e kōrero ana";
+"settings.show_call_tabs_info" = "Ka tū aunoa te kōrero mō tētahi wā ina huri koe ki ripa kē. Ka haere tonu ina hoki koe ki te whārangi kāinga.";
 "call.default_name" = "Kōrerorero";
 "call.state_failed" = "Hapa: %@";
 "call.screen_start" = "Tiria te mata tuatahi";

@@ -10,6 +10,7 @@ on:
       - "build.gradle"
       - "settings.gradle"
       - "gradle.properties"
+      - ".java-version"
       - "gradle/**"
       - "gradlew"
       - "gradlew.bat"
@@ -17,6 +18,7 @@ on:
       - ".github/localization-quality-baseline.json"
       - ".github/scripts/check_accessibility_contracts.py"
       - ".github/scripts/check_localizations.py"
+      - ".github/scripts/ensure_android_ndk.py"
       - ".github/scripts/release_notes.py"
       - ".github/google-play-release-notes-*.txt"
       - ".github/workflows/android-*.yml"
@@ -29,6 +31,7 @@ on:
       - "build.gradle"
       - "settings.gradle"
       - "gradle.properties"
+      - ".java-version"
       - "gradle/**"
       - "gradlew"
       - "gradlew.bat"
@@ -36,6 +39,7 @@ on:
       - ".github/localization-quality-baseline.json"
       - ".github/scripts/check_accessibility_contracts.py"
       - ".github/scripts/check_localizations.py"
+      - ".github/scripts/ensure_android_ndk.py"
       - ".github/scripts/release_notes.py"
       - ".github/google-play-release-notes-*.txt"
       - ".github/workflows/android-*.yml"
@@ -69,10 +73,14 @@ jobs:
         uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880
         with:
           distribution: temurin
-          java-version: "17"
+          java-version-file: .java-version
+          check-latest: true
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@0723195856401067f7a2779048b490ace7a47d7c
+
+      - name: Sprawdź narzędzia NDK
+        run: python3 .github/scripts/ensure_android_ndk.py
 
       - name: Verify Android
         run: ./gradlew testDebugUnitTest lintDebug assembleDebug lintRelease assembleRelease

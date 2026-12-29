@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Söhbətə başlamaq üçün Parametrlərdə mikrofona girişə icazə verin.";
 "call.media_resumed" = "Davam edilir.";
 "call.media_paused" = "Mikrofon, video və işıqlar sönür. Köməkçi cari cavabını bitirəcək, sonra susacaq.";
+"call.state_paused" = "Söhbət müvəqqəti dayandırılıb";
+"settings.show_call_tabs" = "Söhbət zamanı vərəqləri göstər";
+"settings.show_call_tabs_info" = "Başqa vərəqə keçəndə söhbət avtomatik dayandırılır. Əsas səhifəyə qayıdanda söhbət davam edir.";
 "call.default_name" = "Söhbət";
 "call.state_failed" = "Səhv: %@";
 "call.screen_start" = "Əsas ekranı paylaşın";

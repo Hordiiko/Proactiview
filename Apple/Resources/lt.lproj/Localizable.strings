@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Suteikite prieigą prie mikrofono nustatymuose, kad galėtumėte pradėti pokalbį.";
 "call.media_resumed" = "Tęsiama.";
 "call.media_paused" = "Mikrofonas, vaizdo įrašas ir lemputės išjungtos. Padėjėjas baigs dabartinį atsakymą, tada tylės.";
+"call.state_paused" = "Pokalbis pristabdytas";
+"settings.show_call_tabs" = "Rodyti korteles pokalbio metu";
+"settings.show_call_tabs_info" = "Perėjus į kitą kortelę pokalbis automatiškai pristabdomas. Grįžus į pradžios puslapį pokalbis tęsiamas.";
 "call.default_name" = "Pokalbis";
 "call.state_failed" = "Klaida: %@";
 "call.screen_start" = "Bendrinti pagrindinį ekraną";

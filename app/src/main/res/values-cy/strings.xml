@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Sgwrsiwch yn fyw â chynorthwyydd a gwrandewch ar ddisgrifiadau o\'r hyn y mae\'r camera\'n ei weld. Yn dibynnu ar y model, gallwch hefyd glywed am newidiadau pwysig heb ofyn.</string>
     <string name="start_call">Dechrau sgwrs</string>
     <string name="shortcut_short">Dechrau sgwrs</string>
     <string name="settings">Gosodiadau</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Nid oes gan y catalog leisiau wedi\'u tagio ar gyfer eich iaith. Mae lleisiau safonol ar gael.</string>
     <string name="voice_catalog_error">Methu llwytho\'r catalog llais. Mae lleisiau safonol ar gael.</string>
     <string name="voice_sample_text">Helo. Dyma sut mae fy llais yn swnio yn Proactiview.</string>
-    <string name="settings_unsaved">Cadw newidiadau i osodiadau?</string>
-    <string name="settings_discard">Gwaredu newidiadau</string>
     <string name="shake_enabled">Ysgwyd ystum yn ystod galwadau</string>
     <string name="shake_sensitivity">Ysgwyd sensitifrwydd</string>
     <string name="shake_sensitivity_low">Isel</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Agor lluniau wedi\'u dal</string>
     <string name="capture_change">Newid ffolder dal</string>
     <string name="capture_default">Defnyddiwch y ffolder dal rhagosodedig</string>
-    <string name="capture_folder_selected">Ffolder wedi\'i ddewis. Arbedwch i wneud cais.</string>
     <string name="capture_folder_error">Methu agor na newid y ffolder dal.</string>
     <string name="capture_photo_kind">llun</string>
     <string name="capture_screen_kind">sgrinlun</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Methu rhannu\'r sgrin.</string>
     <string name="capture_friendly_names">Defnyddiwch enwau cyfeillgar ar gyfer lluniau a sgrinluniau</string>
     <string name="capture_date_name">Cynhwyswch y dyddiad a\'r amser mewn enwau cipio</string>
-    <string name="update_open_error">Methu agor y diweddariad wedi\'i lawrlwytho.</string>
     <string name="capture_path">Cipio ffolder\n%1$s</string>
     <string name="call_option_unavailable">Nid yw\'r weithred hon ar gael ar hyn o bryd.</string>
     <string name="close">Cau</string>
-    <string name="update_ready">Diweddariad %1$s yn barod. Agor diweddariad</string>
-    <string name="update_install_permission">Caniatáu i Proactiview osod apps o\'r ffynhonnell hon, yna agorwch y diweddariad eto.</string>
     <string name="flashlight_toggle">Toggle flashlight</string>
     <string name="screen_share_toggle">Toglo rhannu sgrin</string>
     <string name="report_response">Adroddiad ymateb</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Nid oedd modd anfon yr adroddiad. Gwiriwch eich cysylltiad a rhowch gynnig arall arni.</string>
     <string name="report_unavailable">Nid yw adrodd ar gael dros dro yn yr adeilad hwn.</string>
     <string name="report_reason_required">Dewiswch reswm.</string>
-    <string name="live_model">Model sgwrs fyw</string>
     <string name="switch_model">Newid model</string>
     <string name="model_switched">Newidiwyd y model</string>
     <string name="allow_openai_search">Caniatáu chwiliad gwe</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Tewi meicroffon / Dad-dewi meicroffon</string>
     <string name="call_toggle_camera">Trowch y camera ymlaen / Trowch y camera i ffwrdd</string>
     <string name="call_capture_view">Tynnwch lun / sgrinlun</string>
-    <string name="call_control_on">Ar</string>
-    <string name="call_control_off">I ffwrdd</string>
     <string name="model_configuration">Modelau a chyfluniad allwedd API</string>
     <string name="call_controls_linked">Mae gweithredoedd darllenydd sgrin ar y botwm Mwy o reolaethau galwadau yn cyd-fynd â\'r ddewislen a agorir gan y botwm</string>
     <string name="call_controls_edit">Golygu rheolyddion galwadau</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Trefn enghreifftiol</string>
     <string name="order_info">Mae\'r sgwrs yn dechrau gyda\'r model cyntaf ar y rhestr. Os bydd y cysylltiad API yn methu, mae Proactiview yn rhoi cynnig ar y model nesaf, yna\'n parhau i lawr y rhestr. Mae modelau heb gymwysterau yn cael eu hanwybyddu.</string>
-    <string name="order_keys">Defnyddiwch Shift + Up neu Shift + Down i symud y model a ddewiswyd.</string>
     <string name="move_up">Symud i fyny</string>
     <string name="move_down">Symud i lawr</string>
     <string name="home_tab">Cartref</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Yn ystod galwad, mae\'r model AI a ddewiswyd yn derbyn delweddau o\'ch sbectol. Os byddwch chi\'n colli\'r cysylltiad, efallai y bydd yr ap yn defnyddio camera\'r ffôn.</string>
     <string name="rayban_active">Camera sbectol Ray-Ban</string>
     <string name="rayban_fallback">Fideo sbectol ar goll. Defnyddio camera ffôn.</string>
-    <string name="rayban_connect_first">Cysylltwch â Meta yn gyntaf.</string>
     <string name="rayban_denied">Ni roddodd Meta AI fynediad i\'r camera sbectol.</string>
-    <string name="rayban_retry">Caniatewch fynediad i\'r camera sbectol a rhowch gynnig arall arni.</string>
     <string name="rayban_failed">Methu cysylltu â\'r sbectol. Gwiriwch Meta AI a rhowch gynnig arall arni.</string>
     <string name="rayban_unavailable">Dim fideo o\'r sbectol na\'r camera ffôn.</string>
     <string name="rayban_bluetooth">Caniatáu mynediad i ddyfeisiau cyfagos i gysylltu eich sbectol.</string>
     <string name="call_switch_camera">Newid camera</string>
     <string name="call_toggle_transcript">Toglo trawsgrifiad byw</string>
+    <string name="show_call_tabs">Dangos tabiau yn ystod sgwrs</string>
+    <string name="show_call_tabs_info">Mae newid i dab arall yn oedi’r sgwrs yn awtomatig. Mae’r sgwrs yn ailddechrau pan fyddwch yn dychwelyd i’r hafan.</string>
+    <string name="call_state_paused">Sgwrs wedi’i seibio</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

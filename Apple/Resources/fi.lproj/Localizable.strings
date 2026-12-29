@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Aloita keskustelu sallimalla mikrofonin käyttö Asetuksissa.";
 "call.media_resumed" = "Jatketaan.";
 "call.media_paused" = "Mikrofoni, video ja valot pois päältä. Assistentti päättää nykyisen vastauksensa ja pysyy sitten hiljaa.";
+"call.state_paused" = "Keskustelu on tauolla";
+"settings.show_call_tabs" = "Näytä välilehdet keskustelun aikana";
+"settings.show_call_tabs_info" = "Toiselle välilehdelle siirtyminen keskeyttää keskustelun automaattisesti. Keskustelu jatkuu, kun palaat etusivulle.";
 "call.default_name" = "Keskustelu";
 "call.state_failed" = "Virhe: %@";
 "call.screen_start" = "Jaa ensisijainen näyttö";

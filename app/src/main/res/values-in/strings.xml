@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Ngobrol langsung dengan asisten dan dengarkan deskripsi yang dilihat kamera. Tergantung pada modelnya, Anda juga dapat mendengar perubahan penting tanpa bertanya.</string>
     <string name="start_call">Mulai percakapan</string>
     <string name="shortcut_short">Mulai percakapan</string>
     <string name="settings">Setelan</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Katalog tidak berisi suara berlabel bahasa Anda. Suara standar tersedia.</string>
     <string name="voice_catalog_error">Katalog suara tidak dapat dimuat. Suara standar tersedia.</string>
     <string name="voice_sample_text">Halo. Seperti inilah suara saya di Proactiview.</string>
-    <string name="settings_unsaved">Simpan perubahan setelan?</string>
-    <string name="settings_discard">Buang perubahan</string>
     <string name="shake_enabled">Gestur menggoyangkan ponsel saat panggilan</string>
     <string name="shake_sensitivity">Sensitivitas guncangan</string>
     <string name="shake_sensitivity_low">Rendah</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Buka gambar yang disimpan</string>
     <string name="capture_change">Ubah folder penyimpanan gambar</string>
     <string name="capture_default">Gunakan folder bawaan</string>
-    <string name="capture_folder_selected">Folder dipilih. Simpan setelan untuk menggunakannya.</string>
     <string name="capture_folder_error">Folder tidak dapat dibuka atau diubah.</string>
     <string name="capture_photo_kind">foto</string>
     <string name="capture_screen_kind">tangkapan layar</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Layar tidak dapat dibagikan.</string>
     <string name="capture_friendly_names">Gunakan nama deskriptif untuk foto dan tangkapan layar</string>
     <string name="capture_date_name">Cantumkan tanggal dan waktu dalam nama gambar</string>
-    <string name="update_open_error">Pembaruan yang diunduh tidak dapat dibuka.</string>
     <string name="capture_path">Folder penyimpanan\n%1$s</string>
     <string name="call_option_unavailable">Tindakan ini tidak tersedia saat ini.</string>
     <string name="close">Tutup</string>
-    <string name="update_ready">Pembaruan %1$s siap. Buka pembaruan</string>
-    <string name="update_install_permission">Izinkan Proactiview memasang aplikasi dari sumber ini, lalu buka pembaruan lagi.</string>
     <string name="flashlight_toggle">Aktifkan atau nonaktifkan senter</string>
     <string name="screen_share_toggle">Aktifkan atau nonaktifkan berbagi layar</string>
     <string name="report_response">Laporkan respons</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Laporan tidak dapat dikirim. Periksa koneksi dan coba lagi.</string>
     <string name="report_unavailable">Pelaporan sementara tidak tersedia dalam versi ini.</string>
     <string name="report_reason_required">Pilih alasan.</string>
-    <string name="live_model">Model percakapan langsung</string>
     <string name="switch_model">Ganti model</string>
     <string name="model_switched">Model telah diganti</string>
     <string name="allow_openai_search">Izinkan pencarian web</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Bisukan mikrofon / Aktifkan mikrofon</string>
     <string name="call_toggle_camera">Aktifkan kamera / Nonaktifkan kamera</string>
     <string name="call_capture_view">Ambil foto / tangkapan layar</string>
-    <string name="call_control_on">Lampu menyala.</string>
-    <string name="call_control_off">Lampu mati.</string>
     <string name="model_configuration">Model dan konfigurasi kunci API</string>
     <string name="call_controls_linked">Tindakan pembaca layar pada tombol Kontrol panggilan lainnya cocok dengan menu yang dibuka oleh tombol tersebut</string>
     <string name="call_controls_edit">Edit kontrol panggilan</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Pesanan model</string>
     <string name="order_info">Percakapan dimulai dengan model pertama dalam daftar. Jika koneksi API gagal, Proactiview mencoba model berikutnya, lalu melanjutkan ke bawah. Model tanpa kredensial dilewati.</string>
-    <string name="order_keys">Gunakan Shift+Up atau Shift+Down untuk memindahkan model yang dipilih.</string>
     <string name="move_up">Naik</string>
     <string name="move_down">Pindah ke bawah</string>
     <string name="home_tab">Rumah</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Selama panggilan, model AI yang dipilih menerima gambar dari kacamata Anda. Jika Anda kehilangan koneksi, aplikasi mungkin menggunakan kamera ponsel.</string>
     <string name="rayban_active">Kamera kacamata Ray-Ban</string>
     <string name="rayban_fallback">Video kacamata hilang. Menggunakan kamera ponsel.</string>
-    <string name="rayban_connect_first">Hubungkan ke Meta terlebih dahulu.</string>
     <string name="rayban_denied">Meta AI tidak memberikan akses ke kamera kacamata.</string>
-    <string name="rayban_retry">Izinkan akses ke kamera kacamata dan coba lagi.</string>
     <string name="rayban_failed">Tidak dapat terhubung ke kacamata. Periksa Meta AI dan coba lagi.</string>
     <string name="rayban_unavailable">Tidak ada video dari kacamata atau kamera ponsel.</string>
     <string name="rayban_bluetooth">Izinkan akses ke perangkat terdekat untuk menyambungkan kacamata Anda.</string>
     <string name="call_switch_camera">Ganti kamera</string>
     <string name="call_toggle_transcript">Alihkan transkrip langsung</string>
+    <string name="show_call_tabs">Tampilkan tab selama percakapan</string>
+    <string name="show_call_tabs_info">Percakapan otomatis dijeda saat Anda beralih ke tab lain. Percakapan dilanjutkan saat Anda kembali ke Beranda.</string>
+    <string name="call_state_paused">Percakapan dijeda</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

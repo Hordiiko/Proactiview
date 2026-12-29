@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Vestle reaalajas abilisega ja kuula, mida kaamera näeb. Olenevalt mudelist saad olulistest muudatustest kuulda ka küsimata.</string>
     <string name="start_call">Alusta vestlust</string>
     <string name="shortcut_short">Alusta vestlust</string>
     <string name="settings">Seaded</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Kataloogis pole teie keele jaoks märgistatud hääli. Saadaval on standardhääled.</string>
     <string name="voice_catalog_error">Häälkataloogi ei saanud laadida. Saadaval on standardhääled.</string>
     <string name="voice_sample_text">Tere. Nii kõlab minu hääl Proactiview-s.</string>
-    <string name="settings_unsaved">Kas salvestada seadete muudatused?</string>
-    <string name="settings_discard">Loobu muudatustest</string>
     <string name="shake_enabled">Kõne ajal raputusžest</string>
     <string name="shake_sensitivity">Raputamise tundlikkus</string>
     <string name="shake_sensitivity_low">Madal</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Avage jäädvustatud pildid</string>
     <string name="capture_change">Muuda pildistamiskausta</string>
     <string name="capture_default">Kasutage pildistamise vaikekausta</string>
-    <string name="capture_folder_selected">Kaust valitud. Kandideerimiseks salvestage.</string>
     <string name="capture_folder_error">Jäädvustamiskausta ei saanud avada ega muuta.</string>
     <string name="capture_photo_kind">foto</string>
     <string name="capture_screen_kind">ekraanipilt</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Ekraani ei saanud jagada.</string>
     <string name="capture_friendly_names">Kasutage fotode ja ekraanipiltide jaoks sõbralikke nimesid</string>
     <string name="capture_date_name">Kaasake pildistamise nimedesse kuupäev ja kellaaeg</string>
-    <string name="update_open_error">Allalaaditud värskendust ei saanud avada.</string>
     <string name="capture_path">Pildista kaust\n%1$s</string>
     <string name="call_option_unavailable">See toiming pole praegu saadaval.</string>
     <string name="close">Sule</string>
-    <string name="update_ready">Värskendus %1$s on valmis. Ava värskendus</string>
-    <string name="update_install_permission">Lubage Proactiview-l sellest allikast rakendusi installida, seejärel avage värskendus uuesti.</string>
     <string name="flashlight_toggle">Taskulambi sisse- ja väljalülitamine</string>
     <string name="screen_share_toggle">Ekraani jagamise sisse- ja väljalülitamine</string>
     <string name="report_response">Teata vastusest</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Aruannet ei saanud saata. Kontrollige ühendust ja proovige uuesti.</string>
     <string name="report_unavailable">Aruandlus pole selles järgus ajutiselt saadaval.</string>
     <string name="report_reason_required">Valige põhjus.</string>
-    <string name="live_model">Reaalajas vestluse mudel</string>
     <string name="switch_model">Vaheta mudelit</string>
     <string name="model_switched">Mudel vahetatud</string>
     <string name="allow_openai_search">Luba veebiotsing</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Mikrofoni vaigistamine / Tühista mikrofoni vaigistus</string>
     <string name="call_toggle_camera">Lülitage kaamera sisse / Lülitage kaamera välja</string>
     <string name="call_capture_view">Pildistage / ekraanipilt</string>
-    <string name="call_control_on">Sees</string>
-    <string name="call_control_off">Väljas</string>
     <string name="model_configuration">Mudelid ja API võtme konfiguratsioon</string>
     <string name="call_controls_linked">Ekraanilugeja toimingud nupul Rohkem kõne juhtelemente vastavad nupuga avatud menüüle</string>
     <string name="call_controls_edit">Muutke kõne juhtelemente</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Mudeli tellimus</string>
     <string name="order_info">Vestlus algab loendis esimese mudeliga. Kui API-ühendus ebaõnnestub, proovib Proactiview järgmist mudelit ja jätkab seejärel loendis allapoole. Mandaatideta mudelid jäetakse vahele.</string>
-    <string name="order_keys">Valitud mudeli liigutamiseks kasutage klahvikombinatsiooni Shift+Up või Shift+Down.</string>
     <string name="move_up">Liigu üles</string>
     <string name="move_down">Liigu alla</string>
     <string name="home_tab">Kodu</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Kõne ajal saab valitud tehisintellekti mudel teie prillidelt pilte. Kui ühendus katkeb, võib rakendus kasutada telefoni kaamerat.</string>
     <string name="rayban_active">Ray-Bani prillide kaamera</string>
     <string name="rayban_fallback">Prillide video on kadunud. Telefoni kaamera kasutamine.</string>
-    <string name="rayban_connect_first">Ühendage kõigepealt Metaga.</string>
     <string name="rayban_denied">Meta AI ei andnud juurdepääsu prillide kaamerale.</string>
-    <string name="rayban_retry">Lubage juurdepääs prillide kaamerale ja proovige uuesti.</string>
     <string name="rayban_failed">Prillidega ei saanud ühendust. Kontrollige Meta AI-d ja proovige uuesti.</string>
     <string name="rayban_unavailable">Ei prillidest ega telefonikaamerast videot.</string>
     <string name="rayban_bluetooth">Lubage prillide ühendamiseks juurdepääs lähedal asuvatele seadmetele.</string>
     <string name="call_switch_camera">Vaheta kaamerat</string>
     <string name="call_toggle_transcript">Lülitage reaalajas transkriptsioon sisse/välja</string>
+    <string name="show_call_tabs">Näita vestluse ajal vahekaarte</string>
+    <string name="show_call_tabs_info">Teisele vahekaardile minnes peatub vestlus automaatselt. Avalehele naastes vestlus jätkub.</string>
+    <string name="call_state_paused">Vestlus on peatatud</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

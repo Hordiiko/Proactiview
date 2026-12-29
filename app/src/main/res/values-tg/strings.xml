@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Бо ёрдамчӣ мустақим суҳбат кунед ва шарҳи он чизеро, ки камера мебинад, гӯш кунед. Вобаста аз модел, шумо инчунин метавонед дар бораи тағироти муҳим бидуни дархост бишнавед.</string>
     <string name="start_call">Сӯҳбатро оғоз кунед</string>
     <string name="shortcut_short">Сӯҳбатро оғоз кунед</string>
     <string name="settings">Танзимотҳо</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Дар феҳрист ягон овозе барои забони шумо нишон дода нашудааст. Овозҳои стандартӣ мавҷуданд.</string>
     <string name="voice_catalog_error">Каталоги овозиро бор карда натавонист. Овозҳои стандартӣ мавҷуданд.</string>
     <string name="voice_sample_text">Салом. Дар Proactiview овози ман хамин тавр садо медихад.</string>
-    <string name="settings_unsaved">Тағиротро дар танзимот захира кунед?</string>
-    <string name="settings_discard">Тағиротро партоед</string>
     <string name="shake_enabled">Ҳангоми занг задан имову ишора</string>
     <string name="shake_sensitivity">Ҳассосияти ларзиш</string>
     <string name="shake_sensitivity_low">Кам</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Тасвирҳои гирифташударо кушоед</string>
     <string name="capture_change">Папкаи сабтро тағир диҳед</string>
     <string name="capture_default">Папкаи сабти пешфарзро истифода баред</string>
-    <string name="capture_folder_selected">Папка интихоб шуд. Барои муроҷиат кардан захира кунед.</string>
     <string name="capture_folder_error">Папкаи сабтро кушодан ё тағир додан муяссар нашуд.</string>
     <string name="capture_photo_kind">сурат</string>
     <string name="capture_screen_kind">скриншот</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Экранро мубодила карда натавонист.</string>
     <string name="capture_friendly_names">Барои аксҳо ва скриншотҳо номҳои дӯстона истифода баред</string>
     <string name="capture_date_name">Сана ва вақтро дар номҳои сабт дохил кунед</string>
-    <string name="update_open_error">Навсозии зеркашидаро кушода натавонист.</string>
     <string name="capture_path">Гирифтани папка\n%1$s</string>
     <string name="call_option_unavailable">Ин амал ҳоло дастнорас аст.</string>
     <string name="close">Пӯшед</string>
-    <string name="update_ready">Навсозии %1$s омода аст. Навсозии кушода</string>
-    <string name="update_install_permission">Ба Proactiview иҷозат диҳед, ки барномаҳоро аз ин манбаъ насб кунад ва баъд навсозиро дубора кушоед.</string>
     <string name="flashlight_toggle">Дурахшро иваз кунед</string>
     <string name="screen_share_toggle">Гузаронидани мубодилаи экран</string>
     <string name="report_response">Ҷавобро гузориш диҳед</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Ҳисобот фиристода нашуд. Пайвасти худро санҷед ва бори дигар кӯшиш кунед.</string>
     <string name="report_unavailable">Ҳисобот дар ин сохтмон муваққатан дастнорас аст.</string>
     <string name="report_reason_required">Сабаберо интихоб кунед.</string>
-    <string name="live_model">Модели гуфтугӯи зинда</string>
     <string name="switch_model">Иваз кардани модел</string>
     <string name="model_switched">Модел иваз шуд</string>
     <string name="allow_openai_search">Ҷустуҷӯи вебро иҷозат диҳед</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Микрофонро хомӯш кунед / Микрофонро аз нав фаъол кунед</string>
     <string name="call_toggle_camera">Камераро фаъол кунед / Камераро хомӯш кунед</string>
     <string name="call_capture_view">Сурат гиред / скриншот</string>
-    <string name="call_control_on">Фаъол</string>
-    <string name="call_control_off">Хомӯш</string>
     <string name="model_configuration">Моделҳо ва конфигуратсияи калиди API</string>
     <string name="call_controls_linked">Амалҳои экрани хонанда дар тугмаи Идоракунии зангҳои бештар ба менюи кушодаи тугма мувофиқат мекунанд</string>
     <string name="call_controls_edit">Идоракунии зангҳоро таҳрир кунед</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Тартиби намунавӣ</string>
     <string name="order_info">Суҳбат аз модели аввалини рӯйхат оғоз мешавад. Агар пайвасти API ноком шавад, Proactiview модели навбатиро месанҷад ва сипас дар рӯйхат идома медиҳад. Моделҳои бидуни эътимоднома гузаронида мешаванд.</string>
-    <string name="order_keys">Барои интиқол додани модели интихобшуда Shift+Up ё Shift+Down-ро истифода баред.</string>
     <string name="move_up">Ба боло ҳаракат кунед</string>
     <string name="move_down">Ба поён ҳаракат кунед</string>
     <string name="home_tab">Хона</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Ҳангоми занг, модели интихобшудаи AI тасвирҳоро аз айнаки шумо қабул мекунад. Агар шумо пайвастро гум кунед, барнома метавонад камераи телефонро истифода барад.</string>
     <string name="rayban_active">Камераи айнаки Ray-Ban</string>
     <string name="rayban_fallback">Видеои айнак гум шуд. Истифодаи камераи телефон.</string>
-    <string name="rayban_connect_first">Аввал ба Meta пайваст шавед.</string>
     <string name="rayban_denied">Meta AI дастрасӣ ба камераи айнакро надодааст.</string>
-    <string name="rayban_retry">Ба дастрасӣ ба камераи айнак иҷозат диҳед ва дубора кӯшиш кунед.</string>
     <string name="rayban_failed">Ба айнак пайваст шуда натавонист. Meta AI-ро санҷед ва бори дигар кӯшиш кунед.</string>
     <string name="rayban_unavailable">Видео аз айнак ё камераи телефон нест.</string>
     <string name="rayban_bluetooth">Барои пайваст кардани айнакҳои худ дастрасӣ ба дастгоҳҳои наздикро иҷозат диҳед.</string>
     <string name="call_switch_camera">Камераро иваз кунед</string>
     <string name="call_toggle_transcript">Гузаронидани транскрипти зинда</string>
+    <string name="show_call_tabs">Намоиши варақаҳо ҳангоми суҳбат</string>
+    <string name="show_call_tabs_info">Ҳангоми гузариш ба варақаи дигар суҳбат худкор таваққуф мекунад. Вақте ки ба саҳифаи асосӣ бармегардед, суҳбат идома меёбад.</string>
+    <string name="call_state_paused">Суҳбат муваққатан боздошта шуд</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

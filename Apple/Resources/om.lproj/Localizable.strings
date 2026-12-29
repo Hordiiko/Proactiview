@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Haasaa jalqabuuf Sajoo keessatti maaykiroofoonii akka fayyadamu hayyami.";
 "call.media_resumed" = "Irra deebiin jalqabuu.";
 "call.media_paused" = "Maaykiroofoonii, viidiyoo fi ibsaa dhaamsa. Gargaaraan deebii amma kenne ni xumura, sana booda callisa.";
+"call.state_paused" = "Mariin yeroo muraasaaf dhaabbateera";
+"settings.show_call_tabs" = "Yeroo haasawaatti caancaloota agarsiisi";
+"settings.show_call_tabs_info" = "Yeroo gara caancala biraatti ceetu haasawni ofumaan yeroo muraasaaf dhaabata. Gara fuula jalqabaatti yeroo deebitu itti fufa.";
 "call.default_name" = "Haasaa";
 "call.state_failed" = "Dogoggora: %@";
 "call.screen_start" = "Share jalqabaa iskiriinii";

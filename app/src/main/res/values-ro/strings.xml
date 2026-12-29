@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Vorbește în timp real cu un asistent și ascultă descrieri ale lucrurilor pe care le vede camera. În funcție de model, puteți auzi și despre schimbări importante fără să întrebați.</string>
     <string name="start_call">Începe conversația</string>
     <string name="shortcut_short">Începe conversația</string>
     <string name="settings">Setări</string>
@@ -48,9 +47,9 @@
     <string name="save">Salva</string>
     <string name="history_error">Aplicația nu a putut accesa istoricul conversațiilor.</string>
     <string name="call_heading">Conversație live</string>
-    <string name="call_connecting">Se conectează la model...</string>
+    <string name="call_connecting">Se conectează la model…</string>
     <string name="call_connected">Conectat la model.</string>
-    <string name="call_reconnecting">Reconectarea la model...</string>
+    <string name="call_reconnecting">Reconectarea la model…</string>
     <string name="call_end">Încheiați conversația</string>
     <string name="call_ended">Conversația s-a încheiat.</string>
     <string name="call_background_notification">Conversația continuă în fundal</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Catalogul nu are voci etichetate pentru limba dvs. Sunt disponibile voci standard.</string>
     <string name="voice_catalog_error">Nu s-a putut încărca catalogul vocal. Sunt disponibile voci standard.</string>
     <string name="voice_sample_text">Buna ziua. Așa sună vocea mea în Proactiview.</string>
-    <string name="settings_unsaved">Salvați modificările la setări?</string>
-    <string name="settings_discard">Renunțați la modificări</string>
     <string name="shake_enabled">Agitați gestul în timpul apelurilor</string>
     <string name="shake_sensitivity">Agitați sensibilitatea</string>
     <string name="shake_sensitivity_low">Scăzut</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Deschideți imaginile capturate</string>
     <string name="capture_change">Schimbați folderul de captură</string>
     <string name="capture_default">Utilizați folderul de captură implicit</string>
-    <string name="capture_folder_selected">Dosar selectat. Salvează pentru a aplica.</string>
     <string name="capture_folder_error">Nu s-a putut deschide sau modifica folderul de captură.</string>
     <string name="capture_photo_kind">fotografie</string>
     <string name="capture_screen_kind">captură de ecran</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Nu s-a putut partaja ecranul.</string>
     <string name="capture_friendly_names">Folosiți nume prietenoase pentru fotografii și capturi de ecran</string>
     <string name="capture_date_name">Includeți data și ora în numele capturii</string>
-    <string name="update_open_error">Actualizarea descărcată nu a putut fi deschisă.</string>
     <string name="capture_path">Dosarul de captură\n%1$s</string>
     <string name="call_option_unavailable">Această acțiune nu este disponibilă momentan.</string>
     <string name="close">Aproape</string>
-    <string name="update_ready">Actualizarea %1$s este gata. Deschideți actualizarea</string>
-    <string name="update_install_permission">Permiteți lui Proactiview să instaleze aplicații din această sursă, apoi deschideți din nou actualizarea.</string>
     <string name="flashlight_toggle">Comutați lanterna</string>
     <string name="screen_share_toggle">Comutați partajarea ecranului</string>
     <string name="report_response">Raportați răspunsul</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">Altele</string>
     <string name="report_comment">Comentariu optional</string>
     <string name="report_send">Trimite raport</string>
-    <string name="report_sending">Se trimite raportul...</string>
+    <string name="report_sending">Se trimite raportul…</string>
     <string name="report_sent">Raport trimis. Multumesc.</string>
     <string name="report_error">Raportul nu a putut fi trimis. Verificați conexiunea și încercați din nou.</string>
     <string name="report_unavailable">Raportarea este temporar indisponibilă în această versiune.</string>
     <string name="report_reason_required">Alege un motiv.</string>
-    <string name="live_model">Model pentru conversații în direct</string>
     <string name="switch_model">Schimbă modelul</string>
     <string name="model_switched">Modelul a fost schimbat</string>
     <string name="allow_openai_search">Permite căutarea pe web</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Dezactivați microfonul / Activați microfonul</string>
     <string name="call_toggle_camera">Porniți camera / Opriți camera</string>
     <string name="call_capture_view">Faceți o fotografie / captură de ecran</string>
-    <string name="call_control_on">Pe</string>
-    <string name="call_control_off">Oprit</string>
     <string name="model_configuration">Modele și configurație cheie API</string>
     <string name="call_controls_linked">Acțiunile cititorului de ecran de pe butonul Mai multe comenzi pentru apeluri se potrivesc cu meniul deschis de butonul</string>
     <string name="call_controls_edit">Editați comenzile pentru apeluri</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Comanda model</string>
     <string name="order_info">Conversația începe cu primul model de pe listă. Dacă conexiunea API eșuează, Proactiview încearcă următorul model, apoi continuă în jos în listă. Modelele fără acreditări sunt ignorate.</string>
-    <string name="order_keys">Folosiți Shift+Sus sau Shift+Down pentru a muta modelul selectat.</string>
     <string name="move_up">Mișcă-te în sus</string>
     <string name="move_down">Deplasați-vă în jos</string>
     <string name="home_tab">Acasă</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">În timpul unui apel, modelul AI selectat primește imagini de la ochelarii tăi. Dacă pierdeți conexiunea, aplicația poate folosi camera telefonului.</string>
     <string name="rayban_active">Cameră cu ochelari Ray-Ban</string>
     <string name="rayban_fallback">Ochelari video pierdut. Folosind camera telefonului.</string>
-    <string name="rayban_connect_first">Conectați-vă mai întâi la Meta.</string>
     <string name="rayban_denied">Meta AI nu a permis accesul la camera ochelarilor.</string>
-    <string name="rayban_retry">Permiteți accesul la camera pentru ochelari și încercați din nou.</string>
     <string name="rayban_failed">Nu s-a putut conecta la ochelari. Verificați Meta AI și încercați din nou.</string>
     <string name="rayban_unavailable">Niciun videoclip de la ochelari sau de la camera telefonului.</string>
     <string name="rayban_bluetooth">Permiteți accesul la dispozitivele din apropiere pentru a vă conecta ochelarii.</string>
     <string name="call_switch_camera">Comutați camera</string>
     <string name="call_toggle_transcript">Comutați transcrierea live</string>
+    <string name="show_call_tabs">Afișează filele în timpul conversației</string>
+    <string name="show_call_tabs_info">Când treci la altă filă, conversația se întrerupe automat. Se reia când revii la pagina principală.</string>
+    <string name="call_state_paused">Conversație întreruptă temporar</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

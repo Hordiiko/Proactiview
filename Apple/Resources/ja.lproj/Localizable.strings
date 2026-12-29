@@ -139,6 +139,9 @@
 "call.microphone_permission_error" = "会話を開始するには、設定でマイクへのアクセスを許可します。";
 "call.media_resumed" = "再開します。";
 "call.media_paused" = "マイク、ビデオ、照明がオフになります。アシスタントは現在の応答を終了し、沈黙を保ちます。";
+"call.state_paused" = "会話を一時停止中";
+"settings.show_call_tabs" = "会話中にタブを表示";
+"settings.show_call_tabs_info" = "別のタブに切り替えると会話が自動的に一時停止し、ホームに戻ると再開します。";
 "call.default_name" = "会話";
 "call.state_failed" = "エラー: %@";
 "settings.about_section" = "このアプリについて";

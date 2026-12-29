@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Dovolite dostop do mikrofona v nastavitvah, da začnete pogovor.";
 "call.media_resumed" = "Nadaljevanje.";
 "call.media_paused" = "Mikrofon, video in luči ugasnjeni. Pomočnik bo končal svoj trenutni odgovor, nato pa bo tiho.";
+"call.state_paused" = "Pogovor je začasno ustavljen";
+"settings.show_call_tabs" = "Prikaži zavihke med pogovorom";
+"settings.show_call_tabs_info" = "Ko preklopite na drug zavihek, se pogovor samodejno začasno ustavi. Nadaljuje se, ko se vrnete na domačo stran.";
 "call.default_name" = "Pogovor";
 "call.state_failed" = "Napaka: %@";
 "call.screen_start" = "Delite primarni zaslon";

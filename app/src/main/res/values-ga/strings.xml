@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Labhair beo le cúntóir agus éist le cur síos ar a bhfeiceann an ceamara. Ag brath ar an tsamhail, is féidir leat a chloisteáil freisin faoi athruithe tábhachtacha gan iarraidh.</string>
     <string name="start_call">Tosaigh comhrá</string>
     <string name="shortcut_short">Tosaigh comhrá</string>
     <string name="settings">Socruithe</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Níl aon ghuthanna ar an gcatalóg do do theanga. Tá guthanna caighdeánacha ar fáil.</string>
     <string name="voice_catalog_error">Níorbh fhéidir an chatalóg gutha a lódáil. Tá guthanna caighdeánacha ar fáil.</string>
     <string name="voice_sample_text">Dia duit. Seo mar a chloiseann mo ghuth i Proactiview.</string>
-    <string name="settings_unsaved">Sábháil na hathruithe ar na socruithe?</string>
-    <string name="settings_discard">Scrios na hathruithe</string>
     <string name="shake_enabled">Croith chomhartha le linn glaonna</string>
     <string name="shake_sensitivity">Íogaireacht shake</string>
     <string name="shake_sensitivity_low">Íseal</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Oscail íomhánna gafa</string>
     <string name="capture_change">Athraigh fillteán gabhála</string>
     <string name="capture_default">Úsáid an fillteán gabhála réamhshocraithe</string>
-    <string name="capture_folder_selected">Fillteán roghnaithe. Sábháil chun iarratas a dhéanamh.</string>
     <string name="capture_folder_error">Níorbh fhéidir an fillteán gabhála a oscailt nó a athrú.</string>
     <string name="capture_photo_kind">grianghraf</string>
     <string name="capture_screen_kind">scléip</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Níorbh fhéidir an scáileán a roinnt.</string>
     <string name="capture_friendly_names">Bain úsáid as ainmneacha cairdiúil le haghaidh grianghraif agus screenshots</string>
     <string name="capture_date_name">Cuir an dáta agus an t-am in ainmneacha gabhála</string>
-    <string name="update_open_error">Níorbh fhéidir an nuashonrú íosluchtaithe a oscailt.</string>
     <string name="capture_path">Gabháil fillteán\n%1$s</string>
     <string name="call_option_unavailable">Níl an gníomh seo ar fáil faoi láthair.</string>
     <string name="close">Dún</string>
-    <string name="update_ready">Tá an nuashonrú %1$s réidh. Oscail nuashonrú</string>
-    <string name="update_install_permission">Ceadaigh Proactiview apps a shuiteáil ón bhfoinse seo, ansin oscail an nuashonrú arís.</string>
     <string name="flashlight_toggle">Scoránaigh flashlight</string>
     <string name="screen_share_toggle">Scoránaigh comhroinnt scáileáin</string>
     <string name="report_response">Tuairiscigh freagra</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Níorbh fhéidir an tuairisc a sheoladh. Seiceáil do cheangal agus bain triail eile as.</string>
     <string name="report_unavailable">Níl fáil ar thuairisciú go sealadach sa leagan seo.</string>
     <string name="report_reason_required">Roghnaigh cúis.</string>
-    <string name="live_model">Samhail chomhrá bheo</string>
     <string name="switch_model">Athraigh an tsamhail</string>
     <string name="model_switched">Athraíodh an tsamhail</string>
     <string name="allow_openai_search">Ceadaigh cuardach gréasáin</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Balbhaigh micreafón / Díbhalbhaigh micreafón</string>
     <string name="call_toggle_camera">Cuir an ceamara ar siúl / Múch an ceamara</string>
     <string name="call_capture_view">Tóg grianghraf / scléip</string>
-    <string name="call_control_on">Ar</string>
-    <string name="call_control_off">As</string>
     <string name="model_configuration">Múnlaí agus cumraíocht eochair API</string>
     <string name="call_controls_linked">Meaitseálann gníomhartha léitheora scáileáin ar an gcnaipe Tuilleadh rialuithe glaonna an roghchlár a d\'oscail an cnaipe</string>
     <string name="call_controls_edit">Cuir rialuithe glaonna in eagar</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Ordú múnla</string>
     <string name="order_info">Tosaíonn an comhrá leis an gcéad mhúnla ar an liosta. Má theipeann ar an nasc API, déanann Proactiview iarracht an chéad mhúnla eile, ansin leanann sé síos ar an liosta. Déantar múnlaí gan dintiúir a scipeáil.</string>
-    <string name="order_keys">Úsáid Shift+Up nó Shift+ Down chun an tsamhail roghnaithe a bhogadh.</string>
     <string name="move_up">Bog suas</string>
     <string name="move_down">Bog síos</string>
     <string name="home_tab">Baile</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Le linn glao, faigheann an tsamhail AI roghnaithe íomhánna ó do spéaclaí. Má chailleann tú an nasc, féadfaidh an aip ceamara an ghutháin a úsáid.</string>
     <string name="rayban_active">Ceamara spéaclaí Ray-Ban</string>
     <string name="rayban_fallback">Físeán spéaclaí caillte. Ag baint úsáide as an ceamara fón.</string>
-    <string name="rayban_connect_first">Ceangail le Meta ar dtús.</string>
     <string name="rayban_denied">Níor thug Meta AI rochtain ar cheamara na spéaclaí.</string>
-    <string name="rayban_retry">Ceadaigh rochtain ar cheamara na spéaclaí agus bain triail eile as.</string>
     <string name="rayban_failed">Níorbh fhéidir ceangal leis na spéaclaí. Seiceáil Meta AI agus bain triail eile as.</string>
     <string name="rayban_unavailable">Níl aon fhíseán ó na spéaclaí nó ó cheamara an fhóin.</string>
     <string name="rayban_bluetooth">Ceadaigh rochtain ar ghléasanna in aice láimhe chun do spéaclaí a nascadh.</string>
     <string name="call_switch_camera">Athraigh ceamara</string>
     <string name="call_toggle_transcript">Scoránaigh an tras-scríbhinn bheo</string>
+    <string name="show_call_tabs">Taispeáin cluaisíní le linn comhrá</string>
+    <string name="show_call_tabs_info">Cuirtear an comhrá ar sos go huathoibríoch nuair a athraíonn tú go cluaisín eile. Leanann sé ar aghaidh nuair a fhilleann tú ar an leathanach baile.</string>
+    <string name="call_state_paused">Comhrá curtha ar sos</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Yordamchi bilan jonli suhbatlashing va kamera koʻrayotgan narsalar tavsifini tinglang. Modelga qarab, muhim o\'zgarishlar haqida so\'ramasdan ham eshitishingiz mumkin.</string>
     <string name="start_call">Suhbatni boshlang</string>
     <string name="shortcut_short">Suhbatni boshlang</string>
     <string name="settings">Sozlamalar</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Katalogda tilingiz uchun teglangan ovozlar yo\'q. Standart ovozlar mavjud.</string>
     <string name="voice_catalog_error">Ovozli katalogni yuklab bo‘lmadi. Standart ovozlar mavjud.</string>
     <string name="voice_sample_text">Salom. Proactiview da mening ovozim shunday eshitiladi.</string>
-    <string name="settings_unsaved">Sozlamalarga kiritilgan oʻzgarishlar saqlansinmi?</string>
-    <string name="settings_discard">O\'zgarishlarni bekor qiling</string>
     <string name="shake_enabled">Qo\'ng\'iroqlar paytida imo-ishorani silkiting</string>
     <string name="shake_sensitivity">Tebranish sezgirligi</string>
     <string name="shake_sensitivity_low">Past</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Olingan rasmlarni oching</string>
     <string name="capture_change">Suratga olish papkasini o\'zgartiring</string>
     <string name="capture_default">Standart suratga olish papkasidan foydalaning</string>
-    <string name="capture_folder_selected">Jild tanlandi. Murojaat qilish uchun saqlang.</string>
     <string name="capture_folder_error">Suratga olish papkasini ochib bo‘lmadi yoki o‘zgartirib bo‘lmadi.</string>
     <string name="capture_photo_kind">surat</string>
     <string name="capture_screen_kind">skrinshot</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Ekranni ulashib bo‘lmadi.</string>
     <string name="capture_friendly_names">Rasmlar va skrinshotlar uchun qulay nomlardan foydalaning</string>
     <string name="capture_date_name">Suratga olish nomlarida sana va vaqtni kiriting</string>
-    <string name="update_open_error">Yuklab olingan yangilanishni ochib boʻlmadi.</string>
     <string name="capture_path">Jildni suratga olish\n%1$s</string>
     <string name="call_option_unavailable">Bu amal hozirda mavjud emas.</string>
     <string name="close">Yopish</string>
-    <string name="update_ready">%1$s yangilanishi tayyor. Yangilanishni oching</string>
-    <string name="update_install_permission">Proactiviewga ushbu manbadan ilovalarni oʻrnatishga ruxsat bering, soʻngra yangilanishni qayta oching.</string>
     <string name="flashlight_toggle">Chiroqni yoqish yoki o‘chirish</string>
     <string name="screen_share_toggle">Ekranni almashishni yoqish/o‘chirish</string>
     <string name="report_response">Javob haqida xabar bering</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Hisobot yuborilmadi. Ulanishingizni tekshiring va qaytadan urining.</string>
     <string name="report_unavailable">Ushbu tuzilmada hisobot berish vaqtincha ishlamaydi.</string>
     <string name="report_reason_required">Sababni tanlang.</string>
-    <string name="live_model">Jonli suhbat modeli</string>
     <string name="switch_model">Modelni almashtirish</string>
     <string name="model_switched">Model almashtirildi</string>
     <string name="allow_openai_search">Veb-qidiruvga ruxsat bering</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Mikrofon ovozini o\'chirish / Mikrofon ovozini yoqish</string>
     <string name="call_toggle_camera">Kamerani yoqing / Kamerani o\'chiring</string>
     <string name="call_capture_view">Suratga olish / skrinshot</string>
-    <string name="call_control_on">Yoniq</string>
-    <string name="call_control_off">Oʻchirilgan</string>
     <string name="model_configuration">Modellar va API kalit konfiguratsiyasi</string>
     <string name="call_controls_linked">Qo‘shimcha qo‘ng‘iroqlarni boshqarish tugmasidagi ekranni o‘qish funksiyasi tugma bilan ochilgan menyuga mos keladi</string>
     <string name="call_controls_edit">Qo\'ng\'iroqlarni boshqarish elementlarini tahrirlash</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Model tartibi</string>
     <string name="order_info">Suhbat ro\'yxatdagi birinchi modeldan boshlanadi. Agar API ulanishi muvaffaqiyatsiz bo\'lsa, Proactiview keyingi modelni sinab ko\'radi va keyin ro\'yxatni davom ettiradi. Hisob ma\'lumotlari bo\'lmagan modellar o\'tkazib yuboriladi.</string>
-    <string name="order_keys">Tanlangan modelni siljitish uchun Shift+Up yoki Shift+Down tugmalaridan foydalaning.</string>
     <string name="move_up">Yuqoriga siljiting</string>
     <string name="move_down">Pastga siljiting</string>
     <string name="home_tab">Uy</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Qo\'ng\'iroq paytida tanlangan AI modeli ko\'zoynaklaringizdan tasvirlarni oladi. Agar ulanish uzilib qolsa, ilova telefon kamerasidan foydalanishi mumkin.</string>
     <string name="rayban_active">Ray-Ban ko\'zoynak kamerasi</string>
     <string name="rayban_fallback">Ko\'zoynakli video yo\'qolgan. Telefon kamerasidan foydalanish.</string>
-    <string name="rayban_connect_first">Avval Meta-ga ulaning.</string>
     <string name="rayban_denied">Meta AI ko\'zoynak kamerasiga kirishga ruxsat bermadi.</string>
-    <string name="rayban_retry">Ko‘zoynak kamerasiga kirishga ruxsat bering va qayta urinib ko‘ring.</string>
     <string name="rayban_failed">Ko‘zoynakga ulanib bo‘lmadi. Meta AI-ni tekshiring va qaytadan urinib ko\'ring.</string>
     <string name="rayban_unavailable">Ko\'zoynak yoki telefon kamerasidan video yo\'q.</string>
     <string name="rayban_bluetooth">Ko\'zoynakni ulash uchun yaqin-atrofdagi qurilmalarga kirishga ruxsat bering.</string>
     <string name="call_switch_camera">Kamerani almashtiring</string>
     <string name="call_toggle_transcript">Jonli transkripsiyani yoqish/o‘chirish</string>
+    <string name="show_call_tabs">Suhbat paytida varaqlarni koʻrsatish</string>
+    <string name="show_call_tabs_info">Boshqa varaqqa oʻtganingizda suhbat avtomatik ravishda toʻxtatib turiladi. Bosh sahifaga qaytganingizda suhbat davom etadi.</string>
+    <string name="call_state_paused">Suhbat vaqtincha toʻxtatildi</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

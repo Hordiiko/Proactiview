@@ -41,6 +41,8 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
     private var setup: Task<Void, Never>?
     private var timeout: Task<Void, Never>?
     private var ready = false
+    private var pageLoaded = false
+    private var mediaSuspended = false
     private var closed = false
     private var audioToken = 0
     private var videoToken = 0
@@ -137,7 +139,9 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
         guard !closed, message.frameInfo.isMainFrame,
               let value = message.body as? [String: Any], let kind = value["kind"] as? String else { return }
         switch kind {
-        case "loaded": post(["kind": "open"])
+        case "loaded":
+            pageLoaded = true
+            post(["kind": "open", "suspended": mediaSuspended, "token": audioToken])
         case "offer":
             guard let sdp = value["sdp"] as? String else { return }
             setup = Task { [weak self] in await self?.connect(sdp: sdp) }
@@ -145,6 +149,7 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
             guard !ready else { return }
             ready = true
             timeout?.cancel()
+            if mediaSuspended { post(["kind": "pause-session-audio", "token": audioToken]) }
             events(.success(.connected))
         case "audio":
             if ready, let encoded = value["data"] as? String, let data = Data(base64Encoded: encoded) {
@@ -159,7 +164,7 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
                 events(.success(.mediaSent("audio-resumed", 1)))
             }
         case "audio-track-muted", "audio-track-unmuted", "audio-track-ended", "audio-track-recovered",
-             "audio-track-recovery-failed":
+             "audio-track-recovery-failed", "audio-track-detach-failed":
             if ready { events(.success(.mediaMetrics(kind))) }
         case "playback-ready":
             if ready { events(.success(.mediaSent("playback", 1))) }
@@ -297,7 +302,7 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
     }
 
     func sendAudio(_ data: Data) {
-        guard ready, queuedAudio < 6 else { return }
+        guard ready, !mediaSuspended, queuedAudio < 6 else { return }
         queuedAudio += 1
         post(["kind": "audio", "token": audioToken, "data": data.base64EncodedString()]) { [weak self] in
             self?.queuedAudio -= 1
@@ -305,7 +310,7 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
     }
 
     func sendVideo(_ data: Data) {
-        guard ready, !videoPending else { return }
+        guard ready, !mediaSuspended, !videoPending else { return }
         videoPending = true
         post(["kind": "video", "token": videoToken, "data": data.base64EncodedString()]) { [weak self] in
             self?.videoPending = false
@@ -321,18 +326,23 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
         if ready { post(["kind": "reset-audio", "token": audioToken]) }
     }
 
-    func suspendForSystemInterruption() {
+    func suspendMedia() {
+        mediaSuspended = true
         audioToken += 1
-        if ready { post(["kind": "pause-session-audio", "token": audioToken]) }
+        if pageLoaded { post(["kind": "pause-session-audio", "token": audioToken]) }
     }
 
-    func unmute() {
-        if ready { post(["kind": "resume-audio", "token": audioToken]) }
+    func resumeMedia(microphoneEnabled: Bool) {
+        mediaSuspended = false
+        if pageLoaded { post(["kind": "resume-audio", "token": audioToken, "enabled": microphoneEnabled]) }
     }
 
     func stopVideo() {
+        // Przed gotowością strony nie ma żadnych klatek do unieważnienia.
+        // Numer po stronie WebKit i w aplikacji musi pozostać taki sam.
+        guard ready else { return }
         videoToken += 1
-        if ready { post(["kind": "reset-video", "token": videoToken]) }
+        post(["kind": "reset-video", "token": videoToken])
     }
 
     func sendText(_ text: String) throws {
@@ -344,7 +354,7 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
     func toolResponse(id: String, data: Data) {
         send(["type": "response.item.create", "item": ["type": "function_call_output", "call_id": id,
                                                        "output": String(decoding: data, as: UTF8.self)]])
-        send(["type": "response.create"])
+        if !mediaSuspended { send(["type": "response.create"]) }
     }
 
     private func send(_ event: [String: Any]) {

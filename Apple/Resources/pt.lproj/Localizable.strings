@@ -139,6 +139,9 @@
 "call.microphone_permission_error" = "Permita o acesso ao microfone nas configurações para iniciar uma conversa.";
 "call.media_resumed" = "Retomando.";
 "call.media_paused" = "Microfone, vídeo e luzes apagadas. O assistente terminará a resposta atual e ficará quieto.";
+"call.state_paused" = "Conversa pausada";
+"settings.show_call_tabs" = "Mostrar abas durante a conversa";
+"settings.show_call_tabs_info" = "Ao mudar de aba, a conversa é pausada automaticamente. Ela é retomada quando você volta à tela inicial.";
 "call.default_name" = "Conversa";
 "call.state_failed" = "Erro: %@";
 "settings.about_section" = "Sobre o aplicativo";

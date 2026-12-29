@@ -10,9 +10,13 @@ import AppKit
 struct RootView: View {
     @EnvironmentObject private var model: AppModel
     @Environment(\.accessibilityVoiceOverEnabled) private var voiceOver
-    @State private var navigationPath = NavigationPath()
     @State private var selectedTab = "home_tab"
-    private enum ShortcutDestination: Hashable { case conversation, withoutHistory }
+    @State private var areMoreControlsExpanded = false
+#if os(iOS)
+    @State private var shakeDetector = ShakeDetector()
+#elseif os(macOS)
+    @State private var shortcutMonitor = MacCallShortcutMonitor()
+#endif
 
     var body: some View {
         Group {
@@ -21,27 +25,32 @@ struct RootView: View {
                 NavigationStack { WelcomeView() }
             } else {
                 VStack(spacing: 0) {
-                    NavigationStack(path: $navigationPath) {
-                        switch selectedTab {
-                        case "home.history": HistoryView(favoritesOnly: false)
-                        case "home.settings": SettingsView()
-                        case "help_contact": HelpView()
-                        default:
-                            homeList
-                                .navigationDestination(for: ShortcutDestination.self) { destination in
-                                    CallView(startsAutomatically: !model.isCallActive,
-                                             saveHistory: destination != .withoutHistory)
-                                }
+                    // Rozmowa zajmuje tylko stronę główną. Szczegóły z innych
+                    // zakładek nie mogą przykrywać wybranego ekranu.
+                    if selectedTab == "home_tab" && isCallActive {
+                        CallView(areMoreControlsExpanded: $areMoreControlsExpanded)
+                    } else {
+                        NavigationStack {
+                            switch selectedTab {
+                            case "home.history": HistoryView(favoritesOnly: false)
+                            case "home.settings": SettingsView()
+                            case "help_contact": HelpView()
+                            default: homeList
+                            }
                         }
+                        .id(selectedTab)
                     }
-                    Divider()
-                    HStack(spacing: 0) {
-                        tab("home_tab", icon: "house")
-                        tab("home.history", icon: "text.bubble")
-                        tab("help_contact", icon: "questionmark.circle")
-                        tab("home.settings", icon: "gear")
+                    // Nawet po wyłączeniu opcji w ustawieniach musi pozostać droga powrotu.
+                    if !isCallActive || selectedTab != "home_tab" || model.settings.showTabsDuringCall {
+                        Divider()
+                        HStack(spacing: 0) {
+                            tab("home_tab", icon: "house")
+                            tab("home.history", icon: "text.bubble")
+                            tab("help_contact", icon: "questionmark.circle")
+                            tab("home.settings", icon: "gear")
+                        }
+                        .padding(.vertical, 4)
                     }
-                    .padding(.vertical, 4)
                 }
             }
         }
@@ -53,27 +62,45 @@ struct RootView: View {
         } message: {
             Text(model.presentedError ?? "")
         }
-        .onChange(of: model.settings.welcomeCompleted) { _, completed in
-            if completed {
-                navigationPath = NavigationPath()
-            }
+        .onChange(of: isCallActive, initial: true) { _, active in
+            if active { selectTab("home_tab") }
+            else { areMoreControlsExpanded = false }
+#if os(iOS)
+            UIApplication.shared.isIdleTimerDisabled = active
+            configureShakeDetector()
+#elseif os(macOS)
+            configureMacShortcuts()
+#endif
         }
 #if os(iOS)
         .onChange(of: model.didLoad, initial: true) { _, _ in openShortcutCallIfReady() }
         .onChange(of: model.shouldOpenCallFromShortcut, initial: true) { _, _ in openShortcutCallIfReady() }
-        .onChange(of: model.isCallActive, initial: true) { _, active in
-            UIApplication.shared.isIdleTimerDisabled = active
+        .onChange(of: model.settings.shakeEnabled) { _, _ in configureShakeDetector() }
+        .onChange(of: model.isShakePaused) { _, paused in
+            if !paused && !model.settings.shakeEnabled { configureShakeDetector() }
         }
+        .onChange(of: model.settings.shakeSensitivity) { _, _ in configureShakeDetector() }
+        .onDisappear { shakeDetector.stop() }
+#elseif os(macOS)
+        .onChange(of: model.settings) { _, _ in configureMacShortcuts() }
+        .onDisappear { shortcutMonitor.stop() }
 #endif
     }
 
+    private func selectTab(_ tab: String) {
+        if selectedTab == "home.settings" && tab != selectedTab { model.flushSettings() }
+        // Zablokuj przekazywanie obrazu, zanim pokażesz np. klucze w ustawieniach.
+        model.setInterruption(.otherTab, active: tab != "home_tab")
+        selectedTab = tab
+    }
+
     private func tab(_ title: String, icon: String) -> some View {
-        Button {
-            selectedTab = title
-            navigationPath = NavigationPath()
+        let paused = title == "home_tab" && isCallActive && (model.isMediaSuspended || model.isShakePaused)
+        return Button {
+            selectTab(title)
         } label: {
             VStack(spacing: 3) {
-                Image(systemName: icon)
+                Image(systemName: paused ? "pause.circle.fill" : icon)
                 Text(L(title))
                     .font(.system(size: 11))
                     .lineLimit(2)
@@ -93,6 +120,7 @@ struct RootView: View {
         .buttonStyle(.plain)
         .foregroundStyle(Color.primary)
         .accessibilityLabel(L(title))
+        .accessibilityValue(paused ? L("call.state_paused") : "")
         .accessibilityAddTraits(selectedTab == title ? .isSelected : [])
     }
 
@@ -124,25 +152,21 @@ struct RootView: View {
                             .accessibilityLabel(notice)
                     }
 
-                    NavigationLink {
-                        CallView(startsAutomatically: !isCallActive)
+                    Button {
+                        Task { await model.startConversation() }
                     } label: {
                         HomeNavigationLabel(
-                            title: isCallActive ? L("call.title") : L("home.start"),
+                            title: L("home.start"),
                             systemImage: "waveform",
                             prominent: true
                         )
                     }
-                    .accessibilityHint(isCallActive
-                        ? model.callStatusDescription
-                        : L("call.start_hint"))
+                    .accessibilityHint(L("call.start_hint"))
                     .accessibilityActions {
-                        if !isCallActive {
-                            Button(L("start_without_history"), action: startWithoutHistory)
-                        }
+                        Button(L("start_without_history"), action: startWithoutHistory)
                     }
                     .contextMenu {
-                        if !isCallActive && !voiceOver {
+                        if !voiceOver {
                             Button(L("start_without_history"), action: startWithoutHistory)
                         }
                     }
@@ -187,20 +211,46 @@ struct RootView: View {
     }
 
     private func startWithoutHistory() {
-        guard !isCallActive else { return }
-        navigationPath.append(ShortcutDestination.withoutHistory)
+        Task { await model.startConversation(saveHistory: false) }
     }
 
 #if os(iOS)
     private func openShortcutCallIfReady() {
         guard model.didLoad, model.shouldOpenCallFromShortcut else { return }
         model.shouldOpenCallFromShortcut = false
-        guard model.hasCredentials || model.isCallActive else {
-            navigationPath = NavigationPath()
+        selectTab("home_tab")
+        guard model.hasCredentials, !isCallActive else { return }
+        Task { await model.startConversation() }
+    }
+
+    private func configureShakeDetector() {
+        // Po wyłączeniu gestu podczas ręcznej pauzy nadal można ją zakończyć.
+        guard isCallActive, model.settings.shakeEnabled || model.isShakePaused else {
+            shakeDetector.stop()
             return
         }
-        selectedTab = "home_tab"
-        navigationPath = NavigationPath([ShortcutDestination.conversation])
+        shakeDetector.start(sensitivity: model.settings.shakeSensitivity) {
+            guard model.isCallActive else { return }
+            Task { await model.handleShakeGesture() }
+        }
+    }
+#elseif os(macOS)
+    private func configureMacShortcuts() {
+        guard isCallActive else {
+            shortcutMonitor.stop()
+            return
+        }
+        shortcutMonitor.start(settings: model.settings) { action in
+            guard model.isCallActive else { return }
+            switch action {
+            case .microphone: model.toggleMicrophone()
+            case .camera: model.toggleCamera()
+            case .photo: Task { await model.takePhoto() }
+            case .screen: Task { await model.toggleScreenSharing() }
+            case .disableMedia: Task { await model.disableActiveMedia() }
+            case .hangUp: Task { await model.endConversation() }
+            }
+        }
     }
 #endif
 }
@@ -452,139 +502,50 @@ private struct HomeNavigationLabel: View {
 
 private struct CallView: View {
     @EnvironmentObject private var model: AppModel
-    @Environment(\.dismiss) private var dismiss
-    let startsAutomatically: Bool
-    let conversationToContinue: Conversation?
-    let saveHistory: Bool
-    @State private var didAttemptAutomaticStart = false
+    @Binding var areMoreControlsExpanded: Bool
     @State private var showsMessageComposer = false
-    @State private var areMoreControlsExpanded = false
-#if os(iOS)
-    @State private var shakeDetector = ShakeDetector()
-#elseif os(macOS)
-    @State private var shortcutMonitor = MacCallShortcutMonitor()
-#endif
-
-    init(startsAutomatically: Bool, continuing conversation: Conversation? = nil, saveHistory: Bool = true) {
-        self.startsAutomatically = startsAutomatically
-        self.conversationToContinue = conversation
-        self.saveHistory = saveHistory
-    }
 
     var body: some View {
-        VStack(spacing: 16) {
-            Text(model.callStatusDescription)
-                .font(.headline)
-                .accessibilityAddTraits(.isHeader)
-                .accessibilitySortPriority(1)
+        ScrollView {
+            VStack(spacing: 16) {
+                Text(model.callStatusDescription)
+                    .font(.headline)
+                    .accessibilityAddTraits(.isHeader)
+                    .accessibilitySortPriority(1)
 
-            if model.callState == .idle || model.callState == .ended || isFailure {
-                Button(L("call.start")) {
-                    Task { await model.startConversation(saveHistory: saveHistory) }
-                }
-                .buttonStyle(.borderedProminent)
-                .frame(minHeight: 44)
-                .accessibilityHint(L("call.start_hint"))
-            } else {
                 Button(L("call.end"), role: .destructive) {
                     Task { await model.endConversation() }
                 }
                 .frame(minHeight: 44)
                 .keyboardShortcut(.cancelAction)
-            }
 
-            if isActive {
-                controls
-            }
+                controls.disabled(model.isMediaSuspended)
 
-            if model.isTranscriptVisible {
-                if model.liveTranscript.isEmpty {
-                    ContentUnavailableView(L("call.transcript_empty"), systemImage: "captions.bubble")
-                } else {
-                    List(model.liveTranscript) { entry in
-                        VStack(alignment: .leading, spacing: 4) {
-                            Text(entry.gemini ? L("speaker.gemini") : L("speaker.user"))
-                                .font(.caption)
-                                .foregroundStyle(.secondary)
-                            Text(entry.text)
+                if model.isTranscriptVisible {
+                    if model.liveTranscript.isEmpty {
+                        ContentUnavailableView(L("call.transcript_empty"), systemImage: "captions.bubble")
+                    } else {
+                        LazyVStack(alignment: .leading, spacing: 12) {
+                            ForEach(model.liveTranscript) { entry in
+                                VStack(alignment: .leading, spacing: 4) {
+                                    Text(entry.gemini ? L("speaker.gemini") : L("speaker.user"))
+                                        .font(.caption)
+                                        .foregroundStyle(.secondary)
+                                    Text(entry.text)
+                                }
+                                .accessibilityElement(children: .ignore)
+                                .accessibilityLabel(entry.gemini ? L("speaker.gemini") : L("speaker.user"))
+                                .accessibilityValue(entry.text)
+                            }
                         }
-                        .accessibilityElement(children: .ignore)
-                        .accessibilityLabel(entry.gemini ? L("speaker.gemini") : L("speaker.user"))
-                        .accessibilityValue(entry.text)
                     }
                 }
             }
+            .padding()
         }
-        .padding()
-        .navigationTitle(isActive ? "" : L("call.title"))
-        .navigationBarBackButtonHidden(isActive)
-        .task {
-            guard startsAutomatically, !didAttemptAutomaticStart else { return }
-            didAttemptAutomaticStart = true
-            await model.startConversation(continuing: conversationToContinue, saveHistory: saveHistory)
-        }
-        .onChange(of: model.callState) { _, state in
-            switch state {
-            case .ended, .failed:
-                dismiss()
-            default:
-                break
-            }
-        }
-#if os(iOS)
         .sheet(isPresented: $showsMessageComposer) {
             NavigationStack { MessageComposerView() }
         }
-        .onAppear { configureShakeDetector() }
-        .onDisappear { shakeDetector.stop() }
-        .onChange(of: model.settings.shakeEnabled) { _, _ in configureShakeDetector() }
-        .onChange(of: model.settings.shakeSensitivity) { _, _ in configureShakeDetector() }
-#elseif os(macOS)
-        .sheet(isPresented: $showsMessageComposer) {
-            NavigationStack { MessageComposerView() }
-        }
-        .onAppear { configureMacShortcuts() }
-        .onDisappear { shortcutMonitor.stop() }
-        .onChange(of: model.settings) { _, _ in configureMacShortcuts() }
-#endif
-    }
-
-#if os(iOS)
-    private func configureShakeDetector() {
-        guard model.settings.shakeEnabled else {
-            shakeDetector.stop()
-            return
-        }
-        shakeDetector.start(sensitivity: model.settings.shakeSensitivity) {
-            guard isActive else { return }
-            Task { await model.handleShakeGesture() }
-        }
-    }
-#endif
-
-#if os(macOS)
-    private func configureMacShortcuts() {
-        shortcutMonitor.start(settings: model.settings) { action in
-            guard isActive else { return }
-            switch action {
-            case .microphone: model.toggleMicrophone()
-            case .camera: model.toggleCamera()
-            case .photo: Task { await model.takePhoto() }
-            case .screen: Task { await model.toggleScreenSharing() }
-            case .disableMedia: Task { await model.disableActiveMedia() }
-            case .hangUp: Task { await model.endConversation() }
-            }
-        }
-    }
-#endif
-
-    private var isFailure: Bool {
-        if case .failed = model.callState { return true }
-        return false
-    }
-
-    private var isActive: Bool {
-        model.callState == .connecting || model.callState == .connected || model.callState == .reconnecting
     }
 
     private var controls: some View {
@@ -894,7 +855,6 @@ private struct HistoryView: View {
     @State private var selectedConversationIDs: Set<UUID> = []
     @State private var showsSelectedDeleteConfirmation = false
     @State private var showsSelectedActions = false
-    @State private var conversationToContinue: Conversation?
     @AccessibilityFocusState private var focusedConversationID: UUID?
     @AccessibilityFocusState private var isEmptyStateFocused: Bool
     let favoritesOnly: Bool
@@ -942,16 +902,22 @@ private struct HistoryView: View {
                         renameText = conversation.name
                         conversationToRename = conversation
                     }
-                    .accessibilityAction(named: L("history.continue")) {
-                        conversationToContinue = conversation
+                    .accessibilityActions {
+                        if !model.isCallActive {
+                            Button(L("history.continue")) {
+                                Task { await model.startConversation(continuing: conversation) }
+                            }
+                        }
                     }
                     .accessibilityAction(named: conversation.favorite
                         ? L("history.favorite_remove")
                         : L("history.favorite_add")) {
                         Task { await model.toggleFavorite(conversation.id) }
                     }
-                    .accessibilityAction(named: L("history.delete")) {
-                        conversationToDelete = conversation
+                    .accessibilityActions {
+                        if model.canDeleteConversation(conversation.id) {
+                            Button(L("history.delete")) { conversationToDelete = conversation }
+                        }
                     }
                 }
             }
@@ -959,14 +925,6 @@ private struct HistoryView: View {
         .navigationTitle(favoritesOnly
             ? L("home.favorites")
             : L("home.history"))
-        .navigationDestination(isPresented: Binding(
-            get: { conversationToContinue != nil },
-            set: { if !$0 { conversationToContinue = nil } }
-        )) {
-            if let conversationToContinue {
-                CallView(startsAutomatically: true, continuing: conversationToContinue)
-            }
-        }
         .toolbar {
             if !selectedConversationIDs.isEmpty {
                 ToolbarItem(placement: .primaryAction) {
@@ -988,6 +946,7 @@ private struct HistoryView: View {
             Button(L("history.delete_selected"), role: .destructive) {
                 showsSelectedDeleteConfirmation = true
             }
+            .disabled(!selectedConversationIDs.allSatisfy { model.canDeleteConversation($0) })
             Button(L("history.clear_selection")) {
                 selectedConversationIDs.removeAll()
             }
@@ -1070,6 +1029,7 @@ private struct HistoryView: View {
 }
 
 private struct TranscriptView: View {
+    @EnvironmentObject private var model: AppModel
     let conversation: Conversation
 
     var body: some View {
@@ -1096,18 +1056,20 @@ private struct TranscriptView: View {
             }
         }
         .safeAreaInset(edge: .bottom) {
-            HStack {
-                Spacer()
-                NavigationLink {
-                    CallView(startsAutomatically: true, continuing: conversation)
-                } label: {
-                    Label(L("history.continue"), systemImage: "arrow.forward.circle.fill")
+            if !model.isCallActive {
+                HStack {
+                    Spacer()
+                    Button {
+                        Task { await model.startConversation(continuing: conversation) }
+                    } label: {
+                        Label(L("history.continue"), systemImage: "arrow.forward.circle.fill")
+                    }
+                    .buttonStyle(.borderedProminent)
+                    .controlSize(.large)
                 }
-                .buttonStyle(.borderedProminent)
-                .controlSize(.large)
+                .padding(.horizontal)
+                .padding(.vertical, 8)
             }
-            .padding(.horizontal)
-            .padding(.vertical, 8)
         }
     }
 }
@@ -1126,7 +1088,6 @@ private struct SettingsView: View {
     @State private var showsExporter = false
     @State private var exportedDocument: ProactiviewArchiveDocument?
     @State private var includeAPIKeyInExport = false
-    @State private var settingsSaveTask: Task<Void, Never>?
     @State private var showsLanguagePicker = false
     @State private var showsShakeSensitivityPicker = false
     @State private var showsCaptureAlbumPicker = false
@@ -1142,7 +1103,10 @@ private struct SettingsView: View {
             }
             #endif
             NavigationLink(L("settings.model_configuration")) {
-                ModelSettingsView(draft: $draft)
+                ModelSettingsView(draft: Binding(get: { draft }, set: {
+                    draft = $0
+                    model.stageSettings($0)
+                }))
             }
 
             Section(L("settings.conversation_section")) {
@@ -1159,6 +1123,9 @@ private struct SettingsView: View {
             }
 
             Section(L("settings.call_controls")) {
+                Toggle(L("settings.show_call_tabs"), isOn: $draft.showTabsDuringCall)
+                Text(L("settings.show_call_tabs_info"))
+                    .font(.footnote)
                 Toggle(L("settings.call_controls_linked"), isOn: $draft.callControlListsLinked)
                 if draft.callControlListsLinked {
                     NavigationLink(L("settings.call_controls_edit")) {
@@ -1271,16 +1238,14 @@ private struct SettingsView: View {
             draft = model.settings
         }
         .onChange(of: draft) { _, newValue in
-            settingsSaveTask?.cancel()
-            settingsSaveTask = Task {
-                try? await Task.sleep(for: .milliseconds(350))
-                guard !Task.isCancelled else { return }
-                await model.saveSettings(newValue)
-            }
+            if didLoadDraft { model.stageSettings(newValue) }
         }
         .onChange(of: draft.languageCode) { oldLanguage, newLanguage in
             AppLocalization.setLanguage(newLanguage)
             localizationRevision += 1
+            // Wczytanie ustawień z innym językiem niż systemowy nie jest
+            // wyborem nowego języka i nie powinno zerować zapisanego głosu.
+            guard draft != model.settings else { return }
             if draft.systemInstruction.trimmingCharacters(in: .whitespacesAndNewlines)
                 == AppSettings.defaultSystemInstruction(for: oldLanguage) {
                 draft.systemInstruction = AppSettings.defaultSystemInstruction(for: newLanguage)
@@ -1296,8 +1261,7 @@ private struct SettingsView: View {
             draft.voiceName = ""
         }
         .onDisappear {
-            settingsSaveTask?.cancel()
-            if didLoadDraft { Task { await model.saveSettings(draft) } }
+            model.flushSettings()
         }
         .fileImporter(isPresented: $showsImporter, allowedContentTypes: [.json]) { result in
             do {

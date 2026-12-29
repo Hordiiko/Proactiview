@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Yi hira kai tsaye da mataimaki, ka saurari bayanin abin da kyamara take gani. Dangane da samfurin, zaka iya kuma ji game da muhimman canje-canje ba tare da tambaya ba.</string>
     <string name="start_call">Fara tattaunawa</string>
     <string name="shortcut_short">Fara tattaunawa</string>
     <string name="settings">Saituna</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Katalogin ba shi da muryoyin da aka yiwa alamar harshen ku. Ana samun daidaitattun muryoyin.</string>
     <string name="voice_catalog_error">An kasa loda kundin kundin muryar. Ana samun daidaitattun muryoyin.</string>
     <string name="voice_sample_text">Sannu. Wannan shine yadda muryata ke sauti a cikin Proactiview.</string>
-    <string name="settings_unsaved">Ajiye canje-canje zuwa saitunan?</string>
-    <string name="settings_discard">Yi watsi da canje-canje</string>
     <string name="shake_enabled">Girgiza alama yayin kira</string>
     <string name="shake_sensitivity">Girgiza hankali</string>
     <string name="shake_sensitivity_low">Ƙananan</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Buɗe hotunan da aka ɗauka</string>
     <string name="capture_change">Canja babban fayil ɗin ɗauka</string>
     <string name="capture_default">Yi amfani da tsohuwar babban fayil ɗin kama</string>
-    <string name="capture_folder_selected">An zaɓi babban fayil Ajiye don nema.</string>
     <string name="capture_folder_error">An kasa buɗe ko canza babban fayil ɗin kama.</string>
     <string name="capture_photo_kind">hoto</string>
     <string name="capture_screen_kind">hoton allo</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">An kasa raba allon.</string>
     <string name="capture_friendly_names">Yi amfani da sunaye na abokantaka don hotuna da hotunan kariyar kwamfuta</string>
     <string name="capture_date_name">Haɗa kwanan wata da lokaci a cikin sunayen kama</string>
-    <string name="update_open_error">An kasa buɗe ɗaukakawar da aka sauke.</string>
     <string name="capture_path">Ɗauki babban fayil\nSaukewa: %1$s</string>
     <string name="call_option_unavailable">Babu wannan aikin a yanzu.</string>
     <string name="close">Kusa</string>
-    <string name="update_ready">Ɗaukaka %1$s yana shirye. Buɗe sabuntawa</string>
-    <string name="update_install_permission">Bada Proactiview don shigar da apps daga wannan tushen, sannan buɗe sabuntawa kuma.</string>
     <string name="flashlight_toggle">Juya hasken walƙiya</string>
     <string name="screen_share_toggle">Juya raba allo</string>
     <string name="report_response">Bayar da amsa</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Ba a iya aika rahoton ba. Duba haɗin ku kuma sake gwadawa.</string>
     <string name="report_unavailable">Babu rahoto na ɗan lokaci a cikin wannan ginin.</string>
     <string name="report_reason_required">Zabi dalili.</string>
-    <string name="live_model">Samfurin tattaunawa kai tsaye</string>
     <string name="switch_model">Canja samfuri</string>
     <string name="model_switched">An canja samfurin</string>
     <string name="allow_openai_search">Bada izinin binciken yanar gizo</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">A kashe makirufo / Kunna makirufo ɗin</string>
     <string name="call_toggle_camera">Kunna kamara / Kashe kamara</string>
     <string name="call_capture_view">Ɗauki hoto / hoton allo</string>
-    <string name="call_control_on">Kunna</string>
-    <string name="call_control_off">Kashe</string>
     <string name="model_configuration">Samfura da saitin maɓallin API</string>
     <string name="call_controls_linked">Ayyukan mai karanta allo akan Ƙarin maɓallin sarrafa kira sun dace da menu da maɓallin da aka buɗe</string>
     <string name="call_controls_edit">Shirya sarrafa kira</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Tsarin tsari</string>
     <string name="order_info">Tattaunawar ta fara da samfurin farko akan jerin. Idan haɗin API ya gaza, Proactiview yana gwada samfurin na gaba, sannan ya ci gaba da ƙasa. An tsallake samfuran ba tare da takaddun shaida ba.</string>
-    <string name="order_keys">Yi amfani da Shift+ Up ko Shift+ Down don matsar da ƙirar da aka zaɓa.</string>
     <string name="move_up">Matsa sama</string>
     <string name="move_down">Matsa ƙasa</string>
     <string name="home_tab">Gida</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Yayin kira, samfurin AI da aka zaɓa yana karɓar hotuna daga gilashin ku. Idan ka rasa haɗin, ƙa\'idar na iya amfani da kyamarar wayar.</string>
     <string name="rayban_active">Ray-Ban gilashin kyamara</string>
     <string name="rayban_fallback">Bidiyon tabarau ya ɓace. Amfani da kyamarar wayar.</string>
-    <string name="rayban_connect_first">Haɗa zuwa Meta da farko.</string>
     <string name="rayban_denied">Meta AI bai ba da damar yin amfani da kyamarar tabarau ba.</string>
-    <string name="rayban_retry">Bada damar zuwa kyamarar tabarau kuma a sake gwadawa.</string>
     <string name="rayban_failed">An kasa haɗawa da tabarau. Duba Meta AI kuma sake gwadawa.</string>
     <string name="rayban_unavailable">Babu bidiyo daga gilashin ko kyamarar wayar.</string>
     <string name="rayban_bluetooth">Bada damar zuwa na\'urorin da ke kusa don haɗa gilashin ku.</string>
     <string name="call_switch_camera">Canja kamara</string>
     <string name="call_toggle_transcript">Canja rubutun kai tsaye</string>
+    <string name="show_call_tabs">Nuna shafuka yayin tattaunawa</string>
+    <string name="show_call_tabs_info">Idan ka koma wani shafi, tattaunawar za ta tsaya na ɗan lokaci kai tsaye. Za ta ci gaba idan ka koma babban shafi.</string>
+    <string name="call_state_paused">An dakatar da hira na ɗan lokaci</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

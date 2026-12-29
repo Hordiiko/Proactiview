@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">ایک معاون کے ساتھ براہِ راست گفتگو کریں اور وہ تفصیل سنیں جو کیمرے میں دکھائی دیتی ہے۔ ماڈل پر منحصر ہے، آپ بغیر پوچھے اہم تبدیلیوں کے بارے میں بھی سن سکتے ہیں۔</string>
     <string name="start_call">گفتگو شروع کریں</string>
     <string name="shortcut_short">گفتگو شروع کریں</string>
     <string name="settings">ترتیبات</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">کیٹلاگ میں آپ کی زبان کے لیبل والی آوازیں نہیں ہیں۔ عام آوازیں دستیاب ہیں۔</string>
     <string name="voice_catalog_error">آوازوں کا کیٹلاگ لوڈ نہیں ہو سکا۔ عام آوازیں دستیاب ہیں۔</string>
     <string name="voice_sample_text">سلام۔ Proactiview میں میری آواز یوں سنائی دیتی ہے۔</string>
-    <string name="settings_unsaved">ترتیبات کی تبدیلیاں محفوظ کریں؟</string>
-    <string name="settings_discard">تبدیلیاں رد کریں</string>
     <string name="shake_enabled">کال کے دوران فون ہلانے کا اشارہ</string>
     <string name="shake_sensitivity">فون ہلانے کی حساسیت</string>
     <string name="shake_sensitivity_low">کم</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">محفوظ تصاویر کھولیں</string>
     <string name="capture_change">تصاویر کا فولڈر تبدیل کریں</string>
     <string name="capture_default">طے شدہ فولڈر استعمال کریں</string>
-    <string name="capture_folder_selected">فولڈر منتخب ہو گیا۔ تبدیلی لاگو کرنے کے لیے ترتیبات محفوظ کریں۔</string>
     <string name="capture_folder_error">فولڈر کھولا یا تبدیل نہیں کیا جا سکا۔</string>
     <string name="capture_photo_kind">تصویر</string>
     <string name="capture_screen_kind">اسکرین شاٹ</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">اسکرین شیئر نہیں ہو سکی۔</string>
     <string name="capture_friendly_names">تصاویر اور اسکرین شاٹس کے لیے وضاحتی نام استعمال کریں</string>
     <string name="capture_date_name">تصاویر کے نام میں تاریخ اور وقت شامل کریں</string>
-    <string name="update_open_error">ڈاؤن لوڈ کی گئی اپ ڈیٹ نہیں کھولی جا سکی۔</string>
     <string name="capture_path">محفوظ کرنے کا فولڈر\n%1$s</string>
     <string name="call_option_unavailable">یہ عمل فی الحال دستیاب نہیں ہے۔</string>
     <string name="close">بند کریں</string>
-    <string name="update_ready">اپ ڈیٹ %1$s تیار ہے۔ اپ ڈیٹ کھولیں</string>
-    <string name="update_install_permission">Proactiview کو اس ذریعے سے ایپس انسٹال کرنے کی اجازت دیں اور اپ ڈیٹ پھر کھولیں۔</string>
     <string name="flashlight_toggle">ٹارچ آن یا آف کریں</string>
     <string name="screen_share_toggle">اسکرین شیئرنگ آن یا آف کریں</string>
     <string name="report_response">جواب کی رپورٹ کریں</string>
@@ -157,7 +150,6 @@
     <string name="report_error">رپورٹ نہیں بھیجی جا سکی۔ کنکشن چیک کر کے دوبارہ کوشش کریں۔</string>
     <string name="report_unavailable">اس ورژن میں رپورٹنگ عارضی طور پر دستیاب نہیں ہے۔</string>
     <string name="report_reason_required">ایک وجہ منتخب کریں۔</string>
-    <string name="live_model">لائیو گفتگو کا ماڈل</string>
     <string name="switch_model">ماڈل تبدیل کریں</string>
     <string name="model_switched">ماڈل تبدیل ہو گیا</string>
     <string name="allow_openai_search">ویب تلاش کی اجازت دیں۔</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">مائیکروفون خاموش کریں / مائیکروفون کی آواز بحال کریں</string>
     <string name="call_toggle_camera">کیمرہ فعال کریں / کیمرہ بند کریں</string>
     <string name="call_capture_view">تصویر لیں / اسکرین شاٹ</string>
-    <string name="call_control_on">لائٹ آن ہے۔</string>
-    <string name="call_control_off">لائٹ بند ہے۔</string>
     <string name="model_configuration">ماڈلز اور API کلیدی ترتیب</string>
     <string name="call_controls_linked">مزید کال کنٹرولز بٹن پر اسکرین ریڈر کی کارروائیاں بٹن کے ذریعے کھولے گئے مینو سے ملتی ہیں۔</string>
     <string name="call_controls_edit">کال کنٹرولز میں ترمیم کریں۔</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">ماڈل آرڈر</string>
     <string name="order_info">بات چیت فہرست میں پہلے ماڈل سے شروع ہوتی ہے۔ اگر API کنکشن ناکام ہوجاتا ہے، Proactivew اگلے ماڈل کو آزماتا ہے، پھر فہرست کو جاری رکھتا ہے۔ اسناد کے بغیر ماڈلز کو چھوڑ دیا جاتا ہے۔</string>
-    <string name="order_keys">منتخب ماڈل کو منتقل کرنے کے لیے Shift+Up یا Shift+Down استعمال کریں۔</string>
     <string name="move_up">اوپر بڑھیں۔</string>
     <string name="move_down">نیچے کی طرف بڑھیں۔</string>
     <string name="home_tab">گھر</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">کال کے دوران، منتخب کردہ AI ماڈل آپ کے شیشوں سے تصاویر وصول کرتا ہے۔ اگر آپ کنکشن کھو دیتے ہیں تو ایپ فون کیمرہ استعمال کر سکتی ہے۔</string>
     <string name="rayban_active">رے بان شیشے کا کیمرہ</string>
     <string name="rayban_fallback">شیشے کی ویڈیو کھو گئی۔ فون کیمرہ استعمال کرنا۔</string>
-    <string name="rayban_connect_first">پہلے میٹا سے جڑیں۔</string>
     <string name="rayban_denied">میٹا اے آئی نے شیشے والے کیمرے تک رسائی کی اجازت نہیں دی۔</string>
-    <string name="rayban_retry">شیشے والے کیمرے تک رسائی کی اجازت دیں اور دوبارہ کوشش کریں۔</string>
     <string name="rayban_failed">شیشے سے رابطہ نہیں ہو سکا۔ Meta AI چیک کریں اور دوبارہ کوشش کریں۔</string>
     <string name="rayban_unavailable">شیشے یا فون کے کیمرے سے کوئی ویڈیو نہیں ہے۔</string>
     <string name="rayban_bluetooth">اپنے شیشے کو جوڑنے کے لیے قریبی آلات تک رسائی کی اجازت دیں۔</string>
     <string name="call_switch_camera">کیمرہ سوئچ کریں۔</string>
     <string name="call_toggle_transcript">لائیو ٹرانسکرپٹ ٹوگل کریں۔</string>
+    <string name="show_call_tabs">گفتگو کے دوران ٹیب دکھائیں</string>
+    <string name="show_call_tabs_info">دوسرے ٹیب پر جانے سے گفتگو خود بخود رک جاتی ہے۔ ہوم پیج پر واپس آنے پر گفتگو دوبارہ شروع ہو جاتی ہے۔</string>
+    <string name="call_state_paused">گفتگو عارضی طور پر روک دی گئی ہے</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s۔ %2$s</string>
 </resources>

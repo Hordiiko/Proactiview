@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Zezwól na dostęp do mikrofonu w ustawieniach, aby rozpocząć rozmowę.";
 "call.media_resumed" = "Koniec pauzy.";
 "call.media_paused" = "Mikrofon, obraz i światło wyłączone. Asystent dokończy wypowiedź i zamilknie.";
+"call.state_paused" = "Rozmowa wstrzymana";
+"settings.show_call_tabs" = "Pokazuj zakładki podczas rozmowy";
+"settings.show_call_tabs_info" = "Przejście do innej zakładki automatycznie wstrzymuje rozmowę. Powrót na stronę główną ją wznawia.";
 "call.default_name" = "Rozmowa";
 "call.state_failed" = "Błąd: %@";
 "call.screen_start" = "Udostępnij ekran główny";

@@ -139,6 +139,9 @@
 "call.microphone_permission_error" = "السماح بالوصول إلى الميكروفون في الإعدادات لبدء محادثة.";
 "call.media_resumed" = "جارٍ الاستئناف.";
 "call.media_paused" = "الميكروفون والفيديو والأضواء مطفأة. سينهي المساعد رده الحالي، ثم يظل هادئًا.";
+"call.state_paused" = "تم إيقاف المحادثة مؤقتًا";
+"settings.show_call_tabs" = "إظهار علامات التبويب أثناء المحادثة";
+"settings.show_call_tabs_info" = "عند الانتقال إلى علامة تبويب أخرى، تتوقف المحادثة مؤقتًا بشكل تلقائي. وتُستأنف عند العودة إلى الصفحة الرئيسية.";
 "call.default_name" = "محادثة";
 "call.state_failed" = "خطأ: %@";
 "settings.about_section" = "حول التطبيق";

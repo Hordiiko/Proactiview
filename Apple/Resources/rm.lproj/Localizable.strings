@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Permetta l’access al microfon en las opziuns per cumenzar ina conversaziun.";
 "call.media_resumed" = "Nus cuntinuain.";
 "call.media_paused" = "Microfon, video e glisch stizzads. L'assistent finescha sia resposta e tascha.";
+"call.state_paused" = "Conversaziun en pausa";
+"settings.show_call_tabs" = "Mussar ils registers durant il discurs";
+"settings.show_call_tabs_info" = "Cun midar register vegn il discurs interrut automaticamain. El cuntinuescha cur che ti turnas a la pagina iniziala.";
 "call.default_name" = "Discurs";
 "call.state_failed" = "Errur: %@";
 "call.screen_start" = "Cundir il monitur principal.\nCundivider il monitur (1224)";

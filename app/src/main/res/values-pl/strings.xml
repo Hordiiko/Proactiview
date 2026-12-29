@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Rozmawiaj na żywo z asystentem i słuchaj opisów tego, co widzi kamera. Asystent może samodzielnie opisać istotną zmianę w obrazie, nawet gdy o nic nie pytasz.</string>
     <string name="start_call">Rozpocznij rozmowę</string>
     <string name="shortcut_short">Rozpocznij rozmowę</string>
     <string name="settings">Ustawienia</string>
@@ -104,8 +103,6 @@
     <string name="voice_catalog_empty">W katalogu nie ma głosów oznaczonych Twoim językiem. Dostępne są głosy standardowe.</string>
     <string name="voice_catalog_error">Nie udało się wczytać katalogu głosów. Dostępne są głosy standardowe.</string>
     <string name="voice_sample_text">Cześć. Tak brzmi mój głos w aplikacji Proactiview.</string>
-    <string name="settings_unsaved">Czy zapisać zmiany w ustawieniach?</string>
-    <string name="settings_discard">Odrzuć zmiany</string>
     <string name="shake_enabled">Gest potrząśnięcia podczas rozmowy</string>
     <string name="shake_sensitivity">Czułość potrząśnięcia</string>
     <string name="shake_sensitivity_low">Niska</string>
@@ -119,7 +116,6 @@
     <string name="capture_open">Otwórz zapisane zdjęcia i zrzuty</string>
     <string name="capture_change">Zmień folder zdjęć i zrzutów</string>
     <string name="capture_default">Użyj domyślnego folderu</string>
-    <string name="capture_folder_selected">Wybrano folder. Zapisz ustawienia, aby go używać.</string>
     <string name="capture_folder_error">Nie udało się otworzyć lub zmienić folderu.</string>
     <string name="capture_photo_kind">zdjęcie</string>
     <string name="capture_screen_kind">zrzut ekranu</string>
@@ -130,12 +126,9 @@
     <string name="screen_share_error">Nie udało się udostępnić ekranu.</string>
     <string name="capture_friendly_names">Nadawaj przyjazne nazwy zdjęciom i zrzutom ekranu</string>
     <string name="capture_date_name">Data i godzina w nazwach zdjęć i zrzutów</string>
-    <string name="update_open_error">Nie udało się otworzyć pobranej aktualizacji.</string>
     <string name="capture_path">Folder zapisu\n%1$s</string>
     <string name="call_option_unavailable">Ta czynność jest teraz niedostępna.</string>
     <string name="close">Zamknij</string>
-    <string name="update_ready">Aktualizacja %1$s jest gotowa. Otwórz aktualizację</string>
-    <string name="update_install_permission">Zezwól Proactiview na instalowanie z tego źródła, a potem ponownie otwórz aktualizację.</string>
     <string name="flashlight_toggle">Przełącz latarkę</string>
     <string name="screen_share_toggle">Przełącz udostępnianie ekranu</string>
     <string name="report_response">Zgłoś odpowiedź</string>
@@ -156,7 +149,6 @@
     <string name="report_error">Nie udało się wysłać zgłoszenia. Sprawdź połączenie i spróbuj ponownie.</string>
     <string name="report_unavailable">Zgłaszanie jest tymczasowo niedostępne w tej wersji.</string>
     <string name="report_reason_required">Wybierz powód.</string>
-    <string name="live_model">Model rozmowy na żywo</string>
     <string name="switch_model">Przełącz model</string>
     <string name="model_switched">Przełączono model</string>
     <string name="allow_openai_search">Zezwalaj na wyszukiwanie w internecie</string>
@@ -176,12 +168,9 @@
     <string name="call_prepared_message">Przygotowana wiadomość</string>
     <string name="call_prepared_message_send">Wyślij przygotowaną wiadomość</string>
     <string name="call_capture_view">Zrób zdjęcie lub zrzut ekranu</string>
-    <string name="call_control_on">Włączony</string>
-    <string name="call_control_off">Wyłączony</string>
     <string name="model_configuration">Konfiguracja modeli i kluczy API</string>
     <string name="model_order">Kolejność modeli</string>
     <string name="order_info">Rozmowa rozpocznie się z pierwszym modelem na liście. Jeśli połączenie przez API się nie powiedzie, Proactiview spróbuje połączyć się z kolejnym modelem. W razie dalszych problemów przejdzie do następnego. Modele bez danych dostępu są pomijane.</string>
-    <string name="order_keys">Użyj Shift+strzałka w górę lub Shift+strzałka w dół, aby przesunąć wybrany model.</string>
     <string name="move_up">Przenieś w górę</string>
     <string name="move_down">Przenieś w dół</string>
     <string name="home_tab">Strona główna</string>
@@ -214,12 +203,15 @@
     <string name="rayban_hint">Podczas rozmowy wybrany model AI otrzymuje obraz z okularów. Po utracie połączenia aplikacja może użyć aparatu telefonu.</string>
     <string name="rayban_active">Kamera okularów Ray-Ban</string>
     <string name="rayban_fallback">Utracono obraz z okularów. Włączono aparat telefonu.</string>
-    <string name="rayban_connect_first">Najpierw połącz się z Meta.</string>
     <string name="rayban_denied">Meta AI nie przyznała dostępu do kamery okularów.</string>
-    <string name="rayban_retry">Zezwól na dostęp do kamery okularów i spróbuj ponownie.</string>
     <string name="rayban_failed">Nie udało się połączyć z okularami. Sprawdź Meta AI i spróbuj ponownie.</string>
     <string name="rayban_unavailable">Brak obrazu z okularów i aparatu telefonu.</string>
     <string name="rayban_bluetooth">Zezwól na dostęp do urządzeń w pobliżu, aby połączyć okulary.</string>
     <string name="call_switch_camera">Zmień aparat</string>
     <string name="call_toggle_transcript">Pokaż lub ukryj transkrypcję na żywo</string>
+    <string name="show_call_tabs">Pokazuj zakładki podczas rozmowy</string>
+    <string name="show_call_tabs_info">Przejście do innej zakładki automatycznie wstrzymuje rozmowę. Powrót na stronę główną ją wznawia.</string>
+    <string name="call_state_paused">Rozmowa wstrzymana</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

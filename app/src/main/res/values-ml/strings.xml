@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">ഒരു സഹായിയുമായി തത്സമയം സംസാരിക്കുകയും ക്യാമറ കാണുന്നതിന്റെ വിവരണം കേൾക്കുകയും ചെയ്യൂ. മോഡലിനെ ആശ്രയിച്ച്, ചോദിക്കാതെ തന്നെ പ്രധാനപ്പെട്ട മാറ്റങ്ങളെക്കുറിച്ചും നിങ്ങൾക്ക് കേൾക്കാനാകും.</string>
     <string name="start_call">സംഭാഷണം ആരംഭിക്കുക</string>
     <string name="shortcut_short">സംഭാഷണം ആരംഭിക്കുക</string>
     <string name="settings">ക്രമീകരണങ്ങൾ</string>
@@ -48,9 +47,9 @@
     <string name="save">സംരക്ഷിക്കുക</string>
     <string name="history_error">ആപ്പിന് സംഭാഷണ ചരിത്രം ആക്‌സസ് ചെയ്യാൻ കഴിഞ്ഞില്ല.</string>
     <string name="call_heading">തത്സമയ സംഭാഷണം</string>
-    <string name="call_connecting">മോഡലിലേക്ക് കണക്‌റ്റ് ചെയ്യുന്നു...</string>
+    <string name="call_connecting">മോഡലിലേക്ക് കണക്‌റ്റ് ചെയ്യുന്നു…</string>
     <string name="call_connected">മോഡലുമായി ബന്ധിപ്പിച്ചിരിക്കുന്നു.</string>
-    <string name="call_reconnecting">മോഡലിലേക്ക് വീണ്ടും കണക്‌റ്റ് ചെയ്യുന്നു...</string>
+    <string name="call_reconnecting">മോഡലിലേക്ക് വീണ്ടും കണക്‌റ്റ് ചെയ്യുന്നു…</string>
     <string name="call_end">സംഭാഷണം അവസാനിപ്പിക്കുക</string>
     <string name="call_ended">സംഭാഷണം അവസാനിച്ചു.</string>
     <string name="call_background_notification">പശ്ചാത്തലത്തിൽ സംഭാഷണം തുടരുന്നു</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">കാറ്റലോഗിൽ നിങ്ങളുടെ ഭാഷയ്‌ക്കായി ടാഗ് ചെയ്‌ത ശബ്ദങ്ങളൊന്നുമില്ല. സാധാരണ ശബ്ദങ്ങൾ ലഭ്യമാണ്.</string>
     <string name="voice_catalog_error">വോയ്‌സ് കാറ്റലോഗ് ലോഡ് ചെയ്യാനായില്ല. സാധാരണ ശബ്ദങ്ങൾ ലഭ്യമാണ്.</string>
     <string name="voice_sample_text">ഹലോ. Proactiview-ൽ എൻ്റെ ശബ്ദം ഇങ്ങനെയാണ്.</string>
-    <string name="settings_unsaved">ക്രമീകരണങ്ങളിൽ മാറ്റങ്ങൾ സംരക്ഷിക്കണോ?</string>
-    <string name="settings_discard">മാറ്റങ്ങൾ നിരസിക്കുക</string>
     <string name="shake_enabled">കോളുകൾക്കിടയിൽ ആംഗ്യം കുലുക്കുക</string>
     <string name="shake_sensitivity">ഷേക്ക് സെൻസിറ്റിവിറ്റി</string>
     <string name="shake_sensitivity_low">താഴ്ന്നത്</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">പകർത്തിയ ചിത്രങ്ങൾ തുറക്കുക</string>
     <string name="capture_change">ക്യാപ്‌ചർ ഫോൾഡർ മാറ്റുക</string>
     <string name="capture_default">ഡിഫോൾട്ട് ക്യാപ്‌ചർ ഫോൾഡർ ഉപയോഗിക്കുക</string>
-    <string name="capture_folder_selected">ഫോൾഡർ തിരഞ്ഞെടുത്തു. പ്രയോഗിക്കാൻ സംരക്ഷിക്കുക.</string>
     <string name="capture_folder_error">ക്യാപ്‌ചർ ഫോൾഡർ തുറക്കാനോ മാറ്റാനോ കഴിഞ്ഞില്ല.</string>
     <string name="capture_photo_kind">ഫോട്ടോ</string>
     <string name="capture_screen_kind">സ്ക്രീൻഷോട്ട്</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">സ്ക്രീൻ പങ്കിടാൻ കഴിഞ്ഞില്ല.</string>
     <string name="capture_friendly_names">ഫോട്ടോകൾക്കും സ്‌ക്രീൻഷോട്ടുകൾക്കുമായി സൗഹൃദപരമായ പേരുകൾ ഉപയോഗിക്കുക</string>
     <string name="capture_date_name">ക്യാപ്‌ചർ പേരുകളിൽ തീയതിയും സമയവും ഉൾപ്പെടുത്തുക</string>
-    <string name="update_open_error">ഡൗൺലോഡ് ചെയ്ത അപ്‌ഡേറ്റ് തുറക്കാനായില്ല.</string>
     <string name="capture_path">ഫോൾഡർ ക്യാപ്ചർ ചെയ്യുക\n%1$s</string>
     <string name="call_option_unavailable">ഈ പ്രവർത്തനം ഇപ്പോൾ ലഭ്യമല്ല.</string>
     <string name="close">അടയ്ക്കുക</string>
-    <string name="update_ready">%1$s അപ്‌ഡേറ്റ് തയ്യാറാണ്. അപ്ഡേറ്റ് തുറക്കുക</string>
-    <string name="update_install_permission">ഈ ഉറവിടത്തിൽ നിന്ന് ആപ്പുകൾ ഇൻസ്റ്റാൾ ചെയ്യാൻ Proactiview-നെ അനുവദിക്കുക, തുടർന്ന് അപ്ഡേറ്റ് വീണ്ടും തുറക്കുക.</string>
     <string name="flashlight_toggle">ഫ്ലാഷ്ലൈറ്റ് ടോഗിൾ ചെയ്യുക</string>
     <string name="screen_share_toggle">സ്‌ക്രീൻ പങ്കിടൽ ടോഗിൾ ചെയ്യുക</string>
     <string name="report_response">പ്രതികരണം റിപ്പോർട്ട് ചെയ്യുക</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">മറ്റുള്ളവ</string>
     <string name="report_comment">ഓപ്ഷണൽ അഭിപ്രായം</string>
     <string name="report_send">റിപ്പോർട്ട് അയയ്ക്കുക</string>
-    <string name="report_sending">റിപ്പോർട്ട് അയയ്ക്കുന്നു...</string>
+    <string name="report_sending">റിപ്പോർട്ട് അയയ്ക്കുന്നു…</string>
     <string name="report_sent">റിപ്പോർട്ട് അയച്ചു. നന്ദി.</string>
     <string name="report_error">റിപ്പോർട്ട് അയയ്ക്കാൻ കഴിഞ്ഞില്ല. നിങ്ങളുടെ കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.</string>
     <string name="report_unavailable">ഈ ബിൽഡിൽ റിപ്പോർട്ടിംഗ് താൽക്കാലികമായി ലഭ്യമല്ല.</string>
     <string name="report_reason_required">ഒരു കാരണം തിരഞ്ഞെടുക്കുക.</string>
-    <string name="live_model">തത്സമയ സംഭാഷണ മോഡൽ</string>
     <string name="switch_model">മോഡൽ മാറ്റുക</string>
     <string name="model_switched">മോഡൽ മാറ്റി</string>
     <string name="allow_openai_search">വെബ് തിരയൽ അനുവദിക്കുക</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">മൈക്രോഫോൺ നിശബ്ദമാക്കുക / മൈക്രോഫോൺ അൺമ്യൂട്ട് ചെയ്യുക</string>
     <string name="call_toggle_camera">ക്യാമറ ഓണാക്കുക / ക്യാമറ ഓഫ് ചെയ്യുക</string>
     <string name="call_capture_view">ഫോട്ടോ എടുക്കുക / സ്ക്രീൻഷോട്ട്</string>
-    <string name="call_control_on">ഓൺ</string>
-    <string name="call_control_off">ഓഫ്</string>
     <string name="model_configuration">മോഡലുകളും API കീ കോൺഫിഗറേഷനും</string>
     <string name="call_controls_linked">കൂടുതൽ കോൾ നിയന്ത്രണ ബട്ടണിലെ സ്‌ക്രീൻ റീഡർ പ്രവർത്തനങ്ങൾ ബട്ടൺ തുറക്കുന്ന മെനുവുമായി പൊരുത്തപ്പെടുന്നു</string>
     <string name="call_controls_edit">കോൾ നിയന്ത്രണങ്ങൾ എഡിറ്റ് ചെയ്യുക</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">മോഡൽ ഓർഡർ</string>
     <string name="order_info">ലിസ്റ്റിലെ ആദ്യ മോഡലിൽ നിന്നാണ് സംഭാഷണം ആരംഭിക്കുന്നത്. API കണക്ഷൻ പരാജയപ്പെടുകയാണെങ്കിൽ, Proactiview അടുത്ത മോഡൽ പരീക്ഷിക്കുന്നു, തുടർന്ന് പട്ടികയിൽ തുടരുന്നു. യോഗ്യതാപത്രങ്ങളില്ലാത്ത മോഡലുകൾ ഒഴിവാക്കിയിരിക്കുന്നു.</string>
-    <string name="order_keys">തിരഞ്ഞെടുത്ത മോഡൽ നീക്കാൻ Shift+Up അല്ലെങ്കിൽ Shift+Down ഉപയോഗിക്കുക.</string>
     <string name="move_up">മുകളിലേക്ക് നീങ്ങുക</string>
     <string name="move_down">താഴേക്ക് നീങ്ങുക</string>
     <string name="home_tab">വീട്</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">ഒരു കോളിനിടെ, തിരഞ്ഞെടുത്ത AI മോഡലിന് നിങ്ങളുടെ കണ്ണടയിൽ നിന്ന് ചിത്രങ്ങൾ ലഭിക്കും. നിങ്ങൾക്ക് കണക്ഷൻ നഷ്‌ടപ്പെടുകയാണെങ്കിൽ, ആപ്പ് ഫോൺ ക്യാമറ ഉപയോഗിച്ചേക്കാം.</string>
     <string name="rayban_active">റേ-ബാൻ കണ്ണട ക്യാമറ</string>
     <string name="rayban_fallback">കണ്ണട വീഡിയോ നഷ്ടപ്പെട്ടു. ഫോൺ ക്യാമറ ഉപയോഗിക്കുന്നു.</string>
-    <string name="rayban_connect_first">ആദ്യം Meta-ലേക്ക് കണക്റ്റ് ചെയ്യുക.</string>
     <string name="rayban_denied">Meta AI കണ്ണട ക്യാമറയിലേക്ക് പ്രവേശനം അനുവദിച്ചില്ല.</string>
-    <string name="rayban_retry">കണ്ണട ക്യാമറയിലേക്ക് ആക്‌സസ് അനുവദിച്ച് വീണ്ടും ശ്രമിക്കുക.</string>
     <string name="rayban_failed">ഗ്ലാസുകളുമായി ബന്ധിപ്പിക്കാൻ കഴിഞ്ഞില്ല. Meta AI പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.</string>
     <string name="rayban_unavailable">കണ്ണടയിൽ നിന്നോ ഫോൺ ക്യാമറയിൽ നിന്നോ വീഡിയോ ഇല്ല.</string>
     <string name="rayban_bluetooth">നിങ്ങളുടെ കണ്ണടകൾ ബന്ധിപ്പിക്കുന്നതിന് സമീപത്തുള്ള ഉപകരണങ്ങളിലേക്ക് ആക്‌സസ് അനുവദിക്കുക.</string>
     <string name="call_switch_camera">ക്യാമറ മാറുക</string>
     <string name="call_toggle_transcript">തത്സമയ ട്രാൻസ്ക്രിപ്റ്റ് ടോഗിൾ ചെയ്യുക</string>
+    <string name="show_call_tabs">സംഭാഷണത്തിനിടെ ടാബുകൾ കാണിക്കുക</string>
+    <string name="show_call_tabs_info">മറ്റൊരു ടാബിലേക്ക് മാറുമ്പോൾ സംഭാഷണം തനിയെ താൽക്കാലികമായി നിർത്തും. ഹോം പേജിലേക്ക് മടങ്ങുമ്പോൾ തുടരും.</string>
+    <string name="call_state_paused">സംഭാഷണം താൽക്കാലികമായി നിർത്തി</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

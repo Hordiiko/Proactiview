@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Habla en directo con un asistente y escucha descripciones de lo que ve la cámara. El asistente puede describir cambios importantes en la imagen sin que tengas que preguntar.</string>
     <string name="start_call">Iniciar conversación</string>
     <string name="shortcut_short">Iniciar conversación</string>
     <string name="settings">Ajustes</string>
@@ -50,7 +49,7 @@
     <string name="call_heading">Conversación en directo</string>
     <string name="call_connecting">Conectándose al modelo…</string>
     <string name="call_connected">Conectado al modelo.</string>
-    <string name="call_reconnecting">Reconectándose al modelo...</string>
+    <string name="call_reconnecting">Reconectándose al modelo…</string>
     <string name="call_end">Terminar conversación</string>
     <string name="call_ended">Conversación terminada.</string>
     <string name="call_background_notification">La conversación continúa en segundo plano</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">El catálogo no tiene voces etiquetadas para tu idioma. Puedes elegir una voz estándar.</string>
     <string name="voice_catalog_error">No se pudo cargar el catálogo. Puedes elegir una voz estándar.</string>
     <string name="voice_sample_text">Hola. Así suena mi voz en Proactiview.</string>
-    <string name="settings_unsaved">¿Guardar los cambios en los ajustes?</string>
-    <string name="settings_discard">Descartar cambios</string>
     <string name="shake_enabled">Gesto de agitar durante las llamadas</string>
     <string name="shake_sensitivity">Sensibilidad al agitar</string>
     <string name="shake_sensitivity_low">Baja</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Abrir fotos y capturas</string>
     <string name="capture_change">Cambiar la carpeta de capturas</string>
     <string name="capture_default">Usar la carpeta predeterminada</string>
-    <string name="capture_folder_selected">Carpeta seleccionada. Guarda los ajustes para aplicarla.</string>
     <string name="capture_folder_error">No se pudo abrir o cambiar la carpeta.</string>
     <string name="capture_photo_kind">foto</string>
     <string name="capture_screen_kind">captura de pantalla</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">No se pudo compartir la pantalla.</string>
     <string name="capture_friendly_names">Usar nombres descriptivos para fotos y capturas</string>
     <string name="capture_date_name">Incluir la fecha y la hora en los nombres de las capturas</string>
-    <string name="update_open_error">No se pudo abrir la actualización descargada.</string>
     <string name="capture_path">Carpeta de guardado\n%1$s</string>
     <string name="call_option_unavailable">Esta acción no está disponible ahora.</string>
     <string name="close">Cerrar</string>
-    <string name="update_ready">La actualización %1$s está lista. Abrir la actualización</string>
-    <string name="update_install_permission">Permite que Proactiview instale aplicaciones de esta fuente y vuelve a abrir la actualización.</string>
     <string name="flashlight_toggle">Activar o desactivar la linterna</string>
     <string name="screen_share_toggle">Activar o desactivar la pantalla compartida</string>
     <string name="report_response">Denunciar respuesta</string>
@@ -157,7 +150,6 @@
     <string name="report_error">No se pudo enviar la denuncia. Comprueba la conexión e inténtalo de nuevo.</string>
     <string name="report_unavailable">Las denuncias no están disponibles temporalmente en esta versión.</string>
     <string name="report_reason_required">Elige un motivo.</string>
-    <string name="live_model">Modelo de conversación en directo</string>
     <string name="switch_model">Cambiar de modelo</string>
     <string name="model_switched">Se cambió el modelo</string>
     <string name="allow_openai_search">Permitir búsqueda web</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Silenciar micrófono / Activar micrófono</string>
     <string name="call_toggle_camera">Activar cámara / Desactivar cámara</string>
     <string name="call_capture_view">Hacer foto / captura de pantalla</string>
-    <string name="call_control_on">Luz encendida.</string>
-    <string name="call_control_off">Luz apagada.</string>
     <string name="model_configuration">Modelos y configuración de claves API.</string>
     <string name="call_controls_linked">Las acciones del lector de pantalla en el botón Más controles de llamadas coinciden con el menú abierto por el botón</string>
     <string name="call_controls_edit">Editar controles de llamadas</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Orden del modelo</string>
     <string name="order_info">La conversación comienza con el primer modelo de la lista. Si la conexión API falla, Proactiview prueba el siguiente modelo y luego continúa en la lista. Se omiten los modelos sin credenciales.</string>
-    <string name="order_keys">Utilice Mayús+Arriba o Mayús+Abajo para mover el modelo seleccionado.</string>
     <string name="move_up">Subir</string>
     <string name="move_down">Bajar</string>
     <string name="home_tab">Hogar</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Durante una llamada, el modelo de IA seleccionado recibe imágenes de sus gafas. Si pierde la conexión, la aplicación puede usar la cámara del teléfono.</string>
     <string name="rayban_active">Cámara de gafas Ray-Ban</string>
     <string name="rayban_fallback">Vídeo de gafas perdido. Usando la cámara del teléfono.</string>
-    <string name="rayban_connect_first">Conéctese a Meta primero.</string>
     <string name="rayban_denied">Meta AI no otorgó acceso a la cámara de las gafas.</string>
-    <string name="rayban_retry">Permita el acceso a la cámara de las gafas y vuelva a intentarlo.</string>
     <string name="rayban_failed">No se pudo conectar a las gafas. Verifique Meta AI y vuelva a intentarlo.</string>
     <string name="rayban_unavailable">No hay vídeo de las gafas ni de la cámara del teléfono.</string>
     <string name="rayban_bluetooth">Permita el acceso a dispositivos cercanos para conectar sus gafas.</string>
     <string name="call_switch_camera">Cambiar cámara</string>
     <string name="call_toggle_transcript">Alternar transcripción en vivo</string>
+    <string name="show_call_tabs">Mostrar pestañas durante la conversación</string>
+    <string name="show_call_tabs_info">Al cambiar de pestaña, la conversación se pausa automáticamente. Se reanuda al volver a Inicio.</string>
+    <string name="call_state_paused">Conversación en pausa</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

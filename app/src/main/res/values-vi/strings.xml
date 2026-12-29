@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Trò chuyện trực tiếp với trợ lý và nghe mô tả những gì camera nhìn thấy. Tùy thuộc vào kiểu máy, bạn cũng có thể nghe về những thay đổi quan trọng mà không cần hỏi.</string>
     <string name="start_call">Bắt đầu cuộc trò chuyện</string>
     <string name="shortcut_short">Bắt đầu cuộc trò chuyện</string>
     <string name="settings">Cài đặt</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Danh mục không có giọng nói nào được gắn thẻ cho ngôn ngữ của bạn. Giọng nói tiêu chuẩn có sẵn.</string>
     <string name="voice_catalog_error">Không thể tải danh mục giọng nói. Giọng nói tiêu chuẩn có sẵn.</string>
     <string name="voice_sample_text">Xin chào. Đây là giọng nói của tôi trong Proactiview.</string>
-    <string name="settings_unsaved">Lưu các thay đổi đối với cài đặt?</string>
-    <string name="settings_discard">Hủy thay đổi</string>
     <string name="shake_enabled">Cử chỉ lắc trong khi gọi</string>
     <string name="shake_sensitivity">Độ nhạy lắc</string>
     <string name="shake_sensitivity_low">Thấp</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Mở hình ảnh đã chụp</string>
     <string name="capture_change">Thay đổi thư mục chụp</string>
     <string name="capture_default">Sử dụng thư mục chụp mặc định</string>
-    <string name="capture_folder_selected">Đã chọn thư mục. Lưu để áp dụng.</string>
     <string name="capture_folder_error">Không thể mở hoặc thay đổi thư mục chụp.</string>
     <string name="capture_photo_kind">bức ảnh</string>
     <string name="capture_screen_kind">ảnh chụp màn hình</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Không thể chia sẻ màn hình.</string>
     <string name="capture_friendly_names">Sử dụng tên thân thiện cho ảnh và ảnh chụp màn hình</string>
     <string name="capture_date_name">Bao gồm ngày và giờ trong tên chụp</string>
-    <string name="update_open_error">Không thể mở bản cập nhật đã tải xuống.</string>
     <string name="capture_path">Chụp thư mục\n%1$s</string>
     <string name="call_option_unavailable">Hành động này hiện không khả dụng.</string>
     <string name="close">Đóng</string>
-    <string name="update_ready">Bản cập nhật %1$s đã sẵn sàng. Mở bản cập nhật</string>
-    <string name="update_install_permission">Cho phép Proactiview cài đặt ứng dụng từ nguồn này, sau đó mở lại bản cập nhật.</string>
     <string name="flashlight_toggle">Bật tắt đèn pin</string>
     <string name="screen_share_toggle">Chuyển đổi chia sẻ màn hình</string>
     <string name="report_response">Báo cáo phản hồi</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Không thể gửi báo cáo. Hãy kiểm tra kết nối của bạn và thử lại.</string>
     <string name="report_unavailable">Báo cáo tạm thời không có sẵn trong bản dựng này.</string>
     <string name="report_reason_required">Chọn một lý do.</string>
-    <string name="live_model">Mô hình trò chuyện trực tiếp</string>
     <string name="switch_model">Chuyển mô hình</string>
     <string name="model_switched">Đã chuyển mô hình</string>
     <string name="allow_openai_search">Cho phép tìm kiếm trên web</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Tắt tiếng micrô / Bật tiếng micrô</string>
     <string name="call_toggle_camera">Bật máy ảnh / Tắt máy ảnh</string>
     <string name="call_capture_view">Chụp ảnh / ảnh chụp màn hình</string>
-    <string name="call_control_on">TRÊN</string>
-    <string name="call_control_off">Tắt</string>
     <string name="model_configuration">Cấu hình mô hình và khóa API</string>
     <string name="call_controls_linked">Các tác vụ của trình đọc màn hình trên nút Điều khiển cuộc gọi khác khớp với menu được mở bằng nút này</string>
     <string name="call_controls_edit">Chỉnh sửa điều khiển cuộc gọi</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Thứ tự mẫu</string>
     <string name="order_info">Cuộc trò chuyện bắt đầu với người mẫu đầu tiên trong danh sách. Nếu kết nối API không thành công, Proactivview sẽ thử mô hình tiếp theo, sau đó tiếp tục xuống danh sách. Các mô hình không có thông tin xác thực sẽ bị bỏ qua.</string>
-    <string name="order_keys">Sử dụng Shift+Up hoặc Shift+Down để di chuyển mô hình đã chọn.</string>
     <string name="move_up">Di chuyển lên</string>
     <string name="move_down">Di chuyển xuống</string>
     <string name="home_tab">Trang chủ</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Trong cuộc gọi, mẫu AI đã chọn sẽ nhận được hình ảnh từ kính của bạn. Nếu bạn mất kết nối, ứng dụng có thể sử dụng camera điện thoại.</string>
     <string name="rayban_active">Máy ảnh kính Ray-Ban</string>
     <string name="rayban_fallback">Video kính bị mất. Sử dụng máy ảnh điện thoại.</string>
-    <string name="rayban_connect_first">Kết nối với Meta trước.</string>
     <string name="rayban_denied">Meta AI không cấp quyền truy cập vào camera kính.</string>
-    <string name="rayban_retry">Cho phép truy cập vào máy ảnh của kính và thử lại.</string>
     <string name="rayban_failed">Không thể kết nối với kính. Hãy kiểm tra Meta AI và thử lại.</string>
     <string name="rayban_unavailable">Không có video từ kính hoặc camera điện thoại.</string>
     <string name="rayban_bluetooth">Cho phép truy cập vào các thiết bị lân cận để kết nối kính của bạn.</string>
     <string name="call_switch_camera">Chuyển đổi máy ảnh</string>
     <string name="call_toggle_transcript">Chuyển đổi bản ghi trực tiếp</string>
+    <string name="show_call_tabs">Hiện các thẻ trong khi trò chuyện</string>
+    <string name="show_call_tabs_info">Cuộc trò chuyện tự động tạm dừng khi bạn chuyển sang thẻ khác và tiếp tục khi bạn quay lại trang chủ.</string>
+    <string name="call_state_paused">Đã tạm dừng cuộc trò chuyện</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

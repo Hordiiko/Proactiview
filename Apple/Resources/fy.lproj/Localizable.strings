@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Tastean mikrofoan tagong yn Ynstellings om in petear te begjinnen.";
 "call.media_resumed" = "Trochgean.";
 "call.media_paused" = "Mikrofoan, fideo en ljochten út. De assistint sil syn hjoeddeistige antwurd ôfmeitsje en dan stil bliuwe.";
+"call.state_paused" = "Petear ûnderbrutsen";
+"settings.show_call_tabs" = "Ljepblêden sjen litte ûnder it petear";
+"settings.show_call_tabs_info" = "As jo nei in oar ljepblêd geane, wurdt it petear automatysk ûnderbrutsen. It giet fierder as jo weromgeane nei de startside.";
 "call.default_name" = "Petear";
 "call.state_failed" = "Flater: %@";
 "call.screen_start" = "Primêr skerm diele";

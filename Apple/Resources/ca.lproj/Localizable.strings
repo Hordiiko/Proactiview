@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Permet l'accés al micròfon a Configuració per iniciar una conversa.";
 "call.media_resumed" = "Reprenent.";
 "call.media_paused" = "Micròfon, vídeo i llums apagats. L'assistent finalitzarà la seva resposta actual i després romandrà en silenci.";
+"call.state_paused" = "Conversa en pausa";
+"settings.show_call_tabs" = "Mostra les pestanyes durant la conversa";
+"settings.show_call_tabs_info" = "En canviar de pestanya, la conversa es posa en pausa automàticament. Es reprèn quan tornes a l’inici.";
 "call.default_name" = "Conversa";
 "call.state_failed" = "Error: %@";
 "call.screen_start" = "Comparteix la pantalla principal";

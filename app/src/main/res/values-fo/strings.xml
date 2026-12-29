@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Tosa beinleiðis við ein hjálpara og hoyr lýsingar av tí, sum myndatólið sær. Alt eftir modellinum ber eisini til at hoyra um týðandi broytingar uttan at spyrja.</string>
     <string name="start_call">Byrja samrøðu</string>
     <string name="shortcut_short">Byrja samrøðu</string>
     <string name="settings">Innstillingar</string>
@@ -48,9 +47,9 @@
     <string name="save">Bjarga</string>
     <string name="history_error">Appin fekk ikki atgongd til samrøðusøguna.</string>
     <string name="call_heading">Beinleiðis samrøða</string>
-    <string name="call_connecting">Samband við modellið...</string>
+    <string name="call_connecting">Samband við modellið…</string>
     <string name="call_connected">Samband við modellið.</string>
-    <string name="call_reconnecting">Seta samband aftur við modellið...</string>
+    <string name="call_reconnecting">Seta samband aftur við modellið…</string>
     <string name="call_end">Enda samrøðuna</string>
     <string name="call_ended">Samrøðan endaði.</string>
     <string name="call_background_notification">Prátið heldur fram í bakgrundini</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Skráin hevur ongar røddir merktar til títt mál. Standardrøddir eru tøkar.</string>
     <string name="voice_catalog_error">Kundi ikki heinta røddarkatalogin. Standardrøddir eru tøkar.</string>
     <string name="voice_sample_text">Hey. Soleiðis ljóðar mín rødd í Proactiview.</string>
-    <string name="settings_unsaved">Goym broytingar í innstillingum?</string>
-    <string name="settings_discard">Koyr broytingar burtur</string>
     <string name="shake_enabled">Rista bending undir samrøðum</string>
     <string name="shake_sensitivity">Ristingarviðkvæmi</string>
     <string name="shake_sensitivity_low">Lágur</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Opna fangaðar myndir</string>
     <string name="capture_change">Broyt fangamappuna</string>
     <string name="capture_default">Brúka forsetta fangamappuna</string>
-    <string name="capture_folder_selected">Mappa vald. Goym fyri at søkja.</string>
     <string name="capture_folder_error">Kundi ikki opna ella broyta fangamappuna.</string>
     <string name="capture_photo_kind">myndapartur</string>
     <string name="capture_screen_kind">skermmynd</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Kundi ikki deila skermin.</string>
     <string name="capture_friendly_names">Brúka vinarlig nøvn til myndir og skermmyndir</string>
     <string name="capture_date_name">Viðmerk dagfesting og klokkutíð í fanganøvnum</string>
-    <string name="update_open_error">Fekk ikki opna heintaðu dagføringina.</string>
     <string name="capture_path">Fanga mappu\n%1$s</string>
     <string name="call_option_unavailable">Henda handlingin er ikki tøk beint nú.</string>
     <string name="close">Lata aftur</string>
-    <string name="update_ready">Dagføring %1$s er klár. Opna dagføring</string>
-    <string name="update_install_permission">Loyv Proactiview at seta upp appir frá hesi keldu, og opna síðani dagføringina aftur.</string>
     <string name="flashlight_toggle">Skift vasaljós</string>
     <string name="screen_share_toggle">Skift skermdeiling</string>
     <string name="report_response">Melda svar</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">Onnur</string>
     <string name="report_comment">Valfrí viðmerking</string>
     <string name="report_send">Send frágreiðing</string>
-    <string name="report_sending">Sendi frágreiðing...</string>
+    <string name="report_sending">Sendi frágreiðing…</string>
     <string name="report_sent">Frágreiðing send. Takk fyri.</string>
     <string name="report_error">Frágreiðingin kundi ikki sendast. Kanna títt samband og royn aftur.</string>
     <string name="report_unavailable">Fráboðan er fyribils ikki tøk í hesi byggingini.</string>
     <string name="report_reason_required">Vel eina orsøk.</string>
-    <string name="live_model">Model til beinleiðis samrøður</string>
     <string name="switch_model">Skift modell</string>
     <string name="model_switched">Modellið er skift</string>
     <string name="allow_openai_search">Loyva leitan á netinum</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Sløkk mikrofonina / Tendra mikrofonina aftur</string>
     <string name="call_toggle_camera">Tendra myndatólið / Sløkk myndatólið</string>
     <string name="call_capture_view">Tak mynd / skermmynd</string>
-    <string name="call_control_on">Á</string>
-    <string name="call_control_off">Fara</string>
     <string name="model_configuration">Modell og API lykla uppseting</string>
     <string name="call_controls_linked">Skjálvtalesarahandlingar á knøttinum Fleiri samrøðustýringar passa til valmyndina, sum knøtturin letur upp</string>
     <string name="call_controls_edit">Rætta samrøðustýringar</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Model bílegging</string>
     <string name="order_info">Prátið byrjar við fyrsta modellinum á listanum. Um API sambandið miseydnast, roynir Proactiview næsta modellið, og heldur síðani fram niðan á listan. Modellir uttan prógv eru slept.</string>
-    <string name="order_keys">Brúka Skift+Upp ella Skift+Niður til at flyta valda modellið.</string>
     <string name="move_up">Flyt upp</string>
     <string name="move_down">Flyt niður</string>
     <string name="home_tab">Heima</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Undir einum samrøðu fær valda AI-modellið myndir úr tínum brillum. Missir tú sambandið, kann appin brúka telefonmyndatólið.</string>
     <string name="rayban_active">Ray-Ban brillumyndatól</string>
     <string name="rayban_fallback">Brillur video mist. Við at brúka telefonmyndatólið.</string>
-    <string name="rayban_connect_first">Set teg í samband við Meta fyrst.</string>
     <string name="rayban_denied">Meta AI gav ikki atgongd til brillumyndatólið.</string>
-    <string name="rayban_retry">Loyv atgongd til brillumyndatólið og royn aftur.</string>
     <string name="rayban_failed">Kundi ikki seta samband við brillurnar. Kanna Meta AI og royn aftur.</string>
     <string name="rayban_unavailable">Einki video frá brillunum ella telefonmyndatólinum.</string>
     <string name="rayban_bluetooth">Loyv atgongd til nærliggjandi tól til at seta brillurnar saman.</string>
     <string name="call_switch_camera">Skift myndatól</string>
     <string name="call_toggle_transcript">Skift beinleiðis upprit</string>
+    <string name="show_call_tabs">Vís fanur undir samrøðuni</string>
+    <string name="show_call_tabs_info">Tá ið tú skiftir til eina aðra fanu, steðgar samrøðan sjálvvirkandi á. Hon heldur fram, tá ið tú kemur aftur á forsíðuna.</string>
+    <string name="call_state_paused">Samrøðan er steðgað fyribils</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

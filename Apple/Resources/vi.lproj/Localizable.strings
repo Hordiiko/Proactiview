@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Cho phép truy cập micrô trong Cài đặt để bắt đầu cuộc trò chuyện.";
 "call.media_resumed" = "Đang tiếp tục.";
 "call.media_paused" = "Tắt micro, video và đèn. Trợ lý sẽ hoàn thành câu trả lời hiện tại rồi giữ im lặng.";
+"call.state_paused" = "Đã tạm dừng cuộc trò chuyện";
+"settings.show_call_tabs" = "Hiện các thẻ trong khi trò chuyện";
+"settings.show_call_tabs_info" = "Cuộc trò chuyện tự động tạm dừng khi bạn chuyển sang thẻ khác và tiếp tục khi bạn quay lại trang chủ.";
 "call.default_name" = "Cuộc hội thoại";
 "call.state_failed" = "Lỗi: %@";
 "call.screen_start" = "Chia sẻ màn hình chính";

@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Permitir o acceso ao micrófono en Configuración para iniciar unha conversa.";
 "call.media_resumed" = "Retomando.";
 "call.media_paused" = "Micrófono, vídeo e luces apagadas. O asistente rematará a súa resposta actual e despois permanecerá calado.";
+"call.state_paused" = "Conversa en pausa";
+"settings.show_call_tabs" = "Amosar as lapelas durante a conversa";
+"settings.show_call_tabs_info" = "Ao cambiar de lapela, a conversa ponse en pausa automaticamente. Continúa ao volver á páxina de inicio.";
 "call.default_name" = "Conversa";
 "call.state_failed" = "Erro: %@";
 "call.screen_start" = "Compartir pantalla principal";

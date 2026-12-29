@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Waxtaanal ci saa si ak ab jàppalekat te déglu li kamera bi di gis. Su jogee ci model bi, mën nga dégg coppite yu am solo te doo laaj.</string>
     <string name="start_call">Tambalil waxtaan</string>
     <string name="shortcut_short">Tambalil waxtaan</string>
     <string name="settings">Jekkal</string>
@@ -48,9 +47,9 @@
     <string name="save">Déñ-kumpa</string>
     <string name="history_error">Aplikaasioŋ bi mënul dugg ci jaar-jaaru waxtaan wi.</string>
     <string name="call_heading">Waxtaan ci saasi</string>
-    <string name="call_connecting">Konekte ci model bi...</string>
+    <string name="call_connecting">Konekte ci model bi…</string>
     <string name="call_connected">Konekte ci model bi.</string>
-    <string name="call_reconnecting">Konektewaat ci model bi...</string>
+    <string name="call_reconnecting">Konektewaat ci model bi…</string>
     <string name="call_end">Jeexal waxtaan wi</string>
     <string name="call_ended">Waxtaan wi jeex.</string>
     <string name="call_background_notification">Waxtaan mingi wéy ci ginaaw</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Catalog bi amul etiketu baat ngir sa làkk. Amna ay baat yuñ miin.</string>
     <string name="voice_catalog_error">Mënu ñu sarse katalogu baat bi. Amna ay baat yuñ miin.</string>
     <string name="voice_sample_text">Salaam maalekum. nii la sama baat di sonee ci Proactiview.</string>
-    <string name="settings_unsaved">Sanc coppite yi ci jekkal yi?</string>
-    <string name="settings_discard">Sànni coppite yi</string>
     <string name="shake_enabled">Yëngal gestu bi ngay woote</string>
     <string name="shake_sensitivity">Sensitivite yëngal</string>
     <string name="shake_sensitivity_low">Gàtt</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Ubbi nataal yiñ jàpp</string>
     <string name="capture_change">Soppi dosiye kaptër</string>
     <string name="capture_default">Jëfandikool dosiye biñ jagleel</string>
-    <string name="capture_folder_selected">Dosie biñ tànn. Sanc ngir jëfandikoo.</string>
     <string name="capture_folder_error">Mënu ñu ubbi wala soppi dosiye biñ jàpp.</string>
     <string name="capture_photo_kind">nataal</string>
     <string name="capture_screen_kind">nataalu ekraŋ</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Mënu ñu séddoo ekraŋ bi.</string>
     <string name="capture_friendly_names">Jëfandikool tur yu baax ngir nataal yi ak screenshot yi</string>
     <string name="capture_date_name">Booleel bis bi ak waxtu wi ci tur yiñ jàpp</string>
-    <string name="update_open_error">Mënu ma ubbi yeesal biñ yebbi.</string>
     <string name="capture_path">Dossier biy jàpp\n%1$s</string>
     <string name="call_option_unavailable">Jëf jii amul ci jamono jii.</string>
     <string name="close">Tëj benn-bakkan</string>
-    <string name="update_ready">Yeesal %1$s pare na. Ubbi yeesal</string>
-    <string name="update_install_permission">May Proactiview mu samp app ci balluwaay bii, ba noppi ubbiwaat yeesal bi.</string>
     <string name="flashlight_toggle">Bayi làmp-tors</string>
     <string name="screen_share_toggle">Bayi séddoo ekraŋ</string>
     <string name="report_response">Rapport tontu</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">Beneen</string>
     <string name="report_comment">Xalaat buñu mëna tànn</string>
     <string name="report_send">Yonnee rapoor</string>
-    <string name="report_sending">Yonnee rapoor...</string>
+    <string name="report_sending">Yonnee rapoor…</string>
     <string name="report_sent">Yonnee nañu rapoor bi. Jërëjëf.</string>
     <string name="report_error">Mënu ñu yónnee rapoor bi. Saytu sa lëkkaloo te jéemaat.</string>
     <string name="report_unavailable">Raporting bi amul ci tabax bii ci diir bu gàtt.</string>
     <string name="report_reason_required">Tannal sabab.</string>
-    <string name="live_model">Modelu waxtaan ci saa si</string>
     <string name="switch_model">Soppi model bi</string>
     <string name="model_switched">Model bi soppeeku na</string>
     <string name="allow_openai_search">Nangu seetlu ci web</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Tëjal mikro bi / Ubbiwaat mikro bi</string>
     <string name="call_toggle_camera">Taalal kamera bi / Fatt kamera bi</string>
     <string name="call_capture_view">Defal nataal / nataalu ekraŋ</string>
-    <string name="call_control_on">Ci kaw</string>
-    <string name="call_control_off">Dinaa</string>
     <string name="model_configuration">Modèle yi ak tabb caabi API</string>
     <string name="call_controls_linked">Jëfi jàngat ekraŋ bi ci butoŋu Yeneen doxalal woote méngoo ak mënu bi butoŋu bi ubbi</string>
     <string name="call_controls_edit">Soppi doxalinu woote</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Komànd model</string>
     <string name="order_info">Waxtaan wi dafay tàmbali ci model bi njëkk ci lim bi. Sudee lëkkaloo API bi jàllul, Proactiview dafay jéem xeetu model bi ci topp, ba noppi wéyal ci limu mbir yi. Model yi amul seeni këyit dañu leen di sànni.</string>
-    <string name="order_keys">Jëfandikool Maj+Kawe wala Maj+Succi ngir toxal model bi nga tànn.</string>
     <string name="move_up">Toxu ci kaw</string>
     <string name="move_down">Wàcci</string>
     <string name="home_tab">Ker</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Sooy woote, modelu IA bi nga tann dafay jot ay nataal ci say lonet. Soo ñàkkee lëkkaloo gi, app bi mën na jëfandikoo kameraa telefon bi.</string>
     <string name="rayban_active">Lunettes Ray-Ban camera</string>
     <string name="rayban_fallback">Lunettes video perdu. Jëfandikoo kamera telefon bi.</string>
-    <string name="rayban_connect_first">Jëkkal jëflante ak Meta.</string>
     <string name="rayban_denied">Meta AI nanguwul dugg ci kameraa lonet yi.</string>
-    <string name="rayban_retry">May ñu dugg ci kameraa weer yi nga jéemaat.</string>
     <string name="rayban_failed">Mënu ñu ko boole ak lonet yi. Saytu Meta AI nga jéemaat.</string>
     <string name="rayban_unavailable">Amul wideo bu bawoo ci weer yi wala ci kameraa telefon bi.</string>
     <string name="rayban_bluetooth">May aparey yi la gëna jege ngir boole say lonet.</string>
     <string name="call_switch_camera">wecci kamera</string>
     <string name="call_toggle_transcript">Soppi transkripsioŋ bi ci saasi</string>
+    <string name="show_call_tabs">Wone koñ yi ci waxtaan wi</string>
+    <string name="show_call_tabs_info">Boo jàllee ci beneen koñ, waxtaan wi day taxaw ab diir ci boppam. Dina wéy boo dellusee ci xëtu dalal bi.</string>
+    <string name="call_state_paused">Waxtaan wi taxaw na ab yoon</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">gargaaraa waliin kallattiin haasa’i, ibsa waan kaameraan argus dhaggeeffadhu. Moodeela irratti hundaa’uun jijjiirama barbaachisaa ta’es osoo hin gaafatin dhaga’uu dandeessu.</string>
     <string name="start_call">Haasaa jalqabi</string>
     <string name="shortcut_short">Haasaa jalqabi</string>
     <string name="settings">Sajoo</string>
@@ -48,9 +47,9 @@
     <string name="save">Qusachuu</string>
     <string name="history_error">Appichi seenaa haasawa kana argachuu hin dandeenye.</string>
     <string name="call_heading">Haasaa kallattiin</string>
-    <string name="call_connecting">Moodeela waliin wal qunnamsiisuu...</string>
+    <string name="call_connecting">Moodeela waliin wal qunnamsiisuu…</string>
     <string name="call_connected">Moodeela waliin kan walqabate.</string>
-    <string name="call_reconnecting">Moodeela waliin deebi\'anii wal qunnamsiisuu...</string>
+    <string name="call_reconnecting">Moodeela waliin deebi\'anii wal qunnamsiisuu…</string>
     <string name="call_end">Haasaa xumuraa</string>
     <string name="call_ended">Haasaan xumurame.</string>
     <string name="call_background_notification">Duubaan haasofni itti fufa</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Kaataloogichi sagalee afaan keessaniif mallatteeffame hin qabu. Sagaleewwan sadarkaa isaanii eeggatan ni argamu.</string>
     <string name="voice_catalog_error">Kataloogii sagalee fe\'uu hin dandeenye. Sagaleewwan sadarkaa isaanii eeggatan ni argamu.</string>
     <string name="voice_sample_text">Akkam. Sagaleen koo Proactiview keessatti akkasitti dhaga\'ama.</string>
-    <string name="settings_unsaved">Jijjiirama gara qindaa\'inootaatti saaguu?</string>
-    <string name="settings_discard">Jijjiirama gataa</string>
     <string name="shake_enabled">Yeroo bilbilaa sochii qaamaa raasaa</string>
     <string name="shake_sensitivity">Miira raasaa</string>
     <string name="shake_sensitivity_low">Gadi bu\'aa</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Fakkiiwwan qabaman banaa</string>
     <string name="capture_change">Galmee qabachuu jijjiiri</string>
     <string name="capture_default">Galfata qabachuu durtii fayyadami</string>
-    <string name="capture_folder_selected">Galfata filame. Iyyachuuf qusadhu.</string>
     <string name="capture_folder_error">Galfata qabachuu banuu ykn jijjiiruu hin dandeenye.</string>
     <string name="capture_photo_kind">suuraa</string>
     <string name="capture_screen_kind">suuraa iskiriinii</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Iskiriinii qooduun hin dandeenye.</string>
     <string name="capture_friendly_names">Suuraa fi suuraa iskiriiniidhaaf maqaa michuu fayyadamuu</string>
     <string name="capture_date_name">Guyyaa fi sa\'aatii maqaa qabachuu keessatti hammadhu</string>
-    <string name="update_open_error">Fooyya\'iinsa buufame banuun hin dandeenye.</string>
     <string name="capture_path">Galmee qabachuu\n%1$s jedhamuun beekama</string>
     <string name="call_option_unavailable">Tarkaanfiin kun yeroo ammaa kana hin jiru.</string>
     <string name="close">Cufuu</string>
-    <string name="update_ready">Update %1$s qophaa\'eera. Update banaa</string>
-    <string name="update_install_permission">Proactiview madda kana irraa apps akka install godhu hayyami, sana booda update sana irra deebi\'ii bana.</string>
     <string name="flashlight_toggle">Ifa harkaa jijjiiruu</string>
     <string name="screen_share_toggle">Qoodinsa iskiriinii jijjiiruu</string>
     <string name="report_response">Deebii gabaasaa</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">Kan biraa</string>
     <string name="report_comment">Yaada filannoo</string>
     <string name="report_send">Gabaasa ergaa</string>
-    <string name="report_sending">Gabaasa erguu...</string>
+    <string name="report_sending">Gabaasa erguu…</string>
     <string name="report_sent">Gabaasa ergame. Galatoomaa.</string>
     <string name="report_error">Gabaasni ergamuu hin dandeenye. Walitti hidhamiinsa kee ilaalii irra deebi\'ii yaali.</string>
     <string name="report_unavailable">Ijaarsa kana keessatti yeroodhaaf gabaasni hin argamu.</string>
     <string name="report_reason_required">Sababa filadhu.</string>
-    <string name="live_model">Moodeela haasawa kallattii</string>
     <string name="switch_model">Moodeela jijjiiri</string>
     <string name="model_switched">Moodeelli jijjiirame</string>
     <string name="allow_openai_search">Barbaacha weebsaayitii hayyamaa</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Sagalee maaykiroofoonii cufi / Sagalee maaykiroofoonii deebisii bani</string>
     <string name="call_toggle_camera">Kaameeraa ibsi / Kaameeraa cufaa</string>
     <string name="call_capture_view">Suuraa ka\'aa / suuraa iskiriinii</string>
-    <string name="call_control_on">Irra</string>
-    <string name="call_control_off">Dhaamsuu</string>
     <string name="model_configuration">Moodeelotaa fi qindeessaa furtuu API</string>
     <string name="call_controls_linked">Gochoonni dubbisaa iskiriinii qaree To\'annoo waamicha dabalataa irratti menu qaree baname waliin walsimu</string>
     <string name="call_controls_edit">To\'annoo waamicha gulaali</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Tartiiba moodeela</string>
     <string name="order_info">Haasaan kan jalqabu moodeela jalqabaa tarree kana keessatti argamu irraati. Yoo walqabsiisni API kufe, Proactiview moodeela itti aanu yaala, sana booda tarree gadi itti fufa. Moodeelotni ragaa hin qabne ni darbamu.</string>
-    <string name="order_keys">Moodeela filatame sochoosuuf Shift+Up ykn Shift+Down fayyadami.</string>
     <string name="move_up">Ol socho\'aa</string>
     <string name="move_down">Gad bu\'aa</string>
     <string name="home_tab">Mana</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Yeroo bilbilaa, moodeelli AI filatame fakkiiwwan koobilii keessan irraa fudhata. Yoo qunnamtii dhabde appichi kaameraa bilbilaa fayyadamuu danda\'a.</string>
     <string name="rayban_active">Kaameeraa koobilii Ray-Ban</string>
     <string name="rayban_fallback">Viidiyoon koochoo bade. Kaameeraa bilbilaa fayyadamuudhaan.</string>
-    <string name="rayban_connect_first">Dura Meta waliin wal qunnamsiisaa.</string>
     <string name="rayban_denied">Meta AI kaameeraa glasses kana akka seenan hin hayyamne.</string>
-    <string name="rayban_retry">Kaameeraa koobilii akka seenan hayyamii irra deebi\'ii yaali.</string>
     <string name="rayban_failed">Glasses waliin walqabsiisuu hin dandeenye. Meta AI ilaaliitii irra deebi\'ii yaali.</string>
     <string name="rayban_unavailable">Viidiyoon koobilii ykn kaameraa bilbilaa irraa hin jiru.</string>
     <string name="rayban_bluetooth">Meeshaalee dhiyoo jiran akka argattan hayyamaa, kunis koobilii keessan walitti hidhu.</string>
     <string name="call_switch_camera">Kaameeraa jijjiirraa</string>
     <string name="call_toggle_transcript">Tiraanskriiptii kallattiin jijjiiruu</string>
+    <string name="show_call_tabs">Yeroo haasawaatti caancaloota agarsiisi</string>
+    <string name="show_call_tabs_info">Yeroo gara caancala biraatti ceetu haasawni ofumaan yeroo muraasaaf dhaabata. Gara fuula jalqabaatti yeroo deebitu itti fufa.</string>
+    <string name="call_state_paused">Mariin yeroo muraasaaf dhaabbateera</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

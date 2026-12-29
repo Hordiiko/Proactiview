@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Benarkan akses mikrofon dalam Tetapan untuk memulakan perbualan.";
 "call.media_resumed" = "Menyambung semula.";
 "call.media_paused" = "Mikrofon, video dan lampu dimatikan. Pembantu akan menyelesaikan balasan semasanya, kemudian berdiam diri.";
+"call.state_paused" = "Perbualan dijeda";
+"settings.show_call_tabs" = "Tunjukkan tab semasa perbualan";
+"settings.show_call_tabs_info" = "Perbualan dijeda secara automatik apabila anda beralih ke tab lain. Perbualan disambung semula apabila anda kembali ke halaman utama.";
 "call.default_name" = "Perbualan";
 "call.state_failed" = "Ralat: %@";
 "call.screen_start" = "Kongsi skrin utama";

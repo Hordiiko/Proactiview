@@ -12,8 +12,10 @@ import org.w3c.dom.NodeList;
 
 import java.io.File;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.Locale;
 import java.util.Map;
+import java.util.Set;
 
 import javax.xml.parsers.DocumentBuilderFactory;
 
@@ -47,6 +49,19 @@ public final class QuickStartTest {
         assertEquals(ShortcutActivity.class.getName(), intent.getAttribute("android:targetClass"));
         // Android zapamiętuje odwołanie @string w targetPackage jako liczbę, a nie nazwę pakietu.
         assertEquals(BuildConfig.APPLICATION_ID, intent.getAttribute("android:targetPackage"));
+    }
+
+    @Test
+    public void shortcutCanWaitForTheSystemToPrepareTheResult() throws Exception {
+        NodeList activities = root(new File("src/main/AndroidManifest.xml")).getElementsByTagName("activity");
+        for (int i = 0; i < activities.getLength(); i++) {
+            Element activity = (Element) activities.item(i);
+            if (!".ShortcutActivity".equals(activity.getAttribute("android:name"))) continue;
+            assertFalse(activity.getAttribute("android:theme").endsWith("Theme.NoDisplay"));
+            assertEquals("true", activity.getAttribute("android:noHistory"));
+            return;
+        }
+        throw new AssertionError("Brak aktywności tworzenia skrótu");
     }
 
     @Test
@@ -96,13 +111,43 @@ public final class QuickStartTest {
     }
 
     @Test
+    public void languagePickerMatchesAllTranslationsWithoutDuplicateAliases() throws Exception {
+        Set<String> declared = new HashSet<>();
+        NodeList locales = root(new File(RES, "xml/locales.xml")).getElementsByTagName("locale");
+        for (int i = 0; i < locales.getLength(); i++) {
+            String tag = ((Element) locales.item(i)).getAttribute("android:name");
+            assertTrue(tag, declared.add(Locale.forLanguageTag(tag).toLanguageTag()));
+        }
+        File[] folders = RES.listFiles(dir -> dir.getName().startsWith("values")
+                && new File(dir, "strings.xml").isFile());
+        assertNotNull(folders);
+        for (File folder : folders) {
+            String tag = folder.getName().equals("values") ? "en" : folder.getName().substring("values-".length())
+                    .replace("b+", "").replace('+', '-').replaceFirst("-r(?=[A-Z]{2}$)", "-");
+            assertTrue(folder.toString(), declared.remove(Locale.forLanguageTag(tag).toLanguageTag()));
+        }
+        assertTrue(declared.toString(), declared.isEmpty());
+    }
+
+    @Test
     public void everyTranslationIncludesTheConversationAndAppNameInBothInstructions() throws Exception {
         File[] folders = RES.listFiles(dir -> dir.getName().startsWith("values")
                 && new File(dir, "strings.xml").isFile());
         assertNotNull(folders);
         assertTrue(folders.length > 1);
         for (File folder : folders) {
-            String template = strings(new File(folder, "strings.xml")).get("talking_to");
+            Map<String, String> labels = strings(new File(folder, "strings.xml"));
+            for (String key : new String[]{"provider_action", "model_option"}) {
+                String formatted = String.format(Locale.ROOT, labels.get(key), "FIRST", "SECOND");
+                for (String value : new String[]{"FIRST", "SECOND"}) {
+                    assertTrue(folder + ": " + key, formatted.contains(value));
+                    assertEquals(formatted.indexOf(value), formatted.lastIndexOf(value));
+                }
+            }
+            for (String key : new String[]{"call_connecting", "call_reconnecting", "report_sending"}) {
+                assertFalse(folder + ": " + key, labels.get(key).contains("..."));
+            }
+            String template = labels.get("talking_to");
             assertNotNull(folder.toString(), template);
             String model = String.format(Locale.ROOT, template, "TEST_MODEL");
             assertTrue(folder.toString(), model.contains("TEST_MODEL"));

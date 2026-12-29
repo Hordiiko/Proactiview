@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Bada damar makirufo a cikin Saituna don fara tattaunawa.";
 "call.media_resumed" = "Ci gaba";
 "call.media_paused" = "Makirifo, bidiyo da hasken wuta. Mataimakin zai gama amsarsa na yanzu, sannan yayi shiru.";
+"call.state_paused" = "An dakatar da hira na ɗan lokaci";
+"settings.show_call_tabs" = "Nuna shafuka yayin tattaunawa";
+"settings.show_call_tabs_info" = "Idan ka koma wani shafi, tattaunawar za ta tsaya na ɗan lokaci kai tsaye. Za ta ci gaba idan ka koma babban shafi.";
 "call.default_name" = "Tattaunawa";
 "call.state_failed" = "Kuskure: %@";
 "call.screen_start" = "Raba allon farko";

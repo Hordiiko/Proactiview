@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Tugoti ang mikropono nga maka-access sa Settings aron makasugod og panag-istoryahanay.";
 "call.media_resumed" = "Nagpadayon.";
 "call.media_paused" = "Gipatay ang mikropono, video ug suga. Tapuson sa katabang ang kasamtangang tubag niini, dayon magpakahilom.";
+"call.state_paused" = "Gihunong kadiyot ang panag-istorya";
+"settings.show_call_tabs" = "Ipakita ang mga tab samtang nag-istorya";
+"settings.show_call_tabs_info" = "Awtomatikong mohunong kadiyot ang panag-istorya kon mobalhin ka sa laing tab. Mopadayon kini kon mobalik ka sa unang panid.";
 "call.default_name" = "Pag-istoryahanay";
 "call.state_failed" = "Sayop: %@";
 "call.screen_start" = "Ipakigbahin ang panguna nga screen";

@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">सहाय्यकाशी थेट बोला आणि कॅमेऱ्यात काय दिसते याचे वर्णन ऐका. मॉडेलवर अवलंबून, तुम्ही न विचारता महत्त्वपूर्ण बदलांबद्दल देखील ऐकू शकता.</string>
     <string name="start_call">संभाषण सुरू करा</string>
     <string name="shortcut_short">संभाषण सुरू करा</string>
     <string name="settings">सेटिंग्ज</string>
@@ -48,9 +47,9 @@
     <string name="save">जतन करा</string>
     <string name="history_error">ॲप संभाषण इतिहासात प्रवेश करू शकला नाही.</string>
     <string name="call_heading">थेट संभाषण</string>
-    <string name="call_connecting">मॉडेलशी कनेक्ट करत आहे...</string>
+    <string name="call_connecting">मॉडेलशी कनेक्ट करत आहे…</string>
     <string name="call_connected">मॉडेलशी जोडलेले आहे.</string>
-    <string name="call_reconnecting">मॉडेलशी पुन्हा कनेक्ट करत आहे...</string>
+    <string name="call_reconnecting">मॉडेलशी पुन्हा कनेक्ट करत आहे…</string>
     <string name="call_end">संभाषण संपवा</string>
     <string name="call_ended">संवाद संपला.</string>
     <string name="call_background_notification">पार्श्वभूमीत संभाषण सुरू आहे</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">कॅटलॉगमध्ये तुमच्या भाषेसाठी कोणतेही आवाज टॅग केलेले नाहीत. मानक आवाज उपलब्ध आहेत.</string>
     <string name="voice_catalog_error">व्हॉइस कॅटलॉग लोड करू शकलो नाही. मानक आवाज उपलब्ध आहेत.</string>
     <string name="voice_sample_text">नमस्कार. Proactiview मध्ये माझा आवाज असाच आहे.</string>
-    <string name="settings_unsaved">सेटिंग्जमध्ये बदल सेव्ह करायचे?</string>
-    <string name="settings_discard">बदल टाकून द्या</string>
     <string name="shake_enabled">कॉल दरम्यान हावभाव हलवा</string>
     <string name="shake_sensitivity">शेक संवेदनशीलता</string>
     <string name="shake_sensitivity_low">कमी</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">कॅप्चर केलेल्या प्रतिमा उघडा</string>
     <string name="capture_change">कॅप्चर फोल्डर बदला</string>
     <string name="capture_default">डीफॉल्ट कॅप्चर फोल्डर वापरा</string>
-    <string name="capture_folder_selected">फोल्डर निवडले. अर्ज करण्यासाठी सेव्ह करा.</string>
     <string name="capture_folder_error">कॅप्चर फोल्डर उघडणे किंवा बदलणे शक्य नाही.</string>
     <string name="capture_photo_kind">फोटो</string>
     <string name="capture_screen_kind">स्क्रीनशॉट</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">स्क्रीन शेअर करू शकलो नाही.</string>
     <string name="capture_friendly_names">फोटो आणि स्क्रीनशॉटसाठी अनुकूल नावे वापरा</string>
     <string name="capture_date_name">कॅप्चर नावांमध्ये तारीख आणि वेळ समाविष्ट करा</string>
-    <string name="update_open_error">डाउनलोड केलेले अपडेट उघडू शकले नाही.</string>
     <string name="capture_path">फोल्डर कॅप्चर करा\n%1$s</string>
     <string name="call_option_unavailable">ही क्रिया सध्या अनुपलब्ध आहे.</string>
     <string name="close">बंद करा</string>
-    <string name="update_ready">%1$s अपडेट तयार आहे. अपडेट उघडा</string>
-    <string name="update_install_permission">Proactiview ला या स्रोतावरून ॲप्स इंस्टॉल करण्याची अनुमती द्या, नंतर अपडेट पुन्हा उघडा.</string>
     <string name="flashlight_toggle">टॉगल टॉगल करा</string>
     <string name="screen_share_toggle">स्क्रीन शेअरिंग टॉगल करा</string>
     <string name="report_response">प्रतिसाद कळवा</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">इतर</string>
     <string name="report_comment">पर्यायी टिप्पणी</string>
     <string name="report_send">अहवाल पाठवा</string>
-    <string name="report_sending">अहवाल पाठवत आहे...</string>
+    <string name="report_sending">अहवाल पाठवत आहे…</string>
     <string name="report_sent">अहवाल पाठवला. धन्यवाद.</string>
     <string name="report_error">अहवाल पाठवता आला नाही. तुमचे कनेक्शन तपासा आणि पुन्हा प्रयत्न करा.</string>
     <string name="report_unavailable">या बिल्डमध्ये अहवाल देणे तात्पुरते अनुपलब्ध आहे.</string>
     <string name="report_reason_required">एक कारण निवडा.</string>
-    <string name="live_model">लाइव्ह संभाषणाचे मॉडेल</string>
     <string name="switch_model">मॉडेल बदला</string>
     <string name="model_switched">मॉडेल बदलले</string>
     <string name="allow_openai_search">वेब शोधाची अनुमती द्या</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">मायक्रोफोन निःशब्द करा / मायक्रोफोन अनम्यूट करा</string>
     <string name="call_toggle_camera">कॅमेरा चालू करा / कॅमेरा बंद करा</string>
     <string name="call_capture_view">फोटो काढा / स्क्रीनशॉट</string>
-    <string name="call_control_on">चालू</string>
-    <string name="call_control_off">बंद</string>
     <string name="model_configuration">मॉडेल आणि API की कॉन्फिगरेशन</string>
     <string name="call_controls_linked">अधिक कॉल नियंत्रण बटणावरील स्क्रीन रीडर क्रिया बटणाद्वारे उघडलेल्या मेनूशी जुळतात</string>
     <string name="call_controls_edit">कॉल नियंत्रणे संपादित करा</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">मॉडेल ऑर्डर</string>
     <string name="order_info">सूचीतील पहिल्या मॉडेलसह संभाषण सुरू होते. एपीआय कनेक्शन अयशस्वी झाल्यास, प्रोएक्टिव्ह्यू पुढील मॉडेलचा प्रयत्न करते, नंतर सूची खाली चालू ठेवते. क्रेडेन्शियल नसलेले मॉडेल वगळले आहेत.</string>
-    <string name="order_keys">निवडलेले मॉडेल हलविण्यासाठी Shift+Up किंवा Shift+Down वापरा.</string>
     <string name="move_up">वर हलवा</string>
     <string name="move_down">खाली हलवा</string>
     <string name="home_tab">घर</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">कॉल दरम्यान, निवडलेले AI मॉडेल तुमच्या चष्म्यातून प्रतिमा प्राप्त करते. तुम्ही कनेक्शन गमावल्यास, ॲप फोन कॅमेरा वापरू शकतो.</string>
     <string name="rayban_active">रे-बॅन चष्मा कॅमेरा</string>
     <string name="rayban_fallback">चष्मा व्हिडिओ हरवला. फोन कॅमेरा वापरणे.</string>
-    <string name="rayban_connect_first">प्रथम मेटाशी कनेक्ट करा.</string>
     <string name="rayban_denied">Meta AI ने चष्मा कॅमेरा प्रवेश मंजूर केला नाही.</string>
-    <string name="rayban_retry">चष्मा कॅमेऱ्यामध्ये प्रवेश करण्याची अनुमती द्या आणि पुन्हा प्रयत्न करा.</string>
     <string name="rayban_failed">चष्मा जोडू शकलो नाही. Meta AI तपासा आणि पुन्हा प्रयत्न करा.</string>
     <string name="rayban_unavailable">चष्मा किंवा फोन कॅमेऱ्यातील कोणताही व्हिडिओ नाही.</string>
     <string name="rayban_bluetooth">तुमचा चष्मा जोडण्यासाठी जवळपासच्या डिव्हाइसेसना प्रवेश द्या.</string>
     <string name="call_switch_camera">कॅमेरा स्विच करा</string>
     <string name="call_toggle_transcript">थेट प्रतिलेख टॉगल करा</string>
+    <string name="show_call_tabs">संभाषणादरम्यान टॅब दाखवा</string>
+    <string name="show_call_tabs_info">दुसऱ्या टॅबवर गेल्यावर संभाषण आपोआप थांबते. मुख्यपृष्ठावर परतल्यावर ते पुन्हा सुरू होते.</string>
+    <string name="call_state_paused">संभाषण तात्पुरते थांबवले आहे</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s। %2$s</string>
 </resources>

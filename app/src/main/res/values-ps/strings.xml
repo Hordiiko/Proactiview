@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">له یوه مرستیال سره ژوندۍ خبرې وکړئ او د هغه څه تشریح واورئ چې کمره یې ویني. په موډل پورې اړه لري، تاسو کولی شئ پرته له پوښتنې پرته د مهمو بدلونونو په اړه واورئ.</string>
     <string name="start_call">خبرې اترې پیل کړئ</string>
     <string name="shortcut_short">خبرې اترې پیل کړئ</string>
     <string name="settings">ترتیبات</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">کټالوګ ستاسو د ژبې لپاره هیڅ غږ نه لري. معیاري غږونه شتون لري.</string>
     <string name="voice_catalog_error">د غږ کتلاګ پورته نشو کړای. معیاري غږونه شتون لري.</string>
     <string name="voice_sample_text">سلام. دا څنګه زما غږ په Proactiview کې غږیږي.</string>
-    <string name="settings_unsaved">په ترتیباتو کې بدلونونه خوندي کړئ؟</string>
-    <string name="settings_discard">بدلونونه پریږدئ</string>
     <string name="shake_enabled">د زنګ وهلو په وخت کې اشاره وهل</string>
     <string name="shake_sensitivity">حساسیت ټکان کړئ</string>
     <string name="shake_sensitivity_low">ټیټ</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">نیول شوي عکسونه خلاص کړئ</string>
     <string name="capture_change">د نیول فولډر بدل کړئ</string>
     <string name="capture_default">د ډیفالټ نیول فولډر وکاروئ</string>
-    <string name="capture_folder_selected">فولډر غوره شوی. د درخواست کولو لپاره خوندي کړئ.</string>
     <string name="capture_folder_error">د کیپچر فولډر خلاص یا بدل نشو.</string>
     <string name="capture_photo_kind">انځور</string>
     <string name="capture_screen_kind">سکرین شاټ</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">سکرین شریک نشو.</string>
     <string name="capture_friendly_names">د عکسونو او سکرین شاټونو لپاره دوستانه نومونه وکاروئ</string>
     <string name="capture_date_name">د نیولو په نومونو کې نیټه او وخت شامل کړئ</string>
-    <string name="update_open_error">ډاونلوډ شوی اپډیټ خلاص نشو.</string>
     <string name="capture_path">فولډر نیول\n%1$s</string>
     <string name="call_option_unavailable">دا عمل اوس مهال شتون نلري.</string>
     <string name="close">تړل</string>
-    <string name="update_ready">تازه %1$s چمتو دی. تازه کول خلاص کړئ</string>
-    <string name="update_install_permission">Proactiview ته اجازه ورکړئ چې له دې سرچینې څخه ایپسونه نصب کړي، بیا تازه کول خلاص کړئ.</string>
     <string name="flashlight_toggle">فلش لائټ بدل کړئ</string>
     <string name="screen_share_toggle">د سکرین شریکول بدل کړئ</string>
     <string name="report_response">راپور ځواب</string>
@@ -157,7 +150,6 @@
     <string name="report_error">راپور نشي لیږلی. خپل پیوستون وګورئ او بیا هڅه وکړئ.</string>
     <string name="report_unavailable">راپور ورکول په لنډمهاله توګه په دې جوړښت کې شتون نلري.</string>
     <string name="report_reason_required">یو دلیل وټاکئ.</string>
-    <string name="live_model">د ژوندۍ خبرې ماډل</string>
     <string name="switch_model">ماډل بدل کړئ</string>
     <string name="model_switched">ماډل بدل شو</string>
     <string name="allow_openai_search">د ویب لټون اجازه ورکړئ</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">مایکروفون خاموش کړئ / مایکروفون بېرته چالان کړئ</string>
     <string name="call_toggle_camera">کیمره چالان کړئ / کیمره بنده کړئ</string>
     <string name="call_capture_view">عکس واخلئ / سکرین شاټ</string>
-    <string name="call_control_on">پر</string>
-    <string name="call_control_off">بند</string>
     <string name="model_configuration">ماډلونه او د API کلیدي ترتیب</string>
     <string name="call_controls_linked">د نور کال کنټرول تڼۍ کې د سکرین لوستونکي کړنې د تڼۍ لخوا پرانیستل شوي مینو سره سمون لري</string>
     <string name="call_controls_edit">د تلیفون کنټرولونه ایډیټ کړئ</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">د ماډل امر</string>
     <string name="order_info">خبرې اترې په لیست کې د لومړي ماډل سره پیل کیږي. که د API پیوستون ناکام شي، Proactiview راتلونکی ماډل هڅه کوي، بیا لیست ته ادامه ورکوي. ماډلونه پرته له اعتباره پریښودل شوي.</string>
-    <string name="order_keys">د ټاکل شوي ماډل حرکت کولو لپاره Shift+Up یا Shift+Down وکاروئ.</string>
     <string name="move_up">پورته لاړ شه</string>
     <string name="move_down">لاندې حرکت وکړئ</string>
     <string name="home_tab">کور</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">د زنګ وهلو په جریان کې، ټاکل شوی AI ماډل ستاسو د شیشې څخه عکسونه ترلاسه کوي. که تاسو اړیکه له لاسه ورکړئ، نو ایپ ممکن د تلیفون کیمره وکاروي.</string>
     <string name="rayban_active">د Ray-بان شیشې کیمره</string>
     <string name="rayban_fallback">د شیشې ویډیو له لاسه ورکړه. د تلیفون کیمرې کارول.</string>
-    <string name="rayban_connect_first">لومړی میټا سره وصل شئ.</string>
     <string name="rayban_denied">میټا AI د شیشې کیمرې ته لاسرسی ندی ورکړی.</string>
-    <string name="rayban_retry">د شیشې کیمرې ته د لاسرسي اجازه ورکړئ او بیا هڅه وکړئ.</string>
     <string name="rayban_failed">شیشې سره وصل نشو. میټا AI وګورئ او بیا هڅه وکړئ.</string>
     <string name="rayban_unavailable">د شیشې یا د تلیفون کیمرې څخه هیڅ ویډیو نشته.</string>
     <string name="rayban_bluetooth">ستاسو د شیشې سره نښلولو لپاره نږدې وسایلو ته د لاسرسي اجازه ورکړئ.</string>
     <string name="call_switch_camera">کیمره بدل کړئ</string>
     <string name="call_toggle_transcript">ژوندی لیږد بدل کړئ</string>
+    <string name="show_call_tabs">د خبرو پر مهال ټبونه وښیه</string>
+    <string name="show_call_tabs_info">بل ټب ته په تګ سره خبرې په اوتومات ډول ځنډېږي. اصلي پاڼې ته په بېرته راتګ سره خبرې بیا پیلېږي.</string>
+    <string name="call_state_paused">خبرې اترې لنډمهاله درول شوې دي</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s۔ %2$s</string>
 </resources>

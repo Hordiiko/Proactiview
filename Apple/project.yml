@@ -159,6 +159,8 @@ targets:
         PRODUCT_NAME: Proactiview
         DEVELOPMENT_TEAM: 24746SFK95
         CODE_SIGN_ENTITLEMENTS: Supporting/Proactiview-macOS.entitlements
+        # Skróty App Intents są kompilowane wyłącznie w aplikacji na iOS.
+        LM_SKIP_METADATA_EXTRACTION: YES
       configs:
         Release:
           CODE_SIGN_STYLE: Manual

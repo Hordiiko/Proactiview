@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Kömekçi bilen göni gürleşiň we kameranyň görýän zatlarynyň düşündirişini diňläň. Modeliň görnüşine baglylykda, möhüm üýtgeşmeler hakda soraman hem eşidip bilersiňiz.</string>
     <string name="start_call">Söhbetdeşlige başlaň</string>
     <string name="shortcut_short">Söhbetdeşlige başlaň</string>
     <string name="settings">Sazlamalar</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Katalogda diliňiz üçin bellik edilen ses ýok. Adaty sesler bar.</string>
     <string name="voice_catalog_error">Ses katalogyny ýükläp bolmady Adaty sesler bar.</string>
     <string name="voice_sample_text">Salam Ine, sesim Proactiview-de şeýle eşidilýär.</string>
-    <string name="settings_unsaved">Sazlamalara üýtgeşmeler ýazdyrmalymy?</string>
-    <string name="settings_discard">Üýtgeşmeleri ret et</string>
     <string name="shake_enabled">Çagyryş wagtynda yşarat ediň</string>
     <string name="shake_sensitivity">Duýgurlygy silkit</string>
     <string name="shake_sensitivity_low">Pes</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Surata alnan suratlary açyň</string>
     <string name="capture_change">Surata almak bukjasyny üýtgediň</string>
     <string name="capture_default">Adaty surata düşüriş bukjasyny ulanyň</string>
-    <string name="capture_folder_selected">Papka saýlandy Giriş üçin ýazdyryň.</string>
     <string name="capture_folder_error">Surata almak bukjasyny açyp ýa-da üýtgedip bolmady.</string>
     <string name="capture_photo_kind">surat</string>
     <string name="capture_screen_kind">skrinshot</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Ekrany paýlaşyp bilmedim</string>
     <string name="capture_friendly_names">Suratlar we ekran suratlary üçin dostlukly atlary ulanyň</string>
     <string name="capture_date_name">Surata alnan atlara senäni we wagty goşuň</string>
-    <string name="update_open_error">Göçürilen täzelenmäni açyp bolmady.</string>
     <string name="capture_path">Papkany al\n%1$s</string>
     <string name="call_option_unavailable">Bu hereket häzir elýeterli däl.</string>
     <string name="close">.Akyn</string>
-    <string name="update_ready">%1$s täzelenmäge taýýar. Täzelenmäni açyň</string>
-    <string name="update_install_permission">Proactiview-den bu çeşmeden programmalary gurmaga rugsat beriň, täzelenmäni täzeden açyň.</string>
     <string name="flashlight_toggle">Elçyrany çalşyň</string>
     <string name="screen_share_toggle">Ekrany paýlaşmagy üýtgediň</string>
     <string name="report_response">Jogap beriň</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Hasabat iberilip bilinmedi. Baglanyşygyňyzy barlaň we gaýtadan synanyşyň.</string>
     <string name="report_unavailable">Bu binada hasabat bermek wagtlaýynça elýeterli däl.</string>
     <string name="report_reason_required">Sebäbini saýlaň.</string>
-    <string name="live_model">Göni söhbetdeşlik modeli</string>
     <string name="switch_model">Modeli çalyş</string>
     <string name="model_switched">Model çalşyldy</string>
     <string name="allow_openai_search">Web gözlegine rugsat beriň</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Mikrofony öçüriň / Mikrofony täzeden açyň</string>
     <string name="call_toggle_camera">Kamerany açyň / Kamerany öçüriň</string>
     <string name="call_capture_view">Surata alyň / skrinshot</string>
-    <string name="call_control_on">Işlediň</string>
-    <string name="call_control_off">Öçürilen</string>
     <string name="model_configuration">Modeller we API açar konfigurasiýasy</string>
     <string name="call_controls_linked">Has köp jaň dolandyryş dolandyryş düwmesindäki ekran okaýjy hereketleri, düwme bilen açylan menýu bilen gabat gelýär</string>
     <string name="call_controls_edit">Çagyryş dolandyryşlaryny redaktirläň</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Model tertibi</string>
     <string name="order_info">Söhbet sanawdaky ilkinji model bilen başlaýar. API birikmesi şowsuz bolsa, Proactiview indiki modeli synap görýär we sanawdan aşakda dowam edýär. Şahsyýetnamasyz modeller atlanýar.</string>
-    <string name="order_keys">Saýlanan modeli geçirmek üçin Shift + Up ýa-da Shift + Down ulanyň.</string>
     <string name="move_up">Göçüriň</string>
     <string name="move_down">Aşak süýşüriň</string>
     <string name="home_tab">Öý</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Çagyryş wagtynda saýlanan AI modeli äýnegiňizden şekilleri alýar. Baglanyşygy ýitirseňiz, programma telefon kamerasyny ulanyp biler.</string>
     <string name="rayban_active">Reý-Ban äýnek kamerasy</string>
     <string name="rayban_fallback">Aýna wideo ýitdi. Telefon kamerasyny ulanmak.</string>
-    <string name="rayban_connect_first">Ilki Meta birikdiriň.</string>
     <string name="rayban_denied">Meta AI äýnek kamerasyna girmäge rugsat bermedi.</string>
-    <string name="rayban_retry">Aýna kamerasyna girmäge rugsat beriň we gaýtadan synanyşyň.</string>
     <string name="rayban_failed">Stakana birigip bilmedim. Meta AI-ni barlaň we gaýtadan synanyşyň.</string>
     <string name="rayban_unavailable">Aýnadan ýa-da telefon kamerasyndan wideo ýok.</string>
     <string name="rayban_bluetooth">Stakanyňyzy birikdirmek üçin ýakyn enjamlara girmäge rugsat beriň.</string>
     <string name="call_switch_camera">Kamerany çalyş</string>
     <string name="call_toggle_transcript">Göni transkripsiýany üýtgediň</string>
+    <string name="show_call_tabs">Söhbet wagtynda goýmalary görkez</string>
+    <string name="show_call_tabs_info">Başga goýma geçeniňizde söhbet awtomatik usulda säginýär. Baş sahypa dolananyňyzda söhbet dowam edýär.</string>
+    <string name="call_state_paused">Söhbet wagtlaýyn saklandy</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

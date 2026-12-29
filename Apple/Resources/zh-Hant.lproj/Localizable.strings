@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "在「設定」中允許存取麥克風以開始對話。";
 "call.media_resumed" = "繼續。";
 "call.media_paused" = "麦克风、视频和灯关闭。助理將完成當前的回复，然後保持安靜。";
+"call.state_paused" = "對話已暫停";
+"settings.show_call_tabs" = "對話時顯示分頁";
+"settings.show_call_tabs_info" = "切換到其他分頁時，對話會自動暫停。返回首頁後，對話會繼續。";
 "call.default_name" = "對話";
 "call.state_failed" = "錯誤：%@";
 "call.screen_start" = "分享主螢幕";

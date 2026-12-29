@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Chcete-li zahájit konverzaci, povolte v Nastavení přístup k mikrofonu.";
 "call.media_resumed" = "Obnovování.";
 "call.media_paused" = "Mikrofon, video a světla vypnutá. Asistent dokončí svou aktuální odpověď a poté zůstane zticha.";
+"call.state_paused" = "Konverzace pozastavena";
+"settings.show_call_tabs" = "Zobrazovat karty během hovoru";
+"settings.show_call_tabs_info" = "Při přechodu na jinou kartu se hovor automaticky pozastaví. Po návratu na hlavní stránku bude pokračovat.";
 "call.default_name" = "Konverzace";
 "call.state_failed" = "Chyba: %@";
 "call.screen_start" = "Sdílet primární obrazovku";

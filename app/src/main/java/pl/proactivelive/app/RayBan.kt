@@ -11,6 +11,7 @@ import android.graphics.YuvImage
 import android.os.Build
 import android.os.SystemClock
 import androidx.annotation.RequiresApi
+import androidx.core.content.edit
 import com.meta.wearable.dat.camera.addCamera
 import com.meta.wearable.dat.camera.types.StreamConfiguration
 import com.meta.wearable.dat.camera.types.StreamState
@@ -84,7 +85,9 @@ internal object RayBan {
         return runCatching {
             if (connect && !registered()) Wearables.startRegistration(activity)
             if (!connect && registered()) Wearables.startUnregistration(activity)
-            activity.getSharedPreferences(ENABLED, Context.MODE_PRIVATE).edit().putBoolean(ENABLED, connect).apply()
+            activity.getSharedPreferences(ENABLED, Context.MODE_PRIVATE).edit {
+                putBoolean(ENABLED, connect)
+            }
         }.isSuccess
     }
 

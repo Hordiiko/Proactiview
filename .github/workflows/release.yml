@@ -60,10 +60,17 @@ jobs:
         uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880
         with:
           distribution: temurin
-          java-version: "17"
+          # Starsze tagi zawierają Gradle 8 i nie mają jeszcze pliku .java-version.
+          java-version: ${{ hashFiles('.java-version') == '' && '17' || '' }}
+          java-version-file: ${{ hashFiles('.java-version') != '' && '.java-version' || '' }}
+          check-latest: true
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@0723195856401067f7a2779048b490ace7a47d7c
+
+      - name: Sprawdź narzędzia NDK
+        if: hashFiles('.github/scripts/ensure_android_ndk.py') != ''
+        run: python3 .github/scripts/ensure_android_ndk.py
 
       - name: Select version and build
         run: python3 .github/scripts/release_version.py "$RELEASE_TAG"

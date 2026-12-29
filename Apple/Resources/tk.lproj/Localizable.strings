@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Gepleşige başlamak üçin Sazlamalarda mikrofona girmäge rugsat beriň.";
 "call.media_resumed" = "Dowam etmek.";
 "call.media_paused" = "Mikrofon, wideo we yşyklar. Kömekçi häzirki jogabyny gutarar, soň bolsa dymyň.";
+"call.state_paused" = "Söhbet wagtlaýyn saklandy";
+"settings.show_call_tabs" = "Söhbet wagtynda goýmalary görkez";
+"settings.show_call_tabs_info" = "Başga goýma geçeniňizde söhbet awtomatik usulda säginýär. Baş sahypa dolananyňyzda söhbet dowam edýär.";
 "call.default_name" = "Söhbet";
 "call.state_failed" = "Roralňyşlyk: %@";
 "call.screen_start" = "Esasy ekrany paýlaşyň";

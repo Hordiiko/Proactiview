@@ -93,7 +93,7 @@ jobs:
           xcodebuild -project Proactiview.xcodeproj
           -scheme Proactiview-macOS
           -configuration Debug
-          -destination 'platform=macOS'
+          -destination 'generic/platform=macOS'
           -derivedDataPath "$RUNNER_TEMP/Proactiview-DerivedData"
           CODE_SIGNING_ALLOWED=NO
           build

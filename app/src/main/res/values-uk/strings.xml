@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Розмовляйте наживо з помічником і слухайте опис того, що бачить камера. Помічник може сам описати важливі зміни в кадрі, навіть якщо ви ні про що не запитуєте.</string>
     <string name="start_call">Почати розмову</string>
     <string name="shortcut_short">Почати розмову</string>
     <string name="settings">Налаштування</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">У каталозі немає голосів, позначених для вашої мови. Доступні стандартні голоси.</string>
     <string name="voice_catalog_error">Не вдалося завантажити голосовий каталог. Доступні стандартні голоси.</string>
     <string name="voice_sample_text">Привіт. Ось як звучить мій голос у Proactiview.</string>
-    <string name="settings_unsaved">Зберегти зміни в налаштуваннях?</string>
-    <string name="settings_discard">Скасувати зміни</string>
     <string name="shake_enabled">Жест струшування під час дзвінків</string>
     <string name="shake_sensitivity">Чутливість до тремтіння</string>
     <string name="shake_sensitivity_low">Низький</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Відкрийте зроблені зображення</string>
     <string name="capture_change">Змінити папку запису</string>
     <string name="capture_default">Використовуйте папку запису за замовчуванням</string>
-    <string name="capture_folder_selected">Папку вибрано. Збережіть, щоб застосувати.</string>
     <string name="capture_folder_error">Не вдалося відкрити або змінити папку запису.</string>
     <string name="capture_photo_kind">фото</string>
     <string name="capture_screen_kind">скріншот</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Не вдалося поділитися екраном.</string>
     <string name="capture_friendly_names">Використовуйте зрозумілі назви для фотографій і скріншотів</string>
     <string name="capture_date_name">Включіть дату й час у назви знімків</string>
-    <string name="update_open_error">Не вдалося відкрити завантажене оновлення.</string>
     <string name="capture_path">Папка захоплення\n%1$s</string>
     <string name="call_option_unavailable">Ця дія зараз недоступна.</string>
     <string name="close">Закрити</string>
-    <string name="update_ready">Оновлення %1$s готове. Відкрийте оновлення</string>
-    <string name="update_install_permission">Дозвольте Proactiview установлювати програми з цього джерела, а потім знову відкрийте оновлення.</string>
     <string name="flashlight_toggle">Увімкнути ліхтарик</string>
     <string name="screen_share_toggle">Увімкнути спільний доступ до екрана</string>
     <string name="report_response">Повідомити про відповідь</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Не вдалося надіслати звіт. Перевірте підключення та повторіть спробу.</string>
     <string name="report_unavailable">Звітування тимчасово недоступне в цій збірці.</string>
     <string name="report_reason_required">Виберіть причину.</string>
-    <string name="live_model">Модель для розмови наживо</string>
     <string name="switch_model">Перемкнути модель</string>
     <string name="model_switched">Модель перемкнено</string>
     <string name="allow_openai_search">Дозволити веб-пошук</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Вимкнути мікрофон / Увімкнути мікрофон</string>
     <string name="call_toggle_camera">Увімкніть камеру / Вимкніть камеру</string>
     <string name="call_capture_view">Зробіть фото / скріншот</string>
-    <string name="call_control_on">Увімкнено</string>
-    <string name="call_control_off">Вимкнено</string>
     <string name="model_configuration">Моделі та налаштування ключа API</string>
     <string name="call_controls_linked">Дії програми зчитування з екрана на кнопці Більше елементів керування викликом відповідають меню, яке відкривається цією кнопкою</string>
     <string name="call_controls_edit">Редагувати елементи керування дзвінками</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Типове замовлення</string>
     <string name="order_info">Розмова починається з першої моделі в списку. Якщо підключення через API не вдається, Proactiview пробує наступну модель, а потім продовжує список. Моделі без облікових даних пропускаються.</string>
-    <string name="order_keys">Використовуйте Shift+Вгору або Shift+Вниз, щоб перемістити вибрану модель.</string>
     <string name="move_up">Рухатися вгору</string>
     <string name="move_down">Рухатися вниз</string>
     <string name="home_tab">додому</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Під час розмови вибрана модель ШІ отримує зображення з ваших окулярів. У разі втрати з’єднання програма може використовувати камеру телефону.</string>
     <string name="rayban_active">Камера в окулярах Ray-Ban</string>
     <string name="rayban_fallback">Втрачено відео окулярів. Використання камери телефону.</string>
-    <string name="rayban_connect_first">Спочатку підключіться до Meta.</string>
     <string name="rayban_denied">Meta AI не надав доступ до камери окулярів.</string>
-    <string name="rayban_retry">Надайте доступ до камери окулярів і повторіть спробу.</string>
     <string name="rayban_failed">Не вдалося підключитися до окулярів. Перевірте Meta AI і повторіть спробу.</string>
     <string name="rayban_unavailable">Немає відео з окулярів чи камери телефону.</string>
     <string name="rayban_bluetooth">Надайте доступ до пристроїв поблизу, щоб підключити окуляри.</string>
     <string name="call_switch_camera">Переключити камеру</string>
     <string name="call_toggle_transcript">Перемкнути живу транскрипцію</string>
+    <string name="show_call_tabs">Показувати вкладки під час розмови</string>
+    <string name="show_call_tabs_info">Коли ви переходите на іншу вкладку, розмова автоматично призупиняється. Після повернення на головну сторінку розмова відновлюється.</string>
+    <string name="call_state_paused">Розмову призупинено</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

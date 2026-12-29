@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Sta microfoontoegang toe in Instellingen om een ​​gesprek te starten.";
 "call.media_resumed" = "Hervatten.";
 "call.media_paused" = "Microfoon, video en lichten uit. De assistent voltooit het huidige antwoord en blijft dan stil.";
+"call.state_paused" = "Gesprek gepauzeerd";
+"settings.show_call_tabs" = "Tabbladen tonen tijdens een gesprek";
+"settings.show_call_tabs_info" = "Als je naar een ander tabblad gaat, wordt het gesprek automatisch gepauzeerd. Het gaat verder zodra je terugkeert naar de startpagina.";
 "call.default_name" = "Gesprek";
 "call.state_failed" = "Fout: %@";
 "call.screen_start" = "Deel het primaire scherm";

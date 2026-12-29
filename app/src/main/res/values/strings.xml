@@ -1,6 +1,5 @@
 <resources>
     <string name="app_name" translatable="false">Proactiview</string>
-    <string name="home_description">Talk live with an assistant and hear descriptions of what the camera sees. The assistant can describe important changes in the image even before you ask.</string>
     <string name="start_call">Start conversation</string>
     <string name="shortcut_short">Start conversation</string>
     <string name="settings">Settings</string>
@@ -106,8 +105,6 @@
     <string name="voice_catalog_empty">The catalog has no voices tagged for your language. Standard voices are available.</string>
     <string name="voice_catalog_error">Could not load the voice catalog. Standard voices are available.</string>
     <string name="voice_sample_text">Hello. This is how my voice sounds in Proactiview.</string>
-    <string name="settings_unsaved">Save changes to settings?</string>
-    <string name="settings_discard">Discard changes</string>
     <string name="shake_enabled">Shake gesture during calls</string>
     <string name="shake_sensitivity">Shake sensitivity</string>
     <string name="shake_sensitivity_low">Low</string>
@@ -121,7 +118,6 @@
     <string name="capture_open">Open captured images</string>
     <string name="capture_change">Change capture folder</string>
     <string name="capture_default">Use the default capture folder</string>
-    <string name="capture_folder_selected">Folder selected. Save to apply.</string>
     <string name="capture_folder_error">Could not open or change the capture folder.</string>
     <string name="capture_photo_kind">photo</string>
     <string name="capture_screen_kind">screenshot</string>
@@ -132,12 +128,9 @@
     <string name="screen_share_error">Could not share the screen.</string>
     <string name="capture_friendly_names">Use friendly names for photos and screenshots</string>
     <string name="capture_date_name">Include the date and time in capture names</string>
-    <string name="update_open_error">Could not open the downloaded update.</string>
     <string name="capture_path">Capture folder\n%1$s</string>
     <string name="call_option_unavailable">This action is unavailable right now.</string>
     <string name="close">Close</string>
-    <string name="update_ready">Update %1$s is ready. Open update</string>
-    <string name="update_install_permission">Allow Proactiview to install apps from this source, then open the update again.</string>
     <string name="flashlight_toggle">Toggle flashlight</string>
     <string name="screen_share_toggle">Toggle screen sharing</string>
     <string name="report_response">Report response</string>
@@ -158,7 +151,6 @@
     <string name="report_error">The report could not be sent. Check your connection and try again.</string>
     <string name="report_unavailable">Reporting is temporarily unavailable in this build.</string>
     <string name="report_reason_required">Choose a reason.</string>
-    <string name="live_model">Live conversation model</string>
     <string name="model_configuration">Models and API key configuration</string>
     <string name="switch_model">Switch model</string>
     <string name="model_switched">Model switched</string>
@@ -179,11 +171,8 @@
     <string name="call_prepared_message">Prepared message</string>
     <string name="call_prepared_message_send">Send prepared message</string>
     <string name="call_capture_view">Take a photo or screenshot</string>
-    <string name="call_control_on">On</string>
-    <string name="call_control_off">Off</string>
     <string name="model_order">Model order</string>
     <string name="order_info">The conversation starts with the first model on the list. If the API connection fails, Proactiview tries the next model, then continues down the list. Models without credentials are skipped.</string>
-    <string name="order_keys">Use Shift+Up or Shift+Down to move the selected model.</string>
     <string name="move_up">Move up</string>
     <string name="move_down">Move down</string>
     <string name="home_tab">Home</string>
@@ -215,12 +204,15 @@
     <string name="rayban_hint">During a call, the selected AI model receives images from your glasses. If you lose the connection, the app may use the phone camera.</string>
     <string name="rayban_active">Ray-Ban glasses camera</string>
     <string name="rayban_fallback">Glasses video lost. Using the phone camera.</string>
-    <string name="rayban_connect_first">Connect to Meta first.</string>
     <string name="rayban_denied">Meta AI did not grant access to the glasses camera.</string>
-    <string name="rayban_retry">Allow access to the glasses camera and try again.</string>
     <string name="rayban_failed">Could not connect to the glasses. Check Meta AI and try again.</string>
     <string name="rayban_unavailable">No video from the glasses or the phone camera.</string>
     <string name="rayban_bluetooth">Allow access to nearby devices to connect your glasses.</string>
     <string name="call_switch_camera">Switch camera</string>
     <string name="call_toggle_transcript">Toggle live transcript</string>
+    <string name="show_call_tabs">Show tabs during a conversation</string>
+    <string name="show_call_tabs_info">Switching to another tab automatically pauses the conversation. Returning to Home resumes it.</string>
+    <string name="call_state_paused">Conversation paused</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

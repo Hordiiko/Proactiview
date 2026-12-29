@@ -7,7 +7,7 @@
 const notify = (kind, fields = {}) => webkit.messageHandlers.duplex.postMessage({kind, ...fields});
 const player = document.querySelector('audio');
 const replies = makeReplyPause(player, () => notify('reply-muted'));
-let pc, stream, channel, enabled = false, paused = false, ended = false, epoch = 0;
+let pc, stream, channel, micSender, enabled = false, paused = false, ended = false, epoch = 0;
 let lastFrame = -Infinity, busy = false, videoGeneration = 0;
 let pendingFrame, frameTimer;
 function clearPendingFrame() {
@@ -28,6 +28,7 @@ function release(eventType) {
         try { channel.send(JSON.stringify({event_type:eventType})); } catch {}
     }
     channel = null;
+    micSender = null;
     pc?.close();
     pc = null;
     player.pause();
@@ -44,7 +45,7 @@ async function connect() {
     }
     setAudio();
     const peer = pc = new RTCPeerConnection();
-    peer.addTrack(stream.getAudioTracks()[0], stream);
+    micSender = peer.addTrack(stream.getAudioTracks()[0], stream);
     peer.addTransceiver('video', {direction:'recvonly'});
     peer.ontrack = e => {
         if (pc !== peer || e.track.kind !== 'audio') return;
@@ -61,7 +62,11 @@ async function connect() {
     };
     const dc = channel = peer.createDataChannel('events');
     dc.binaryType = 'arraybuffer';
-    dc.onopen = () => { if (pc === peer) notify('ready'); };
+    dc.onopen = () => {
+        if (pc !== peer) return;
+        if (paused) micSender.replaceTrack(null).catch(reportFailure);
+        notify('ready');
+    };
     dc.onclose = dc.onerror = () => { if (pc === peer) reportFailure(); };
     dc.onmessage = ({data}) => {
         if (pc !== peer) return;
@@ -99,7 +104,7 @@ async function connect() {
 // Obraz jest opcjonalny. Nie kolejkuj kolejnych zdjęć przy wolnym łączu.
 async function frame(data) {
     const dc = channel, version = videoGeneration;
-    if (busy || dc?.readyState !== 'open' || dc.bufferedAmount > 0) return;
+    if (paused || busy || dc?.readyState !== 'open' || dc.bufferedAmount > 0) return;
     const wait = 1000 - (performance.now() - lastFrame);
     if (wait > 0) {
         pendingFrame = data;
@@ -141,7 +146,16 @@ window.receiveDuplex = command => {
     switch (command.kind) {
         case 'open': connect().catch(reportFailure); break;
         case 'answer': pc.setRemoteDescription({type:'answer',sdp:command.sdp}).catch(reportFailure); break;
-        case 'audio': enabled = command.enabled; paused = command.paused; setAudio(); break;
+        case 'audio': {
+            const changed = paused !== command.paused;
+            enabled = command.enabled;
+            paused = command.paused;
+            setAudio();
+            if (changed && channel?.readyState === 'open') {
+                micSender.replaceTrack(paused ? null : stream.getAudioTracks()[0]).catch(reportFailure);
+            }
+            break;
+        }
         case 'reply-pause': replies.set(command.paused); setAudio(); break;
         case 'frame': frame(command.data); break;
         case 'stopVideo': clearPendingFrame(); ++videoGeneration; break;

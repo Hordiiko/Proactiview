@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Baimendu mikrofonorako sarbidea Ezarpenak atalean elkarrizketa bat hasteko.";
 "call.media_resumed" = "Berrekiten.";
 "call.media_paused" = "Mikrofonoa, bideoa eta argiak itzalita. Laguntzaileak uneko erantzuna amaituko du, eta isilik geratuko da.";
+"call.state_paused" = "Elkarrizketa pausatuta";
+"settings.show_call_tabs" = "Erakutsi fitxak elkarrizketan zehar";
+"settings.show_call_tabs_info" = "Beste fitxa batera aldatzean, elkarrizketa automatikoki eteten da. Hasierako orrira itzultzean, elkarrizketak jarraitzen du.";
 "call.default_name" = "Elkarrizketa";
 "call.state_failed" = "Errorea: %@";
 "call.screen_start" = "Partekatu pantaila nagusia";

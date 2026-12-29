@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Ruhusu ufikiaji wa maikrofoni katika Mipangilio ili kuanzisha mazungumzo.";
 "call.media_resumed" = "Inaanza tena.";
 "call.media_paused" = "Maikrofoni, video na taa zimezimwa. Mratibu atamaliza jibu lake la sasa, kisha akae kimya.";
+"call.state_paused" = "Mazungumzo yamesitishwa kwa muda";
+"settings.show_call_tabs" = "Onyesha vichupo wakati wa mazungumzo";
+"settings.show_call_tabs_info" = "Ukibadilisha kichupo, mazungumzo husitishwa kiotomatiki. Huendelea unaporudi kwenye ukurasa wa mwanzo.";
 "call.default_name" = "Mazungumzo";
 "call.state_failed" = "Hitilafu: %@";
 "call.screen_start" = "Shiriki skrini msingi";

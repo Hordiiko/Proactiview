@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Pakigsulti sa usa ka katabang sa aktuwal nga oras ug paminawa ang paghulagway sa makita sa kamera. Depende sa modelo, makadungog ka usab bahin sa hinungdanon nga mga pagbag-o nga wala’y pangutana.</string>
     <string name="start_call">Sugdi ang panag-istoryahanay</string>
     <string name="shortcut_short">Sugdi ang panag-istoryahanay</string>
     <string name="settings">Mga setting</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Ang katalogo walay mga tingog nga gi-tag para sa imong pinulongan. Ang standard nga mga tingog anaa.</string>
     <string name="voice_catalog_error">Dili makarga ang voice catalog. Ang standard nga mga tingog anaa.</string>
     <string name="voice_sample_text">Hello. Ingon niini ang tingog sa akong tingog sa Proactiview.</string>
-    <string name="settings_unsaved">I-save ang mga pagbag-o sa mga setting?</string>
-    <string name="settings_discard">Isalikway ang mga pagbag-o</string>
     <string name="shake_enabled">Pag-uyog nga lihok panahon sa mga tawag</string>
     <string name="shake_sensitivity">Pagkasensitibo sa pag-uyog</string>
     <string name="shake_sensitivity_low">Ubos</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Ablihi ang nakuha nga mga hulagway</string>
     <string name="capture_change">Usba ang folder sa pagkuha</string>
     <string name="capture_default">Gamita ang default capture folder</string>
-    <string name="capture_folder_selected">Gipili ang folder. I-save para maka-apply.</string>
     <string name="capture_folder_error">Dili maabli o mausab ang capture folder.</string>
     <string name="capture_photo_kind">litrato</string>
     <string name="capture_screen_kind">screenshot</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Dili mapaambit ang screen.</string>
     <string name="capture_friendly_names">Paggamit mahigalaon nga mga ngalan alang sa mga litrato ug mga screenshot</string>
     <string name="capture_date_name">Ilakip ang petsa ug oras sa mga ngalan sa pagkuha</string>
-    <string name="update_open_error">Dili maablihan ang na-download nga update.</string>
     <string name="capture_path">Kuhaa ang folder\n%1$s</string>
     <string name="call_option_unavailable">Kini nga aksyon dili magamit karon.</string>
     <string name="close">Duol</string>
-    <string name="update_ready">Ang pag-update sa %1$s andam na. Ablihi ang update</string>
-    <string name="update_install_permission">Tugoti ang Proactiview nga mag-install og mga app gikan niini nga tinubdan, dayon ablihi pag-usab ang update.</string>
     <string name="flashlight_toggle">I-toggle ang flashlight</string>
     <string name="screen_share_toggle">I-toggle ang pagpakigbahin sa screen</string>
     <string name="report_response">Ireport ang tubag</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Dili mapadala ang report. Susiha ang imong koneksyon ug sulayi pag-usab.</string>
     <string name="report_unavailable">Ang pagreport temporaryo nga dili magamit sa kini nga pagtukod.</string>
     <string name="report_reason_required">Pagpili og rason.</string>
-    <string name="live_model">Modelo sa live nga panag-istorya</string>
     <string name="switch_model">Ilisi ang modelo</string>
     <string name="model_switched">Nailisan ang modelo</string>
     <string name="allow_openai_search">Tugoti ang pagpangita sa web</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Ihilum ang mikropono / I-unmute ang mikropono</string>
     <string name="call_toggle_camera">I-on ang camera / I-off ang camera</string>
     <string name="call_capture_view">Pagkuha og litrato / screenshot</string>
-    <string name="call_control_on">Sa</string>
-    <string name="call_control_off">Off</string>
     <string name="model_configuration">Mga modelo ug pag-configure sa yawe sa API</string>
     <string name="call_controls_linked">Ang mga aksyon sa screen reader sa More call controls button motakdo sa menu nga giablihan sa button</string>
     <string name="call_controls_edit">I-edit ang mga kontrol sa tawag</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Pag-order sa modelo</string>
     <string name="order_info">Ang panag-istoryahanay magsugod sa unang modelo sa listahan. Kung mapakyas ang koneksyon sa API, sulayan sa Proactiview ang sunod nga modelo, unya magpadayon sa lista. Ang mga modelo nga walay kredensyal gilaktawan.</string>
-    <string name="order_keys">Gamita ang Shift+Up o Shift+Down aron ibalhin ang pinili nga modelo.</string>
     <string name="move_up">Pagtaas</string>
     <string name="move_down">Lihok paubos</string>
     <string name="home_tab">Balay</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Atol sa usa ka tawag, ang gipili nga modelo sa AI makadawat mga imahe gikan sa imong mga baso. Kung mawala nimo ang koneksyon, ang app mahimong mogamit sa camera sa telepono.</string>
     <string name="rayban_active">Ray-Ban nga salamin nga camera</string>
     <string name="rayban_fallback">Nawala ang video sa baso. Paggamit sa camera sa telepono.</string>
-    <string name="rayban_connect_first">Sumpaysumpaya una sa Meta.</string>
     <string name="rayban_denied">Ang Meta AI wala maghatag ug access sa glasses camera.</string>
-    <string name="rayban_retry">Tugoti ang pag-access sa camera sa baso ug sulayi pag-usab.</string>
     <string name="rayban_failed">Dili makakonektar sa mga baso. Susiha ang Meta AI ug sulayi pag-usab.</string>
     <string name="rayban_unavailable">Walay video gikan sa baso o sa camera sa telepono.</string>
     <string name="rayban_bluetooth">Tugoti ang pag-access sa duol nga mga aparato aron makonektar ang imong mga baso.</string>
     <string name="call_switch_camera">Ibalhin ang camera</string>
     <string name="call_toggle_transcript">I-toggle ang live transcript</string>
+    <string name="show_call_tabs">Ipakita ang mga tab samtang nag-istorya</string>
+    <string name="show_call_tabs_info">Awtomatikong mohunong kadiyot ang panag-istorya kon mobalhin ka sa laing tab. Mopadayon kini kon mobalik ka sa unang panid.</string>
+    <string name="call_state_paused">Gihunong kadiyot ang panag-istorya</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

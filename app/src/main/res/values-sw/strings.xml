@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Zungumza moja kwa moja na msaidizi na usikilize maelezo ya kile kamera inachoona. Kulingana na mfano, unaweza pia kusikia kuhusu mabadiliko muhimu bila kuuliza.</string>
     <string name="start_call">Anza mazungumzo</string>
     <string name="shortcut_short">Anza mazungumzo</string>
     <string name="settings">Mipangilio</string>
@@ -48,9 +47,9 @@
     <string name="save">Hifadhi</string>
     <string name="history_error">Programu haikuweza kufikia historia ya mazungumzo.</string>
     <string name="call_heading">Mazungumzo ya moja kwa moja</string>
-    <string name="call_connecting">Inaunganisha kwa muundo...</string>
+    <string name="call_connecting">Inaunganisha kwa muundo…</string>
     <string name="call_connected">Imeunganishwa na mfano.</string>
-    <string name="call_reconnecting">Inaunganisha tena kwa muundo...</string>
+    <string name="call_reconnecting">Inaunganisha tena kwa muundo…</string>
     <string name="call_end">Maliza mazungumzo</string>
     <string name="call_ended">Mazungumzo yameisha.</string>
     <string name="call_background_notification">Mazungumzo yanaendelea chinichini</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Katalogi haina sauti zilizotambulishwa kwa lugha yako. Sauti za kawaida zinapatikana.</string>
     <string name="voice_catalog_error">Haikuweza kupakia katalogi ya sauti. Sauti za kawaida zinapatikana.</string>
     <string name="voice_sample_text">Habari. Hivi ndivyo sauti yangu inavyosikika katika Proactiview.</string>
-    <string name="settings_unsaved">Ungependa kuhifadhi mabadiliko kwenye mipangilio?</string>
-    <string name="settings_discard">Tupa mabadiliko</string>
     <string name="shake_enabled">Tikisa ishara wakati wa simu</string>
     <string name="shake_sensitivity">Unyeti wa kutikisa</string>
     <string name="shake_sensitivity_low">Chini</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Fungua picha zilizopigwa</string>
     <string name="capture_change">Badilisha folda ya kunasa</string>
     <string name="capture_default">Tumia folda ya kukamata chaguo-msingi</string>
-    <string name="capture_folder_selected">Folda imechaguliwa. Hifadhi ili kutuma maombi.</string>
     <string name="capture_folder_error">Haikuweza kufungua au kubadilisha folda ya kunasa.</string>
     <string name="capture_photo_kind">picha</string>
     <string name="capture_screen_kind">picha ya skrini</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Haikuweza kushiriki skrini.</string>
     <string name="capture_friendly_names">Tumia majina rafiki kwa picha na picha za skrini</string>
     <string name="capture_date_name">Jumuisha tarehe na saa katika majina ya kunasa</string>
-    <string name="update_open_error">Haikuweza kufungua sasisho lililopakuliwa.</string>
     <string name="capture_path">Nasa folda\n%1$s</string>
     <string name="call_option_unavailable">Kitendo hiki hakipatikani kwa sasa.</string>
     <string name="close">Funga</string>
-    <string name="update_ready">Sasisho %1$s iko tayari. Fungua sasisho</string>
-    <string name="update_install_permission">Ruhusu Proactiview kusakinisha programu kutoka chanzo hiki, kisha ufungue sasisho tena.</string>
     <string name="flashlight_toggle">Geuza tochi</string>
     <string name="screen_share_toggle">Geuza kushiriki skrini</string>
     <string name="report_response">Ripoti majibu</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">Nyingine</string>
     <string name="report_comment">Maoni ya hiari</string>
     <string name="report_send">Tuma ripoti</string>
-    <string name="report_sending">Inatuma ripoti...</string>
+    <string name="report_sending">Inatuma ripoti…</string>
     <string name="report_sent">Ripoti imetumwa. Asante.</string>
     <string name="report_error">Ripoti haikuweza kutumwa. Angalia muunganisho wako na ujaribu tena.</string>
     <string name="report_unavailable">Kuripoti hakupatikani kwa muda katika muundo huu.</string>
     <string name="report_reason_required">Chagua sababu.</string>
-    <string name="live_model">Muundo wa mazungumzo ya moja kwa moja</string>
     <string name="switch_model">Badilisha modeli</string>
     <string name="model_switched">Modeli imebadilishwa</string>
     <string name="allow_openai_search">Ruhusu utafutaji wa wavuti</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Zima maikrofoni / Washa maikrofoni</string>
     <string name="call_toggle_camera">Washa kamera / Zima kamera</string>
     <string name="call_capture_view">Piga picha / picha ya skrini</string>
-    <string name="call_control_on">Washa</string>
-    <string name="call_control_off">Imezimwa</string>
     <string name="model_configuration">Miundo na usanidi wa ufunguo wa API</string>
     <string name="call_controls_linked">Vitendo vya kusoma skrini kwenye kitufe cha Vidhibiti vya simu Zaidi vinalingana na menyu iliyofunguliwa kwa kitufe</string>
     <string name="call_controls_edit">Badilisha vidhibiti vya simu</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Utaratibu wa mfano</string>
     <string name="order_info">Mazungumzo huanza na mfano wa kwanza kwenye orodha. Ikiwa muunganisho wa API utashindwa, Proactiview inajaribu modeli inayofuata, kisha inaendelea chini ya orodha. Miundo isiyo na sifa imerukwa.</string>
-    <string name="order_keys">Tumia Shift+Up au Shift+Chini ili kusogeza muundo uliochaguliwa.</string>
     <string name="move_up">Sogeza juu</string>
     <string name="move_down">Sogeza chini</string>
     <string name="home_tab">Nyumbani</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Wakati wa simu, mtindo uliochaguliwa wa AI hupokea picha kutoka kwa miwani yako. Ukipoteza muunganisho, programu inaweza kutumia kamera ya simu.</string>
     <string name="rayban_active">Kamera ya miwani ya Ray-Ban</string>
     <string name="rayban_fallback">Video ya glasi imepotea. Kwa kutumia kamera ya simu.</string>
-    <string name="rayban_connect_first">Unganisha kwenye Meta kwanza.</string>
     <string name="rayban_denied">Meta AI haikutoa ufikiaji wa kamera ya miwani.</string>
-    <string name="rayban_retry">Ruhusu ufikiaji wa kamera ya miwani na ujaribu tena.</string>
     <string name="rayban_failed">Haikuweza kuunganisha kwenye miwani. Angalia Meta AI na ujaribu tena.</string>
     <string name="rayban_unavailable">Hakuna video kutoka kwa glasi au kamera ya simu.</string>
     <string name="rayban_bluetooth">Ruhusu ufikiaji wa vifaa vilivyo karibu ili kuunganisha miwani yako.</string>
     <string name="call_switch_camera">Badilisha kamera</string>
     <string name="call_toggle_transcript">Geuza manukuu ya moja kwa moja</string>
+    <string name="show_call_tabs">Onyesha vichupo wakati wa mazungumzo</string>
+    <string name="show_call_tabs_info">Ukibadilisha kichupo, mazungumzo husitishwa kiotomatiki. Huendelea unaporudi kwenye ukurasa wa mwanzo.</string>
+    <string name="call_state_paused">Mazungumzo yamesitishwa kwa muda</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

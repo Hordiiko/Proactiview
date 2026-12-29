@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Petearje live mei in assistint en harkje nei beskriuwingen fan wat de kamera sjocht. Ofhinklik fan it model kinne jo ek hearre oer wichtige feroarings sûnder te freegjen.</string>
     <string name="start_call">Begjin petear</string>
     <string name="shortcut_short">Begjin petear</string>
     <string name="settings">Ynstellings</string>
@@ -48,9 +47,9 @@
     <string name="save">Rêde</string>
     <string name="history_error">De app koe gjin tagong krije ta de konversaasjeskiednis.</string>
     <string name="call_heading">Live petear</string>
-    <string name="call_connecting">Ferbine mei it model ...</string>
+    <string name="call_connecting">Ferbine mei it model …</string>
     <string name="call_connected">Ferbûn mei it model.</string>
-    <string name="call_reconnecting">Op \'e nij ferbine mei it model...</string>
+    <string name="call_reconnecting">Op \'e nij ferbine mei it model…</string>
     <string name="call_end">Ein petear</string>
     <string name="call_ended">Konversaasje einige.</string>
     <string name="call_background_notification">Konversaasje giet op \'e eftergrûn troch</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">De katalogus hat gjin stimmen tagged foar jo taal. Standert stimmen binne beskikber.</string>
     <string name="voice_catalog_error">Koe de stimkatalogus net lade. Standert stimmen binne beskikber.</string>
     <string name="voice_sample_text">Hallo. Dit is hoe\'t myn stim klinkt yn Proactiview.</string>
-    <string name="settings_unsaved">Feroarings yn ynstellings bewarje?</string>
-    <string name="settings_discard">Ferwiderje feroarings</string>
     <string name="shake_enabled">Shake gebeart tidens petearen</string>
     <string name="shake_sensitivity">Shake gefoelichheid</string>
     <string name="shake_sensitivity_low">Leech</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Iepenje opnommen ôfbyldings</string>
     <string name="capture_change">Feroarje capture map</string>
     <string name="capture_default">Brûk de standert capture map</string>
-    <string name="capture_folder_selected">Map selektearre. Bewarje om oan te passen.</string>
     <string name="capture_folder_error">Koe de opnamemap net iepenje of feroarje.</string>
     <string name="capture_photo_kind">foto</string>
     <string name="capture_screen_kind">skermprint</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Koe it skerm net diele.</string>
     <string name="capture_friendly_names">Brûk freonlike nammen foar foto\'s en skermôfbyldings</string>
     <string name="capture_date_name">Ynklusyf de datum en tiid yn capture nammen</string>
-    <string name="update_open_error">Koe de ynladen fernijing net iepenje.</string>
     <string name="capture_path">Capture map\n%1$s</string>
     <string name="call_option_unavailable">Dizze aksje is no net beskikber.</string>
     <string name="close">Slute</string>
-    <string name="update_ready">Update %1$s is klear. Update iepenje</string>
-    <string name="update_install_permission">Tastean Proactiview apps te ynstallearjen fan dizze boarne, iepenje dan de fernijing opnij.</string>
     <string name="flashlight_toggle">Skeakelje zaklamp</string>
     <string name="screen_share_toggle">Skeakelje skerm dielen</string>
     <string name="report_response">Ferslach antwurd</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">Oare</string>
     <string name="report_comment">Opsjoneel kommentaar</string>
     <string name="report_send">Ferslach ferstjoere</string>
-    <string name="report_sending">Rapport ferstjoere...</string>
+    <string name="report_sending">Rapport ferstjoere…</string>
     <string name="report_sent">Ferslach ferstjoerd. Dankewol.</string>
     <string name="report_error">It rapport koe net ferstjoerd wurde. Kontrolearje jo ferbining en besykje it nochris.</string>
     <string name="report_unavailable">Rapportaazje is tydlik net beskikber yn dizze build.</string>
     <string name="report_reason_required">Kies in reden.</string>
-    <string name="live_model">Model foar livepetearen</string>
     <string name="switch_model">Wikselje fan model</string>
     <string name="model_switched">Model wiksele</string>
     <string name="allow_openai_search">Websykje tastean</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Dempe mikrofoan / Skeakelje de mikrofoan wer yn</string>
     <string name="call_toggle_camera">Kamera oansette / Kamera útsette</string>
     <string name="call_capture_view">Nim foto / skermprint</string>
-    <string name="call_control_on">Op</string>
-    <string name="call_control_off">Út</string>
     <string name="model_configuration">Modellen en API kaai konfiguraasje</string>
     <string name="call_controls_linked">Skermlêzeraksjes op \'e knop Mear opropkontrôles komme oerien mei it menu iepene troch de knop</string>
     <string name="call_controls_edit">Opropkontrôles bewurkje</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Model oarder</string>
     <string name="order_info">It petear begjint mei it earste model op \'e list. As de API-ferbining mislearret, besiket Proactiview it folgjende model, en giet dan troch yn \'e list. Modellen sûnder bewiisbrieven wurde oerslein.</string>
-    <string name="order_keys">Brûk Shift+Up of Shift+Down om it selektearre model te ferpleatsen.</string>
     <string name="move_up">Gean omheech</string>
     <string name="move_down">Nei ûnderen</string>
     <string name="home_tab">Thús</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Tidens in oprop ûntfangt it selekteare AI-model ôfbyldings fan jo bril. As jo ​​​​de ferbining ferlieze, kin de app de tillefoankamera brûke.</string>
     <string name="rayban_active">Ray-Ban bril kamera</string>
     <string name="rayban_fallback">Bril fideo ferlern. Mei help fan de telefoan kamera.</string>
-    <string name="rayban_connect_first">Ferbine earst mei Meta.</string>
     <string name="rayban_denied">Meta AI joech gjin tagong ta de brilkamera.</string>
-    <string name="rayban_retry">Tastean tagong ta de brilkamera en besykje it nochris.</string>
     <string name="rayban_failed">Koe net ferbine mei de bril. Kontrolearje Meta AI en besykje it nochris.</string>
     <string name="rayban_unavailable">Gjin fideo fan \'e bril of de tillefoankamera.</string>
     <string name="rayban_bluetooth">Tastean tagong ta apparaten yn \'e buert om jo bril te ferbinen.</string>
     <string name="call_switch_camera">Kamera feroarje</string>
     <string name="call_toggle_transcript">Skeakelje live transkripsje</string>
+    <string name="show_call_tabs">Ljepblêden sjen litte ûnder it petear</string>
+    <string name="show_call_tabs_info">As jo nei in oar ljepblêd geane, wurdt it petear automatysk ûnderbrutsen. It giet fierder as jo weromgeane nei de startside.</string>
+    <string name="call_state_paused">Petear ûnderbrutsen</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

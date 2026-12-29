@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Loyva mikrofon atgongd í Innstillingum fyri at byrja eina samrøðu.";
 "call.media_resumed" = "At taka uppaftur.";
 "call.media_paused" = "Mikrofon, video og ljós sløkt. Hjálparfólkið fer at klára sítt núverandi svar, og tiga síðani.";
+"call.state_paused" = "Samrøðan er steðgað fyribils";
+"settings.show_call_tabs" = "Vís fanur undir samrøðuni";
+"settings.show_call_tabs_info" = "Tá ið tú skiftir til eina aðra fanu, steðgar samrøðan sjálvvirkandi á. Hon heldur fram, tá ið tú kemur aftur á forsíðuna.";
 "call.default_name" = "Samrøða";
 "call.state_failed" = "Feilur: %@";
 "call.screen_start" = "Deil høvuðsskermin";

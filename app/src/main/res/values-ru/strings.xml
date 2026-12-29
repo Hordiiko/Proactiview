@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Общайтесь в реальном времени с помощником и слушайте описание того, что видит камера. Помощник может сам описать важные изменения в кадре, даже если вы ни о чём не спрашиваете.</string>
     <string name="start_call">Начать разговор</string>
     <string name="shortcut_short">Начать разговор</string>
     <string name="settings">Настройки</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">В каталоге нет голосов с меткой вашего языка. Доступны стандартные голоса.</string>
     <string name="voice_catalog_error">Не удалось загрузить каталог голосов. Доступны стандартные голоса.</string>
     <string name="voice_sample_text">Здравствуйте. Вот как звучит мой голос в Proactiview.</string>
-    <string name="settings_unsaved">Сохранить изменения настроек?</string>
-    <string name="settings_discard">Отменить изменения</string>
     <string name="shake_enabled">Встряхивание телефона во время звонка</string>
     <string name="shake_sensitivity">Чувствительность встряхивания</string>
     <string name="shake_sensitivity_low">Низкая</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Открыть сохранённые изображения</string>
     <string name="capture_change">Изменить папку для изображений</string>
     <string name="capture_default">Использовать папку по умолчанию</string>
-    <string name="capture_folder_selected">Папка выбрана. Сохраните настройки, чтобы применить изменение.</string>
     <string name="capture_folder_error">Не удалось открыть или изменить папку.</string>
     <string name="capture_photo_kind">фото</string>
     <string name="capture_screen_kind">снимок экрана</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Не удалось показать экран.</string>
     <string name="capture_friendly_names">Использовать понятные имена для фото и снимков экрана</string>
     <string name="capture_date_name">Добавлять дату и время в имена изображений</string>
-    <string name="update_open_error">Не удалось открыть скачанное обновление.</string>
     <string name="capture_path">Папка сохранения\n%1$s</string>
     <string name="call_option_unavailable">Это действие сейчас недоступно.</string>
     <string name="close">Закрыть</string>
-    <string name="update_ready">Обновление %1$s готово. Открыть обновление</string>
-    <string name="update_install_permission">Разрешите Proactiview установку приложений из этого источника и снова откройте обновление.</string>
     <string name="flashlight_toggle">Переключить фонарик</string>
     <string name="screen_share_toggle">Переключить показ экрана</string>
     <string name="report_response">Пожаловаться на ответ</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Не удалось отправить жалобу. Проверьте подключение и повторите попытку.</string>
     <string name="report_unavailable">В этой версии отправка жалоб временно недоступна.</string>
     <string name="report_reason_required">Выберите причину.</string>
-    <string name="live_model">Модель для разговора в реальном времени</string>
     <string name="switch_model">Переключить модель</string>
     <string name="model_switched">Модель переключена</string>
     <string name="allow_openai_search">Разрешить веб-поиск</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Выключить микрофон / Включить микрофон</string>
     <string name="call_toggle_camera">Включить камеру / Выключить камеру</string>
     <string name="call_capture_view">Сделать фото / снимок экрана</string>
-    <string name="call_control_on">Свет включён.</string>
-    <string name="call_control_off">Свет выключен.</string>
     <string name="model_configuration">Модели и конфигурация ключей API</string>
     <string name="call_controls_linked">Действия средства чтения с экрана на кнопке «Дополнительные элементы управления вызовами» соответствуют меню, открытому кнопкой.</string>
     <string name="call_controls_edit">Изменить элементы управления звонками</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Заказ модели</string>
     <string name="order_info">Разговор начинается с первой модели в списке. Если соединение API не удается, Proactiview пробует следующую модель, а затем продолжает работу по списку. Модели без учетных данных пропускаются.</string>
-    <string name="order_keys">Используйте Shift+Up или Shift+Down для перемещения выбранной модели.</string>
     <string name="move_up">Вверх</string>
     <string name="move_down">Двигаться вниз</string>
     <string name="home_tab">Дом</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Во время разговора выбранная модель искусственного интеллекта получает изображение с ваших очков. Если вы потеряете соединение, приложение может использовать камеру телефона.</string>
     <string name="rayban_active">Камера для очков Ray-Ban</string>
     <string name="rayban_fallback">Видео в очках потерялось. Использование камеры телефона.</string>
-    <string name="rayban_connect_first">Сначала подключитесь к Мете.</string>
     <string name="rayban_denied">Meta AI не предоставил доступ к камере очков.</string>
-    <string name="rayban_retry">Разрешите доступ к камере очков и повторите попытку.</string>
     <string name="rayban_failed">Не удалось подключиться к очкам. Проверьте Meta AI и повторите попытку.</string>
     <string name="rayban_unavailable">Нет видео ни с очков, ни с камеры телефона.</string>
     <string name="rayban_bluetooth">Разрешите доступ близлежащим устройствам для подключения очков.</string>
     <string name="call_switch_camera">Переключить камеру</string>
     <string name="call_toggle_transcript">Переключить транскрипт в реальном времени</string>
+    <string name="show_call_tabs">Показывать вкладки во время разговора</string>
+    <string name="show_call_tabs_info">При переходе на другую вкладку разговор автоматически приостанавливается. Когда вы возвращаетесь на главную страницу, разговор возобновляется.</string>
+    <string name="call_state_paused">Разговор приостановлен</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

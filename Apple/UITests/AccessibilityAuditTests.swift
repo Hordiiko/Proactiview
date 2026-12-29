@@ -51,6 +51,13 @@ final class AccessibilityAuditTests: XCTestCase {
             "-AppleLocale",
             "pl_PL"
         ]
+#if targetEnvironment(simulator)
+        if name.contains("testZakladkiPodczasRozmowy") {
+            app.launchArguments.append("-UITestLocalCall")
+            app.launch()
+            return
+        }
+#endif
         app.launch()
 #if targetEnvironment(simulator)
         let welcome = app.textFields["Klucz API (Gemini)"]
@@ -136,11 +143,14 @@ final class AccessibilityAuditTests: XCTestCase {
         let tips = app.buttons["Porady na temat użytkowania"]
         XCTAssertTrue(tips.waitForExistence(timeout: 3))
         tips.tap()
-        XCTAssertTrue(app.staticTexts["Modele, klucze API i wyszukiwanie"].waitForExistence(timeout: 3))
+        // Na iPhonie SE lista tworzy ostatnią sekcję dopiero po przewinięciu.
+        XCTAssertTrue(reveal(app.staticTexts["Modele, klucze API i wyszukiwanie"], attempts: 3))
+        let privacy = app.staticTexts.matching(
+            NSPredicate(format: "label == %@", "Zapisz klucz dla każdego modelu, z którego chcesz korzystać. W trakcie rozmowy możesz przełączać modele. Każdy dostawca ma osobne ustawienia wyszukiwania. Gdy wyszukiwanie jest włączone, zapytanie może trafić do usługi wyszukiwania.")
+        )
+        XCTAssertTrue(reveal(privacy.firstMatch, attempts: 3))
         XCTAssertEqual(
-            app.staticTexts.matching(
-                NSPredicate(format: "label == %@", "Zapisz klucz dla każdego modelu, z którego chcesz korzystać. W trakcie rozmowy możesz przełączać modele. Każdy dostawca ma osobne ustawienia wyszukiwania. Gdy wyszukiwanie jest włączone, zapytanie może trafić do usługi wyszukiwania.")
-            ).count,
+            privacy.count,
             1,
             "Opis prywatności nie powinien być powtórzony jako nagłówek."
         )
@@ -231,6 +241,115 @@ final class AccessibilityAuditTests: XCTestCase {
         throw XCTSkip("Ta próba wymaga symulatora bez kont pocztowych.")
 #endif
     }
+
+#if targetEnvironment(simulator)
+    func testZakladkiPodczasRozmowy() throws {
+        let start = app.buttons["Rozpocznij rozmowę"]
+        let end = app.buttons["Zakończ rozmowę"]
+        let home = app.buttons["Strona główna"]
+        let settings = app.buttons["Ustawienia"]
+        let history = app.buttons["Historia rozmów"]
+        let microphone = app.buttons["Mikrofon"]
+        let camera = app.buttons["Kamera"]
+        let show = app.buttons["Pokaż transkrypcję na żywo"]
+        let hide = app.buttons["Ukryj transkrypcję na żywo"]
+        XCTAssertTrue(start.waitForExistence(timeout: 5))
+        let tabs = app.switches["Pokazuj zakładki podczas rozmowy"]
+        start.tap()
+        XCTAssertTrue(end.waitForExistence(timeout: 5))
+        XCTAssertFalse(home.exists)
+        XCTAssertFalse(settings.exists)
+        end.tap()
+        XCTAssertTrue(start.waitForExistence(timeout: 4))
+        settings.tap()
+        XCTAssertTrue(reveal(tabs))
+        XCTAssertEqual(tabs.value as? String, "0")
+        tabs.coordinate(withNormalizedOffset: CGVector(dx: 0.92, dy: 0.5)).tap()
+        XCTAssertEqual(tabs.value as? String, "1")
+        home.tap()
+        XCTAssertTrue(start.waitForExistence(timeout: 3))
+        start.tap()
+        XCTAssertTrue(end.waitForExistence(timeout: 5))
+        XCTAssertEqual(microphone.value as? String, "Włączony")
+        microphone.tap()
+        camera.tap()
+        show.tap()
+        settings.tap()
+        let configuration = app.buttons["Konfiguracja modeli i kluczy API"]
+        XCTAssertTrue(configuration.waitForExistence(timeout: 3))
+        XCTAssertFalse(end.exists)
+        XCTAssertEqual(home.value as? String, "Rozmowa wstrzymana")
+        let echo = app.switches["Dodatkowa ochrona przed echem"]
+        XCTAssertTrue(echo.waitForExistence(timeout: 3))
+        let original = try XCTUnwrap(echo.value as? String)
+        let changed = original == "0" ? "1" : "0"
+        // W formularzu obszar elementu obejmuje też tekst obok suwaka.
+        echo.coordinate(withNormalizedOffset: CGVector(dx: 0.92, dy: 0.5)).tap()
+        expectation(for: NSPredicate(format: "value == %@", changed), evaluatedWith: echo)
+        waitForExpectations(timeout: 3)
+        configuration.tap()
+        XCTAssertTrue(app.navigationBars["Konfiguracja modeli i kluczy API"].waitForExistence(timeout: 3))
+        history.tap()
+        let previous = app.buttons["Próba historii"]
+        XCTAssertTrue(previous.waitForExistence(timeout: 3))
+        XCTAssertEqual(home.value as? String, "Rozmowa wstrzymana")
+        previous.tap()
+        XCTAssertTrue(app.descendants(matching: .any).matching(NSPredicate(
+            format: "label == %@ AND value == %@", "Model", "Poprzednia odpowiedź"))
+            .firstMatch.waitForExistence(timeout: 3))
+        XCTAssertFalse(app.buttons["Kontynuuj rozmowę"].exists)
+        app.buttons["Pomoc i kontakt"].tap()
+        XCTAssertTrue(app.buttons["Zgłoś problem"].waitForExistence(timeout: 3))
+        XCTAssertEqual(home.value as? String, "Rozmowa wstrzymana")
+        home.tap()
+        XCTAssertTrue(hide.waitForExistence(timeout: 3))
+        XCTAssertNotEqual(home.value as? String, "Rozmowa wstrzymana")
+        XCTAssertEqual(microphone.value as? String, "Wyłączony")
+        XCTAssertEqual(camera.value as? String, "Wyłączona")
+        microphone.tap()
+        XCTAssertEqual(microphone.value as? String, "Włączony")
+        XCTAssertFalse(start.exists)
+        XCTAssertEqual(app.buttons.matching(identifier: "Zakończ rozmowę").count, 1)
+        app.buttons["Więcej opcji sterowania rozmową"].tap()
+        XCTAssertTrue(echo.waitForExistence(timeout: 3))
+        XCTAssertEqual(echo.value as? String, changed)
+        settings.tap()
+        XCTAssertTrue(configuration.waitForExistence(timeout: 3))
+        XCTAssertEqual(echo.value as? String, changed)
+        echo.coordinate(withNormalizedOffset: CGVector(dx: 0.92, dy: 0.5)).tap()
+        expectation(for: NSPredicate(format: "value == %@", original), evaluatedWith: echo)
+        waitForExpectations(timeout: 3)
+        home.tap()
+        XCTAssertTrue(echo.waitForExistence(timeout: 3))
+        XCTAssertEqual(microphone.value as? String, "Włączony")
+        XCTAssertEqual(camera.value as? String, "Wyłączona")
+        XCTAssertEqual(echo.value as? String, original)
+        end.tap()
+        XCTAssertTrue(start.waitForExistence(timeout: 4))
+
+        history.tap()
+        XCTAssertTrue(previous.waitForExistence(timeout: 3))
+        previous.tap()
+        let resume = app.buttons["Kontynuuj rozmowę"]
+        XCTAssertTrue(resume.waitForExistence(timeout: 3))
+        resume.tap()
+        XCTAssertTrue(end.waitForExistence(timeout: 3))
+        XCTAssertTrue(home.isSelected)
+        XCTAssertTrue(show.exists)
+        settings.tap()
+        XCTAssertTrue(configuration.waitForExistence(timeout: 3))
+        XCTAssertTrue(reveal(tabs))
+        XCTAssertEqual(tabs.value as? String, "1")
+        tabs.coordinate(withNormalizedOffset: CGVector(dx: 0.92, dy: 0.5)).tap()
+        XCTAssertTrue(home.isHittable)
+        home.tap()
+        XCTAssertTrue(end.waitForExistence(timeout: 3))
+        XCTAssertFalse(home.exists)
+        XCTAssertFalse(history.exists)
+        end.tap()
+        XCTAssertTrue(start.waitForExistence(timeout: 4))
+    }
+#endif
 
     func testPrawdziwePolaczenieIPrzelaczanieModeli() throws {
         guard ProcessInfo.processInfo.environment["PROACTIVIEW_LIVE_TEST"] == "1" else {

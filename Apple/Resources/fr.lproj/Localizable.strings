@@ -139,6 +139,9 @@
 "call.microphone_permission_error" = "Autorisez l'accès au microphone dans Paramètres pour démarrer une conversation.";
 "call.media_resumed" = "Reprise.";
 "call.media_paused" = "Microphone, vidéo et lumières éteints. L'assistant terminera sa réponse en cours, puis restera silencieux.";
+"call.state_paused" = "Conversation en pause";
+"settings.show_call_tabs" = "Afficher les onglets pendant la conversation";
+"settings.show_call_tabs_info" = "La conversation se met automatiquement en pause quand vous changez d’onglet. Elle reprend à votre retour à l’accueil.";
 "call.default_name" = "Conversation";
 "call.state_failed" = "Erreur: %@";
 "settings.about_section" = "À propos";

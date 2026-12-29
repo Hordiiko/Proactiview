@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Beszélgess élőben egy asszisztenssel, és hallgasd meg, mit lát a kamera. Modelltől függően kérés nélkül is hallhat fontos változásokról.</string>
     <string name="start_call">Indítsa el a beszélgetést</string>
     <string name="shortcut_short">Indítsa el a beszélgetést</string>
     <string name="settings">Beállítások elemre</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">A katalógusban nincsenek az Ön nyelvére címkézett hangok. Normál hangok állnak rendelkezésre.</string>
     <string name="voice_catalog_error">Nem sikerült betölteni a hangkatalógust. Normál hangok állnak rendelkezésre.</string>
     <string name="voice_sample_text">Helló. Így szól a hangom a Proactiview-ben.</string>
-    <string name="settings_unsaved">Menti a beállítások módosításait?</string>
-    <string name="settings_discard">A változtatások elvetése</string>
     <string name="shake_enabled">Rázási gesztus hívás közben</string>
     <string name="shake_sensitivity">Rázási érzékenység</string>
     <string name="shake_sensitivity_low">Alacsony</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Nyissa meg a rögzített képeket</string>
     <string name="capture_change">Rögzítési mappa módosítása</string>
     <string name="capture_default">Használja az alapértelmezett rögzítési mappát</string>
-    <string name="capture_folder_selected">Mappa kiválasztva. Mentse az alkalmazáshoz.</string>
     <string name="capture_folder_error">Nem sikerült megnyitni vagy módosítani a rögzítési mappát.</string>
     <string name="capture_photo_kind">fénykép</string>
     <string name="capture_screen_kind">képernyőkép</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Nem sikerült megosztani a képernyőt.</string>
     <string name="capture_friendly_names">Használjon barátságos neveket a fényképekhez és a képernyőképekhez</string>
     <string name="capture_date_name">A rögzítés neveibe belefoglalhatja a dátumot és az időt</string>
-    <string name="update_open_error">Nem sikerült megnyitni a letöltött frissítést.</string>
     <string name="capture_path">Rögzítési mappa\n%1$s</string>
     <string name="call_option_unavailable">Ez a művelet jelenleg nem érhető el.</string>
     <string name="close">Közeli</string>
-    <string name="update_ready">A %1$s frissítés készen áll. Nyissa meg a frissítést</string>
-    <string name="update_install_permission">Engedélyezze a Proactiview számára, hogy alkalmazásokat telepítsen ebből a forrásból, majd nyissa meg újra a frissítést.</string>
     <string name="flashlight_toggle">Zseblámpa váltása</string>
     <string name="screen_share_toggle">Képernyőmegosztás váltása</string>
     <string name="report_response">Jelentés válasz</string>
@@ -157,7 +150,6 @@
     <string name="report_error">A jelentést nem sikerült elküldeni. Ellenőrizze a kapcsolatot, és próbálja újra.</string>
     <string name="report_unavailable">Reporting is temporarily unavailable in this build.</string>
     <string name="report_reason_required">Válassz egy okot.</string>
-    <string name="live_model">Élő beszélgetési modell</string>
     <string name="switch_model">Modellváltás</string>
     <string name="model_switched">Modellváltás megtörtént</string>
     <string name="allow_openai_search">Webes keresés engedélyezése</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Mikrofon némítása / Mikrofon némításának feloldása</string>
     <string name="call_toggle_camera">Kapcsolja be a kamerát / Kapcsolja ki a kamerát</string>
     <string name="call_capture_view">Fotózni / képernyőkép</string>
-    <string name="call_control_on">On</string>
-    <string name="call_control_off">Le</string>
     <string name="model_configuration">Modellek és API-kulcs-konfiguráció</string>
     <string name="call_controls_linked">A További hívásvezérlők gomb képernyőolvasói műveletei megegyeznek a gombbal megnyitott menüvel</string>
     <string name="call_controls_edit">Hívásvezérlők szerkesztése</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Modellrendelés</string>
     <string name="order_info">A beszélgetés a lista első modelljével kezdődik. Ha az API-kapcsolat meghiúsul, a Proactiview megpróbálja a következő modellt, majd folytatja a listát. A hitelesítő adatok nélküli modellek kimaradnak.</string>
-    <string name="order_keys">A Shift+Fel vagy a Shift+Down gombokkal mozgassa a kiválasztott modellt.</string>
     <string name="move_up">Lépj felfelé</string>
     <string name="move_down">Mozgás lefelé</string>
     <string name="home_tab">Otthon</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Hívás közben a kiválasztott mesterséges intelligencia modell képeket kap a szemüvegéről. Ha megszakad a kapcsolat, az alkalmazás használhatja a telefon kameráját.</string>
     <string name="rayban_active">Ray-Ban szemüveges kamera</string>
     <string name="rayban_fallback">A szemüveges videó elveszett. A telefon kamerájának használata.</string>
-    <string name="rayban_connect_first">Először csatlakozzon a Metához.</string>
     <string name="rayban_denied">A Meta AI nem biztosított hozzáférést a szemüveg kamerájához.</string>
-    <string name="rayban_retry">Engedélyezze a hozzáférést a szemüveg kamerájához, és próbálja újra.</string>
     <string name="rayban_failed">Nem sikerült csatlakozni a szemüveghez. Ellenőrizze a Meta AI-t, és próbálja újra.</string>
     <string name="rayban_unavailable">Nincs videó a szemüvegről vagy a telefon kamerájáról.</string>
     <string name="rayban_bluetooth">A szemüveg csatlakoztatásához engedélyezze a közeli eszközökhöz való hozzáférést.</string>
     <string name="call_switch_camera">Kamerát váltani</string>
     <string name="call_toggle_transcript">Az élő átirat be- és kikapcsolása</string>
+    <string name="show_call_tabs">Lapok megjelenítése beszélgetés közben</string>
+    <string name="show_call_tabs_info">Másik lapra váltáskor a beszélgetés automatikusan szünetel. A kezdőlapra visszatérve folytatódik.</string>
+    <string name="call_state_paused">A beszélgetés szünetel</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

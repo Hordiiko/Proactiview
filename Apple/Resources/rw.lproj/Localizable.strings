@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Emerera mikoro kwinjira muri Igenamiterere kugirango utangire ikiganiro.";
 "call.media_resumed" = "Gukomeza.";
 "call.media_paused" = "Microphone, videwo n'amatara. Umufasha azarangiza igisubizo cyubu, hanyuma uceceke.";
+"call.state_paused" = "Ikiganiro cyahagaritswe by’agateganyo";
+"settings.show_call_tabs" = "Erekana uturango twa paji mu kiganiro";
+"settings.show_call_tabs_info" = "Iyo ugiye ku yindi paji, ikiganiro gihita gihagarara by’agateganyo. Kirakomeza iyo ugarutse ku ipaji ibanza.";
 "call.default_name" = "Ikiganiro";
 "call.state_failed" = "Ikosa: %@";
 "call.screen_start" = "Sangira ecran y'ibanze";

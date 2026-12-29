@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Tal med en assistent i realtid, og få beskrevet det, kameraet ser. Afhængigt af modellen kan du også høre om vigtige ændringer uden at spørge.</string>
     <string name="start_call">Start samtale</string>
     <string name="shortcut_short">Start samtale</string>
     <string name="settings">Indstillinger</string>
@@ -48,9 +47,9 @@
     <string name="save">Spare</string>
     <string name="history_error">Appen kunne ikke få adgang til samtalehistorikken.</string>
     <string name="call_heading">Live samtale</string>
-    <string name="call_connecting">Opretter forbindelse til modellen...</string>
+    <string name="call_connecting">Opretter forbindelse til modellen…</string>
     <string name="call_connected">Tilsluttet modellen.</string>
-    <string name="call_reconnecting">Genopretter forbindelse til modellen...</string>
+    <string name="call_reconnecting">Genopretter forbindelse til modellen…</string>
     <string name="call_end">Afslut samtalen</string>
     <string name="call_ended">Samtalen sluttede.</string>
     <string name="call_background_notification">Samtalen fortsætter i baggrunden</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Kataloget har ingen stemmer tagget for dit sprog. Standardstemmer er tilgængelige.</string>
     <string name="voice_catalog_error">Kunne ikke indlæse stemmekataloget. Standardstemmer er tilgængelige.</string>
     <string name="voice_sample_text">Hej. Sådan lyder min stemme i Proactiview.</string>
-    <string name="settings_unsaved">Vil du gemme ændringer af indstillinger?</string>
-    <string name="settings_discard">Kassér ændringer</string>
     <string name="shake_enabled">Ryst bevægelse under opkald</string>
     <string name="shake_sensitivity">Ryste følsomhed</string>
     <string name="shake_sensitivity_low">Lav</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Åbn optagne billeder</string>
     <string name="capture_change">Skift optagelsesmappe</string>
     <string name="capture_default">Brug standardoptagelsesmappen</string>
-    <string name="capture_folder_selected">Mappe valgt. Gem for at anvende.</string>
     <string name="capture_folder_error">Kunne ikke åbne eller ændre optagelsesmappen.</string>
     <string name="capture_photo_kind">foto</string>
     <string name="capture_screen_kind">skærmbillede</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Kunne ikke dele skærmen.</string>
     <string name="capture_friendly_names">Brug venlige navne til billeder og skærmbilleder</string>
     <string name="capture_date_name">Inkluder dato og klokkeslæt i optagelsesnavnene</string>
-    <string name="update_open_error">Kunne ikke åbne den downloadede opdatering.</string>
     <string name="capture_path">Optag mappe\n%1$s</string>
     <string name="call_option_unavailable">Denne handling er ikke tilgængelig lige nu.</string>
     <string name="close">Tæt</string>
-    <string name="update_ready">Opdatering %1$s er klar. Åbn opdatering</string>
-    <string name="update_install_permission">Tillad Proactiview at installere apps fra denne kilde, og åbn derefter opdateringen igen.</string>
     <string name="flashlight_toggle">Skift lommelygte</string>
     <string name="screen_share_toggle">Skift skærmdeling</string>
     <string name="report_response">Indberette svar</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">Andet</string>
     <string name="report_comment">Valgfri kommentar</string>
     <string name="report_send">Send rapport</string>
-    <string name="report_sending">Sender rapport...</string>
+    <string name="report_sending">Sender rapport…</string>
     <string name="report_sent">Rapport sendt. Tak.</string>
     <string name="report_error">Rapporten kunne ikke sendes. Tjek din forbindelse, og prøv igen.</string>
     <string name="report_unavailable">Rapportering er midlertidigt utilgængelig i denne build.</string>
     <string name="report_reason_required">Vælg en årsag.</string>
-    <string name="live_model">Model til livesamtaler</string>
     <string name="switch_model">Skift model</string>
     <string name="model_switched">Modellen er skiftet</string>
     <string name="allow_openai_search">Tillad websøgning</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Slå mikrofon fra / Slå mikrofonen til</string>
     <string name="call_toggle_camera">Tænd kameraet / Sluk kameraet</string>
     <string name="call_capture_view">Tag billede / skærmbillede</string>
-    <string name="call_control_on">På</string>
-    <string name="call_control_off">Slukket</string>
     <string name="model_configuration">Modeller og API-nøglekonfiguration</string>
     <string name="call_controls_linked">Skærmlæserhandlinger på knappen Flere opkaldskontroller matcher den menu, der åbnes af knappen</string>
     <string name="call_controls_edit">Rediger opkaldskontroller</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Modelbestilling</string>
     <string name="order_info">Samtalen starter med den første model på listen. Hvis API-forbindelsen mislykkes, prøver Proactiview den næste model og fortsætter derefter ned ad listen. Modeller uden legitimationsoplysninger springes over.</string>
-    <string name="order_keys">Brug Shift+Op eller Shift+Ned for at flytte den valgte model.</string>
     <string name="move_up">Flyt op</string>
     <string name="move_down">Flyt ned</string>
     <string name="home_tab">Hjem</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Under et opkald modtager den valgte AI-model billeder fra dine briller. Hvis du mister forbindelsen, kan appen bruge telefonens kamera.</string>
     <string name="rayban_active">Ray-Ban briller kamera</string>
     <string name="rayban_fallback">Brillevideo tabt. Brug af telefonens kamera.</string>
-    <string name="rayban_connect_first">Opret forbindelse til Meta først.</string>
     <string name="rayban_denied">Meta AI gav ikke adgang til brillekameraet.</string>
-    <string name="rayban_retry">Tillad adgang til brillekameraet, og prøv igen.</string>
     <string name="rayban_failed">Kunne ikke oprette forbindelse til brillerne. Tjek Meta AI og prøv igen.</string>
     <string name="rayban_unavailable">Ingen video fra brillerne eller telefonkameraet.</string>
     <string name="rayban_bluetooth">Tillad adgang til enheder i nærheden for at forbinde dine briller.</string>
     <string name="call_switch_camera">Skift kamera</string>
     <string name="call_toggle_transcript">Skift direkte transskription</string>
+    <string name="show_call_tabs">Vis faner under samtalen</string>
+    <string name="show_call_tabs_info">Når du skifter til en anden fane, sættes samtalen automatisk på pause. Den fortsætter, når du vender tilbage til startsiden.</string>
+    <string name="call_state_paused">Samtalen er sat på pause</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

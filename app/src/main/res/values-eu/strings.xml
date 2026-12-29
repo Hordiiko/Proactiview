@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Hitz egin zuzenean laguntzaile batekin eta entzun kamerak ikusten duenaren deskribapena. Ereduaren arabera, aldaketa garrantzitsuen berri ere entzun dezakezu galdetu gabe.</string>
     <string name="start_call">Hasi elkarrizketa</string>
     <string name="shortcut_short">Hasi elkarrizketa</string>
     <string name="settings">Ezarpenak</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Katalogoak ez du zure hizkuntzarako etiketatutako ahotsik. Ahots estandarrak eskuragarri daude.</string>
     <string name="voice_catalog_error">Ezin izan da ahots-katalogoa kargatu. Ahots estandarrak eskuragarri daude.</string>
     <string name="voice_sample_text">Kaixo. Horrela entzuten da nire ahotsa Proactiview-n.</string>
-    <string name="settings_unsaved">Ezarpenetan aldaketak gorde nahi dituzu?</string>
-    <string name="settings_discard">Baztertu aldaketak</string>
     <string name="shake_enabled">Astindu keinua deietan zehar</string>
     <string name="shake_sensitivity">Astindu sentsibilitatea</string>
     <string name="shake_sensitivity_low">Baxua</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Ireki ateratako irudiak</string>
     <string name="capture_change">Aldatu ateratzeko karpeta</string>
     <string name="capture_default">Erabili lehenetsitako harrapaketa karpeta</string>
-    <string name="capture_folder_selected">Karpeta hautatuta. Gorde aplikatzeko.</string>
     <string name="capture_folder_error">Ezin izan da ateratze-karpeta ireki edo aldatu.</string>
     <string name="capture_photo_kind">argazkia</string>
     <string name="capture_screen_kind">pantaila-argazkia</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Ezin izan da pantaila partekatu.</string>
     <string name="capture_friendly_names">Erabili lagun-izenak argazkietarako eta pantaila-argazkietarako</string>
     <string name="capture_date_name">Sartu data eta ordua kaptura-izenetan</string>
-    <string name="update_open_error">Ezin izan da deskargatutako eguneratzea ireki.</string>
     <string name="capture_path">Harrapatzeko karpeta\n%1$s</string>
     <string name="call_option_unavailable">Ekintza hau ez dago erabilgarri une honetan.</string>
     <string name="close">Itxi</string>
-    <string name="update_ready">%1$s eguneratzea prest dago. Ireki eguneratzea</string>
-    <string name="update_install_permission">Baimendu Proactiview-i iturri honetatik aplikazioak instalatzea, eta ireki berriro eguneratzea.</string>
     <string name="flashlight_toggle">Aldatu linterna</string>
     <string name="screen_share_toggle">Aldatu pantaila partekatzea</string>
     <string name="report_response">Erantzunaren berri eman</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Ezin izan da txostena bidali. Egiaztatu konexioa eta saiatu berriro.</string>
     <string name="report_unavailable">Txostenak ez daude erabilgarri aldi baterako konpilazio honetan.</string>
     <string name="report_reason_required">Aukeratu arrazoi bat.</string>
-    <string name="live_model">Zuzeneko elkarrizketarako eredua</string>
     <string name="switch_model">Aldatu eredua</string>
     <string name="model_switched">Eredua aldatu da</string>
     <string name="allow_openai_search">Onartu web bilaketak</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Isilarazi mikrofonoa / Aktibatu mikrofonoa berriro</string>
     <string name="call_toggle_camera">Piztu kamera / Itzali kamera</string>
     <string name="call_capture_view">Atera argazkia / pantaila-argazkia</string>
-    <string name="call_control_on">On</string>
-    <string name="call_control_off">Desaktibatuta</string>
     <string name="model_configuration">Ereduak eta API gakoen konfigurazioa</string>
     <string name="call_controls_linked">Dei-kontrol gehiago botoian pantaila-irakurlearen ekintzak botoiak irekitako menuarekin bat datoz</string>
     <string name="call_controls_edit">Editatu deien kontrolak</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Eredu-agindua</string>
     <string name="order_info">Elkarrizketa zerrendako lehen ereduarekin hasten da. API konexioak huts egiten badu, Proactiview-ek hurrengo eredua probatzen du, eta zerrendan behera jarraitzen du. Kredentzial gabeko ereduak saltatzen dira.</string>
-    <string name="order_keys">Erabili Maius+Gora edo Maius+Behera hautatutako eredua mugitzeko.</string>
     <string name="move_up">Gora</string>
     <string name="move_down">Mugitu behera</string>
     <string name="home_tab">Hasiera</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Dei batean, hautatutako AI ereduak zure betaurrekoetatik irudiak jasotzen ditu. Konexioa galtzen baduzu, baliteke aplikazioak telefonoaren kamera erabiltzea.</string>
     <string name="rayban_active">Ray-Ban betaurreko kamera</string>
     <string name="rayban_fallback">Betaurrekoen bideoa galdu da. Telefonoaren kamera erabiliz.</string>
-    <string name="rayban_connect_first">Konektatu Meta-ra lehenik.</string>
     <string name="rayban_denied">Meta AI-ak ez zuen betaurrekoen kamerarako sarbidea eman.</string>
-    <string name="rayban_retry">Baimendu betaurrekoen kamerarako sarbidea eta saiatu berriro.</string>
     <string name="rayban_failed">Ezin izan da betaurrekoetara konektatu. Egiaztatu Meta AI eta saiatu berriro.</string>
     <string name="rayban_unavailable">Ez dago betaurrekoetatik edo telefonoko kameratik ateratako bideorik.</string>
     <string name="rayban_bluetooth">Baimendu inguruko gailuetara sarbidea betaurrekoak konektatzeko.</string>
     <string name="call_switch_camera">Aldatu kamera</string>
     <string name="call_toggle_transcript">Aldatu zuzeneko transkripzioa</string>
+    <string name="show_call_tabs">Erakutsi fitxak elkarrizketan zehar</string>
+    <string name="show_call_tabs_info">Beste fitxa batera aldatzean, elkarrizketa automatikoki eteten da. Hasierako orrira itzultzean, elkarrizketak jarraitzen du.</string>
+    <string name="call_state_paused">Elkarrizketa pausatuta</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

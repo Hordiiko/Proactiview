@@ -155,11 +155,17 @@ final class DuplexLive extends LiveSession {
     }
 
     private long lastAudio;
+    private boolean interrupted;
+
+    @Override synchronized void setInterrupted(boolean interrupted) {
+        this.interrupted = interrupted;
+    }
+
     private final Runnable silence = new Runnable() {
         @Override public void run() {
             synchronized (DuplexLive.this) {
                 if (!ready) return;
-                if (SystemClock.elapsedRealtime() - lastAudio >= 150) {
+                if (!interrupted && SystemClock.elapsedRealtime() - lastAudio >= 150) {
                     send("input.audio.append", "data", Base64.encodeToString(new byte[6400], Base64.NO_WRAP));
                 }
                 main.postDelayed(this, 200);

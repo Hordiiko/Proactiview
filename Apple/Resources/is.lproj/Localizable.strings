@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Leyfðu aðgang að hljóðnema í stillingum til að hefja samtal.";
 "call.media_resumed" = "Hefst aftur.";
 "call.media_paused" = "Hljóðnemi, myndband og ljós slökkt. Aðstoðarmaðurinn mun klára núverandi svar sitt og halda síðan hljóði.";
+"call.state_paused" = "Samtal í bið";
+"settings.show_call_tabs" = "Sýna flipa meðan á samtali stendur";
+"settings.show_call_tabs_info" = "Samtalið fer sjálfkrafa í bið þegar þú skiptir um flipa. Það heldur áfram þegar þú ferð aftur á heimasíðuna.";
 "call.default_name" = "Samtal";
 "call.state_failed" = "Villa: %@";
 "call.screen_start" = "Deildu aðalskjánum";

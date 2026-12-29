@@ -19,7 +19,11 @@ for marker, description in (
     ("setNavigationContentDescription", "Android navigation must expose an accessible label."),
     ("setAccessibilityDelegate", "Android conversation controls must keep custom accessibility actions."),
     ("AccessibilityNodeInfo.AccessibilityAction", "Android custom actions must remain named for TalkBack."),
-    ("announceForAccessibility", "Android asynchronous status must remain announced."),
+    ("reportError.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE)",
+     "TalkBack powinien ogłaszać błędy wysyłania zgłoszeń odpowiedzi."),
+    ("reportError.setText(R.string.report_error)", "Po błędzie zgłoszenia musi pojawić się komunikat."),
+    ("error.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE)",
+     "TalkBack powinien ogłaszać błędy formularza Zgłoś problem."),
 ):
     require(android, marker, description)
 

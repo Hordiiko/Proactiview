@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">yanapakuqwan kikin pachapi rimay, hinaspa imatachus cámara rikun chaypa willakuyninta uyariy. Modeloman hinataqmi uyariwaq importante cambiokunamanta mana tapuspalla.</string>
     <string name="start_call">Rimayta qallariy</string>
     <string name="shortcut_short">Rimayta qallariy</string>
     <string name="settings">Ajustes nisqa</string>
@@ -48,9 +47,9 @@
     <string name="save">Waqaychay</string>
     <string name="history_error">Chay appqa manam rimanakuypa historianman yaykuyta atirqachu.</string>
     <string name="call_heading">Kawsaq rimanakuy</string>
-    <string name="call_connecting">Modelowan tinkuchispa...</string>
+    <string name="call_connecting">Modelowan tinkuchispa…</string>
     <string name="call_connected">Modelo nisqawan tinkisqa.</string>
-    <string name="call_reconnecting">Modeloman musuqmanta tinkuchispa...</string>
+    <string name="call_reconnecting">Modeloman musuqmanta tinkuchispa…</string>
     <string name="call_end">Rimanakuy tukuchiy</string>
     <string name="call_ended">Rimanakuy tukukurqa.</string>
     <string name="call_background_notification">Qhipaman rimanakuyqa hinallam kachkan</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Catálogo nisqapiqa manan kanchu simiykipaq etiquetasqa kunkakuna. Kunkakuna estándar nisqakunam kan.</string>
     <string name="voice_catalog_error">Mana kunka catálogota kargayta atirqanchu. Kunkakuna estándar nisqakunam kan.</string>
     <string name="voice_sample_text">Allinllachu. Kaymi Proactiview nisqapi kunkayqa uyarikun.</string>
-    <string name="settings_unsaved">¿Ajustekunapi tikraykunata waqaychay?</string>
-    <string name="settings_discard">Cambiokunata wikch’uy</string>
     <string name="shake_enabled">Llamadas kachkaptin gestota kuyuchiy</string>
     <string name="shake_sensitivity">Sensibilidadta kuyuchiy</string>
     <string name="shake_sensitivity_low">Pisi</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Hap’isqa siq’ikunata kichay</string>
     <string name="capture_change">Hap’inapaq qillqana mayt’uta tikray</string>
     <string name="capture_default">Ñawpaqmanta hap\'ina qillqana mayt\'uta llamk\'achiy</string>
-    <string name="capture_folder_selected">Carpeta akllasqa. Waqaychay aplicanaykipaq.</string>
     <string name="capture_folder_error">Hap\'ina qillqana mayt\'uta mana kichayta icha tikrayta atirqanchu.</string>
     <string name="capture_photo_kind">foto</string>
     <string name="capture_screen_kind">pantalla hap’iy</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Mana pantallata rakinakuyta atirqanchu.</string>
     <string name="capture_friendly_names">Fotokunapaq hinaspa pantallakuna hurqunapaq amistad sutikunata servichikuy</string>
     <string name="capture_date_name">Hap’isqa sutikunapi p’unchawta, pachata ima churay</string>
-    <string name="update_open_error">Mana uraykachisqa musuqyachiyta kichayta atirqanchu.</string>
     <string name="capture_path">Hap’iy qillqana mayt’u\n%1$s nisqa</string>
     <string name="call_option_unavailable">Kay ruwayqa kunanpachaqa manan kanchu.</string>
     <string name="close">Wichqay</string>
-    <string name="update_ready">%1$s musuqyachiyqa wakichisqañam kachkan. Kichay musuqyachiy</string>
-    <string name="update_install_permission">Saqiy Proactiview kay pukyuta ruwanakuna churayta, chaymanta musuqchayta wakmanta kichay.</string>
     <string name="flashlight_toggle">Linterna cambiay</string>
     <string name="screen_share_toggle">Pantalla rakinakuyta tikray</string>
     <string name="report_response">Willakuy kutichiy</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">Huk</string>
     <string name="report_comment">Comentario opcional</string>
     <string name="report_send">Willakuyta apachiy</string>
-    <string name="report_sending">Willakuyta apachispa...</string>
+    <string name="report_sending">Willakuyta apachispa…</string>
     <string name="report_sent">Willakuy apachisqa. Riqsikuyki.</string>
     <string name="report_error">Chay willakuytaqa manam apachiyta atirqakuchu. T\'inkisqaykita qhaway hinaspa wakmanta kallpachakuy.</string>
     <string name="report_unavailable">Willakuyqa huk pachapaq mana kay ruwaypi kanchu.</string>
     <string name="report_reason_required">Huk razonta akllay.</string>
-    <string name="live_model">Kikin pacha rimanakuy modelu</string>
     <string name="switch_model">Modeluta tikray</string>
     <string name="model_switched">Modelu tikrasqa</string>
     <string name="allow_openai_search">Web maskanapaq saqiy</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Micrófono upallachiy / Micrófonota mana upallachiy</string>
     <string name="call_toggle_camera">Camarata llank’achiy / Camarata wañuchiy</string>
     <string name="call_capture_view">Fotota hurquy / pantalla hap’iy</string>
-    <string name="call_control_on">On</string>
-    <string name="call_control_off">Wañuchisqa</string>
     <string name="model_configuration">Modelokuna chaymanta API llave ruway</string>
     <string name="call_controls_linked">Pantalla ñawiriq ruwaykuna Aswan waqyay kamachiqkuna ñit\'inapi tupan chay botón kichasqa menú kaqwan</string>
     <string name="call_controls_edit">Llamada kamachiykunata llamk\'achiy</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Orden modelo nisqa</string>
     <string name="order_info">Rimanakuyqa qallarikun listapi kaq ñawpaq kaq modelowanmi. Sichus API tinkiynin mana atikunchu, Proactiview qatiq modelota kallpachakun, chaymanta lista urayman purin. Mana credencialniyuq modelokuna saltasqa kanku.</string>
-    <string name="order_keys">Akllasqa modelota kuyuchinaykipaqqa Shift+Up utaq Shift+Down nisqawanmi yanapachikuy.</string>
     <string name="move_up">Wichayman kuyuy</string>
     <string name="move_down">Urayman kuyuy</string>
     <string name="home_tab">Wasi</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Huk waqyay pachapi, akllasqa AI modeloqa lentesniykimanta siq\'ikunata chaskikun. Sichus tinkiyta chinkachinki, chay app telefono cámarata llamk\'achinman.</string>
     <string name="rayban_active">Ray-Ban lentes cámara</string>
     <string name="rayban_fallback">Lentes video chinkasqa. Telefonopa cámara nisqawan yanapachikuspa.</string>
-    <string name="rayban_connect_first">Ñawpaqtaqa Meta nisqawan tinkuchiy.</string>
     <string name="rayban_denied">Meta AI mana lentes cámaraman yaykuyta qurqanchu.</string>
-    <string name="rayban_retry">Lentes cámaraman yaykuyta saqiy chaymanta wakmanta kallpachakuy.</string>
     <string name="rayban_failed">Mana lenteswan tinkiyta atirqanchu. Meta AI nisqapi qhaway hinaspa hukmanta kallpachakuy.</string>
     <string name="rayban_unavailable">Mana video lentesmanta nitaq telefono cámaramanta.</string>
     <string name="rayban_bluetooth">Saqiy qaylla dispositivokunaman yaykuyta lentesniyki tinkinapaq.</string>
     <string name="call_switch_camera">Camarata cambiay</string>
     <string name="call_toggle_transcript">Kawsaq qillqasqata tikray</string>
+    <string name="show_call_tabs">Rimanakushaspa tablata rikuchiy</string>
+    <string name="show_call_tabs_info">Huk tablaman riptikiqa rimanakuy kikinmanta ratulla sayan. Qallariy rap’iman kutiptikiqa rimanakuy qatillan.</string>
+    <string name="call_state_paused">Rimanakuyqa huk ratulla sayasqa</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

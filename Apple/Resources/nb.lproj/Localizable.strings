@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Tillat mikrofontilgang i Innstillinger for å starte en samtale.";
 "call.media_resumed" = "Gjenopptar.";
 "call.media_paused" = "Mikrofon, video og lys av. Assistenten avslutter sitt nåværende svar, og holder seg stille.";
+"call.state_paused" = "Samtalen er satt på pause";
+"settings.show_call_tabs" = "Vis faner under samtalen";
+"settings.show_call_tabs_info" = "Når du bytter til en annen fane, settes samtalen automatisk på pause. Den fortsetter når du går tilbake til startsiden.";
 "call.default_name" = "Samtale";
 "call.state_failed" = "Feil: %@";
 "call.screen_start" = "Del primærskjerm";

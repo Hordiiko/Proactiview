@@ -36,6 +36,7 @@ public final class CallService extends Service implements ActiveCall.Listener {
     private ActiveCall call;
     private ActiveCall.Listener observer;
     private ShakeGesture shake;
+    private boolean stopShakeAfterResume;
     private boolean saveScheduled;
     private boolean projecting;
 
@@ -44,6 +45,10 @@ public final class CallService extends Service implements ActiveCall.Listener {
         super.onCreate();
         shake = new ShakeGesture(this, () -> {
             if (call != null) call.toggleMediaPause();
+            if (stopShakeAfterResume && call != null && !call.isMediaPaused()) {
+                stopShakeAfterResume = false;
+                shake.stop();
+            }
         });
     }
 
@@ -176,6 +181,13 @@ public final class CallService extends Service implements ActiveCall.Listener {
         return shake.start(sensitivity);
     }
 
+    void updateShake(boolean enabled, ShakeGesture.Sensitivity sensitivity) {
+        if (call == null) return;
+        stopShakeAfterResume = !enabled && call.manuallyPaused();
+        shake.stop();
+        if (enabled || stopShakeAfterResume) shake.start(sensitivity);
+    }
+
     @Override
     public void onStateChanged() {
         if (observer != null) observer.onStateChanged();
@@ -234,6 +246,7 @@ public final class CallService extends Service implements ActiveCall.Listener {
 
     private boolean closeCall() {
         if (call == null) return false;
+        stopShakeAfterResume = false;
         shake.stop();
         main.removeCallbacks(saveTranscript);
         saveScheduled = false;

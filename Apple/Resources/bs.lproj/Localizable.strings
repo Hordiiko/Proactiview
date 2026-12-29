@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Dozvolite pristup mikrofonu u Postavkama da započnete razgovor.";
 "call.media_resumed" = "Nastavak.";
 "call.media_paused" = "Mikrofon, video i svjetla isključeni. Asistent će završiti svoj trenutni odgovor, a zatim ćuti.";
+"call.state_paused" = "Razgovor je pauziran";
+"settings.show_call_tabs" = "Prikaži kartice tokom razgovora";
+"settings.show_call_tabs_info" = "Prelaskom na drugu karticu razgovor se automatski pauzira. Nastavlja se kad se vratite na početnu stranicu.";
 "call.default_name" = "Razgovor";
 "call.state_failed" = "Greška: %@";
 "call.screen_start" = "Podijelite primarni ekran";

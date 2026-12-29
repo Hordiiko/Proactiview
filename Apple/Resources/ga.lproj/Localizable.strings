@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Ceadaigh rochtain micreafón sna Socruithe chun comhrá a thosú.";
 "call.media_resumed" = "Ag filleadh.";
 "call.media_paused" = "Micreafón, físeáin agus soilse múchta. Críochnóidh an cúntóir a fhreagra reatha, ansin fanfaidh sé ciúin.";
+"call.state_paused" = "Comhrá curtha ar sos";
+"settings.show_call_tabs" = "Taispeáin cluaisíní le linn comhrá";
+"settings.show_call_tabs_info" = "Cuirtear an comhrá ar sos go huathoibríoch nuair a athraíonn tú go cluaisín eile. Leanann sé ar aghaidh nuair a fhilleann tú ar an leathanach baile.";
 "call.default_name" = "Comhrá";
 "call.state_failed" = "Earráid: %@";
 "call.screen_start" = "Comhroinn scáileán bunscoile";

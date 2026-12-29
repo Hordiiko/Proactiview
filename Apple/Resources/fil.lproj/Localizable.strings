@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Payagan ang pag-access ng mikropono sa Mga Setting upang magsimula ng pag-uusap.";
 "call.media_resumed" = "Ipinagpapatuloy.";
 "call.media_paused" = "Nakapatay ang mikropono, video at ilaw. Tatapusin ng assistant ang kasalukuyang tugon nito, pagkatapos ay manatiling tahimik.";
+"call.state_paused" = "Pansamantalang itinigil ang pag-uusap";
+"settings.show_call_tabs" = "Ipakita ang mga tab habang nakikipag-usap";
+"settings.show_call_tabs_info" = "Awtomatikong pansamantalang hihinto ang pag-uusap kapag lumipat ka sa ibang tab. Magpapatuloy ito pagbalik mo sa Home.";
 "call.default_name" = "Pag-uusap";
 "call.state_failed" = "Error: %@";
 "call.screen_start" = "Ibahagi ang pangunahing screen";

@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Kōrero mataora ki tētahi kaiāwhina, ka whakarongo ki ngā whakamārama o tā te kāmera e kite ana. I runga i te tauira, ka rongo ano koe mo nga huringa nui me te kore patai.</string>
     <string name="start_call">Tīmatahia te korerorero</string>
     <string name="shortcut_short">Tīmatahia te korerorero</string>
     <string name="settings">Tautuhinga</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Karekau he reo kua tohua mo to reo. E waatea ana nga reo paerewa.</string>
     <string name="voice_catalog_error">Kāore i taea te uta te putumōhio reo. E waatea ana nga reo paerewa.</string>
     <string name="voice_sample_text">Kia ora. Koinei te tangi o taku reo i Proactiview.</string>
-    <string name="settings_unsaved">Tiakina nga huringa ki nga tautuhinga?</string>
-    <string name="settings_discard">Makahia nga huringa</string>
     <string name="shake_enabled">Ruperupea te tohu i te wa e waea ana</string>
     <string name="shake_sensitivity">Ruperupea te tairongo</string>
     <string name="shake_sensitivity_low">Iti</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Whakatuwherahia nga whakaahua kua mau</string>
     <string name="capture_change">Hurihia te kōpaki hopu</string>
     <string name="capture_default">Whakamahia te kōpaki hopu taunoa</string>
-    <string name="capture_folder_selected">Kua tohua te kōpaki. Tiakina ki te tono.</string>
     <string name="capture_folder_error">Kaore i taea te whakatuwhera, te huri ranei i te kōpaki hopu.</string>
     <string name="capture_photo_kind">whakaahua</string>
     <string name="capture_screen_kind">whakaahua mata</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Kaore i taea te tiri i te mata.</string>
     <string name="capture_friendly_names">Whakamahia nga ingoa hoa mo nga whakaahua me nga whakaahua</string>
     <string name="capture_date_name">Whakauruhia te ra me te wa ki nga ingoa hopu</string>
-    <string name="update_open_error">Kāore i taea te whakatuwhera i te whakahōu kua tikiakehia.</string>
     <string name="capture_path">Hopu kōpaki\n%1$s</string>
     <string name="call_option_unavailable">Kaore tenei mahi i te waatea inaianei.</string>
     <string name="close">Katia</string>
-    <string name="update_ready">Kua reri te whakahou %1$s. Whakatuwheratia te whakahou</string>
-    <string name="update_install_permission">Tukua a Proactiview ki te whakauru i nga taupānga mai i tenei puna, ka whakatuwhera ano i te whakahou.</string>
     <string name="flashlight_toggle">Takahurihia te rama rama</string>
     <string name="screen_share_toggle">Takahuri tiritiri mata</string>
     <string name="report_response">Pūrongo whakautu</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Kāore i taea te tuku te pūrongo. Tirohia to hononga ka ngana ano.</string>
     <string name="report_unavailable">Karekau i te watea te purongo i tenei hangahanga.</string>
     <string name="report_reason_required">Kōwhiria he take.</string>
-    <string name="live_model">Tauira kōrerorero ā-wā tūturu</string>
     <string name="switch_model">Hurihia te tauira</string>
     <string name="model_switched">Kua hurihia te tauira</string>
     <string name="allow_openai_search">Whakaaetia te rapu tukutuku</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Wahangu hopuoro / Whakakā anō i te hopuoro</string>
     <string name="call_toggle_camera">Whakakāhia te kāmera / Whakawetohia te kamera</string>
     <string name="call_capture_view">Tango whakaahua / whakaahua mata</string>
-    <string name="call_control_on">Kei runga</string>
-    <string name="call_control_off">Wehe</string>
     <string name="model_configuration">Tauira me te whirihoranga matua API</string>
     <string name="call_controls_linked">Ko nga mahi a te kaipanui mata i runga i te paatene Mana waea atu ki te tahua i whakatuwherahia e te paatene</string>
     <string name="call_controls_edit">Whakatikahia nga mana waea</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Tauira tauira</string>
     <string name="order_info">Ka timata te korerorero ki te tauira tuatahi o te rarangi. Mena ka rahua te hononga API, ka whakamatau a Proactiview i te tauira e whai ake nei, ka haere tonu ki raro i te rarangi. Ka pekehia nga tauira kaore he tohu.</string>
-    <string name="order_keys">Whakamahi Shift+Up, Shift+Raro rānei hei nuku i te tauira kua tohua.</string>
     <string name="move_up">Neke ki runga</string>
     <string name="move_down">Nuku ki raro</string>
     <string name="home_tab">Kainga</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">I te wa e waea ana, ka whiwhi whakaahua te tauira AI kua tohua mai i o mohiti. Mena ka ngaro te hononga, ka whakamahia pea e te taupānga te kamera waea.</string>
     <string name="rayban_active">Kaamera mohiti Ray-Ban</string>
     <string name="rayban_fallback">Kua ngaro nga whakaata ataata. Ma te whakamahi i te kamera waea.</string>
-    <string name="rayban_connect_first">Hono atu ki te Meta tuatahi.</string>
     <string name="rayban_denied">Kaore a Meta AI i tuku uru ki te kaamera mohiti.</string>
-    <string name="rayban_retry">Whakaaetia te uru ki te kamera mohiti ka ngana ano.</string>
     <string name="rayban_failed">Kāore i taea te hono atu ki ngā mōhiti. Tirohia te Meta AI ka ngana ano.</string>
     <string name="rayban_unavailable">Kaore he ataata mai i nga karaihe, i te kamera waea ranei.</string>
     <string name="rayban_bluetooth">Whakaaetia te uru ki nga taputapu tata ki te hono i o mohiti.</string>
     <string name="call_switch_camera">Whakawhiti kamera</string>
     <string name="call_toggle_transcript">Takahurihia te tuhinga ora</string>
+    <string name="show_call_tabs">Whakaaturia ngā ripa i te wā e kōrero ana</string>
+    <string name="show_call_tabs_info">Ka tū aunoa te kōrero mō tētahi wā ina huri koe ki ripa kē. Ka haere tonu ina hoki koe ki te whārangi kāinga.</string>
+    <string name="call_state_paused">Kua whakatārewatia te kōrerorero</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Letla phitlhelelo ya maekerofouno mo Diseting go simolola motlotlo.";
 "call.media_resumed" = "Go simolola gape.";
 "call.media_paused" = "Maekerofouno, bidio le dipone di timilwe. Mothusi o tla fetsa karabo ya gagwe ya ga jaana, a bo a didimala.";
+"call.state_paused" = "Motlotlo o emisitswe nakwana";
+"settings.show_call_tabs" = "Bontsha dithepo ka nako ya motlotlo";
+"settings.show_call_tabs_info" = "Fa o fetogela mo thepong e nngwe, motlotlo o ema ka nakwana ka boone. O tswelela fa o boela kwa tsebeng ya ntlha.";
 "call.default_name" = "Motlotlo";
 "call.state_failed" = "Phoso: %@";
 "call.screen_start" = "Abelana sekerini sa konokono";

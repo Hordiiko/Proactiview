@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Keskustele reaaliajassa avustajan kanssa ja kuuntele kuvauksia siitä, mitä kamera näkee. Mallista riippuen voit kuulla tärkeistä muutoksista myös kysymättä.</string>
     <string name="start_call">Aloita keskustelu</string>
     <string name="shortcut_short">Aloita keskustelu</string>
     <string name="settings">Asetukset</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Luettelossa ei ole kielellesi merkittyjä ääniä. Vakioäänet ovat saatavilla.</string>
     <string name="voice_catalog_error">Puheluetteloa ei voitu ladata. Vakioäänet ovat saatavilla.</string>
     <string name="voice_sample_text">Hei. Tältä ääneni kuulostaa Proactiview:ssä.</string>
-    <string name="settings_unsaved">Tallennetaanko asetusten muutokset?</string>
-    <string name="settings_discard">Hylkää muutokset</string>
     <string name="shake_enabled">Ravistelu puhelujen aikana</string>
     <string name="shake_sensitivity">Ravistusherkkyys</string>
     <string name="shake_sensitivity_low">Matala</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Avaa otetut kuvat</string>
     <string name="capture_change">Vaihda kaappauskansiota</string>
     <string name="capture_default">Käytä oletuskaappauskansiota</string>
-    <string name="capture_folder_selected">Kansio valittu. Tallenna hakeaksesi.</string>
     <string name="capture_folder_error">Sieppauskansiota ei voitu avata tai muuttaa.</string>
     <string name="capture_photo_kind">kuva</string>
     <string name="capture_screen_kind">kuvakaappaus</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Näyttöä ei voitu jakaa.</string>
     <string name="capture_friendly_names">Käytä valokuville ja kuvakaappauksille ystävällisiä nimiä</string>
     <string name="capture_date_name">Sisällytä päivämäärä ja aika sieppauksen nimiin</string>
-    <string name="update_open_error">Ladattua päivitystä ei voitu avata.</string>
     <string name="capture_path">Capture-kansio\n%1$s</string>
     <string name="call_option_unavailable">Tämä toiminto ei ole tällä hetkellä käytettävissä.</string>
     <string name="close">Lähellä</string>
-    <string name="update_ready">Päivitys %1$s on valmis. Avaa päivitys</string>
-    <string name="update_install_permission">Anna Proactiview:n asentaa sovelluksia tästä lähteestä ja avaa sitten päivitys uudelleen.</string>
     <string name="flashlight_toggle">Taskulamppu päälle/pois</string>
     <string name="screen_share_toggle">Näytön jakaminen päälle/pois</string>
     <string name="report_response">Raportoi vastaus</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Raporttia ei voitu lähettää. Tarkista yhteys ja yritä uudelleen.</string>
     <string name="report_unavailable">Raportointi ei ole tilapäisesti käytettävissä tässä koontiversiossa.</string>
     <string name="report_reason_required">Valitse syy.</string>
-    <string name="live_model">Reaaliaikaisen keskustelun malli</string>
     <string name="switch_model">Vaihda mallia</string>
     <string name="model_switched">Malli vaihdettu</string>
     <string name="allow_openai_search">Salli verkkohaku</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Mykistä mikrofoni / Poista mikrofonin mykistys</string>
     <string name="call_toggle_camera">Kytke kamera päälle / Sammuta kamera</string>
     <string name="call_capture_view">Ota valokuva / kuvakaappaus</string>
-    <string name="call_control_on">Päällä</string>
-    <string name="call_control_off">Pois</string>
     <string name="model_configuration">Mallit ja API-avaimen kokoonpano</string>
     <string name="call_controls_linked">Näytönlukijan toiminnot Lisää puhelunhallintaa -painikkeella vastaavat painikkeella avattua valikkoa</string>
     <string name="call_controls_edit">Muokkaa puhelusäätimiä</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Mallin tilaus</string>
     <string name="order_info">Keskustelu alkaa listan ensimmäisestä mallista. Jos API-yhteys epäonnistuu, Proactiview yrittää seuraavaa mallia ja jatkaa sitten luetteloa alaspäin. Mallit, joissa ei ole valtuustietoja, ohitetaan.</string>
-    <string name="order_keys">Siirrä valittua mallia painamalla Vaihto+Ylös tai Vaihto+Alas.</string>
     <string name="move_up">Siirrä ylös</string>
     <string name="move_down">Siirry alas</string>
     <string name="home_tab">Kotiin</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Puhelun aikana valittu tekoälymalli vastaanottaa kuvia laseistasi. Jos yhteys katkeaa, sovellus voi käyttää puhelimen kameraa.</string>
     <string name="rayban_active">Ray-Ban lasit kamera</string>
     <string name="rayban_fallback">Lasivideo katosi. Puhelimen kameran käyttö.</string>
-    <string name="rayban_connect_first">Yhdistä ensin Metaan.</string>
     <string name="rayban_denied">Meta AI ei antanut pääsyä silmälasien kameraan.</string>
-    <string name="rayban_retry">Salli pääsy lasien kameraan ja yritä uudelleen.</string>
     <string name="rayban_failed">Ei saatu yhteyttä laseihin. Tarkista Meta AI ja yritä uudelleen.</string>
     <string name="rayban_unavailable">Ei videota laseista tai puhelimen kamerasta.</string>
     <string name="rayban_bluetooth">Salli lähellä olevien laitteiden käyttö silmälasien yhdistämiseksi.</string>
     <string name="call_switch_camera">Vaihda kameraa</string>
     <string name="call_toggle_transcript">Vaihda live-transkriptio</string>
+    <string name="show_call_tabs">Näytä välilehdet keskustelun aikana</string>
+    <string name="show_call_tabs_info">Toiselle välilehdelle siirtyminen keskeyttää keskustelun automaattisesti. Keskustelu jatkuu, kun palaat etusivulle.</string>
+    <string name="call_state_paused">Keskustelu on tauolla</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

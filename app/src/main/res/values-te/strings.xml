@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">సహాయకుడితో ప్రత్యక్షంగా మాట్లాడండి. కెమెరా చూసే దృశ్యం గురించి వివరణలు వినండి. మోడల్ ఆధారంగా, మీరు అడగకుండానే ముఖ్యమైన మార్పుల గురించి కూడా వినవచ్చు.</string>
     <string name="start_call">సంభాషణను ప్రారంభించండి</string>
     <string name="shortcut_short">సంభాషణను ప్రారంభించండి</string>
     <string name="settings">సెట్టింగ్‌లు</string>
@@ -48,9 +47,9 @@
     <string name="save">సేవ్ చేయండి</string>
     <string name="history_error">యాప్ సంభాషణ చరిత్రను యాక్సెస్ చేయలేకపోయింది.</string>
     <string name="call_heading">ప్రత్యక్ష సంభాషణ</string>
-    <string name="call_connecting">మోడల్‌కి కనెక్ట్ చేస్తోంది...</string>
+    <string name="call_connecting">మోడల్‌కి కనెక్ట్ చేస్తోంది…</string>
     <string name="call_connected">మోడల్‌కి కనెక్ట్ చేయబడింది.</string>
-    <string name="call_reconnecting">మోడల్‌కి మళ్లీ కనెక్ట్ చేస్తోంది...</string>
+    <string name="call_reconnecting">మోడల్‌కి మళ్లీ కనెక్ట్ చేస్తోంది…</string>
     <string name="call_end">సంభాషణను ముగించండి</string>
     <string name="call_ended">సంభాషణ ముగిసింది.</string>
     <string name="call_background_notification">నేపథ్యంలో సంభాషణ కొనసాగుతుంది</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">కేటలాగ్‌లో మీ భాష కోసం ట్యాగ్ చేయబడిన వాయిస్‌లు లేవు. ప్రామాణిక స్వరాలు అందుబాటులో ఉన్నాయి.</string>
     <string name="voice_catalog_error">వాయిస్ కేటలాగ్‌ను లోడ్ చేయడం సాధ్యపడలేదు. ప్రామాణిక స్వరాలు అందుబాటులో ఉన్నాయి.</string>
     <string name="voice_sample_text">నమస్కారం. Proactiviewలో నా వాయిస్ ఈ విధంగా వినిపిస్తుంది.</string>
-    <string name="settings_unsaved">మార్పులను సెట్టింగ్‌లకు సేవ్ చేయాలా?</string>
-    <string name="settings_discard">మార్పులను విస్మరించండి</string>
     <string name="shake_enabled">కాల్స్ సమయంలో షేక్ సంజ్ఞ</string>
     <string name="shake_sensitivity">షేక్ సున్నితత్వం</string>
     <string name="shake_sensitivity_low">తక్కువ</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">సంగ్రహించిన చిత్రాలను తెరవండి</string>
     <string name="capture_change">క్యాప్చర్ ఫోల్డర్‌ని మార్చండి</string>
     <string name="capture_default">డిఫాల్ట్ క్యాప్చర్ ఫోల్డర్‌ని ఉపయోగించండి</string>
-    <string name="capture_folder_selected">ఫోల్డర్ ఎంచుకోబడింది. దరఖాస్తు చేయడానికి సేవ్ చేయండి.</string>
     <string name="capture_folder_error">క్యాప్చర్ ఫోల్డర్‌ను తెరవడం లేదా మార్చడం సాధ్యపడలేదు.</string>
     <string name="capture_photo_kind">ఫోటో</string>
     <string name="capture_screen_kind">స్క్రీన్షాట్</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">స్క్రీన్‌ను భాగస్వామ్యం చేయడం సాధ్యపడలేదు.</string>
     <string name="capture_friendly_names">ఫోటోలు మరియు స్క్రీన్‌షాట్‌ల కోసం స్నేహపూర్వక పేర్లను ఉపయోగించండి</string>
     <string name="capture_date_name">క్యాప్చర్ పేర్లలో తేదీ మరియు సమయాన్ని చేర్చండి</string>
-    <string name="update_open_error">డౌన్‌లోడ్ చేసిన నవీకరణను తెరవడం సాధ్యపడలేదు.</string>
     <string name="capture_path">క్యాప్చర్ ఫోల్డర్\n%1$s</string>
     <string name="call_option_unavailable">ఈ చర్య ప్రస్తుతం అందుబాటులో లేదు.</string>
     <string name="close">మూసివేయి</string>
-    <string name="update_ready">%1$s అప్‌డేట్ సిద్ధంగా ఉంది. నవీకరణను తెరవండి</string>
-    <string name="update_install_permission">ఈ మూలం నుండి అనువర్తనాలను ఇన్‌స్టాల్ చేయడానికి Proactiviewని అనుమతించండి, ఆపై నవీకరణను మళ్లీ తెరవండి.</string>
     <string name="flashlight_toggle">ఫ్లాష్‌లైట్‌ని టోగుల్ చేయండి</string>
     <string name="screen_share_toggle">స్క్రీన్ షేరింగ్‌ని టోగుల్ చేయండి</string>
     <string name="report_response">ప్రతిస్పందనను నివేదించండి</string>
@@ -157,7 +150,6 @@
     <string name="report_error">నివేదిక పంపడం సాధ్యం కాలేదు. మీ కనెక్షన్‌ని తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి.</string>
     <string name="report_unavailable">ఈ బిల్డ్‌లో రిపోర్టింగ్ తాత్కాలికంగా అందుబాటులో లేదు.</string>
     <string name="report_reason_required">ఒక కారణాన్ని ఎంచుకోండి.</string>
-    <string name="live_model">ప్రత్యక్ష సంభాషణ మోడల్</string>
     <string name="switch_model">మోడల్‌ను మార్చండి</string>
     <string name="model_switched">మోడల్ మారింది</string>
     <string name="allow_openai_search">వెబ్ శోధనను అనుమతించండి</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">మైక్రోఫోన్‌ను మ్యూట్ చేయండి / మైక్రోఫోన్‌ను అన్‌మ్యూట్ చేయండి</string>
     <string name="call_toggle_camera">కెమెరాను ఆన్ చేయండి / కెమెరా ఆఫ్ చేయండి</string>
     <string name="call_capture_view">ఫోటో తీయండి / స్క్రీన్షాట్</string>
-    <string name="call_control_on">ఆన్</string>
-    <string name="call_control_off">ఆఫ్</string>
     <string name="model_configuration">మోడల్స్ మరియు API కీ కాన్ఫిగరేషన్</string>
     <string name="call_controls_linked">మరిన్ని కాల్ నియంత్రణల బటన్‌పై స్క్రీన్ రీడర్ చర్యలు బటన్ ద్వారా తెరిచిన మెనుతో సరిపోలుతాయి</string>
     <string name="call_controls_edit">కాల్ నియంత్రణలను సవరించండి</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">మోడల్ ఆర్డర్</string>
     <string name="order_info">సంభాషణ జాబితాలోని మొదటి మోడల్‌తో ప్రారంభమవుతుంది. API కనెక్షన్ విఫలమైతే, Proactiview తదుపరి మోడల్‌ని ప్రయత్నిస్తుంది, ఆపై జాబితా దిగువన కొనసాగుతుంది. ఆధారాలు లేని మోడల్‌లు దాటవేయబడ్డాయి.</string>
-    <string name="order_keys">ఎంచుకున్న మోడల్‌ను తరలించడానికి Shift+Up లేదా Shift+Down ఉపయోగించండి.</string>
     <string name="move_up">పైకి కదలండి</string>
     <string name="move_down">క్రిందికి తరలించు</string>
     <string name="home_tab">హోమ్</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">కాల్ సమయంలో, ఎంచుకున్న AI మోడల్ మీ గ్లాసెస్ నుండి చిత్రాలను అందుకుంటుంది. మీరు కనెక్షన్‌ను కోల్పోతే, యాప్ ఫోన్ కెమెరాను ఉపయోగించవచ్చు.</string>
     <string name="rayban_active">రే-బాన్ గ్లాసెస్ కెమెరా</string>
     <string name="rayban_fallback">అద్దాల వీడియో పోయింది. ఫోన్ కెమెరాను ఉపయోగించడం.</string>
-    <string name="rayban_connect_first">ముందుగా Metaకి కనెక్ట్ చేయండి.</string>
     <string name="rayban_denied">Meta AI గ్లాసెస్ కెమెరాకు యాక్సెస్‌ని మంజూరు చేయలేదు.</string>
-    <string name="rayban_retry">గ్లాసెస్ కెమెరాకు యాక్సెస్‌ని అనుమతించి, మళ్లీ ప్రయత్నించండి.</string>
     <string name="rayban_failed">అద్దాలకు కనెక్ట్ చేయడం సాధ్యపడలేదు. Meta AIని తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి.</string>
     <string name="rayban_unavailable">అద్దాలు లేదా ఫోన్ కెమెరా నుండి వీడియో లేదు.</string>
     <string name="rayban_bluetooth">మీ అద్దాలను కనెక్ట్ చేయడానికి సమీపంలోని పరికరాలకు ప్రాప్యతను అనుమతించండి.</string>
     <string name="call_switch_camera">కెమెరాను మార్చండి</string>
     <string name="call_toggle_transcript">ప్రత్యక్ష లిప్యంతరీకరణను టోగుల్ చేయండి</string>
+    <string name="show_call_tabs">సంభాషణ సమయంలో ట్యాబ్‌లను చూపించు</string>
+    <string name="show_call_tabs_info">వేరే ట్యాబ్‌కు మారినప్పుడు సంభాషణ స్వయంచాలకంగా ఆగుతుంది. హోమ్ పేజీకి తిరిగి వచ్చినప్పుడు మళ్లీ కొనసాగుతుంది.</string>
+    <string name="call_state_paused">సంభాషణ తాత్కాలికంగా ఆపివేయబడింది</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

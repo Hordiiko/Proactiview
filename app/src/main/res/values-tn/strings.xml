@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Bua ka tlhamalalo le mothusi mme o reetse tlhaloso ya se khamera e se bonang. Go ikaegile ka sekao, o ka utlwa gape ka diphetogo tsa botlhokwa ntle le go botsa.</string>
     <string name="start_call">Simolola motlotlo</string>
     <string name="shortcut_short">Simolola motlotlo</string>
     <string name="settings">Diseting</string>
@@ -48,9 +47,9 @@
     <string name="save">Boloka</string>
     <string name="history_error">App e ne e sa kgone go bona hisitori ya motlotlo.</string>
     <string name="call_heading">Motlotlo o o tswelelang</string>
-    <string name="call_connecting">Go golagana le sekao...</string>
+    <string name="call_connecting">Go golagana le sekao…</string>
     <string name="call_connected">E golagantswe le sekao.</string>
-    <string name="call_reconnecting">Go golagana gape le sekao...</string>
+    <string name="call_reconnecting">Go golagana gape le sekao…</string>
     <string name="call_end">Khutlisa motlotlo</string>
     <string name="call_ended">Motlotlo o ne wa fela.</string>
     <string name="call_background_notification">Motlotlo o tswelela kwa morago</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Khathaloko ga e na mantswe a a tshwailweng a puo ya gago. Mantswe a tlwaelehileng a fumaneha.</string>
     <string name="voice_catalog_error">Ga e kgone go laisa lenaane la lentswe. Mantswe a tlwaelehileng a fumaneha.</string>
     <string name="voice_sample_text">Dumelang. Lentswe la me le utlwala jaana mo Proactiview.</string>
-    <string name="settings_unsaved">Boloka diphetogo mo diseting?</string>
-    <string name="settings_discard">Latlha diphetogo</string>
     <string name="shake_enabled">Boitshupo jwa go tshikinya ka nako ya megala</string>
     <string name="shake_sensitivity">Bosisi jwa go tshikhinyega</string>
     <string name="shake_sensitivity_low">Kwa tlase</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Bula ditshwantsho tse di tserweng</string>
     <string name="capture_change">Fetola setsholadifaele sa setshwantsho</string>
     <string name="capture_default">Dirisa setsholadifaele sa thulaganyetsoruri</string>
-    <string name="capture_folder_selected">Setsholadifaele se tlhophilwe. Boloka go dira kopo.</string>
     <string name="capture_folder_error">Ga e kgone go bula kgotsa go fetola foltara ya go tshwara.</string>
     <string name="capture_photo_kind">senepe</string>
     <string name="capture_screen_kind">setshwantsho sa sekerini</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Ga e kgone go abelana sekerini.</string>
     <string name="capture_friendly_names">Dirisa maina a a botsalano a dinepe le dinepe tsa sekerini</string>
     <string name="capture_date_name">Akaretsa letlha le nako mo maineng a ditshwantsho</string>
-    <string name="update_open_error">Ga e kgone go bula ntšhwafatso e e laisolotsweng.</string>
     <string name="capture_path">Tshwara foltara\n%1$s</string>
     <string name="call_option_unavailable">Tiro eno ga e yo gone jaanong.</string>
     <string name="close">Tswala</string>
-    <string name="update_ready">Ntšhwafatso %1$s e siametse. Bula ntšhwafatso</string>
-    <string name="update_install_permission">Letla Proactiview go tsenya ditiriso go tswa mo motsweding ono, o bo o bula ntšhwafatso gape.</string>
     <string name="flashlight_toggle">Fetola lebone</string>
     <string name="screen_share_toggle">Fetola go abelana sekerini</string>
     <string name="report_response">Bega tsibogo</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">Nngwe</string>
     <string name="report_comment">Tshwaelo ya boikgethelo</string>
     <string name="report_send">Romela pegelo</string>
-    <string name="report_sending">Go romela pegelo...</string>
+    <string name="report_sending">Go romela pegelo…</string>
     <string name="report_sent">Pegelo e rometswe. Ke a leboga.</string>
     <string name="report_error">Pegelo ga e a kgona go romelwa. Tlhola kgolagano ya gago o bo o leka gape.</string>
     <string name="report_unavailable">Go bega ga go yo ka nakwana mo kagong eno.</string>
     <string name="report_reason_required">Tlhopha lebaka.</string>
-    <string name="live_model">Sekao sa puisano ya ka tlhamalalo</string>
     <string name="switch_model">Fetola sekao</string>
     <string name="model_switched">Sekao se fetotswe</string>
     <string name="allow_openai_search">Letla patlo ya webo</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Didimatsa maekerofouno / Busetsa modumo wa maekerofouno</string>
     <string name="call_toggle_camera">Tobetsa khamera / Tima khamera</string>
     <string name="call_capture_view">Tsaya senepe / setshwantsho sa sekerini</string>
-    <string name="call_control_on">Mo</string>
-    <string name="call_control_off">Tswa go</string>
     <string name="model_configuration">Dimotlolo le thulaganyo ya senotlolo sa API</string>
     <string name="call_controls_linked">Ditiro tsa sebuisi sa sekerini mo konopong ya Ditaolo tse dingwe tsa mogala di tsamaisana le menyu o o butsweng ke konopo</string>
     <string name="call_controls_edit">Tseleganya ditaolo tsa mogala</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Otara ya sekao</string>
     <string name="order_info">Motlotlo o simolola ka sekao sa ntlha mo lenaaneng. Fa kgolagano ya API e palelwa, Proactiview e leka sekao se se latelang, e bo e tswelela go ya kwa tlase mo lenaaneng. Dikai tse di senang dintlha tsa boitshupo di a tlolwa.</string>
-    <string name="order_keys">Dirisa Shift+Godimo kgotsa Shift+Tlase go sutisa sekao se se tlhophilweng.</string>
     <string name="move_up">Sutela kwa godimo</string>
     <string name="move_down">Sutela kwa tlase</string>
     <string name="home_tab">Gae</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Ka nako ya mogala, sekai sa AI se se tlhophilweng se amogela ditshwantsho go tswa mo digalaseng tsa gago. Fa o latlhegelwa ke kgolagano, app e ka nna ya dirisa khamera ya founo.</string>
     <string name="rayban_active">Khemera ya digalase tsa Ray-Ban</string>
     <string name="rayban_fallback">Video ya digalase e latlhegile. Go dirisa khamera ya founo.</string>
-    <string name="rayban_connect_first">Golagana le Meta pele.</string>
     <string name="rayban_denied">Meta AI ga e a neela phitlhelelo ya khamera ya digalase.</string>
-    <string name="rayban_retry">Letla phitlhelelo ya khamera ya digalase mme o leke gape.</string>
     <string name="rayban_failed">Ga e kgone go golagana le digalase. Tlhola Meta AI mme o leke gape.</string>
     <string name="rayban_unavailable">Ga go na bidio e e tswang mo digalaseng kgotsa mo khamera ya founo.</string>
     <string name="rayban_bluetooth">Letla phitlhelelo ya didiriswa tse di gaufi go golaganya digalase tsa gago.</string>
     <string name="call_switch_camera">Fetola khamera</string>
     <string name="call_toggle_transcript">Fetola sekwalwa se se tlhamaletseng</string>
+    <string name="show_call_tabs">Bontsha dithepo ka nako ya motlotlo</string>
+    <string name="show_call_tabs_info">Fa o fetogela mo thepong e nngwe, motlotlo o ema ka nakwana ka boone. O tswelela fa o boela kwa tsebeng ya ntlha.</string>
+    <string name="call_state_paused">Motlotlo o emisitswe nakwana</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

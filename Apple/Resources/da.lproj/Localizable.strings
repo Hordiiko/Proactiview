@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Tillad mikrofonadgang i Indstillinger for at starte en samtale.";
 "call.media_resumed" = "Genoptager.";
 "call.media_paused" = "Mikrofon, video og lys slukket. Assistenten afslutter sit nuværende svar og forbliver stille.";
+"call.state_paused" = "Samtalen er sat på pause";
+"settings.show_call_tabs" = "Vis faner under samtalen";
+"settings.show_call_tabs_info" = "Når du skifter til en anden fane, sættes samtalen automatisk på pause. Den fortsætter, når du vender tilbage til startsiden.";
 "call.default_name" = "Samtale";
 "call.state_failed" = "Fejl: %@";
 "call.screen_start" = "Del primær skærm";

@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "אפשר גישה למיקרופון בהגדרות כדי להתחיל שיחה.";
 "call.media_resumed" = "מתחדש.";
 "call.media_paused" = "מיקרופון, וידאו ואורות כבויים. העוזר יסיים את תשובתו הנוכחית, ואז יישאר בשקט.";
+"call.state_paused" = "השיחה מושהית";
+"settings.show_call_tabs" = "הצגת כרטיסיות במהלך השיחה";
+"settings.show_call_tabs_info" = "מעבר לכרטיסייה אחרת משהה את השיחה באופן אוטומטי. השיחה מתחדשת עם החזרה למסך הבית.";
 "call.default_name" = "שִׂיחָה";
 "call.state_failed" = "שגיאה: %@";
 "call.screen_start" = "שתף מסך ראשי";

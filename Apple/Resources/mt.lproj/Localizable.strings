@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Ħalli aċċess għall-mikrofonu fis-Settings biex tibda konverżazzjoni.";
 "call.media_resumed" = "Tkompli.";
 "call.media_paused" = "Mikrofonu, vidjo u dwal mitfija. L-assistent se jispiċċa t-tweġiba attwali tiegħu, imbagħad jibqa’ kwiet.";
+"call.state_paused" = "Il-konverżazzjoni twaqqfet għal ftit";
+"settings.show_call_tabs" = "Uri t-tabs waqt il-konversazzjoni";
+"settings.show_call_tabs_info" = "Meta taqleb għal tab oħra, il-konversazzjoni tieqaf temporanjament b’mod awtomatiku. Tkompli meta terġa’ lura għall-paġna ewlenija.";
 "call.default_name" = "Konversazzjoni";
 "call.state_failed" = "Żball: %@";
 "call.screen_start" = "Aqsam l-iskrin primarju";

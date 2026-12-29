@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">با یک دستیار زنده گفت‌وگو کنید و توضیح آنچه را دوربین می‌بیند بشنوید. بسته به مدل، می‌توانید تغییرات مهم را بدون پرسیدن هم بشنوید.</string>
     <string name="start_call">شروع مکالمه</string>
     <string name="shortcut_short">شروع مکالمه</string>
     <string name="settings">تنظیمات</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">کاتالوگ هیچ صدایی برای زبان شما برچسب گذاری نشده است. صداهای استاندارد در دسترس هستند.</string>
     <string name="voice_catalog_error">کاتالوگ صوتی بارگیری نشد. صداهای استاندارد در دسترس هستند.</string>
     <string name="voice_sample_text">سلام. صدای من در Proactiview اینگونه است.</string>
-    <string name="settings_unsaved">تغییرات در تنظیمات ذخیره شود؟</string>
-    <string name="settings_discard">تغییرات را کنار بگذارید</string>
     <string name="shake_enabled">تکان دادن ژست در حین تماس</string>
     <string name="shake_sensitivity">حساسیت را تکان دهید</string>
     <string name="shake_sensitivity_low">کم</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">باز کردن تصاویر گرفته شده</string>
     <string name="capture_change">تغییر پوشه عکسبرداری</string>
     <string name="capture_default">از پوشه ضبط پیش فرض استفاده کنید</string>
-    <string name="capture_folder_selected">پوشه انتخاب شد. برای اعمال ذخیره کنید.</string>
     <string name="capture_folder_error">باز کردن یا تغییر پوشه ضبط ممکن نیست.</string>
     <string name="capture_photo_kind">عکس</string>
     <string name="capture_screen_kind">اسکرین شات</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">اشتراک‌گذاری صفحه امکان‌پذیر نیست.</string>
     <string name="capture_friendly_names">از نام های دوستانه برای عکس ها و اسکرین شات ها استفاده کنید</string>
     <string name="capture_date_name">تاریخ و زمان را در اسامی عکس‌ها لحاظ کنید</string>
-    <string name="update_open_error">به روز رسانی دانلود شده باز نشد.</string>
     <string name="capture_path">پوشه ضبط\n%1$s</string>
     <string name="call_option_unavailable">این اقدام در حال حاضر در دسترس نیست.</string>
     <string name="close">بستن</string>
-    <string name="update_ready">آپدیت %1$s آماده است. به روز رسانی را باز کنید</string>
-    <string name="update_install_permission">به Proactiview اجازه دهید برنامه‌ها را از این منبع نصب کند، سپس به‌روزرسانی را دوباره باز کنید.</string>
     <string name="flashlight_toggle">روشن یا خاموش کردن چراغ‌قوه</string>
     <string name="screen_share_toggle">اشتراک‌گذاری صفحه را تغییر دهید</string>
     <string name="report_response">پاسخ را گزارش دهید</string>
@@ -157,7 +150,6 @@
     <string name="report_error">گزارش ارسال نشد. اتصال خود را بررسی کنید و دوباره امتحان کنید.</string>
     <string name="report_unavailable">گزارش به طور موقت در این ساخت در دسترس نیست.</string>
     <string name="report_reason_required">دلیلی انتخاب کنید</string>
-    <string name="live_model">مدل گفت‌وگوی زنده</string>
     <string name="switch_model">تغییر مدل</string>
     <string name="model_switched">مدل تغییر کرد</string>
     <string name="allow_openai_search">اجازه جستجوی وب</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">میکروفون را بی صدا کنید / میکروفون را باصدا کنید</string>
     <string name="call_toggle_camera">دوربین را روشن کنید / دوربین را خاموش کنید</string>
     <string name="call_capture_view">عکس بگیرید / اسکرین شات</string>
-    <string name="call_control_on">روشن</string>
-    <string name="call_control_off">خاموش</string>
     <string name="model_configuration">مدل ها و پیکربندی کلید API</string>
     <string name="call_controls_linked">عملکردهای صفحه خوان روی دکمه کنترل تماس بیشتر با منوی باز شده توسط دکمه مطابقت دارد</string>
     <string name="call_controls_edit">ویرایش کنترل های تماس</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">سفارش مدل</string>
     <string name="order_info">گفتگو با اولین مدل لیست شروع می شود. اگر اتصال API ناموفق باشد، Proactiview مدل بعدی را امتحان می‌کند، سپس به پایین لیست ادامه می‌دهد. مدل‌های بدون اعتبار حذف می‌شوند.</string>
-    <string name="order_keys">برای جابجایی مدل انتخاب شده از Shift+Up یا Shift+Down استفاده کنید.</string>
     <string name="move_up">حرکت به بالا</string>
     <string name="move_down">به پایین حرکت کنید</string>
     <string name="home_tab">صفحه اصلی</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">در طول تماس، مدل AI انتخاب شده تصاویری از عینک شما دریافت می کند. اگر اتصال را قطع کنید، برنامه ممکن است از دوربین تلفن استفاده کند.</string>
     <string name="rayban_active">دوربین عینک ری بن</string>
     <string name="rayban_fallback">ویدیوی عینک گم شد. با استفاده از دوربین گوشی</string>
-    <string name="rayban_connect_first">ابتدا به متا وصل شوید.</string>
     <string name="rayban_denied">هوش مصنوعی متا اجازه دسترسی به دوربین عینک را نداد.</string>
-    <string name="rayban_retry">اجازه دسترسی به دوربین عینک را بدهید و دوباره امتحان کنید.</string>
     <string name="rayban_failed">امکان اتصال به عینک وجود ندارد. متا AI را بررسی کنید و دوباره امتحان کنید.</string>
     <string name="rayban_unavailable">بدون فیلمبرداری از عینک یا دوربین گوشی.</string>
     <string name="rayban_bluetooth">برای اتصال عینک خود به دستگاه های اطراف اجازه دسترسی داشته باشید.</string>
     <string name="call_switch_camera">دوربین را تغییر دهید</string>
     <string name="call_toggle_transcript">رونوشت زنده را تغییر دهید</string>
+    <string name="show_call_tabs">نمایش برگه‌ها هنگام مکالمه</string>
+    <string name="show_call_tabs_info">با رفتن به برگه‌ای دیگر، مکالمه به‌طور خودکار متوقف می‌شود. با بازگشت به صفحهٔ اصلی، مکالمه ادامه می‌یابد.</string>
+    <string name="call_state_paused">گفتگو موقتاً متوقف شده است</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s، %2$s</string>
 </resources>

@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Beszélgetés indításához engedélyezze a mikrofonhoz való hozzáférést a Beállításokban.";
 "call.media_resumed" = "Folytatás.";
 "call.media_paused" = "Mikrofon, videó és világítás kikapcsolva. Az asszisztens befejezi az aktuális válaszát, majd csendben marad.";
+"call.state_paused" = "A beszélgetés szünetel";
+"settings.show_call_tabs" = "Lapok megjelenítése beszélgetés közben";
+"settings.show_call_tabs_info" = "Másik lapra váltáskor a beszélgetés automatikusan szünetel. A kezdőlapra visszatérve folytatódik.";
 "call.default_name" = "Beszélgetés";
 "call.state_failed" = "Hiba: %@";
 "call.screen_start" = "Az elsődleges képernyő megosztása";

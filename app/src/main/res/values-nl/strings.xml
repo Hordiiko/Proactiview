@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Praat live met een assistent en hoor beschrijvingen van wat de camera ziet. Afhankelijk van het model kunt u ook zonder vragen over belangrijke wijzigingen horen.</string>
     <string name="start_call">Begin een gesprek</string>
     <string name="shortcut_short">Begin een gesprek</string>
     <string name="settings">Instellingen</string>
@@ -48,7 +47,7 @@
     <string name="save">Redden</string>
     <string name="history_error">De app heeft geen toegang tot de gespreksgeschiedenis.</string>
     <string name="call_heading">Live gesprek</string>
-    <string name="call_connecting">Verbinding maken met het model...</string>
+    <string name="call_connecting">Verbinding maken met het model…</string>
     <string name="call_connected">Verbonden met het model.</string>
     <string name="call_reconnecting">Opnieuw verbinding maken met het model…</string>
     <string name="call_end">Beëindig het gesprek</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">De catalogus bevat geen stemmen die zijn getagd voor uw taal. Standaardstemmen zijn beschikbaar.</string>
     <string name="voice_catalog_error">Kan de spraakcatalogus niet laden. Standaardstemmen zijn beschikbaar.</string>
     <string name="voice_sample_text">Hallo. Zo klinkt mijn stem in Proactiview.</string>
-    <string name="settings_unsaved">Wijzigingen in instellingen opslaan?</string>
-    <string name="settings_discard">Wijzigingen negeren</string>
     <string name="shake_enabled">Schudgebaar tijdens gesprekken</string>
     <string name="shake_sensitivity">Schudgevoeligheid</string>
     <string name="shake_sensitivity_low">Laag</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Open vastgelegde afbeeldingen</string>
     <string name="capture_change">Wijzig de opnamemap</string>
     <string name="capture_default">Gebruik de standaard vastlegmap</string>
-    <string name="capture_folder_selected">Map geselecteerd. Opslaan om toe te passen.</string>
     <string name="capture_folder_error">Kan de opnamemap niet openen of wijzigen.</string>
     <string name="capture_photo_kind">foto</string>
     <string name="capture_screen_kind">schermafdruk</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Kan het scherm niet delen.</string>
     <string name="capture_friendly_names">Gebruik beschrijvende namen voor foto\'s en schermafbeeldingen</string>
     <string name="capture_date_name">Neem de datum en tijd op in de opnamenamen</string>
-    <string name="update_open_error">Kan de gedownloade update niet openen.</string>
     <string name="capture_path">Map vastleggen\n%1$s</string>
     <string name="call_option_unavailable">Deze actie is momenteel niet beschikbaar.</string>
     <string name="close">Dichtbij</string>
-    <string name="update_ready">Update %1$s is gereed. Update openen</string>
-    <string name="update_install_permission">Geef Proactiview toestemming om apps van deze bron te installeren en open de update vervolgens opnieuw.</string>
     <string name="flashlight_toggle">Schakel zaklamp in</string>
     <string name="screen_share_toggle">Schakel scherm delen in</string>
     <string name="report_response">Reactie melden</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Het rapport kon niet worden verzonden. Controleer uw verbinding en probeer het opnieuw.</string>
     <string name="report_unavailable">Rapportage is tijdelijk niet beschikbaar in deze build.</string>
     <string name="report_reason_required">Kies een reden.</string>
-    <string name="live_model">Model voor livegesprekken</string>
     <string name="switch_model">Wissel van model</string>
     <string name="model_switched">Model gewisseld</string>
     <string name="allow_openai_search">Zoeken op internet toestaan</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Microfoon dempen / Microfoon weer inschakelen</string>
     <string name="call_toggle_camera">Zet de camera aan / Schakel de camera uit</string>
     <string name="call_capture_view">Maak een foto / schermafdruk</string>
-    <string name="call_control_on">Op</string>
-    <string name="call_control_off">Uit</string>
     <string name="model_configuration">Modellen en API-sleutelconfiguratie</string>
     <string name="call_controls_linked">Schermlezeracties op de knop Meer oproepbediening komen overeen met het menu dat door de knop wordt geopend</string>
     <string name="call_controls_edit">Gespreksbeheer bewerken</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Modelbestelling</string>
     <string name="order_info">Het gesprek begint met het eerste model op de lijst. Als de API-verbinding mislukt, probeert Proactiview het volgende model en gaat vervolgens verder in de lijst. Modellen zonder inloggegevens worden overgeslagen.</string>
-    <string name="order_keys">Gebruik Shift+Up of Shift+Down om het geselecteerde model te verplaatsen.</string>
     <string name="move_up">Ga omhoog</string>
     <string name="move_down">Ga naar beneden</string>
     <string name="home_tab">Thuis</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Tijdens een gesprek ontvangt het geselecteerde AI-model beelden van uw bril. Als u de verbinding verliest, kan de app de camera van de telefoon gebruiken.</string>
     <string name="rayban_active">Ray-Ban brilcamera</string>
     <string name="rayban_fallback">Brilvideo verloren. De telefooncamera gebruiken.</string>
-    <string name="rayban_connect_first">Maak eerst verbinding met Meta.</string>
     <string name="rayban_denied">Meta AI verleende geen toegang tot de brilcamera.</string>
-    <string name="rayban_retry">Geef toegang tot de brilcamera en probeer het opnieuw.</string>
     <string name="rayban_failed">Kan geen verbinding maken met de bril. Controleer Meta AI en probeer het opnieuw.</string>
     <string name="rayban_unavailable">Geen video van de bril of de telefooncamera.</string>
     <string name="rayban_bluetooth">Geef toegang tot apparaten in de buurt om uw bril te verbinden.</string>
     <string name="call_switch_camera">Camera wisselen</string>
     <string name="call_toggle_transcript">Schakel live transcriptie in</string>
+    <string name="show_call_tabs">Tabbladen tonen tijdens een gesprek</string>
+    <string name="show_call_tabs_info">Als je naar een ander tabblad gaat, wordt het gesprek automatisch gepauzeerd. Het gaat verder zodra je terugkeert naar de startpagina.</string>
+    <string name="call_state_paused">Gesprek gepauzeerd</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

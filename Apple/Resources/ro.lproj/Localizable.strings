@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Permiteți accesul la microfon în Setări pentru a începe o conversație.";
 "call.media_resumed" = "Reluarea.";
 "call.media_paused" = "Microfon, video și lumini stinse. Asistentul își va termina răspunsul curent, apoi va rămâne tăcut.";
+"call.state_paused" = "Conversație întreruptă temporar";
+"settings.show_call_tabs" = "Afișează filele în timpul conversației";
+"settings.show_call_tabs_info" = "Când treci la altă filă, conversația se întrerupe automat. Se reia când revii la pagina principală.";
 "call.default_name" = "Conversaţie";
 "call.state_failed" = "Eroare: %@";
 "call.screen_start" = "Partajați ecranul principal";

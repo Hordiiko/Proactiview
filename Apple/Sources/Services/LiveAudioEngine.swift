@@ -33,6 +33,7 @@ final class LiveAudioEngine: @unchecked Sendable {
     }
 
     func start(
+        captureEnabled: Bool = true,
         captureHandler: @escaping @Sendable (Data) -> Void,
         diagnosticHandler: @escaping @Sendable (String) -> Void = { _ in }
     ) throws {
@@ -67,7 +68,7 @@ final class LiveAudioEngine: @unchecked Sendable {
 
         self.converter = converter
         self.captureHandler = captureHandler
-        self.captureEnabled = true
+        self.captureEnabled = captureEnabled
         self.diagnosticHandler = diagnosticHandler
         self.inputBufferCount = 0
         self.convertedBufferCount = 0
@@ -191,6 +192,7 @@ final class LiveAudioEngine: @unchecked Sendable {
     }
 
     func interruptPlayback() {
+        guard tapInstalled else { return }
         player.stop()
         player.reset()
         let wasActive = lock.withLock { () -> Bool in
@@ -212,7 +214,7 @@ final class LiveAudioEngine: @unchecked Sendable {
             playbackSuspended = suspended
             return true
         }
-        guard changed else { return }
+        guard changed, tapInstalled else { return }
         if suspended {
             player.pause()
         } else if engine.isRunning, !player.isPlaying {

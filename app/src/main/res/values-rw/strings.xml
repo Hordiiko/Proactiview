@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Ganira ako kanya n’umufasha maze wumve ibisobanuro by\'ibyo kamera ibona. Ukurikije icyitegererezo, urashobora kandi kumva kubyerekeye impinduka zingenzi utabajije.</string>
     <string name="start_call">Tangira ikiganiro</string>
     <string name="shortcut_short">Tangira ikiganiro</string>
     <string name="settings">Igenamiterere</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Cataloge nta majwi yashizwe kururimi rwawe. Amajwi asanzwe arahari.</string>
     <string name="voice_catalog_error">Ntushobora kwipakurura amajwi. Amajwi asanzwe arahari.</string>
     <string name="voice_sample_text">Mwaramutse. Nuburyo ijwi ryanjye ryumvikana muri Proactiview.</string>
-    <string name="settings_unsaved">Bika impinduka kumiterere?</string>
-    <string name="settings_discard">Hagarika impinduka</string>
     <string name="shake_enabled">Shyira ibimenyetso mu gihe cyo guhamagara</string>
     <string name="shake_sensitivity">Hindura ibyiyumvo</string>
     <string name="shake_sensitivity_low">Hasi</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Fungura amashusho yafashwe</string>
     <string name="capture_change">Hindura ububiko bwo gufata</string>
     <string name="capture_default">Koresha ububiko busanzwe bwo gufata</string>
-    <string name="capture_folder_selected">Ububiko bwatoranijwe. Bika gusaba.</string>
     <string name="capture_folder_error">Ntushobora gufungura cyangwa guhindura ububiko bwo gufata.</string>
     <string name="capture_photo_kind">ifoto</string>
     <string name="capture_screen_kind">amashusho</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Ntushobora gusangira ecran.</string>
     <string name="capture_friendly_names">Koresha amazina yinshuti kumafoto na ecran</string>
     <string name="capture_date_name">Shyiramo itariki nigihe cyo gufata amazina</string>
-    <string name="update_open_error">Ntushobora gufungura ivugururwa ryakuweho.</string>
     <string name="capture_path">Gufata ububiko\n%1$s</string>
     <string name="call_option_unavailable">Iki gikorwa ntikiboneka nonaha.</string>
     <string name="close">Funga</string>
-    <string name="update_ready">Kuvugurura %1$s iriteguye. Fungura ivugurura</string>
-    <string name="update_install_permission">Emerera Proactiview gushiraho porogaramu ziva muriyi soko, hanyuma wongere ufungure ivugurura.</string>
     <string name="flashlight_toggle">Koresha amatara</string>
     <string name="screen_share_toggle">Hindura kugabana ecran</string>
     <string name="report_response">Raporo igisubizo</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Raporo ntishobora koherezwa. Reba aho uhurira hanyuma ugerageze.</string>
     <string name="report_unavailable">Raporo ntishobora kuboneka byigihe gito muriyi nyubako.</string>
     <string name="report_reason_required">Hitamo impamvu.</string>
-    <string name="live_model">Moderi y\'ikiganiro ako kanya</string>
     <string name="switch_model">Hindura modeli</string>
     <string name="model_switched">Modeli yahinduwe</string>
     <string name="allow_openai_search">Emera gushakisha kurubuga</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Zimya mikoro / Ongera ufungure mikoro</string>
     <string name="call_toggle_camera">Fungura kamera / Zimya kamera</string>
     <string name="call_capture_view">Fata ifoto / amashusho</string>
-    <string name="call_control_on">Kuri</string>
-    <string name="call_control_off">Hanze</string>
     <string name="model_configuration">Icyitegererezo na API urufunguzo</string>
     <string name="call_controls_linked">Mugaragaza ibikorwa byabasomyi kuri bouton ihamagarira kugenzura ihuza menu yafunguwe na buto</string>
     <string name="call_controls_edit">Hindura igenzura ryo guhamagara</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Icyitegererezo</string>
     <string name="order_info">Ikiganiro gitangirana nicyitegererezo cyambere kurutonde. Niba ihuza rya API ryananiwe, Proactiview igerageza icyitegererezo gikurikira, hanyuma ikomeza munsi yurutonde. Moderi idafite ibyangombwa irasimbuka.</string>
-    <string name="order_keys">Koresha Shift + Hejuru cyangwa Shift + Hasi kugirango wimure icyitegererezo cyatoranijwe.</string>
     <string name="move_up">Zamuka</string>
     <string name="move_down">Manuka hepfo</string>
     <string name="home_tab">Murugo</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Mugihe cyo guhamagara, moderi ya AI yatoranijwe yakira amashusho mubirahuri byawe. Niba utakaje umurongo, porogaramu irashobora gukoresha kamera ya terefone.</string>
     <string name="rayban_active">Ray-Ban ibirahure kamera</string>
     <string name="rayban_fallback">Amadarubindi ya videwo yatakaye. Ukoresheje kamera ya terefone.</string>
-    <string name="rayban_connect_first">Banza uhuze na Meta.</string>
     <string name="rayban_denied">Meta AI ntabwo yatanze uburenganzira bwo kubona kamera y\'ibirahure.</string>
-    <string name="rayban_retry">Emera kugera kuri kamera yikirahure hanyuma ugerageze.</string>
     <string name="rayban_failed">Ntushobora guhuza ibirahure. Reba Meta AI hanyuma ugerageze.</string>
     <string name="rayban_unavailable">Nta videwo yo mu kirahure cyangwa kamera ya terefone.</string>
     <string name="rayban_bluetooth">Emera kugera kubikoresho byegeranye kugirango uhuze ibirahure byawe.</string>
     <string name="call_switch_camera">Hindura kamera</string>
     <string name="call_toggle_transcript">Hindura inyandiko mvugo nzima</string>
+    <string name="show_call_tabs">Erekana uturango twa paji mu kiganiro</string>
+    <string name="show_call_tabs_info">Iyo ugiye ku yindi paji, ikiganiro gihita gihagarara by’agateganyo. Kirakomeza iyo ugarutse ku ipaji ibanza.</string>
+    <string name="call_state_paused">Ikiganiro cyahagaritswe by’agateganyo</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

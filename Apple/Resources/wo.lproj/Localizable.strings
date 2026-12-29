@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "May mikro bi dugg ci Jekkal yi ngir tàmbali waxtaan.";
 "call.media_resumed" = "Dellu ci.";
 "call.media_paused" = "Mikro, wideo ak làmp yi fay. Jàppalekat bi dina jeexal tontu bi mu def ba noppi noppi.";
+"call.state_paused" = "Waxtaan wi taxaw na ab yoon";
+"settings.show_call_tabs" = "Wone koñ yi ci waxtaan wi";
+"settings.show_call_tabs_info" = "Boo jàllee ci beneen koñ, waxtaan wi day taxaw ab diir ci boppam. Dina wéy boo dellusee ci xëtu dalal bi.";
 "call.default_name" = "Waxtaan";
 "call.state_failed" = "Jumtukaay: %@";
 "call.screen_start" = "Séddoo ekraŋ bu njëkk";

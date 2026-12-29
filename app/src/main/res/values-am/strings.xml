@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">ከረዳት ጋር በቀጥታ ይነጋገሩ፣ ካሜራው የሚያየውንም መግለጫ ያዳምጡ። በአምሳያው ላይ በመመስረት, ሳይጠይቁ ስለ አስፈላጊ ለውጦችም መስማት ይችላሉ.</string>
     <string name="start_call">ውይይት ጀምር</string>
     <string name="shortcut_short">ውይይት ጀምር</string>
     <string name="settings">ቅንብሮች</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">ካታሎጉ ለቋንቋዎ መለያ የተደረገባቸው ድምፆች የሉትም። መደበኛ ድምጾች ይገኛሉ።</string>
     <string name="voice_catalog_error">የድምጽ ካታሎግ መጫን አልተቻለም። መደበኛ ድምጾች ይገኛሉ።</string>
     <string name="voice_sample_text">ሀሎ። ድምፄ በProactiview ውስጥ እንደዚህ ነው የሚሰማው።</string>
-    <string name="settings_unsaved">በቅንብሮች ላይ ለውጦች ይቀመጡ?</string>
-    <string name="settings_discard">ለውጦችን አስወግድ</string>
     <string name="shake_enabled">በጥሪዎች ጊዜ የእጅ ምልክትን ያናውጡ</string>
     <string name="shake_sensitivity">ንቃተ ህሊና</string>
     <string name="shake_sensitivity_low">ዝቅተኛ</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">የተቀረጹ ምስሎችን ይክፈቱ</string>
     <string name="capture_change">የቀረጻ አቃፊ ቀይር</string>
     <string name="capture_default">ነባሪውን የቀረጻ አቃፊ ይጠቀሙ</string>
-    <string name="capture_folder_selected">አቃፊ ተመርጧል። ለማመልከት ያስቀምጡ.</string>
     <string name="capture_folder_error">የተቀረጸውን አቃፊ መክፈት ወይም መቀየር አልተቻለም።</string>
     <string name="capture_photo_kind">ፎቶ</string>
     <string name="capture_screen_kind">ቅጽበታዊ ገጽ እይታ</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">ማያ ገጹን ማጋራት አልተቻለም።</string>
     <string name="capture_friendly_names">ለፎቶዎች እና ለቅጽበታዊ ገጽ እይታዎች ተስማሚ ስሞችን ይጠቀሙ</string>
     <string name="capture_date_name">በተቀረጹ ስሞች ውስጥ ቀኑን እና ሰዓቱን ያካትቱ</string>
-    <string name="update_open_error">የወረደውን ዝማኔ መክፈት አልተቻለም።</string>
     <string name="capture_path">አቃፊ ያንሱ\n%1$s</string>
     <string name="call_option_unavailable">ይህ እርምጃ አሁን አይገኝም።</string>
     <string name="close">ገጠመ</string>
-    <string name="update_ready">%1$s አዘምን ዝግጁ ነው። ዝመናን ክፈት</string>
-    <string name="update_install_permission">Proactiview መተግበሪያዎችን ከዚህ ምንጭ እንዲጭን ይፍቀዱ እና ዝመናውን እንደገና ይክፈቱት።</string>
     <string name="flashlight_toggle">የባትሪ ብርሃን ቀያይር</string>
     <string name="screen_share_toggle">ማያ ገጽ ማጋራትን ቀያይር</string>
     <string name="report_response">ምላሽ ሪፖርት አድርግ</string>
@@ -157,7 +150,6 @@
     <string name="report_error">ሪፖርቱ መላክ አልተቻለም። ግንኙነትዎን ይፈትሹ እና እንደገና ይሞክሩ።</string>
     <string name="report_unavailable">በዚህ ግንባታ ውስጥ ሪፖርት ማድረግ ለጊዜው አይገኝም።</string>
     <string name="report_reason_required">ምክንያት ምረጥ።</string>
-    <string name="live_model">የቀጥታ ንግግር ሞዴል</string>
     <string name="switch_model">ሞዴል ቀይር</string>
     <string name="model_switched">ሞዴሉ ተቀይሯል</string>
     <string name="allow_openai_search">የድር ፍለጋ ፍቀድ</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">ማይክሮፎን ድምጸ-ከል አድርግ / የማይክሮፎን ድምጸ-ከል አንሳ</string>
     <string name="call_toggle_camera">ካሜራውን ያብሩ / ካሜራውን ያጥፉ</string>
     <string name="call_capture_view">ፎቶ አንሳ / ቅጽበታዊ ገጽ እይታ</string>
-    <string name="call_control_on">በርቷል</string>
-    <string name="call_control_off">ጠፍቷል</string>
     <string name="model_configuration">ሞዴሎች እና የኤፒአይ ቁልፍ ውቅር</string>
     <string name="call_controls_linked">የስክሪን አንባቢ ተጨማሪ የጥሪ መቆጣጠሪያዎች አዝራር በአዝራሩ ከተከፈተው ምናሌ ጋር ይዛመዳል</string>
     <string name="call_controls_edit">የጥሪ መቆጣጠሪያዎችን ያርትዑ</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">የሞዴል ቅደም ተከተል</string>
     <string name="order_info">ውይይቱ የሚጀምረው በዝርዝሩ ላይ ባለው የመጀመሪያው ሞዴል ነው. የኤፒአይ ግንኙነቱ ካልተሳካ፣ Proactiview ቀጣዩን ሞዴል ይሞክራል፣ ከዚያ ወደ ዝርዝሩ ይቀጥላል። የምስክር ወረቀት የሌላቸው ሞዴሎች ተዘለዋል.</string>
-    <string name="order_keys">የተመረጠውን ሞዴል ለማንቀሳቀስ Shift+ Up ወይም Shift+ Down ይጠቀሙ።</string>
     <string name="move_up">ወደ ላይ ተንቀሳቀስ</string>
     <string name="move_down">ወደ ታች ውሰድ</string>
     <string name="home_tab">ቤት</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">በጥሪ ጊዜ የተመረጠው AI ሞዴል ከመነጽሮችዎ ምስሎችን ይቀበላል። ግንኙነቱ ከጠፋብዎት መተግበሪያው የስልክ ካሜራውን ሊጠቀም ይችላል።</string>
     <string name="rayban_active">ሬይ-ባን መነጽር ካሜራ</string>
     <string name="rayban_fallback">የመነጽር ቪዲዮ ጠፍቷል። የስልክ ካሜራውን በመጠቀም.</string>
-    <string name="rayban_connect_first">መጀመሪያ ከሜታ ጋር ይገናኙ።</string>
     <string name="rayban_denied">Meta AI የመነጽር ካሜራውን እንዲደርስ አልፈቀደም።</string>
-    <string name="rayban_retry">የመነጽር ካሜራ መዳረሻን ይፍቀዱ እና እንደገና ይሞክሩ።</string>
     <string name="rayban_failed">ከብርጭቆቹ ጋር መገናኘት አልተቻለም። Meta AIን ይፈትሹ እና እንደገና ይሞክሩ።</string>
     <string name="rayban_unavailable">ከመስታወት ወይም ከስልክ ካሜራ ምንም ቪዲዮ የለም።</string>
     <string name="rayban_bluetooth">መነጽርዎን ለማገናኘት በአቅራቢያ ላሉ መሳሪያዎች መዳረሻ ይፍቀዱ።</string>
     <string name="call_switch_camera">ካሜራ ቀይር</string>
     <string name="call_toggle_transcript">የቀጥታ ግልባጭ ቀያይር</string>
+    <string name="show_call_tabs">በውይይት ጊዜ ትሮችን አሳይ</string>
+    <string name="show_call_tabs_info">ወደ ሌላ ትር ሲቀይሩ ውይይቱ በራስ ሰር ለጊዜው ይቆማል። ወደ መነሻ ገጹ ሲመለሱ ይቀጥላል።</string>
+    <string name="call_state_paused">ውይይቱ ለጊዜው ቆሟል</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s – %2$s</string>
 </resources>

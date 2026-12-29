@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Razgovarajte uživo s asistentom i slušajte opise onoga što kamera vidi. Ovisno o modelu, o važnim promjenama možete čuti i bez pitanja.</string>
     <string name="start_call">Započni razgovor</string>
     <string name="shortcut_short">Započni razgovor</string>
     <string name="settings">Postavke</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">U katalogu nema glasova označenih za vaš jezik. Dostupni su standardni glasovi.</string>
     <string name="voice_catalog_error">Nije moguće učitati glasovni katalog. Dostupni su standardni glasovi.</string>
     <string name="voice_sample_text">Zdravo. Ovako zvuči moj glas u Proactiview.</string>
-    <string name="settings_unsaved">Spremiti promjene postavki?</string>
-    <string name="settings_discard">Odbaci promjene</string>
     <string name="shake_enabled">Pokret protresanja tijekom poziva</string>
     <string name="shake_sensitivity">Osjetljivost na tresti</string>
     <string name="shake_sensitivity_low">Niska</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Otvorite snimljene slike</string>
     <string name="capture_change">Promjena mape za snimanje</string>
     <string name="capture_default">Koristite zadanu mapu za snimanje</string>
-    <string name="capture_folder_selected">Odabrana mapa. Spremite za primjenu.</string>
     <string name="capture_folder_error">Nije moguće otvoriti ili promijeniti mapu snimanja.</string>
     <string name="capture_photo_kind">fotografija</string>
     <string name="capture_screen_kind">snimka zaslona</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Nije moguće podijeliti zaslon.</string>
     <string name="capture_friendly_names">Koristite razumljiva imena za fotografije i snimke zaslona</string>
     <string name="capture_date_name">Uključite datum i vrijeme u nazive snimaka</string>
-    <string name="update_open_error">Nije moguće otvoriti preuzeto ažuriranje.</string>
     <string name="capture_path">Mapa za snimanje\n%1$s</string>
     <string name="call_option_unavailable">Ova radnja trenutno nije dostupna.</string>
     <string name="close">Zatvoriti</string>
-    <string name="update_ready">Ažuriranje %1$s je spremno. Otvori ažuriranje</string>
-    <string name="update_install_permission">Dopustite Proactiview da instalira aplikacije iz ovog izvora, a zatim ponovno otvorite ažuriranje.</string>
     <string name="flashlight_toggle">Uključi ili isključi svjetiljku</string>
     <string name="screen_share_toggle">Uključi/isključi dijeljenje zaslona</string>
     <string name="report_response">Prijavi odgovor</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Izvješće nije bilo moguće poslati. Provjerite vezu i pokušajte ponovno.</string>
     <string name="report_unavailable">Izvješćivanje je privremeno nedostupno u ovoj verziji.</string>
     <string name="report_reason_required">Odaberite razlog.</string>
-    <string name="live_model">Model za razgovor uživo</string>
     <string name="switch_model">Promijeni model</string>
     <string name="model_switched">Model je promijenjen</string>
     <string name="allow_openai_search">Dopusti pretraživanje weba</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Isključi mikrofon / Uključi mikrofon</string>
     <string name="call_toggle_camera">Uključi kameru / Isključite kameru</string>
     <string name="call_capture_view">Snimite fotografiju / snimka zaslona</string>
-    <string name="call_control_on">Na</string>
-    <string name="call_control_off">Isključeno</string>
     <string name="model_configuration">Modeli i konfiguracija API ključa</string>
     <string name="call_controls_linked">Radnje čitača zaslona na gumbu Više kontrola poziva odgovaraju izborniku koji otvara gumb</string>
     <string name="call_controls_edit">Uredite kontrole poziva</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Redoslijed modela</string>
     <string name="order_info">Razgovor počinje s prvim modelom na popisu. Ako API veza ne uspije, Proactiview pokušava sa sljedećim modelom, a zatim nastavlja niz popis. Modeli bez vjerodajnica se preskaču.</string>
-    <string name="order_keys">Koristite Shift+gore ili Shift+dolje za pomicanje odabranog modela.</string>
     <string name="move_up">Pomakni se gore</string>
     <string name="move_down">Pomakni se dolje</string>
     <string name="home_tab">Dom</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Tijekom poziva odabrani AI model prima slike s vaših naočala. Ako izgubite vezu, aplikacija može koristiti kameru telefona.</string>
     <string name="rayban_active">Kamera Ray-Ban naočale</string>
     <string name="rayban_fallback">Video naočala izgubljen. Korištenje kamere telefona.</string>
-    <string name="rayban_connect_first">Prvo se povežite s Metom.</string>
     <string name="rayban_denied">Meta AI nije odobrio pristup kameri naočala.</string>
-    <string name="rayban_retry">Dopustite pristup kameri naočala i pokušajte ponovno.</string>
     <string name="rayban_failed">Nije moguće povezati se s naočalama. Provjerite Meta AI i pokušajte ponovno.</string>
     <string name="rayban_unavailable">Nema videa s naočala ili kamere telefona.</string>
     <string name="rayban_bluetooth">Dopustite pristup uređajima u blizini za povezivanje naočala.</string>
     <string name="call_switch_camera">Promijeni kameru</string>
     <string name="call_toggle_transcript">Uključi/isključi transkript uživo</string>
+    <string name="show_call_tabs">Prikazuj kartice tijekom razgovora</string>
+    <string name="show_call_tabs_info">Prelaskom na drugu karticu razgovor se automatski pauzira. Nastavlja se kad se vratite na početnu stranicu.</string>
+    <string name="call_state_paused">Razgovor je pauziran</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

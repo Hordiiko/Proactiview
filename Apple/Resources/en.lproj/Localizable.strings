@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Allow microphone access in Settings to start a conversation.";
 "call.media_resumed" = "Resuming.";
 "call.media_paused" = "Microphone, video and lights off. The assistant will finish its current reply, then stay quiet.";
+"call.state_paused" = "Conversation paused";
+"settings.show_call_tabs" = "Show tabs during a conversation";
+"settings.show_call_tabs_info" = "Switching to another tab automatically pauses the conversation. Returning to Home resumes it.";
 "call.default_name" = "Conversation";
 "call.state_failed" = "Error: %@";
 "call.screen_start" = "Share primary screen";

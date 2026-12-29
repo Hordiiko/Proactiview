@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">Bi alîkarekî re zindî biaxive û guhdarî ravekirina tiştên ku kamera dibîne bike. Bi modelê ve girêdayî, hûn dikarin bêyî pirsê li ser guhertinên girîng jî bibihîzin.</string>
     <string name="start_call">Gotûbêjê dest pê bikin</string>
     <string name="shortcut_short">Gotûbêjê dest pê bikin</string>
     <string name="settings">Settings</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">Di katalogê de dengên ku ji bo zimanê we hatine nîşankirin tune. Dengên standard hene.</string>
     <string name="voice_catalog_error">Nekarî kataloga deng bar bike. Dengên standard hene.</string>
     <string name="voice_sample_text">Slav. Bi vî rengî dengê min di Proactiview de dixuye.</string>
-    <string name="settings_unsaved">Guhertinên li mîhengan tomar bike?</string>
-    <string name="settings_discard">Guhertinan berdin</string>
     <string name="shake_enabled">Di dema bangan de tevgerê bihejînin</string>
     <string name="shake_sensitivity">Hesasiyetê dihejînin</string>
     <string name="shake_sensitivity_low">Nizm</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">Wêneyên hatine girtin vekin</string>
     <string name="capture_change">Peldanka girtinê biguherîne</string>
     <string name="capture_default">Peldanka girtina xwerû bikar bînin</string>
-    <string name="capture_folder_selected">Peldanka hilbijartî. Ji bo serîlêdanê hilînin.</string>
     <string name="capture_folder_error">Nekarî peldanka girtinê veke an biguherîne.</string>
     <string name="capture_photo_kind">wêne</string>
     <string name="capture_screen_kind">screenshot</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">Nekarî ekranê parve bike.</string>
     <string name="capture_friendly_names">Ji bo wêne û dîmenan navên heval bikar bînin</string>
     <string name="capture_date_name">Di navên girtinê de tarîx û dem têxin nav xwe</string>
-    <string name="update_open_error">Nekarî nûvekirina dakêşandî veke.</string>
     <string name="capture_path">Peldanka girtin\n%1$s</string>
     <string name="call_option_unavailable">Ev çalakî niha ne berdest e.</string>
     <string name="close">Nêzîkî</string>
-    <string name="update_ready">Nûvekirina %1$s amade ye. Nûvekirin vekin</string>
-    <string name="update_install_permission">Destûrê bide Proactiview ku ji vê çavkaniyê sepanan saz bike, dûv re nûvekirinê dîsa veke.</string>
     <string name="flashlight_toggle">Ronayê biguherîne</string>
     <string name="screen_share_toggle">Veguheztina parvekirina ekranê</string>
     <string name="report_response">Bersivê rapor bikin</string>
@@ -157,7 +150,6 @@
     <string name="report_error">Rapor nehat şandin. Têkiliya xwe kontrol bikin û dîsa biceribînin.</string>
     <string name="report_unavailable">Di vê çêkirinê de rapor bi demkî ne berdest e.</string>
     <string name="report_reason_required">Sedemek hilbijêrin.</string>
-    <string name="live_model">Modela axaftina zindî</string>
     <string name="switch_model">Modelê biguherîne</string>
     <string name="model_switched">Model hat guhertin</string>
     <string name="allow_openai_search">Destûrê bide lêgerîna webê</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">Mîkrofonê qut bike / Mîkrofonê vekin</string>
     <string name="call_toggle_camera">Kamera veke / Kamera vemirînin</string>
     <string name="call_capture_view">Wêne bigirin / screenshot</string>
-    <string name="call_control_on">Li</string>
-    <string name="call_control_off">Ji</string>
     <string name="model_configuration">Model û veavakirina mifteya API</string>
     <string name="call_controls_linked">Kiryarên xwendevana ekranê yên li ser bişkoja Zêdetir Kontrolên bangê bi menuya ku ji hêla bişkojê ve hatî vekirin li hev dikin</string>
     <string name="call_controls_edit">Biguherîne kontrolên banga</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">Emrê modelê</string>
     <string name="order_info">Axaftin bi modela yekem a navnîşê dest pê dike. Ger pêwendiya API têk biçe, Proactiview modela din diceribîne, dûv re navnîşê didomîne. Modelên bêyî pêbawer têne avêtin.</string>
-    <string name="order_keys">Shift+Up an Shift+Down bikar bînin da ku modela hilbijartî biguhezînin.</string>
     <string name="move_up">Derketina jor</string>
     <string name="move_down">Biçe jêr</string>
     <string name="home_tab">Xane</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">Di dema bangekê de, modela AI-ê ya hilbijartî ji qedehên we wêneyan distîne. Ger hûn pêwendiyê winda bikin, dibe ku sepan kamera têlefonê bikar bîne.</string>
     <string name="rayban_active">Kamera camên Ray-Ban</string>
     <string name="rayban_fallback">Vîdyoya şûşeyan winda bû. Kamera têlefonê bikar tînin.</string>
-    <string name="rayban_connect_first">Pêşî bi Meta ve girêdin.</string>
     <string name="rayban_denied">Meta AI destûr neda gihîştina kameraya şûşeyan.</string>
-    <string name="rayban_retry">Destûrê bide gihîştina kameraya şûşeyan û dîsa biceribîne.</string>
     <string name="rayban_failed">Nekarî bi qedehan ve were girêdan. Meta AI-ê kontrol bikin û dîsa biceribînin.</string>
     <string name="rayban_unavailable">Vîdyoyek ji qedehan an kameraya têlefonê tune.</string>
     <string name="rayban_bluetooth">Destûrê bide gihîştina cîhazên nêzîk da ku qedehên we girêdin.</string>
     <string name="call_switch_camera">Kamera biguherîne</string>
     <string name="call_toggle_transcript">Veguhertina zindî biguherîne</string>
+    <string name="show_call_tabs">Di dema axaftinê de hilpekînan nîşan bide</string>
+    <string name="show_call_tabs_info">Dema ku hûn derbasî hilpekîneke din dibin, axaftin bixweber raweste. Dema ku hûn vedigerin rûpela sereke, ew berdewam dike.</string>
+    <string name="call_state_paused">Axaftin demkî hatiye rawestandin</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s. %2$s</string>
 </resources>

@@ -141,6 +141,9 @@
 "call.microphone_permission_error" = "Dumella maekrofounu ho kena ho Litlhophiso ho qala moqoqo.";
 "call.media_resumed" = "Ho qala hape.";
 "call.media_paused" = "Maekerofounu, video le mabone a tima. Mothusi o tla qeta karabo ea hae ea hajoale, ebe o khutsa.";
+"call.state_paused" = "Moqoqo o emisitsoe ka nakoana";
+"settings.show_call_tabs" = "Bontša li-tab nakong ea moqoqo";
+"settings.show_call_tabs_info" = "Ha u ea ho tab e ’ngoe, moqoqo o ema ka nakoana ka boona. O tsoela pele ha u khutlela leqepheng la lapeng.";
 "call.default_name" = "Moqoqo";
 "call.state_failed" = "Phoso: %@";
 "call.screen_start" = "Arolelana skrineng sa mantlha";

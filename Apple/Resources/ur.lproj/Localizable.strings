@@ -139,6 +139,9 @@
 "call.microphone_permission_error" = "بات چیت شروع کرنے کے لیے ترتیبات میں مائیکروفون تک رسائی کی اجازت دیں۔";
 "call.media_resumed" = "دوبارہ شروع ہو رہا ہے۔";
 "call.media_paused" = "مائیکروفون، ویڈیو اور لائٹس بند۔ اسسٹنٹ اپنا موجودہ جواب ختم کرے گا، پھر خاموش رہے گا۔";
+"call.state_paused" = "گفتگو عارضی طور پر روک دی گئی ہے";
+"settings.show_call_tabs" = "گفتگو کے دوران ٹیب دکھائیں";
+"settings.show_call_tabs_info" = "دوسرے ٹیب پر جانے سے گفتگو خود بخود رک جاتی ہے۔ ہوم پیج پر واپس آنے پر گفتگو دوبارہ شروع ہو جاتی ہے۔";
 "call.default_name" = "گفتگو";
 "call.state_failed" = "خرابی: %@";
 "settings.about_section" = "ایپ کے بارے میں";

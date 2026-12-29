@@ -1,5 +1,4 @@
 <resources>
-    <string name="home_description">שוחחו בזמן אמת עם עוזר והאזינו לתיאורים של מה שהמצלמה רואה. בהתאם לדגם, תוכלו גם לשמוע על שינויים חשובים מבלי לשאול.</string>
     <string name="start_call">התחל שיחה</string>
     <string name="shortcut_short">התחל שיחה</string>
     <string name="settings">הגדרות</string>
@@ -48,9 +47,9 @@
     <string name="save">לְהַצִיל</string>
     <string name="history_error">האפליקציה לא הצליחה לגשת להיסטוריית השיחות.</string>
     <string name="call_heading">שיחה חיה</string>
-    <string name="call_connecting">מתחבר לדגם...</string>
+    <string name="call_connecting">מתחבר לדגם…</string>
     <string name="call_connected">מחובר לדגם.</string>
-    <string name="call_reconnecting">מתחבר מחדש לדגם...</string>
+    <string name="call_reconnecting">מתחבר מחדש לדגם…</string>
     <string name="call_end">סיים שיחה</string>
     <string name="call_ended">השיחה הסתיימה.</string>
     <string name="call_background_notification">השיחה נמשכת ברקע</string>
@@ -105,8 +104,6 @@
     <string name="voice_catalog_empty">לקטלוג אין קולות מתויגים עבור השפה שלך. קולות סטנדרטיים זמינים.</string>
     <string name="voice_catalog_error">לא ניתן לטעון את הקטלוג הקולי. קולות סטנדרטיים זמינים.</string>
     <string name="voice_sample_text">שלום. כך נשמע הקול שלי ב-Proactiview.</string>
-    <string name="settings_unsaved">האם לשמור שינויים בהגדרות?</string>
-    <string name="settings_discard">בטל שינויים</string>
     <string name="shake_enabled">תנועות תנועה במהלך שיחות</string>
     <string name="shake_sensitivity">לנער רגישות</string>
     <string name="shake_sensitivity_low">נָמוּך</string>
@@ -120,7 +117,6 @@
     <string name="capture_open">פתח תמונות שצולמו</string>
     <string name="capture_change">שנה תיקיית לכידה</string>
     <string name="capture_default">השתמש בתיקיית הלכידה המוגדרת כברירת מחדל</string>
-    <string name="capture_folder_selected">נבחרה תיקיה. שמור כדי להגיש בקשה.</string>
     <string name="capture_folder_error">לא ניתן היה לפתוח או לשנות את תיקיית הלכידה.</string>
     <string name="capture_photo_kind">תַצלוּם</string>
     <string name="capture_screen_kind">צילום מסך</string>
@@ -131,12 +127,9 @@
     <string name="screen_share_error">לא ניתן היה לשתף את המסך.</string>
     <string name="capture_friendly_names">השתמש בשמות ידידותיים לתמונות וצילומי מסך</string>
     <string name="capture_date_name">כלול את התאריך והשעה בשמות הצילום</string>
-    <string name="update_open_error">לא ניתן היה לפתוח את העדכון שהורד.</string>
     <string name="capture_path">תיקיית לכידה\n%1$s</string>
     <string name="call_option_unavailable">פעולה זו אינה זמינה כעת.</string>
     <string name="close">לִסְגוֹר</string>
-    <string name="update_ready">עדכון %1$s מוכן. פתח את העדכון</string>
-    <string name="update_install_permission">אפשר ל-Proactiview להתקין אפליקציות ממקור זה, ואז פתח את העדכון שוב.</string>
     <string name="flashlight_toggle">החלף פנס</string>
     <string name="screen_share_toggle">החלף את שיתוף המסך</string>
     <string name="report_response">דווח על תגובה</string>
@@ -152,12 +145,11 @@
     <string name="report_reason_other">אחר</string>
     <string name="report_comment">הערה אופציונלית</string>
     <string name="report_send">שלח דוח</string>
-    <string name="report_sending">שולח דוח...</string>
+    <string name="report_sending">שולח דוח…</string>
     <string name="report_sent">הדוח נשלח. תודה לך.</string>
     <string name="report_error">לא ניתן היה לשלוח את הדוח. בדוק את החיבור שלך ונסה שוב.</string>
     <string name="report_unavailable">דיווח אינו זמין באופן זמני בגירסה זו.</string>
     <string name="report_reason_required">בחר סיבה.</string>
-    <string name="live_model">מודל לשיחה בזמן אמת</string>
     <string name="switch_model">החלפת מודל</string>
     <string name="model_switched">המודל הוחלף</string>
     <string name="allow_openai_search">אפשר חיפוש באינטרנט</string>
@@ -167,8 +159,6 @@
     <string name="call_toggle_microphone">השתקת מיקרופון / בטל השתקת המיקרופון</string>
     <string name="call_toggle_camera">הפעל את המצלמה / כבה את המצלמה</string>
     <string name="call_capture_view">צלם תמונה / צילום מסך</string>
-    <string name="call_control_on">עַל</string>
-    <string name="call_control_off">כבוי</string>
     <string name="model_configuration">מודלים ותצורת מפתח API</string>
     <string name="call_controls_linked">פעולות קורא מסך בלחצן פקדי שיחה נוספים תואמות לתפריט שנפתח על ידי הכפתור</string>
     <string name="call_controls_edit">ערוך פקדי שיחות</string>
@@ -183,7 +173,6 @@
 
     <string name="model_order">הזמנת דגם</string>
     <string name="order_info">השיחה מתחילה עם הדגם הראשון ברשימה. אם חיבור ה-API נכשל, Proactiview מנסה את הדגם הבא, ולאחר מכן ממשיכה למטה ברשימה. מדלגים על דגמים ללא אישורים.</string>
-    <string name="order_keys">השתמש ב-Shift+Up או Shift+Down כדי להזיז את הדגם שנבחר.</string>
     <string name="move_up">לזוז למעלה</string>
     <string name="move_down">לזוז למטה</string>
     <string name="home_tab">בַּיִת</string>
@@ -216,12 +205,15 @@
     <string name="rayban_hint">במהלך שיחה, דגם הבינה המלאכותית הנבחר מקבל תמונות מהמשקפיים שלך. אם תאבד את החיבור, האפליקציה עשויה להשתמש במצלמת הטלפון.</string>
     <string name="rayban_active">מצלמת משקפי ריי-באן</string>
     <string name="rayban_fallback">סרטון משקפיים אבד. שימוש במצלמת הטלפון.</string>
-    <string name="rayban_connect_first">התחבר קודם למטא.</string>
     <string name="rayban_denied">Meta AI לא העניקה גישה למצלמת המשקפיים.</string>
-    <string name="rayban_retry">אפשר גישה למצלמת המשקפיים ונסה שוב.</string>
     <string name="rayban_failed">לא ניתן להתחבר למשקפיים. בדוק את Meta AI ונסה שוב.</string>
     <string name="rayban_unavailable">אין וידאו מהמשקפיים או מצלמת הטלפון.</string>
     <string name="rayban_bluetooth">אפשר גישה למכשירים קרובים כדי לחבר את המשקפיים שלך.</string>
     <string name="call_switch_camera">החלף מצלמה</string>
     <string name="call_toggle_transcript">החלף את תמלול חי</string>
+    <string name="show_call_tabs">הצגת כרטיסיות במהלך השיחה</string>
+    <string name="show_call_tabs_info">מעבר לכרטיסייה אחרת משהה את השיחה באופן אוטומטי. השיחה מתחדשת עם החזרה למסך הבית.</string>
+    <string name="call_state_paused">השיחה מושהית</string>
+    <string name="provider_action">%1$s (%2$s)</string>
+    <string name="model_option">%1$s، %2$s</string>
 </resources>
