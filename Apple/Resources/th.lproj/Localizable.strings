@@ -35,7 +35,6 @@
 "call.microphone_enable" = "เปิดใช้งานไมโครโฟน";
 "call.camera_disable" = "ปิดกล้อง";
 "call.camera_enable" = "เปิดกล้อง";
-"call.camera_starting" = "กำลังเริ่มกล้อง...";
 "call.camera_switch" = "สลับกล้อง";
 "call.camera_front" = "ด้านหน้า";
 "call.camera_back" = "กลับ";

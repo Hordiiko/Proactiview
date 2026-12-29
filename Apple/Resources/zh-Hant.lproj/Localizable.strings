@@ -35,7 +35,6 @@
 "call.microphone_enable" = "啟用麥克風";
 "call.camera_disable" = "關閉相機";
 "call.camera_enable" = "開啟相機";
-"call.camera_starting" = "啟動相機...";
 "call.camera_switch" = "切換相機";
 "call.camera_front" = "正面";
 "call.camera_back" = "後退";

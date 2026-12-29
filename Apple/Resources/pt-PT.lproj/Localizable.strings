@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Ativar microfone";
 "call.camera_disable" = "Desligue a câmara";
 "call.camera_enable" = "Ligue a câmara";
-"call.camera_starting" = "Iniciar a câmara…";
 "call.camera_switch" = "Trocar câmara";
 "call.camera_front" = "Frente";
 "call.camera_back" = "Costas";

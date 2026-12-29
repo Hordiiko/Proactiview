@@ -40,7 +40,6 @@
 "call.microphone_enable" = "মাইক্রোফোনের শব্দ চালু করুন";
 "call.camera_disable" = "ক্যামেরা বন্ধ করুন";
 "call.camera_enable" = "ক্যামেরা চালু করুন";
-"call.camera_starting" = "ক্যামেরা চালু হচ্ছে…";
 "call.camera_switch" = "ক্যামেরা বেছে নিন";
 "call.camera_front" = "সামনের ক্যামেরা";
 "call.camera_back" = "পেছনের ক্যামেরা";

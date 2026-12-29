@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Maaykiroofoonii dandeessisi";
 "call.camera_disable" = "Kaameeraa dhaamsaa";
 "call.camera_enable" = "Kaameeraa ibsaa";
-"call.camera_starting" = "Kaameeraa jalqabuu...";
 "call.camera_switch" = "Kaameeraa jijjiirraa";
 "call.camera_front" = "Adda";
 "call.camera_back" = "Dugda";

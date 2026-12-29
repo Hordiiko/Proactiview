@@ -40,7 +40,6 @@
 "call.microphone_enable" = "マイクのミュートを解除";
 "call.camera_disable" = "カメラをオフにする";
 "call.camera_enable" = "カメラをオンにする";
-"call.camera_starting" = "カメラを起動中…";
 "call.camera_switch" = "カメラを選択";
 "call.camera_front" = "前面カメラ";
 "call.camera_back" = "背面カメラ";

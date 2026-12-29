@@ -35,7 +35,6 @@
 "call.microphone_enable" = "ಮೈಕ್ರೊಫೋನ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ";
 "call.camera_disable" = "ಕ್ಯಾಮರಾ ಆಫ್ ಮಾಡಿ";
 "call.camera_enable" = "ಕ್ಯಾಮರಾವನ್ನು ಆನ್ ಮಾಡಿ";
-"call.camera_starting" = "ಕ್ಯಾಮರಾವನ್ನು ಪ್ರಾರಂಭಿಸಲಾಗುತ್ತಿದೆ...";
 "call.camera_switch" = "ಕ್ಯಾಮರಾ ಬದಲಿಸಿ";
 "call.camera_front" = "ಮುಂಭಾಗ";
 "call.camera_back" = "ಹಿಂದೆ";

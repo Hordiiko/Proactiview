@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Mikrofonu etkinleştir";
 "call.camera_disable" = "Kamerayı kapat";
 "call.camera_enable" = "Kamerayı aç";
-"call.camera_starting" = "Kamera başlatılıyor…";
 "call.camera_switch" = "Kamerayı değiştir";
 "call.camera_front" = "Ön";
 "call.camera_back" = "Geri";

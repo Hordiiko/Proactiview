@@ -535,7 +535,6 @@ final class AppModel: ObservableObject {
         if isCameraRequestedEnabled && !phoneCameraAvailable && !RayBan.shared.enabled {
             isCameraRequestedEnabled = false
             log.record(.cameraError)
-            AccessibilityAnnouncer.announce(L(cameraAuthorized ? "call.camera_unavailable" : "call.camera_permission"))
         }
         #else
         isCameraRequestedEnabled = isCameraRequestedEnabled && phoneCameraAvailable

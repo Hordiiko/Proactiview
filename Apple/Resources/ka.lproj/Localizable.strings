@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Მიკროფონის ჩართვა";
 "call.camera_disable" = "Გამორთეთ კამერა";
 "call.camera_enable" = "Ჩართეთ კამერა";
-"call.camera_starting" = "Კამერის დაწყება…";
 "call.camera_switch" = "Კამერის შეცვლა";
 "call.camera_front" = "Წინა";
 "call.camera_back" = "Უკან";

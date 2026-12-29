@@ -40,7 +40,6 @@
 "call.microphone_enable" = "Включить микрофон";
 "call.camera_disable" = "Выключить камеру";
 "call.camera_enable" = "Включить камеру";
-"call.camera_starting" = "Запуск камеры…";
 "call.camera_switch" = "Выбор камеры";
 "call.camera_front" = "Передняя камера";
 "call.camera_back" = "Задняя камера";

@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Овозможи микрофон";
 "call.camera_disable" = "Исклучете ја камерата";
 "call.camera_enable" = "Вклучете ја камерата";
-"call.camera_starting" = "Камерата се стартува…";
 "call.camera_switch" = "Префрли ја камерата";
 "call.camera_front" = "Предна страна";
 "call.camera_back" = "Назад";

@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Dayakan mikrofon";
 "call.camera_disable" = "Matikan kamera";
 "call.camera_enable" = "Hidupkan kamera";
-"call.camera_starting" = "Memulakan kamera…";
 "call.camera_switch" = "Tukar kamera";
 "call.camera_front" = "Depan";
 "call.camera_back" = "Belakang";

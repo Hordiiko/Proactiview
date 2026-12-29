@@ -35,7 +35,6 @@
 "call.microphone_enable" = "میکروفون را فعال کنید";
 "call.camera_disable" = "دوربین را خاموش کنید";
 "call.camera_enable" = "دوربین را روشن کنید";
-"call.camera_starting" = "شروع دوربین…";
 "call.camera_switch" = "دوربین را تغییر دهید";
 "call.camera_front" = "جلو";
 "call.camera_back" = "برگشت";

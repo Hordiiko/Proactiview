@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Микрофоныг идэвхжүүл";
 "call.camera_disable" = "Камерыг унтраа";
 "call.camera_enable" = "Камерыг асаана уу";
-"call.camera_starting" = "Камерыг эхлүүлж байна...";
 "call.camera_switch" = "Камер солих";
 "call.camera_front" = "Урд";
 "call.camera_back" = "Буцах";

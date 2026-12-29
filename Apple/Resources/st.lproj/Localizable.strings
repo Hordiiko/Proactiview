@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Dumella maekrofounu";
 "call.camera_disable" = "Tima khamera";
 "call.camera_enable" = "Bulela khamera";
-"call.camera_starting" = "E qala khamera...";
 "call.camera_switch" = "Fetola khamera";
 "call.camera_front" = "Pele";
 "call.camera_back" = "Morao";

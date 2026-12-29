@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Միացնել խոսափողը";
 "call.camera_disable" = "Անջատեք տեսախցիկը";
 "call.camera_enable" = "Միացնել տեսախցիկը";
-"call.camera_starting" = "Տեսախցիկի մեկնարկը…";
 "call.camera_switch" = "Փոխարկել տեսախցիկը";
 "call.camera_front" = "Ճակատ";
 "call.camera_back" = "Ետ";

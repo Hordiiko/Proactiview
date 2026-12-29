@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Ippermetti mikrofonu";
 "call.camera_disable" = "Itfi l-kamera";
 "call.camera_enable" = "Ixgħel il-kamera";
-"call.camera_starting" = "Nibda l-kamera...";
 "call.camera_switch" = "Aqleb kamera";
 "call.camera_front" = "Quddiem";
 "call.camera_back" = "Lura";

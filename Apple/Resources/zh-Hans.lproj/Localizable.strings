@@ -40,7 +40,6 @@
 "call.microphone_enable" = "取消麦克风静音";
 "call.camera_disable" = "关闭摄像头";
 "call.camera_enable" = "开启摄像头";
-"call.camera_starting" = "正在启动摄像头…";
 "call.camera_switch" = "选择摄像头";
 "call.camera_front" = "前置摄像头";
 "call.camera_back" = "后置摄像头";

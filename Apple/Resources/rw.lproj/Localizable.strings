@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Gushoboza mikoro";
 "call.camera_disable" = "Zimya kamera";
 "call.camera_enable" = "Fungura kamera";
-"call.camera_starting" = "Gutangiza kamera…";
 "call.camera_switch" = "Hindura kamera";
 "call.camera_front" = "Imbere";
 "call.camera_back" = "Inyuma";

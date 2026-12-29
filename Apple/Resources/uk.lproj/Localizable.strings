@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Увімкнути мікрофон";
 "call.camera_disable" = "Вимкніть камеру";
 "call.camera_enable" = "Увімкніть камеру";
-"call.camera_starting" = "Запуск камери…";
 "call.camera_switch" = "Переключити камеру";
 "call.camera_front" = "Фронт";
 "call.camera_back" = "Назад";

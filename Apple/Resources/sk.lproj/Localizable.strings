@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Povoliť mikrofón";
 "call.camera_disable" = "Vypnite fotoaparát";
 "call.camera_enable" = "Zapnite fotoaparát";
-"call.camera_starting" = "Spúšťa sa kamera…";
 "call.camera_switch" = "Prepnúť fotoaparát";
 "call.camera_front" = "Predné";
 "call.camera_back" = "Späť";

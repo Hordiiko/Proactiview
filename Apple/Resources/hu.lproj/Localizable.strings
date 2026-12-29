@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Mikrofon engedélyezése";
 "call.camera_disable" = "Kapcsolja ki a kamerát";
 "call.camera_enable" = "Kapcsolja be a kamerát";
-"call.camera_starting" = "Kamera indítása…";
 "call.camera_switch" = "Kamerát váltani";
 "call.camera_front" = "Elülső";
 "call.camera_back" = "Vissza";

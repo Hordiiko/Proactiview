@@ -35,7 +35,6 @@
 "call.microphone_enable" = "ማይክሮፎን አንቃ";
 "call.camera_disable" = "ካሜራን ያጥፉ";
 "call.camera_enable" = "ካሜራን ያብሩ";
-"call.camera_starting" = "ካሜራን በመጀመር ላይ…";
 "call.camera_switch" = "ካሜራ ቀይር";
 "call.camera_front" = "ፊት ለፊት";
 "call.camera_back" = "ተመለስ";

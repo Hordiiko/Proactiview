@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Mikrofoan ynskeakelje";
 "call.camera_disable" = "Kamera útsette";
 "call.camera_enable" = "Kamera oansette";
-"call.camera_starting" = "Kamera start...";
 "call.camera_switch" = "Kamera feroarje";
 "call.camera_front" = "Front";
 "call.camera_back" = "Rêch";

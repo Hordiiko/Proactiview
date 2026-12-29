@@ -35,7 +35,6 @@
 "call.microphone_enable" = "මයික්‍රෆෝනය සබල කරන්න";
 "call.camera_disable" = "කැමරාව ක්‍රියා විරහිත කරන්න";
 "call.camera_enable" = "කැමරාව ක්‍රියාත්මක කරන්න";
-"call.camera_starting" = "ආරම්භක කැමරාව...";
 "call.camera_switch" = "කැමරාව මාරු කරන්න";
 "call.camera_front" = "ඉදිරිපස";
 "call.camera_back" = "ආපසු";

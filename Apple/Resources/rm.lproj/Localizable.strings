@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Activar il microfon";
 "call.camera_disable" = "Metter ord funcziun la camera.";
 "call.camera_enable" = "Clamar la camera.";
-"call.camera_starting" = "Camera vegn lantschada ...";
 "call.camera_switch" = "Midar la camera.";
 "call.camera_front" = "Pagina davant";
 "call.camera_back" = "Enavos";

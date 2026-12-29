@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Ma microphone nyɛ adwuma";
 "call.camera_disable" = "Dum mfoninitwa afiri no";
 "call.camera_enable" = "Dane mfoninitwa afiri no";
-"call.camera_starting" = "Mfoninitwa afiri a wɔde fi ase...";
 "call.camera_switch" = "Sesa mfoninitwa afiri";
 "call.camera_front" = "Anim";
 "call.camera_back" = "Akyire";

@@ -40,7 +40,6 @@
 "call.microphone_enable" = "إلغاء كتم صوت الميكروفون";
 "call.camera_disable" = "إيقاف الكاميرا";
 "call.camera_enable" = "تشغيل الكاميرا";
-"call.camera_starting" = "جارٍ تشغيل الكاميرا…";
 "call.camera_switch" = "اختيار الكاميرا";
 "call.camera_front" = "الكاميرا الأمامية";
 "call.camera_back" = "الكاميرا الخلفية";

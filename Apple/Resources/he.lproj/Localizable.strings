@@ -35,7 +35,6 @@
 "call.microphone_enable" = "אפשר מיקרופון";
 "call.camera_disable" = "כבה את המצלמה";
 "call.camera_enable" = "הפעל את המצלמה";
-"call.camera_starting" = "מפעיל את המצלמה...";
 "call.camera_switch" = "החלף מצלמה";
 "call.camera_front" = "חֲזִית";
 "call.camera_back" = "בְּחֲזָרָה";

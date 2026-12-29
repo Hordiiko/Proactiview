@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Activa el micròfon";
 "call.camera_disable" = "Apagueu la càmera";
 "call.camera_enable" = "Enceneu la càmera";
-"call.camera_starting" = "S'està iniciant la càmera...";
 "call.camera_switch" = "Canvia de càmera";
 "call.camera_front" = "Davant";
 "call.camera_back" = "Enrere";

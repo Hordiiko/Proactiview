@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Aktiver mikrofon";
 "call.camera_disable" = "Slå av kameraet";
 "call.camera_enable" = "Slå på kameraet";
-"call.camera_starting" = "Starter kamera …";
 "call.camera_switch" = "Bytt kamera";
 "call.camera_front" = "Front";
 "call.camera_back" = "Tilbake";

@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Whakahohehia te hopuoro";
 "call.camera_disable" = "Whakawetohia te kamera";
 "call.camera_enable" = "Whakakāhia te kāmera";
-"call.camera_starting" = "Ka timata te kamera…";
 "call.camera_switch" = "Whakawhiti kamera";
 "call.camera_front" = "Mua";
 "call.camera_back" = "Whakamuri";

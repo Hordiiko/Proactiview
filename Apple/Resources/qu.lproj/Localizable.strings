@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Microfonota atichiy";
 "call.camera_disable" = "Camarata wañuchiy";
 "call.camera_enable" = "Camarata llank’achiy";
-"call.camera_starting" = "Qallariy cámara...";
 "call.camera_switch" = "Camarata cambiay";
 "call.camera_front" = "Ñawpaq";
 "call.camera_back" = "Qipaman";

@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Ενεργοποίηση μικροφώνου";
 "call.camera_disable" = "Απενεργοποιήστε την κάμερα";
 "call.camera_enable" = "Ενεργοποιήστε την κάμερα";
-"call.camera_starting" = "Εκκίνηση κάμερας…";
 "call.camera_switch" = "Εναλλαγή κάμερας";
 "call.camera_front" = "Εμπρός";
 "call.camera_back" = "Πίσω";

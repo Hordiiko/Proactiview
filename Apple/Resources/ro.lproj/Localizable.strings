@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Activați microfonul";
 "call.camera_disable" = "Opriți camera";
 "call.camera_enable" = "Porniți camera";
-"call.camera_starting" = "Se pornește camera...";
 "call.camera_switch" = "Comutați camera";
 "call.camera_front" = "Faţă";
 "call.camera_back" = "Spate";

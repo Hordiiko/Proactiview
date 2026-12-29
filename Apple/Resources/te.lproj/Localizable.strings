@@ -35,7 +35,6 @@
 "call.microphone_enable" = "మైక్రోఫోన్‌ని ప్రారంభించండి";
 "call.camera_disable" = "కెమెరాను ఆఫ్ చేయండి";
 "call.camera_enable" = "కెమెరాను ఆన్ చేయండి";
-"call.camera_starting" = "కెమెరాను ప్రారంభిస్తోంది…";
 "call.camera_switch" = "కెమెరాను మార్చండి";
 "call.camera_front" = "ముందు";
 "call.camera_back" = "వెనుకకు";

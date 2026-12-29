@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Gaitu mikrofonoa";
 "call.camera_disable" = "Itzali kamera";
 "call.camera_enable" = "Aktibatu kamera";
-"call.camera_starting" = "Kamera abiarazten…";
 "call.camera_switch" = "Aldatu kamera";
 "call.camera_front" = "Aurrealdea";
 "call.camera_back" = "Itzuli";

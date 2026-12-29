@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Slá mikrofonina til";
 "call.camera_disable" = "Sløkk myndatólið";
 "call.camera_enable" = "Tendra myndatólið";
-"call.camera_starting" = "Starta myndatólið...";
 "call.camera_switch" = "Skift myndatól";
 "call.camera_front" = "Forsíða";
 "call.camera_back" = "Aftur";

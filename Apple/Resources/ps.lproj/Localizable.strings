@@ -35,7 +35,6 @@
 "call.microphone_enable" = "مایکروفون فعال کړئ";
 "call.camera_disable" = "کیمره بنده کړئ";
 "call.camera_enable" = "کیمره چالان کړئ";
-"call.camera_starting" = "کیمره پیل کول…";
 "call.camera_switch" = "کیمره بدل کړئ";
 "call.camera_front" = "مخکی";
 "call.camera_back" = "شاته";

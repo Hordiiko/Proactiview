@@ -40,7 +40,6 @@
 "call.microphone_enable" = "माइक्रोफ़ोन अनम्यूट करें";
 "call.camera_disable" = "कैमरा बंद करें";
 "call.camera_enable" = "कैमरा चालू करें";
-"call.camera_starting" = "कैमरा चालू हो रहा है…";
 "call.camera_switch" = "कैमरा चुनें";
 "call.camera_front" = "सामने का कैमरा";
 "call.camera_back" = "पीछे का कैमरा";

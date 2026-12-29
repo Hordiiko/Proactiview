@@ -35,7 +35,6 @@
 "call.microphone_enable" = "Washa maikrofoni";
 "call.camera_disable" = "Zima kamera";
 "call.camera_enable" = "Washa kamera";
-"call.camera_starting" = "Inaanzisha kamera...";
 "call.camera_switch" = "Badilisha kamera";
 "call.camera_front" = "Mbele";
 "call.camera_back" = "Nyuma";

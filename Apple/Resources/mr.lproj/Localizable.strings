@@ -35,7 +35,6 @@
 "call.microphone_enable" = "मायक्रोफोन सक्षम करा";
 "call.camera_disable" = "कॅमेरा बंद करा";
 "call.camera_enable" = "कॅमेरा चालू करा";
-"call.camera_starting" = "कॅमेरा सुरू करत आहे...";
 "call.camera_switch" = "कॅमेरा स्विच करा";
 "call.camera_front" = "समोर";
 "call.camera_back" = "मागे";
