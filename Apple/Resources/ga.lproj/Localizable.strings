@@ -35,6 +35,7 @@
 "call.microphone_enable" = "Cumasaigh micreafón";
 "call.camera_disable" = "Múch an ceamara";
 "call.camera_enable" = "Cuir an ceamara ar siúl";
+"call.camera_starting" = "Ceamara á thosú…";
 "call.camera_switch" = "Athraigh ceamara";
 "call.camera_front" = "Tosaigh";
 "call.camera_back" = "Ar ais";

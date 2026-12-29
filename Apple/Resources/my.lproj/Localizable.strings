@@ -35,6 +35,7 @@
 "call.microphone_enable" = "မိုက်ခရိုဖုန်းကို ဖွင့်ပါ။";
 "call.camera_disable" = "ကင်မရာကို ပိတ်ပါ။";
 "call.camera_enable" = "ကင်မရာကိုဖွင့်ပါ။";
+"call.camera_starting" = "ကင်မရာကို စတင်နေသည်…";
 "call.camera_switch" = "ကင်မရာပြောင်းပါ။";
 "call.camera_front" = "ရှေ့";
 "call.camera_back" = "ကျော";

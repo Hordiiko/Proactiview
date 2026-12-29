@@ -35,6 +35,7 @@
 "call.microphone_enable" = "I-enable ang mikropono";
 "call.camera_disable" = "I-off ang camera";
 "call.camera_enable" = "I-on ang camera";
+"call.camera_starting" = "Nagsugod ang camera…";
 "call.camera_switch" = "Ibalhin ang camera";
 "call.camera_front" = "Atubangan";
 "call.camera_back" = "Balik";

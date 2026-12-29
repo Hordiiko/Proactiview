@@ -35,6 +35,7 @@
 "call.microphone_enable" = "Omogoči mikrofon";
 "call.camera_disable" = "Izklopi kamero";
 "call.camera_enable" = "Vklopi kamero";
+"call.camera_starting" = "Zagon kamere …";
 "call.camera_switch" = "Preklopi kamero";
 "call.camera_front" = "Spredaj";
 "call.camera_back" = "Nazaj";

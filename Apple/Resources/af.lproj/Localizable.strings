@@ -35,6 +35,7 @@
 "call.microphone_enable" = "Aktiveer mikrofoon";
 "call.camera_disable" = "Skakel kamera af";
 "call.camera_enable" = "Skakel kamera aan";
+"call.camera_starting" = "Begin tans kamera …";
 "call.camera_switch" = "Skakel kamera";
 "call.camera_front" = "Voorkant";
 "call.camera_back" = "Terug";

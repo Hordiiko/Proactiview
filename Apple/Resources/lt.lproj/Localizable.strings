@@ -35,6 +35,7 @@
 "call.microphone_enable" = "Įjungti mikrofoną";
 "call.camera_disable" = "Išjunkite kamerą";
 "call.camera_enable" = "Įjunkite fotoaparatą";
+"call.camera_starting" = "Paleidžiama kamera…";
 "call.camera_switch" = "Perjungti kamerą";
 "call.camera_front" = "Priekyje";
 "call.camera_back" = "Atgal";

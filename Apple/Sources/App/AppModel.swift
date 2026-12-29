@@ -81,7 +81,6 @@ final class AppModel: ObservableObject {
     private var continuedConversationID: UUID?
     private var diagnosticAudioPacketCount = 0
     private var preConnectionResponseAudio: [Data] = []
-    private var shouldStartCameraForSession = false
     private var connectionCuePlayed = false
     private var responsePlaybackActive = false
     private var echoMonitor = EchoMonitor()
@@ -152,14 +151,14 @@ final class AppModel: ObservableObject {
     private func beginSystemInterruption(source: String) async {
         guard isCallActive, phoneInterruptionRestoreState == nil else { return }
         log.record(.phonePause)
-        phoneInterruptionRestoreState = (isMicrophoneEnabled, isCameraEnabled, isLightEnabled)
+        phoneInterruptionRestoreState = (isMicrophoneEnabled, isCameraRequestedEnabled, isLightEnabled)
         audio.setPlaybackSuspended(true)
         audio.interruptPlayback()
         preConnectionResponseAudio.removeAll(keepingCapacity: true)
         responsePlaybackActive = false
         audio.setCaptureEnabled(false)
         try? await transport.suspendForSystemInterruption()
-        if isCameraEnabled {
+        if isCameraRequestedEnabled {
             stopVideoSources()
             isCameraEnabled = false
             isLightEnabled = false
@@ -181,7 +180,7 @@ final class AppModel: ObservableObject {
             if !usesWebRTCAudio { updateAudioCapture() }
             diagnostic("pauza systemowa: mikrofon wznowiony")
         }
-        if restore.camera && isCameraRequestedEnabled {
+        if restore.camera && isCameraRequestedEnabled && !isShakePaused {
             await applyCameraState(enabled: true)
             if restore.light && isCameraEnabled { try? await setLight(enabled: true) }
             diagnostic("pauza systemowa: kamera wznowiona=\(isCameraEnabled)")
@@ -466,7 +465,6 @@ final class AppModel: ObservableObject {
         guard !isCallActive || switchTo != nil else { return false }
         let id = UUID()
         callID = id
-        let previousCamera = isCameraRequestedEnabled
         prepareConversation(continuing: conversation, switching: switchTo != nil, saveHistory: saveHistory)
         if switchTo == nil {
             attempts = 1
@@ -476,6 +474,7 @@ final class AppModel: ObservableObject {
             duplexToolIDs.removeAll()
             lastDuplexAction = nil
             isMicrophoneEnabled = true
+            isCameraRequestedEnabled = true
             callEchoProtection = settings.echoProtection
             log.record(callEchoProtection ? .echoSettingOn : .echoSettingOff)
             isUsingFrontCamera = false
@@ -500,7 +499,6 @@ final class AppModel: ObservableObject {
             log.record(callEchoProtection ? .echoCallOn : .echoCallOff)
             if usesDuplex { log.record(.echoBypassDuplex) }
             if usesWebRTCAudio { log.record(.echoWebRTC) }
-            sessionReady = false
             let storedKey = try credentials(for: activeProvider).read() ?? ""
             guard !storedKey.isEmpty else {
                 log.record(.keyError)
@@ -514,6 +512,7 @@ final class AppModel: ObservableObject {
             return false
         }
 
+        sessionReady = false
         callState = .connecting
         geminiTechnicalState = "Łączenie i uwierzytelnianie"
         microphoneTechnicalState = "Oczekiwanie na połączenie z modelem"
@@ -521,23 +520,25 @@ final class AppModel: ObservableObject {
         guard callID == id else { return false }
         guard microphoneAuthorized else {
             log.record(.microphoneError)
+            isCameraRequestedEnabled = false
             clearCallContext()
             callState = .failed(L("call.microphone_permission_error"))
             presentedError = L("call.microphone_permission_error")
             return false
         }
 
-        let cameraAuthorized = await LiveCameraController.requestPermission()
+        let cameraAuthorized = isCameraRequestedEnabled ? await LiveCameraController.requestPermission() : false
         guard callID == id else { return false }
+        let phoneCameraAvailable = cameraAuthorized && (camera.hasBackCamera || camera.hasFrontCamera)
         #if os(iOS)
         camera.resetAutomaticLighting()
-        #endif
-        #if os(iOS)
-        shouldStartCameraForSession = (switchTo == nil || previousCamera) &&
-            (RayBan.shared.enabled || (cameraAuthorized && (camera.hasBackCamera || camera.hasFrontCamera)))
+        if isCameraRequestedEnabled && !phoneCameraAvailable && !RayBan.shared.enabled {
+            isCameraRequestedEnabled = false
+            log.record(.cameraError)
+            AccessibilityAnnouncer.announce(L(cameraAuthorized ? "call.camera_unavailable" : "call.camera_permission"))
+        }
         #else
-        shouldStartCameraForSession = (switchTo == nil || previousCamera) && cameraAuthorized &&
-            (camera.hasBackCamera || camera.hasFrontCamera)
+        isCameraRequestedEnabled = isCameraRequestedEnabled && phoneCameraAvailable
         #endif
 
         do {
@@ -562,10 +563,10 @@ final class AppModel: ObservableObject {
                     : instruction,
                 voiceName: customDuplex ? settings.duplexVoice : usesOpenAi ? settings.openAiVoice : settings.voiceName,
                 history: conversation?.transcript ?? [],
-                videoEnabled: shouldStartCameraForSession || Self.screenSharingIsAvailable,
-                lightControlEnabled: shouldStartCameraForSession && camera.hasTorch,
+                videoEnabled: isCameraRequestedEnabled || Self.screenSharingIsAvailable,
+                lightControlEnabled: isCameraRequestedEnabled && camera.hasTorch,
                 screenSharingAvailable: Self.screenSharingIsAvailable,
-                photoCaptureAvailable: shouldStartCameraForSession,
+                photoCaptureAvailable: isCameraRequestedEnabled,
                 allowGoogleSearch: customDuplex ? settings.allowDuplexSearch : usesOpenAi ? settings.allowOpenAiSearch : settings.allowGoogleSearch,
                 useOpenAi: usesOpenAi,
                 useDuplex: activeProvider == "duplex"
@@ -753,8 +754,8 @@ final class AppModel: ObservableObject {
     func setTextEntryActive(_ active: Bool) async {
         if active {
             guard textEntryVideoRestoreState == nil else { return }
-            textEntryVideoRestoreState = (isCameraEnabled, isScreenSharing)
-            if isCameraEnabled {
+            textEntryVideoRestoreState = (isCameraRequestedEnabled, isScreenSharing)
+            if isCameraRequestedEnabled {
                 stopVideoSources()
                 isCameraEnabled = false
                 isCameraRequestedEnabled = false
@@ -811,7 +812,7 @@ final class AppModel: ObservableObject {
 
         isShakePaused = true
         drainingReply = lastSpeechEnd > 0 && ProcessInfo.processInfo.systemUptime < lastSpeechEnd + 0.55
-        shakeRestoreState = (isMicrophoneEnabled, isCameraEnabled, isScreenSharing, isLightEnabled)
+        shakeRestoreState = (isMicrophoneEnabled, isCameraRequestedEnabled, isScreenSharing, isLightEnabled)
         await transport.setReplyPaused(true)
         if isMicrophoneEnabled { toggleMicrophone(playSound: false) }
         if isCameraEnabled || isCameraRequestedEnabled {
@@ -832,12 +833,12 @@ final class AppModel: ObservableObject {
     }
 
     func disableActiveMedia() async {
-        guard isMicrophoneEnabled || isCameraEnabled || isScreenSharing else { return }
+        guard isMicrophoneEnabled || isCameraRequestedEnabled || isScreenSharing else { return }
         if isMicrophoneEnabled {
             isMicrophoneEnabled = false
             audio.setCaptureEnabled(false)
         }
-        if isCameraEnabled {
+        if isCameraRequestedEnabled {
             stopVideoSources()
             isCameraEnabled = false
             isCameraRequestedEnabled = false
@@ -855,6 +856,10 @@ final class AppModel: ObservableObject {
 
     func toggleCamera() {
         guard !isShakePaused else { return }
+        if !sessionReady {
+            isCameraRequestedEnabled.toggle()
+            return
+        }
         #if os(macOS) || os(iOS)
         if isScreenSharing {
             Task {
@@ -867,7 +872,11 @@ final class AppModel: ObservableObject {
         #endif
         let shouldEnable = !isCameraRequestedEnabled
         isCameraRequestedEnabled = shouldEnable
-        Task { await applyCameraState(enabled: shouldEnable) }
+        let id = callID
+        Task {
+            guard id == callID, isCameraRequestedEnabled == shouldEnable else { return }
+            await applyCameraState(enabled: shouldEnable)
+        }
     }
 
     #if os(macOS) || os(iOS)
@@ -881,7 +890,7 @@ final class AppModel: ObservableObject {
             if playSound { callSounds.play(.disable) }
             return
         }
-        if isCameraEnabled {
+        if isCameraRequestedEnabled {
             stopVideoSources()
             isCameraEnabled = false
             isCameraRequestedEnabled = false
@@ -901,22 +910,23 @@ final class AppModel: ObservableObject {
     #endif
 
     private func applyCameraState(enabled: Bool, playSound: Bool = true) async {
+        isCameraRequestedEnabled = enabled
         if !enabled {
             log.record(.cameraOff)
             stopVideoSources()
+            isCameraEnabled = false
+            isLightEnabled = false
+            isScreenSharing = false
             await transport.stopVideo()
             #if os(macOS) || os(iOS)
             await screenCapture.stop()
             #endif
-            isCameraEnabled = false
-            isCameraRequestedEnabled = false
-            isLightEnabled = false
-            isScreenSharing = false
             if playSound { callSounds.play(.disable) }
             return
         }
+        let id = callID
         let cameraAuthorized = await LiveCameraController.requestPermission()
-        guard !isShakePaused else { return }
+        guard id == callID, isCameraRequestedEnabled, !isShakePaused else { return }
         #if os(iOS)
         let canUseGlasses = RayBan.shared.enabled
         #else
@@ -928,20 +938,7 @@ final class AppModel: ObservableObject {
             presentedError = L("call.camera_permission")
             return
         }
-        do {
-            let position: LiveCameraController.CameraPosition = isUsingFrontCamera ? .front : .back
-            try await startCameraVideo(position: position)
-            log.record(.cameraReady)
-            isCameraEnabled = true
-            isCameraRequestedEnabled = true
-            if playSound { callSounds.play(.enable) }
-        } catch is CancellationError {
-            return
-        } catch {
-            log.record(.cameraError)
-            isCameraRequestedEnabled = isCameraEnabled
-            presentedError = error.localizedDescription
-        }
+        if sessionReady { await startDefaultCamera(playSound: playSound) }
     }
 
     @Published private(set) var usingRayBan=false
@@ -1234,8 +1231,12 @@ final class AppModel: ObservableObject {
                 await finishWithError(error)
                 return
             }
-            if shouldStartCameraForSession && !isShakePaused {
-                Task { [weak self] in await self?.startDefaultCamera() }
+            if isCameraRequestedEnabled && !isShakePaused {
+                let id = callID
+                Task { [weak self] in
+                    guard let self, self.callID == id else { return }
+                    await self.startDefaultCamera()
+                }
             }
 #if os(macOS) || os(iOS)
             if restoreScreenOnConnect && !isShakePaused {
@@ -1660,21 +1661,28 @@ final class AppModel: ObservableObject {
         catch { log.record(.audioError); await finishWithError(error) }
     }
 
-    private func startDefaultCamera() async {
-        guard !isCameraEnabled, !isShakePaused else { return }
+    private func startDefaultCamera(playSound: Bool = false) async {
+        guard isCallActive, isCameraRequestedEnabled, !cameraWanted, !isCameraEnabled, !isShakePaused else { return }
+        #if os(iOS)
+        guard phoneInterruptionRestoreState == nil else { return }
+        #endif
+        let id = callID
         let position: LiveCameraController.CameraPosition = isUsingFrontCamera || !camera.hasBackCamera ? .front : .back
         do {
             try await startCameraVideo(position: position)
+            guard id == callID, isCameraRequestedEnabled, cameraWanted, !isShakePaused else { return }
             isUsingFrontCamera = position == .front
             isCameraEnabled = true
-            isCameraRequestedEnabled = true
+            if playSound { callSounds.play(.enable) }
             diagnostic("kamera: uruchomiona automatycznie po połączeniu")
             log.record(.cameraReady)
         } catch is CancellationError {
             return
         } catch {
+            guard id == callID, isCameraRequestedEnabled else { return }
+            stopVideoSources()
             log.record(.cameraError)
-            shouldStartCameraForSession = false
+            isCameraRequestedEnabled = false
             presentedError = error.localizedDescription
         }
     }

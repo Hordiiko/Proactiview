@@ -35,6 +35,7 @@
 "call.microphone_enable" = "Iespējot mikrofonu";
 "call.camera_disable" = "Izslēdziet kameru";
 "call.camera_enable" = "Ieslēdziet kameru";
+"call.camera_starting" = "Notiek kameras palaišana…";
 "call.camera_switch" = "Pārslēgt kameru";
 "call.camera_front" = "Priekšpuse";
 "call.camera_back" = "Atpakaļ";

@@ -590,8 +590,8 @@ private struct CallView: View {
     private var controls: some View {
         VStack(spacing: 8) {
             primaryControls
-            moreControlsDisclosure
             primaryControl(.transcript)
+            moreControlsDisclosure
         }
         .buttonStyle(.bordered)
     }
@@ -703,6 +703,18 @@ private struct CallView: View {
         }
     }
 
+    private func controlValue(_ command: CallControlCommand, enabled: Bool) -> String {
+        switch command {
+        case .camera:
+            if enabled && !model.isCameraEnabled { return L("call.camera_starting") }
+            return L(enabled ? "common.enabled_feminine" : "common.disabled_feminine")
+        case .microphone:
+            return L(enabled ? "common.enabled" : "common.disabled")
+        default:
+            return ""
+        }
+    }
+
     private func performPrimary(_ command: CallControlCommand) {
         guard primaryAvailable(command) else { return }
         switch command {
@@ -753,9 +765,7 @@ private struct CallView: View {
             }
             .disabled(!primaryAvailable(command))
             .accessibilityLabel(microphone ? L("call.microphone") : camera ? L("call.camera") : primaryTitle(command))
-            .accessibilityValue(microphone || camera ? L(enabled
-                ? (camera ? "common.enabled_feminine" : "common.enabled")
-                : (camera ? "common.disabled_feminine" : "common.disabled")) : "")
+            .accessibilityValue(controlValue(command, enabled: enabled))
             .accessibilityHint(microphone ? L(enabled ? "call.microphone_disable_hint" : "call.microphone_enable_hint")
                 : camera ? L(enabled ? "call.camera_disable_hint" : "call.camera_enable_hint") : "")
         }

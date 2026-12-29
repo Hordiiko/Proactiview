@@ -35,6 +35,7 @@
 "call.microphone_enable" = "Bật micrô";
 "call.camera_disable" = "Tắt máy ảnh";
 "call.camera_enable" = "Bật máy ảnh";
+"call.camera_starting" = "Đang khởi động máy ảnh…";
 "call.camera_switch" = "Chuyển đổi máy ảnh";
 "call.camera_front" = "Đằng trước";
 "call.camera_back" = "Mặt sau";

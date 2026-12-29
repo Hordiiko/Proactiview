@@ -35,6 +35,7 @@
 "call.microphone_enable" = "Ota mikrofoni käyttöön";
 "call.camera_disable" = "Sammuta kamera";
 "call.camera_enable" = "Kytke kamera päälle";
+"call.camera_starting" = "Käynnistetään kameraa…";
 "call.camera_switch" = "Vaihda kameraa";
 "call.camera_front" = "Edessä";
 "call.camera_back" = "Takaisin";

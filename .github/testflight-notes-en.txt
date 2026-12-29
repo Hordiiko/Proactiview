@@ -1,5 +1,10 @@
 Proactiview 5.3.4 for iPhone, iPad and Mac
 
+Camera and call controls
+On iPhone or iPad, start a conversation with camera access granted. The rear camera should start automatically. VoiceOver announces the camera's starting state. Try turning the camera off while connecting and check that it stays off.
+Show live transcript now comes before More conversation controls. In Settings, add microphone, camera, camera switching, live transcript and end conversation to the menu or VoiceOver actions. These actions are unassigned by default.
+In Gemini Live Duplex, try “Turn on the flashlight”, “Turn off the flashlight”, “Take a photo” and “End conversation”. Shake the phone during a reply. The assistant should finish speaking and stay quiet until you shake again.
+
 Thanks to Guliwer777 for implementing WebRTC for Gemini Live Duplex and support for Ray-Ban Meta glasses on iOS.
 On iPhone, try Gemini Live Duplex with the camera on and off. Check mute, reconnecting and resuming after a phone call. If you have a Meta beta invitation, pair the glasses in Meta AI, connect in Settings and allow the glasses camera. Check the switch to the glasses and the return to the phone camera when the stream stops.
 

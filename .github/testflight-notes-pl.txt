@@ -1,5 +1,10 @@
 Proactiview 5.3.4 na iPhone’a, iPada i Maca
 
+Kamera i sterowanie rozmową
+Na iPhonie i iPadzie rozpocznij rozmowę z przyznanym dostępem do kamery. Tylny aparat powinien uruchomić się automatycznie. W trakcie uruchamiania VoiceOver informuje o tym przy przycisku kamery. Sprawdź też, czy możesz ją wyłączyć podczas łączenia i czy pozostaje wtedy wyłączona.
+Przycisk „Pokaż transkrypcję na żywo” jest teraz przed „Więcej opcji sterowania rozmową”. W ustawieniach możesz dodać do menu i czynności VoiceOver przełączanie mikrofonu, kamery i aparatu, transkrypcję oraz zakończenie rozmowy. Nowe czynności są domyślnie nieprzypisane.
+W Gemini Live Duplex sprawdź polecenia „Włącz latarkę”, „Wyłącz latarkę”, „Zrób zdjęcie” i „Zakończ rozmowę”. Potrząśnij telefonem podczas wypowiedzi asystenta. Po jej zakończeniu powinien zamilknąć do kolejnego potrząśnięcia.
+
 Dziękujemy Guliwer777 za wdrożenie WebRTC dla Gemini Live Duplex oraz obsługi okularów Ray-Ban Meta na iOS.
 Na iPhonie sprawdź Gemini Live Duplex z kamerą i bez niej, wyciszanie, ponowne połączenie i powrót po rozmowie telefonicznej. Jeśli masz zaproszenie do testów beta Meta, sparuj okulary w Meta AI, połącz je w ustawieniach i zezwól na dostęp do kamery. Sprawdź przełączenie na okulary i powrót do aparatu telefonu po utracie obrazu.
 

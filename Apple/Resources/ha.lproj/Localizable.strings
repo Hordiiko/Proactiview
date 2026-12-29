@@ -35,6 +35,7 @@
 "call.microphone_enable" = "Kunna makirufo";
 "call.camera_disable" = "Kashe kamara";
 "call.camera_enable" = "Kunna kamara";
+"call.camera_starting" = "Fara kamara…";
 "call.camera_switch" = "Canja kamara";
 "call.camera_front" = "Gaba";
 "call.camera_back" = "Baya";

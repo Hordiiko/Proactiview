@@ -76,6 +76,10 @@ final class LiveCameraController: NSObject, AVCaptureVideoDataOutputSampleBuffer
                         #endif
                     }
                     if !self.session.isRunning { self.session.startRunning() }
+                    guard self.session.isRunning else {
+                        self.stop()
+                        throw LiveCameraError.cameraUnavailable
+                    }
                     continuation.resume()
                 } catch {
                     continuation.resume(throwing: error)

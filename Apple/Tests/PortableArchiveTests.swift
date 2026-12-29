@@ -2,6 +2,22 @@ import XCTest
 @testable import Proactiview
 
 final class PortableArchiveTests: XCTestCase {
+    func testExtraCallCommandsAreOptionalAndSurviveSettingsRoundTrip() throws {
+        let optional: [CallControlCommand] = [.microphone, .camera, .lens, .transcript, .end]
+        var settings = AppSettings()
+        for command in optional {
+            XCTAssertTrue(CallControlCommand.platformCommands.contains(command))
+            XCTAssertFalse(settings.callControlMenuCommands.contains(command))
+            XCTAssertFalse(settings.callControlActionCommands.contains(command))
+        }
+        settings.callControlListsLinked = false
+        settings.callControlMenuCommands = optional
+        settings.callControlActionCommands = [.microphone, .end]
+        let decoded = try JSONDecoder().decode(AppSettings.self, from: JSONEncoder().encode(settings))
+        XCTAssertEqual(decoded.callControlMenuCommands, optional)
+        XCTAssertEqual(decoded.callControlActionCommands, [.microphone, .end])
+    }
+
     func testLegacySystemInstructionIsKeptForBothProviders() throws {
         let data = Data(#"{"languageCode":"en","systemInstruction":"Keep my instruction."}"#.utf8)
         let settings = try JSONDecoder().decode(AppSettings.self, from: data)

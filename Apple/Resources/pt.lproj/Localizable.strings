@@ -40,6 +40,7 @@
 "call.microphone_enable" = "Ativar microfone";
 "call.camera_disable" = "Desativar câmera";
 "call.camera_enable" = "Ativar câmera";
+"call.camera_starting" = "Iniciando câmera…";
 "call.camera_switch" = "Selecionar câmera";
 "call.camera_front" = "Câmera frontal";
 "call.camera_back" = "Câmera traseira";

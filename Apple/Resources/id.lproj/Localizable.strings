@@ -40,6 +40,7 @@
 "call.microphone_enable" = "Aktifkan mikrofon";
 "call.camera_disable" = "Nonaktifkan kamera";
 "call.camera_enable" = "Aktifkan kamera";
+"call.camera_starting" = "Memulai kamera…";
 "call.camera_switch" = "Pilih kamera";
 "call.camera_front" = "Kamera depan";
 "call.camera_back" = "Kamera belakang";
