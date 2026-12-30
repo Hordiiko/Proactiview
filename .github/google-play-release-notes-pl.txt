@@ -1,5 +1,5 @@
-Włącz „Pokazuj zakładki podczas rozmowy” i gest potrząśnięcia. W trakcie rozmowy zmień głos w ustawieniach. Potrząśnij telefonem, by wznowić rozmowę, i ponownie, by ją wstrzymać. Sprawdź działania TalkBacka na wybranym głosie.
+Transkrypcję znajdziesz pod przyciskiem „Więcej opcji sterowania rozmową” i w działaniach TalkBacka. Pokaż ją i ukryj na oba sposoby.
 
-Wyłącz i ponownie włącz wyszukiwanie w Google. Poproś Gemini o sprawdzenie godzin otwarcia muzeum. Spróbuj przerwać odpowiedź Gemini Live Duplex 1 na głośniku i w słuchawkach.
+W Gemini 4 Live i Gemini Live Duplex 1 zadaj po dwa pytania wymagające wyszukania informacji w Google. Zmień głos, potrząśnij telefonem i sprawdź dźwięk wznowienia.
 
-W ustawieniach wybierz „Konfiguracja połączenia z okularami Meta”.
+Jeśli masz okulary Meta, sprawdź, czy po połączeniu znika instrukcja, a po udzieleniu zgody także przycisk dostępu do kamery. Podczas rozmowy sprawdź źródło obrazu.

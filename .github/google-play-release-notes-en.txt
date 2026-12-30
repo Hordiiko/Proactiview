@@ -1,5 +1,5 @@
-Turn on “Show tabs during a conversation” and the shake gesture. During a conversation, choose a new voice in Settings. Shake to resume and shake again to pause. Try the TalkBack actions on the selected voice too.
+Show or hide the transcript from “More conversation controls” or the TalkBack actions on that button. Try both ways.
 
-Turn Google Search off and back on. Ask Gemini to look up a museum’s opening hours. Try interrupting Gemini Live Duplex 1 on speaker and with headphones.
+Ask Gemini 4 Live and Gemini Live Duplex 1 to run two Google searches in one conversation. Change the voice, shake your phone and listen for the resume sound.
 
-In Settings, choose “Set up the connection to Meta glasses” to find all the glasses controls in one place.
+With Meta glasses, check that setup instructions disappear after you connect and the camera permission button disappears after you grant access. Check the active camera during a call.

@@ -1,4 +1,20 @@
-## Proactiview 5.3.4 build 9
+## Proactiview 5.3.4 build 10
+
+### Changes since build 9
+
+- On Android, iPhone, iPad and Mac, open “More conversation controls” to show or hide the live transcript. You can also use “Show live transcript” or “Hide live transcript” directly from the VoiceOver or TalkBack actions on that control. If you already added the command, it stays in place. Otherwise, you’ll find it at the end of each list. You can move or remove it in Settings. On Apple devices, “Delete” in the command editor removes only the command.
+- On Android, Gemini 4 Live now waits longer for Google results. If a search times out or you cancel it, you can ask another question right away. We also improved how Gemini Live Duplex 1 handles explicit requests to search Google on all platforms. Android diagnostic logs help identify where a search stopped without recording your question or the results.
+- On Android and Apple devices, resuming a conversation after changing the voice or search settings now plays the resume sound. This includes the first shake while you’re in another tab.
+- On supported phones and tablets, setup instructions disappear once you connect the app to Meta. After you grant camera access, a confirmation replaces the permission button. Once video is stable, “Ray-Ban glasses camera” replaces the phone’s camera switch. VoiceOver also announces when the glasses become available, before the video starts.
+
+### Zmiany od kompilacji 9
+
+- Na Androidzie, iPhonie, iPadzie i Macu transkrypcję znajdziesz teraz pod przyciskiem „Więcej opcji sterowania rozmową”. Wybierz „Pokaż transkrypcję na żywo” lub „Ukryj transkrypcję na żywo”. Bez otwierania listy możesz użyć tego samego polecenia w czynnościach VoiceOver lub działaniach TalkBacka. Jeśli polecenie było już na liście, zachowa swoją pozycję. W przeciwnym razie znajdziesz je na końcu. W ustawieniach możesz je przenieść lub usunąć. Na urządzeniach Apple opcja „Usuń” w edytorze usuwa tylko wybrane polecenie.
+- Na Androidzie Gemini 4 Live ma więcej czasu na odebranie wyników z Google. Po anulowaniu wyszukiwania lub przekroczeniu czasu możesz od razu zadać kolejne pytanie. Poprawiliśmy też obsługę wyraźnych próśb o wyszukanie informacji w Gemini Live Duplex 1 na wszystkich platformach. Dziennik techniczny aplikacji na Androidzie pomaga teraz ustalić, na którym etapie zatrzymało się wyszukiwanie, bez zapisywania treści pytania i wyników.
+- Na Androidzie i urządzeniach Apple po zmianie głosu lub ustawień wyszukiwania w trakcie rozmowy usłyszysz sygnał wznowienia. Dotyczy to również pierwszego potrząśnięcia poza ekranem rozmowy.
+- Na obsługiwanych telefonach i tabletach po połączeniu aplikacji z Meta znika instrukcja konfiguracji. Po przyznaniu dostępu do kamery okularów w miejscu przycisku pojawia się potwierdzenie. Gdy obraz z okularów jest stabilny, w miejscu przełącznika aparatu telefonu pojawia się „Kamera okularów Ray-Ban”. VoiceOver wcześniej informuje o wykryciu okularów.
+
+### Build 9
 
 ### Changes since build 8
 

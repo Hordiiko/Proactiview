@@ -1,18 +1,16 @@
-Proactiview 5.3.4
+Proactiview 5.3.4 (10)
 
-W tej kompilacji szczególnie zależy nam na sprawdzeniu wyszukiwania w Google i zmiany głosu podczas rozmowy. Wystarczy jedna krótka próba.
+Transkrypcja na żywo
+Rozpocznij rozmowę i powiedz kilka słów. Rozwiń „Więcej opcji sterowania rozmową” i wybierz „Pokaż transkrypcję na żywo”. Zwiń opcje. Czy nadal możesz czytać tekst? W czynnościach VoiceOver na tym samym elemencie wybierz „Ukryj transkrypcję na żywo”. Potem pokaż tekst za pomocą czynności i ukryj go z listy. Sprawdź, czy kursor pozostaje na wybranym elemencie, gdy przychodzą kolejne wypowiedzi.
 
-Wyszukiwanie w Google
-Poproś Gemini 4 Live lub Gemini Live Duplex 1 o sprawdzenie w internecie, o której dziś zamykają wybrane muzeum. Zapytaj o źródło. W trakcie tej samej rozmowy wyłącz opcję „Zezwalaj na wyszukiwanie w internecie”, wznów rozmowę i powtórz prośbę. Potem włącz wyszukiwanie ponownie. Czy model korzysta z Google tylko wtedy, gdy mu na to pozwalasz?
+Jeśli masz własny układ sterowania, sprawdź, czy polecenie występuje tylko raz i zachowało swoje miejsce. Jeśli wcześniej go nie było, szukaj go na końcu. W edytorze spróbuj usunąć polecenie, dodać je ponownie i zmienić jego położenie. Po ponownym uruchomieniu aplikacji sprawdź układ.
 
-Zmiana głosu bez wychodzenia z ustawień
-Na iPhonie lub iPadzie włącz „Pokazuj zakładki podczas rozmowy” i „Gest potrząśnięcia podczas rozmowy”. Rozpocznij rozmowę i przejdź do ustawień. Rozmowa powinna się wstrzymać. Wybierz inny głos używanego modelu i potrząśnij urządzeniem podczas odtwarzania próbki. Próbka powinna się zatrzymać, a asystent odpowiedzieć nowym głosem na kolejne pytanie. Potrząśnij ponownie, żeby wstrzymać rozmowę. Czy kursor pozostał na wybranym głosie?
-Z VoiceOver możesz zamiast gestu użyć czynności „Wznów rozmowę” i „Wstrzymaj rozmowę” na wybranym głosie. Na Macu po zmianie głosu wróć na stronę główną i sprawdź, czy słyszysz nowy głos.
+Wyszukiwanie i wznowienie
+Poproś Gemini Live Duplex 1 wprost o sprawdzenie w Google godzin otwarcia wybranego muzeum, a następnie o wyszukanie ceny biletu. Zapytaj o źródła. Powtórz próbę z Gemini 4 Live, jeśli korzystasz też z tego modelu.
 
-Przerywanie odpowiedzi
-Poproś Gemini Live Duplex 1, żeby powoli liczył do trzydziestu. W trakcie liczenia zadaj inne pytanie. Czy asystent przestał liczyć i odpowiedział na pytanie? Jeśli możesz, porównaj głośnik ze słuchawkami.
+Włącz „Pokazuj zakładki podczas rozmowy”. Na iPhonie lub iPadzie włącz też „Gest potrząśnięcia podczas rozmowy”. Podczas rozmowy przejdź do ustawień i zmień głos. Na iPhonie lub iPadzie potrząśnij urządzeniem bez wychodzenia z listy głosów. Na Macu wróć na stronę główną. Czy słyszysz jeden sygnał wznowienia? Czy asystent odpowiada nowym głosem?
 
-Okulary Meta
-Jeśli masz dostęp do testów Meta na iPhonie, otwórz w ustawieniach „Konfiguracja połączenia z okularami Meta”. Sprawdź stan połączenia i wróć. Czy VoiceOver wrócił na przycisk konfiguracji?
+Okulary Meta na iPhonie lub iPadzie
+Jeśli masz dostęp do integracji, połącz aplikację z Meta. Sprawdź, czy znika instrukcja, a po przyznaniu dostępu do kamery także przycisk zgody. W trakcie rozmowy włącz kamerę. Czy VoiceOver najpierw mówi „Okulary dostępne”, a po rozpoczęciu transmisji „Kamera okularów Ray-Ban”? Sprawdź, czy po utracie obrazu wraca przełącznik aparatu telefonu.
 
-Jeśli coś nie zadziała, wybierz „Pomoc i kontakt”, a następnie „Zgłoś problem”. Podaj model urządzenia, nazwę modelu AI i opisz, co się stało. Dziękujemy za pomoc!
+Zgłaszając problem, podaj urządzenie, model AI i kroki, po których wystąpił błąd. Nie podawaj kluczy API.

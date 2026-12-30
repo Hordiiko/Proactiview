@@ -1,18 +1,16 @@
-Proactiview 5.3.4
+Proactiview 5.3.4 (10)
 
-We’d especially like your feedback on Google Search and changing voices during a conversation. Even one quick test helps.
+Live transcript
+Start a conversation and say a few words. Open “More conversation controls” and choose “Show live transcript”. Collapse the controls. Can you still read the text? Use the VoiceOver actions on the same control to choose “Hide live transcript”. Then try the reverse. Show it with a VoiceOver action and hide it from the list. Does focus stay in place as new messages arrive?
 
-Google Search
-Ask Gemini 4 Live or Gemini Live Duplex 1 to look up what time a museum closes today. Ask for the source. During the same conversation, turn off “Allow web search”, resume and ask again. Then turn search back on and repeat the request. Does the assistant use Google only when you allow it?
+If you customized your controls, check that the command appears only once and keeps its position. If you hadn’t added it, look at the end of the list. In the editor, try removing the command, adding it back and moving it. Restart the app and check the order again.
 
-Try a new voice without leaving Settings
-On iPhone or iPad, turn on “Show tabs during a conversation” and “Shake gesture during a conversation”. Start a conversation and open Settings. The conversation should pause. Choose another voice for the model you’re using and shake your device while the sample plays. The sample should stop. Ask a question and listen for the new voice. Shake again to pause. Are you still on the same voice in the list?
-With VoiceOver, you can use the “Resume conversation” and “Pause conversation” actions on the selected voice instead of shaking. On Mac, change the voice and return to Home. Check that the assistant uses the new voice.
+Search and resume
+Ask Gemini Live Duplex 1 to search Google for the opening hours of a museum. Then ask it to look up the ticket price. Ask for sources. Repeat with Gemini 4 Live if you use it too.
 
-Interrupt a reply
-Ask Gemini Live Duplex 1 to count slowly to thirty. Ask a different question while it’s counting. Does it stop counting and answer your question? If you can, compare the speaker with headphones.
+Turn on “Show tabs during a conversation”. On iPhone or iPad, also turn on “Shake gesture during a conversation”. During a call, go to Settings and change the voice. On iPhone or iPad, shake the device while still on the voice list. On Mac, return to Home. Do you hear a single resume sound? Does the assistant reply in the new voice?
 
-Meta glasses
-If you have access to the Meta beta on iPhone, open “Set up the connection to Meta glasses” in Settings. Check the connection status and go back. Does VoiceOver return to the setup button?
+Meta glasses on iPhone or iPad
+If you have access to the integration, connect the app to Meta. Check that the instructions disappear once connected and the camera permission button disappears after you grant access. Turn on the camera during a call. Does VoiceOver announce “Glasses available” first, then “Ray-Ban glasses camera” when video starts? Check that the phone’s camera switch returns if the video feed drops.
 
-If something goes wrong, open “Help and contact” and choose “Report a problem”. Include your device model, the AI model and what happened. Thank you for testing!
+When reporting an issue, include your device, the AI model and the steps that led to the problem. Please leave out API keys.
