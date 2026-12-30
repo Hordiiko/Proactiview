@@ -1,1 +1,3 @@
 "Start a conversation in ${applicationName}" = "会話を始める — ${applicationName}";
+"Run the first call shortcut in ${applicationName}" = "通話ショートカット 1 — ${applicationName}";
+"Run the second call shortcut in ${applicationName}" = "通話ショートカット 2 — ${applicationName}";

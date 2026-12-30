@@ -1,1 +1,3 @@
 "Start a conversation in ${applicationName}" = "Söhbətə başlayın — ${applicationName}";
+"Run the first call shortcut in ${applicationName}" = "Söhbət qısayolu 1 — ${applicationName}";
+"Run the second call shortcut in ${applicationName}" = "Söhbət qısayolu 2 — ${applicationName}";

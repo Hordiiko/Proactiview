@@ -1,1 +1,3 @@
 "Start a conversation in ${applicationName}" = "Bắt đầu cuộc trò chuyện — ${applicationName}";
+"Run the first call shortcut in ${applicationName}" = "Phím tắt cuộc trò chuyện 1 — ${applicationName}";
+"Run the second call shortcut in ${applicationName}" = "Phím tắt cuộc trò chuyện 2 — ${applicationName}";

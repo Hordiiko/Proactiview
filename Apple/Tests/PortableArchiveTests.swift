@@ -2,6 +2,20 @@ import XCTest
 @testable import Proactiview
 
 final class PortableArchiveTests: XCTestCase {
+    #if os(iOS)
+    func testGotoweSkrotyKorzystajaZBiezacychPrzypisan() {
+        XCTAssertEqual(ProactiviewShortcuts.appShortcuts.count, 3)
+        var settings = AppSettings()
+        XCTAssertEqual(IOSCallShortcutSlot.first.action(in: settings), .capture)
+        XCTAssertEqual(IOSCallShortcutSlot.second.action(in: settings), .end)
+
+        settings.firstCallShortcut = .message
+        settings.secondCallShortcut = .microphone
+        XCTAssertEqual(IOSCallShortcutSlot.first.action(in: settings), .message)
+        XCTAssertEqual(IOSCallShortcutSlot.second.action(in: settings), .microphone)
+    }
+    #endif
+
     func testExtraCallCommandsAreOptionalAndSurviveSettingsRoundTrip() throws {
         let optional: [CallControlCommand] = [.microphone, .camera, .lens, .transcript, .end]
         var settings = AppSettings()

@@ -1,1 +1,3 @@
 "Start a conversation in ${applicationName}" = "Byrja samrøðu — ${applicationName}";
+"Run the first call shortcut in ${applicationName}" = "Samrøðusnarvegur 1 — ${applicationName}";
+"Run the second call shortcut in ${applicationName}" = "Samrøðusnarvegur 2 — ${applicationName}";

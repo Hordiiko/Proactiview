@@ -1,1 +1,3 @@
 "Start a conversation in ${applicationName}" = "Byrjaðu samtal — ${applicationName}";
+"Run the first call shortcut in ${applicationName}" = "Flýtileið fyrir samtal 1 — ${applicationName}";
+"Run the second call shortcut in ${applicationName}" = "Flýtileið fyrir samtal 2 — ${applicationName}";

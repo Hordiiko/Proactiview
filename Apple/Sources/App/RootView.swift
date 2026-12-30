@@ -1,6 +1,7 @@
 import SwiftUI
 import UniformTypeIdentifiers
 #if os(iOS)
+import AppIntents
 import UIKit
 import Photos
 #elseif os(macOS)
@@ -405,6 +406,9 @@ private struct HelpView: View {
     var body: some View {
         List {
             NavigationLink(L("tips")) { TipsView() }
+            #if os(iOS)
+            NavigationLink(L("settings.quick_start")) { QuickStartSettingsView() }
+            #endif
             NavigationLink(L("home.whats_new")) { WhatsNewView() }
             ProblemReportButton(version: installedAppVersion)
             Button(L("help_github")) { openURL(URL(string: "https://github.com/paoscripts/Proactiview")!) }
@@ -1417,19 +1421,40 @@ private struct CaptureAlbumPickerView: View {
 
 #if os(iOS)
 private struct QuickStartSettingsView: View {
+    @EnvironmentObject private var model: AppModel
+
     var body: some View {
         List {
+            Section {
+                Text(String(format: L("settings.quick_start_intro"), L("home.start")))
+                ForEach(IOSCallShortcutSlot.allCases, id: \.self) { slot in
+                    let name = L(slot.titleKey)
+                    let action = L(slot.action(in: model.settings).titleKey)
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text(name).font(.headline)
+                        Text(action)
+                    }
+                    .accessibilityElement(children: .ignore)
+                    .accessibilityLabel(Text(name))
+                    .accessibilityValue(Text(action))
+                }
+                ShortcutsLink()
+                    .accessibilityLabel(Text(L("settings.open_shortcuts")))
+            }
+            if UIDevice.current.userInterfaceIdiom == .phone {
+                Section(L("settings.quick_start_back_tap")) {
+                    let steps = L("settings.quick_start_back_tap_info").components(separatedBy: "\n")
+                    ForEach(steps.indices, id: \.self) { index in
+                        Text("\(index + 1). \(steps[index])")
+                    }
+                }
+            }
             Section(L("settings.quick_start_widget")) {
                 Text(L("settings.quick_start_widget_info"))
             }
-            Section(L("settings.quick_start_back_tap")) {
-                Text(L("settings.quick_start_back_tap_info"))
-            }
-            Section {
-                Link(L("settings.open_shortcuts"), destination: URL(string: "shortcuts://")!)
-            }
         }
         .navigationTitle(L("settings.quick_start"))
+        .onAppear { model.flushSettings() }
     }
 }
 #endif

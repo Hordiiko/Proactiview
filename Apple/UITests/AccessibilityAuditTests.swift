@@ -1,3 +1,4 @@
+import UIKit
 import XCTest
 
 final class AccessibilityAuditTests: XCTestCase {
@@ -52,7 +53,8 @@ final class AccessibilityAuditTests: XCTestCase {
             "pl_PL"
         ]
 #if targetEnvironment(simulator)
-        if name.contains("testZakladkiPodczasRozmowy") {
+        let localTests = ["testZakladkiPodczasRozmowy", "testPoradnikSkrotow", "testDodatkowePoleceniaRozmowy"]
+        if localTests.contains(where: { name.contains($0) }) {
             app.launchArguments.append("-UITestLocalCall")
             app.launch()
             return
@@ -156,6 +158,38 @@ final class AccessibilityAuditTests: XCTestCase {
         )
     }
 
+    func testPoradnikSkrotow() throws {
+        let guide = app.buttons["Skróty i widżet"]
+        app.buttons["Pomoc i kontakt"].tap()
+        XCTAssertTrue(guide.waitForExistence(timeout: 5))
+        guide.tap()
+        let open = app.buttons["Otwórz Skróty"]
+        XCTAssertTrue(open.waitForExistence(timeout: 5))
+        XCTAssertEqual(app.buttons.matching(identifier: "Otwórz Skróty").count, 1)
+        XCTAssertTrue(open.isHittable && open.isEnabled)
+        XCTAssertEqual(open.label, "Otwórz Skróty")
+        let first = app.otherElements["Skrót w trakcie rozmowy 1"]
+        let second = app.otherElements["Skrót w trakcie rozmowy 2"]
+        XCTAssertTrue(first.exists && second.exists)
+#if targetEnvironment(simulator)
+        XCTAssertEqual(first.value as? String, "Zrób zdjęcie")
+        XCTAssertEqual(second.value as? String, "Zakończ rozmowę")
+#endif
+        let firstStep = app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", "1. ")).firstMatch
+        let lastStep = app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", "5. ")).firstMatch
+        if UIDevice.current.userInterfaceIdiom == .phone {
+            XCTAssertTrue(reveal(firstStep, attempts: 3))
+            XCTAssertTrue(reveal(lastStep, attempts: 3))
+        } else {
+            XCTAssertFalse(firstStep.exists)
+        }
+        XCTAssertTrue(reveal(app.staticTexts["Widżet Proactiview"], attempts: 3))
+        app.buttons["Ustawienia"].tap()
+        XCTAssertTrue(reveal(guide))
+        guide.tap()
+        XCTAssertTrue(open.waitForExistence(timeout: 5))
+    }
+
     func testJedenPrzyciskZgloszeniaIPowrotNaStart() throws {
         let start = app.buttons["Rozpocznij rozmowę"]
         XCTAssertTrue(start.waitForExistence(timeout: 5))
@@ -243,6 +277,34 @@ final class AccessibilityAuditTests: XCTestCase {
     }
 
 #if targetEnvironment(simulator)
+    func testDodatkowePoleceniaRozmowy() throws {
+        app.buttons["Ustawienia"].tap()
+        let linked = app.switches.matching(
+            NSPredicate(format: "label BEGINSWITH %@", "Czynności czytnika ekranu")
+        ).firstMatch
+        XCTAssertTrue(reveal(linked))
+        XCTAssertEqual(linked.value as? String, "1")
+        linked.coordinate(withNormalizedOffset: CGVector(dx: 0.92, dy: 0.5)).tap()
+        let titles = ["Przełącz mikrofon", "Przełącz kamerę", "Zmień aparat", "Pokaż transkrypcję na żywo", "Zakończ rozmowę"]
+        for editor in ["Edytuj czynności czytnika ekranu", "Edytuj menu dostępne po kliknięciu w przycisk"] {
+            let go = app.buttons[editor]
+            XCTAssertTrue(reveal(go))
+            go.tap()
+            let add = app.buttons["Dodaj polecenie"]
+            XCTAssertTrue(reveal(add, attempts: 3))
+            for title in titles {
+                XCTAssertFalse(app.buttons[title].exists)
+                add.tap()
+                let action = app.buttons[title].firstMatch
+                XCTAssertTrue(action.waitForExistence(timeout: 3))
+                action.tap()
+                XCTAssertTrue(reveal(add, attempts: 2))
+                XCTAssertTrue(app.buttons[title].waitForExistence(timeout: 3))
+            }
+            app.navigationBars.buttons.firstMatch.tap()
+        }
+    }
+
     func testZakladkiPodczasRozmowy() throws {
         let start = app.buttons["Rozpocznij rozmowę"]
         let end = app.buttons["Zakończ rozmowę"]
@@ -257,6 +319,9 @@ final class AccessibilityAuditTests: XCTestCase {
         let tabs = app.switches["Pokazuj zakładki podczas rozmowy"]
         start.tap()
         XCTAssertTrue(end.waitForExistence(timeout: 5))
+        let more = app.descendants(matching: .any)["Więcej opcji sterowania rozmową"].firstMatch
+        XCTAssertTrue(more.waitForExistence(timeout: 3))
+        XCTAssertLessThan(show.frame.midY, more.frame.midY)
         XCTAssertFalse(home.exists)
         XCTAssertFalse(settings.exists)
         end.tap()

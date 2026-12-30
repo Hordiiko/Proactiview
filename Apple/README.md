@@ -27,9 +27,22 @@ On the welcome screen, set the model order, enter at least one API key and selec
 
 Gemini Live Duplex 1 supports free and paid Gemini API keys. It uses Gemini 4 Live settings by default. Clear “Use Gemini 4 Live settings” to configure it separately.
 
-On iPhone and iPad, open **Proactiview** in Shortcuts and run **Start conversation**. Use **More conversation controls** on the call screen to access additional commands.
-
 GPT-Live requires an OpenAI Platform project with access to `gpt-live-1.2`. Its audio and video use WebRTC through WebKit. Choose a voice and play a preview in Settings. The preview uses the OpenAI API. [GPT-Live-1.2 documentation](https://developers.openai.com/api/docs/models/gpt-live-1.2)
+
+## Shortcuts and widget
+
+On iPhone or iPad, open **Shortcuts and widget** in **Settings** or **Help and contact**. The guide shows what your two in-call shortcuts do now. Open Shortcuts from the guide to see the three ready-to-use actions.
+
+- **Start conversation** opens Proactiview and starts a call after setup.
+- **Shortcut 1** takes a photo by default. **Shortcut 2** ends the call by default. Change either action in Proactiview settings. Existing shortcuts that use **Run a conversation shortcut** still work.
+
+To start a call from the Home Screen, touch and hold an empty area, then add the Proactiview widget. You can also touch and hold the app icon and choose **Start conversation**.
+
+To use [Back Tap](https://support.apple.com/guide/shortcuts/apd897693606/ios) on a supported iPhone, save a personal copy first.
+
+1. In Shortcuts, touch and hold the Proactiview shortcut you want. With VoiceOver, double-tap and hold on the second tap.
+2. Choose **New Shortcut**. The action is already there. Remember the name and go back to save it. If that option is missing, open **All Shortcuts**, tap the plus sign, search for Proactiview, add one action, name it and save it.
+3. In iPhone **Settings**, open **Accessibility**, **Touch**, then **Back Tap**. Choose **Double Tap** or **Triple Tap**, select the saved name under **Shortcuts** and go back. To remove the assignment, select **None** for that gesture.
 
 ## Requirements
 

@@ -910,7 +910,7 @@ final class AppModel: ObservableObject {
             AccessibilityAnnouncer.announce(L("call.shortcut_unavailable"))
             return
         }
-        let action = slot == .first ? settings.firstCallShortcut : settings.secondCallShortcut
+        let action = slot.action(in: settings)
         switch action {
         case .model:
             if canSwitchModel { await switchModel() }

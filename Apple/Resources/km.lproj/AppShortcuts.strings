@@ -1,1 +1,3 @@
 "Start a conversation in ${applicationName}" = "ចាប់ផ្តើមការសន្ទនា — ${applicationName}";
+"Run the first call shortcut in ${applicationName}" = "ផ្លូវកាត់សម្រាប់ការសន្ទនា 1 — ${applicationName}";
+"Run the second call shortcut in ${applicationName}" = "ផ្លូវកាត់សម្រាប់ការសន្ទនា 2 — ${applicationName}";

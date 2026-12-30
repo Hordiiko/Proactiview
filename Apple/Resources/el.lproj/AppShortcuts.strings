@@ -1,1 +1,3 @@
 "Start a conversation in ${applicationName}" = "Ξεκινήστε τη συνομιλία — ${applicationName}";
+"Run the first call shortcut in ${applicationName}" = "Συντόμευση συνομιλίας 1 — ${applicationName}";
+"Run the second call shortcut in ${applicationName}" = "Συντόμευση συνομιλίας 2 — ${applicationName}";

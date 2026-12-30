@@ -1,1 +1,3 @@
 "Start a conversation in ${applicationName}" = "Iniciar conversación — ${applicationName}";
+"Run the first call shortcut in ${applicationName}" = "Atajo de conversación 1 — ${applicationName}";
+"Run the second call shortcut in ${applicationName}" = "Atajo de conversación 2 — ${applicationName}";
