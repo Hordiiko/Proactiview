@@ -9,7 +9,7 @@
     <string name="voice_preview_error">Не вдалося відтворити зразок голосу. Перевірте підключення до інтернету.</string>
     <string name="echo_protection">Додатковий захист від відлуння</string>
     <string name="call_toggle_echo_protection">Увімкнути або вимкнути додатковий захист від відлуння</string>
-    <string name="echo_protection_info">Якщо ввімкнути захист, звук із мікрофона не надсилатиметься, поки говорить модель, і перервати відповідь голосом буде неможливо.</string>
+    <string name="echo_protection_info">Якщо ввімкнути захист, звук із мікрофона не надсилатиметься, поки говорить помічник, і перервати відповідь голосом буде неможливо.</string>
     <string name="allow_google_search">Дозволити пошук в інтернеті</string>
     <string name="api_settings">Ключ API</string>
     <string name="key_missing">Введіть ключ API, щоб почати розмову.</string>
@@ -68,8 +68,8 @@
     <string name="camera_error">Вибрана камера недоступна.</string>
     <string name="lens_back">Основна камера</string>
     <string name="lens_front">Фронтальна камера</string>
-    <string name="permission_mic">Щоб розмовляти з моделлю, надайте доступ до мікрофона в налаштуваннях.</string>
-    <string name="permission_camera">Щоб передавати моделі зображення з камери, надайте доступ до камери в налаштуваннях.</string>
+    <string name="permission_mic">Щоб розмовляти з помічником, надайте доступ до мікрофона в налаштуваннях.</string>
+    <string name="permission_camera">Щоб передавати помічнику зображення з камери, надайте доступ до камери в налаштуваннях.</string>
     <string name="show_transcript">Показати транскрипцію наживо</string>
     <string name="hide_transcript">Приховати транскрипцію наживо</string>
     <string name="speaker_user">Ви</string>

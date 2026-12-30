@@ -12,7 +12,7 @@
     <string name="voice_preview_error">Не вдалося відтворити зразок голосу. Перевірте підключення до інтернету.</string>
     <string name="voice_save">Зберегти голос</string>
     <string name="echo_protection">Додатковий захист від відлуння</string>
-    <string name="echo_protection_info">Якщо ввімкнути захист, звук із мікрофона не надсилатиметься, поки говорить модель, і перервати відповідь голосом буде неможливо.</string>
+    <string name="echo_protection_info">Якщо ввімкнути захист, звук із мікрофона не надсилатиметься, поки говорить помічник, і перервати відповідь голосом буде неможливо.</string>
     <string name="allow_google_search">Дозволити пошук в інтернеті</string>
     <string name="api_settings">Ключ API</string>
     <string name="key_missing">Введіть ключ API, щоб почати розмову.</string>

@@ -1,7 +1,7 @@
-"NSMicrophoneUsageDescription" = "Proactiview використовує мікрофон, щоб ви могли розмовляти з моделлю.";
-"NSCameraUsageDescription" = "Proactiview використовує камеру, щоб модель могла описувати ваше оточення.";
+"NSMicrophoneUsageDescription" = "Proactiview використовує мікрофон, щоб ви могли розмовляти з помічником.";
+"NSCameraUsageDescription" = "Proactiview використовує камеру, щоб помічник міг описувати ваше оточення.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview зберігає фотографії, зроблені під час розмови, в альбомі Proactiview.";
-"NSScreenCaptureUsageDescription" = "Proactiview надає моделі доступ до вашого екрана, щоб вона описувала його вміст.";
+"NSScreenCaptureUsageDescription" = "Proactiview надає помічнику доступ до вашого екрана, щоб описувати його вміст.";
 "NSPhotoLibraryUsageDescription" = "Proactiview потрібен доступ до фотографій, щоб показувати зображення, збережені під час розмов.";
 "START_CONVERSATION" = "Почати розмову";
 "NSBluetoothAlwaysUsageDescription" = "Proactiview використовує Bluetooth, щоб підключатися до окулярів Ray-Ban Meta.";
