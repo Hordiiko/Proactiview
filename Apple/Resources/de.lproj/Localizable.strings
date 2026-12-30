@@ -241,6 +241,7 @@
 "settings.call_menu_edit" = "Bearbeiten Sie das über die Schaltfläche geöffnete Menü";
 "settings.call_command_edit" = "Befehl bearbeiten";
 "settings.call_command_add" = "Befehl hinzufügen";
+"settings.call_command_remove" = "Löschen";
 "settings.call_command_up" = "Bewegen Sie sich nach oben";
 "settings.call_command_down" = "Bewegen Sie sich nach unten";
 "model_order" = "Musterbestellung";

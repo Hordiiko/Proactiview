@@ -1,10 +1,33 @@
 package pl.proactivelive.app;
 
 import static org.junit.Assert.*;
+import java.io.InterruptedIOException;
+import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.TimeUnit;
+import okhttp3.Request;
 import org.junit.Test;
 
 public final class WebSearchTest {
     private long time = 20_000;
+
+    @Test public void wyszukiwanieMozeCzekacNaZrodlaDoLimituCalegoZapytania() {
+        assertEquals(25_000, WebSearch.HTTP.callTimeoutMillis());
+        assertEquals(WebSearch.HTTP.callTimeoutMillis(), WebSearch.HTTP.readTimeoutMillis());
+        assertFalse(WebSearch.HTTP.followRedirects());
+    }
+
+    @Test public void limitOkHttpNieMozePozostawicRozmowyWStanieWyszukiwania() throws Exception {
+        var client = WebSearch.HTTP.newBuilder().addInterceptor(chain -> {
+            // Tak samo jak przy upływie callTimeout, żądanie jest już anulowane w chwili błędu.
+            chain.call().cancel();
+            throw new InterruptedIOException("timeout");
+        }).build();
+        var call = client.newCall(new Request.Builder().url("https://example.invalid/").build());
+        var finished = new CompletableFuture<DiagnosticLog.Event>();
+        WebSearch.execute(call, (payload, event) -> finished.complete(event));
+        assertEquals(DiagnosticLog.Event.GOOGLE_SEARCH_TIMEOUT, finished.get(3, TimeUnit.SECONDS));
+        assertTrue(call.isCanceled());
+    }
 
     @Test public void duplexWybieraZawszeWlasciwyPrzelacznikWyszukiwania() {
         for (boolean shared : new boolean[]{true, false, true, false}) {

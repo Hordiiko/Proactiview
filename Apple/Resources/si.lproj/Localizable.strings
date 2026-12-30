@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "බොත්තම මඟින් විවෘත කරන ලද මෙනුව සංස්කරණය කරන්න";
 "settings.call_command_edit" = "විධානය සංස්කරණය කරන්න";
 "settings.call_command_add" = "විධානය එක් කරන්න";
+"settings.call_command_remove" = "මකන්න";
 "settings.call_command_up" = "ඉහළට ගමන් කරන්න";
 "settings.call_command_down" = "පහළට ගමන් කරන්න";
 "model_order" = "ආදර්ශ අනුපිළිවෙල";

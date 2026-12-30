@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Menuya ku bi bişkojê vekiriye biguherîne";
 "settings.call_command_edit" = "Fermana biguherîne";
 "settings.call_command_add" = "Ferman lê zêde bike";
+"settings.call_command_remove" = "Jêbirin";
 "settings.call_command_up" = "Derketina jor";
 "settings.call_command_down" = "Biçe jêr";
 "model_order" = "Emrê modelê";

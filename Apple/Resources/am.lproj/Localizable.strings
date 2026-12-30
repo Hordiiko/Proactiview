@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "በአዝራሩ የተከፈተውን ሜኑ ያርትዑ";
 "settings.call_command_edit" = "ትዕዛዙን ያርትዑ";
 "settings.call_command_add" = "ትዕዛዝ ጨምር";
+"settings.call_command_remove" = "ሰርዝ";
 "settings.call_command_up" = "ወደ ላይ ተንቀሳቀስ";
 "settings.call_command_down" = "ወደ ታች ውሰድ";
 "model_order" = "የሞዴል ቅደም ተከተል";

@@ -71,9 +71,20 @@ enum MetaReturn {
         return actual.percentEncodedPath == path || actual.percentEncodedPath.hasPrefix(path + "/")
     }
 }
+struct GlassesControls {
+    let registered: Bool
+    let cameraGranted: Bool?
+    var showInstructions: Bool { !registered }
+    var showPermission: Bool { registered && cameraGranted == false }
+    var showConfirmation: Bool { registered && cameraGranted == true }
+}
+
 @MainActor final class RayBan:ObservableObject {
     static let shared=RayBan()
     static var configured: Bool {
+        #if DEBUG && targetEnvironment(simulator)
+        if ProcessInfo.processInfo.arguments.contains("-UITestMeta") { return true }
+        #endif
         guard let settings = Bundle.main.object(forInfoDictionaryKey: "MWDAT") as? [String: Any],
               let app = settings["MetaAppID"] as? String, let id = UInt64(app), id > 0,
               let token = settings["ClientToken"] as? String, !token.isEmpty, !token.hasPrefix("$("),
@@ -82,6 +93,9 @@ enum MetaReturn {
     }
     @Published var status = L("rayban.disconnected")
     @Published var registered=false
+    @Published private(set) var cameraGranted: Bool?
+    @Published private(set) var cameraCheckFailed = false
+    private var permissionCheck = UUID()
     @Published var busy=false
     @Published var failure:String?
     private(set) var enabled: Bool {
@@ -99,20 +113,68 @@ enum MetaReturn {
         return Wearables.shared
     }
     func refresh() {
-        guard enabled, let api=try? configure() else { registered=false;status=L("rayban.disconnected");return }
-        registered=api.registrationState == .registered
-        status = !registered ? L("rayban.disconnected") : selector?.activeDevice == nil ? L("rayban.waiting") : L("rayban.ready")
+        #if DEBUG && targetEnvironment(simulator)
+        if ProcessInfo.processInfo.arguments.contains("-UITestMeta") { return }
+        #endif
+        let connected = enabled && (try? configure().registrationState) == .registered
+        if registered != connected {
+            permissionCheck = UUID()
+            cameraGranted = nil
+            cameraCheckFailed = false
+            if failure == L("rayban.denied") || failure == L("rayban.retry") { failure = nil }
+            registered = connected
+        }
+        let next = !connected ? L("rayban.disconnected") : selector?.activeDevice == nil ? L("rayban.waiting") : L("rayban.ready")
+        if status != next { status = next }
+    }
+
+    func checkCamera() async {
+        guard registered, !busy else { return }
+        #if DEBUG && targetEnvironment(simulator)
+        if ProcessInfo.processInfo.arguments.contains("-UITestMeta") { return }
+        #endif
+        let id = UUID()
+        permissionCheck = id
+        var permission = try? await configure().checkPermissionStatus(.camera)
+        if permission == nil, permissionCheck == id, !Task.isCancelled {
+            do { try await Task.sleep(for: .seconds(1)) } catch { return }
+            guard permissionCheck == id, registered, !busy else { return }
+            permission = try? await configure().checkPermissionStatus(.camera)
+        }
+        guard permissionCheck == id, !Task.isCancelled, registered, !busy else { return }
+        // Brak wyniku z Meta nie jest odmową i nie powinien ponownie pokazywać przycisku zgody.
+        cameraCheckFailed = permission == nil
+        let granted = permission.map { $0 == .granted }
+        if cameraGranted != granted { cameraGranted = granted }
+        if granted == true && (failure == L("rayban.denied") || failure == L("rayban.retry")) { failure = nil }
     }
     func perform(_ action:() async throws -> Void) async {
         guard !busy else {return};busy=true;failure=nil
+        permissionCheck = UUID()
         defer { busy=false;refresh() }
         do {try await action()} catch {failure = (error as? Problem)?.errorDescription ?? L("rayban.failed")}
     }
     func connect() async throws {
+        #if DEBUG && targetEnvironment(simulator)
+        if ProcessInfo.processInfo.arguments.contains("-UITestMeta") {
+            registered = true
+            cameraGranted = false
+            status = L("rayban.ready")
+            return
+        }
+        #endif
         enabled=true
         try await register()
     }
     func disconnect() async throws {
+        #if DEBUG && targetEnvironment(simulator)
+        if ProcessInfo.processInfo.arguments.contains("-UITestMeta") {
+            registered = false
+            cameraGranted = nil
+            status = L("rayban.disconnected")
+            return
+        }
+        #endif
         let api=try configure()
         try await api.startUnregistration()
         enabled=false
@@ -132,23 +194,36 @@ enum MetaReturn {
         _ = try await Wearables.shared.handleUrl(url)
     }
     func authorize() async throws {
+        #if DEBUG && targetEnvironment(simulator)
+        if ProcessInfo.processInfo.arguments.contains("-UITestMeta") {
+            cameraGranted = true
+            return
+        }
+        #endif
         let api = try configure()
         guard api.registrationState == .registered else { throw Problem(L("rayban.connect_first")) }
         if try await api.checkPermissionStatus(.camera) != .granted {
             guard try await api.requestPermission(.camera) == .granted else { throw Problem(L("rayban.denied")) }
         }
+        cameraCheckFailed = false
+        cameraGranted = true
     }
     private var owner = UUID()
     private var streaming = false
-    func watch(fps: UInt, _ deliver:@escaping (Data?)->Void) async {
+    func watch(fps: UInt, onAvailable: () -> Void, _ deliver:@escaping (Data?)->Void) async {
         guard enabled, !Task.isCancelled else {return}
         let id = UUID()
         owner = id
         let retryDelays = [4, 12, 30, 60]
         var retries = 0
         var readySince: ContinuousClock.Instant?
+        var reportedAvailability = false
         while !Task.isCancelled && enabled && owner == id {
             refresh()
+            if registered, selector?.activeDevice != nil, !reportedAvailability {
+                reportedAvailability = true
+                onAvailable()
+            }
             guard registered, selector?.activeDevice != nil, !streaming else {
                 readySince = nil
                 do {try await Task.sleep(for:.milliseconds(500))} catch {return}
@@ -286,20 +361,45 @@ enum MetaReturn {
 
 struct RayBanSettings:View {
     @ObservedObject private var ray=RayBan.shared
+    @Environment(\.scenePhase) private var scenePhase
+    @AccessibilityFocusState private var permissionFocused: Bool
     var body:some View {
+        let controls = GlassesControls(registered: ray.registered, cameraGranted: ray.cameraGranted)
         Form {
             Text(ray.status)
-            Text(L("rayban.instructions"))
+            if controls.showInstructions { Text(L("rayban.instructions")) }
             if let error=ray.failure { Text(error) }
+            else if ray.cameraCheckFailed { Text(L("rayban.failed")) }
             Button(ray.registered ? L("rayban.disconnect"):L("rayban.connect")) {
                 Task { await ray.perform { if ray.registered {try await ray.disconnect()} else {try await ray.connect()} } }
             }.disabled(ray.busy)
-            Button(L("rayban.allow")) {
-                Task {await ray.perform {try await ray.authorize(); UIAccessibility.post(notification:.announcement,argument:L("rayban.allowed"))}}
-            }.disabled(!ray.registered || ray.busy)
-            .accessibilityHint(L("rayban.hint"))
-        }.navigationTitle(L("rayban.title")).task {
-            while !Task.isCancelled { ray.refresh();do { try await Task.sleep(for:.seconds(2)) } catch {return} }
+            if controls.showPermission {
+                Button(L("rayban.allow")) {
+                    Task { await ray.perform { try await ray.authorize() } }
+                }
+                .disabled(ray.busy)
+                .accessibilityHint(L("rayban.hint"))
+            } else if controls.showConfirmation {
+                Text(L("rayban.allowed"))
+                    .accessibilityFocused($permissionFocused)
+            }
+        }
+        .navigationTitle(L("rayban.title"))
+        .onChange(of: controls.showPermission) { wasVisible, visible in
+            if wasVisible && !visible && ray.cameraGranted == true { permissionFocused = true }
+        }
+        .task(id: scenePhase) {
+            guard scenePhase == .active else { return }
+            var checked = false
+            while !Task.isCancelled {
+                ray.refresh()
+                if !ray.registered { checked = false }
+                if ray.registered && !checked && !ray.busy {
+                    await ray.checkCamera()
+                    checked = ray.cameraGranted != nil || ray.cameraCheckFailed
+                }
+                do { try await Task.sleep(for: .seconds(2)) } catch { return }
+            }
         }
     }
 }

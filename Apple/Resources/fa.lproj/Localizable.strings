@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "منوی باز شده با دکمه را ویرایش کنید";
 "settings.call_command_edit" = "دستور ویرایش";
 "settings.call_command_add" = "دستور اضافه کنید";
+"settings.call_command_remove" = "حذف کنید";
 "settings.call_command_up" = "حرکت به بالا";
 "settings.call_command_down" = "به پایین حرکت کنید";
 "model_order" = "سفارش مدل";

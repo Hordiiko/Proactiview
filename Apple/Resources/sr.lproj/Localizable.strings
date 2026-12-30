@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Уредите мени отворен дугметом";
 "settings.call_command_edit" = "Уреди команду";
 "settings.call_command_add" = "Додај команду";
+"settings.call_command_remove" = "Избриши";
 "settings.call_command_up" = "Помери се горе";
 "settings.call_command_down" = "Помери се доле";
 "model_order" = "Редослед модела";

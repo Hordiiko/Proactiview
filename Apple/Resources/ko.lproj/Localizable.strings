@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "버튼으로 열리는 메뉴 편집";
 "settings.call_command_edit" = "편집 명령";
 "settings.call_command_add" = "명령 추가";
+"settings.call_command_remove" = "삭제";
 "settings.call_command_up" = "위로 이동";
 "settings.call_command_down" = "아래로 이동";
 "model_order" = "모델 주문";

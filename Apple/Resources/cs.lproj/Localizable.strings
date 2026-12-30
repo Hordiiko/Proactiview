@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Upravte nabídku otevřenou tlačítkem";
 "settings.call_command_edit" = "Upravit příkaz";
 "settings.call_command_add" = "Přidat příkaz";
+"settings.call_command_remove" = "Vymazat";
 "settings.call_command_up" = "Posuňte se nahoru";
 "settings.call_command_down" = "Posuňte se dolů";
 "model_order" = "Objednávka modelu";

@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "ခလုတ်ဖြင့်ဖွင့်ထားသော မီနူးကို တည်းဖြတ်ပါ။";
 "settings.call_command_edit" = "အမိန့်ကို တည်းဖြတ်ပါ။";
 "settings.call_command_add" = "အမိန့်ကိုထည့်ပါ။";
+"settings.call_command_remove" = "ဖျက်ပါ။";
 "settings.call_command_up" = "အပေါ်ကိုရွှေ့ပါ။";
 "settings.call_command_down" = "အောက်သို့ရွှေ့ပါ။";
 "model_order" = "မော်ဒယ်အော်ဒါ";

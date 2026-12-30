@@ -241,6 +241,7 @@
 "settings.call_menu_edit" = "Редактировать меню, открытое по кнопке";
 "settings.call_command_edit" = "Команда редактирования";
 "settings.call_command_add" = "Добавить команду";
+"settings.call_command_remove" = "Удалить";
 "settings.call_command_up" = "Вверх";
 "settings.call_command_down" = "Двигаться вниз";
 "model_order" = "Заказ модели";

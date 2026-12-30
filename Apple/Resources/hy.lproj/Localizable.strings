@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Խմբագրել կոճակով բացված ընտրացանկը";
 "settings.call_command_edit" = "Խմբագրել հրամանը";
 "settings.call_command_add" = "Ավելացնել հրաման";
+"settings.call_command_remove" = "Ջնջել";
 "settings.call_command_up" = "Շարժվեք վերև";
 "settings.call_command_down" = "Տեղափոխեք ներքև";
 "model_order" = "Մոդելի պատվեր";

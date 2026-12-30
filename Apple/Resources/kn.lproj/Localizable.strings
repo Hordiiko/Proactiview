@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "ಬಟನ್ ಮೂಲಕ ತೆರೆಯಲಾದ ಮೆನುವನ್ನು ಸಂಪಾದಿಸಿ";
 "settings.call_command_edit" = "ಆಜ್ಞೆಯನ್ನು ಸಂಪಾದಿಸಿ";
 "settings.call_command_add" = "ಆಜ್ಞೆಯನ್ನು ಸೇರಿಸಿ";
+"settings.call_command_remove" = "ಅಳಿಸಿ";
 "settings.call_command_up" = "ಮೇಲಕ್ಕೆ ಸರಿಸಿ";
 "settings.call_command_down" = "ಕೆಳಗೆ ಸರಿಸಿ";
 "model_order" = "ಮಾದರಿ ಆದೇಶ";

@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Sesa menu a button no bue no";
 "settings.call_command_edit" = "Edit ahyɛde no";
 "settings.call_command_add" = "Fa ahyɛde ka ho";
+"settings.call_command_remove" = "Pepa";
 "settings.call_command_up" = "Tu kɔ soro";
 "settings.call_command_down" = "Fa wo ho kɔ fam";
 "model_order" = "Model nhyehyɛe";

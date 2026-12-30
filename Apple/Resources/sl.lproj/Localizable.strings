@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Uredite meni, ki ga odpre gumb";
 "settings.call_command_edit" = "Uredi ukaz";
 "settings.call_command_add" = "Dodaj ukaz";
+"settings.call_command_remove" = "Izbriši";
 "settings.call_command_up" = "Premakni se navzgor";
 "settings.call_command_down" = "Premakni se navzdol";
 "model_order" = "Model naročila";

@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Менюи бо тугма кушодашударо таҳрир кунед";
 "settings.call_command_edit" = "Фармони таҳрир";
 "settings.call_command_add" = "Илова кардани фармон";
+"settings.call_command_remove" = "Нобуд кунед";
 "settings.call_command_up" = "Ба боло ҳаракат кунед";
 "settings.call_command_down" = "Ба поён ҳаракат кунед";
 "model_order" = "Тартиби намунавӣ";

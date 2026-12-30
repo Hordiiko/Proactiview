@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "பொத்தானால் திறக்கப்பட்ட மெனுவைத் திருத்தவும்";
 "settings.call_command_edit" = "கட்டளையைத் திருத்தவும்";
 "settings.call_command_add" = "கட்டளையைச் சேர்க்கவும்";
+"settings.call_command_remove" = "நீக்கு";
 "settings.call_command_up" = "மேலே செல்லவும்";
 "settings.call_command_down" = "கீழே நகர்த்தவும்";
 "model_order" = "மாதிரி வரிசை";

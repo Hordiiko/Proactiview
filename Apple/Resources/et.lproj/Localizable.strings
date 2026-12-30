@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Redigeerige nupuga avatud menüüd";
 "settings.call_command_edit" = "Redigeerimise käsk";
 "settings.call_command_add" = "Lisa käsk";
+"settings.call_command_remove" = "Kustuta";
 "settings.call_command_up" = "Liigu üles";
 "settings.call_command_down" = "Liigu alla";
 "model_order" = "Mudeli tellimus";

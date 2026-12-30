@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Товчлуураар нээгдсэн цэсийг засна уу";
 "settings.call_command_edit" = "Засварлах команд";
 "settings.call_command_add" = "Команд нэмэх";
+"settings.call_command_remove" = "Устгах";
 "settings.call_command_up" = "Дээш хөдөл";
 "settings.call_command_down" = "Доош хөдөл";
 "model_order" = "Загвар захиалга";

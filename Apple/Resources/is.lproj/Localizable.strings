@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Breyttu valmyndinni sem opnuð er með hnappinum";
 "settings.call_command_edit" = "Breyta skipun";
 "settings.call_command_add" = "Bæta við skipun";
+"settings.call_command_remove" = "Eyða";
 "settings.call_command_up" = "Færðu þig upp";
 "settings.call_command_down" = "Færðu þig niður";
 "model_order" = "Fyrirmyndarpöntun";

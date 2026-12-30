@@ -17,8 +17,12 @@ final class PortableArchiveTests: XCTestCase {
     #endif
 
     func testExtraCallCommandsAreOptionalAndSurviveSettingsRoundTrip() throws {
-        let optional: [CallControlCommand] = [.microphone, .camera, .lens, .transcript, .end]
+        let optional: [CallControlCommand] = [.microphone, .camera, .lens, .end]
         var settings = AppSettings()
+        XCTAssertTrue(settings.callControlListsLinked)
+        XCTAssertEqual(settings.callControlMenuCommands.last, .transcript)
+        XCTAssertEqual(settings.callControlAccessibilityCommands, settings.callControlMenuCommands)
+        XCTAssertEqual(settings.callControlActionCommands.last, .transcript)
         for command in optional {
             XCTAssertTrue(CallControlCommand.platformCommands.contains(command))
             XCTAssertFalse(settings.callControlMenuCommands.contains(command))
@@ -30,6 +34,25 @@ final class PortableArchiveTests: XCTestCase {
         let decoded = try JSONDecoder().decode(AppSettings.self, from: JSONEncoder().encode(settings))
         XCTAssertEqual(decoded.callControlMenuCommands, optional)
         XCTAssertEqual(decoded.callControlActionCommands, [.microphone, .end])
+        XCTAssertFalse(decoded.hasTranscriptControl)
+    }
+
+    func testTranskrypcjaTrafiaDoStarszychUkladowTylkoRaz() throws {
+        let json = Data(#"{"callControlListsLinked":false,"callControlMenuCommands":["model","photo"],"callControlActionCommands":["transcript","microphone","transcript"]}"#.utf8)
+        var settings = try JSONDecoder().decode(AppSettings.self, from: json)
+        XCTAssertEqual(settings.callControlMenuCommands, [.model, .photo, .transcript])
+        XCTAssertEqual(settings.callControlAccessibilityCommands, [.transcript, .microphone])
+        settings.callControlMenuCommands.removeLast()
+        let saved = try JSONEncoder().encode(settings)
+        var restored = try JSONDecoder().decode(AppSettings.self, from: saved)
+        XCTAssertEqual(restored.callControlMenuCommands, [.model, .photo])
+        XCTAssertTrue(restored.hasTranscriptControl)
+        restored.callControlListsLinked = true
+        XCTAssertFalse(restored.hasTranscriptControl)
+        let other = Data(#"{"callControlMenuCommands":["transcript","photo"],"callControlActionCommands":[]}"#.utf8)
+        let linked = try JSONDecoder().decode(AppSettings.self, from: other)
+        XCTAssertEqual(linked.callControlAccessibilityCommands, [.transcript, .photo])
+        XCTAssertEqual(linked.callControlActionCommands, [.transcript])
     }
 
     func testLegacySystemInstructionIsKeptForBothProviders() throws {

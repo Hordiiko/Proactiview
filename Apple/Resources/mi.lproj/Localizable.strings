@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Whakatikahia te tahua i whakatuwherahia e te paatene";
 "settings.call_command_edit" = "Whakatika whakahau";
 "settings.call_command_add" = "Tāpiri whakahau";
+"settings.call_command_remove" = "Mukua";
 "settings.call_command_up" = "Neke ki runga";
 "settings.call_command_down" = "Nuku ki raro";
 "model_order" = "Tauira tauira";

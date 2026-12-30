@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "A gombbal megnyitott menü szerkesztése";
 "settings.call_command_edit" = "Szerkesztési parancs";
 "settings.call_command_add" = "Parancs hozzáadása";
+"settings.call_command_remove" = "Töröl";
 "settings.call_command_up" = "Lépj felfelé";
 "settings.call_command_down" = "Mozgás lefelé";
 "model_order" = "Modellrendelés";

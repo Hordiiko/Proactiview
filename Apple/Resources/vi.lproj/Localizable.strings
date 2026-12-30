@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Chỉnh sửa menu mở bằng nút";
 "settings.call_command_edit" = "Chỉnh sửa lệnh";
 "settings.call_command_add" = "Thêm lệnh";
+"settings.call_command_remove" = "Xóa bỏ";
 "settings.call_command_up" = "Di chuyển lên";
 "settings.call_command_down" = "Di chuyển xuống";
 "model_order" = "Thứ tự mẫu";

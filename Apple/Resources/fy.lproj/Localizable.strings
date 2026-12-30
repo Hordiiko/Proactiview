@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Bewurkje it menu iepene troch de knop";
 "settings.call_command_edit" = "Kommando bewurkje";
 "settings.call_command_add" = "Foegje kommando ta";
+"settings.call_command_remove" = "Wiskje";
 "settings.call_command_up" = "Gean omheech";
 "settings.call_command_down" = "Nei ûnderen";
 "model_order" = "Model oarder";

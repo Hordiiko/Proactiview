@@ -53,6 +53,16 @@ final class AccessibilityAuditTests: XCTestCase {
             "pl_PL"
         ]
 #if targetEnvironment(simulator)
+        if name.contains("testKameraOkularowWTrakcieRozmowy") {
+            app.launchArguments += ["-UITestLocalCall", "-UITestGlassesVideo"]
+            app.launch()
+            return
+        }
+        if name.contains("testKonfiguracjaOkularowNaOsobnymEkranie") {
+            app.launchArguments += ["-UITestLocalCall", "-UITestMeta"]
+            app.launch()
+            return
+        }
         let localTests = ["testZakladkiPodczasRozmowy", "testPoradnikSkrotow", "testDodatkowePoleceniaRozmowy"]
         if localTests.contains(where: { name.contains($0) }) {
             app.launchArguments.append("-UITestLocalCall")
@@ -75,16 +85,67 @@ final class AccessibilityAuditTests: XCTestCase {
     func testKonfiguracjaOkularowNaOsobnymEkranie() throws {
         app.buttons["Ustawienia"].tap()
         let link = app.buttons["Konfiguracja połączenia z okularami Meta"]
+        #if targetEnvironment(simulator)
+        XCTAssertTrue(link.waitForExistence(timeout: 3))
+        #else
         try XCTSkipUnless(link.waitForExistence(timeout: 3), "Ten wariant nie ma konfiguracji Meta.")
+        #endif
         let allow = app.buttons["Zezwól na dostęp do kamery okularów"]
         XCTAssertFalse(allow.exists)
         link.tap()
-        XCTAssertTrue(allow.waitForExistence(timeout: 4))
-        XCTAssertTrue(app.buttons["Połącz z Meta"].exists || app.buttons["Rozłącz z Meta"].exists)
+        let connect = app.buttons["Połącz z Meta"]
+        let disconnect = app.buttons["Rozłącz z Meta"]
+        let instructions = app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", "Sparuj okulary")).firstMatch
+        #if targetEnvironment(simulator)
+        XCTAssertTrue(connect.waitForExistence(timeout: 4))
+        XCTAssertTrue(instructions.exists)
+        XCTAssertFalse(allow.exists)
+        connect.tap()
+        XCTAssertTrue(allow.waitForExistence(timeout: 3))
+        XCTAssertFalse(instructions.exists)
+        allow.tap()
+        XCTAssertTrue(app.staticTexts["Przyznano dostęp do kamery okularów."].waitForExistence(timeout: 3))
+        XCTAssertFalse(allow.exists)
+        XCTAssertFalse(instructions.exists)
+        XCTAssertTrue(disconnect.exists)
+        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertTrue(link.waitForExistence(timeout: 3))
+        link.tap()
+        XCTAssertTrue(disconnect.waitForExistence(timeout: 3))
+        XCTAssertFalse(allow.exists)
+        disconnect.tap()
+        XCTAssertTrue(instructions.waitForExistence(timeout: 3))
+        XCTAssertFalse(allow.exists)
+        #else
+        XCTAssertTrue(connect.waitForExistence(timeout: 3) || disconnect.exists)
+        if connect.exists { XCTAssertFalse(allow.exists) }
+        #endif
         app.navigationBars.buttons.firstMatch.tap()
         XCTAssertTrue(link.waitForExistence(timeout: 3))
         XCTAssertFalse(allow.exists)
     }
+
+    #if targetEnvironment(simulator)
+    func testKameraOkularowWTrakcieRozmowy() {
+        app.buttons["Rozpocznij rozmowę"].tap()
+        let source = app.descendants(matching: .any)["Kamera okularów Ray-Ban"].firstMatch
+        let front = app.switches["Przełącz na aparat przedni"]
+        let rear = app.switches["Przełącz na aparat tylny"]
+        let camera = app.buttons["Kamera"]
+        XCTAssertTrue(source.waitForExistence(timeout: 4))
+        XCTAssertFalse(app.buttons["Kamera okularów Ray-Ban"].exists)
+        XCTAssertFalse(app.switches["Kamera okularów Ray-Ban"].exists)
+        XCTAssertFalse(front.exists || rear.exists)
+        XCTAssertTrue(camera.isEnabled)
+        XCTAssertEqual(camera.value as? String, "Włączona")
+        camera.tap()
+        XCTAssertTrue(front.waitForExistence(timeout: 3))
+        XCTAssertFalse(source.exists)
+        camera.tap()
+        XCTAssertTrue(front.isEnabled)
+        XCTAssertFalse(source.exists)
+    }
+    #endif
 
     func testGlowneEkranyMajaDostepneKontrolki() throws {
         let start = app.buttons["Rozpocznij rozmowę"]
@@ -299,13 +360,23 @@ final class AccessibilityAuditTests: XCTestCase {
         XCTAssertTrue(reveal(linked))
         XCTAssertEqual(linked.value as? String, "1")
         linked.coordinate(withNormalizedOffset: CGVector(dx: 0.92, dy: 0.5)).tap()
-        let titles = ["Przełącz mikrofon", "Przełącz kamerę", "Zmień aparat", "Pokaż transkrypcję na żywo", "Zakończ rozmowę"]
+        let transcript = "Pokaż transkrypcję na żywo"
+        let titles = [transcript, "Przełącz mikrofon", "Przełącz kamerę", "Zmień aparat", "Zakończ rozmowę"]
         for editor in ["Edytuj czynności czytnika ekranu", "Edytuj menu dostępne po kliknięciu w przycisk"] {
             let go = app.buttons[editor]
             XCTAssertTrue(reveal(go))
             go.tap()
             let add = app.buttons["Dodaj polecenie"]
             XCTAssertTrue(reveal(add, attempts: 3))
+            let assigned = app.buttons[transcript]
+            XCTAssertTrue(assigned.waitForExistence(timeout: 3))
+            XCTAssertEqual(app.buttons.matching(identifier: transcript).count, 1)
+            assigned.tap()
+            let remove = app.buttons["Usuń"]
+            XCTAssertTrue(remove.waitForExistence(timeout: 3))
+            XCTAssertFalse(app.buttons["Usuń rozmowę"].exists)
+            remove.tap()
+            XCTAssertTrue(assigned.waitForNonExistence(timeout: 3))
             for title in titles {
                 XCTAssertFalse(app.buttons[title].exists)
                 add.tap()
@@ -333,9 +404,24 @@ final class AccessibilityAuditTests: XCTestCase {
         let tabs = app.switches["Pokazuj zakładki podczas rozmowy"]
         start.tap()
         XCTAssertTrue(end.waitForExistence(timeout: 5))
-        let more = app.descendants(matching: .any)["Więcej opcji sterowania rozmową"].firstMatch
+        let more = app.buttons["Więcej opcji sterowania rozmową"]
         XCTAssertTrue(more.waitForExistence(timeout: 3))
-        XCTAssertLessThan(show.frame.midY, more.frame.midY)
+        XCTAssertFalse(show.exists || hide.exists)
+        more.tap()
+        XCTAssertTrue(show.waitForExistence(timeout: 3))
+        XCTAssertEqual(app.buttons.matching(identifier: show.label).count, 1)
+        show.tap()
+        XCTAssertTrue(hide.waitForExistence(timeout: 3))
+        let empty = app.staticTexts["Transkrypt pojawi się podczas rozmowy"]
+        XCTAssertTrue(empty.waitForExistence(timeout: 3))
+        more.tap()
+        XCTAssertTrue(hide.waitForNonExistence(timeout: 3))
+        XCTAssertTrue(empty.exists)
+        more.tap()
+        XCTAssertTrue(hide.waitForExistence(timeout: 3))
+        hide.tap()
+        XCTAssertTrue(show.waitForExistence(timeout: 3))
+        XCTAssertTrue(empty.waitForNonExistence(timeout: 3))
         XCTAssertFalse(home.exists)
         XCTAssertFalse(settings.exists)
         end.tap()
@@ -352,6 +438,9 @@ final class AccessibilityAuditTests: XCTestCase {
         XCTAssertEqual(microphone.value as? String, "Włączony")
         microphone.tap()
         camera.tap()
+        XCTAssertFalse(show.exists)
+        more.tap()
+        XCTAssertTrue(show.waitForExistence(timeout: 3))
         show.tap()
         settings.tap()
         let configuration = app.buttons["Konfiguracja modeli i kluczy API"]
@@ -389,7 +478,7 @@ final class AccessibilityAuditTests: XCTestCase {
         XCTAssertEqual(microphone.value as? String, "Włączony")
         XCTAssertFalse(start.exists)
         XCTAssertEqual(app.buttons.matching(identifier: "Zakończ rozmowę").count, 1)
-        app.buttons["Więcej opcji sterowania rozmową"].tap()
+        XCTAssertTrue(more.exists)
         XCTAssertTrue(echo.waitForExistence(timeout: 3))
         XCTAssertEqual(echo.value as? String, changed)
         settings.tap()
@@ -414,7 +503,9 @@ final class AccessibilityAuditTests: XCTestCase {
         resume.tap()
         XCTAssertTrue(end.waitForExistence(timeout: 3))
         XCTAssertTrue(home.isSelected)
-        XCTAssertTrue(show.exists)
+        XCTAssertFalse(show.exists || hide.exists)
+        more.tap()
+        XCTAssertTrue(show.waitForExistence(timeout: 3))
         settings.tap()
         XCTAssertTrue(configuration.waitForExistence(timeout: 3))
         XCTAssertTrue(reveal(tabs))

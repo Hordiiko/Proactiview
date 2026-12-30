@@ -8,6 +8,62 @@ import java.util.List;
 import org.junit.Test;
 
 public final class CallInterruptionsTest {
+    @Test public void transkrypcjaDomyslnieWMenuIDzialaniachBezDuplikatow() {
+        var defaults = List.of("photo", "flashlight", "screen", "message", "model", "echo", "transcript");
+        assertEquals(defaults, MainActivity.parseCallCommands(null, false));
+        assertEquals(defaults, MainActivity.parseCallCommands("photo,flashlight,screen,message,model,echo", true));
+        assertEquals(List.of("model", "transcript", "photo"),
+                MainActivity.parseCallCommands("model,transcript,photo,transcript", true));
+        assertEquals(List.of("transcript"), MainActivity.parseCallCommands("", true));
+    }
+
+    @Test public void usunietePolecenieTranskrypcjiNieWracaPoZapisie() {
+        var menu = MainActivity.parseCallCommands("photo,model", true);
+        var actions = MainActivity.parseCallCommands("transcript,microphone", true);
+        assertTrue(menu.remove("transcript"));
+        assertEquals(List.of("photo", "model"), MainActivity.parseCallCommands(String.join(",", menu), false));
+        assertEquals(List.of("transcript", "microphone"), MainActivity.parseCallCommands(String.join(",", actions), false));
+        assertTrue(MainActivity.parseCallCommands("", false).isEmpty());
+    }
+
+    @Test public void konfiguracjaOkularowPokazujeTylkoPotrzebneKroki() {
+        for (Boolean granted : new Boolean[]{null, false, true}) {
+            var disconnected = new MainActivity.GlassesControls(false, granted);
+            assertTrue(disconnected.showInstructions());
+            assertFalse(disconnected.showPermission());
+            assertFalse(disconnected.showConfirmation());
+            var linked = new MainActivity.GlassesControls(true, granted);
+            assertFalse(linked.showInstructions());
+            assertEquals(Boolean.FALSE.equals(granted), linked.showPermission());
+            assertEquals(Boolean.TRUE.equals(granted), linked.showConfirmation());
+        }
+    }
+
+    @Test public void wznowieniePoZmianieGlosuMaJedenSygnalTakzePoWycofaniuZmiany() {
+        var cue = new CallSounds.ReadyCue();
+        assertNull(cue.take(false, true, true));
+        assertEquals(CallSounds.Cue.CONNECT, cue.take(true, true, true));
+        assertNull(cue.take(true, true, true));
+        for (boolean microphone : new boolean[]{true, false}) {
+            cue.expectResume();
+            cue.expectResume();
+            assertNull(cue.take(false, microphone, false));
+            if (microphone) assertNull(cue.take(true, true, false));
+            assertEquals(CallSounds.Cue.SHAKE_ON, cue.take(true, microphone, microphone));
+            assertNull(cue.take(true, true, true));
+        }
+        cue.expectConnection();
+        assertEquals(CallSounds.Cue.CONNECT, cue.take(true, true, true));
+    }
+
+    @Test public void pierwszeWznowieniePrzedGotowosciaMikrofonuZastepujeSygnalStartu() {
+        var cue = new CallSounds.ReadyCue();
+        assertNull(cue.take(true, true, false));
+        cue.expectResume();
+        assertEquals(CallSounds.Cue.SHAKE_ON, cue.take(true, true, true));
+        assertNull(cue.take(true, true, true));
+    }
+
     @Test public void gestMozeZdjacTylkoPauzeZakladki() {
         var state = new CallInterruptions();
         assertTrue(state.first(TAB, false));

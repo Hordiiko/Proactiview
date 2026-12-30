@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Fetola lenane le butsoeng ka konopo";
 "settings.call_command_edit" = "Fetola taelo";
 "settings.call_command_add" = "Kenya taelo";
+"settings.call_command_remove" = "Phumula";
 "settings.call_command_up" = "Suthela holimo";
 "settings.call_command_down" = "Suthela fatshe";
 "model_order" = "Taelo ea mohlala";

@@ -229,6 +229,7 @@
 "settings.call_menu_edit" = "Edytuj menu dostępne po kliknięciu w przycisk";
 "settings.call_command_edit" = "Edytuj polecenie";
 "settings.call_command_add" = "Dodaj polecenie";
+"settings.call_command_remove" = "Usuń";
 "settings.call_command_up" = "Przenieś w górę";
 "settings.call_command_down" = "Przenieś w dół";
 "call.send_shortcut_message" = "Wyślij przygotowaną wiadomość";

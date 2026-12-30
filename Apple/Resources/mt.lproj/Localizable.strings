@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Editja l-menu miftuħ mill-buttuna";
 "settings.call_command_edit" = "Editja kmand";
 "settings.call_command_add" = "Żid kmand";
+"settings.call_command_remove" = "Ħassar";
 "settings.call_command_up" = "Nimxu 'l fuq";
 "settings.call_command_down" = "Nimxu 'l isfel";
 "model_order" = "Mudell ta' ordni";

@@ -5,6 +5,26 @@ import WebKit
 
 final class LiveMediaTests: XCTestCase {
     @MainActor
+    func testOdswiezenieUstawienOdtwarzaTylkoWznowienie() throws {
+        for microphone in [true, false] {
+            var cue = CallSoundPlayer.ReadyCue(refreshingOptions: true)
+            XCTAssertEqual(cue.take(suspended: false, microphoneEnabled: microphone), .shakeon)
+            XCTAssertNil(cue.take(suspended: false, microphoneEnabled: true))
+        }
+        var paused = CallSoundPlayer.ReadyCue(refreshingOptions: true)
+        XCTAssertNil(paused.take(suspended: true, microphoneEnabled: true))
+        XCTAssertNil(paused.take(suspended: false, microphoneEnabled: true))
+        var start = CallSoundPlayer.ReadyCue(refreshingOptions: false)
+        XCTAssertEqual(start.take(suspended: false, microphoneEnabled: true), .connect)
+        XCTAssertNil(start.take(suspended: false, microphoneEnabled: true))
+        for name in ["shakeon", "shakeoff", "connect"] {
+            let url = try XCTUnwrap(Bundle.main.url(forResource: name, withExtension: "caf", subdirectory: "Sounds")
+                                    ?? Bundle.main.url(forResource: name, withExtension: "caf"))
+            XCTAssertGreaterThan(try AVAudioFile(forReading: url).length, 0)
+        }
+    }
+
+    @MainActor
     func testDwaGestyPozaRozmowaIPowrotPoRecznejPauzie() async {
         let model = AppModel(transport: GeminiLiveTransport())
         model.callState = .connected
@@ -85,6 +105,8 @@ final class LiveMediaTests: XCTestCase {
                 let root = try XCTUnwrap(JSONSerialization.jsonObject(with: DuplexProtocol.setup(config)) as? [String: Any])
                 let tools = try XCTUnwrap(root["tools"] as? [[String: Any]])
                 XCTAssertEqual(tools.contains { $0["type"] as? String == "google_search" }, expected)
+                let instructions = try XCTUnwrap(root["system_instruction"] as? String)
+                XCTAssertEqual(instructions.contains("google_search"), expected)
                 XCTAssertFalse(tools.contains { $0["name"] as? String == "search_web" })
                 XCTAssertEqual((root["generation_config"] as? [String: Any])?["thinking_level"] as? String, "low")
             }

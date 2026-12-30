@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Düğmeyle açılan menüyü düzenleyin";
 "settings.call_command_edit" = "Komutu düzenle";
 "settings.call_command_add" = "Komut ekle";
+"settings.call_command_remove" = "Silmek";
 "settings.call_command_up" = "Yukarı taşı";
 "settings.call_command_down" = "Aşağı taşı";
 "model_order" = "Model sırası";

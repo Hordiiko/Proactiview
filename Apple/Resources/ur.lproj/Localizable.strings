@@ -241,6 +241,7 @@
 "settings.call_menu_edit" = "بٹن کے ذریعہ کھولے گئے مینو میں ترمیم کریں۔";
 "settings.call_command_edit" = "کمانڈ میں ترمیم کریں۔";
 "settings.call_command_add" = "کمانڈ شامل کریں۔";
+"settings.call_command_remove" = "حذف کریں";
 "settings.call_command_up" = "اوپر بڑھیں۔";
 "settings.call_command_down" = "نیچے کی طرف بڑھیں۔";
 "model_order" = "ماڈل آرڈر";

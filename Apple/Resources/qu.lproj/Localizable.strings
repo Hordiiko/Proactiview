@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Chay ñit’inawan kichasqa menú nisqapi allichay";
 "settings.call_command_edit" = "Llamk'apuy kamachiy";
 "settings.call_command_add" = "Kamachiyta yapay";
+"settings.call_command_remove" = "Chinkachiy";
 "settings.call_command_up" = "Wichayman kuyuy";
 "settings.call_command_down" = "Urayman kuyuy";
 "model_order" = "Orden modelo nisqa";

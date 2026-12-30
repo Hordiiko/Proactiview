@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Wysig die spyskaart wat deur die knoppie oopgemaak word";
 "settings.call_command_edit" = "Wysig opdrag";
 "settings.call_command_add" = "Voeg opdrag by";
+"settings.call_command_remove" = "Vee uit";
 "settings.call_command_up" = "Beweeg op";
 "settings.call_command_down" = "Beweeg af";
 "model_order" = "Model bestelling";

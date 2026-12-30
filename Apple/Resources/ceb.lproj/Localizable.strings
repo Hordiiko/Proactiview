@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "I-edit ang menu nga giablihan sa buton";
 "settings.call_command_edit" = "I-edit ang sugo";
 "settings.call_command_add" = "Idugang ang sugo";
+"settings.call_command_remove" = "Pagtangtang";
 "settings.call_command_up" = "Pagtaas";
 "settings.call_command_down" = "Lihok paubos";
 "model_order" = "Pag-order sa modelo";

@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "ערוך את התפריט שנפתח על ידי הכפתור";
 "settings.call_command_edit" = "ערוך פקודה";
 "settings.call_command_add" = "הוסף פקודה";
+"settings.call_command_remove" = "לִמְחוֹק";
 "settings.call_command_up" = "לזוז למעלה";
 "settings.call_command_down" = "לזוז למטה";
 "model_order" = "הזמנת דגם";

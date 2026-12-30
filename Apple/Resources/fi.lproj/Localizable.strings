@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Muokkaa painikkeella avattua valikkoa";
 "settings.call_command_edit" = "Muokkaa komentoa";
 "settings.call_command_add" = "Lisää komento";
+"settings.call_command_remove" = "Poistaa";
 "settings.call_command_up" = "Siirrä ylös";
 "settings.call_command_down" = "Siirry alas";
 "model_order" = "Mallin tilaus";

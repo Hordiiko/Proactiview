@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Bewerk het menu dat met de knop wordt geopend";
 "settings.call_command_edit" = "Opdracht bewerken";
 "settings.call_command_add" = "Commando toevoegen";
+"settings.call_command_remove" = "Verwijderen";
 "settings.call_command_up" = "Ga omhoog";
 "settings.call_command_down" = "Ga naar beneden";
 "model_order" = "Modelbestelling";

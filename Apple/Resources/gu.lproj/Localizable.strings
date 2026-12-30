@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "બટન દ્વારા ખોલવામાં આવેલ મેનૂમાં ફેરફાર કરો";
 "settings.call_command_edit" = "આદેશ સંપાદિત કરો";
 "settings.call_command_add" = "આદેશ ઉમેરો";
+"settings.call_command_remove" = "કાઢી નાખો";
 "settings.call_command_up" = "ઉપર ખસેડો";
 "settings.call_command_down" = "નીચે ખસેડો";
 "model_order" = "મોડલ ઓર્ડર";

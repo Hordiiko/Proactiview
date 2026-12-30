@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "بٽڻ سان کوليو مينيو کي تبديل ڪريو";
 "settings.call_command_edit" = "حڪم تبديل ڪريو";
 "settings.call_command_add" = "حڪم شامل ڪريو";
+"settings.call_command_remove" = "حذف ڪريو";
 "settings.call_command_up" = "مٿي چڙهڻ";
 "settings.call_command_down" = "ھيٺ لھي وڃو";
 "model_order" = "ماڊل آرڊر";

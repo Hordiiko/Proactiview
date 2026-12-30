@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Rediģējiet ar pogu atvērto izvēlni";
 "settings.call_command_edit" = "Rediģēšanas komanda";
 "settings.call_command_add" = "Pievienot komandu";
+"settings.call_command_remove" = "Dzēst";
 "settings.call_command_up" = "Pārvietojieties uz augšu";
 "settings.call_command_down" = "Pārvietojieties uz leju";
 "model_order" = "Modeļa pasūtījums";

@@ -241,6 +241,7 @@
 "settings.call_menu_edit" = "ボタンで開いたメニューを編集します";
 "settings.call_command_edit" = "編集コマンド";
 "settings.call_command_add" = "コマンドの追加";
+"settings.call_command_remove" = "削除";
 "settings.call_command_up" = "上に移動";
 "settings.call_command_down" = "下に移動";
 "model_order" = "モデルオーダー";

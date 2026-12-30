@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "កែសម្រួលម៉ឺនុយដែលបើកដោយប៊ូតុង";
 "settings.call_command_edit" = "កែសម្រួលពាក្យបញ្ជា";
 "settings.call_command_add" = "បន្ថែមពាក្យបញ្ជា";
+"settings.call_command_remove" = "លុប";
 "settings.call_command_up" = "ផ្លាស់ទីឡើងលើ";
 "settings.call_command_down" = "ផ្លាស់ទីចុះក្រោម";
 "model_order" = "លំដាប់គំរូ";

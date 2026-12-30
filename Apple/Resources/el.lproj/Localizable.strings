@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Επεξεργαστείτε το μενού που ανοίγει με το κουμπί";
 "settings.call_command_edit" = "Εντολή επεξεργασίας";
 "settings.call_command_add" = "Προσθήκη εντολής";
+"settings.call_command_remove" = "Διαγράφω";
 "settings.call_command_up" = "Μετακινηθείτε προς τα πάνω";
 "settings.call_command_down" = "Μετακίνηση προς τα κάτω";
 "model_order" = "Παραγγελία μοντέλου";

@@ -1,5 +1,6 @@
 using System.IO;
 using System.Reflection;
+using System.Text.Json;
 using System.Windows;
 using System.Windows.Automation;
 using System.Windows.Automation.Peers;
@@ -12,6 +13,19 @@ namespace Proactiview.Tests;
 
 public sealed class CallControlsTests
 {
+    [Theory]
+    [InlineData(true)]
+    [InlineData(false)]
+    public void DuplexDodajeWyszukiwanieIInstrukcjeTylkoPoWlaczeniu(bool enabled)
+    {
+        var session = new DuplexLive("", "", [], enabled);
+        var setup = JsonSerializer.SerializeToElement(session.Setup());
+        var tools = setup.GetProperty("tools").EnumerateArray().ToArray();
+        Assert.Equal(enabled, tools.Any(tool => tool.GetProperty("type").GetString() == "google_search"));
+        Assert.Equal(enabled, setup.GetProperty("system_instruction").GetString()!.Contains("google_search"));
+        Assert.Equal("low", setup.GetProperty("generation_config").GetProperty("thinking_level").GetString());
+    }
+
     // Testujemy drzewo WPF w pamięci, bez Show, uruchamiania rozmowy lub edytora poczty.
     [Fact]
     public Task AccessibleActionsAndPrivateSessionOnAllModels()

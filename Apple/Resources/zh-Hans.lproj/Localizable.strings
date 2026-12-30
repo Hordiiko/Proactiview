@@ -241,6 +241,7 @@
 "settings.call_menu_edit" = "编辑按钮打开的菜单";
 "settings.call_command_edit" = "编辑命令";
 "settings.call_command_add" = "添加命令";
+"settings.call_command_remove" = "删除";
 "settings.call_command_up" = "向上移动";
 "settings.call_command_down" = "下移";
 "model_order" = "型号订购";

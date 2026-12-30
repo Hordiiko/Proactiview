@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "बटन द्वारा खोलिएको मेनु सम्पादन गर्नुहोस्";
 "settings.call_command_edit" = "आदेश सम्पादन गर्नुहोस्";
 "settings.call_command_add" = "आदेश थप्नुहोस्";
+"settings.call_command_remove" = "मेट्नुहोस्";
 "settings.call_command_up" = "माथि सार्नुहोस्";
 "settings.call_command_down" = "तल सार्नुहोस्";
 "model_order" = "मोडेल अर्डर";

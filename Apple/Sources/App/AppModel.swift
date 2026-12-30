@@ -91,7 +91,8 @@ final class AppModel: ObservableObject {
     private var continuedConversationID: UUID?
     private var diagnosticAudioPacketCount = 0
     private var preConnectionResponseAudio: [Data] = []
-    private var connectionCuePlayed = false
+    private var readyCue = CallSoundPlayer.ReadyCue(refreshingOptions: false)
+    private var connectionCuePlayed: Bool { readyCue.pending == nil }
     private var responsePlaybackActive = false
     private var echoMonitor = EchoMonitor()
     private var voicePreviewPlayer: AVAudioPlayer?
@@ -258,7 +259,7 @@ final class AppModel: ObservableObject {
             self.updateAudioCapture()
             self.log.record(reason == .otherTab ? .tabResume : .phoneResume)
             guard !self.isShakePaused else { return }
-            if reason == .otherTab { self.callSounds.play(.shakeon) }
+            if reason == .otherTab { self.signalResume() }
             if !self.awayFromCall && (self.restoreScreenAfterPause || self.restoreScreenOnConnect) {
                 self.restoreScreenOnConnect = false
                 await self.toggleScreenSharing(playSound: false)
@@ -350,6 +351,9 @@ final class AppModel: ObservableObject {
         AppLocalization.setLanguage(newSettings.languageCode)
         let echoChanged = settings.echoProtection != newSettings.echoProtection
         settings = newSettings
+        if isTranscriptVisible && !newSettings.hasTranscriptControl {
+            isTranscriptVisible = false
+        }
         if isCallActive && echoChanged {
             setCallEchoProtection(newSettings.echoProtection)
         }
@@ -645,6 +649,10 @@ final class AppModel: ObservableObject {
         // Test nawigacji bez kluczy, mikrofonu, kamery i połączenia z dostawcą.
         if ProcessInfo.processInfo.arguments.contains("-UITestLocalCall") {
             savesHistory = false
+            if ProcessInfo.processInfo.arguments.contains("-UITestGlassesVideo") {
+                usingRayBan = true
+                isCameraEnabled = true
+            }
             callState = .connected
             return true
         }
@@ -653,7 +661,7 @@ final class AppModel: ObservableObject {
         firstResponseStart = nil
         sentAudio = false
         droppedMedia.removeAll()
-        connectionCuePlayed = false
+        readyCue = CallSoundPlayer.ReadyCue(refreshingOptions: refreshingOptions)
         preConnectionResponseAudio.removeAll(keepingCapacity: true)
         callSounds.cancelPendingConnectionCue()
         diagnostic("start rozmowy")
@@ -1048,7 +1056,7 @@ final class AppModel: ObservableObject {
             #endif
             if restore.light, isCameraEnabled { try? await setLight(enabled: true) }
             AccessibilityAnnouncer.announce(L("call.media_resumed"))
-            callSounds.play(.shakeon)
+            signalResume()
             return
         }
 
@@ -1101,6 +1109,12 @@ final class AppModel: ObservableObject {
         guard !isShakePaused, !isMediaSuspended else { return }
         if !sessionReady {
             isCameraRequestedEnabled.toggle()
+            #if DEBUG && targetEnvironment(simulator)
+            if ProcessInfo.processInfo.arguments.contains("-UITestGlassesVideo") {
+                usingRayBan = false
+                isCameraEnabled = isCameraRequestedEnabled
+            }
+            #endif
             return
         }
         #if os(macOS) || os(iOS)
@@ -1246,6 +1260,8 @@ final class AppModel: ObservableObject {
         let id=videoID
         #if os(iOS)
         let useGlasses = RayBan.shared.enabled
+        // Selekcja okularów może już działać podczas uruchamiania aparatu telefonu.
+        if useGlasses { RayBan.shared.refresh() }
         var phoneError: Error?
         do {
             guard AVCaptureDevice.authorizationStatus(for: .video) == .authorized else {
@@ -1268,11 +1284,19 @@ final class AppModel: ObservableObject {
         #endif
         #if os(iOS)
         monitor=Task { [weak self] in
-            await RayBan.shared.watch(fps: self?.glassesFPS ?? 7) { [weak self] data in
+            await RayBan.shared.watch(fps: self?.glassesFPS ?? 7, onAvailable: { [weak self] in
+                guard let self, self.videoID == id, self.cameraWanted, !self.usingRayBan else { return }
+                // Dostępne okulary nie muszą jeszcze przesyłać obrazu.
+                AccessibilityAnnouncer.announce(L("rayban.ready"))
+            }) { [weak self] data in
                 guard let self, self.videoID==id, self.cameraWanted else {return}
                 if let data {
                     if !self.usingRayBan {
                         self.fallbackTask?.cancel(); self.fallbackTask=nil
+                        self.usingRayBan = true
+                        self.isLightEnabled = false
+                        AccessibilityAnnouncer.announce(L("rayban.active"))
+                        self.camera.stop()
                         let audioSession = AVAudioSession.sharedInstance()
                         if !audioSession.currentRoute.inputs.contains(where: { $0.portType == .bluetoothHFP }),
                            let input = audioSession.availableInputs?.first(where: {
@@ -1282,8 +1306,6 @@ final class AppModel: ObservableObject {
                                 self.preferredRayBanInput = input.uid
                             }
                         }
-                        self.usingRayBan=true;self.camera.stop();self.isLightEnabled=false
-                        UIAccessibility.post(notification:.announcement,argument:L("rayban.active"))
                     }
                     self.glassesPhoto=(data,Date());self.forwardVideo(data,id:id,glasses:true)
                 } else if self.usingRayBan {
@@ -1421,6 +1443,31 @@ final class AppModel: ObservableObject {
         }
     }
 
+    private func signalResume() {
+        if !connectionCuePlayed && callState == .connecting {
+            readyCue = CallSoundPlayer.ReadyCue(refreshingOptions: true)
+        } else {
+            callSounds.play(.shakeon)
+        }
+    }
+
+    private func signalAudioReady() {
+        guard let cue = readyCue.take(suspended: isMediaSuspended || isShakePaused,
+                                      microphoneEnabled: isMicrophoneEnabled) else { return }
+        if cue == .shakeon {
+            callSounds.play(cue)
+            return
+        }
+        #if os(iOS)
+        if usesWebRTCAudio {
+            callSounds.play(cue)
+            return
+        }
+        #endif
+        do { try audio.enqueueBundledSound(named: cue.rawValue) }
+        catch { log.record(.audioError) }
+    }
+
     private func handle(_ event: GeminiLiveTransport.Event) async {
         switch event {
         case .connected:
@@ -1479,24 +1526,18 @@ final class AppModel: ObservableObject {
                 guard connection == callID, !Task.isCancelled else { return }
                 if isMediaSuspended {
                     callState = .connected
-                    connectionCuePlayed = true
+                    signalAudioReady()
                 } else if usesWebRTCAudio {
                     callState = .connected
-                    connectionCuePlayed = true
-                    #if os(iOS)
-                    // WebRTC odtwarza dźwięk bez natywnego AVAudioPlayerNode.
-                    callSounds.play(.connect)
-                    #else
-                    do { try audio.enqueueBundledSound(named: "connect") }
-                    catch { log.record(.audioError) }
-                    #endif
+                    signalAudioReady()
                     let pending = preConnectionResponseAudio
                     preConnectionResponseAudio.removeAll(keepingCapacity: true)
                     for chunk in pending { await playResponseAudio(chunk) }
                 } else if !isMicrophoneEnabled {
                     try? await transport.finishAudioStream()
+                    guard connection == callID, !Task.isCancelled else { return }
                     callState = .connected
-                    connectionCuePlayed = true
+                    signalAudioReady()
                 }
             } catch {
                 guard connection == callID, !Task.isCancelled else { return }
@@ -1581,9 +1622,7 @@ final class AppModel: ObservableObject {
                     callState = .connected
                 }
                 if !connectionCuePlayed {
-                    connectionCuePlayed = true
-                    do { try audio.enqueueBundledSound(named: "connect") }
-                    catch { log.record(.audioError) }
+                    signalAudioReady()
                     let pending = preConnectionResponseAudio
                     preConnectionResponseAudio.removeAll(keepingCapacity: true)
                     for chunk in pending { await playResponseAudio(chunk) }

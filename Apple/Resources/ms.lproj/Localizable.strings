@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Edit menu yang dibuka dengan butang";
 "settings.call_command_edit" = "Edit arahan";
 "settings.call_command_add" = "Tambah arahan";
+"settings.call_command_remove" = "Padam";
 "settings.call_command_up" = "Bergerak ke atas";
 "settings.call_command_down" = "Bergerak ke bawah";
 "model_order" = "Pesanan model";

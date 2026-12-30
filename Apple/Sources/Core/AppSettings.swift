@@ -15,7 +15,7 @@ enum CallControlCommand: String, Codable, CaseIterable, Identifiable, Sendable {
     }
 
     static var defaultCommands: [Self] {
-        platformCommands.filter { [.photo, .flashlight, .screen, .message, .model, .echoProtection].contains($0) }
+        platformCommands.filter { [.photo, .flashlight, .screen, .message, .model, .echoProtection, .transcript].contains($0) }
     }
 }
 
@@ -125,8 +125,17 @@ struct AppSettings: Codable, Equatable, Sendable {
     var callControlListsLinked = true
     var callControlMenuCommands = CallControlCommand.defaultCommands
     var callControlActionCommands = CallControlCommand.defaultCommands
+    var callControlAccessibilityCommands: [CallControlCommand] {
+        callControlListsLinked ? callControlMenuCommands : callControlActionCommands
+    }
+
+    var hasTranscriptControl: Bool {
+        callControlMenuCommands.contains(.transcript) || callControlAccessibilityCommands.contains(.transcript)
+    }
+
     var callControlPreparedMessage = ""
     var iosScreenCommandMigrated = false
+    private var transcriptCommandMigrated = true
 
     static let availableVoices = [
         "", "Aoede", "Charon", "Fenrir", "Kore", "Leda", "Orus", "Puck", "Zephyr"
@@ -144,7 +153,7 @@ struct AppSettings: Codable, Equatable, Sendable {
              welcomeCompleted
         case firstCallShortcut, secondCallShortcut, firstCallShortcutMessage, secondCallShortcutMessage
         case showTabsDuringCall, callControlListsLinked, callControlMenuCommands, callControlActionCommands, callControlPreparedMessage
-        case iosScreenCommandMigrated
+        case iosScreenCommandMigrated, transcriptCommandMigrated
     }
 
     init() {
@@ -204,6 +213,12 @@ struct AppSettings: Codable, Equatable, Sendable {
         callControlActionCommands = Self.normalizedCommands(
             try values.decodeIfPresent([CallControlCommand].self, forKey: .callControlActionCommands)
         )
+        // W starszych ustawieniach transkrypcja miała własny przycisk. Po zapisaniu
+        // układu z nowej wersji zachowujemy również świadome usunięcie polecenia.
+        if try values.decodeIfPresent(Bool.self, forKey: .transcriptCommandMigrated) != true {
+            if !callControlMenuCommands.contains(.transcript) { callControlMenuCommands.append(.transcript) }
+            if !callControlActionCommands.contains(.transcript) { callControlActionCommands.append(.transcript) }
+        }
         callControlPreparedMessage = try values.decodeIfPresent(String.self, forKey: .callControlPreparedMessage) ?? ""
         iosScreenCommandMigrated = try values.decodeIfPresent(Bool.self, forKey: .iosScreenCommandMigrated) ?? false
     }

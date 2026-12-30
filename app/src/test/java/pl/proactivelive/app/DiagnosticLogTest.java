@@ -21,6 +21,17 @@ public final class DiagnosticLogTest {
     @Rule public final TemporaryFolder folder = new TemporaryFolder();
     private static final long NOW = Instant.parse("2026-01-03T00:00:00Z").toEpochMilli();
 
+    @Test public void diagnostykaWyszukiwaniaNiePrzyjmujeZapytanAniWynikow() throws Exception {
+        File file = folder.newFile();
+        Files.writeString(file.toPath(), "2026-01-03 UTC\n00:00:00 GOOGLE_SEARCH_REQUEST tresc\n"
+                + "00:00:00 DUPLEX_SEARCH_RESULT https://example.invalid/\n"
+                + "00:00:00 GOOGLE_SEARCH_TIMEOUT\n", StandardCharsets.UTF_8);
+        var log = new DiagnosticLog(file);
+        log.record(NOW, DUPLEX_SEARCH_CALL, 0);
+        assertEquals("2026-01-03 UTC\n00:00:00 GOOGLE_SEARCH_TIMEOUT\n00:00:00 DUPLEX_SEARCH_CALL\n",
+                new String(log.report(NOW), StandardCharsets.UTF_8));
+    }
+
     @Test
     public void launchAndReportBothPurgeEventsAtThe24HourBoundary() throws Exception {
         File file = folder.newFile();

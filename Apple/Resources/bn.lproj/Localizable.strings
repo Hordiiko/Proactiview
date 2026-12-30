@@ -241,6 +241,7 @@
 "settings.call_menu_edit" = "বোতাম দ্বারা খোলা মেনু সম্পাদনা করুন";
 "settings.call_command_edit" = "কমান্ড সম্পাদনা করুন";
 "settings.call_command_add" = "কমান্ড যোগ করুন";
+"settings.call_command_remove" = "মুছুন";
 "settings.call_command_up" = "উপরে সরান";
 "settings.call_command_down" = "নিচে সরান";
 "model_order" = "মডেল অর্ডার";

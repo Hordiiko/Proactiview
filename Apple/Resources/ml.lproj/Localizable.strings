@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "ബട്ടൺ തുറക്കുന്ന മെനു എഡിറ്റ് ചെയ്യുക";
 "settings.call_command_edit" = "കമാൻഡ് എഡിറ്റ് ചെയ്യുക";
 "settings.call_command_add" = "കമാൻഡ് ചേർക്കുക";
+"settings.call_command_remove" = "ഇല്ലാതാക്കുക";
 "settings.call_command_up" = "മുകളിലേക്ക് നീങ്ങുക";
 "settings.call_command_down" = "താഴേക്ക് നീങ്ങുക";
 "model_order" = "മോഡൽ ഓർഡർ";

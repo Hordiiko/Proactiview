@@ -241,6 +241,7 @@
 "settings.call_menu_edit" = "Editer le menu ouvert par le bouton";
 "settings.call_command_edit" = "Modifier la commande";
 "settings.call_command_add" = "Ajouter une commande";
+"settings.call_command_remove" = "Supprimer";
 "settings.call_command_up" = "Monter";
 "settings.call_command_down" = "Descendre";
 "model_order" = "Commande modèle";

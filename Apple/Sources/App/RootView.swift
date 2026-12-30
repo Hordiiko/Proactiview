@@ -559,7 +559,6 @@ private struct CallView: View {
     private var controls: some View {
         VStack(spacing: 8) {
             primaryControls
-            primaryControl(.transcript)
             moreControlsDisclosure
         }
         .buttonStyle(.bordered)
@@ -587,23 +586,18 @@ private struct CallView: View {
 
     @ViewBuilder
     private var callControlAccessibilityActions: some View {
-        ForEach(accessibilityCommands) { command in
+        ForEach(model.settings.callControlAccessibilityCommands) { command in
             accessibilityAction(command)
         }
-    }
-
-    private var accessibilityCommands: [CallControlCommand] {
-        model.settings.callControlListsLinked
-            ? model.settings.callControlMenuCommands
-            : model.settings.callControlActionCommands
     }
 
     @ViewBuilder
     private func accessibilityAction(_ command: CallControlCommand) -> some View {
         switch command {
         case .microphone, .camera, .lens, .transcript, .end:
-            Button(primaryTitle(command)) { performPrimary(command) }
-                .disabled(!primaryAvailable(command))
+            if primaryAvailable(command) {
+                Button(primaryTitle(command)) { performPrimary(command) }
+            }
         case .photo:
             Button(L("call.photo")) {
             if model.isCameraEnabled && !model.isSavingPhoto {
@@ -688,17 +682,23 @@ private struct CallView: View {
     private func primaryControl(_ command: CallControlCommand) -> some View {
         if command == .lens {
             #if os(iOS)
-            Toggle(isOn: Binding(
-                get: { model.isUsingFrontCamera },
-                set: { front in
-                    if front != model.isUsingFrontCamera { performPrimary(.lens) }
+            if model.usingRayBan {
+                Label(L("rayban.active"), systemImage: "eyeglasses")
+                    .fixedSize(horizontal: false, vertical: true)
+                    .frame(maxWidth: .infinity, minHeight: 44)
+            } else {
+                Toggle(isOn: Binding(
+                    get: { model.isUsingFrontCamera },
+                    set: { front in
+                        if front != model.isUsingFrontCamera { performPrimary(.lens) }
+                    }
+                )) {
+                    Text(primaryTitle(.lens)).fixedSize(horizontal: false, vertical: true)
                 }
-            )) {
-                Text(primaryTitle(.lens)).fixedSize(horizontal: false, vertical: true)
+                .toggleStyle(.switch)
+                .disabled(!primaryAvailable(.lens))
+                .frame(minHeight: 44)
             }
-            .toggleStyle(.switch)
-            .disabled(!primaryAvailable(.lens))
-            .frame(minHeight: 44)
             #else
             Button { performPrimary(.lens) } label: {
                 Label(L("call.camera_switch"), systemImage: "camera.rotate")
@@ -733,7 +733,7 @@ private struct CallView: View {
     private var moreControls: some View {
         LazyVGrid(columns: [GridItem(.adaptive(minimum: 135), spacing: 8)], spacing: 8) {
             ForEach(model.settings.callControlMenuCommands) { command in
-                moreControl(command)
+                if command != .lens || !model.usingRayBan { moreControl(command) }
             }
         }
     }
@@ -1501,7 +1501,7 @@ private struct CallControlCommandsEditor: View {
             isPresented: Binding(get: { editedCommand != nil }, set: { if !$0 { editedCommand = nil } })
         ) {
             if let command = editedCommand, let index = commands.firstIndex(of: command) {
-                Button(L("history.delete"), role: .destructive) { commands.remove(at: index) }
+                Button(L("settings.call_command_remove"), role: .destructive) { commands.remove(at: index) }
                 Button(L("settings.call_command_up")) { commands.swapAt(index, index - 1) }
                     .disabled(index == commands.startIndex)
                 Button(L("settings.call_command_down")) { commands.swapAt(index, index + 1) }

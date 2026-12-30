@@ -7,6 +7,22 @@ final class CallSoundPlayer {
         case connect, disconnect, enable, disable, shakeoff, shakeon, photo
     }
 
+    // O wyborze sygnału decyduje powód uruchomienia sesji. Zanim dotrze
+    // pierwszy pakiet mikrofonu, flaga odświeżania może być już wyzerowana.
+    struct ReadyCue {
+        private(set) var pending: Cue?
+
+        init(refreshingOptions: Bool) {
+            pending = refreshingOptions ? .shakeon : .connect
+        }
+
+        mutating func take(suspended: Bool, microphoneEnabled: Bool) -> Cue? {
+            defer { pending = nil }
+            guard !suspended, microphoneEnabled || pending == .shakeon else { return nil }
+            return pending
+        }
+    }
+
     private var queue: [Cue] = []
     private var playing = false
     private var soundIDs: [Cue: SystemSoundID] = [:]

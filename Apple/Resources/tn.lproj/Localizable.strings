@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Tseleganya menyu o o butsweng ka konopo";
 "settings.call_command_edit" = "Tseleganya taelo";
 "settings.call_command_add" = "Tsenya taelo";
+"settings.call_command_remove" = "Phimola";
 "settings.call_command_up" = "Sutela kwa godimo";
 "settings.call_command_down" = "Sutela kwa tlase";
 "model_order" = "Otara ya sekao";

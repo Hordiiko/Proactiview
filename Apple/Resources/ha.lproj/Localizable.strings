@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Shirya menu da aka buɗe ta maballin";
 "settings.call_command_edit" = "Gyara umarni";
 "settings.call_command_add" = "Ƙara umarni";
+"settings.call_command_remove" = "Share";
 "settings.call_command_up" = "Matsa sama";
 "settings.call_command_down" = "Matsa ƙasa";
 "model_order" = "Tsarin tsari";

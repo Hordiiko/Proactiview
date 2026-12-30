@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Soppi mënu bi ubbeeku ci butoŋu";
 "settings.call_command_edit" = "Soppi ndigal";
 "settings.call_command_add" = "Yokk ndigal";
+"settings.call_command_remove" = "Dindi";
 "settings.call_command_up" = "Toxu ci kaw";
 "settings.call_command_down" = "Wàcci";
 "model_order" = "Komànd model";

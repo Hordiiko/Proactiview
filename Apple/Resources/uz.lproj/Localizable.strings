@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Tugma orqali ochilgan menyuni tahrirlang";
 "settings.call_command_edit" = "Tahrirlash buyrug'i";
 "settings.call_command_add" = "Buyruq qo'shish";
+"settings.call_command_remove" = "Oʻchirish";
 "settings.call_command_up" = "Yuqoriga siljiting";
 "settings.call_command_down" = "Pastga siljiting";
 "model_order" = "Model tartibi";

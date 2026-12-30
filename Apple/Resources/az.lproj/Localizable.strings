@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Düymə ilə açılan menyunu redaktə edin";
 "settings.call_command_edit" = "Redaktə əmri";
 "settings.call_command_add" = "Komanda əlavə edin";
+"settings.call_command_remove" = "Sil";
 "settings.call_command_up" = "Yuxarı hərəkət edin";
 "settings.call_command_down" = "Aşağı hərəkət edin";
 "model_order" = "Model sifarişi";

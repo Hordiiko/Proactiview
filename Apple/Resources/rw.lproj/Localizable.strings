@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Hindura menu yafunguwe na buto";
 "settings.call_command_edit" = "Hindura itegeko";
 "settings.call_command_add" = "Ongeraho itegeko";
+"settings.call_command_remove" = "Siba";
 "settings.call_command_up" = "Zamuka";
 "settings.call_command_down" = "Manuka hepfo";
 "model_order" = "Icyitegererezo";

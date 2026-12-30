@@ -37,6 +37,7 @@ import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeout
+import kotlinx.coroutines.withTimeoutOrNull
 
 @RequiresApi(29)
 internal object RayBan {
@@ -79,6 +80,27 @@ internal object RayBan {
         else -> R.string.rayban_ready
     }
 
+    // Odczyt stanu nie otwiera okna zgody Meta. Zamknięcie ekranu anuluje odczyt.
+    @JvmStatic
+    fun checkCamera(result: Consumer<Boolean?>): Runnable {
+        val job = CoroutineScope(Dispatchers.Main).launch {
+            val status = try {
+                withTimeoutOrNull(5000) {
+                    Wearables.checkPermissionStatus(Permission.CAMERA).getOrNull() ?: run {
+                        delay(1000)
+                        Wearables.checkPermissionStatus(Permission.CAMERA).getOrNull()
+                    }
+                }
+            } catch (cancelled: CancellationException) {
+                throw cancelled
+            } catch (_: Exception) {
+                null
+            }
+            if (isActive) result.accept(status?.let { it == PermissionStatus.Granted })
+        }
+        return Runnable { job.cancel() }
+    }
+
     @JvmStatic
     fun connect(activity: Activity, connect: Boolean): Boolean {
         if (!initialize(activity)) return false
@@ -101,8 +123,8 @@ internal object RayBan {
     }
 
     @JvmStatic
-    fun granted(code: Int, data: Intent?) =
-        Wearables.RequestPermissionContract().parseResult(code, data).getOrNull() == PermissionStatus.Granted
+    fun granted(code: Int, data: Intent?): Boolean? =
+        Wearables.RequestPermissionContract().parseResult(code, data).getOrNull()?.let { it == PermissionStatus.Granted }
 }
 
 @RequiresApi(29)

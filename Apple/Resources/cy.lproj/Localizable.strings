@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Golygwch y ddewislen a agorwyd gan y botwm";
 "settings.call_command_edit" = "Golygu gorchymyn";
 "settings.call_command_add" = "Ychwanegu gorchymyn";
+"settings.call_command_remove" = "Dileu";
 "settings.call_command_up" = "Symud i fyny";
 "settings.call_command_down" = "Symud i lawr";
 "model_order" = "Trefn enghreifftiol";

@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Redigera menyn som öppnas av knappen";
 "settings.call_command_edit" = "Redigera kommando";
 "settings.call_command_add" = "Lägg till kommando";
+"settings.call_command_remove" = "Radera";
 "settings.call_command_up" = "Flytta upp";
 "settings.call_command_down" = "Flytta ner";
 "model_order" = "Modellbeställning";

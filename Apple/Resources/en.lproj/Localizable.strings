@@ -229,6 +229,7 @@
 "settings.call_menu_edit" = "Edit the menu opened by the button";
 "settings.call_command_edit" = "Edit command";
 "settings.call_command_add" = "Add command";
+"settings.call_command_remove" = "Delete";
 "settings.call_command_up" = "Move up";
 "settings.call_command_down" = "Move down";
 "call.send_shortcut_message" = "Send a preset message";

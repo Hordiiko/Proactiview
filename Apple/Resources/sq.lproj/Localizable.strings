@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Redaktoni menunë e hapur me butonin";
 "settings.call_command_edit" = "Redakto komandën";
 "settings.call_command_add" = "Shto komandë";
+"settings.call_command_remove" = "Fshije";
 "settings.call_command_up" = "Lëvizni lart";
 "settings.call_command_down" = "Lëvizni poshtë";
 "model_order" = "Rendi model";

@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Editați meniul deschis de butonul";
 "settings.call_command_edit" = "Comanda Editare";
 "settings.call_command_add" = "Adăugați comanda";
+"settings.call_command_remove" = "Şterge";
 "settings.call_command_up" = "Mișcă-te în sus";
 "settings.call_command_down" = "Deplasați-vă în jos";
 "model_order" = "Comanda model";

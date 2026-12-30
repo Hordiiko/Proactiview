@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "বুটামৰ দ্বাৰা খোলা মেনু সম্পাদনা কৰক";
 "settings.call_command_edit" = "সম্পাদনা আদেশ";
 "settings.call_command_add" = "আদেশ যোগ কৰক";
+"settings.call_command_remove" = "বিলোপ";
 "settings.call_command_up" = "ওপৰলৈ উঠি যাওক";
 "settings.call_command_down" = "তললৈ যোৱা";
 "model_order" = "মডেল অৰ্ডাৰ";

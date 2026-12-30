@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Düwme bilen açylan menýuny redaktirläň";
 "settings.call_command_edit" = "Buýrugy redaktirläň";
 "settings.call_command_add" = "Buýruk goş";
+"settings.call_command_remove" = "Öçür";
 "settings.call_command_up" = "Göçüriň";
 "settings.call_command_down" = "Aşak süýşüriň";
 "model_order" = "Model tertibi";

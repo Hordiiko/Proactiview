@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Rediger menuen, der åbnes af knappen";
 "settings.call_command_edit" = "Rediger kommando";
 "settings.call_command_add" = "Tilføj kommando";
+"settings.call_command_remove" = "Slet";
 "settings.call_command_up" = "Flyt op";
 "settings.call_command_down" = "Flyt ned";
 "model_order" = "Modelbestilling";

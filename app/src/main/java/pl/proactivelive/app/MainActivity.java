@@ -46,6 +46,7 @@ import android.view.ViewGroup;
 import android.view.ViewConfiguration;
 import android.view.Window;
 import android.view.WindowInsets;
+import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputMethodManager;
@@ -106,7 +107,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private static final String CALL_MENU_COMMANDS = "call_menu_commands";
     private static final String CALL_ACTION_COMMANDS = "call_action_commands";
     private static final String CALL_PREPARED_MESSAGE = "call_prepared_message";
-    private static final String DEFAULT_CALL_COMMANDS = "photo,flashlight,screen,message,model,echo";
+    private static final String TRANSCRIPT_COMMAND_MIGRATED = "transcript_command_migrated";
+    private static final String DEFAULT_CALL_COMMANDS = "photo,flashlight,screen,message,model,echo,transcript";
     private static final List<String> ALL_CALL_COMMANDS = List.of(
             "photo", "flashlight", "screen", "message", "prepared", "model", "echo",
             "microphone", "camera", "lens", "transcript", "end");
@@ -282,7 +284,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private Button callOptions;
     private TextView talkingToModel;
     private Switch cameraLens;
-    private Button transcriptButton;
+    private TextView glassesLens;
     private LinearLayout transcriptPanel;
     private KeyEvent volumePress;
     private int pairedVolumeKey;
@@ -362,6 +364,16 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     }
 
     private void migrateSettings() {
+        if (!preferences.getBoolean(TRANSCRIPT_COMMAND_MIGRATED, false)) {
+            // Starsza wersja miała osobny przycisk. Nie zmieniaj pozycji polecenia
+            // już dodanego przez użytkownika i nie przywracaj go po późniejszym usunięciu.
+            SharedPreferences.Editor editor = preferences.edit();
+            for (String key : List.of(CALL_MENU_COMMANDS, CALL_ACTION_COMMANDS)) {
+                String saved = preferences.getString(key, null);
+                if (saved != null) editor.putString(key, String.join(",", parseCallCommands(saved, true)));
+            }
+            editor.putBoolean(TRANSCRIPT_COMMAND_MIGRATED, true).apply();
+        }
         if (!preferences.getBoolean(OPEN_AI_SEARCH_DEFAULT_MIGRATED, false)) {
             preferences.edit()
                     .putBoolean(OPEN_AI_SEARCH, true)
@@ -468,6 +480,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     @Override
     protected void onStop() {
         main.removeCallbacks(refreshGlassesStatus);
+        resetGlassesPermission();
         ((ProactiviewApp) getApplication()).record(DiagnosticLog.Event.BACKGROUND);
         visible = false;
         if (call != null) call.setForeground(false);
@@ -1080,9 +1093,14 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private Dialog glassesDialog;
     private Button glassesSettings;
     private TextView glassesNotice;
+    private TextView glassesInstructions;
+    private TextView glassesHint;
     private TextView glassesStatus;
     private Button glassesConnection;
     private Button glassesPermission;
+    private Boolean glassesCameraGranted;
+    private boolean glassesCheckFailed;
+    private Runnable cancelGlassesPermissionCheck;
     private final Runnable refreshGlassesStatus = this::refreshGlasses;
 
     private void showGlasses() {
@@ -1114,7 +1132,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         glassesNotice.setVisibility(View.GONE);
         glassesNotice.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
         add(body, glassesNotice, 0);
-        add(body, label(R.string.rayban_instructions, 15), 4);
+        glassesInstructions = label(R.string.rayban_instructions, 15);
+        add(body, glassesInstructions, 4);
         glassesStatus = label(R.string.rayban_disconnected, 15);
         glassesStatus.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
         add(body, glassesStatus, 4);
@@ -1125,13 +1144,20 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 setNotice(R.string.rayban_failed);
             }
         });
+        glassesPermission.setVisibility(View.GONE);
         add(body, glassesPermission, 4);
-        add(body, label(R.string.rayban_hint, 15), 4);
+        glassesHint = label(R.string.rayban_hint, 15);
+        glassesHint.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
+        glassesHint.setVisibility(View.GONE);
+        add(body, glassesHint, 4);
         dialog.setOnDismissListener(ignored -> {
             if (glassesDialog != dialog) return;
             main.removeCallbacks(refreshGlassesStatus);
+            resetGlassesPermission();
             glassesDialog = null;
             glassesNotice = null;
+            glassesInstructions = null;
+            glassesHint = null;
             glassesStatus = null;
             glassesConnection = null;
             glassesPermission = null;
@@ -1147,6 +1173,19 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         refreshGlasses();
     }
 
+    record GlassesControls(boolean registered, Boolean cameraGranted) {
+        boolean showInstructions() { return !registered; }
+        boolean showPermission() { return registered && Boolean.FALSE.equals(cameraGranted); }
+        boolean showConfirmation() { return registered && Boolean.TRUE.equals(cameraGranted); }
+    }
+
+    private void resetGlassesPermission() {
+        if (cancelGlassesPermissionCheck != null) cancelGlassesPermissionCheck.run();
+        cancelGlassesPermissionCheck = null;
+        glassesCameraGranted = null;
+        glassesCheckFailed = false;
+    }
+
     private void refreshGlasses() {
         main.removeCallbacks(refreshGlassesStatus);
         if (glassesDialog == null || !glassesDialog.isShowing() || glassesStatus == null || Build.VERSION.SDK_INT < 29) return;
@@ -1154,7 +1193,30 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         boolean connected = status != R.string.rayban_disconnected;
         textIfChanged(glassesStatus, status);
         textIfChanged(glassesConnection, connected ? R.string.rayban_disconnect : R.string.rayban_connect);
-        glassesPermission.setEnabled(connected);
+        if (!connected) {
+            resetGlassesPermission();
+        } else if (visible && glassesCameraGranted == null && !glassesCheckFailed && cancelGlassesPermissionCheck == null) {
+            Dialog dialog = glassesDialog;
+            cancelGlassesPermissionCheck = RayBan.checkCamera(granted -> {
+                if (!visible || glassesDialog != dialog) return;
+                cancelGlassesPermissionCheck = null;
+                glassesCameraGranted = granted;
+                glassesCheckFailed = granted == null;
+                refreshGlasses();
+            });
+        }
+        GlassesControls controls = new GlassesControls(connected, glassesCameraGranted);
+        glassesInstructions.setVisibility(controls.showInstructions() ? View.VISIBLE : View.GONE);
+        glassesPermission.setVisibility(controls.showPermission() ? View.VISIBLE : View.GONE);
+        int hint = controls.showPermission() ? R.string.rayban_hint
+                : controls.showConfirmation() ? R.string.rayban_allowed
+                : glassesCheckFailed ? R.string.rayban_failed : 0;
+        if (hint != 0) textIfChanged(glassesHint, hint);
+        glassesHint.setVisibility(hint == 0 ? View.GONE : View.VISIBLE);
+        if ((!connected || controls.showConfirmation()) &&
+                getString(R.string.rayban_denied).contentEquals(glassesNotice.getText())) {
+            glassesNotice.setVisibility(View.GONE);
+        }
         if (visible) main.postDelayed(refreshGlassesStatus, 2000);
     }
 
@@ -1164,7 +1226,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             requestPermissions(new String[]{Manifest.permission.BLUETOOTH_CONNECT}, META_BLUETOOTH);
             return;
         }
-        if (!RayBan.connect(this, !RayBan.registered())) setNotice(R.string.rayban_failed);
+        setNotice(RayBan.connect(this, !RayBan.registered()) ? 0 : R.string.rayban_failed);
         refreshGlasses();
     }
 
@@ -1671,7 +1733,11 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     protected void onActivityResult(int requestCode, int resultCode, Intent result) {
         super.onActivityResult(requestCode, resultCode, result);
         if (requestCode == META_CAMERA && Build.VERSION.SDK_INT >= 29) {
-            setNotice(RayBan.granted(resultCode, result) ? R.string.rayban_allowed : R.string.rayban_denied);
+            Boolean granted = RayBan.granted(resultCode, result);
+            resetGlassesPermission();
+            glassesCameraGranted = granted;
+            if (glassesDialog != null) setNotice(Boolean.FALSE.equals(granted) ? R.string.rayban_denied : 0);
+            refreshGlasses();
             return;
         }
         if (requestCode == SCREEN_SHARE_PERMISSION) {
@@ -2157,6 +2223,11 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         cameraLens.setOnCheckedChangeListener((view, front) -> {
             if (call != null && call.frontCamera != front) call.setFrontCamera(front);
         });
+        glassesLens = label(0, 17);
+        glassesLens.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
+        glassesLens.setMinHeight(dp(48));
+        glassesLens.setVisibility(View.GONE);
+        add(content, glassesLens, 0);
         callOptions = button(R.string.call_options, ButtonStyle.SECONDARY, null);
         callOptions.setOnClickListener(view -> showCallOptions());
         callOptions.setAccessibilityDelegate(new View.AccessibilityDelegate() {
@@ -2184,8 +2255,6 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 return super.performAccessibilityAction(host, action, arguments);
             }
         });
-        transcriptButton = button(R.string.show_transcript, ButtonStyle.SECONDARY, this::toggleTranscript);
-        add(content, transcriptButton, 8);
         add(content, callOptions, 10);
         transcriptPanel = column();
         transcriptPanel.setVisibility(View.GONE);
@@ -2194,7 +2263,15 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         add(footer, button(R.string.call_end, ButtonStyle.DANGER, () -> finishCall(R.string.call_ended)), 0);
         pinActions(footer, false);
         onStateChanged();
-        if (restoreCallTranscript || call.transcriptExpanded) toggleTranscript(false);
+        if (restoreCallTranscript || call.transcriptExpanded) {
+            if (callCommands(CALL_MENU_COMMANDS).contains("transcript")
+                    || (!preferences.getBoolean(CALL_CONTROLS_LINKED, true)
+                    && callCommands(CALL_ACTION_COMMANDS).contains("transcript"))) {
+                toggleTranscript(false);
+            } else {
+                call.transcriptExpanded = false;
+            }
+        }
         if (call.outsideCallTab()) resumeFromTab(false);
     }
 
@@ -2263,10 +2340,12 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 () -> activatePrimaryControl(microphoneButton)));
         options.add(new CallOption(R.id.call_option_camera, camera, camera, available,
                 () -> activatePrimaryControl(cameraButton)));
-        options.add(new CallOption(R.id.call_option_lens, lens, lens, cameraLens.isEnabled(),
+        options.add(new CallOption(R.id.call_option_lens, lens, lens, available && !call.isSharingScreen() && !call.usingGlasses(),
                 () -> activatePrimaryControl(cameraLens)));
-        options.add(new CallOption(R.id.call_option_transcript, transcript, transcript, true,
-                () -> activatePrimaryControl(transcriptButton)));
+        options.add(new CallOption(R.id.call_option_transcript, transcript, transcript, true, () -> {
+            if (callControlsMenu != null) callControlsMenu.dismiss();
+            toggleTranscript(true);
+        }));
         options.add(new CallOption(R.id.call_option_end, R.string.call_end, R.string.call_end, true, () -> {
             if (callControlsMenu != null) callControlsMenu.dismiss();
             finishCall(R.string.call_ended);
@@ -2298,10 +2377,15 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     }
 
     private List<String> callCommands(String preference) {
+        return parseCallCommands(preferences.getString(preference, null), false);
+    }
+
+    static List<String> parseCallCommands(String saved, boolean migrateTranscript) {
         List<String> result = new ArrayList<>();
-        for (String value : preferences.getString(preference, DEFAULT_CALL_COMMANDS).split(",")) {
+        for (String value : (saved == null ? DEFAULT_CALL_COMMANDS : saved).split(",")) {
             if (ALL_CALL_COMMANDS.contains(value) && !result.contains(value)) result.add(value);
         }
+        if (migrateTranscript && !result.contains("transcript")) result.add("transcript");
         return result;
     }
 
@@ -2465,6 +2549,15 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         }
     }
 
+    private void updateCallMenuItem(Button item, CallOption option) {
+        if (option.id() == R.id.call_option_lens) {
+            item.setVisibility(call.usingGlasses() ? View.GONE : View.VISIBLE);
+        }
+        item.setEnabled(option.enabled());
+        if (item instanceof Switch toggle) toggle.setChecked(call.echoProtection());
+        else textIfChanged(item, option.menuLabel());
+    }
+
     private void showCallOptions() {
         if (call == null || callControlsMenu != null) return;
         ActiveCall source = call;
@@ -2477,13 +2570,12 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 toggle.setTextSize(17);
                 toggle.setTextColor(INK);
                 toggle.setMinHeight(dp(56));
-                toggle.setChecked(source.echoProtection());
                 toggle.setOnClickListener(view -> runCallOption(source, option.id()));
                 item = toggle;
             } else {
                 item = button(option.menuLabel(), ButtonStyle.SECONDARY, () -> runCallOption(source, option.id()));
             }
-            item.setEnabled(option.enabled());
+            updateCallMenuItem(item, option);
             callMenuButtons.put(option.id(), item);
             add(items, item, 4);
         }
@@ -2646,20 +2738,20 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         if (callControlsMenu != null) {
             for (CallOption option : callOptions(false)) {
                 Button item = callMenuButtons.get(option.id());
-                if (item == null) continue;
-                item.setEnabled(option.enabled());
-                if (item instanceof Switch toggle) toggle.setChecked(call.echoProtection());
-                else textIfChanged(item, option.menuLabel());
+                if (item != null) updateCallMenuItem(item, option);
             }
         }
         String currentModel = getString(R.string.talking_to, providerName(call.modelId()));
         if (!currentModel.contentEquals(talkingToModel.getText())) talkingToModel.setText(currentModel);
+        glassesLens.setVisibility(call.usingGlasses() ? View.VISIBLE : View.GONE);
+        if (call.usingGlasses()) textIfChanged(glassesLens, R.string.rayban_active);
+        else if (glassesLens.length() > 0) glassesLens.setText(null);
+        cameraLens.setVisibility(call.usingGlasses() ? View.GONE : View.VISIBLE);
         cameraLens.setEnabled(controlsEnabled && !call.isSharingScreen() && !call.usingGlasses());
         cameraLens.setChecked(call.frontCamera);
         textIfChanged(cameraLens, call.frontCamera ? R.string.switch_to_back : R.string.switch_to_front);
         if (Build.VERSION.SDK_INT >= 30) {
-            cameraLens.setStateDescription(getText(call.usingGlasses() ? R.string.rayban_active
-                    : call.frontCamera ? R.string.lens_front : R.string.lens_back));
+            cameraLens.setStateDescription(getText(call.frontCamera ? R.string.lens_front : R.string.lens_back));
         }
         textIfChanged(microphoneButton, call.wantsMicrophone() ? R.string.mic_mute : R.string.mic_unmute);
         textIfChanged(cameraButton, call.wantsCamera() ? R.string.camera_disable : R.string.camera_enable);
@@ -2692,17 +2784,14 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         }
     }
 
-    private void toggleTranscript() {
-        toggleTranscript(true);
-    }
-
     private void toggleTranscript(boolean sound) {
         boolean expand = transcriptPanel.getVisibility() != View.VISIBLE;
         if (call != null) call.transcriptExpanded = expand;
         transcriptPanel.setVisibility(expand ? View.VISIBLE : View.GONE);
-        transcriptButton.setText(expand ? R.string.hide_transcript : R.string.show_transcript);
         if (sound && call != null) {
             CallSounds.get(this).play(expand ? CallSounds.Cue.ENABLE : CallSounds.Cue.DISABLE);
+            // Odśwież nazwę działania TalkBacka bez przenoszenia fokusu na tekst rozmowy.
+            callOptions.sendAccessibilityEvent(AccessibilityEvent.TYPE_WINDOW_CONTENT_CHANGED);
         }
         if (expand) renderLiveTranscript();
     }

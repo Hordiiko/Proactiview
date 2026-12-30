@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Відредагуйте меню, відкрите кнопкою";
 "settings.call_command_edit" = "Команда редагування";
 "settings.call_command_add" = "Додати команду";
+"settings.call_command_remove" = "Видалити";
 "settings.call_command_up" = "Рухатися вгору";
 "settings.call_command_down" = "Рухатися вниз";
 "model_order" = "Типове замовлення";

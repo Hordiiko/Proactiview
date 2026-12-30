@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Editeu el menú obert amb el botó";
 "settings.call_command_edit" = "Edita l'ordre";
 "settings.call_command_add" = "Afegeix l'ordre";
+"settings.call_command_remove" = "Suprimeix";
 "settings.call_command_up" = "Mou cap amunt";
 "settings.call_command_down" = "Mou cap avall";
 "model_order" = "Model d'ordre";

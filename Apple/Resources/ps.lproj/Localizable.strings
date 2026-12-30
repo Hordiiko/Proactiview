@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "د تڼۍ په واسطه پرانیستل شوی مینو ترمیم کړئ";
 "settings.call_command_edit" = "د سمون امر";
 "settings.call_command_add" = "کمانډ اضافه کړئ";
+"settings.call_command_remove" = "ړنګول";
 "settings.call_command_up" = "پورته لاړ شه";
 "settings.call_command_down" = "لاندې حرکت وکړئ";
 "model_order" = "د ماډل امر";

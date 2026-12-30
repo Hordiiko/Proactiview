@@ -94,7 +94,7 @@ final class ActiveCall implements GeminiLive.Listener {
     private boolean playbackReady;
     private boolean microphoneStreaming;
     private final ResponsePause responsePause = new ResponsePause();
-    private boolean connectionCuePlayed;
+    private final CallSounds.ReadyCue readyCue = new CallSounds.ReadyCue();
     private boolean microphoneEnableCue;
     private boolean cameraEnableCue;
     private int microphoneToken;
@@ -205,7 +205,8 @@ final class ActiveCall implements GeminiLive.Listener {
         gemini.close();
         model = next;
         gemini = transport();
-        connectionCuePlayed = false;
+        if (switching) readyCue.expectConnection();
+        else readyCue.expectResume();
         if (screenFeed != null) screenToken = gemini.replaceCamera();
         start();
         listener.onStateChanged();
@@ -410,7 +411,8 @@ final class ActiveCall implements GeminiLive.Listener {
             return;
         }
         gemini.setInterrupted(false);
-        if (connectionCuePlayed || !wantsMicrophone()) sounds.play(CallSounds.Cue.SHAKE_ON);
+        readyCue.expectResume();
+        playConnectionCueWhenReady();
         listener.onMediaNotice(R.string.call_media_resumed);
         if (connected && wantsMicrophone()) startMicrophone();
         if (connected && wantsCamera()) startCamera();
@@ -760,7 +762,6 @@ final class ActiveCall implements GeminiLive.Listener {
                     usingGlasses = true;
                     cameraToken = session.replaceCamera();
                     cameraReady();
-                    listener.onMediaNotice(R.string.rayban_active);
                 }
                 session.video(cameraToken, jpeg);
             }, () -> {
@@ -769,8 +770,8 @@ final class ActiveCall implements GeminiLive.Listener {
                     usingGlasses = false;
                     cameraToken = session.replaceCamera();
                     cameraState = MediaState.STARTING;
+                    listener.onStateChanged();
                     if (foreground) startPhoneCamera(true);
-                    else listener.onStateChanged();
                 } else if (camera == null) {
                     cameraState = MediaState.ERROR;
                     listener.onStateChanged();
@@ -903,10 +904,14 @@ final class ActiveCall implements GeminiLive.Listener {
     }
 
     private void playConnectionCueWhenReady() {
-        if (!isMediaPaused() && connected && playbackReady && microphoneStreaming && !connectionCuePlayed) {
-            connectionCuePlayed = true;
-            sounds.play(CallSounds.Cue.CONNECT);
-        }
+        if (closed || isMediaPaused() || !connected) return;
+        CallSounds.Cue cue = readyCue.take(playbackReady, wantsMicrophone(), microphoneStreaming);
+        if (cue != null) sounds.play(cue);
+    }
+
+    @Override
+    public void onSearchEvent(Event event) {
+        if (!closed) app.record(event);
     }
 
     @Override

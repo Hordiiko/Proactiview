@@ -83,6 +83,7 @@ final class GeminiLive extends LiveSession {
     interface Listener {
         void onConnected();
         void onReconnecting();
+        void onSearchEvent(DiagnosticLog.Event event);
         void onAudio(byte[] pcm);
         boolean canEndByVoice();
         void onInterrupted();
@@ -534,10 +535,18 @@ final class GeminiLive extends LiveSession {
     private void authorizeSearch(WebSocket source, String id, String query, String spokenRequest, int attempt) {
         if (!current(source) || !ready || !id.equals(pendingSearchId)) return;
         if (hasVoiceInput() && webSearch.authorize(spokenRequest)) {
-            searchCall = WebSearch.query(apiKey, query, result -> main.post(() -> finishSearch(source, id, result)));
+            Call request = WebSearch.newCall(apiKey, query);
+            searchCall = request;
+            listener.onSearchEvent(DiagnosticLog.Event.GOOGLE_SEARCH_REQUEST);
+            WebSearch.execute(request, (result, event) -> main.post(() -> {
+                if (searchCall != request) return;
+                listener.onSearchEvent(event);
+                finishSearch(source, id, result != null ? result : WebSearch.failure(event));
+            }));
         } else if (attempt < 10) {
             main.postDelayed(() -> authorizeSearch(source, id, query, spokenRequest, attempt + 1), 200);
         } else {
+            listener.onSearchEvent(DiagnosticLog.Event.GOOGLE_SEARCH_VOICE_MISMATCH);
             finishSearch(source, id, json("error", WebSearch.PERMISSION_ERROR));
         }
     }
@@ -563,9 +572,11 @@ final class GeminiLive extends LiveSession {
     }
 
     private void cancelSearch() {
+        if (pendingSearchId != null) listener.onSearchEvent(DiagnosticLog.Event.GOOGLE_SEARCH_CANCELLED);
         pendingSearchId = null;
-        if (searchCall != null) searchCall.cancel();
+        Call request = searchCall;
         searchCall = null;
+        if (request != null) request.cancel();
     }
 
     private void sendToolResponses(WebSocket source, JSONArray responses, boolean endRequested) {

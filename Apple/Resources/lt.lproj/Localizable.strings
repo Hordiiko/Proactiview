@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Redaguokite mygtuku atidarytą meniu";
 "settings.call_command_edit" = "Redaguoti komandą";
 "settings.call_command_add" = "Pridėti komandą";
+"settings.call_command_remove" = "Ištrinti";
 "settings.call_command_up" = "Judėti aukštyn";
 "settings.call_command_down" = "Judėti žemyn";
 "model_order" = "Modelio užsakymas";

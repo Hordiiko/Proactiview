@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "I-edit ang menu na binuksan ng button";
 "settings.call_command_edit" = "I-edit ang utos";
 "settings.call_command_add" = "Magdagdag ng utos";
+"settings.call_command_remove" = "Tanggalin";
 "settings.call_command_up" = "Umakyat";
 "settings.call_command_down" = "Ilipat pababa";
 "model_order" = "Pagkakasunod-sunod ng modelo";

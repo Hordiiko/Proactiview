@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Ṣatunkọ akojọ aṣayan ti o ṣii nipasẹ bọtini";
 "settings.call_command_edit" = "Ṣatunkọ aṣẹ";
 "settings.call_command_add" = "Fi aṣẹ kun";
+"settings.call_command_remove" = "Paarẹ";
 "settings.call_command_up" = "Gbe soke";
 "settings.call_command_down" = "Yi lọ si isalẹ";
 "model_order" = "Ilana awoṣe";

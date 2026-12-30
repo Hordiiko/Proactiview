@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Badilisha menyu iliyofunguliwa na kitufe";
 "settings.call_command_edit" = "Badilisha amri";
 "settings.call_command_add" = "Ongeza amri";
+"settings.call_command_remove" = "Futa";
 "settings.call_command_up" = "Sogeza juu";
 "settings.call_command_down" = "Sogeza chini";
 "model_order" = "Utaratibu wa mfano";

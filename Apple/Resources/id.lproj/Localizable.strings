@@ -241,6 +241,7 @@
 "settings.call_menu_edit" = "Edit menu yang dibuka oleh tombol";
 "settings.call_command_edit" = "Sunting perintah";
 "settings.call_command_add" = "Tambahkan perintah";
+"settings.call_command_remove" = "Hapus";
 "settings.call_command_up" = "Naik";
 "settings.call_command_down" = "Pindah ke bawah";
 "model_order" = "Pesanan model";

@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "Rætta valmyndina, sum er opnað við knøttinum";
 "settings.call_command_edit" = "Rætta skipan";
 "settings.call_command_add" = "Legg skipan til";
+"settings.call_command_remove" = "Strúka burtur";
 "settings.call_command_up" = "Flyt upp";
 "settings.call_command_down" = "Flyt niður";
 "model_order" = "Model bílegging";

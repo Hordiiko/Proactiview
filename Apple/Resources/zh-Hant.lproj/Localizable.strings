@@ -222,6 +222,7 @@
 "settings.call_menu_edit" = "編輯按鈕打開的選單";
 "settings.call_command_edit" = "編輯命令";
 "settings.call_command_add" = "新增命令";
+"settings.call_command_remove" = "刪除";
 "settings.call_command_up" = "向上移動";
 "settings.call_command_down" = "下移";
 "model_order" = "型號訂購";
