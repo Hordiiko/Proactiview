@@ -185,7 +185,7 @@
     <string name="allow_openai_search">Дозволити пошук в інтернеті</string>
     <string name="model_configuration">Налаштування моделей і ключів API</string>
     <string name="model_order">Порядок моделей</string>
-    <string name="order_info">Розмова починається з першої моделі в списку. Якщо підключитися через API не вдасться, Proactiview спробує наступну модель, а потім решту за порядком списку. Моделі без даних доступу пропускаються.</string>
+    <string name="order_info">Розмова починається з першої моделі в списку. Якщо підключитися до неї через API не вдасться, Proactiview по черзі спробує наступні. Моделі без даних доступу пропускаються.</string>
     <string name="order_keys">Щоб перемістити вибрану модель, натискайте Shift+стрілка вгору або Shift+стрілка вниз.</string>
     <string name="move_up">Перемістити вгору</string>
     <string name="move_down">Перемістити вниз</string>
