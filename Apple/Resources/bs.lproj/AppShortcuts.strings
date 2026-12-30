@@ -1,1 +1,3 @@
 "Start a conversation in ${applicationName}" = "Započni razgovor — ${applicationName}";
+"Run the first call shortcut in ${applicationName}" = "Prečica za razgovor 1 — ${applicationName}";
+"Run the second call shortcut in ${applicationName}" = "Prečica za razgovor 2 — ${applicationName}";

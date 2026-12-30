@@ -110,7 +110,7 @@ internal static class OpenAiLiveProtocol
             _ => ""
         };
         var prioritized = preferred.Split(' ', StringSplitOptions.RemoveEmptyEntries);
-        return Voices.OrderByDescending(prioritized.Contains);
+        return prioritized.Length == 0 ? Voices : prioritized;
     }
 
     public static string VoiceLabel(string voice) => voice switch

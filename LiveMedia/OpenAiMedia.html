@@ -21,6 +21,7 @@ let outputModule;
 let audioToken = 0, videoToken = 0;
 let nextAudioAt = 0, microphoneAttached = true, videoAttached = false;
 let ready = false, closing = false, disposed = false, painting = false, pendingFrame = null;
+let recoveringMicrophone = false, sessionSuspended = false;
 const scheduledAudio = new Set();
 
 const outputProcessor = [
@@ -43,9 +44,11 @@ const outputProcessor = [
     "registerProcessor('proactiview-output-pcm', OutputPcm);"
 ].join("\n");
 
-async function open() {
+async function open(withoutDevices = false) {
     globalThis.liveMediaPhase = "audio context";
-    context = new AudioContext({ sampleRate: 24000, latencyHint: "interactive", sinkId: { type: "none" } });
+    const audioOptions = { sampleRate: 24000, latencyHint: "interactive" };
+    if (!isWebKit) audioOptions.sinkId = { type: "none" };
+    context = new AudioContext(audioOptions);
     outputModule = loadOutputProcessor();
     // On Apple devices the native audio session may start after the SDP exchange.
     // WebKit can leave resume() pending until that session is active.
@@ -53,17 +56,30 @@ async function open() {
 
     globalThis.liveMediaPhase = "peer";
     peer = new RTCPeerConnection();
-    microphone = context.createMediaStreamDestination();
-    micBus = context.createGain();
-    const silentMonitor = context.createGain();
-    silentMonitor.gain.value = 0;
-    micBus.connect(microphone);
-    micBus.connect(silentMonitor).connect(context.destination);
-    micSender = peer.addTrack(microphone.stream.getAudioTracks()[0], microphone.stream);
+    if (isWebKit && !withoutDevices) {
+        // Na urządzeniach Apple cały tor rozmowy pozostaje w WebRTC. Łączenie
+        // natywnego AVAudioEngine z wyjściem WebKit powodujeło niesłyszalne audio.
+        microphone = await navigator.mediaDevices.getUserMedia({
+            audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true },
+            video: false
+        });
+        const track = microphone.getAudioTracks()[0];
+        track.enabled = microphoneAttached && !sessionSuspended;
+        observeMicrophoneTrack(track);
+        micSender = peer.addTrack(track, microphone);
+    } else {
+        microphone = context.createMediaStreamDestination();
+        micBus = context.createGain();
+        const silentMonitor = context.createGain();
+        silentMonitor.gain.value = 0;
+        micBus.connect(microphone);
+        micBus.connect(silentMonitor).connect(context.destination);
+        micSender = peer.addTrack(microphone.stream.getAudioTracks()[0], microphone.stream);
+    }
 
     if (isWebKit) {
-        // WebKit can reject canvas capture or codec preferences independently of audio.
-        // Let the caller start a voice session even when the optional video track is unavailable.
+        // WebKit can reject canvas capture independently of audio. Keep voice available
+        // if the optional video sender cannot be prepared.
         try { configureVideo(); }
         catch {
             video?.stop();
@@ -78,11 +94,32 @@ async function open() {
     peer.addEventListener("track", async event => {
         if (event.track.kind !== "audio") return;
         const stream = new MediaStream([event.track]);
-        // Chromium needs a playing media element to deliver a remote track to Web Audio.
-        remotePlayback ??= new Audio();
-        remotePlayback.muted = true;
+        // Apple WebKit owns the live WebRTC audio route. Playing it directly avoids
+        // contention between WebAudio and the native AVAudioEngine output.
+        if (!remotePlayback) {
+            remotePlayback = document.createElement("audio");
+            remotePlayback.autoplay = true;
+            remotePlayback.playsInline = true;
+            remotePlayback.controls = false;
+            remotePlayback.volume = 1;
+            document.body.appendChild(remotePlayback);
+        }
+        remotePlayback.muted = !isWebKit;
         remotePlayback.srcObject = stream;
-        remotePlayback.play().catch(() => { if (!closing && !isWebKit) tell("failed"); });
+        if (isWebKit) {
+            replyPause = makeReplyPause(remotePlayback, () => tell("reply-muted"));
+            replyPause.attach(stream, context);
+            replyPause.set(replyPaused);
+            if (sessionSuspended) remotePlayback.muted = true;
+            try {
+                await remotePlayback.play();
+                if (!closing) tell("playback-ready");
+            } catch {
+                if (!closing) tell("failed", { phase: "remote_playback", errorName: "NotAllowedError" });
+            }
+            return;
+        }
+        remotePlayback.play().catch(() => { if (!closing) tell("failed"); });
         remoteAudio?.disconnect();
         reporter?.disconnect();
         await outputModule;
@@ -146,7 +183,7 @@ function configureVideo() {
     picture = canvas.getContext("2d", { alpha: false });
     videoTrack = canvas.captureStream(5).getVideoTracks()[0];
     video = peer.addTransceiver("video", { direction: "sendonly" });
-    video.setCodecPreferences?.(codecs);
+    if (!isWebKit) video.setCodecPreferences?.(codecs);
 }
 
 async function loadOutputProcessor() {
@@ -191,6 +228,12 @@ function updateVideoContext(content) {
 
 function resetAudio(token) {
     audioToken = token;
+    if (isWebKit) {
+        microphoneAttached = false;
+        microphone?.getAudioTracks?.().forEach(track => { track.enabled = false; });
+        if (ready && !closing) sendEvent({ type: "session.input_audio.mute" });
+        return;
+    }
     for (const source of scheduledAudio) source.stop();
     scheduledAudio.clear();
     nextAudioAt = 0;
@@ -201,7 +244,99 @@ function resetAudio(token) {
     }
 }
 
+async function resumeAudio(token, enabled = true) {
+    audioToken = token;
+    if (!isWebKit || closing) return;
+    sessionSuspended = false;
+    microphoneAttached = enabled;
+    let track = microphone?.getAudioTracks?.()[0] ?? microphone?.stream?.getAudioTracks()[0];
+    if (ready && enabled && (!track || track.readyState !== "live" || track.muted)) {
+        (microphone?.getTracks?.() ?? []).forEach(item => item.stop());
+        const fresh = await navigator.mediaDevices.getUserMedia({
+            audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true },
+            video: false
+        });
+        if (closing || sessionSuspended || token !== audioToken) {
+            fresh.getTracks().forEach(item => item.stop());
+            return;
+        }
+        microphone = fresh;
+        track = microphone.getAudioTracks()[0];
+        observeMicrophoneTrack(track);
+    }
+    if (track) track.enabled = enabled;
+    if (ready && track) await micSender.replaceTrack(track);
+    if (closing || sessionSuspended || token !== audioToken) return;
+    if (remotePlayback) {
+        remotePlayback.muted = replyPause?.muted ?? false;
+        remotePlayback.play().catch(() => {});
+    }
+    if (ready && enabled) {
+        sendEvent({ type: "session.input_audio.unmute" });
+        tell("audio-resumed", { token });
+    }
+}
+
+function observeMicrophoneTrack(track) {
+    if (!isWebKit || !track) return;
+    track.addEventListener("mute", () => tell("audio-track-muted"));
+    track.addEventListener("unmute", () => {
+        tell("audio-track-unmuted");
+        recoverMicrophone();
+    });
+    track.addEventListener("ended", () => {
+        tell("audio-track-ended");
+        recoverMicrophone();
+    });
+}
+
+async function recoverMicrophone() {
+    if (!isWebKit || !ready || closing || sessionSuspended || recoveringMicrophone) return;
+    recoveringMicrophone = true;
+    try {
+        (microphone?.getTracks?.() ?? []).forEach(item => item.stop());
+        microphone = await navigator.mediaDevices.getUserMedia({
+            audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true },
+            video: false
+        });
+        const track = microphone.getAudioTracks()[0];
+        track.enabled = microphoneAttached && !sessionSuspended;
+        if (sessionSuspended || closing) return;
+        observeMicrophoneTrack(track);
+        await micSender.replaceTrack(track);
+        if (microphoneAttached && !sessionSuspended) sendEvent({ type: "session.input_audio.unmute" });
+        tell("audio-track-recovered");
+    } catch (error) {
+        tell("audio-track-recovery-failed", { errorName: error?.name ?? "Error" });
+    } finally {
+        recoveringMicrophone = false;
+    }
+}
+
+document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible") recoverMicrophone();
+});
+
+let replyPause, replyPaused = false;
+function pauseSessionAudio(token) {
+    sessionSuspended = true;
+    resetAudio(token);
+    // Wyłączony tor może nadal przesyłać ciszę. Odłącz go na czas pauzy.
+    if (isWebKit && ready) micSender.replaceTrack(null).catch(() => tell("audio-track-detach-failed"));
+    if (remotePlayback) remotePlayback.muted = true;
+}
+
 function pushAudio(token, data) {
+    if (isWebKit) {
+        if (token !== audioToken || !ready || closing || sessionSuspended) return;
+        if (!microphoneAttached) {
+            microphoneAttached = true;
+            microphone?.getAudioTracks().forEach(track => { track.enabled = true; });
+            sendEvent({ type: "session.input_audio.unmute" });
+            tell("audio-sent", { token });
+        }
+        return;
+    }
     if (token !== audioToken || !ready || closing || !data.length) return;
     if (context.state !== "running") context.resume().catch(() => {});
     const bytes = Uint8Array.from(atob(data), c => c.charCodeAt(0));
@@ -243,7 +378,7 @@ function resetVideo(token) {
 }
 
 async function drawVideo(token, data) {
-    if (token !== videoToken || closing || !ready) return;
+    if (token !== videoToken || closing || !ready || sessionSuspended) return;
     if (video?.currentDirection !== "sendonly") {
         tell("video-failed", { token });
         return;
@@ -298,10 +433,11 @@ function dispose() {
     disposed = true;
     close();
     if (remotePlayback) {
+        replyPause?.detach();
         remotePlayback.pause();
         remotePlayback.srcObject = null;
     }
-    microphone?.stream.getTracks().forEach(track => track.stop());
+    (microphone?.stream ?? microphone)?.getTracks?.().forEach(track => track.stop());
     videoTrack?.stop();
     peer?.close();
     if (context?.state !== "closed") context?.close();
@@ -310,9 +446,22 @@ function dispose() {
 host.addEventListener("message", async ({ data: command }) => {
     try {
         switch (command.kind) {
-            case "open": await open(); break;
+            case "open":
+                if (isWebKit) {
+                    audioToken = command.token ?? 0;
+                    if (command.suspended) pauseSessionAudio(audioToken);
+                }
+                await open(command.withoutDevices === true);
+                break;
             case "answer": await peer.setRemoteDescription({ type: "answer", sdp: command.sdp }); break;
             case "reset-audio": resetAudio(command.token); break;
+            case "pause-session-audio": pauseSessionAudio(command.token); break;
+            case "reply-pause":
+                replyPaused = command.paused;
+                replyPause?.set(replyPaused);
+                if (sessionSuspended && remotePlayback) remotePlayback.muted = true;
+                break;
+            case "resume-audio": await resumeAudio(command.token, command.enabled); break;
             case "reset-video": resetVideo(command.token); break;
             case "audio": pushAudio(command.token, command.data); break;
             case "video": await drawVideo(command.token, command.data); break;
@@ -320,9 +469,13 @@ host.addEventListener("message", async ({ data: command }) => {
             case "close": close(); break;
             case "dispose": dispose(); break;
         }
-    } catch {
+    } catch (error) {
         if (!closing && command.kind === "video") tell("video-failed", { token: command.token });
-        else if (!closing) tell("failed");
+        else if (!closing) tell("failed", {
+            phase: globalThis.liveMediaPhase ?? "command",
+            errorName: typeof error?.name === "string" ? error.name : "Error",
+            errorMessage: typeof error?.message === "string" ? error.message.slice(0, 160) : ""
+        });
     }
 });
 tell("loaded");

@@ -7,9 +7,26 @@ import AppKit
 #endif
 
 @MainActor
-final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationDelegate {
-    static let model = "gpt-live-1.2"
-    static let name = "GPT-Live-1.2"
+final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationDelegate, WKUIDelegate {
+    nonisolated static let model = "gpt-live-1.2"
+    nonisolated static let name = "GPT-Live-1.2"
+    static func voicesFor(_ language: String) -> [String] {
+        switch language.components(separatedBy: "-").first {
+            case "ar": return "nader yomna".components(separatedBy: " ")
+            case "de": return "flitz juni nuri".components(separatedBy: " ")
+            case "en": return "aabha beacon cinder delta gleam halo meridian pearl quartz ripple stone vesper willow".components(separatedBy: " ")
+            case "es": return "calandria compas destello hornero lino luciernaga senda".components(separatedBy: " ")
+            case "fr": return "brise sillage".components(separatedBy: " ")
+            case "hi": return "nira".components(separatedBy: " ")
+            case "ja": return "harema shida".components(separatedBy: " ")
+            case "ko": return "noeul sandeul".components(separatedBy: " ")
+            case "pt": return "bossa tempo".components(separatedBy: " ")
+            case "tr": return "orkun yaz".components(separatedBy: " ")
+            case "zh": return "bailin tanyang".components(separatedBy: " ")
+            default: return voices
+        }
+    }
+
     static let voices = """
         aabha alloy ash bailin ballad beacon bossa brise calandria cedar cinder compas coral delta destello echo
         flitz gleam halo harema hornero juni lino luciernaga marin meridian nader nira noeul nuri orkun pearl quartz
@@ -24,6 +41,8 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
     private var setup: Task<Void, Never>?
     private var timeout: Task<Void, Never>?
     private var ready = false
+    private var pageLoaded = false
+    private var mediaSuspended = false
     private var closed = false
     private var audioToken = 0
     private var videoToken = 0
@@ -41,7 +60,7 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
 
     func start() throws {
         guard let resource = Bundle.main.url(forResource: "OpenAiMedia", withExtension: "html") else {
-            throw GeminiLiveError.openAiInvalidResponse
+            throw GeminiLiveError.openAiService(code: 0, reason: "missing_media_resource")
         }
         let config = WKWebViewConfiguration()
         config.websiteDataStore = .nonPersistent()
@@ -50,8 +69,10 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
         config.allowsInlineMediaPlayback = true
 #endif
         config.userContentController.add(self, name: "liveMedia")
+        try Self.installReplyPause(on: config)
         let view = WKWebView(frame: CGRect(x: 0, y: 0, width: 1, height: 1), configuration: config)
         view.navigationDelegate = self
+        view.uiDelegate = self
         Self.attachMediaView(view)
         web = view
         view.loadHTMLString(try String(contentsOf: resource, encoding: .utf8), baseURL: Self.page)
@@ -59,6 +80,28 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
             try? await Task.sleep(for: .seconds(45))
             if !Task.isCancelled { self?.fail(GeminiLiveError.openAiDisconnected) }
         }
+    }
+
+#if os(iOS)
+    @available(iOS 15.0, *)
+    func webView(
+        _ webView: WKWebView,
+        requestMediaCapturePermissionFor origin: WKSecurityOrigin,
+        initiatedByFrame frame: WKFrameInfo,
+        type: WKMediaCaptureType,
+        decisionHandler: @escaping (WKPermissionDecision) -> Void
+    ) {
+        decisionHandler(type == .microphone || type == .cameraAndMicrophone ? .grant : .deny)
+    }
+#endif
+
+    static func installReplyPause(on config: WKWebViewConfiguration) throws {
+        guard let url = Bundle.main.url(forResource: "ReplyPause", withExtension: "js") else {
+            throw GeminiLiveError.invalidResponse
+        }
+        let script = try String(contentsOf: url, encoding: .utf8)
+        config.userContentController.addUserScript(WKUserScript(
+            source: script, injectionTime: .atDocumentStart, forMainFrameOnly: true))
     }
 
     static func attachMediaView(_ view: WKWebView) {
@@ -89,14 +132,16 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
     }
 
     func webView(_ webView: WKWebView, didFailProvisionalNavigation navigation: WKNavigation!, withError error: Error) {
-        fail(GeminiLiveError.openAiInvalidResponse)
+        fail(GeminiLiveError.openAiService(code: (error as NSError).code, reason: "webview_navigation_failed"))
     }
 
     func userContentController(_ controller: WKUserContentController, didReceive message: WKScriptMessage) {
         guard !closed, message.frameInfo.isMainFrame,
               let value = message.body as? [String: Any], let kind = value["kind"] as? String else { return }
         switch kind {
-        case "loaded": post(["kind": "open"])
+        case "loaded":
+            pageLoaded = true
+            post(["kind": "open", "suspended": mediaSuspended, "token": audioToken])
         case "offer":
             guard let sdp = value["sdp"] as? String else { return }
             setup = Task { [weak self] in await self?.connect(sdp: sdp) }
@@ -104,6 +149,7 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
             guard !ready else { return }
             ready = true
             timeout?.cancel()
+            if mediaSuspended { post(["kind": "pause-session-audio", "token": audioToken]) }
             events(.success(.connected))
         case "audio":
             if ready, let encoded = value["data"] as? String, let data = Data(base64Encoded: encoded) {
@@ -113,9 +159,36 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
             if ready, value["token"] as? Int == audioToken {
                 events(.success(.mediaSent("audio", 1)))
             }
+        case "audio-resumed":
+            if ready, value["token"] as? Int == audioToken {
+                events(.success(.mediaSent("audio-resumed", 1)))
+            }
+        case "audio-track-muted", "audio-track-unmuted", "audio-track-ended", "audio-track-recovered",
+             "audio-track-recovery-failed", "audio-track-detach-failed":
+            if ready { events(.success(.mediaMetrics(kind))) }
+        case "playback-ready":
+            if ready { events(.success(.mediaSent("playback", 1))) }
+        case "reply-muted":
+            events(.success(.replyFinished))
         case "event":
             if let event = value["event"] as? [String: Any] { handle(event) }
-        case "failed": fail(GeminiLiveError.openAiDisconnected)
+        case "failed":
+            let rawPhase = value["phase"] as? String ?? "webrtc"
+            let rawError = value["errorName"] as? String ?? "Error"
+            let rawMessage = value["errorMessage"] as? String ?? ""
+            let allowed = CharacterSet(charactersIn: "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789_-")
+            let phase = rawPhase.replacingOccurrences(of: " ", with: "_")
+            let errorName = rawError.replacingOccurrences(of: " ", with: "_")
+            let message = rawMessage.unicodeScalars.map { allowed.contains($0) ? Character(String($0)) : "_" }
+            let safePhase = phase.count <= 48 && phase.unicodeScalars.allSatisfy(allowed.contains)
+                ? phase : "webrtc"
+            let safeError = errorName.count <= 48 && errorName.unicodeScalars.allSatisfy(allowed.contains)
+                ? errorName : "Error"
+            let safeMessage = String(message.prefix(120)).trimmingCharacters(in: CharacterSet(charactersIn: "_"))
+            fail(GeminiLiveError.openAiService(
+                code: 0,
+                reason: ["client", safePhase, safeError, safeMessage].filter { !$0.isEmpty }.joined(separator: "_")
+            ))
         default: break
         }
     }
@@ -157,11 +230,26 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
             guard (200..<300).contains(http.statusCode) else {
                 throw Self.serviceError(code: http.statusCode, body: body)
             }
-            guard let json = (try? JSONSerialization.jsonObject(with: body)) as? [String: Any],
-                  let transport = json["transport"] as? [String: Any],
-                  let answer = transport["sdp"] as? String, !answer.isEmpty
-            else { throw GeminiLiveError.openAiInvalidResponse }
-            post(["kind": "answer", "sdp": answer])
+            let json = (try? JSONSerialization.jsonObject(with: body)) as? [String: Any]
+            let transport = json?["transport"] as? [String: Any]
+            let jsonAnswer = (transport?["sdp"] as? String) ?? (json?["sdp"] as? String)
+            let rawAnswer = String(data: body, encoding: .utf8)?.trimmingCharacters(in: .whitespacesAndNewlines)
+            let answer = jsonAnswer?.trimmingCharacters(in: .whitespacesAndNewlines)
+                ?? ((rawAnswer?.hasPrefix("v=0") == true) ? rawAnswer : nil)
+            guard let answer, !answer.isEmpty else {
+                throw GeminiLiveError.openAiService(
+                    code: http.statusCode,
+                    reason: json == nil ? "unexpected_session_content" : "missing_transport_sdp"
+                )
+            }
+            let normalizedAnswerBody = answer
+                .replacingOccurrences(of: "\r\n", with: "\n")
+                .replacingOccurrences(of: "\r", with: "\n")
+                .split(separator: "\n", omittingEmptySubsequences: false)
+                .joined(separator: "\r\n")
+                .trimmingCharacters(in: .newlines)
+            let normalizedAnswer = normalizedAnswerBody + "\r\n"
+            post(["kind": "answer", "sdp": normalizedAnswer])
         } catch { if !Task.isCancelled { fail(error) } }
     }
 
@@ -214,7 +302,7 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
     }
 
     func sendAudio(_ data: Data) {
-        guard ready, queuedAudio < 6 else { return }
+        guard ready, !mediaSuspended, queuedAudio < 6 else { return }
         queuedAudio += 1
         post(["kind": "audio", "token": audioToken, "data": data.base64EncodedString()]) { [weak self] in
             self?.queuedAudio -= 1
@@ -222,11 +310,15 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
     }
 
     func sendVideo(_ data: Data) {
-        guard ready, !videoPending else { return }
+        guard ready, !mediaSuspended, !videoPending else { return }
         videoPending = true
         post(["kind": "video", "token": videoToken, "data": data.base64EncodedString()]) { [weak self] in
             self?.videoPending = false
         }
+    }
+
+    func setReplyPaused(_ paused: Bool) {
+        if ready { post(["kind": "reply-pause", "paused": paused]) }
     }
 
     func mute() {
@@ -234,9 +326,23 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
         if ready { post(["kind": "reset-audio", "token": audioToken]) }
     }
 
+    func suspendMedia() {
+        mediaSuspended = true
+        audioToken += 1
+        if pageLoaded { post(["kind": "pause-session-audio", "token": audioToken]) }
+    }
+
+    func resumeMedia(microphoneEnabled: Bool) {
+        mediaSuspended = false
+        if pageLoaded { post(["kind": "resume-audio", "token": audioToken, "enabled": microphoneEnabled]) }
+    }
+
     func stopVideo() {
+        // Przed gotowością strony nie ma żadnych klatek do unieważnienia.
+        // Numer po stronie WebKit i w aplikacji musi pozostać taki sam.
+        guard ready else { return }
         videoToken += 1
-        if ready { post(["kind": "reset-video", "token": videoToken]) }
+        post(["kind": "reset-video", "token": videoToken])
     }
 
     func sendText(_ text: String) throws {
@@ -248,7 +354,7 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
     func toolResponse(id: String, data: Data) {
         send(["type": "response.item.create", "item": ["type": "function_call_output", "call_id": id,
                                                        "output": String(decoding: data, as: UTF8.self)]])
-        send(["type": "response.create"])
+        if !mediaSuspended { send(["type": "response.create"]) }
     }
 
     private func send(_ event: [String: Any]) {
@@ -262,7 +368,7 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
             completion?()
             return
         }
-        view.evaluateJavaScript("window.receiveLiveMedia(" + String(decoding: data, as: UTF8.self) + ")") { _, error in
+        view.evaluateJavaScript("void window.receiveLiveMedia(" + String(decoding: data, as: UTF8.self) + ")") { _, error in
             if error != nil && completion == nil && !self.closed { self.fail(GeminiLiveError.openAiInvalidResponse) }
             completion?()
         }

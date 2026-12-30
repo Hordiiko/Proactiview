@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Gemini / GPT-യുമായുള്ള ശബ്ദ സംഭാഷണങ്ങൾക്കായി Proactiview മൈക്രോഫോൺ ഉപയോഗിക്കുന്നു.";
-"NSCameraUsageDescription" = "Proactiview ക്യാമറ ഉപയോഗിക്കുന്നതിനാൽ Gemini / GPT-ന് നിങ്ങളുടെ ചുറ്റുപാടുകളെ വിവരിക്കാൻ കഴിയും.";
+"NSMicrophoneUsageDescription" = "മോഡലുമായുള്ള ശബ്ദ സംഭാഷണങ്ങൾക്കായി Proactiview മൈക്രോഫോൺ ഉപയോഗിക്കുന്നു.";
+"NSCameraUsageDescription" = "Proactiview ക്യാമറ ഉപയോഗിക്കുന്നതിനാൽ മോഡലിന് നിങ്ങളുടെ ചുറ്റുപാടുകൾ വിവരിക്കാനാകും.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview ഒരു സംഭാഷണത്തിനിടെ നിങ്ങൾ എടുക്കുന്ന ഫോട്ടോകൾ Proactiview ആൽബത്തിലേക്ക് സംരക്ഷിക്കുന്നു.";
-"NSScreenCaptureUsageDescription" = "Proactiview, ആപ്പുകൾ ഉപയോഗിക്കാനും ദൃശ്യമായത് വിവരിക്കാനും നിങ്ങളെ സഹായിക്കുന്നതിന് Gemini / GPT-മായി നിങ്ങളുടെ സ്‌ക്രീൻ പങ്കിടുന്നു.";
+"NSScreenCaptureUsageDescription" = "എന്താണ് ദൃശ്യമാകുന്നത് എന്ന് വിവരിക്കുന്നതിനായി Proactiview നിങ്ങളുടെ സ്‌ക്രീൻ മോഡലുമായി പങ്കിടുന്നു.";
 "NSPhotoLibraryUsageDescription" = "പകർത്തിയ ചിത്രങ്ങൾ തുറക്കുക";
+"START_CONVERSATION" = "സംഭാഷണം ആരംഭിക്കുക";
+"NSBluetoothAlwaysUsageDescription" = "റേ-ബാൻ മെറ്റാ ഗ്ലാസുകളിലേക്ക് കണക്റ്റുചെയ്യാൻ Proactiview ബ്ലൂടൂത്ത് ഉപയോഗിക്കുന്നു.";
+"NSLocalNetworkUsageDescription" = "റേ-ബാൻ മെറ്റാ ഗ്ലാസുകളിൽ നിന്ന് വീഡിയോ സ്വീകരിക്കുന്നതിന് പ്രോ ആക്റ്റിവ്യൂ ലോക്കൽ നെറ്റ്‌വർക്ക് ഉപയോഗിക്കുന്നു.";

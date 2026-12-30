@@ -1,1 +1,5 @@
-Poprawiono komunikat o wyczerpaniu kredytów Gemini i układ ekranu głównego. Kopie JSON zachowują osobną instrukcję dla OpenAI ustawioną na urządzeniu Apple.
+Włącz „Pokazuj zakładki podczas rozmowy” i gest potrząśnięcia. W trakcie rozmowy zmień głos w ustawieniach. Potrząśnij telefonem, by wznowić rozmowę, i ponownie, by ją wstrzymać. Sprawdź działania TalkBacka na wybranym głosie.
+
+Wyłącz i ponownie włącz wyszukiwanie w Google. Poproś Gemini o sprawdzenie godzin otwarcia muzeum. Spróbuj przerwać odpowiedź Gemini Live Duplex 1 na głośniku i w słuchawkach.
+
+W ustawieniach wybierz „Konfiguracja połączenia z okularami Meta”.

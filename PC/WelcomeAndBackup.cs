@@ -19,40 +19,63 @@ internal sealed partial class MainWindow
         heading.Inlines.Add(new Run(description) { FontSize = 16, FontWeight = FontWeights.Normal });
         AutomationProperties.SetName(heading, $"{title}. {description}");
         content.Children.Add(heading);
-        var provider = ProviderPicker();
-        content.Children.Add(FieldLabel(strings["live_model"], provider));
-        content.Children.Add(provider);
+        AddModelOrder(content, out var order);
         var originalOpenAiKey = settings.KeyFor(true);
         var gemini = AddProviderKey(content, false, settings.ApiKey);
         var openAi = AddProviderKey(content, true, originalOpenAiKey);
-        var save = Button("save", () =>
+        var shared = SettingsCheckBox(content, "duplex_shared", settings.DuplexUseGemini);
+        var sharedLabel = DuplexLive.Name + ". " + strings["duplex_shared"];
+        shared.Content = new TextBlock { Text = sharedLabel, TextWrapping = TextWrapping.Wrap };
+        AutomationProperties.SetName(shared, sharedLabel);
+        var custom = Column();
+        content.Children.Add(custom);
+        var duplex = AddDuplexKey(custom);
+        void UpdateDuplex() => custom.Visibility = shared.IsChecked == true ? Visibility.Collapsed : Visibility.Visible;
+        shared.Click += (_, _) => UpdateDuplex();
+        UpdateDuplex();
+        var save = Button("welcome_start", () =>
         {
-            var useOpenAi = (string)provider.SelectedValue == OpenAiLiveProtocol.Provider;
             var geminiKey = NormalizeKey(gemini.Text);
             var openAiKey = NormalizeKey(openAi.Text);
-            var primary = useOpenAi ? openAiKey : geminiKey;
-            if (primary.Length == 0 || !IsKeyFormat(geminiKey) || !IsKeyFormat(openAiKey))
+            var duplexKey = shared.IsChecked == true ? OpenAiCredential.Read(settings.ProtectedDuplexKey) : NormalizeKey(duplex.Text);
+            foreach (var (editor, key) in new[] { (gemini, geminiKey), (openAi, openAiKey), (duplex, duplexKey) })
             {
-                var invalidOpenAi = primary.Length == 0 ? useOpenAi : IsKeyFormat(geminiKey);
-                SetStatus(strings.ForProvider(primary.Length == 0 ? "key_missing" : "key_invalid", invalidOpenAi));
-                (invalidOpenAi ? openAi : gemini).Focus();
+                if (IsKeyFormat(key)) continue;
+                Announce("key_invalid");
+                editor.Focus();
+                return;
+            }
+            if (geminiKey.Length == 0 && openAiKey.Length == 0 && (shared.IsChecked == true || duplexKey.Length == 0))
+            {
+                Announce("key_missing");
+                var firstEditor = order[0].Value switch
+                {
+                    "openai" => openAi,
+                    "duplex" when shared.IsChecked != true => duplex,
+                    _ => gemini
+                };
+                firstEditor.Focus();
                 return;
             }
             var draft = settings with
             {
                 ApiKey = geminiKey,
-                WindowsLiveProvider = useOpenAi ? OpenAiLiveProtocol.Provider : null,
+                WindowsLiveProvider = order[0].Value,
+                ModelOrder = order.Select(item => item.Value).ToArray(),
+                DuplexUseGemini = shared.IsChecked == true,
                 WelcomeCompleted = true
             };
-            if (!SaveCredentials(draft, openAiKey, originalOpenAiKey)) return;
+            if (!SaveCredentials(draft, openAiKey, originalOpenAiKey, duplexKey)) return;
+            var conversation = pendingConversation;
+            var favorites = pendingFavorites;
             ShowHome();
-            if (startAfterSave) StartConversation();
+            if (startAfterSave) StartConversation(conversation, favorites);
         });
         var actions = new WrapPanel();
         actions.Children.Add(save);
         content.Children.Add(actions);
         AddBackupActions(content, welcome: true);
-        Display(Scroll(content), startAfterSave ? provider : heading, null);
+        Display(Scroll(content), startAfterSave ? gemini : heading, null);
 
     }
 

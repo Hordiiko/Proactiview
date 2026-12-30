@@ -9,6 +9,7 @@ on:
       - Publish Android internal test
       - Publish Apple TestFlight
       - Store credential health
+      - App Review status monitor
       - Create GitHub release
       - Backup store configuration
     types: [completed]

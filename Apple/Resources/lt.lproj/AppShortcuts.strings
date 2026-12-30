@@ -1,1 +1,3 @@
 "Start a conversation in ${applicationName}" = "Pradėkite pokalbį — ${applicationName}";
+"Run the first call shortcut in ${applicationName}" = "Pokalbio spartusis veiksmas 1 — ${applicationName}";
+"Run the second call shortcut in ${applicationName}" = "Pokalbio spartusis veiksmas 2 — ${applicationName}";

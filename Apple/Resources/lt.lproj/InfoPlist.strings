@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Proactiview naudoja mikrofoną balso pokalbiams su Gemini / GPT.";
-"NSCameraUsageDescription" = "Proactiview naudoja fotoaparatą, todėl Gemini / GPT gali apibūdinti jūsų aplinką.";
+"NSMicrophoneUsageDescription" = "„Proactiview“ naudoja mikrofoną balso pokalbiams su modeliu.";
+"NSCameraUsageDescription" = "„Proactiview“ naudoja fotoaparatą, kad modelis galėtų apibūdinti jūsų aplinką.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview pokalbio metu padarytas nuotraukas išsaugo Proactiview albume.";
-"NSScreenCaptureUsageDescription" = "Proactiview bendrina ekraną su Gemini / GPT, kad padėtų jums naudoti programas ir aprašyti, kas matoma.";
+"NSScreenCaptureUsageDescription" = "„Proactiview“ bendrina ekraną su modeliu, kad apibūdintų, kas matoma.";
 "NSPhotoLibraryUsageDescription" = "Atidarykite užfiksuotus vaizdus";
+"START_CONVERSATION" = "Pradėkite pokalbį";
+"NSBluetoothAlwaysUsageDescription" = "„Proactiview“ naudoja „Bluetooth“, kad prisijungtų prie „Ray-Ban Meta“ akinių.";
+"NSLocalNetworkUsageDescription" = "„Proactiview“ naudoja vietinį tinklą, kad gautų vaizdo įrašus iš „Ray-Ban Meta“ akinių.";

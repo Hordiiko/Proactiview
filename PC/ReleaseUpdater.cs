@@ -14,7 +14,7 @@ internal static class ReleaseUpdater
     private const string AssetName = "Proactiview-Windows-x64.zip";
     private const string Releases = "https://api.github.com/repos/" + Repository + "/releases";
     private const long MaximumBytes = 512 * 1024 * 1024;
-    private static readonly Regex VersionName = new(@"\A[0-9]{1,6}(\.[0-9]{1,6}){1,2}\z");
+    private static readonly Regex VersionName = new(@"\A[0-9]{1,6}(\.[0-9]{1,6}){1,3}\z");
     private static readonly HttpClient Http = new() { Timeout = TimeSpan.FromSeconds(15) };
 
     internal sealed record Download(string Version, Uri Address, long Size, string Digest);
@@ -22,12 +22,19 @@ internal static class ReleaseUpdater
     internal static string CurrentVersion { get; } = typeof(ReleaseUpdater).Assembly
         .GetCustomAttribute<AssemblyInformationalVersionAttribute>()!.InformationalVersion.Split('+')[0];
 
+    internal static string DisplayVersion(string name)
+    {
+        var version = Version.Parse(name);
+        return version.Revision < 0 ? name : $"{version.ToString(3)} ({version.Revision})";
+    }
+
     public static async Task<Update?> CheckAsync(CancellationToken cancellation)
     {
         using var json = await GetReleaseAsync("/latest", cancellation);
         if (VersionFromTag(json.RootElement, CurrentVersion) is not { } latest) return null;
         DateTimeOffset? installedPublished = null;
-        if (latest != CurrentVersion && NumericVersion(latest) == NumericVersion(CurrentVersion))
+        if (latest != CurrentVersion && Version.Parse(CurrentVersion).Revision < 0
+            && Version.Parse(latest).Revision < 0 && NumericVersion(latest) == NumericVersion(CurrentVersion))
         {
             using var installed = await GetReleaseAsync("/tags/v" + CurrentVersion, cancellation);
             installedPublished = PublishedAt(installed.RootElement);
@@ -41,7 +48,7 @@ internal static class ReleaseUpdater
         var target = Path.Combine(directory, AssetName);
         if (!await IsVerifiedAsync(target, download, cancellation))
             await DownloadAsync(download, directory, target, cancellation);
-        return new Update(download.Version, target);
+        return new Update(DisplayVersion(download.Version), target);
     }
 
     private static async Task<JsonDocument> GetReleaseAsync(string path, CancellationToken cancellation)
@@ -59,7 +66,8 @@ internal static class ReleaseUpdater
     {
         if (VersionFromTag(release, current) is not { } version || version == current) return null;
         var order = NumericVersion(version).CompareTo(NumericVersion(current));
-        if (order < 0 || (order == 0 && !(PublishedAt(release) > installedPublished))) return null;
+        if (order < 0 || (order == 0 && (Version.Parse(current).Revision >= 0
+            || Version.Parse(version).Revision >= 0 || !(PublishedAt(release) > installedPublished)))) return null;
         foreach (var asset in release.GetProperty("assets").EnumerateArray())
         {
             if (asset.GetProperty("name").GetString() != AssetName) continue;
@@ -86,7 +94,9 @@ internal static class ReleaseUpdater
         var parts = name.Split('.');
         if (parts.Length == 2 && parts[1].Length > 1 && parts[1][0] == '0')
             return new Version(version.Major, 0, version.Minor);
-        return new Version(version.Major, version.Minor, Math.Max(0, version.Build));
+        // The first build uses a three-part tag so older clients can discover it.
+        return new Version(version.Major, version.Minor, Math.Max(0, version.Build),
+            version.Revision < 0 ? 1 : version.Revision);
     }
 
     private static DateTimeOffset? PublishedAt(JsonElement release) =>

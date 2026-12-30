@@ -25,10 +25,25 @@ internal sealed record Settings
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public string? ProtectedOpenAiKey { get; init; }
     [JsonIgnore] public bool UsesOpenAi => WindowsLiveProvider == OpenAiLiveProtocol.Provider;
-    [JsonIgnore] public string CallKey => KeyFor(UsesOpenAi);
-    [JsonIgnore] public bool HasBothKeys => ApiKey.Length != 0 && KeyFor(true).Length != 0;
-    [JsonIgnore] public bool HasAnyKey => ApiKey.Length != 0 || KeyFor(true).Length != 0;
-    [JsonIgnore] public bool AvailableModelIsOpenAi => (UsesOpenAi || ApiKey.Length == 0) && KeyFor(true).Length != 0;
+    public string[]? ModelOrder { get; init; }
+    public bool DuplexUseGemini { get; init; } = true;
+    public string? DuplexSystemInstruction { get; init; }
+    public bool AllowDuplexSearch { get; init; } = true;
+    public string? DuplexVoice { get; init; }
+    public string? ProtectedDuplexKey { get; init; }
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? DuplexApiKey { get; init; }
+    [JsonIgnore] public bool UsesDuplex => WindowsLiveProvider == "duplex";
+    [JsonIgnore] public string[] Order => (ModelOrder ?? [WindowsLiveProvider ?? "gemini"])
+        .Concat(["gemini", "openai", "duplex"]).Where(id => id is "gemini" or "openai" or "duplex").Distinct().ToArray();
+    [JsonIgnore] public string[] Available => Order.Where(id => KeyFor(id).Length != 0).ToArray();
+    [JsonIgnore] public string CallKey => KeyFor(WindowsLiveProvider ?? "gemini");
+    [JsonIgnore] public bool HasAnyKey => Available.Length != 0;
+    public string KeyFor(string id) => id switch
+    {
+        "duplex" => DuplexUseGemini ? ApiKey : OpenAiCredential.Read(ProtectedDuplexKey),
+        "openai" => KeyFor(true),
+        _ => ApiKey
+    };
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? OpenAiApiKey { get; init; }
     [JsonPropertyName("openAiSystemInstruction"), JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public string? OpenAiSystemInstruction { get; init; }
@@ -57,13 +72,16 @@ internal sealed record TranscriptLine(bool Gemini, string Text)
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? Provider { get; init; }
 
     public string Speaker(Strings strings) => !Gemini ? strings["speaker_user"]
-        : Provider == OpenAiLiveProtocol.Provider ? OpenAiLiveProtocol.Name : strings["speaker_gemini"];
+        : strings["speaker_gemini"];
 }
 
 internal sealed record Conversation(Guid Id, DateTimeOffset Updated, string Name, bool Favorite,
     List<TranscriptLine> Transcript)
 {
-    public static Conversation New() => new(Guid.NewGuid(), DateTimeOffset.Now, "", false, []);
+    // Kopia rozmowy przy zmianie modelu dziedziczy tę samą decyzję o zapisie.
+    [JsonIgnore] public bool KeepHistory { get; private init; } = true;
+    public static Conversation New(bool keepHistory = true) =>
+        new(Guid.NewGuid(), DateTimeOffset.Now, "", false, []) { KeepHistory = keepHistory };
 
     public string Title(Strings strings)
     {
@@ -90,6 +108,7 @@ internal sealed class LocalStore
     private readonly string historyDirectory;
     private readonly object gate = new();
     private SavedData? data;
+    public DiagnosticLog Diagnostics { get; }
     private static readonly JsonSerializerOptions LegacyJson = new() { RespectNullableAnnotations = true };
 
     public LocalStore() : this(AppContext.BaseDirectory, Path.Combine(
@@ -102,6 +121,7 @@ internal sealed class LocalStore
         settingsPath = Path.GetFullPath(Path.Combine(applicationDirectory, "settings.json"));
         previousSettingsPath = Path.GetFullPath(Path.Combine(profileDirectory, "settings.json"));
         historyDirectory = Path.Combine(profileDirectory, "History");
+        Diagnostics = new DiagnosticLog(Path.Combine(profileDirectory, "Diagnostics"));
     }
 
     public Settings ReadSettings()
@@ -125,11 +145,13 @@ internal sealed class LocalStore
 
     public void SaveConversations(IEnumerable<Conversation> conversations)
     {
+        var saved = conversations.Where(item => item.KeepHistory).ToArray();
+        if (saved.Length == 0) return;
         lock (gate)
         {
             var current = Load();
             var updated = new Dictionary<Guid, Conversation>(current.Conversations);
-            foreach (var item in conversations)
+            foreach (var item in saved)
                 updated[item.Id] = item with { Transcript = [.. item.Transcript] };
             Save(current with { Conversations = updated });
         }
@@ -157,7 +179,9 @@ internal sealed class LocalStore
                 data = data with { Settings = data.Settings with
                 {
                     CaptureFolder = null, LastRunVersion = null, ProtectedOpenAiKey = null,
-                    WindowsLiveProvider = data.Settings.UsesOpenAi ? OpenAiLiveProtocol.Provider : "gemini",
+                    WindowsLiveProvider = data.Settings.Order[0], ModelOrder = data.Settings.Order,
+                    ProtectedDuplexKey = null,
+                    DuplexApiKey = includeApiKey ? OpenAiCredential.Read(data.Settings.ProtectedDuplexKey) : null,
                     OpenAiApiKey = includeApiKey && data.Settings.KeyFor(true) is { Length: > 0 } key ? key : null
                 } };
             PortableBackup.Write(path, data, includeApiKey);
@@ -187,7 +211,16 @@ internal sealed class LocalStore
                     ? incoming.Settings.AllowOpenAiSearch : current.Settings.AllowOpenAiSearch,
                 ProtectedOpenAiKey = incoming.Settings.OpenAiApiKey is { } openAiKey
                     ? OpenAiCredential.Protect(openAiKey) : current.Settings.ProtectedOpenAiKey,
-                OpenAiApiKey = null,
+                OpenAiApiKey = null, DuplexApiKey = null,
+                ModelOrder = incoming.Settings.ModelOrder ?? (incoming.Settings.WindowsLiveProvider is null ? current.Settings.Order : incoming.Settings.Order),
+                DuplexVoice = incoming.Settings.DuplexVoice ?? current.Settings.DuplexVoice,
+                DuplexUseGemini = importedSettings.TryGetProperty("duplexUseGemini", out _)
+                    ? incoming.Settings.DuplexUseGemini : current.Settings.DuplexUseGemini,
+                DuplexSystemInstruction = incoming.Settings.DuplexSystemInstruction ?? current.Settings.DuplexSystemInstruction,
+                AllowDuplexSearch = importedSettings.TryGetProperty("allowDuplexSearch", out _)
+                    ? incoming.Settings.AllowDuplexSearch : current.Settings.AllowDuplexSearch,
+                ProtectedDuplexKey = incoming.Settings.DuplexApiKey is { Length: > 0 } duplexKey
+                    ? OpenAiCredential.Protect(duplexKey) : current.Settings.ProtectedDuplexKey,
                 CallShortcutsMobile = incoming.Settings.CallShortcutsMobile ?? current.Settings.CallShortcutsMobile,
                 LastRunVersion = current.Settings.LastRunVersion,
                 FriendlyCaptureNames = importedSettings.TryGetProperty("friendlyCaptureNames", out _)

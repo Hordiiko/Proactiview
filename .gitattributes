@@ -1,0 +1,5 @@
+/gradlew text eol=lf
+/gradlew.bat -text
+/gradle/wrapper/gradle-wrapper.jar binary
+/gradle/wrapper/gradle-wrapper.properties text eol=lf
+/.java-version text eol=lf

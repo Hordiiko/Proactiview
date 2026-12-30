@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Proactiview dafay jëfandikoo mikro bi ngir waxtaan ak Gemini / GPT.";
-"NSCameraUsageDescription" = "Proactiview dafay jëfandikoo kamera bi suko defee Gemini / GPT mëna fësal li la wër.";
+"NSMicrophoneUsageDescription" = "Proactiview dafay jëfandikoo mikro bi ngir waxtaan ak model bi ci baat.";
+"NSCameraUsageDescription" = "Proactiview dafay jëfandikoo kamera bi ngir model bi mëna fësal li la wër.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview dafay denc nataal yi nga jëlee ci ab waxtaan ci albom Proactiview.";
-"NSScreenCaptureUsageDescription" = "Proactiview dafay séddoo sa ekraŋ ak Gemini / GPT ngir jàppale la jëfandikoo aplikaasioŋ yi ak leeral li ñuy gis.";
+"NSScreenCaptureUsageDescription" = "Proactiview dafay séddoo sa ekraŋ ak model bi ngir fësal li ñuy gis.";
 "NSPhotoLibraryUsageDescription" = "Ubbi nataal yiñ jàpp";
+"START_CONVERSATION" = "Tambalil waxtaan";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview dafay jëfandikoo Bluetooth ngir boole ay lonet Ray-Ban Meta.";
+"NSLocalNetworkUsageDescription" = "Proactiview dafay jëfandikoo reso bi ngir jot wideo ci lonetu Ray-Ban Meta.";

@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Proactiview 使用麥克風與 Gemini / GPT 進行語音對話。";
-"NSCameraUsageDescription" = "Proactiview 使用相機，因此 Gemini / GPT 可以描述您周圍的環境。";
+"NSMicrophoneUsageDescription" = "Proactiview 使用麥克風與模特兒進行語音對話。";
+"NSCameraUsageDescription" = "Proactiview 使用攝像頭，因此模型可以描述您的周圍環境。";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview 將通話過程中拍攝的照片儲存到 Proactiview 相簿中。";
-"NSScreenCaptureUsageDescription" = "Proactiview 與 Gemini / GPT 分享您的螢幕，以協助您使用應用程式並描述可見內容。";
+"NSScreenCaptureUsageDescription" = "Proactiview 與模型共享您的螢幕來描述可見內容。";
 "NSPhotoLibraryUsageDescription" = "打開捕捉的影像";
+"START_CONVERSATION" = "開始對話";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview 使用藍牙連接雷朋 Meta 眼鏡。";
+"NSLocalNetworkUsageDescription" = "Proactiview 使用本地網路接收來自 Ray-Ban Meta 眼鏡的影片。";

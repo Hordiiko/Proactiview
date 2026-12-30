@@ -1,10 +1,15 @@
 import Foundation
 import AVFoundation
+#if os(iOS)
+import UIKit
+#endif
 
 @MainActor
 final class AppModel: ObservableObject {
     @Published private(set) var conversations: [Conversation] = []
-    @Published var callState: CallState = .idle
+    @Published var callState: CallState = .idle {
+        didSet { if !isCallActive { resetInterruptions() } }
+    }
 #if os(iOS)
     @Published var shouldOpenCallFromShortcut = false
 #endif
@@ -21,6 +26,8 @@ final class AppModel: ObservableObject {
     @Published private(set) var isSavingPhoto = false
     @Published var isTranscriptVisible = false
     @Published private(set) var settings = AppSettings()
+    private var pendingSettings: AppSettings?
+    private var settingsSaveTask: Task<Void, Never>?
     @Published private(set) var didLoad = false
     @Published private(set) var hasCredentials = false
     @Published private(set) var canSwitchModel = false
@@ -34,49 +41,279 @@ final class AppModel: ObservableObject {
 
     let store: ConversationStore
     let keyStore: APIKeyStore
+    let duplexKeyStore = APIKeyStore(duplex: true)
     let openAiKeyStore = APIKeyStore(openAi: true)
     let settingsStore: AppSettingsStore
-    private let transport = GeminiLiveTransport()
+    private let transport: GeminiLiveTransport
     private let audio = LiveAudioEngine()
     private let callSounds = CallSoundPlayer()
     private let webSearch = WebSearchService()
+    private var pendingSearch: Task<Void, Never>?
+    private var searchID: String?
     private lazy var camera = LiveCameraController()
     #if os(macOS)
     private let screenCapture = MacScreenCaptureController()
+    #elseif os(iOS)
+    private let screenCapture = IOSScreenCaptureController()
     #endif
     private var eventTask: Task<Void, Never>?
     private var callID = UUID()
     private var usesOpenAi = false
-    private var fallbackUsed = false
+    @Published private var activeProvider = "gemini"
+    private var savesHistory = true
+    private var changingCamera = false
+    private let log = DiagnosticLog.shared
+    private var connectionStart = ProcessInfo.processInfo.systemUptime
+    private var firstResponseStart: TimeInterval?
+    private var sentAudio = false
+    private var droppedMedia = Set<String>()
+    var usesDuplex: Bool { activeProvider == "duplex" }
+    private var usesWebRTCAudio: Bool {
+#if os(iOS)
+        usesOpenAi || usesDuplex
+#else
+        usesOpenAi
+#endif
+    }
+    private var attempts = 1
+    private var sessionReady = false
+    private var availableProviders: [String] = []
     private var switchingModel = false
+    private var sessionOptions: AppSettings.LiveOptions?
+    private var previousOptions: AppSettings.LiveOptions?
+    private var refreshingOptions = false
+    private var refreshAfterConnect = false
+    private var switchRollbackProvider: String?
+    private var switchConversation: Conversation?
+    private var restoringModelAfterFailedSwitch = false
     private var restoreScreenOnConnect = false
     private var activeTranscriptSpeaker: Bool?
     private var continuedConversationID: UUID?
     private var diagnosticAudioPacketCount = 0
     private var preConnectionResponseAudio: [Data] = []
-    private var shouldStartCameraForSession = false
-    private var connectionCuePlayed = false
+    private var readyCue = CallSoundPlayer.ReadyCue(refreshingOptions: false)
+    private var connectionCuePlayed: Bool { readyCue.pending == nil }
     private var responsePlaybackActive = false
+    private var echoMonitor = EchoMonitor()
     private var voicePreviewPlayer: AVAudioPlayer?
     private var voicePreviewGeneration = UUID()
+    @Published private(set) var isShakePaused = false
+    private var drainingReply = false
+    private var duplexToolIDs = Set<String>()
+    private var lastDuplexAction: (name: String, tool: Bool, time: TimeInterval)?
+    private var lastSpeechEnd: TimeInterval = 0
+    private var audioEnd: TimeInterval = 0
     private var shakeRestoreState: (microphone: Bool, camera: Bool, screen: Bool, light: Bool)?
     private var textEntryVideoRestoreState: (camera: Bool, screen: Bool)?
+    enum Interruption: Hashable { case otherTab, phoneCall, audioSession }
+    @Published private var interruptions = Set<Interruption>()
+    @Published private(set) var awayFromCall = false
+    private var changingPause = false
+    var canToggleInTab: Bool {
+        isCallActive && awayFromCall && interruptions.isSubset(of: [.otherTab])
+            && (!isMediaSuspended || interruptions.contains(.otherTab))
+    }
+    @Published private(set) var isMediaSuspended = false
+    private var interruptionTask: Task<Void, Never>?
+    private var interruptionID = UUID()
+    private var restoreLightAfterPause = false
+    private var restoreScreenAfterPause = false
+    private var screenID = UUID()
+    #if os(iOS)
+    private var phoneInterruptionObserver: NSObjectProtocol?
+    private var phoneCallMonitor: IOSPhoneCallMonitor?
+    #endif
 
     init(
         store: ConversationStore = ConversationStore(),
         keyStore: APIKeyStore = APIKeyStore(),
-        settingsStore: AppSettingsStore = AppSettingsStore()
+        settingsStore: AppSettingsStore = AppSettingsStore(),
+        transport: GeminiLiveTransport = GeminiLiveTransport()
     ) {
         self.store = store
         self.keyStore = keyStore
         self.settingsStore = settingsStore
+        self.transport = transport
+        log.record(.appStart)
+        #if os(iOS)
+        phoneInterruptionObserver = NotificationCenter.default.addObserver(
+            forName: AVAudioSession.interruptionNotification,
+            object: nil,
+            queue: .main
+        ) { [weak self] notification in
+            Task { @MainActor in self?.handlePhoneInterruption(notification) }
+        }
+        phoneCallMonitor = IOSPhoneCallMonitor { [weak self] isActive in
+            self?.setInterruption(.phoneCall, active: isActive)
+        }
+        #endif
+    }
+
+    deinit {
+        #if os(iOS)
+        if let phoneInterruptionObserver {
+            NotificationCenter.default.removeObserver(phoneInterruptionObserver)
+        }
+        phoneCallMonitor?.stop()
+        #endif
+    }
+
+    #if os(iOS)
+    private func handlePhoneInterruption(_ notification: Notification) {
+        guard let rawType = notification.userInfo?[AVAudioSessionInterruptionTypeKey] as? UInt,
+              let type = AVAudioSession.InterruptionType(rawValue: rawType) else { return }
+        switch type {
+        case .began:
+            setInterruption(.audioSession, active: true)
+        case .ended:
+            setInterruption(.audioSession, active: false)
+        @unknown default:
+            break
+        }
+    }
+    #endif
+
+    // Zmiana zakładki, telefon i sesja audio kończą się niezależnie. Ręczna
+    // pauza ma własny stan i nigdy nie jest cofana przez powrót na stronę główną.
+    @discardableResult
+    func setInterruption(_ reason: Interruption, active: Bool, stayInTab: Bool = false) -> Task<Void, Never>? {
+        guard isCallActive else { return nil }
+        if reason == .otherTab {
+            awayFromCall = active || stayInTab
+            if !active { stopVoicePreview() }
+            if !awayFromCall && !isShakePaused && !isMediaSuspended && (restoreScreenAfterPause || restoreScreenOnConnect) {
+                let id = interruptionID
+                return Task { [weak self] in
+                    guard let self, self.interruptionID == id, !self.awayFromCall, self.isCallActive,
+                          !self.isMediaSuspended, !self.isShakePaused, !self.isScreenSharing else { return }
+                    self.restoreScreenAfterPause = false
+                    self.restoreScreenOnConnect = false
+                    await self.toggleScreenSharing(playSound: false)
+                }
+            }
+        }
+        if active {
+            stopVoicePreview()
+            guard interruptions.insert(reason).inserted else { return interruptionTask }
+            guard interruptions.count == 1 else { return interruptionTask }
+        } else {
+            guard interruptions.remove(reason) != nil else { return interruptionTask }
+            guard interruptions.isEmpty else { return interruptionTask }
+        }
+
+        let stopScreen = active && isScreenSharing
+        if active {
+            interruptionTask?.cancel()
+            let firstPause = !isMediaSuspended
+            cancelSearch()
+            isMediaSuspended = true
+            restoreLightAfterPause = restoreLightAfterPause || isLightEnabled
+            restoreScreenAfterPause = restoreScreenAfterPause || stopScreen
+            screenID = UUID()
+            isScreenSharing = false
+            audio.setCaptureEnabled(false)
+            audio.setPlaybackSuspended(true)
+            audio.interruptPlayback()
+            endReply()
+            preConnectionResponseAudio.removeAll(keepingCapacity: true)
+            responsePlaybackActive = false
+            if isCameraEnabled || cameraWanted { stopVideoSources() }
+            isCameraEnabled = false
+            isLightEnabled = false
+            if firstPause {
+                log.record(reason == .otherTab ? .tabPause : .phonePause)
+                if reason == .otherTab && !isShakePaused { callSounds.play(.shakeoff) }
+            }
+        }
+
+        // Przy szybkich kliknięciach wznawianie czeka na zakończenie zatrzymywania.
+        let previous = interruptionTask
+        let id = interruptionID
+        interruptionTask = Task { [weak self] in
+            if active {
+                guard let self, self.interruptionID == id, self.isCallActive else { return }
+                // Nie czekaj z wyciszeniem WebRTC na uruchomienie aparatu albo ReplayKit.
+                await self.transport.suspendMedia()
+                await previous?.value
+                if stopScreen && self.interruptionID == id { await self.screenCapture.stop() }
+                return
+            }
+            await previous?.value
+            guard let self, self.interruptionID == id, self.isCallActive else { return }
+            if reason != .otherTab { try? await Task.sleep(for: .milliseconds(500)) }
+            guard !Task.isCancelled, self.interruptionID == id, self.interruptions.isEmpty, self.isMediaSuspended else { return }
+            if self.switchingModel { self.refreshAfterConnect = true }
+            if !self.isShakePaused && self.needsSessionRefresh {
+                self.isMediaSuspended = false
+                self.audio.setPlaybackSuspended(false)
+                self.log.record(reason == .otherTab ? .tabResume : .phoneResume)
+                // Stary transport pozostaje wyciszony aż do zamknięcia.
+                self.interruptionTask = nil
+                await self.refreshSession()
+                return
+            }
+            await self.transport.resumeMedia(microphoneEnabled: self.isMicrophoneEnabled && !self.isShakePaused)
+            guard !Task.isCancelled, self.interruptionID == id, self.interruptions.isEmpty else { return }
+            self.isMediaSuspended = false
+            self.audio.setPlaybackSuspended(false)
+            self.updateAudioCapture()
+            self.log.record(reason == .otherTab ? .tabResume : .phoneResume)
+            guard !self.isShakePaused else { return }
+            if reason == .otherTab { self.signalResume() }
+            if !self.awayFromCall && (self.restoreScreenAfterPause || self.restoreScreenOnConnect) {
+                self.restoreScreenOnConnect = false
+                await self.toggleScreenSharing(playSound: false)
+                if self.interruptionID == id && !self.isMediaSuspended { self.restoreScreenAfterPause = false }
+            } else if self.sessionReady && self.isCameraRequestedEnabled {
+                await self.startDefaultCamera()
+            }
+        }
+        return interruptionTask
+    }
+
+    private func resetInterruptions() {
+        cancelSearch()
+        interruptionID = UUID()
+        interruptionTask?.cancel()
+        interruptionTask = nil
+        interruptions.removeAll()
+        awayFromCall = false
+        isMediaSuspended = false
+        restoreLightAfterPause = false
+        restoreScreenAfterPause = false
     }
 
     func load() async {
+#if DEBUG && targetEnvironment(simulator)
+        if ProcessInfo.processInfo.arguments.contains("-UITestLocalCall") {
+            conversations = [Conversation(name: "Próba historii", transcript: [
+                TranscriptEntry(gemini: true, text: "Poprzednia odpowiedź")
+            ])]
+            didLoad = true
+            return
+        }
+#endif
         defer { refreshKeys(); didLoad = true }
         do {
             conversations = try await store.load().sorted { $0.updatedAt > $1.updatedAt }
-            let loadedSettings = try await settingsStore.load()
+            var loadedSettings = try await settingsStore.load()
+            if !loadedSettings.openAiSearchDefaultMigrated {
+                loadedSettings.allowOpenAiSearch = true
+                loadedSettings.openAiSearchDefaultMigrated = true
+                try await settingsStore.save(loadedSettings)
+            }
+#if os(iOS)
+            if !loadedSettings.iosScreenCommandMigrated {
+                if !loadedSettings.callControlMenuCommands.contains(.screen) {
+                    loadedSettings.callControlMenuCommands.append(.screen)
+                }
+                if !loadedSettings.callControlActionCommands.contains(.screen) {
+                    loadedSettings.callControlActionCommands.append(.screen)
+                }
+                loadedSettings.iosScreenCommandMigrated = true
+                try await settingsStore.save(loadedSettings)
+            }
+#endif
             AppLocalization.setLanguage(loadedSettings.languageCode)
             settings = loadedSettings
         } catch {
@@ -84,11 +321,56 @@ final class AppModel: ObservableObject {
         }
     }
 
+    func stageSettings(_ value: AppSettings) {
+        guard value != pendingSettings else { return }
+        if awayFromCall && !isMediaSuspended && !isShakePaused,
+           settings.liveOptions(for: activeProvider) != value.liveOptions(for: activeProvider) {
+            setInterruption(.otherTab, active: true)
+        }
+        settingsSaveTask?.cancel()
+        pendingSettings = value == settings ? nil : value
+        guard pendingSettings != nil else { return }
+        settingsSaveTask = Task { [weak self] in
+            try? await Task.sleep(for: .milliseconds(350))
+            guard !Task.isCancelled else { return }
+            self?.flushSettings()
+        }
+    }
+
+    // Nawet przy bezpośrednim powrocie z edytora modelu nowe wartości są już
+    // dostępne przed wznowieniem. Na zapis na dysku nie musi czekać interfejs.
+    func flushSettings() {
+        guard let value = pendingSettings else { return }
+        settingsSaveTask?.cancel()
+        pendingSettings = nil
+        applySettings(value)
+        Task { await persistSettings(value) }
+    }
+
+    private func applySettings(_ newSettings: AppSettings) {
+        AppLocalization.setLanguage(newSettings.languageCode)
+        let echoChanged = settings.echoProtection != newSettings.echoProtection
+        settings = newSettings
+        if isTranscriptVisible && !newSettings.hasTranscriptControl {
+            isTranscriptVisible = false
+        }
+        if isCallActive && echoChanged {
+            setCallEchoProtection(newSettings.echoProtection)
+        }
+        refreshKeys()
+    }
+
     func saveSettings(_ newSettings: AppSettings) async {
+        applySettings(newSettings)
+        await persistSettings(newSettings)
+    }
+
+    private func persistSettings(_ newSettings: AppSettings) async {
+#if DEBUG && targetEnvironment(simulator)
+        if ProcessInfo.processInfo.arguments.contains("-UITestLocalCall") { return }
+#endif
         do {
             try await settingsStore.save(newSettings)
-            AppLocalization.setLanguage(newSettings.languageCode)
-            settings = newSettings
         } catch {
             presentedError = error.localizedDescription
         }
@@ -105,6 +387,12 @@ final class AppModel: ObservableObject {
                 echoProtection: settings.echoProtection,
                 allowGoogleSearch: settings.allowGoogleSearch,
                 prompts: [settings.languageCode: settings.systemInstruction],
+                modelOrder: settings.modelOrder,
+                duplexVoice: settings.duplexVoice,
+                duplexApiKey: includeAPIKey ? try duplexKeyStore.read() : nil,
+                duplexUseGemini: settings.duplexUseGemini,
+                duplexSystemInstruction: settings.duplexSystemInstruction,
+                allowDuplexSearch: settings.allowDuplexSearch,
                 openAiApiKey: includeAPIKey ? try openAiKeyStore.read() : nil,
                 liveProvider: settings.liveProvider, openAiVoice: settings.openAiVoice,
                 allowOpenAiSearch: settings.allowOpenAiSearch,
@@ -112,7 +400,9 @@ final class AppModel: ObservableObject {
                 callShortcutsMobile: .init(firstAction: settings.firstCallShortcut.rawValue,
                                            secondAction: settings.secondCallShortcut.rawValue,
                                            firstMessage: settings.firstCallShortcutMessage,
-                                           secondMessage: settings.secondCallShortcutMessage)
+                                           secondMessage: settings.secondCallShortcutMessage),
+                friendlyCaptureNames: settings.friendlyCaptureNames,
+                captureNameDateTime: settings.captureNameDateTime
             ),
             conversations: conversations
         )
@@ -125,18 +415,29 @@ final class AppModel: ObservableObject {
         do {
             let archive = try await store.importArchive(data)
             if let key = archive.settings.apiKey, !key.isEmpty { try keyStore.save(key) }
+            if let key = archive.settings.duplexApiKey, !key.isEmpty { try duplexKeyStore.save(key) }
             if let key = archive.settings.openAiApiKey, !key.isEmpty { try openAiKeyStore.save(key) }
             var importedSettings = settings
             importedSettings.welcomeCompleted = true
             importedSettings.voiceName = archive.settings.voice ?? ""
-            if let provider = archive.settings.liveProvider, ["openai", "gemini"].contains(provider) {
-                importedSettings.liveProvider = provider
+            if archive.settings.modelOrder != nil || archive.settings.liveProvider != nil {
+                importedSettings.modelOrder = AppSettings.normalizedOrder(archive.settings.modelOrder,
+                    preferred: archive.settings.liveProvider ?? "gemini")
+                importedSettings.liveProvider = importedSettings.modelOrder[0]
             }
+            if let voice = archive.settings.duplexVoice {
+                importedSettings.duplexVoice = voice
+            }
+            importedSettings.duplexUseGemini = archive.settings.duplexUseGemini ?? importedSettings.duplexUseGemini
+            importedSettings.duplexSystemInstruction = archive.settings.duplexSystemInstruction ?? importedSettings.duplexSystemInstruction
+            importedSettings.allowDuplexSearch = archive.settings.allowDuplexSearch ?? importedSettings.allowDuplexSearch
             if let voice = archive.settings.openAiVoice, OpenAiLiveTransport.voices.contains(voice) {
                 importedSettings.openAiVoice = voice
             }
             importedSettings.allowOpenAiSearch = archive.settings.allowOpenAiSearch ?? importedSettings.allowOpenAiSearch
             importedSettings.echoProtection = archive.settings.echoProtection ?? false
+            importedSettings.friendlyCaptureNames = archive.settings.friendlyCaptureNames ?? importedSettings.friendlyCaptureNames
+            importedSettings.captureNameDateTime = archive.settings.captureNameDateTime ?? importedSettings.captureNameDateTime
             if let shortcuts = archive.settings.callShortcutsMobile {
                 if let action = IOSCallShortcutAction(rawValue: shortcuts.firstAction) {
                     importedSettings.firstCallShortcut = action
@@ -169,15 +470,24 @@ final class AppModel: ObservableObject {
     }
 
     func refreshKeys() {
-        let gemini = (try? keyStore.read())?.isEmpty == false
-        let openAi = (try? openAiKeyStore.read())?.isEmpty == false
-        hasCredentials = gemini || openAi
-        canSwitchModel = gemini && openAi
+        availableProviders = settings.modelOrder.filter { provider in
+            return (try? credentials(for: provider).read())?.isEmpty == false
+        }
+        hasCredentials = !availableProviders.isEmpty
+        canSwitchModel = availableProviders.count > 1
     }
 
-    func loadAssistantVoices(languageCode: String? = nil, useOpenAi: Bool = false) async {
+    private func credentials(for provider: String) -> APIKeyStore {
+        switch provider {
+        case "duplex": settings.duplexUseGemini ? keyStore : duplexKeyStore
+        case "openai": openAiKeyStore
+        default: keyStore
+        }
+    }
+
+    func loadAssistantVoices(languageCode: String? = nil, useOpenAi: Bool = false, draftKey: String? = nil) async {
         if useOpenAi {
-            assistantVoices = OpenAiLiveTransport.voices.map {
+            assistantVoices = OpenAiLiveTransport.voicesFor(languageCode ?? settings.languageCode).map {
                 GeminiVoiceOption(id: $0, name: $0.capitalized, usesDemo: false)
             }
             return
@@ -190,14 +500,14 @@ final class AppModel: ObservableObject {
                 GeminiVoiceOption(id: $0, name: $0, usesDemo: true)
             }
             assistantVoices = standard
-            guard let key = try keyStore.read(), !key.isEmpty else { return }
+            guard let key = try draftKey ?? keyStore.read(), !key.isEmpty else { return }
             let code = languageCode ?? settings.languageCode
             let remote = try await GeminiVoiceService.voices(apiKey: key, locale: Locale(identifier: code))
             assistantVoices = standard + remote.filter { candidate in
                 !standard.contains(where: { $0.id.caseInsensitiveCompare(candidate.id) == .orderedSame })
             }
         } catch {
-            VoicePreviewDiagnostics.write("catalog error=\(error.localizedDescription)")
+            log.record(.voiceError)
             assistantVoices = AppSettings.availableVoices.map {
                 GeminiVoiceOption(id: $0, name: $0, usesDemo: true)
             }
@@ -205,18 +515,19 @@ final class AppModel: ObservableObject {
     }
 
     func previewAssistantVoice(id: String, useOpenAi: Bool = false, draftKey: String? = nil) async {
+        guard !Task.isCancelled, !isCallActive || (canToggleInTab && (isMediaSuspended || isShakePaused)) else { return }
         if let current = previewingVoiceID {
             stopVoicePreview()
             if current == id { return }
         }
-        guard let voice = assistantVoices.first(where: { $0.id == id }) else { return }
+        let voice = assistantVoices.first(where: { $0.id == id })
+        guard let voice else { return }
         let generation = UUID()
         voicePreviewGeneration = generation
         previewingVoiceID = id
         defer {
             if voicePreviewGeneration == generation {
-                previewingVoiceID = nil
-                voicePreviewPlayer = nil
+                stopVoicePreview()
             }
         }
         do {
@@ -230,26 +541,24 @@ final class AppModel: ObservableObject {
                 data = try await GeminiVoiceService.preview(voice: voice, apiKey: key, sampleText: sample)
             }
             guard voicePreviewGeneration == generation else { return }
-            let player = try AVAudioPlayer(data: data)
 #if os(iOS)
-            let session = AVAudioSession.sharedInstance()
-            try session.setCategory(.playback, mode: .spokenAudio, options: [.duckOthers])
-            try session.setActive(true)
+            // Podczas rozmowy próbka korzysta z istniejącej sesji z mikrofonem.
+            if !isCallActive {
+                try await audio.session.activate(.preview)
+            }
 #endif
+            guard voicePreviewGeneration == generation, !Task.isCancelled else { return }
+            let player = try AVAudioPlayer(data: data)
             voicePreviewPlayer = player
             player.prepareToPlay()
             let started = player.play()
-            VoicePreviewDiagnostics.write(
-                "player voice=\(voice.id.isEmpty ? "default" : voice.id) started=\(started) duration=\(player.duration)"
-            )
+            log.record(started ? .voicePlayback : .voiceError)
             while player.isPlaying && !Task.isCancelled && voicePreviewGeneration == generation {
                 try await Task.sleep(for: .milliseconds(100))
             }
         } catch {
-            guard voicePreviewGeneration == generation else { return }
-            VoicePreviewDiagnostics.write(
-                "error voice=\(voice.id.isEmpty ? "default" : voice.id) type=\(String(describing: type(of: error))) message=\(error.localizedDescription)"
-            )
+            guard voicePreviewGeneration == generation, !Task.isCancelled else { return }
+            log.record(.voiceError)
             presentedError = L("settings.voice_preview_error")
         }
     }
@@ -259,6 +568,9 @@ final class AppModel: ObservableObject {
         voicePreviewPlayer?.stop()
         voicePreviewPlayer = nil
         previewingVoiceID = nil
+#if os(iOS)
+        audio.session.release(.preview)
+#endif
     }
 
     func toggleFavorite(_ id: UUID) async {
@@ -270,12 +582,18 @@ final class AppModel: ObservableObject {
     }
 
     func deleteConversation(_ id: UUID) async {
+        guard canDeleteConversation(id) else { return }
         conversations.removeAll { $0.id == id }
         do { try await store.save(conversations) }
         catch { presentedError = error.localizedDescription }
     }
 
+    func canDeleteConversation(_ id: UUID) -> Bool {
+        !isCallActive || id != continuedConversationID
+    }
+
     func deleteConversations(_ ids: Set<UUID>) async {
+        guard ids.allSatisfy({ canDeleteConversation($0) }) else { return }
         conversations.removeAll { ids.contains($0.id) }
         do { try await store.save(conversations) }
         catch { presentedError = error.localizedDescription }
@@ -300,60 +618,103 @@ final class AppModel: ObservableObject {
         catch { presentedError = error.localizedDescription }
     }
 
-    func startConversation(continuing conversation: Conversation? = nil, switchTo: Bool? = nil) async {
-        guard !isCallActive || switchTo != nil else { return }
+    @discardableResult
+    func startConversation(continuing conversation: Conversation? = nil, switchTo: String? = nil,
+                           saveHistory: Bool = true) async -> Bool {
+        guard !isCallActive || switchTo != nil else { return false }
+        stopVoicePreview()
         let id = UUID()
         callID = id
-        let previousCamera = isCameraRequestedEnabled
+        prepareConversation(continuing: conversation, switching: switchTo != nil, saveHistory: saveHistory)
         if switchTo == nil {
-            fallbackUsed = false
+            sessionOptions = nil
+            previousOptions = nil
+            refreshingOptions = false
+            refreshAfterConnect = false
+            attempts = 1
+            switchingModel = false
+            restoringModelAfterFailedSwitch = false
+            resetShake()
+            duplexToolIDs.removeAll()
+            lastDuplexAction = nil
             isMicrophoneEnabled = true
+            isCameraRequestedEnabled = true
             callEchoProtection = settings.echoProtection
+            log.record(callEchoProtection ? .echoSettingOn : .echoSettingOff)
             isUsingFrontCamera = false
             isTranscriptVisible = false
         }
         homeNotice = nil
-        resetDiagnostics()
-        connectionCuePlayed = false
+#if DEBUG && targetEnvironment(simulator)
+        // Test nawigacji bez kluczy, mikrofonu, kamery i połączenia z dostawcą.
+        if ProcessInfo.processInfo.arguments.contains("-UITestLocalCall") {
+            savesHistory = false
+            if ProcessInfo.processInfo.arguments.contains("-UITestGlassesVideo") {
+                usingRayBan = true
+                isCameraEnabled = true
+            }
+            callState = .connected
+            return true
+        }
+#endif
+        connectionStart = ProcessInfo.processInfo.systemUptime
+        firstResponseStart = nil
+        sentAudio = false
+        droppedMedia.removeAll()
+        readyCue = CallSoundPlayer.ReadyCue(refreshingOptions: refreshingOptions)
         preConnectionResponseAudio.removeAll(keepingCapacity: true)
         callSounds.cancelPendingConnectionCue()
         diagnostic("start rozmowy")
         let key: String
         do {
-            let gemini = try keyStore.read() ?? ""
-            let openAi = try openAiKeyStore.read() ?? ""
-            let preferred = switchTo ?? (settings.liveProvider == "openai")
-            usesOpenAi = preferred ? !openAi.isEmpty : gemini.isEmpty
-            let storedKey = usesOpenAi ? openAi : gemini
+            refreshKeys()
+            activeProvider = switchTo ?? availableProviders.first ?? "gemini"
+            log.record(usesDuplex ? .geminiLiveDuplex1 : activeProvider == "openai" ? .gptLive12 : .gemini4Live)
+            usesOpenAi = activeProvider == "openai"
+            echoMonitor = EchoMonitor()
+            log.record(callEchoProtection ? .echoCallOn : .echoCallOff)
+            if usesDuplex { log.record(.echoBypassDuplex) }
+            if usesWebRTCAudio { log.record(.echoWebRTC) }
+            let storedKey = try credentials(for: activeProvider).read() ?? ""
             guard !storedKey.isEmpty else {
+                log.record(.keyError)
                 presentedError = L("home.no_key")
-                return
+                return false
             }
             key = storedKey
         } catch {
+            log.record(.keyError)
             presentedError = error.localizedDescription
-            return
+            return false
         }
 
-        liveTranscript = conversation?.transcript ?? []
-        continuedConversationID = conversation?.id
-
+        sessionReady = false
         callState = .connecting
         geminiTechnicalState = "Łączenie i uwierzytelnianie"
-        microphoneTechnicalState = "Oczekiwanie na połączenie z Gemini"
-        guard await LiveAudioEngine.requestRecordPermission() else {
+        microphoneTechnicalState = "Oczekiwanie na połączenie z modelem"
+        let microphoneAuthorized = await LiveAudioEngine.requestRecordPermission()
+        guard callID == id else { return false }
+        guard microphoneAuthorized else {
+            log.record(.microphoneError)
+            isCameraRequestedEnabled = false
+            clearCallContext()
             callState = .failed(L("call.microphone_permission_error"))
             presentedError = L("call.microphone_permission_error")
-            return
+            return false
         }
 
-        let cameraAuthorized = await LiveCameraController.requestPermission()
-        guard callID == id else { return }
+        let cameraAuthorized = isCameraRequestedEnabled ? await LiveCameraController.requestPermission() : false
+        guard callID == id else { return false }
+        let phoneCameraAvailable = cameraAuthorized && (camera.hasBackCamera || camera.hasFrontCamera)
         #if os(iOS)
         camera.resetAutomaticLighting()
+        if isCameraRequestedEnabled && !phoneCameraAvailable && !RayBan.shared.enabled {
+            isCameraRequestedEnabled = false
+            log.record(.cameraError)
+        }
+        #else
+        isCameraRequestedEnabled = isCameraRequestedEnabled && phoneCameraAvailable
         #endif
-        shouldStartCameraForSession = (switchTo == nil || previousCamera) && cameraAuthorized &&
-            (camera.hasBackCamera || camera.hasFrontCamera)
 
         do {
             let stream = await transport.eventStream()
@@ -368,23 +729,45 @@ final class AppModel: ObservableObject {
                     await self.finishWithError(error)
                 }
             }
-            let instruction = usesOpenAi ? settings.openAiSystemInstruction : settings.systemInstruction
+            let current = settings.liveOptions(for: activeProvider)
+            let options: AppSettings.LiveOptions
+            if restoringModelAfterFailedSwitch, let previousOptions {
+                // Wycofanie zmiany głosu nie może przywrócić wyłączonego wyszukiwania.
+                options = .init(instruction: previousOptions.instruction, voice: previousOptions.voice,
+                                search: previousOptions.search && current.search, usesSharedKey: current.usesSharedKey)
+            } else {
+                options = current
+            }
+            sessionOptions = options
             let configuration = GeminiLiveConfiguration(
-                instruction: instruction.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
-                    ? AppSettings.defaultSystemInstruction(for: settings.languageCode)
-                    : instruction,
-                voiceName: usesOpenAi ? settings.openAiVoice : settings.voiceName,
+                instruction: options.instruction,
+                voiceName: options.voice,
                 history: conversation?.transcript ?? [],
-                videoEnabled: shouldStartCameraForSession || Self.screenSharingIsAvailable,
-                lightControlEnabled: shouldStartCameraForSession && camera.hasTorch,
+                videoEnabled: isCameraRequestedEnabled || Self.screenSharingIsAvailable,
+                lightControlEnabled: isCameraRequestedEnabled && camera.hasTorch,
                 screenSharingAvailable: Self.screenSharingIsAvailable,
-                photoCaptureAvailable: shouldStartCameraForSession,
-                allowGoogleSearch: usesOpenAi ? settings.allowOpenAiSearch : settings.allowGoogleSearch,
-                useOpenAi: usesOpenAi
+                photoCaptureAvailable: isCameraRequestedEnabled,
+                allowGoogleSearch: options.search,
+                useOpenAi: usesOpenAi,
+                useDuplex: activeProvider == "duplex"
             )
-            try await transport.connect(apiKey: key, configuration: configuration)
+            log.record(configuration.allowGoogleSearch ? .searchOn : .searchOff)
+#if os(iOS)
+            // WebKit sam zarządza dźwiękiem. Nie może go wyłączyć spóźniona operacja po próbce.
+            await audio.session.waitForRelease()
+            guard callID == id else { return false }
+#endif
+            try await transport.connect(apiKey: key, configuration: configuration, suspended: isMediaSuspended)
+            return true
         } catch {
-            if callID == id { await finishWithError(error) }
+            guard callID == id else { return false }
+            if switchTo != nil {
+                log.record(.failure(error))
+                presentedError = error.localizedDescription
+            } else {
+                await finishWithError(error)
+            }
+            return false
         }
     }
 
@@ -393,54 +776,120 @@ final class AppModel: ObservableObject {
     }
 
     var callStatusDescription: String {
-        applyingCallProvider(to: callState.accessibilityDescription)
+        callState == .connected ? activeModelDescription : callState.accessibilityDescription
     }
 
-    private func applyingCallProvider(to message: String) -> String {
-        usesOpenAi ? message.replacingOccurrences(of: "Gemini", with: OpenAiLiveTransport.name) : message
+    var activeModelDescription: String {
+        String(format: L("talking_to"), AppSettings.modelName(activeProvider))
     }
 
     func switchModel(automatic: Bool = false) async {
-        guard canSwitchModel, !switchingModel else { return }
+        guard ((!isShakePaused && !isMediaSuspended) || automatic), canSwitchModel, !switchingModel,
+              let index = availableProviders.firstIndex(of: activeProvider) else { return }
+        log.record(automatic ? .automaticSwitch : .switchModel)
+        let other = availableProviders[(index + 1) % availableProviders.count]
+        await replaceSession(provider: other, automatic: automatic)
+    }
+
+    private var needsSessionRefresh: Bool {
+        guard let sessionOptions, !switchingModel,
+              sessionOptions != settings.liveOptions(for: activeProvider) else { return false }
+        guard (try? credentials(for: activeProvider).read())?.isEmpty == false else {
+            presentedError = L("home.no_key")
+            return false
+        }
+        return true
+    }
+
+    private func refreshSession() async {
+        refreshingOptions = true
+        previousOptions = sessionOptions
+        await replaceSession(provider: activeProvider, automatic: false)
+    }
+
+    private func replaceSession(provider: String, automatic: Bool) async {
+        cancelSearch()
         switchingModel = true
-        if automatic { fallbackUsed = true }
-        defer { switchingModel = false }
+        attempts = automatic ? attempts + 1 : 1
         let id = UUID()
         callID = id
-        let other = !usesOpenAi
         var saved = conversations.first { $0.id == continuedConversationID } ?? Conversation(name: "")
         saved.transcript = liveTranscript
+        switchRollbackProvider = automatic ? nil : activeProvider
+        switchConversation = saved
+        restoringModelAfterFailedSwitch = false
         callState = .connecting
         if !automatic { eventTask?.cancel() }
         eventTask = nil
-        audio.stop()
-        camera.stop()
+        stopVideoSources()
+        await audio.stop()
+        guard callID == id else { return }
         isCameraEnabled = false
         isLightEnabled = false
-        restoreScreenOnConnect = isScreenSharing
-#if os(macOS)
+        restoreScreenOnConnect = isScreenSharing || restoreScreenAfterPause || restoreScreenOnConnect
+        restoreScreenAfterPause = false
+#if os(macOS) || os(iOS)
         await screenCapture.stop()
 #endif
         isScreenSharing = false
         await transport.close()
-        guard callID == id else { return }
+        guard callID == id else {
+            switchingModel = false
+            return
+        }
         activeTranscriptSpeaker = nil
-        await startConversation(continuing: saved, switchTo: other)
-        AccessibilityAnnouncer.announce(L("model_switched"))
+        let switched = await startConversation(continuing: saved, switchTo: provider)
+        if !switched && switchingModel && isCallActive { await finishWithError(GeminiLiveError.disconnected) }
+    }
+
+    private func restoreModelAfterFailedSwitch() async {
+        guard switchingModel, !restoringModelAfterFailedSwitch,
+              let previousProvider = switchRollbackProvider,
+              let conversation = switchConversation else { return }
+        restoringModelAfterFailedSwitch = true
+        diagnostic("przywracanie poprzedniego modelu po nieudanej zmianie")
+        let id = UUID()
+        callID = id
+        eventTask = nil
+        stopVideoSources()
+        await audio.stop()
+        guard callID == id else { return }
+        isCameraEnabled = false
+        isLightEnabled = false
+        await transport.close()
+        guard callID == id, switchingModel, isCallActive else { return }
+        let restored = await startConversation(continuing: conversation, switchTo: previousProvider)
+        if !restored {
+            switchingModel = false
+            restoringModelAfterFailedSwitch = false
+            switchRollbackProvider = nil
+            switchConversation = nil
+            callState = .failed(presentedError ?? L("call.disconnected"))
+            await saveLiveConversationIfNeeded()
+        }
     }
 
     func endConversation() async {
-        callID = UUID()
+        log.record(.callEnd)
+        switchingModel = false
+        refreshAfterConnect = false
+        resetInterruptions()
+        resetShake()
+        let id = UUID()
+        callID = id
         restoreScreenOnConnect = false
         let wasConnected = callState == .connected || callState == .reconnecting
         eventTask?.cancel()
         eventTask = nil
-        audio.stop()
-        camera.stop()
-        #if os(macOS)
+        stopVoicePreview()
+        stopVideoSources()
+        await audio.stop()
+        guard callID == id else { return }
+        #if os(macOS) || os(iOS)
         await screenCapture.stop()
         #endif
         await transport.close()
+        guard callID == id else { return }
         activeTranscriptSpeaker = nil
         preConnectionResponseAudio.removeAll(keepingCapacity: true)
         callState = .ended
@@ -456,20 +905,44 @@ final class AppModel: ObservableObject {
         await saveLiveConversationIfNeeded()
     }
 
-    func toggleMicrophone() {
+    func toggleMicrophone(playSound: Bool = true) {
+        guard (!isMediaSuspended && !isShakePaused) || !playSound else { return }
         isMicrophoneEnabled.toggle()
+        if !isMicrophoneEnabled { cancelSearch() }
+        log.record(isMicrophoneEnabled ? .microphoneOn : .microphoneOff)
         updateAudioCapture()
+#if os(iOS)
+        if usesDuplex {
+            let id = callID
+            Task { [weak self] in
+                guard let self, self.callID == id else { return }
+                await self.transport.setDuplexMicrophone(self.isMicrophoneEnabled)
+            }
+        } else if !isMicrophoneEnabled { Task { try? await transport.finishAudioStream() } }
+        else if usesOpenAi { Task { await transport.sendAudio(Data([0])) } }
+#else
         if !isMicrophoneEnabled { Task { try? await transport.finishAudioStream() } }
-        callSounds.play(isMicrophoneEnabled ? .enable : .disable)
+#endif
+        if playSound { callSounds.play(isMicrophoneEnabled ? .enable : .disable) }
     }
 
     func toggleCallEchoProtection() {
-        callEchoProtection.toggle()
+        setCallEchoProtection(!callEchoProtection)
+        callSounds.play(callEchoProtection ? .enable : .disable)
+    }
+
+    private func setCallEchoProtection(_ enabled: Bool) {
+        guard callEchoProtection != enabled else { return }
+        callEchoProtection = enabled
+        log.record(callEchoProtection ? .echoCallOn : .echoCallOff)
         updateAudioCapture()
     }
 
     private func updateAudioCapture() {
-        audio.setCaptureEnabled(isMicrophoneEnabled && !(callEchoProtection && responsePlaybackActive))
+        let blocked = isMicrophoneEnabled && !usesDuplex && callEchoProtection && responsePlaybackActive
+        audio.setCaptureEnabled(isCallActive && !isMediaSuspended && !isShakePaused && isMicrophoneEnabled && !blocked)
+        // W GPT Live na Apple o wysyłaniu dźwięku decyduje osobna ścieżka WebRTC.
+        if !usesOpenAi, let event = echoMonitor.transition(blocked: blocked) { log.record(event) }
     }
 
     #if os(iOS)
@@ -478,7 +951,7 @@ final class AppModel: ObservableObject {
             AccessibilityAnnouncer.announce(L("call.shortcut_unavailable"))
             return
         }
-        let action = slot == .first ? settings.firstCallShortcut : settings.secondCallShortcut
+        let action = slot.action(in: settings)
         switch action {
         case .model:
             if canSwitchModel { await switchModel() }
@@ -503,14 +976,14 @@ final class AppModel: ObservableObject {
     func setTextEntryActive(_ active: Bool) async {
         if active {
             guard textEntryVideoRestoreState == nil else { return }
-            textEntryVideoRestoreState = (isCameraEnabled, isScreenSharing)
-            if isCameraEnabled {
-                camera.stop()
+            textEntryVideoRestoreState = (isCameraRequestedEnabled, isScreenSharing)
+            if isCameraRequestedEnabled {
+                stopVideoSources()
                 isCameraEnabled = false
                 isCameraRequestedEnabled = false
                 isLightEnabled = false
             }
-            #if os(macOS)
+            #if os(macOS) || os(iOS)
             if isScreenSharing { await screenCapture.stop() }
             #endif
             isScreenSharing = false
@@ -520,7 +993,7 @@ final class AppModel: ObservableObject {
 
         guard let restore = textEntryVideoRestoreState else { return }
         textEntryVideoRestoreState = nil
-        #if os(macOS)
+        #if os(macOS) || os(iOS)
         if restore.screen {
             await toggleScreenSharing()
             return
@@ -531,7 +1004,7 @@ final class AppModel: ObservableObject {
 
     func sendTextMessage(_ text: String) async -> Bool {
         let normalized = text.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard !normalized.isEmpty,
+        guard !isMediaSuspended, !isShakePaused, !usesDuplex, !normalized.isEmpty,
               callState == .connected || callState == .reconnecting else { return false }
         do {
             try await transport.sendText(normalized)
@@ -544,29 +1017,61 @@ final class AppModel: ObservableObject {
     }
 
     func handleShakeGesture() async {
-        guard callState == .connecting || callState == .connected || callState == .reconnecting else { return }
+        guard isCallActive, !changingPause, !awayFromCall || canToggleInTab else { return }
+        changingPause = true
+        defer { changingPause = false }
+        if awayFromCall {
+            let id = interruptionID
+            stopVoicePreview()
+            flushSettings()
+            if interruptions.contains(.otherTab) {
+                await setInterruption(.otherTab, active: false, stayInTab: true)?.value
+                // Ręczna pauza sprzed zmiany zakładki wymaga również przywrócenia źródeł.
+                guard interruptionID == id, isCallActive, isShakePaused, canToggleInTab else { return }
+            }
+        }
+        guard !isMediaSuspended else { return }
         if let restore = shakeRestoreState {
-            shakeRestoreState = nil
-            if restore.microphone != isMicrophoneEnabled { toggleMicrophone() }
-            if restore.camera, !isCameraEnabled { toggleCamera() }
-            #if os(macOS)
-            if restore.screen, !isScreenSharing { await toggleScreenSharing() }
+            resetShake()
+            if needsSessionRefresh {
+                isMicrophoneEnabled = restore.microphone
+                isCameraRequestedEnabled = restore.camera
+                restoreScreenOnConnect = restore.screen || restoreScreenAfterPause || restoreScreenOnConnect
+                restoreLightAfterPause = restore.light
+                await refreshSession()
+                return
+            }
+            if restore.microphone != isMicrophoneEnabled { toggleMicrophone(playSound: false) }
+            await transport.setReplyPaused(false)
+            if restore.camera, !isCameraEnabled { await applyCameraState(enabled: true, playSound: false) }
+            #if os(macOS) || os(iOS)
+            if restore.screen || restoreScreenAfterPause || restoreScreenOnConnect {
+                if awayFromCall { restoreScreenAfterPause = true }
+                else if !isScreenSharing && !isMediaSuspended {
+                    restoreScreenAfterPause = false
+                    restoreScreenOnConnect = false
+                    await toggleScreenSharing(playSound: false)
+                }
+            }
             #endif
             if restore.light, isCameraEnabled { try? await setLight(enabled: true) }
             AccessibilityAnnouncer.announce(L("call.media_resumed"))
-            callSounds.play(.shakeon)
+            signalResume()
             return
         }
 
-        shakeRestoreState = (isMicrophoneEnabled, isCameraEnabled, isScreenSharing, isLightEnabled)
-        if isMicrophoneEnabled { toggleMicrophone() }
-        if isCameraEnabled {
-            camera.stop()
+        isShakePaused = true
+        drainingReply = lastSpeechEnd > 0 && ProcessInfo.processInfo.systemUptime < lastSpeechEnd + 0.55
+        shakeRestoreState = (isMicrophoneEnabled, isCameraRequestedEnabled, isScreenSharing, isLightEnabled)
+        if isMicrophoneEnabled { toggleMicrophone(playSound: false) }
+        await transport.setReplyPaused(true)
+        if isCameraEnabled || isCameraRequestedEnabled {
+            stopVideoSources()
             isCameraEnabled = false
             isCameraRequestedEnabled = false
             isLightEnabled = false
         }
-        #if os(macOS)
+        #if os(macOS) || os(iOS)
         if isScreenSharing {
             await screenCapture.stop()
             isScreenSharing = false
@@ -578,18 +1083,19 @@ final class AppModel: ObservableObject {
     }
 
     func disableActiveMedia() async {
-        guard isMicrophoneEnabled || isCameraEnabled || isScreenSharing else { return }
+        guard !isMediaSuspended else { return }
+        guard isMicrophoneEnabled || isCameraRequestedEnabled || isScreenSharing else { return }
         if isMicrophoneEnabled {
             isMicrophoneEnabled = false
             audio.setCaptureEnabled(false)
         }
-        if isCameraEnabled {
-            camera.stop()
+        if isCameraRequestedEnabled {
+            stopVideoSources()
             isCameraEnabled = false
             isCameraRequestedEnabled = false
             isLightEnabled = false
         }
-        #if os(macOS)
+        #if os(macOS) || os(iOS)
         if isScreenSharing { await screenCapture.stop() }
         #endif
         isScreenSharing = false
@@ -600,7 +1106,18 @@ final class AppModel: ObservableObject {
     }
 
     func toggleCamera() {
-        #if os(macOS)
+        guard !isShakePaused, !isMediaSuspended else { return }
+        if !sessionReady {
+            isCameraRequestedEnabled.toggle()
+            #if DEBUG && targetEnvironment(simulator)
+            if ProcessInfo.processInfo.arguments.contains("-UITestGlassesVideo") {
+                usingRayBan = false
+                isCameraEnabled = isCameraRequestedEnabled
+            }
+            #endif
+            return
+        }
+        #if os(macOS) || os(iOS)
         if isScreenSharing {
             Task {
                 await screenCapture.stop()
@@ -612,95 +1129,271 @@ final class AppModel: ObservableObject {
         #endif
         let shouldEnable = !isCameraRequestedEnabled
         isCameraRequestedEnabled = shouldEnable
-        Task { await applyCameraState(enabled: shouldEnable) }
+        let id = callID
+        Task {
+            guard id == callID, isCameraRequestedEnabled == shouldEnable else { return }
+            await applyCameraState(enabled: shouldEnable)
+        }
     }
 
-    #if os(macOS)
-    func toggleScreenSharing() async {
+    #if os(macOS) || os(iOS)
+    func toggleScreenSharing(playSound: Bool = true) async {
+        guard !awayFromCall, !isShakePaused, !isMediaSuspended else { return }
         if isScreenSharing {
+            screenID = UUID()
+            log.record(.screenOff)
             await screenCapture.stop()
             isScreenSharing = false
             await transport.stopVideo()
-            callSounds.play(.disable)
+            if playSound { callSounds.play(.disable) }
             return
         }
-        if isCameraEnabled {
-            camera.stop()
+        if isCameraRequestedEnabled {
+            stopVideoSources()
             isCameraEnabled = false
             isCameraRequestedEnabled = false
         }
+        let id = UUID()
+        screenID = id
         do {
-            try await screenCapture.start { [transport] jpeg in
-                Task { await transport.sendVideo(jpeg) }
+            try await screenCapture.start { [weak self] jpeg in
+                Task { @MainActor in
+                    guard let self, self.screenID == id, self.isScreenSharing,
+                          !self.isMediaSuspended, self.isCallActive else { return }
+                    await self.transport.sendVideo(jpeg)
+                }
+            }
+            guard screenID == id, !isMediaSuspended, isCallActive else {
+                await screenCapture.stop()
+                return
             }
             isScreenSharing = true
-            callSounds.play(.enable)
+            log.record(.screenOn)
+            if playSound { callSounds.play(.enable) }
         } catch {
+            log.record(.screenError)
             presentedError = error.localizedDescription
         }
     }
     #endif
 
-    private func applyCameraState(enabled: Bool) async {
+    private func applyCameraState(enabled: Bool, playSound: Bool = true) async {
+        isCameraRequestedEnabled = enabled
         if !enabled {
-            camera.stop()
-            await transport.stopVideo()
-            #if os(macOS)
-            await screenCapture.stop()
-            #endif
+            log.record(.cameraOff)
+            stopVideoSources()
             isCameraEnabled = false
-            isCameraRequestedEnabled = false
             isLightEnabled = false
             isScreenSharing = false
-            callSounds.play(.disable)
+            await transport.stopVideo()
+            #if os(macOS) || os(iOS)
+            await screenCapture.stop()
+            #endif
+            if playSound { callSounds.play(.disable) }
             return
         }
-        guard await LiveCameraController.requestPermission() else {
+        let id = callID
+        let cameraAuthorized = await LiveCameraController.requestPermission()
+        guard id == callID, isCameraRequestedEnabled, !isShakePaused, !isMediaSuspended else { return }
+        #if os(iOS)
+        let canUseGlasses = RayBan.shared.enabled
+        #else
+        let canUseGlasses = false
+        #endif
+        guard cameraAuthorized || canUseGlasses else {
+            log.record(.cameraError)
             isCameraRequestedEnabled = false
             presentedError = L("call.camera_permission")
             return
         }
-        do {
-            let position: LiveCameraController.CameraPosition = isUsingFrontCamera ? .front : .back
-            try await startCameraVideo(position: position)
-            isCameraEnabled = true
-            isCameraRequestedEnabled = true
-            callSounds.play(.enable)
-        } catch {
-            isCameraRequestedEnabled = isCameraEnabled
-            presentedError = error.localizedDescription
-        }
+        if sessionReady { await startDefaultCamera(playSound: playSound) }
     }
 
-    private func startCameraVideo(position: LiveCameraController.CameraPosition) async throws {
+    @Published private(set) var usingRayBan=false
+    private var videoID=UUID()
+    private var monitor:Task<Void,Never>?
+    private var glassesPhoto:(Data,Date)?
+    #if os(iOS)
+    private var preferredRayBanInput: String?
+    private func releaseRayBanAudio() {
+        let session = AVAudioSession.sharedInstance()
+        if let preferredRayBanInput, session.preferredInput?.uid == preferredRayBanInput {
+            try? session.setPreferredInput(nil)
+        }
+        preferredRayBanInput = nil
+    }
+    #endif
+    private var lastSent=Date.distantPast
+    private var glassesFPS: UInt = 7
+    private var nextFrame = 0.0
+    private var fallbackTask: Task<Void, Never>?
+    private var cameraWanted=false
+    private func activePhoto()->Data? {
+        guard usingRayBan else { return camera.photoFrame() }
+        guard let (data,stamp)=glassesPhoto, -stamp.timeIntervalSinceNow<3 else {return nil}
+        return data
+    }
+    private func stopVideoSources() {
+        fallbackTask?.cancel(); fallbackTask=nil; nextFrame=0
+        cameraWanted=false; videoID=UUID();monitor?.cancel();monitor=nil
+        #if os(iOS)
+        releaseRayBanAudio()
+        #endif
+        glassesPhoto=nil;usingRayBan=false;camera.stop()
+    }
+    private func forwardVideo(_ jpeg:Data,id:UUID,glasses:Bool) {
+        guard !isMediaSuspended, cameraWanted, videoID==id, glasses==usingRayBan else {return}
+        if glasses && usesOpenAi {
+            let now = ProcessInfo.processInfo.systemUptime
+            guard now >= nextFrame else { return }
+            let interval = 1.0 / Double(glassesFPS)
+            nextFrame = max(nextFrame + interval, now + 0.8 * interval)
+        } else if glasses && !usesOpenAi && -lastSent.timeIntervalSinceNow < 1 { return }
+        lastSent = Date()
+        Task { [weak self] in
+            guard let self, self.videoID==id, self.usingRayBan==glasses else {return}
+            await self.transport.sendVideo(jpeg)
+        }
+    }
+    private func startCameraVideo(position:LiveCameraController.CameraPosition) async throws {
+        stopVideoSources();cameraWanted=true
+        let id=videoID
+        #if os(iOS)
+        let useGlasses = RayBan.shared.enabled
+        // Selekcja okularów może już działać podczas uruchamiania aparatu telefonu.
+        if useGlasses { RayBan.shared.refresh() }
+        var phoneError: Error?
+        do {
+            guard AVCaptureDevice.authorizationStatus(for: .video) == .authorized else {
+                throw NSError(domain: "Camera", code: 2, userInfo: [NSLocalizedDescriptionKey: L("call.camera_permission")])
+            }
+            try await startPhone(position:position,id:id)
+        }
+        catch {
+            guard videoID == id else { throw CancellationError() }
+            if Task.isCancelled { stopVideoSources(); throw CancellationError() }
+            guard useGlasses else { stopVideoSources(); throw error }
+            phoneError = error
+        }
+        guard videoID==id, !Task.isCancelled else { if videoID == id { stopVideoSources() }; throw CancellationError() }
+        glassesFPS = usesOpenAi ? 7 : 2
+        guard useGlasses else { return }
+        #else
+        do {try await startPhone(position:position,id:id)} catch { if videoID==id {stopVideoSources()};throw error }
+        guard videoID==id else {throw CancellationError()}
+        #endif
+        #if os(iOS)
+        monitor=Task { [weak self] in
+            await RayBan.shared.watch(fps: self?.glassesFPS ?? 7, onAvailable: { [weak self] in
+                guard let self, self.videoID == id, self.cameraWanted, !self.usingRayBan else { return }
+                // Dostępne okulary nie muszą jeszcze przesyłać obrazu.
+                AccessibilityAnnouncer.announce(L("rayban.ready"))
+            }) { [weak self] data in
+                guard let self, self.videoID==id, self.cameraWanted else {return}
+                if let data {
+                    if !self.usingRayBan {
+                        self.fallbackTask?.cancel(); self.fallbackTask=nil
+                        self.usingRayBan = true
+                        self.isLightEnabled = false
+                        AccessibilityAnnouncer.announce(L("rayban.active"))
+                        self.camera.stop()
+                        let audioSession = AVAudioSession.sharedInstance()
+                        if !audioSession.currentRoute.inputs.contains(where: { $0.portType == .bluetoothHFP }),
+                           let input = audioSession.availableInputs?.first(where: {
+                               $0.portType == .bluetoothHFP && $0.portName.lowercased().filter { $0.isLetter }.contains("rayban")
+                           }) {
+                            if (try? audioSession.setPreferredInput(input)) != nil {
+                                self.preferredRayBanInput = input.uid
+                            }
+                        }
+                    }
+                    self.glassesPhoto=(data,Date());self.forwardVideo(data,id:id,glasses:true)
+                } else if self.usingRayBan {
+                    self.releaseRayBanAudio()
+                    self.usingRayBan=false;self.glassesPhoto=nil
+                    self.fallbackTask = Task { [weak self] in
+                        while UIApplication.shared.applicationState != .active {
+                            do { try await Task.sleep(for: .milliseconds(500)) } catch { return }
+                        }
+                        guard !Task.isCancelled, let self, self.videoID==id, !self.usingRayBan else {return}
+                        do {
+                            guard AVCaptureDevice.authorizationStatus(for: .video) == .authorized else {
+                                throw NSError(domain: "Camera", code: 2, userInfo: [NSLocalizedDescriptionKey: L("call.camera_permission")])
+                            }
+                            try await self.startPhone(position:self.isUsingFrontCamera ? .front:.back,id:id)
+                            guard self.videoID==id else {return}
+                            if self.usingRayBan { self.camera.stop(); return }
+                            UIAccessibility.post(notification:.announcement,argument:L("rayban.fallback"))
+                        } catch {
+                            guard !Task.isCancelled, self.videoID==id, !self.usingRayBan else {return}
+                            self.stopVideoSources();self.isCameraEnabled=false;self.isCameraRequestedEnabled=false
+                            self.presentedError=error.localizedDescription
+                        }
+                    }
+                }
+            }
+        }
+        if phoneError != nil {
+            let deadline = ContinuousClock.now.advanced(by: .seconds(35))
+            do {
+                while videoID == id && !usingRayBan && ContinuousClock.now < deadline {
+                    try await Task.sleep(for: .milliseconds(200))
+                }
+                try Task.checkCancellation()
+                guard videoID == id else { throw CancellationError() }
+                guard usingRayBan else {
+                    stopVideoSources()
+                    throw NSError(domain: "Camera", code: 1, userInfo: [NSLocalizedDescriptionKey:
+                        L("rayban.unavailable")])
+                }
+            } catch {
+                if videoID == id { stopVideoSources() }
+                throw error
+            }
+        }
+        #endif
+    }
+    private func startPhone(position: LiveCameraController.CameraPosition,id:UUID) async throws {
+        #if os(iOS)
+        guard AVCaptureDevice.authorizationStatus(for: .video) == .authorized else {
+            throw NSError(domain: "Camera", code: 2, userInfo: [NSLocalizedDescriptionKey: L("call.camera_permission")])
+        }
+        #endif
         try await camera.start(position: position) { [weak self] in
             #if os(iOS)
             Task { @MainActor in
-                guard let self else { return }
+                guard let self, self.videoID==id, !self.usingRayBan else { return }
                 let status = self.camera.lightStatus
                 guard status.enabled || status.checking else { return }
                 self.isLightEnabled = true
                 self.callSounds.play(.enable)
             }
             #endif
-        } frameHandler: { [transport] jpeg in
-            Task { await transport.sendVideo(jpeg) }
+        } frameHandler: { [weak self] jpeg in
+            Task { @MainActor in self?.forwardVideo(jpeg,id:id,glasses:false) }
         }
     }
 
     func switchCamera() async {
-        guard isCameraEnabled else { return }
+        guard isCameraEnabled, !changingCamera, !usingRayBan else { return }
+        changingCamera = true
+        defer { changingCamera = false }
+        let id = callID
         let nextFront = !isUsingFrontCamera
         do {
             try await camera.switchCamera(to: nextFront ? .front : .back)
+            guard id == callID, isCameraEnabled else { return }
             isUsingFrontCamera = nextFront
+            log.record(nextFront ? .cameraFront : .cameraBack)
             isLightEnabled = false
         } catch {
+            log.record(.cameraError)
             presentedError = error.localizedDescription
         }
     }
 
     func setLight(enabled: Bool) async throws {
+        guard !isMediaSuspended, !usingRayBan else { throw LiveCameraError.torchUnavailable }
         if enabled, isUsingFrontCamera {
             try await camera.switchCamera(to: .back)
             isUsingFrontCamera = false
@@ -710,8 +1403,11 @@ final class AppModel: ObservableObject {
     }
 
     func toggleLight() async {
+        guard !isMediaSuspended else { return }
         do {
-            try await setLight(enabled: !isLightEnabled)
+            let shouldEnable = !isLightEnabled
+            try await setLight(enabled: shouldEnable)
+            callSounds.play(shouldEnable ? .enable : .disable)
         } catch {
             presentedError = error.localizedDescription
         }
@@ -719,14 +1415,25 @@ final class AppModel: ObservableObject {
 
     func takePhoto(announceFailure: Bool = true) async -> CallPhoto.Result? {
         guard !isSavingPhoto, isCameraEnabled,
-              let jpeg = camera.photoFrame() else {
+              let jpeg = activePhoto() else {
             if announceFailure { presentedError = L("call.photo_failed") }
             return nil
         }
         isSavingPhoto = true
         defer { isSavingPhoto = false }
         do {
-            let result = try await CallPhoto.save(jpeg)
+            let apiKey = settings.friendlyCaptureNames
+                ? ((try? keyStore.read()) ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
+                : ""
+            let suggestedName = settings.friendlyCaptureNames
+                ? await CallPhoto.suggestName(jpeg, apiKey: apiKey, languageCode: settings.languageCode)
+                : nil
+            let result = try await CallPhoto.save(
+                jpeg,
+                suggestedName: suggestedName,
+                includeDate: settings.captureNameDateTime,
+                albumIdentifier: settings.captureAlbumIdentifier
+            )
             callSounds.play(.photo)
             AccessibilityAnnouncer.announce(L("call.photo_saved"))
             return result
@@ -736,44 +1443,145 @@ final class AppModel: ObservableObject {
         }
     }
 
+    private func signalResume() {
+        if !connectionCuePlayed && callState == .connecting {
+            readyCue = CallSoundPlayer.ReadyCue(refreshingOptions: true)
+        } else {
+            callSounds.play(.shakeon)
+        }
+    }
+
+    private func signalAudioReady() {
+        guard let cue = readyCue.take(suspended: isMediaSuspended || isShakePaused,
+                                      microphoneEnabled: isMicrophoneEnabled) else { return }
+        if cue == .shakeon {
+            callSounds.play(cue)
+            return
+        }
+        #if os(iOS)
+        if usesWebRTCAudio {
+            callSounds.play(cue)
+            return
+        }
+        #endif
+        do { try audio.enqueueBundledSound(named: cue.rawValue) }
+        catch { log.record(.audioError) }
+    }
+
     private func handle(_ event: GeminiLiveTransport.Event) async {
         switch event {
         case .connected:
+            let connection = callID
+            if isMediaSuspended { await transport.suspendMedia() }
+            if isShakePaused { await transport.setReplyPaused(true) }
+            guard connection == callID, !Task.isCancelled else { return }
+            if usesDuplex && sessionReady && callState == .reconnecting {
+                callState = .connected
+                return
+            }
+            sessionReady = true
+            attempts = 1
+            let now = ProcessInfo.processInfo.systemUptime
+            firstResponseStart = now
+            log.record(.connectedMs, elapsed: now - connectionStart)
             diagnostic("połączono")
+            if switchingModel {
+                let restored = restoringModelAfterFailedSwitch
+                switchingModel = false
+                restoringModelAfterFailedSwitch = false
+                switchRollbackProvider = nil
+                switchConversation = nil
+                if !restored && !refreshingOptions {
+                    AccessibilityAnnouncer.announce(L("model_switched") + ". " + AppSettings.modelName(activeProvider))
+                }
+                previousOptions = nil
+                refreshingOptions = false
+                if refreshAfterConnect {
+                    refreshAfterConnect = false
+                    if !restored && !isMediaSuspended && !isShakePaused && needsSessionRefresh {
+                        await refreshSession()
+                        return
+                    }
+                }
+            }
             geminiTechnicalState = "Połączono; klucz API zaakceptowany"
             microphoneTechnicalState = "Uruchamianie mikrofonu"
             do {
-                try startAudioCapture()
+                #if os(iOS)
+                if usesDuplex {
+                    await transport.setDuplexMicrophone(isMicrophoneEnabled)
+                    microphoneTechnicalState = "WebRTC – Gemini Duplex"
+                } else if usesOpenAi {
+                    // Mikrofon i głośnik GPT Live obsługuje jeden tor WebRTC w WebKit.
+                    // Zapobiega to konfliktowi sesji audio z AVAudioEngine.
+                    if isMicrophoneEnabled && !isMediaSuspended { await transport.sendAudio(Data([0])) }
+                } else {
+                    try await startAudioCapture()
+                    updateAudioCapture()
+                }
+                #else
+                try await startAudioCapture()
                 updateAudioCapture()
-                if !isMicrophoneEnabled {
-                    try? await transport.finishAudioStream()
+                #endif
+                guard connection == callID, !Task.isCancelled else { return }
+                if isMediaSuspended {
                     callState = .connected
-                    connectionCuePlayed = true
+                    signalAudioReady()
+                } else if usesWebRTCAudio {
+                    callState = .connected
+                    signalAudioReady()
+                    let pending = preConnectionResponseAudio
+                    preConnectionResponseAudio.removeAll(keepingCapacity: true)
+                    for chunk in pending { await playResponseAudio(chunk) }
+                } else if !isMicrophoneEnabled {
+                    try? await transport.finishAudioStream()
+                    guard connection == callID, !Task.isCancelled else { return }
+                    callState = .connected
+                    signalAudioReady()
                 }
             } catch {
+                guard connection == callID, !Task.isCancelled else { return }
                 await finishWithError(error)
                 return
             }
-            if shouldStartCameraForSession {
-                Task { [weak self] in await self?.startDefaultCamera() }
+            if isCameraRequestedEnabled && !isShakePaused && !isMediaSuspended {
+                let id = callID
+                Task { [weak self] in
+                    guard let self, self.callID == id else { return }
+                    await self.startDefaultCamera()
+                }
             }
-#if os(macOS)
-            if restoreScreenOnConnect {
+#if os(macOS) || os(iOS)
+            if restoreScreenOnConnect && !awayFromCall && !isShakePaused && !isMediaSuspended {
                 restoreScreenOnConnect = false
                 await toggleScreenSharing()
             }
 #endif
         case .reconnecting:
+            cancelSearch()
+            endReply()
+            log.record(.reconnecting)
+            connectionStart = ProcessInfo.processInfo.systemUptime
             diagnostic("ponowne łączenie")
             callState = .reconnecting
         case let .inputTranscript(text):
+            guard !isShakePaused, !isMediaSuspended else { return }
             diagnostic("transkrypcja wejścia znaki=\(text.count)")
-            webSearch.hear(text)
+            if canSearch { webSearch.hear(text) }
             appendTranscript(gemini: false, text: text)
+            if usesDuplex && isMicrophoneEnabled && connectionCuePlayed {
+                await handleSpokenCommand(text)
+            }
         case let .outputTranscript(text):
+            guard !isMediaSuspended, !isShakePaused || drainingReply || usesWebRTCAudio else { return }
             diagnostic("transkrypcja wyjścia znaki=\(text.count)")
             appendTranscript(gemini: true, text: text)
         case let .audio(data):
+            guard !isMediaSuspended, acceptsAudio(data) else { return }
+            if let start = firstResponseStart, !data.isEmpty {
+                log.record(.firstAudioAfterConnectMs, elapsed: ProcessInfo.processInfo.systemUptime - start)
+                firstResponseStart = nil
+            }
             diagnosticAudioPacketCount += 1
             diagnostic("audio pakiet=\(diagnosticAudioPacketCount) bajty=\(data.count)")
             if !connectionCuePlayed {
@@ -782,26 +1590,39 @@ final class AppModel: ObservableObject {
             }
             await playResponseAudio(data)
         case .interrupted:
-            diagnostic("PRZERWANIE OD GEMINI")
+            cancelSearch()
+            endReply()
+            log.record(.interrupted)
+            diagnostic("PRZERWANIE OD MODELU")
             audio.interruptPlayback()
             preConnectionResponseAudio.removeAll(keepingCapacity: true)
             activeTranscriptSpeaker = nil
+        case .replyFinished:
+            endReply()
         case .turnComplete:
+            if pendingSearch == nil { webSearch.reset() }
+            if !usesDuplex { endReply() }
             diagnostic("koniec tury")
             activeTranscriptSpeaker = nil
         case let .mediaDropped(kind, count):
+            if droppedMedia.insert(kind).inserted {
+                log.record(kind == "audio" ? .audioDropped : .videoDropped)
+            }
             diagnostic("odrzucono media typ=\(kind) liczba=\(count)")
         case let .mediaSent(kind, count):
+            guard !isMediaSuspended else { return }
             diagnostic("wysłano media typ=\(kind) liczba=\(count)")
             if kind == "audio" {
-                microphoneTechnicalState = "Działa; audio jest wysyłane do Gemini"
+                if !sentAudio {
+                    sentAudio = true
+                    log.record(.microphoneStreaming)
+                }
+                microphoneTechnicalState = "Działa; audio jest wysyłane do modelu"
                 if callState == .connecting || callState == .reconnecting {
                     callState = .connected
                 }
                 if !connectionCuePlayed {
-                    connectionCuePlayed = true
-                    do { try audio.enqueueBundledSound(named: "connect") }
-                    catch { diagnostic("dźwięk połączenia: \(error.localizedDescription)") }
+                    signalAudioReady()
                     let pending = preConnectionResponseAudio
                     preConnectionResponseAudio.removeAll(keepingCapacity: true)
                     for chunk in pending { await playResponseAudio(chunk) }
@@ -809,15 +1630,17 @@ final class AppModel: ObservableObject {
             }
         case let .mediaMetrics(message):
             diagnostic(message)
+        case let .toolsCancelled(ids):
+            if let searchID, ids.contains(searchID) { cancelSearch() }
         case let .toolRequested(call):
+            if usesDuplex && !duplexToolIDs.insert(call.id).inserted { return }
+            if isMediaSuspended || isShakePaused || (usesDuplex && !isMicrophoneEnabled) {
+                try? await transport.sendToolResponse(id: call.id, name: call.name, response: ["error": "Call paused"])
+                return
+            }
             if call.name == WebSearchService.toolName {
-                guard settings.allowGoogleSearch,
-                      isMicrophoneEnabled,
-                      let query = call.query,
-                      let spokenRequest = call.spokenRequest,
-                      webSearch.authorize(spokenRequest: spokenRequest),
-                      let key = try? keyStore.read(),
-                      !key.isEmpty else {
+                guard pendingSearch == nil, canSearch, let query = call.query,
+                      let quote = call.spokenRequest, !quote.isEmpty, quote.count <= 2_000 else {
                     try? await transport.sendToolResponse(
                         id: call.id,
                         name: call.name,
@@ -825,8 +1648,7 @@ final class AppModel: ObservableObject {
                     )
                     return
                 }
-                let response = await webSearch.search(apiKey: key, query: query)
-                try? await transport.sendToolResponse(id: call.id, name: call.name, response: response)
+                startSearch(id: call.id, query: query, quote: quote)
                 return
             }
             if call.name == "end_call" {
@@ -857,6 +1679,10 @@ final class AppModel: ObservableObject {
                         name: call.name,
                         response: ["error": "Live voice input is paused or unavailable"]
                     )
+                    return
+                }
+                if usesDuplex && duplicateDuplexAction("take_photo", tool: true) {
+                    try? await transport.sendToolResponse(id: call.id, name: call.name, response: ["handled": true])
                     return
                 }
                 if let result = await takePhoto(announceFailure: false) {
@@ -892,12 +1718,31 @@ final class AppModel: ObservableObject {
                 guard call.name == "set_device_light" else {
                     throw LiveCameraError.cannotConfigure
                 }
+                if let target = call.target,
+                   target != "flashlight", target != "camera_flash" {
+                    throw LiveCameraError.cannotConfigure
+                }
                 guard let enabled = call.enabled else { throw LiveCameraError.cannotConfigure }
-                try await setLight(enabled: enabled)
+                guard isCameraEnabled, !isUsingFrontCamera else {
+                    throw LiveCameraError.torchUnavailable
+                }
+                #if os(iOS)
+                let alreadyEnabled = enabled && camera.lightStatus.enabled
+                #else
+                let alreadyEnabled = enabled && isLightEnabled
+                #endif
+                let repeated = usesDuplex && duplicateDuplexAction(enabled ? "light_on" : "light_off", tool: true)
+                if !alreadyEnabled && !repeated {
+                    try await setLight(enabled: enabled)
+                }
                 try await transport.sendToolResponse(
                     id: call.id,
                     name: call.name,
-                    response: ["success": true, "enabled": enabled]
+                    response: [
+                        "success": true,
+                        "enabled": enabled,
+                        "alreadyEnabled": alreadyEnabled
+                    ]
                 )
             } catch {
                 try? await transport.sendToolResponse(
@@ -907,48 +1752,98 @@ final class AppModel: ObservableObject {
                 )
             }
         case .ended:
+            if switchingModel || !sessionReady {
+                await finishWithError(GeminiLiveError.disconnected)
+                return
+            }
             diagnostic("sesja zakończona")
-            audio.stop()
-            camera.stop()
-            #if os(macOS)
+            log.record(.disconnected)
+            let connection = callID
+            stopVoicePreview()
+            stopVideoSources()
+            await audio.stop()
+            guard callID == connection else { return }
+            #if os(macOS) || os(iOS)
             await screenCapture.stop()
             #endif
+            await transport.close()
             callState = .ended
             homeNotice = L("call.connection_lost_notice")
-        shakeRestoreState = nil
+            resetShake()
             isCameraEnabled = false
             isCameraRequestedEnabled = false
             isLightEnabled = false
             isScreenSharing = false
+            await saveLiveConversationIfNeeded()
         }
     }
 
-    private func diagnostic(_ message: String) {
+    private func diagnostic(_ message: @autoclosure () -> String) {
         #if DEBUG
         let timestamp = String(format: "%.3f", Date().timeIntervalSince1970)
-        let line = Data("PROACTIVIEW_DIAG \(timestamp) \(message)\n".utf8)
+        let line = Data("PROACTIVIEW_DIAG \(timestamp) \(message())\n".utf8)
         FileHandle.standardOutput.write(line)
-        let url = diagnosticURL
-        if FileManager.default.fileExists(atPath: url.path),
-           let file = try? FileHandle(forWritingTo: url) {
-            try? file.seekToEnd()
-            try? file.write(contentsOf: line)
-            try? file.close()
-        } else {
-            try? line.write(to: url, options: .atomic)
+        #endif
+    }
+
+    // Cofnięcie nieudanej zmiany modelu także należy do tej samej rozmowy.
+    func prepareConversation(continuing conversation: Conversation?, switching: Bool, saveHistory: Bool) {
+        if !switching {
+            savesHistory = saveHistory
+            clearCallContext()
         }
-        #endif
+        liveTranscript = conversation?.transcript ?? []
+        continuedConversationID = conversation?.id
     }
 
-    private func resetDiagnostics() {
-        #if DEBUG
-        try? FileManager.default.removeItem(at: diagnosticURL)
-        #endif
+    private var canSearch: Bool {
+        isCallActive && !usesDuplex && !usesOpenAi && isMicrophoneEnabled && !isShakePaused
+            && !isMediaSuspended && sessionOptions?.search == true && settings.allowGoogleSearch
     }
 
-    private var diagnosticURL: URL {
-        FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0]
-            .appendingPathComponent("proactiview-audio-diagnostic.log")
+    private func cancelSearch() {
+        pendingSearch?.cancel()
+        pendingSearch = nil
+        searchID = nil
+        webSearch.reset()
+    }
+
+    // Transkrypcja i żądanie narzędzia docierają osobno. Odbiór głosu i zdarzeń
+    // musi działać także wtedy, gdy czekamy na brakujący fragment lub wynik Google.
+    private func startSearch(id: String, query: String, quote: String) {
+        let session = callID
+        searchID = id
+        pendingSearch = Task { [weak self] in
+            guard let self else { return }
+            defer {
+                if !Task.isCancelled && self.searchID == id {
+                    self.pendingSearch = nil
+                    self.searchID = nil
+                }
+            }
+            var response: [String: Any] = ["error": WebSearchService.permissionError]
+            for attempt in 0...10 {
+                if attempt > 0 { try? await Task.sleep(for: .milliseconds(200)) }
+                guard !Task.isCancelled, self.callID == session, self.canSearch else { return }
+                if self.sentAudio && self.webSearch.authorize(spokenRequest: quote) {
+                    if let key = try? self.keyStore.read(), !key.isEmpty {
+                        response = await self.webSearch.search(apiKey: key, query: query)
+                    }
+                    break
+                }
+            }
+            guard !Task.isCancelled, self.callID == session, self.canSearch else { return }
+            try? await self.transport.sendToolResponse(id: id, name: WebSearchService.toolName, response: response)
+        }
+    }
+
+    private func clearCallContext() {
+        liveTranscript = []
+        continuedConversationID = nil
+        activeTranscriptSpeaker = nil
+        switchConversation = nil
+        switchRollbackProvider = nil
+        cancelSearch()
     }
 
     private func appendTranscript(gemini: Bool, text: String) {
@@ -962,23 +1857,36 @@ final class AppModel: ObservableObject {
     }
 
     private func finishWithError(_ error: Error) async {
-        if let failure = error as? GeminiLiveError, failure.isQuotaOrBillingError,
-           !fallbackUsed, canSwitchModel, !switchingModel {
+        log.record(.failure(error))
+        if switchingModel && !restoringModelAfterFailedSwitch && switchRollbackProvider != nil {
+            if refreshingOptions { presentedError = error.localizedDescription }
+            await restoreModelAfterFailedSwitch()
+            return
+        }
+        switchingModel = false
+        let quota = (error as? GeminiLiveError)?.isQuotaOrBillingError == true
+        if (!sessionReady || quota), attempts < availableProviders.count, canSwitchModel,
+           !restoringModelAfterFailedSwitch, !refreshingOptions, availableProviders.contains(activeProvider) {
             await switchModel(automatic: true)
             return
         }
+        restoringModelAfterFailedSwitch = false
         let shouldPlayDisconnect = connectionCuePlayed
         callSounds.cancelPendingConnectionCue()
+        let connection = callID
         eventTask?.cancel()
         eventTask = nil
-        audio.stop()
-        camera.stop()
-        #if os(macOS)
+        stopVoicePreview()
+        stopVideoSources()
+        await audio.stop()
+        guard callID == connection else { return }
+        #if os(macOS) || os(iOS)
         await screenCapture.stop()
         #endif
         preConnectionResponseAudio.removeAll(keepingCapacity: true)
         await transport.close()
         callState = .failed(error.localizedDescription)
+        resetShake()
         isCameraEnabled = false
         isCameraRequestedEnabled = false
         isLightEnabled = false
@@ -994,35 +1902,34 @@ final class AppModel: ObservableObject {
         await saveLiveConversationIfNeeded()
     }
 
-    private func saveLiveConversationIfNeeded() async {
-        guard !liveTranscript.isEmpty else { return }
+    func saveLiveConversationIfNeeded() async {
+        let transcript = liveTranscript
+        let continuedConversationID = self.continuedConversationID
+        clearCallContext()
+        guard savesHistory, !transcript.isEmpty else { return }
         if let continuedConversationID,
            let index = conversations.firstIndex(where: { $0.id == continuedConversationID }) {
-            conversations[index].transcript = liveTranscript
+            conversations[index].transcript = transcript
             conversations[index].updatedAt = Int64(Date().timeIntervalSince1970 * 1_000)
             let continued = conversations.remove(at: index)
             conversations.insert(continued, at: 0)
             do { try await store.save(conversations) }
-            catch { presentedError = error.localizedDescription }
-            liveTranscript = []
-            self.continuedConversationID = nil
+            catch { log.record(.historyError); presentedError = error.localizedDescription }
             return
         }
-        let candidateName = liveTranscript.first.map {
+        let candidateName = transcript.first.map {
             String($0.text.prefix(60)).trimmingCharacters(in: .whitespacesAndNewlines)
         } ?? ""
         let conversation = Conversation(
             name: candidateName.isEmpty ? L("call.default_name") : candidateName,
-            transcript: liveTranscript
+            transcript: transcript
         )
         conversations.insert(conversation, at: 0)
         do { try await store.save(conversations) }
-        catch { presentedError = error.localizedDescription }
-        liveTranscript = []
-        continuedConversationID = nil
+        catch { log.record(.historyError); presentedError = error.localizedDescription }
     }
 
-    private func startAudioCapture() throws {
+    private func startAudioCapture() async throws {
         microphoneTechnicalState = "Uruchamianie mikrofonu"
         responsePlaybackActive = false
         let session = callID
@@ -1033,39 +1940,116 @@ final class AppModel: ObservableObject {
                 self.updateAudioCapture()
             }
         }
-        try audio.start { [transport] pcm in
+        try await audio.start(captureEnabled: isMicrophoneEnabled && !isShakePaused && !isMediaSuspended) { [transport] pcm in
             Task { await transport.sendAudio(pcm) }
         } diagnosticHandler: { [weak self] message in
             Task { @MainActor in
-                self?.diagnostic(message)
-                self?.microphoneTechnicalState = message
+                guard let self, self.callID == session else { return }
+                self.diagnostic(message)
+                self.microphoneTechnicalState = message
             }
         }
     }
 
-    private func playResponseAudio(_ data: Data) async {
-        do { try audio.enqueuePlayback(data) }
-        catch { await finishWithError(error) }
+    private func duplicateDuplexAction(_ name: String, tool: Bool) -> Bool {
+        let now = ProcessInfo.processInfo.systemUptime
+        if let last = lastDuplexAction, last.name == name, last.tool != tool, now - last.time < 4 {
+            lastDuplexAction = nil
+            return true
+        }
+        lastDuplexAction = (name, tool, now)
+        return false
     }
 
-    private func startDefaultCamera() async {
-        guard !isCameraEnabled else { return }
+    private func handleSpokenCommand(_ text: String) async {
+        func normalized(_ value: String) -> String {
+            value.lowercased().trimmingCharacters(in: .whitespacesAndNewlines.union(CharacterSet(charactersIn: ".?!…")))
+        }
+        let spoken = normalized(text)
+        guard !spoken.isEmpty else { return }
+        if [normalized(L("call.end")), "rozłącz się", "zakończ połączenie", "hang up", "end the call"].contains(spoken) {
+            await endConversation()
+        } else if [normalized(L("call.light_enable")), "turn on the flashlight"].contains(spoken) {
+            if !duplicateDuplexAction("light_on", tool: false) && !isLightEnabled { try? await setLight(enabled: true) }
+        } else if [normalized(L("call.light_disable")), "turn off the flashlight"].contains(spoken) {
+            if !duplicateDuplexAction("light_off", tool: false) && isLightEnabled { try? await setLight(enabled: false) }
+        } else if spoken == normalized(L("call.photo")) && !duplicateDuplexAction("take_photo", tool: false) {
+            _ = await takePhoto(announceFailure: false)
+        }
+    }
+
+    private func resetShake() {
+        shakeRestoreState = nil
+        isShakePaused = false
+        endReply()
+    }
+
+    private func endReply() {
+        drainingReply = false
+        lastSpeechEnd = 0
+        audioEnd = 0
+    }
+
+    private func acceptsAudio(_ data: Data) -> Bool {
+        let now = ProcessInfo.processInfo.systemUptime
+        if isShakePaused && (!drainingReply || now >= lastSpeechEnd + 0.55) {
+            endReply()
+            return false
+        }
+        let start = max(audioEnd, now)
+        audioEnd = start + Double(data.count) / 48_000
+        // Duplex can deliver continuous silent PCM between spoken replies.
+        let lastVoice = data.withUnsafeBytes { bytes -> Int? in
+            for index in stride(from: bytes.count - 2, through: 0, by: -2) {
+                let sample = Int16(littleEndian: bytes.loadUnaligned(fromByteOffset: index, as: Int16.self))
+                if abs(Int(sample)) > 160 { return index }
+            }
+            return nil
+        }
+        if let lastVoice {
+            lastSpeechEnd = start + Double(lastVoice + 2) / 48_000
+        } else if audioEnd >= lastSpeechEnd + 0.55 {
+            endReply()
+        }
+        return !isShakePaused || drainingReply
+    }
+
+    private func playResponseAudio(_ data: Data) async {
+        guard !isMediaSuspended else { return }
+        do { try audio.enqueuePlayback(data) }
+        catch { log.record(.audioError); await finishWithError(error) }
+    }
+
+    private func startDefaultCamera(playSound: Bool = false) async {
+        guard isCallActive, isCameraRequestedEnabled, !cameraWanted, !isCameraEnabled,
+              !isShakePaused, !isMediaSuspended else { return }
+        let id = callID
         let position: LiveCameraController.CameraPosition = isUsingFrontCamera || !camera.hasBackCamera ? .front : .back
         do {
             try await startCameraVideo(position: position)
+            guard id == callID, isCameraRequestedEnabled, cameraWanted, !isShakePaused, !isMediaSuspended else { return }
             isUsingFrontCamera = position == .front
             isCameraEnabled = true
-            isCameraRequestedEnabled = true
+            if restoreLightAfterPause {
+                restoreLightAfterPause = false
+                try? await setLight(enabled: true)
+            }
+            if playSound { callSounds.play(.enable) }
             diagnostic("kamera: uruchomiona automatycznie po połączeniu")
+            log.record(.cameraReady)
+        } catch is CancellationError {
+            return
         } catch {
-            shouldStartCameraForSession = false
-            diagnostic("kamera: błąd automatycznego startu \(error.localizedDescription)")
+            guard id == callID, isCameraRequestedEnabled else { return }
+            stopVideoSources()
+            log.record(.cameraError)
+            isCameraRequestedEnabled = false
             presentedError = error.localizedDescription
         }
     }
 
     private static var screenSharingIsAvailable: Bool {
-        #if os(macOS)
+        #if os(macOS) || os(iOS)
         true
         #else
         false

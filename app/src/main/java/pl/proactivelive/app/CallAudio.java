@@ -67,6 +67,7 @@ final class CallAudio {
                     echoCanceler = AcousticEchoCanceler.create(recorder.getAudioSessionId());
                     if (echoCanceler != null) echoCanceler.setEnabled(true);
                 }
+                ((ProactiviewApp) context.getApplicationContext()).record(echoState(echoCanceler));
                 synchronized (lock) {
                     if (closed) return;
                     recorder.startRecording();
@@ -99,6 +100,15 @@ final class CallAudio {
             }
         }
 
+        private static DiagnosticLog.Event echoState(AcousticEchoCanceler effect) {
+            if (effect == null) return DiagnosticLog.Event.SYSTEM_AEC_UNAVAILABLE;
+            try {
+                return effect.getEnabled() ? DiagnosticLog.Event.SYSTEM_AEC_ON : DiagnosticLog.Event.SYSTEM_AEC_OFF;
+            } catch (RuntimeException ignored) {
+                return DiagnosticLog.Event.SYSTEM_AEC_UNKNOWN;
+            }
+        }
+
         void close() {
             closed = true;
             synchronized (lock) {
@@ -111,6 +121,11 @@ final class CallAudio {
     }
 
     static final class Speaker {
+        private final ProactiviewApp app;
+        private boolean duplex;
+        private long peakBytes;
+        private long lastReport;
+        private volatile long speechUntil;
         private static final int RATE = 24000;
         private static final int ECHO_TAIL_MS = 220;
         private static final int MAX_PENDING_BYTES = RATE * 2 * 45;
@@ -123,13 +138,15 @@ final class CallAudio {
         private final Runnable failed;
         private final Runnable drain = this::drain;
         private volatile boolean closed;
+        private boolean paused;
         private volatile long echoUntil;
         private AudioTrack track;
         private long framesWritten;
         private int pendingBytes;
         private int offset;
 
-        Speaker(Runnable started, Runnable failed) {
+        Speaker(ProactiviewApp app, Runnable started, Runnable failed) {
+            this.app = app;
             this.started = started;
             this.failed = failed;
             thread.start();
@@ -159,7 +176,7 @@ final class CallAudio {
                 if (track.getState() != AudioTrack.STATE_INITIALIZED) {
                     throw new IllegalStateException("Could not initialize playback");
                 }
-                track.play();
+                if (!paused) track.play();
                 started.run();
             } catch (RuntimeException error) {
                 failed.run();
@@ -167,7 +184,7 @@ final class CallAudio {
             }
         }
 
-        void play(byte[] data) {
+        void play(byte[] data, boolean duplexMode) {
             if (closed || data.length == 0) return;
             worker.post(() -> {
                 if (closed || track == null) return;
@@ -177,15 +194,46 @@ final class CallAudio {
                     return;
                 }
                 boolean wasEmpty = pending.isEmpty();
+                duplex = duplexMode;
                 pending.add(data);
                 pendingBytes += data.length;
-                if (wasEmpty) drain();
+                if (duplex) {
+                    peakBytes = Math.max(peakBytes, queueBytes());
+                    long now = SystemClock.elapsedRealtime();
+                    if (lastReport == 0) lastReport = now;
+                    if (now - lastReport >= 30_000) reportPeak();
+                }
+                if (wasEmpty && !paused) drain();
             });
         }
 
+        private long queueBytes() {
+            return DuplexPlayback.queuedBytes(pendingBytes, framesWritten,
+                    Integer.toUnsignedLong(track.getPlaybackHeadPosition()), track.getBufferSizeInFrames());
+        }
+
+        private void reportPeak() {
+            if (peakBytes > 0) app.record(DiagnosticLog.Event.DUPLEX_PLAYBACK_PEAK_MS,
+                    peakBytes / DuplexPlayback.BYTES_PER_MS);
+            peakBytes = 0;
+            lastReport = 0;
+        }
+
+        boolean playingSpeech() { return SystemClock.elapsedRealtime() < speechUntil; }
+
         private void drain() {
-            while (!closed && !pending.isEmpty()) {
+            while (!closed && !paused && !pending.isEmpty()) {
                 byte[] data = pending.element();
+                if (duplex && pendingBytes > 0) {
+                    int skip = DuplexPlayback.excessSilence(data, offset, queueBytes());
+                    pendingBytes -= skip;
+                    offset += skip;
+                    if (offset == data.length) {
+                        pending.remove();
+                        offset = 0;
+                        continue;
+                    }
+                }
                 // Publish a hold before writing so capture cannot race the first audible frame.
                 echoUntil = Math.max(echoUntil, SystemClock.elapsedRealtime() + ECHO_TAIL_MS);
                 int count;
@@ -203,6 +251,9 @@ final class CallAudio {
                     framesWritten += count / 2;
                     long framesPending = framesWritten - Integer.toUnsignedLong(track.getPlaybackHeadPosition());
                     long remaining = Math.min(track.getBufferSizeInFrames(), Math.max(0, framesPending));
+                    if (duplex && DuplexPlayback.audible(data, offset, count)) {
+                        speechUntil = SystemClock.elapsedRealtime() + remaining * 1000 / RATE;
+                    }
                     echoUntil = SystemClock.elapsedRealtime() + ECHO_TAIL_MS + remaining * 1000 / RATE;
                 }
                 offset += count;
@@ -221,6 +272,30 @@ final class CallAudio {
             return SystemClock.elapsedRealtime() < echoUntil;
         }
 
+        void setDucked(boolean ducked) {
+            worker.post(() -> {
+                if (!closed && track != null) track.setVolume(ducked ? 0.5f : 1f);
+            });
+        }
+
+        void pause() {
+            worker.post(() -> {
+                if (closed || paused) return;
+                paused = true;
+                worker.removeCallbacks(drain);
+                if (track != null) track.pause();
+            });
+        }
+
+        void resume() {
+            worker.post(() -> {
+                if (closed || !paused) return;
+                paused = false;
+                if (track != null) track.play();
+                if (!pending.isEmpty()) drain();
+            });
+        }
+
         void interrupt() {
             worker.post(() -> {
                 clearQueue();
@@ -229,7 +304,7 @@ final class CallAudio {
                 track.flush();
                 framesWritten = 0;
                 if (mayEcho()) echoUntil = SystemClock.elapsedRealtime() + ECHO_TAIL_MS;
-                track.play();
+                if (!paused) track.play();
             });
         }
 
@@ -247,6 +322,8 @@ final class CallAudio {
         }
 
         private void clearQueue() {
+            reportPeak();
+            speechUntil = 0;
             worker.removeCallbacks(drain);
             pending.clear();
             pendingBytes = 0;

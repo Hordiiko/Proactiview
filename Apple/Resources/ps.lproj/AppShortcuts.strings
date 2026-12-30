@@ -1,1 +1,3 @@
 "Start a conversation in ${applicationName}" = "خبرې اترې پیل کړئ — ${applicationName}";
+"Run the first call shortcut in ${applicationName}" = "د خبرو لنډلار 1 — ${applicationName}";
+"Run the second call shortcut in ${applicationName}" = "د خبرو لنډلار 2 — ${applicationName}";

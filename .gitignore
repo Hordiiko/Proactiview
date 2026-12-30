@@ -1,4 +1,5 @@
 .gradle/
+.kotlin/
 .idea/
 **/build/
 local.properties
@@ -9,3 +10,4 @@ local.properties
 /Apple/_tymczasowe/
 /_tymczasowe/
 **/__pycache__/
+/Apple/Supporting/Meta.local.xcconfig

@@ -52,6 +52,12 @@ struct PortableSettings: Codable, Equatable, Sendable {
     }
 
     var apiKey: String?
+    var modelOrder: [String]?
+    var duplexVoice: String?
+    var duplexApiKey: String?
+    var duplexUseGemini: Bool?
+    var duplexSystemInstruction: String?
+    var allowDuplexSearch: Bool?
     var openAiApiKey: String?
     var liveProvider: String?
     var openAiVoice: String?
@@ -64,6 +70,8 @@ struct PortableSettings: Codable, Equatable, Sendable {
     var allowGoogleSearch: Bool?
     var prompts: [String: String]?
     var callShortcutsMobile: CallShortcuts?
+    var friendlyCaptureNames: Bool?
+    var captureNameDateTime: Bool?
 
     init(
         apiKey: String? = nil,
@@ -73,14 +81,28 @@ struct PortableSettings: Codable, Equatable, Sendable {
         echoProtection: Bool? = nil,
         allowGoogleSearch: Bool? = nil,
         prompts: [String: String]? = nil,
+        modelOrder: [String]? = nil,
+        duplexVoice: String? = nil,
+        duplexApiKey: String? = nil,
+        duplexUseGemini: Bool? = nil,
+        duplexSystemInstruction: String? = nil,
+        allowDuplexSearch: Bool? = nil,
         openAiApiKey: String? = nil,
         liveProvider: String? = nil,
         openAiVoice: String? = nil,
         allowOpenAiSearch: Bool? = nil,
         openAiSystemInstruction: String? = nil,
-        callShortcutsMobile: CallShortcuts? = nil
+        callShortcutsMobile: CallShortcuts? = nil,
+        friendlyCaptureNames: Bool? = nil,
+        captureNameDateTime: Bool? = nil
     ) {
         self.apiKey = apiKey
+        self.modelOrder = modelOrder
+        self.duplexVoice = duplexVoice
+        self.duplexApiKey = duplexApiKey
+        self.duplexUseGemini = duplexUseGemini
+        self.duplexSystemInstruction = duplexSystemInstruction
+        self.allowDuplexSearch = allowDuplexSearch
         self.openAiApiKey = openAiApiKey
         self.liveProvider = liveProvider
         self.openAiVoice = openAiVoice
@@ -93,6 +115,8 @@ struct PortableSettings: Codable, Equatable, Sendable {
         self.allowGoogleSearch = allowGoogleSearch
         self.prompts = prompts
         self.callShortcutsMobile = callShortcutsMobile
+        self.friendlyCaptureNames = friendlyCaptureNames
+        self.captureNameDateTime = captureNameDateTime
     }
 }
 

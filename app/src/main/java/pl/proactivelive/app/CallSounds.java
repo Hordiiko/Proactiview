@@ -27,6 +27,23 @@ final class CallSounds {
         }
     }
 
+    // Po zmianie głosu lub wyszukiwania otwieramy nową sesję tej samej rozmowy.
+    // Sygnał czeka na gotowość dźwięku i może być odebrany tylko raz.
+    static final class ReadyCue {
+        private Cue pending = Cue.CONNECT;
+
+        void expectConnection() { pending = Cue.CONNECT; }
+        void expectResume() { pending = Cue.SHAKE_ON; }
+
+        Cue take(boolean playbackReady, boolean microphoneRequested, boolean microphoneStreaming) {
+            if (pending == null || !playbackReady) return null;
+            if (!microphoneStreaming && (microphoneRequested || pending == Cue.CONNECT)) return null;
+            Cue result = pending;
+            pending = null;
+            return result;
+        }
+    }
+
     private static CallSounds instance;
 
     static CallSounds get(Context context) {

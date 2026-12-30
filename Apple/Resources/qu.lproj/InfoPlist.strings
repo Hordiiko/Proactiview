@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Proactiview micrófonota Gemini / GPT kaqwan kunka rimanakuykunapaq llamk'achin.";
-"NSCameraUsageDescription" = "Proactiview cámarata llamk'achin chaymanta Gemini / GPT muyuriqniykimanta willayta atin.";
+"NSMicrophoneUsageDescription" = "Proactiview micrófono nisqawanmi modelowan kunkawan rimanakuykunapaq.";
+"NSCameraUsageDescription" = "Proactiview cámarata llamk'achin chaymanta modelo muyuriqniykimanta willayta atin.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview huk rimanakuypi hurqusqayki fotokunata Proactiview álbumman waqaychan.";
-"NSScreenCaptureUsageDescription" = "Proactiview pantallaykita Gemini / GPT kaqwan qunakuchkan yanapakuykunata llamk'achiyta chaymanta ima rikukuq kaqta willanaykipaq.";
+"NSScreenCaptureUsageDescription" = "Proactiview pantallaykita modelowan rakin ima rikukuq kaqta willanapaq.";
 "NSPhotoLibraryUsageDescription" = "Hap’isqa siq’ikunata kichay";
+"START_CONVERSATION" = "Rimayta qallariy";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview Bluetooth llamk'achin Ray-Ban Meta lentes kaqwan tinkinapaq.";
+"NSLocalNetworkUsageDescription" = "Proactiview llaqta llikata llamk'achin Ray-Ban Meta lentesmanta videota chaskinanpaq.";

@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Proactiview haasawa sagalee Gemini / GPT waliin taasifamuuf maaykiroofoonii fayyadama.";
-"NSCameraUsageDescription" = "Proactiview kaameraa fayyadama kanaaf Gemini / GPT naannoo keessan ibsuu danda'a.";
+"NSMicrophoneUsageDescription" = "Proactiview haasawa sagalee moodeela waliin taasifamuuf maaykiroofoonii fayyadama.";
+"NSCameraUsageDescription" = "Proactiview kaameraa fayyadama kanaaf moodeelli naannoo kee ibsuu danda'a.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview suuraawwan yeroo haasawa kaaftan gara albama Proactiview tti saaga.";
-"NSScreenCaptureUsageDescription" = "Proactiview screen keessan Gemini / GPT waliin qooddachuun apps fayyadamuu fi waan mul'atu ibsuuf isin gargaara.";
+"NSScreenCaptureUsageDescription" = "Proactiview waan mul'atu ibsuuf iskiriinii kee moodeela waliin qooddata.";
 "NSPhotoLibraryUsageDescription" = "Fakkiiwwan qabaman banaa";
+"START_CONVERSATION" = "Haasaa jalqabi";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview Bluetooth fayyadamuun Ray-Ban Meta glasses waliin wal qunnamsiisa.";
+"NSLocalNetworkUsageDescription" = "Proactiview networkii naannoo fayyadamuun viidiyoo Ray-Ban Meta glasses irraa fudhata.";

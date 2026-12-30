@@ -24,14 +24,21 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Sprawdź zatwierdzoną wersję przed podpisaniem
+        run: python3 .github/scripts/release_version.py
+
       - name: Set up Java
         uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880
         with:
           distribution: temurin
-          java-version: "17"
+          java-version-file: .java-version
+          check-latest: true
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@0723195856401067f7a2779048b490ace7a47d7c
+
+      - name: Sprawdź narzędzia NDK
+        run: python3 .github/scripts/ensure_android_ndk.py
 
       - name: Restore Android upload key
         shell: bash
@@ -49,30 +56,29 @@ jobs:
           PROACTIVIEW_UPLOAD_KEY_ALIAS: proactiview-upload
           PROACTIVIEW_UPLOAD_KEY_PASSWORD: ${{ secrets.ANDROID_UPLOAD_KEY_PASSWORD }}
           PROACTIVIEW_REPORT_ENDPOINT: ${{ vars.PROACTIVIEW_REPORT_ENDPOINT }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_CLIENT_TOKEN: ${{ secrets.META_CLIENT_TOKEN }}
         shell: bash
         run: |
-          version_args=()
-          if [[ "$GITHUB_REF_TYPE" == "tag" ]]; then
-            release_version="${GITHUB_REF_NAME#v}"
-            [[ "$release_version" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]]
-            version_args+=("-PproactiviewVersionName=$release_version")
-          fi
           ./gradlew lintRelease bundleRelease \
             "-PproactiviewVersionCode=$((GITHUB_RUN_NUMBER + 1000))" \
-            "${version_args[@]}"
+            "-PproactiviewVersionName=$RELEASE_VERSION" "-PproactiviewReleaseBuild=$RELEASE_BUILD"
 
       - name: Prepare release notes
         shell: bash
         run: |
-          mkdir -p "$RUNNER_TEMP/whatsnew"
-          python3 .github/scripts/release_notes.py --max-chars 480 --notes-file .github/google-play-release-notes-pl.txt > "$RUNNER_TEMP/whatsnew/whatsnew-pl-PL"
+          python3 .github/scripts/release_notes.py --store google-play --output-dir "$RUNNER_TEMP/whatsnew"
           {
             echo "## Google Play internal test"
             echo
             echo "Build code: $((GITHUB_RUN_NUMBER + 1000))"
-            if [[ "$GITHUB_REF_TYPE" == "tag" ]]; then echo "Version: ${GITHUB_REF_NAME#v}"; fi
+            echo "Wersja w aplikacji: $RELEASE_VERSION ($RELEASE_BUILD)"
             echo
-            cat "$RUNNER_TEMP/whatsnew/whatsnew-pl-PL"
+            for locale in pl-PL en-US; do
+              echo "### $locale"
+              cat "$RUNNER_TEMP/whatsnew/whatsnew-$locale"
+              echo
+            done
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload to Google Play internal testing

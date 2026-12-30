@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Proactiview mîkrofonê ji bo danûstendinên deng bi Gemini / GPT re bikar tîne.";
-"NSCameraUsageDescription" = "Proactiview kamerayê bikar tîne da ku Gemini / GPT dikare derdora we diyar bike.";
+"NSMicrophoneUsageDescription" = "Proactiview mîkrofonê ji bo danûstandinên deng bi modelê re bikar tîne.";
+"NSCameraUsageDescription" = "Proactiview kamerayê bikar tîne da ku model dikare derdora we diyar bike.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview wêneyên ku hûn di dema axaftinê de digirin di albûma Proactiview de hilîne.";
-"NSScreenCaptureUsageDescription" = "Proactiview dîmendera xwe bi Gemini / GPT re parve dike da ku ji we re bibe alîkar ku hûn sepanan bikar bînin û tiştê ku xuya ye diyar bikin.";
+"NSScreenCaptureUsageDescription" = "Proactiview dîmendera we bi modelê re parve dike da ku tiştê ku xuya ye diyar bike.";
 "NSPhotoLibraryUsageDescription" = "Wêneyên hatine girtin vekin";
+"START_CONVERSATION" = "Gotûbêjê dest pê bikin";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview Bluetooth-ê bikar tîne da ku bi qedehên Ray-Ban Meta ve girêbide.";
+"NSLocalNetworkUsageDescription" = "Proactiview tora herêmî bikar tîne da ku vîdyoyê ji camên Ray-Ban Meta bistîne.";

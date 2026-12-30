@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Ang Proactiview naggamit sa mikropono alang sa tingog nga panag-istoryahanay sa Gemini / GPT.";
-"NSCameraUsageDescription" = "Gigamit sa Proactiview ang camera aron mahulagway sa Gemini / GPT ang imong palibot.";
+"NSMicrophoneUsageDescription" = "Gigamit sa Proactiview ang mikropono alang sa mga panag-istoryahanay sa tingog sa modelo.";
+"NSCameraUsageDescription" = "Gigamit sa Proactiview ang camera aron mahulagway sa modelo ang imong palibot.";
 "NSPhotoLibraryAddUsageDescription" = "Gitipigan sa Proactiview ang mga litrato nga imong gikuha sa panahon sa panag-istoryahanay sa Proactiview album.";
-"NSScreenCaptureUsageDescription" = "Gipaambit sa Proactiview ang imong screen sa Gemini / GPT aron matabangan ka sa paggamit sa mga app ug paghulagway kung unsa ang makita.";
+"NSScreenCaptureUsageDescription" = "Gipaambit sa Proactiview ang imong screen sa modelo aron ihulagway kung unsa ang makita.";
 "NSPhotoLibraryUsageDescription" = "Ablihi ang nakuha nga mga hulagway";
+"START_CONVERSATION" = "Sugdi ang panag-istoryahanay";
+"NSBluetoothAlwaysUsageDescription" = "Gigamit sa Proactiview ang Bluetooth aron makonektar sa mga baso sa Ray-Ban Meta.";
+"NSLocalNetworkUsageDescription" = "Ang Proactiview naggamit sa lokal nga network aron makadawat og video gikan sa Ray-Ban Meta glasses.";

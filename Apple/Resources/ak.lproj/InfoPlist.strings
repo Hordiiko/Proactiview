@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Proactiview de afiri a wɔde kasa no di dwuma ma nne nkɔmmɔbɔ ne Gemini / GPT.";
-"NSCameraUsageDescription" = "Proactiview de mfoninitwa afiri no di dwuma sɛnea ɛbɛyɛ a Gemini / GPT betumi akyerɛkyerɛ nneɛma a atwa wo ho ahyia no mu.";
+"NSMicrophoneUsageDescription" = "Proactiview de afiri a wɔde kasa no di dwuma de nne nkɔmmɔ a wɔne model no bɔ.";
+"NSCameraUsageDescription" = "Proactiview de camera no di dwuma sɛnea ɛbɛyɛ a model no betumi akyerɛkyerɛ nneɛma a atwa wo ho ahyia no mu.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview sie mfonini a woatwa bere a worebɔ nkɔmmɔ no wɔ Proactiview album no mu.";
-"NSScreenCaptureUsageDescription" = "Proactiview ne Gemini / GPT kyɛ wo screen no de boa wo ma wode apps di dwuma na wokyerɛkyerɛ nea wotumi hu mu.";
+"NSScreenCaptureUsageDescription" = "Proactiview kyɛ wo screen no ne model no de kyerɛkyerɛ nea wotumi hu mu.";
 "NSPhotoLibraryUsageDescription" = "Bue mfonini ahorow a wɔakyere no";
+"START_CONVERSATION" = "Fi ase bɔ nkɔmmɔ";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview de Bluetooth di dwuma de kɔ Ray-Ban Meta ahwehwɛ so.";
+"NSLocalNetworkUsageDescription" = "Proactiview de mpɔtam hɔ ntam nkitahodi no di dwuma de gye video fi Ray-Ban Meta ahwehwɛ mu.";

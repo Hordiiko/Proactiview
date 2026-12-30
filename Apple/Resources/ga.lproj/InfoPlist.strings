@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Úsáideann Proactiview an micreafón le haghaidh comhráite gutha le Gemini / GPT.";
-"NSCameraUsageDescription" = "Úsáideann Proactiview an ceamara ionas gur féidir le Gemini / GPT cur síos a dhéanamh ar do thimpeallacht.";
+"NSMicrophoneUsageDescription" = "Úsáideann Proactiview an micreafón le haghaidh comhráite gutha leis an tsamhail.";
+"NSCameraUsageDescription" = "Úsáideann Proactiview an ceamara ionas gur féidir leis an tsamhail cur síos a dhéanamh ar do thimpeallacht.";
 "NSPhotoLibraryAddUsageDescription" = "Sábhálann Proactiview na grianghraif a ghlacann tú le linn comhrá ar an albam Proactiview.";
-"NSScreenCaptureUsageDescription" = "Roinneann Proactiview do scáileán le Gemini / GPT chun cabhrú leat aipeanna a úsáid agus cur síos a dhéanamh ar a bhfuil le feiceáil.";
+"NSScreenCaptureUsageDescription" = "Roinneann Proactiview do scáileán leis an múnla chun cur síos a dhéanamh ar a bhfuil le feiceáil.";
 "NSPhotoLibraryUsageDescription" = "Oscail íomhánna gafa";
+"START_CONVERSATION" = "Tosaigh comhrá";
+"NSBluetoothAlwaysUsageDescription" = "Úsáideann Proactiview Bluetooth chun nascadh le spéaclaí Ray-Ban Meta.";
+"NSLocalNetworkUsageDescription" = "Úsáideann Proactiview an líonra áitiúil chun físeáin a fháil ó spéaclaí Ray-Ban Meta.";

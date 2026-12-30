@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Proactiview waxay u isticmaashaa makarafoonka wada sheekeysiga codka ee Gemini / GPT.";
-"NSCameraUsageDescription" = "Proactiview waxay isticmaashaa kamarada si Gemini / GPT ay u sharaxdo agagaarkaaga.";
+"NSMicrophoneUsageDescription" = "Proactiview waxay u isticmaashaa makarafoonka wada hadalka codka ee moodeelka.";
+"NSCameraUsageDescription" = "Proactiview waxay isticmaashaa kamarada si uu moodelku u qeexo agagaarkaaga.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview wuxuu kaydiyaa sawirada aad qaadatid inta lagu jiro wada sheekeysiga albamka Proactiview.";
-"NSScreenCaptureUsageDescription" = "Proactiview waxay la wadaagtaa shaashaddaada Gemini / GPT si ay kaaga caawiso isticmaalka abka oo aad u sharaxdo waxa muuqda.";
+"NSScreenCaptureUsageDescription" = "Proactiview waxay la wadaagtaa shaashaddaada moodeelka si ay u qeexdo waxa muuqda.";
 "NSPhotoLibraryUsageDescription" = "Fur sawirada la qabtay";
+"START_CONVERSATION" = "Bilow wada hadalka";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview waxay isticmaashaa Bluetooth si ay ugu xidho muraayadaha Ray-Ban Meta.";
+"NSLocalNetworkUsageDescription" = "Proactiview waxay isticmaashaa shabakada maxaliga ah si ay uga hesho muqaalka muraayadaha Ray-Ban Meta.";

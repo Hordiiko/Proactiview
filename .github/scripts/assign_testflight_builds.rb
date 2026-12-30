@@ -1,3 +1,5 @@
+# encoding: UTF-8
+
 require "base64"
 require "digest"
 require "json"
@@ -140,45 +142,54 @@ valid_builds = valid_build_pairs.map(&:first)
 platform_by_build_id = valid_build_pairs.to_h { |build, platform| [build.fetch("id"), platform] }
 raise "Timed out waiting for iOS and macOS build processing" unless valid_builds.length >= 2
 
-release_notes_path = ENV["RELEASE_NOTES_PATH"]
-if release_notes_path && File.file?(release_notes_path)
-  release_notes = File.read(release_notes_path, encoding: "UTF-8").strip[0, 4000]
-  unless release_notes.empty?
-    valid_builds.each do |build|
-      build_id = build.fetch("id")
-      localizations = JSON.parse(request(:get, "/v1/builds/#{build_id}/betaBuildLocalizations?limit=200").body).fetch("data")
-      localization = localizations.find { |item| item.dig("attributes", "locale") == "pl" }
+def build_localizations(build_id)
+  response = request_with_404_retry(:get, "/v1/builds/#{build_id}/betaBuildLocalizations?limit=200")
+  JSON.parse(response.body).fetch("data").to_h { |item| [item.dig("attributes", "locale"), item] }
+end
 
-      if localization
-        localization_id = localization.fetch("id")
-        request(:patch, "/v1/betaBuildLocalizations/#{localization_id}", {
-          data: {
-            type: "betaBuildLocalizations",
-            id: localization_id,
-            attributes: { whatsNew: release_notes }
-          }
-        })
-      else
-        request(:post, "/v1/betaBuildLocalizations", {
-          data: {
-            type: "betaBuildLocalizations",
-            attributes: { locale: "pl", whatsNew: release_notes },
-            relationships: { build: { data: { type: "builds", id: build_id } } }
-          }
-        })
-      end
+def sync_notes(build_id, platform, notes)
+  current = build_localizations(build_id)
+  notes.each do |locale, text|
+    item = current[locale]
+    next if item&.dig("attributes", "whatsNew") == text
 
-      verified_localizations = JSON.parse(
-        request(:get, "/v1/builds/#{build_id}/betaBuildLocalizations?limit=200").body
-      ).fetch("data")
-      verified = verified_localizations.find { |item| item.dig("attributes", "locale") == "pl" }
-      actual_notes = verified&.dig("attributes", "whatsNew")
-      raise "Apple did not persist TestFlight notes for build #{build_number} (#{platform_by_build_id.fetch(build_id, "UNKNOWN")})" unless actual_notes == release_notes
-
-      platform = platform_by_build_id.fetch(build_id, "UNKNOWN")
-      digest = Digest::SHA256.hexdigest(actual_notes)
-      puts "Verified TestFlight notes for #{platform}: locale=pl, chars=#{actual_notes.length}, sha256=#{digest}"
+    if item
+      id = item.fetch("id")
+      request(:patch, "/v1/betaBuildLocalizations/#{id}", {
+        data: { type: "betaBuildLocalizations", id: id, attributes: { whatsNew: text } }
+      })
+    else
+      request(:post, "/v1/betaBuildLocalizations", {
+        data: {
+          type: "betaBuildLocalizations",
+          attributes: { locale: locale, whatsNew: text },
+          relationships: { build: { data: { type: "builds", id: build_id } } }
+        }
+      })
     end
+  end
+
+  verified = build_localizations(build_id)
+  notes.each do |locale, text|
+    unless verified.dig(locale, "attributes", "whatsNew") == text
+      raise "Opis w TestFlight różni się od pliku wydania dla #{platform}, #{locale}."
+    end
+
+    puts "Potwierdzono opis TestFlight dla #{platform}, #{locale} (#{text.length} znaków, SHA-256 #{Digest::SHA256.hexdigest(text)})."
+  end
+end
+
+# Samo przypisywanie grup bez publikacji nie zmienia opisów starszych wersji.
+if ENV["RELEASE_NOTES_PATH"] || ENV["RELEASE_NOTES_EN_PATH"]
+  notes = { "pl" => ENV.fetch("RELEASE_NOTES_PATH"), "en-US" => ENV.fetch("RELEASE_NOTES_EN_PATH") }
+  notes.transform_values! { |path| File.read(path, encoding: "UTF-8").strip }
+  unless notes.values.uniq.size == 2 && notes.values.all? { |text| text.length.between?(1, 4000) }
+    raise "Wydanie wymaga odrębnych opisów po polsku i angielsku, do 4000 znaków każdy."
+  end
+
+  valid_builds.each do |build|
+    build_id = build.fetch("id")
+    sync_notes(build_id, platform_by_build_id.fetch(build_id), notes)
   end
 end
 

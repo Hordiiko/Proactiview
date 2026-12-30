@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Ka whakamahi a Proactiview i te hopuoro mo nga korero reo me te Gemini / GPT.";
-"NSCameraUsageDescription" = "Ka whakamahi a Proactiview i te kamera kia taea e Gemini / GPT te whakaahua i to taiao.";
+"NSMicrophoneUsageDescription" = "Ka whakamahia e Proactiview te hopuoro mo nga korerorero reo me te tauira.";
+"NSCameraUsageDescription" = "Ka whakamahi a Proactiview i te kamera kia taea e te tauira te whakaatu i to taiao.";
 "NSPhotoLibraryAddUsageDescription" = "Ka tiakina e Proactiview nga whakaahua ka tangohia e koe i te wa e korerorero ana ki te pukaemi Proactiview.";
-"NSScreenCaptureUsageDescription" = "Ka tiri a Proactiview i to mata ki te Gemini / GPT hei awhina i a koe ki te whakamahi taupānga me te whakaahua i nga mea ka kitea.";
+"NSScreenCaptureUsageDescription" = "Ka tohatohahia e Proactiview to mata me te tauira hei whakaahua i nga mea e kitea ana.";
 "NSPhotoLibraryUsageDescription" = "Whakatuwherahia nga whakaahua kua mau";
+"START_CONVERSATION" = "Tīmatahia te korerorero";
+"NSBluetoothAlwaysUsageDescription" = "Ka whakamahi a Proactiview i te Nihokikorangi hei hono atu ki nga mohiti Meta Ray-Ban.";
+"NSLocalNetworkUsageDescription" = "Ka whakamahi a Proactiview i te whatunga rohe ki te tiki ataata mai i nga mohiti Ray-Ban Meta.";

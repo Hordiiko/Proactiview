@@ -28,8 +28,6 @@ enum GeminiVoiceService {
             var request = URLRequest(url: components.url!)
             request.setValue(apiKey, forHTTPHeaderField: "x-goog-api-key")
             let (data, response) = try await URLSession.shared.data(for: request)
-            let status = (response as? HTTPURLResponse)?.statusCode ?? 0
-            VoicePreviewDiagnostics.write("catalog language=\(language) status=\(status) bytes=\(data.count)")
             try validate(response)
             let root = try JSONSerialization.jsonObject(with: data) as? [String: Any]
             let entries = root?["voices"] as? [[String: Any]] ?? []
@@ -48,17 +46,17 @@ enum GeminiVoiceService {
                 throw GeminiVoiceError.requestFailed
             }
         } while !pageToken.isEmpty
-        VoicePreviewDiagnostics.write("catalog language=\(language) matches=\(matches.count)")
+        DiagnosticLog.shared.record(.voiceCatalog)
         return matches.values
         .sorted { $0.name.localizedStandardCompare($1.name) == .orderedAscending }
     }
 
     static func preview(voice: GeminiVoiceOption, apiKey: String, sampleText: String) async throws -> Data {
         if let cached = try? cachedPreview(voiceID: voice.id, sampleText: sampleText) {
-            VoicePreviewDiagnostics.write("cache hit voice=\(voice.id.isEmpty ? "default" : voice.id) bytes=\(cached.count)")
+            DiagnosticLog.shared.record(.voiceCacheHit)
             return cached
         }
-        VoicePreviewDiagnostics.write("cache miss voice=\(voice.id.isEmpty ? "default" : voice.id)")
+        DiagnosticLog.shared.record(.voiceCacheMiss)
         if voice.usesDemo {
             let file: String
             switch voice.id {
@@ -87,11 +85,8 @@ enum GeminiVoiceService {
         for attempt in 0..<3 {
             let (data, response) = try await URLSession.shared.data(for: request)
             let status = (response as? HTTPURLResponse)?.statusCode ?? 0
-            VoicePreviewDiagnostics.write(
-                "api voice=\(previewVoice) attempt=\(attempt + 1) status=\(status) bytes=\(data.count)"
-            )
             if status == 429 {
-                VoicePreviewDiagnostics.write("fallback live voice=\(previewVoice)")
+                DiagnosticLog.shared.record(.voiceFallback)
                 let audio = try await livePreview(voiceID: voice.id, apiKey: apiKey, sampleText: sampleText)
                 try? savePreview(audio, voiceID: voice.id, sampleText: sampleText)
                 return audio
@@ -115,7 +110,6 @@ enum GeminiVoiceService {
             for part in content.reversed() where part["type"] as? String == "audio" {
                 if let encoded = part["data"] as? String, let audio = Data(base64Encoded: encoded) {
                     try? savePreview(audio, voiceID: voice.id, sampleText: sampleText)
-                    VoicePreviewDiagnostics.write("decoded voice=\(previewVoice) bytes=\(audio.count)")
                     return audio
                 }
             }
@@ -127,7 +121,7 @@ enum GeminiVoiceService {
         let transport = GeminiLiveTransport()
         let stream = await transport.eventStream()
         let configuration = GeminiLiveConfiguration(
-            instruction: "Wypowiedz dokładnie tekst użytkownika, bez dodawania żadnych słów.",
+            instruction: "Read the following sentence exactly once in its original language. Do not translate it or add any words.",
             voiceName: voiceID,
             history: []
         )
@@ -158,7 +152,6 @@ enum GeminiVoiceService {
             }
             guard let result = try await group.next() else { throw GeminiVoiceError.missingAudio }
             group.cancelAll()
-            VoicePreviewDiagnostics.write("fallback live complete voice=\(voiceID.isEmpty ? "default" : voiceID) bytes=\(result.count)")
             return result
         }
     }
@@ -216,28 +209,6 @@ enum GeminiVoiceService {
         let identity = Data("gemini-3.8-flash-lite-tts\u{0}\(voiceID)\u{0}\(sampleText)".utf8)
         let filename = SHA256.hash(data: identity).map { String(format: "%02x", $0) }.joined() + ".audio"
         return directory.appendingPathComponent(filename)
-    }
-}
-
-enum VoicePreviewDiagnostics {
-    private static let lock = NSLock()
-
-    static func write(_ message: String) {
-        lock.withLock {
-            let directory = FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0]
-                .appendingPathComponent("Proactiview", isDirectory: true)
-            try? FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
-            let url = directory.appendingPathComponent("voice-preview-diagnostic.log")
-            let line = "\(ISO8601DateFormatter().string(from: Date())) \(message)\n"
-            guard let data = line.data(using: .utf8) else { return }
-            if !FileManager.default.fileExists(atPath: url.path) {
-                try? data.write(to: url, options: .atomic)
-            } else if let handle = try? FileHandle(forWritingTo: url) {
-                defer { try? handle.close() }
-                try? handle.seekToEnd()
-                try? handle.write(contentsOf: data)
-            }
-        }
     }
 }
 

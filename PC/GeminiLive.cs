@@ -225,7 +225,6 @@ internal sealed class GeminiLive(string apiKey, string instruction, string voice
                     if (content.TryGetProperty("inputTranscription", out var input) && GetString(input, "text") is { } speech)
                         webSearch?.Hear(speech);
                     ReceiveContent(content);
-                    if (IsTrue(content, "turnComplete") && searchTask.IsCompleted) webSearch?.Reset();
                 }
                 if (root.TryGetProperty("toolCallCancellation", out var cancelled)
                     && cancelled.TryGetProperty("ids", out var ids) && ids.ValueKind == JsonValueKind.Array
@@ -234,6 +233,8 @@ internal sealed class GeminiLive(string apiKey, string instruction, string voice
                 if (ready && root.TryGetProperty("toolCall", out var toolCall)
                     && await RespondToToolsAsync(socket, toolCall, StartSearch, lifetime.Token))
                     return new Result("call_ended", false);
+                if (ready && searchTask.IsCompleted && root.TryGetProperty("serverContent", out var completed)
+                    && IsTrue(completed, "turnComplete")) webSearch?.Reset();
             }
         }
         catch (OperationCanceledException) when (!cancellation.IsCancellationRequested)
@@ -425,13 +426,12 @@ internal sealed class GeminiLive(string apiKey, string instruction, string voice
         try
         {
             // Live sends input transcription independently of tool calls.
-            await Task.Delay(500, cancellation);
             var authorized = false;
-            for (var attempt = 0; attempt < 9; attempt++)
+            for (var attempt = 0; attempt <= 10; attempt++)
             {
+                if (attempt != 0) await Task.Delay(200, cancellation);
                 lock (gate) authorized = sentAudio && webSearch.Authorize(spokenRequest);
                 if (authorized) break;
-                await Task.Delay(200, cancellation);
             }
             object response = authorized ? await (searchWeb ?? WebSearch.QueryAsync)(apiKey, query, cancellation)
                 : new { error = WebSearch.PermissionError };
@@ -444,7 +444,7 @@ internal sealed class GeminiLive(string apiKey, string instruction, string voice
         catch (Exception ex) when (ex is OperationCanceledException or WebSocketException or InvalidOperationException) { }
     }
 
-    private object Setup(string? previousHandle, bool seedHistory)
+    internal object Setup(string? previousHandle, bool seedHistory)
     {
         var generationConfig = new Dictionary<string, object> { ["responseModalities"] = new[] { "AUDIO" } };
         if (voice.Length > 0)

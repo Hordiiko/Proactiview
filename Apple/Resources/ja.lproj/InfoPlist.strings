@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Proactiview は、Gemini / GPT との音声会話にマイクを使用します。";
-"NSCameraUsageDescription" = "Proactiview はカメラを使用するので、Gemini / GPT は周囲の状況を描写できます。";
+"NSMicrophoneUsageDescription" = "Proactiview はモデルとの音声会話にマイクを使用します。";
+"NSCameraUsageDescription" = "Proactiview はカメラを使用して、モデルが周囲の環境を描写できるようにします。";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview は、会話中に撮影した写真を Proactiview アルバムに保存します。";
-"NSScreenCaptureUsageDescription" = "Proactiview は Gemini / GPT と画面を共有し、アプリの使用や表示される内容の説明を支援します。";
+"NSScreenCaptureUsageDescription" = "Proactiview は、画面をモデルと共有して、何が表示されているかを説明します。";
 "NSPhotoLibraryUsageDescription" = "保存した画像を開く";
+"START_CONVERSATION" = "会話を始める";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview は Bluetooth を使用して Ray-Ban メタ メガネに接続します。";
+"NSLocalNetworkUsageDescription" = "Proactiview は、ローカル ネットワークを使用して、Ray-Ban メタ メガネからビデオを受信します。";

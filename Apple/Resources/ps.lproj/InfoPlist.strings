@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Proactiview د Gemini / GPT سره د غږیز خبرو اترو لپاره مایکروفون کاروي.";
-"NSCameraUsageDescription" = "Proactiview کیمره کاروي نو Gemini / GPT کولی شي ستاسو شاوخوا شاوخوا تشریح کړي.";
+"NSMicrophoneUsageDescription" = "Proactivew د ماډل سره د غږیز خبرو اترو لپاره مایکروفون کاروي.";
+"NSCameraUsageDescription" = "Proactiview کیمره کاروي نو ماډل کولی شي ستاسو شاوخوا شاوخوا تشریح کړي.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview هغه عکسونه خوندي کوي چې تاسو یې د خبرو اترو په جریان کې د Proactiview البم ته اخلئ.";
-"NSScreenCaptureUsageDescription" = "Proactiview ستاسو سکرین د Gemini / GPT سره شریکوي ترڅو تاسو سره د ایپس کارولو کې مرسته وکړي او هغه څه تشریح کړي چې لیدل کیږي.";
+"NSScreenCaptureUsageDescription" = "Proactivew ستاسو سکرین د ماډل سره شریکوي ترڅو تشریح کړي چې څه لیدل کیږي.";
 "NSPhotoLibraryUsageDescription" = "نیول شوي عکسونه خلاص کړئ";
+"START_CONVERSATION" = "خبرې اترې پیل کړئ";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview د Ray-Ban میټا شیشې سره وصل کولو لپاره بلوتوټ کاروي.";
+"NSLocalNetworkUsageDescription" = "Proactiview د Ray-Ban میټا شیشې څخه ویډیو ترلاسه کولو لپاره محلي شبکه کاروي.";

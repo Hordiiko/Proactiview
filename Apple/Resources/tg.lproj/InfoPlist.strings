@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Proactiview микрофонро барои гуфтугӯи овозӣ бо Gemini / GPT истифода мебарад.";
-"NSCameraUsageDescription" = "Proactiview камераро истифода мебарад, то Gemini / GPT муҳити шуморо тасвир кунад.";
+"NSMicrophoneUsageDescription" = "Proactiview микрофонро барои гуфтугӯи овозӣ бо модел истифода мебарад.";
+"NSCameraUsageDescription" = "Proactiview камераро истифода мебарад, то модел атрофро тасвир кунад.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview аксҳоеро, ки шумо ҳангоми сӯҳбат гирифтаед, дар албоми Proactiview захира мекунад.";
-"NSScreenCaptureUsageDescription" = "Proactiview экрани шуморо бо Gemini / GPT мубодила мекунад, то ба шумо дар истифодаи барномаҳо ва тавсифи чизҳои намоён кӯмак расонад.";
+"NSScreenCaptureUsageDescription" = "Proactiview экрани шуморо бо модел мубодила мекунад, то чизи намоёнро тавсиф кунад.";
 "NSPhotoLibraryUsageDescription" = "Тасвирҳои гирифташударо кушоед";
+"START_CONVERSATION" = "Сӯҳбатро оғоз кунед";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview Bluetooth-ро барои пайвастшавӣ ба айнакҳои Ray-Ban Meta истифода мебарад.";
+"NSLocalNetworkUsageDescription" = "Proactiview шабакаи маҳаллиро барои гирифтани видео аз айнакҳои Ray-Ban Meta истифода мебарад.";

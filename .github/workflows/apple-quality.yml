@@ -21,7 +21,7 @@ on:
       - ".github/scripts/check_localizations.py"
       - ".github/scripts/assign_testflight_builds.rb"
       - ".github/scripts/release_notes.py"
-      - ".github/testflight-notes-pl.txt"
+      - ".github/testflight-notes-*.txt"
       - ".github/workflows/apple-*.yml"
   push:
     branches: [main]
@@ -33,7 +33,7 @@ on:
       - ".github/scripts/check_localizations.py"
       - ".github/scripts/assign_testflight_builds.rb"
       - ".github/scripts/release_notes.py"
-      - ".github/testflight-notes-pl.txt"
+      - ".github/testflight-notes-*.txt"
       - ".github/workflows/apple-*.yml"
 
 permissions:
@@ -64,7 +64,7 @@ jobs:
         run: python3 .github/scripts/check_apple_runner_workflows.py
 
       - name: Validate TestFlight release notes
-        run: python3 .github/scripts/release_notes.py --max-chars 4000 > /dev/null
+        run: python3 .github/scripts/release_notes.py --store testflight
 
       - name: Install XcodeGen
         run: command -v xcodegen >/dev/null || brew install xcodegen
@@ -93,7 +93,7 @@ jobs:
           xcodebuild -project Proactiview.xcodeproj
           -scheme Proactiview-macOS
           -configuration Debug
-          -destination 'platform=macOS'
+          -destination 'generic/platform=macOS'
           -derivedDataPath "$RUNNER_TEMP/Proactiview-DerivedData"
           CODE_SIGNING_ALLOWED=NO
           build

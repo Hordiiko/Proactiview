@@ -35,19 +35,24 @@ final class WebSearchService {
     }
 
     private var speech = ""
-    private var lastSpeech = Date.distantPast
+    private let clock: () -> TimeInterval
+    private var lastSpeech: TimeInterval = -.infinity
     private var used = false
 
+    init(clock: @escaping () -> TimeInterval = { ProcessInfo.processInfo.systemUptime }) {
+        self.clock = clock
+    }
+
     func hear(_ text: String) {
-        let now = Date()
-        if now.timeIntervalSince(lastSpeech) > 5 { reset() }
+        let now = clock()
+        if used || now - lastSpeech > 5 { reset() }
         lastSpeech = now
         if speech.count <= 2_000 { speech += text }
     }
 
     func authorize(spokenRequest: String) -> Bool {
         guard !used,
-              Date().timeIntervalSince(lastSpeech) <= 5,
+              clock() - lastSpeech <= 5,
               speech.count <= 2_000 else { return false }
         let quoted = Self.normalize(spokenRequest)
         guard quoted.count >= 3, Self.normalize(speech).contains(quoted) else { return false }
@@ -93,9 +98,9 @@ final class WebSearchService {
         }
     }
 
-    private func reset() {
+    func reset() {
         speech = ""
-        lastSpeech = .distantPast
+        lastSpeech = -.infinity
         used = false
     }
 

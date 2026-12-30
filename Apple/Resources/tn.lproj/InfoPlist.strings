@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Proactiview e sebedisa maekerofouno bakeng sa dipuisano tsa lentswe le Gemini / GPT.";
-"NSCameraUsageDescription" = "Proactiview e dirisa khamera gore Gemini / GPT e kgone go tlhalosa tikologo ya gago.";
+"NSMicrophoneUsageDescription" = "Proactiview e dirisa maekerofouno go tshwara metlotlo ya lentswe le sekao.";
+"NSCameraUsageDescription" = "Proactiview e dirisa khamera gore sekao se kgone go tlhalosa tikologo ya gago.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview e boloka dinepe tse o di tsayang ka nako ya motlotlo mo alebamong ya Proactiview.";
-"NSScreenCaptureUsageDescription" = "Proactiview e abelana sekerini sa gago le Gemini / GPT go go thusa go dirisa ditiriso le go tlhalosa se se bonalang.";
+"NSScreenCaptureUsageDescription" = "Proactiview e abelana sekerini sa gago le sekao go tlhalosa se se bonalang.";
 "NSPhotoLibraryUsageDescription" = "Bula ditshwantsho tse di tserweng";
+"START_CONVERSATION" = "Simolola motlotlo";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview e dirisa Bluetooth go golagana le digalase tsa Ray-Ban Meta.";
+"NSLocalNetworkUsageDescription" = "Proactiview e dirisa mafaratlhatlha a selegae go amogela bidio go tswa mo digalaseng tsa Ray-Ban Meta.";

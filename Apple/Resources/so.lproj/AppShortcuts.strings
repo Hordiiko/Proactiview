@@ -1,1 +1,3 @@
 "Start a conversation in ${applicationName}" = "Bilow wada hadalka — ${applicationName}";
+"Run the first call shortcut in ${applicationName}" = "Jidka gaaban ee wada hadalka 1 — ${applicationName}";
+"Run the second call shortcut in ${applicationName}" = "Jidka gaaban ee wada hadalka 2 — ${applicationName}";

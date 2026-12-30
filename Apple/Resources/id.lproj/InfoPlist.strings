@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Proactiview menggunakan mikrofon untuk percakapan suara dengan Gemini / GPT.";
-"NSCameraUsageDescription" = "Proactiview menggunakan kamera sehingga Gemini / GPT dapat menggambarkan lingkungan sekitar Anda.";
+"NSMicrophoneUsageDescription" = "Proactiview menggunakan mikrofon untuk percakapan suara dengan model.";
+"NSCameraUsageDescription" = "Proactiview menggunakan kamera sehingga model dapat menggambarkan lingkungan sekitar Anda.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview menyimpan foto yang Anda ambil selama percakapan ke album Proactiview.";
-"NSScreenCaptureUsageDescription" = "Proactiview berbagi layar Anda dengan Gemini / GPT untuk membantu Anda menggunakan aplikasi dan menjelaskan apa yang terlihat.";
+"NSScreenCaptureUsageDescription" = "Proactiview membagikan layar Anda dengan model untuk mendeskripsikan apa yang terlihat.";
 "NSPhotoLibraryUsageDescription" = "Buka gambar yang disimpan";
+"START_CONVERSATION" = "Mulai percakapan";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview menggunakan Bluetooth untuk terhubung ke kacamata Ray-Ban Meta.";
+"NSLocalNetworkUsageDescription" = "Proactiview menggunakan jaringan lokal untuk menerima video dari kacamata Ray-Ban Meta.";

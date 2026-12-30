@@ -1,0 +1,4 @@
+// Bez konfiguracji lokalnej funkcja okularów pozostaje wyłączona.
+META_APP_ID =
+META_CLIENT_TOKEN =
+#include? "Meta.local.xcconfig"

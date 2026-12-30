@@ -1,1 +1,3 @@
 "Start a conversation in ${applicationName}" = "Aloita keskustelu — ${applicationName}";
+"Run the first call shortcut in ${applicationName}" = "Puhelun pikakomento 1 — ${applicationName}";
+"Run the second call shortcut in ${applicationName}" = "Puhelun pikakomento 2 — ${applicationName}";

@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Proactiview ले Gemini / GPT सँग भ्वाइस कुराकानीको लागि माइक्रोफोन प्रयोग गर्दछ।";
-"NSCameraUsageDescription" = "Proactiview ले क्यामेरा प्रयोग गर्दछ त्यसैले Gemini / GPT ले तपाईंको परिवेशको वर्णन गर्न सक्छ।";
+"NSMicrophoneUsageDescription" = "Proactivew ले मोडेलसँग भ्वाइस कुराकानीको लागि माइक्रोफोन प्रयोग गर्दछ।";
+"NSCameraUsageDescription" = "प्रोएक्टिभले क्यामेरा प्रयोग गर्दछ ताकि मोडेलले तपाईंको वरपरको वर्णन गर्न सक्छ।";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview ले Proactiview एल्बममा कुराकानीको क्रममा खिच्ने तस्बिरहरू बचत गर्छ।";
-"NSScreenCaptureUsageDescription" = "Proactiview ले तपाइँलाई एपहरू प्रयोग गर्न र देखिने कुराहरू वर्णन गर्न मद्दत गर्न Gemini / GPT सँग तपाइँको स्क्रिन साझा गर्दछ।";
+"NSScreenCaptureUsageDescription" = "प्रोएक्टिभ्युले देख्न सक्ने कुराको वर्णन गर्न मोडेलसँग तपाईंको स्क्रिन साझेदारी गर्दछ।";
 "NSPhotoLibraryUsageDescription" = "खिचिएका तस्बिरहरू खोल्नुहोस्";
+"START_CONVERSATION" = "कुराकानी सुरु गर्नुहोस्";
+"NSBluetoothAlwaysUsageDescription" = "Proactiveew ले रे-ब्यान मेटा चश्मा जडान गर्न ब्लुटुथ प्रयोग गर्दछ।";
+"NSLocalNetworkUsageDescription" = "Proactiview ले रे-बान मेटा चश्माबाट भिडियो प्राप्त गर्न स्थानीय नेटवर्क प्रयोग गर्दछ।";

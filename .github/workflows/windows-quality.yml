@@ -28,6 +28,14 @@ jobs:
     steps:
       - name: Check out source
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+
+      - name: Sprawdź zgodność wersji na wszystkich platformach
+        run: python .github/scripts/release_version.py --check
+
+      - name: Przetestuj zabezpieczenie numeru wersji
+        run: python -B .github/scripts/test_release_version.py
 
       - name: Validate accessibility contracts
         shell: pwsh
@@ -46,9 +54,8 @@ jobs:
         shell: pwsh
         run: |
           if ("${{ github.ref_type }}" -eq "tag") {
-            $version = "${{ github.ref_name }}" -replace '^v', ''
-            if ($version -notmatch '^\d+\.\d+(\.\d+)?$') { throw "Invalid version tag: $version" }
-            "RELEASE_VERSION=$version" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+            python .github/scripts/release_version.py "$env:GITHUB_REF_NAME"
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           }
 
       - name: Build Windows
@@ -56,13 +63,17 @@ jobs:
         run: |
           $arguments = @('build', 'PC/Proactiview.csproj', '--configuration', 'Release', '--no-restore')
           dotnet restore PC/Proactiview.csproj
-          if ($env:RELEASE_VERSION) { $arguments += "/p:Version=$env:RELEASE_VERSION" }
+          if ($env:WINDOWS_VERSION) { $arguments += "/p:Version=$env:WINDOWS_VERSION" }
           dotnet @arguments
+
+      - name: Sprawdź dziennik, rozmowę i dostępność
+        shell: pwsh
+        run: dotnet test PC/Tests/Proactiview.Tests.csproj --configuration Release
 
       - name: Validate Windows installer
         shell: pwsh
         run: |
-          $version = if ($env:RELEASE_VERSION) { $env:RELEASE_VERSION } else { ([xml](Get-Content 'PC/Proactiview.csproj' -Raw)).Project.PropertyGroup.Version }
+          $version = if ($env:WINDOWS_VERSION) { $env:WINDOWS_VERSION } else { ([xml](Get-Content 'PC/Proactiview.csproj' -Raw)).Project.PropertyGroup.Version }
           dotnet publish PC/Proactiview.csproj --configuration Release --runtime win-x64 --self-contained true "/p:Version=$version"
           New-Item -ItemType Directory -Force artifacts | Out-Null
           $iscc = (Get-Command ISCC.exe -ErrorAction Stop).Source

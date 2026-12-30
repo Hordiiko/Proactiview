@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Proactiview သည် Gemini / GPT နှင့် အသံစကားပြောဆိုရန်အတွက် မိုက်ခရိုဖုန်းကို အသုံးပြုသည်။";
-"NSCameraUsageDescription" = "Proactiview ကင်မရာကို အသုံးပြုထားသောကြောင့် Gemini / GPT သည် သင့်ပတ်ဝန်းကျင်ကို ဖော်ပြနိုင်သည်။";
+"NSMicrophoneUsageDescription" = "Proactiview သည် မော်ဒယ်နှင့် အသံစကားပြောဆိုရန်အတွက် မိုက်ခရိုဖုန်းကို အသုံးပြုသည်။";
+"NSCameraUsageDescription" = "Proactiview သည် သင့်ပတ်ဝန်းကျင်ကို မော်ဒယ်က ဖော်ပြနိုင်စေရန် ကင်မရာကို အသုံးပြုထားသည်။";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview သည် Proactiview အယ်လ်ဘမ်သို့ စကားစမြည်ပြောဆိုစဉ် သင်ရိုက်ထားသော ဓာတ်ပုံများကို သိမ်းဆည်းသည်။";
-"NSScreenCaptureUsageDescription" = "Proactiview သည် အက်ပ်များကို အသုံးပြုပြီး မြင်နိုင်သောအရာများကို ဖော်ပြရန် သင့်စခရင်ကို Gemini / GPT နှင့် မျှဝေပါသည်။";
+"NSScreenCaptureUsageDescription" = "Proactiview သည် မြင်နိုင်သောအရာများကို ဖော်ပြရန် သင့်စခရင်ကို မော်ဒယ်နှင့် မျှဝေသည်။";
 "NSPhotoLibraryUsageDescription" = "ရိုက်ကူးထားသောပုံများကိုဖွင့်ပါ။";
+"START_CONVERSATION" = "စကားဝိုင်းကို စတင်ပါ။";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview သည် Ray-Ban Meta မျက်မှန်များနှင့် ချိတ်ဆက်ရန် Bluetooth ကို အသုံးပြုသည်။";
+"NSLocalNetworkUsageDescription" = "Proactiview သည် Ray-Ban Meta မျက်မှန်မှ ဗီဒီယိုကို လက်ခံရယူရန် ဒေသတွင်းကွန်ရက်ကို အသုံးပြုသည်။";

@@ -68,4 +68,5 @@ Both publishing workflows can also be started manually from the Actions page.
 - Dependabot proposes grouped non-major Android and GitHub Actions updates every Monday. Merge only after all quality checks pass.
 - Workflow failures create a deduplicated GitHub issue and close it after recovery.
 - Store credentials are checked weekly. Apple certificate warnings are raised at 90, 60, and 30 days. The Google service-account key and App Store Connect API key do not expose fixed expiration dates; their live access is tested instead.
+- App Review status is checked every six hours and on demand. One deduplicated GitHub issue records iOS and macOS changes; unchanged checks stay silent, successful completion closes the issue, and the monitor never modifies App Store Connect.
 - Encrypted store configuration and tester backups are retained as Actions artifacts for 30 days.

@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "A Proactiview a mikrofont használja a Gemini / GPT-vel folytatott hangbeszélgetésekhez.";
-"NSCameraUsageDescription" = "A Proactiview a kamerát használja, így a Gemini / GPT le tudja írni a környezetét.";
+"NSMicrophoneUsageDescription" = "A Proactiview a mikrofont használja a modellel folytatott hangbeszélgetésekhez.";
+"NSCameraUsageDescription" = "A Proactiview a kamerát használja, így a modell le tudja írni a környezetét.";
 "NSPhotoLibraryAddUsageDescription" = "A Proactiview a beszélgetés közben készített fényképeket a Proactiview albumba menti.";
-"NSScreenCaptureUsageDescription" = "A Proactiview megosztja az Ön képernyőjét a Gemini / GPT-vel, hogy segítsen az alkalmazások használatában és leírja, mi látható.";
+"NSScreenCaptureUsageDescription" = "A Proactiview megosztja a képernyőt a modellel, hogy leírja, mi látható.";
 "NSPhotoLibraryUsageDescription" = "Nyissa meg a rögzített képeket";
+"START_CONVERSATION" = "Indítsa el a beszélgetést";
+"NSBluetoothAlwaysUsageDescription" = "A Proactiview Bluetooth segítségével csatlakozik a Ray-Ban Meta szemüveghez.";
+"NSLocalNetworkUsageDescription" = "A Proactiview a helyi hálózatot használja a Ray-Ban Meta szemüvegek videó fogadására.";

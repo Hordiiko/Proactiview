@@ -43,7 +43,8 @@ def quality_issues(path, base, localized, check_english=False):
             issues.append(f"{relative}#{key}: empty value")
         if Counter(FORMAT_PATTERN.findall(source)) != Counter(FORMAT_PATTERN.findall(translation)):
             issues.append(f"{relative}#{key}: format placeholders differ")
-        if check_english and len(source) >= 4 and re.search(r"[A-Za-z]", source) and translation == source:
+        if (check_english and len(source) >= 4 and translation == source
+                and re.search(r"[A-Za-z]", FORMAT_PATTERN.sub("", source))):
             issues.append(f"{relative}#{key}: identical to English")
     return issues
 

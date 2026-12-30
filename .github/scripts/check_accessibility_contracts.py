@@ -19,7 +19,11 @@ for marker, description in (
     ("setNavigationContentDescription", "Android navigation must expose an accessible label."),
     ("setAccessibilityDelegate", "Android conversation controls must keep custom accessibility actions."),
     ("AccessibilityNodeInfo.AccessibilityAction", "Android custom actions must remain named for TalkBack."),
-    ("announceForAccessibility", "Android asynchronous status must remain announced."),
+    ("reportError.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE)",
+     "TalkBack powinien ogłaszać błędy wysyłania zgłoszeń odpowiedzi."),
+    ("reportError.setText(R.string.report_error)", "Po błędzie zgłoszenia musi pojawić się komunikat."),
+    ("error.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE)",
+     "TalkBack powinien ogłaszać błędy formularza Zgłoś problem."),
 ):
     require(android, marker, description)
 
@@ -28,6 +32,19 @@ hint_count = len(re.findall(r"\.setHint\s*\(", android))
 if hint_count < edit_text_count:
     errors.append(
         f"Android has {edit_text_count} editable fields but only {hint_count} accessible hints."
+    )
+
+apple_path = ROOT / "Apple/Sources/App/RootView.swift"
+apple = apple_path.read_text(encoding="utf-8")
+for marker, description in (
+    (".accessibilityLabel(", "Apple controls must expose explicit accessibility labels where needed."),
+    (".accessibilityAction(named:", "Apple conversation rows must keep named VoiceOver actions."),
+):
+    require(apple, marker, description)
+
+if 'Menu(L("history.selected_menu"))' in apple:
+    errors.append(
+        "The selected-conversations toolbar control must not use a nested Menu that VoiceOver announces as button twice."
     )
 
 windows_files = sorted((ROOT / "PC").glob("*.cs"))

@@ -41,6 +41,8 @@ internal sealed partial class MainWindow : Window
     private bool shutdown;
     private bool closingRequested;
     private bool pendingCall;
+    private bool preparingReport;
+    private readonly ReportMail.Composer? reportComposer;
     private bool transferringBackup;
     private Window? dialog;
     private Action? back;
@@ -51,12 +53,21 @@ internal sealed partial class MainWindow : Window
     private Conversation? pendingConversation;
     private bool pendingFavorites;
 
-    public MainWindow(bool startCall, LocalStore? store = null)
+    public MainWindow(bool startCall, LocalStore? store = null, ReportMail.Composer? reportComposer = null)
     {
+        this.reportComposer = reportComposer;
         this.store = store ?? new LocalStore();
+        this.store.Diagnostics.Record(DiagnosticEvent.AppStarted);
         var readFailed = false;
-        try { settings = this.store.ReadSettings(); }
-        catch (Exception ex) when (LocalStore.IsStorageError(ex)) { readFailed = true; }
+        try
+        {
+            settings = this.store.ReadSettings();
+        }
+        catch (Exception ex) when (LocalStore.IsStorageError(ex))
+        {
+            readFailed = true;
+            this.store.Diagnostics.Record(DiagnosticEvent.StorageError);
+        }
         strings = new Strings(settings.Language);
         Title = "Proactiview";
         Width = 780;
@@ -131,6 +142,7 @@ internal sealed partial class MainWindow : Window
             preview.Dispose();
             outputIdle.Stop();
             output?.Dispose();
+            this.store.Diagnostics.FlushAsync().GetAwaiter().GetResult();
         };
         ShowInitialPage();
         Loaded += (_, _) =>
@@ -248,11 +260,15 @@ internal sealed partial class MainWindow : Window
         AutomationProperties.SetName(heading, $"Proactiview. {description}");
         content.Children.Add(heading);
         var start = Button("start_call", () => StartConversation());
-        var settingsButton = Button("settings", () => ShowSettings());
+        start.ContextMenu = new ContextMenu { FlowDirection = page.FlowDirection };
+        start.ContextMenu.Items.Add(MenuItem("start_without_history",
+            () => StartConversation(Conversation.New(keepHistory: false))));
+        AutomationProperties.SetHelpText(start, "Shift+F10 · " + strings["start_without_history"]);
         var hasKey = settings.HasAnyKey;
         if (hasKey) content.Children.Add(start);
         content.Children.Add(Button("history", () => ShowHistory(false)));
         content.Children.Add(Button("favorites", () => ShowHistory(true)));
+        var settingsButton = Button("settings", () => ShowSettings());
         content.Children.Add(settingsButton);
         content.Children.Add(Button("capture_open", OpenCaptures));
         content.Children.Add(Button("help", ShowHelp));
@@ -261,14 +277,122 @@ internal sealed partial class MainWindow : Window
         if (releaseNotesPending) ShowWhatsNew(true);
     }
 
-    private void ShowHelp()
+    private void ShowHelp() => ShowHelpPage(false);
+
+    private void ShowHelpPage(bool focusReport)
     {
-        ShowInformation(strings["help"], strings["help_voice_examples"], ShowHome, Button("whats_new", () => ShowWhatsNew(false)));
+        var content = Column();
+        content.Children.Add(Heading(strings["help_contact"]));
+        var tips = Button("tips", () => ShowInformation(strings["tips"], strings["help_voice_examples"], ShowHelp));
+        content.Children.Add(tips);
+        content.Children.Add(Button("whats_new", () => ShowWhatsNew(false)));
+        const string support = "paulinagajoch@gmail.com";
+        var report = Button("help_report_problem", () => ShowReportEditor(support));
+        content.Children.Add(report);
+        content.Children.Add(Button("help_github", () => OpenUrl("https://github.com/paoscripts/Proactiview")));
+        content.Children.Add(Button("help_telegram", () => OpenUrl("https://t.me/proactiview")));
+        content.Children.Add(Heading(strings["about_app"], false));
+        var version = new TextBlock
+        {
+            Text = strings.Format("settings_version", ReleaseUpdater.DisplayVersion(ReleaseUpdater.CurrentVersion)),
+            TextWrapping = TextWrapping.Wrap, Focusable = true
+        };
+        KeyboardNavigation.SetIsTabStop(version, true);
+        content.Children.Add(version);
+        AddContact(strings.Format("settings_author", "Paulina Gajoch"), support);
+        AddContact(strings["apple_credit"] + " · Kazimierz Parzych", "kazek5p@gmail.com");
+        content.Children.Add(Button("back", ShowHome));
+        Display(Scroll(content), focusReport ? report : tips, ShowHome);
+
+        void AddContact(string credit, string address)
+        {
+            var email = Button("help_contact", () => OpenUrl("mailto:" + address, "settings_email_error"));
+            SetButtonText(email, credit + Environment.NewLine + address);
+            content.Children.Add(email);
+        }
+    }
+
+    private void ShowReportEditor(string recipient)
+    {
+        var content = Column();
+        content.Children.Add(Heading(strings["help_report_problem"]));
+        var details = new TextBox
+        {
+            AcceptsReturn = true, TextWrapping = TextWrapping.Wrap, MinLines = 5, MaxLines = 10,
+            VerticalScrollBarVisibility = ScrollBarVisibility.Auto, Padding = new Thickness(6),
+            Margin = new Thickness(0, 0, 0, 8)
+        };
+        content.Children.Add(FieldLabel(strings["help_report_description"], details));
+        AutomationProperties.SetName(details, strings["help_report_description"]);
+        AutomationProperties.SetHelpText(details, strings["help_report_body"]);
+        content.Children.Add(details);
+        var logs = SettingsCheckBox(content, "help_report_include_logs", true);
+        var mail = Button("help_report_mail");
+        var cancel = Button("cancel", Leave);
+        content.Children.Add(mail);
+        content.Children.Add(cancel);
+        var editor = Scroll(content);
+        details.TextChanged += (_, _) => UpdateControls();
+        logs.Checked += (_, _) => UpdateControls();
+        logs.Unchecked += (_, _) => UpdateControls();
+        mail.Click += async (_, _) => await PrepareAsync();
+        UpdateControls();
+        Display(editor, details, Leave, Leave);
+
+        void Leave()
+        {
+            if (!preparingReport) ShowHelpPage(true);
+        }
+
+        void UpdateControls()
+        {
+            mail.IsEnabled = !preparingReport && !string.IsNullOrWhiteSpace(details.Text);
+            AutomationProperties.SetHelpText(mail, logs.IsChecked == true ? strings["help_report_hint"] : "");
+            logs.IsEnabled = cancel.IsEnabled = !preparingReport;
+            details.IsReadOnly = preparingReport;
+        }
+
+        async Task PrepareAsync()
+        {
+            if (!mail.IsEnabled || preparingReport) return;
+            var includeLogs = logs.IsChecked == true;
+            var description = details.Text;
+            var result = ReportMail.Outcome.Failed;
+            preparingReport = true;
+            UpdateControls();
+            SetStatus("");
+            try
+            {
+                var file = includeLogs ? await store.Diagnostics.PrepareReportAsync(settings) : null;
+                if (page.Content != editor || closingRequested) return;
+                var subject = $"Proactiview · Windows · {ReleaseUpdater.DisplayVersion(ReleaseUpdater.CurrentVersion)}";
+                result = ReportMail.Compose(new WindowInteropHelper(this).Handle, recipient, subject,
+                    description, file, reportComposer);
+            }
+            catch (Exception ex) when (LocalStore.IsStorageError(ex) || ex is DllNotFoundException
+                or EntryPointNotFoundException or BadImageFormatException or ExternalException)
+            {
+                result = ReportMail.Outcome.Failed;
+            }
+            finally
+            {
+                if (includeLogs) store.Diagnostics.DeleteAttachment();
+                preparingReport = false;
+                UpdateControls();
+            }
+            if (page.Content != editor || closingRequested) return;
+            if (result == ReportMail.Outcome.Completed) Leave();
+            else
+            {
+                details.Focus();
+                if (result == ReportMail.Outcome.Failed) Announce("help_report_error");
+            }
+        }
     }
 
     private void ShowWhatsNew(bool automatic)
     {
-        ShowInformation(strings.Format("whats_new_version", ReleaseUpdater.CurrentVersion),
+        ShowInformation(strings.Format("whats_new_version", ReleaseUpdater.DisplayVersion(ReleaseUpdater.CurrentVersion)),
             strings["release_notes"], Leave);
 
         void Leave()
@@ -318,19 +442,22 @@ internal sealed partial class MainWindow : Window
         else ShowHome();
     }
 
-    private void StartConversation(Conversation? previous = null, bool favorites = false, bool? useOpenAi = null,
-        LiveCall.MediaState? media = null, bool allowFallback = true, bool? continuing = null,
+    private void StartConversation(Conversation? previous = null, bool favorites = false, string? provider = null,
+        LiveCall.MediaState? media = null, int attempts = 1, bool? continuing = null,
         bool? echoProtection = null)
     {
         if (activeCall is not null) return;
+        if (echoProtection is null)
+            store.Diagnostics.Record(settings.EchoProtection ? DiagnosticEvent.ECHO_SETTING_ON : DiagnosticEvent.ECHO_SETTING_OFF);
         var callSettings = settings with
         {
-            WindowsLiveProvider = (useOpenAi ?? settings.AvailableModelIsOpenAi) ? OpenAiLiveProtocol.Provider : null,
+            WindowsLiveProvider = provider ?? settings.Available.FirstOrDefault() ?? settings.Order[0],
             EchoProtection = echoProtection ?? settings.EchoProtection
         };
         var key = callSettings.CallKey;
         if (key.Length == 0)
         {
+            store.Diagnostics.Record(DiagnosticEvent.MissingKey);
             pendingConversation = previous;
             pendingFavorites = favorites;
             if (NeedsWelcome) ShowWelcome(startAfterSave: true);
@@ -342,20 +469,24 @@ internal sealed partial class MainWindow : Window
         try { output ??= new CallOutput(); }
         catch (Exception ex) when (ex is IOException or InvalidOperationException or ArgumentException)
         {
+            store.Diagnostics.Record(DiagnosticEvent.AudioError);
             Announce("call_audio_error");
             return;
         }
         preview.Stop();
         outputIdle.Stop();
-        var instruction = settings.Prompts.GetValueOrDefault(strings.Language) ?? strings["assistant_instruction"];
+        var instruction = callSettings.UsesDuplex && !settings.DuplexUseGemini ? settings.DuplexSystemInstruction ?? strings["assistant_instruction"]
+            : callSettings.UsesOpenAi
+            ? settings.OpenAiSystemInstruction ?? strings["assistant_instruction"]
+            : settings.Prompts.GetValueOrDefault(strings.Language) ?? strings["assistant_instruction"];
         var call = new LiveCall(Dispatcher, store, callSettings, output, key, instruction, previous,
             new WindowInteropHelper(this).Handle, media);
         activeCall = call;
-        ShowCall(call, continuing ?? previous is not null, favorites, allowFallback);
+        ShowCall(call, continuing ?? previous is { KeepHistory: true }, favorites, attempts, provider != null);
         _ = call.RunAsync();
     }
 
-    private void ShowCall(LiveCall call, bool continuing, bool favorites, bool allowFallback)
+    private void ShowCall(LiveCall call, bool continuing, bool favorites, int attempts, bool switched)
     {
         var openAi = call.UsesOpenAi;
         var switchRequested = false;
@@ -371,6 +502,13 @@ internal sealed partial class MainWindow : Window
         layout.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
         var controls = Column();
         layout.Children.Add(controls);
+        var model = new TextBlock
+        {
+            Text = strings.Format("talking_to", ModelName(call.Provider)),
+            TextWrapping = TextWrapping.Wrap, Focusable = true, Margin = new Thickness(0, 0, 0, 6)
+        };
+        KeyboardNavigation.SetIsTabStop(model, true);
+        controls.Children.Add(model);
         var actions = new WrapPanel();
         var end = Button("call_end", () => call.End());
         var microphone = Button("mic_mute", call.ToggleMicrophone);
@@ -386,7 +524,8 @@ internal sealed partial class MainWindow : Window
         actions.Children.Add(camera);
         actions.Children.Add(photo);
         actions.Children.Add(screen);
-        if (settings.HasBothKeys)
+        var available = settings.Available;
+        if (available.Length > 1)
             actions.Children.Add(Button("switch_model", () =>
             {
                 switchRequested = true;
@@ -397,7 +536,7 @@ internal sealed partial class MainWindow : Window
             Margin = new Thickness(0, 4, 0, 4) };
         echoProtection.Checked += (_, _) => call.EchoProtection = true;
         echoProtection.Unchecked += (_, _) => call.EchoProtection = false;
-        controls.Children.Add(echoProtection);
+        if (call.Provider != "duplex") controls.Children.Add(echoProtection);
         var devices = new ComboBox { Margin = new Thickness(0, 4, 0, 12), MinHeight = 34, MaxDropDownHeight = 300 };
         AutomationProperties.SetName(devices, strings["camera_device"]);
         controls.Children.Add(devices);
@@ -423,7 +562,7 @@ internal sealed partial class MainWindow : Window
         var send = Button("call_message_send");
         composer.Children.Add(send);
         Grid.SetRow(composer, 2);
-        layout.Children.Add(composer);
+        if (call.Provider != "duplex") layout.Children.Add(composer);
         Grid.SetRow(end, 3);
         layout.Children.Add(end);
         var sending = false;
@@ -481,11 +620,15 @@ internal sealed partial class MainWindow : Window
             globalCallShortcuts?.Unregister();
             refresh.Stop();
             activeCall = null;
-            if (settings.HasBothKeys && (switchRequested || (allowFallback && message == "call_quota_error")))
+            var failure = message is "call_network_error" or "call_timeout" or "call_api_error"
+                or "call_quota_error" or "call_closed" or "openai_runtime_required";
+            var tried = call.HadConnection ? 1 : attempts;
+            if (available.Length > 1 && (switchRequested || (failure && tried < available.Length)))
             {
-                StartConversation(call.Conversation, favorites, !openAi, call.Media, allowFallback: switchRequested && allowFallback,
+                store.Diagnostics.Record(switchRequested ? DiagnosticEvent.SwitchModel : DiagnosticEvent.AutomaticSwitch);
+                var next = available[(Array.IndexOf(available, call.Provider) + 1) % available.Length];
+                StartConversation(call.Conversation, favorites, next, call.Media, switchRequested ? 1 : tried + 1,
                     continuing: continuing, echoProtection: call.EchoProtection);
-                SetStatus(strings["model_switched"] + " " + (!openAi ? OpenAiLiveProtocol.Name : strings["model_name"]));
                 return;
             }
             outputIdle.Start();
@@ -495,7 +638,7 @@ internal sealed partial class MainWindow : Window
                 saveFailed ? strings["history_error"] : "" }.Where(text => text.Length != 0)));
         };
 
-        Display(layout, microphone, null, () =>
+        Display(layout, model, null, () =>
         {
             returnHome = true;
             call.End();
@@ -513,6 +656,11 @@ internal sealed partial class MainWindow : Window
             devices.IsEnabled = call.Cameras.Length > 0 && !call.SharingScreen;
             devices.SelectedItem = call.SelectedCamera;
             var messages = new List<string>();
+            if (switched && call.HadConnection)
+            {
+                messages.Add(strings["model_switched"] + ". " + ModelName(call.Provider));
+                switched = false;
+            }
             if (call.HasMicrophoneError) messages.Add(strings["mic_error"]);
             if (call.VideoError is { } videoError) messages.Add(strings[videoError]);
             if (announceShortcutNotice)
@@ -672,6 +820,7 @@ internal sealed partial class MainWindow : Window
         }
         catch (Exception ex) when (LocalStore.IsStorageError(ex))
         {
+            store.Diagnostics.Record(DiagnosticEvent.StorageError);
             Announce("storage_error");
             return false;
         }

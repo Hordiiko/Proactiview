@@ -2,6 +2,59 @@ import XCTest
 @testable import Proactiview
 
 final class PortableArchiveTests: XCTestCase {
+    #if os(iOS)
+    func testGotoweSkrotyKorzystajaZBiezacychPrzypisan() {
+        XCTAssertEqual(ProactiviewShortcuts.appShortcuts.count, 3)
+        var settings = AppSettings()
+        XCTAssertEqual(IOSCallShortcutSlot.first.action(in: settings), .capture)
+        XCTAssertEqual(IOSCallShortcutSlot.second.action(in: settings), .end)
+
+        settings.firstCallShortcut = .message
+        settings.secondCallShortcut = .microphone
+        XCTAssertEqual(IOSCallShortcutSlot.first.action(in: settings), .message)
+        XCTAssertEqual(IOSCallShortcutSlot.second.action(in: settings), .microphone)
+    }
+    #endif
+
+    func testExtraCallCommandsAreOptionalAndSurviveSettingsRoundTrip() throws {
+        let optional: [CallControlCommand] = [.microphone, .camera, .lens, .end]
+        var settings = AppSettings()
+        XCTAssertTrue(settings.callControlListsLinked)
+        XCTAssertEqual(settings.callControlMenuCommands.last, .transcript)
+        XCTAssertEqual(settings.callControlAccessibilityCommands, settings.callControlMenuCommands)
+        XCTAssertEqual(settings.callControlActionCommands.last, .transcript)
+        for command in optional {
+            XCTAssertTrue(CallControlCommand.platformCommands.contains(command))
+            XCTAssertFalse(settings.callControlMenuCommands.contains(command))
+            XCTAssertFalse(settings.callControlActionCommands.contains(command))
+        }
+        settings.callControlListsLinked = false
+        settings.callControlMenuCommands = optional
+        settings.callControlActionCommands = [.microphone, .end]
+        let decoded = try JSONDecoder().decode(AppSettings.self, from: JSONEncoder().encode(settings))
+        XCTAssertEqual(decoded.callControlMenuCommands, optional)
+        XCTAssertEqual(decoded.callControlActionCommands, [.microphone, .end])
+        XCTAssertFalse(decoded.hasTranscriptControl)
+    }
+
+    func testTranskrypcjaTrafiaDoStarszychUkladowTylkoRaz() throws {
+        let json = Data(#"{"callControlListsLinked":false,"callControlMenuCommands":["model","photo"],"callControlActionCommands":["transcript","microphone","transcript"]}"#.utf8)
+        var settings = try JSONDecoder().decode(AppSettings.self, from: json)
+        XCTAssertEqual(settings.callControlMenuCommands, [.model, .photo, .transcript])
+        XCTAssertEqual(settings.callControlAccessibilityCommands, [.transcript, .microphone])
+        settings.callControlMenuCommands.removeLast()
+        let saved = try JSONEncoder().encode(settings)
+        var restored = try JSONDecoder().decode(AppSettings.self, from: saved)
+        XCTAssertEqual(restored.callControlMenuCommands, [.model, .photo])
+        XCTAssertTrue(restored.hasTranscriptControl)
+        restored.callControlListsLinked = true
+        XCTAssertFalse(restored.hasTranscriptControl)
+        let other = Data(#"{"callControlMenuCommands":["transcript","photo"],"callControlActionCommands":[]}"#.utf8)
+        let linked = try JSONDecoder().decode(AppSettings.self, from: other)
+        XCTAssertEqual(linked.callControlAccessibilityCommands, [.transcript, .photo])
+        XCTAssertEqual(linked.callControlActionCommands, [.transcript])
+    }
+
     func testLegacySystemInstructionIsKeptForBothProviders() throws {
         let data = Data(#"{"languageCode":"en","systemInstruction":"Keep my instruction."}"#.utf8)
         let settings = try JSONDecoder().decode(AppSettings.self, from: data)
@@ -204,5 +257,44 @@ final class PortableArchiveTests: XCTestCase {
         let tools = try XCTUnwrap(setup["tools"] as? [[String: Any]])
         let declarations = try XCTUnwrap(tools.first?["functionDeclarations"] as? [[String: Any]])
         XCTAssertEqual(declarations.compactMap { $0["name"] as? String }, ["end_call", "search_web"])
+    }
+
+    func testKonfiguracjaDuplexJestZgodnaZInterfejsemInteractions() throws {
+        let configuration = GeminiLiveConfiguration(
+            instruction: "Pomagaj zwięźle.",
+            voiceName: "Kore",
+            history: [TranscriptEntry(gemini: false, text: "Poprzednie pytanie")],
+            videoEnabled: true,
+            lightControlEnabled: true,
+            allowGoogleSearch: true,
+            useDuplex: true
+        )
+        let root = try XCTUnwrap(
+            JSONSerialization.jsonObject(with: DuplexProtocol.setup(configuration)) as? [String: Any]
+        )
+
+        XCTAssertEqual(root["event_type"] as? String, "interaction.create")
+        XCTAssertEqual(root["model"] as? String, "gemini-live-duplex-1")
+        XCTAssertEqual(root["store"] as? Bool, false)
+        XCTAssertTrue((root["system_instruction"] as? String)?.contains("Poprzednie pytanie") == true)
+
+        let generation = try XCTUnwrap(root["generation_config"] as? [String: Any])
+        XCTAssertEqual(generation["thinking_level"] as? String, "low")
+        let speech = try XCTUnwrap(generation["speech_config"] as? [[String: Any]])
+        let selectedVoice = speech.first?["voice"] as? String
+        XCTAssertEqual(selectedVoice, "Kore")
+
+        let tools = try XCTUnwrap(root["tools"] as? [[String: Any]])
+        XCTAssertTrue(tools.contains { $0["type"] as? String == "google_search" })
+        let functions = tools.filter { $0["type"] as? String == "function" }
+        XCTAssertEqual(functions.compactMap { $0["name"] as? String }, ["get_device_light", "set_device_light", "end_call"])
+        XCTAssertTrue(functions.allSatisfy { $0["behavior"] == nil })
+    }
+
+    func testKolejnoscModeliUsuwaDuplikatyIUzupełniaBraki() {
+        XCTAssertEqual(
+            AppSettings.normalizedOrder(["openai", "openai", "nieznany"], preferred: "gemini"),
+            ["openai", "gemini", "duplex"]
+        )
     }
 }

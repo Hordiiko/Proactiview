@@ -108,7 +108,7 @@ final class OpenAiVoiceSample extends WebSocketListener {
         return false;
     }
 
-    private static byte[] wave(byte[] pcm) {
+    static byte[] wave(byte[] pcm) {
         ByteBuffer wave = ByteBuffer.allocate(44 + pcm.length).order(ByteOrder.LITTLE_ENDIAN);
         wave.put("RIFF".getBytes(StandardCharsets.US_ASCII)).putInt(36 + pcm.length)
                 .put("WAVEfmt ".getBytes(StandardCharsets.US_ASCII)).putInt(16)

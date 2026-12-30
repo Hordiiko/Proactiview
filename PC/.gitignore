@@ -1,5 +1,8 @@
 /bin/
 /obj/
+/Tests/bin/
+/Tests/obj/
+/Tests/TestResults/
 /release/
 /*.zip
 /settings.json

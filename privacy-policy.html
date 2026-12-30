@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proactiview privacy policy for Android | Proactiview</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font: 1.125rem/1.6 system-ui, sans-serif; margin: 0 auto; max-width: 68ch; padding: 1rem; overflow-wrap: anywhere; }
+    h1, h2, h3 { line-height: 1.25; }
+    h2 { margin-top: 1.6em; }
+    a { color: #0756ab; text-decoration: underline; text-underline-offset: .15em; }
+    @media (prefers-color-scheme: dark) { a { color: #94caff; } }
+    a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+    li { margin-block: .6em; }
+    footer { border-top: 1px solid; margin-top: 2rem; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Proactiview privacy policy for Android</h1>
+    <p>Last updated <time datetime="2026-12-29">December 29, 2026</time>.</p>
+    <p>Paulina Gajoch provides Proactiview. You can use it without a Proactiview account. You supply an API key for Google Gemini, including Gemini Live Duplex, or for OpenAI GPT-Live. You can configure both providers. The app connects directly to the provider you use. The developers do not run a server that receives your calls, camera frames, transcripts or keys.</p>
+    <h2>What leaves your device</h2>
+    <ul>
+      <li><strong>Live conversations.</strong> When you start a call, the microphone and rear camera are on by default if you have granted permission and the devices are available. The active provider receives microphone audio and camera images while those inputs are enabled. Images can be sent while you are silent. Audio and images may include other people, private documents and your surroundings. The model uses this input to answer, describe the scene and generate transcripts.</li>
+      <li><strong>Messages and model changes.</strong> The app sends your instructions, messages and voice choice to the active model. When you resume a conversation or switch models, the next model can receive recent transcript text. A switch may happen automatically after a connection problem or a usage limit. This can send earlier messages to a different provider. Google may also receive a session identifier to resume a Gemini session.</li>
+      <li><strong>Search.</strong> If web search is enabled for the model, the provider may send a query to a search service. A query can include information from your request. You can change search settings for each model.</li>
+      <li><strong>API keys and voice samples.</strong> Proactiview sends the relevant key to its provider to authenticate requests. A generated preview sends the selected voice and a preset sample sentence to Google or OpenAI. Gemini previews may also use a public recording or a voice catalogue from Google. Providers receive network details such as your IP address.</li>
+    </ul>
+    <p>Proactiview uses encrypted connections for these requests. The app has no advertising or built-in third-party analytics or crash reporting. The developers do not sell personal data or share it for advertising.</p>
+    <h2>How providers handle your data</h2>
+    <p><strong>OpenAI.</strong> OpenAI does not use API content to train or improve its models unless you explicitly opt in. Abuse monitoring logs can include content and metadata. By default, OpenAI retains these logs for up to 30 days, subject to exceptions for legal and safety reasons. Some features can retain additional data. Your project settings and the service you use affect available controls. See <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI API data controls</a> and the <a href="https://openai.com/policies/privacy-policy/">OpenAI privacy policy</a>.</p>
+    <p><strong>Google.</strong> Under Google's paid service terms, Google does not use prompts or responses to improve its products. Where unpaid service terms apply, Google may use content to improve services and human reviewers may examine it. Google may keep logs for a limited time for safety, security and legal purposes. The terms depend on your region and API project. See the <a href="https://aistudio.google.com/docs/terms">Gemini API terms</a> and <a href="https://policies.google.com/privacy?hl=en">Google privacy policy</a>.</p>
+    <p>Providers may process data outside your country. Their own terms and privacy policies apply to their services.</p>
+    <h2>Android controls and storage</h2>
+    <ul>
+      <li><strong>Background calls and screen sharing.</strong> A call can continue when you switch apps. Use the ongoing notification to return or end the call. If you start screen sharing and grant Android's permission, images from the selected app or screen replace the camera feed. They may contain private messages or notifications. Stop sharing in Android or in the call controls.</li>
+      <li><strong>Keys and history.</strong> The app encrypts saved keys using Android Keystore. It reads a key from the clipboard when you use Paste. Transcripts, dates, titles, favourites and preferences stay in private app storage. The app does not save call audio or camera recordings in conversation history.</li>
+      <li><strong>Captures.</strong> When you take a photo or screenshot, the app saves a JPEG in the Proactiview folder or a folder you choose. With automatic naming enabled, the app may send the captured image to Gemini for a suggested label. Manage these files in your file manager.</li>
+      <li><strong>Controls and cache.</strong> You can mute the microphone, turn off video or end the call. If you enable the shake gesture, the phone processes motion readings locally. You can withdraw camera and microphone access in Android Settings. Voice samples and the voice catalogue can remain in the cache for up to seven days. You can clear the cache in Android Settings.</li>
+      <li><strong>Updates.</strong> The GitHub build checks the public release endpoint and may download an updated APK from GitHub.</li>
+    </ul>
+    <h2>Local diagnostic logs and problem reports</h2>
+    <p>In versions with <strong>Report a problem</strong>, Proactiview automatically records technical events on your device from the time you open the app, even if you do not save conversation history. The log contains event codes, UTC dates and times to the nearest second and some durations in milliseconds. These can show which model you used, when a call connected or ended, when you switched models, whether the microphone, camera, echo protection or web search was active, and when errors such as timeouts or quota limits occurred.</p>
+    <p>The log contains no API keys, messages, transcripts, system instructions, search terms, audio, images, screenshots or raw error messages. Each time Proactiview updates the log or prepares a report, it drops entries more than 24 hours old. Older entries can remain on disk while the app is closed. The log and the diagnostic report are each limited to 1 MB (1,000,000 bytes). Proactiview drops the oldest entries first to stay within that limit.</p>
+    <p>Proactiview does not upload these logs automatically or include them in requests to the AI providers. You can choose <strong>Report a problem</strong> in Help and contact to prepare a message with the app version and platform. When you include logs, the report also shows your settings at that moment, including model order, web search for each model, extra echo protection and how the app names photos.</p>
+    <p>On Android, <strong>Include technical logs</strong> is on by default. Turn it off to share your description without the log or the settings summary. This choice affects only that report. Local logging continues.</p>
+    <p><strong>Android.</strong> The settings summary also covers the shake gesture and its sensitivity, and whether the call menu and accessibility actions use the same list. Proactiview prepares an email to Paulina Gajoch with your description. If you include logs, the app provides a text attachment from memory. Access to the attachment through Proactiview expires after at most 15 minutes.</p>
+    <p>You decide whether to send the report. Your email or sharing service can retain a copy of the draft or attachment. If you send a report to the developers, we use it to investigate the problem and respond to you. The 24-hour limit applies to the local log only. Please keep API keys and private conversation details out of your description.</p>
+    <h2>Exports, sharing and deletion</h2>
+    <p>Exports can contain settings and conversation history in readable JSON. If you include API keys, they appear as plain text in the file. Check the option before exporting. A shared conversation can include its title and transcript. Anyone with access to the shared file, message or cloud folder may be able to read it.</p>
+    <p>You can delete conversations from History and remove API keys in Settings. Deleting a conversation does not remove photos, exported files, copies held by recipients or data already sent to a provider. See <a href="https://proactiview.github.io/delete-data.html">how to delete your data</a>.</p>
+    <h2>Optional Meta glasses integration</h2>
+    <p>In compatible builds on Android 10 and later, you can choose to connect Ray-Ban Meta glasses in Settings. Pair them in Meta AI, connect Proactiview and grant access to the glasses camera. Android may ask for access to nearby devices over Bluetooth. Proactiview stores your choice to use the glasses on the device. Meta AI and the Meta Wearables SDK handle registration, permissions and communication with the glasses. Meta may process device and connection information for these services. Proactiview opts out of the SDK's analytics and crash reporting. See <a href="https://www.facebook.com/privacy/policy/">Meta's privacy policy</a>.</p>
+    <p>During a video call, the app can start with the phone camera and switch to the glasses when the image is stable. If the stream stops, it can return to the phone camera while in the foreground with your permission. The active AI provider receives images from the active camera. The call uses your device's audio route, which can include a Bluetooth microphone. A photo you request can be saved from a recent frame. The same rules for conversation history, photos and sharing apply as for the phone camera.</p>
+    <p>Turn off video or end the call to stop sending camera images. You can disconnect the glasses in Settings or revoke the connection in Meta AI. See <a href="https://proactiview.github.io/delete-data.html">how to delete your data</a>.</p>
+    <h2>Website and contact</h2>
+    <p>GitHub Pages hosts this website. GitHub may process IP addresses and other technical information when you visit it. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+    <p>For a privacy question or a request about your data, email <a href="mailto:paulinagajoch@gmail.com">Paulina Gajoch</a>. For Apple-specific questions you can also email <a href="mailto:kazek5p@gmail.com">kazek5p@gmail.com</a>. We use your message and contact details to respond and keep them only as long as necessary for your request or legal obligations. Please leave API keys, images and transcripts out of your message.</p>
+    <p>Proactiview is intended for adults. Google requires users of the Gemini API to be at least 18 years old.</p>
+  </main>
+  <footer>
+    <a href="https://proactiview.github.io/">Proactiview</a> ·
+    <a href="mailto:paulinagajoch@gmail.com">paulinagajoch@gmail.com</a>
+  </footer>
+</body>
+</html>

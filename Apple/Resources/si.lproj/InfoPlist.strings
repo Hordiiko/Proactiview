@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Proactiview Gemini / GPT සමඟ හඬ සංවාද සඳහා මයික්‍රෆෝනය භාවිත කරයි.";
-"NSCameraUsageDescription" = "Proactiview කැමරාව භාවිත කරන නිසා Gemini / GPT හට ඔබේ වටපිටාව විස්තර කළ හැක.";
+"NSMicrophoneUsageDescription" = "Proactiview ආකෘතිය සමඟ හඬ සංවාද සඳහා මයික්‍රෆෝනය භාවිත කරයි.";
+"NSCameraUsageDescription" = "Proactiview කැමරාව භාවිතා කරයි, එවිට ආකෘතියට ඔබේ වටපිටාව විස්තර කළ හැකිය.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview ඔබ සංවාදයකදී ගන්නා ඡායාරූප Proactiview ඇල්බමයට සුරකියි.";
-"NSScreenCaptureUsageDescription" = "ඔබට යෙදුම් භාවිත කිරීමට සහ දෘශ්‍යමාන දේ විස්තර කිරීමට උදවු කිරීමට Proactiview ඔබේ තිරය Gemini / GPT සමඟ බෙදා ගනී.";
+"NSScreenCaptureUsageDescription" = "දෘශ්‍යමාන දේ විස්තර කිරීමට Proactiview ඔබේ තිරය ආකෘතිය සමඟ බෙදා ගනී.";
 "NSPhotoLibraryUsageDescription" = "අල්ලා ගත් පින්තූර විවෘත කරන්න";
+"START_CONVERSATION" = "සංවාදය ආරම්භ කරන්න";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview Ray-Ban Meta glasses වෙත සම්බන්ධ වීමට Bluetooth භාවිත කරයි.";
+"NSLocalNetworkUsageDescription" = "Proactiview Ray-Ban Meta glasses වෙතින් වීඩියෝ ලබා ගැනීමට දේශීය ජාලය භාවිත කරයි.";

@@ -1,18 +1,18 @@
 # Proactiview for Apple platforms
 
-This directory contains the SwiftUI implementation of Proactiview for iPhone, iPad, and Mac. It supports live voice and camera conversations with Gemini 4 Live and GPT-Live-1.2.
+This directory contains the SwiftUI implementation of Proactiview for iPhone, iPad and Mac. It supports live voice and camera conversations with Google’s Gemini 4 Live and Gemini Live Duplex 1, and OpenAI’s GPT-Live-1.2.
 
 ## Install the Apple beta
 
-Proactiview uses TestFlight for iPhone, iPad, and Mac betas. Install TestFlight on a device with iOS or iPadOS 17 or later or macOS 14 or later, then open your Proactiview invitation and select **Install**. Existing testers can open Proactiview in TestFlight and select **Update** when a new build is available. [Apple’s TestFlight instructions](https://testflight.apple.com/)
+Proactiview uses TestFlight for iPhone, iPad, and Mac betas. Install TestFlight on a device with iOS or iPadOS 17.2 or later or macOS 14 or later, then open your Proactiview invitation and select **Install**. Existing testers can open Proactiview in TestFlight and select **Update** when a new build is available. [Apple’s TestFlight instructions](https://testflight.apple.com/)
 
-A version tag triggers the TestFlight workflow for the shared iPhone and iPad build and the separate Mac build. Both use the same release version. Apple reviews builds for external testing before they become available to external testers. [GitHub Releases](https://github.com/paoscripts/Proactiview/releases/latest) · [TestFlight publishing workflow](../.github/workflows/apple-testflight.yml) · [Release guide](../.github/RELEASING.md)
+The TestFlight workflow builds the shared iPhone and iPad app and the separate Mac app. Both use the same release version. Apple reviews builds for external testing before they become available to external testers. [GitHub Releases](https://github.com/paoscripts/Proactiview/releases/latest) · [TestFlight publishing workflow](../.github/workflows/apple-testflight.yml) · [Release guide](../.github/RELEASING.md)
 
 ## Highlights
 
-- Live conversations with Gemini 4 Live and GPT-Live-1.2.
+- Live conversations with Gemini 4 Live, Gemini Live Duplex 1 and GPT-Live-1.2.
 - Camera streaming, camera switching, flashlight control, and photo capture on iPhone and iPad.
-- Primary-screen sharing, photo capture, and configurable call shortcuts on Mac.
+- Screen sharing on iPhone, iPad and Mac, with configurable call shortcuts on Mac.
 - **Open captured images** on the home screen shows Proactiview captures from the Photos library on iPhone and iPad and opens their folder in Finder on Mac.
 - Background audio conversations on iPhone and iPad, subject to iOS camera suspension rules.
 - Local conversation history, favorites, portable archives, and conversation continuation.
@@ -23,21 +23,36 @@ A version tag triggers the TestFlight workflow for the shared iPhone and iPad bu
 
 ## Choose a model
 
-On the welcome screen or under **Settings → Models and API key configuration**, choose a default model and enter its API key. Save both keys to use **Switch model** under **More conversation controls**. Proactiview can try the other provider if the current one reports a quota limit. The new session receives recent messages from the active conversation as context. [Gemini API keys](https://aistudio.google.com/apikey) · [OpenAI Platform API keys](https://platform.openai.com/api-keys)
+On the welcome screen, set the model order, enter at least one API key and select **Get started**. To change the order later, use **Settings > Models and API key configuration > Model order**. Proactiview skips models without a key. If a connection fails or the provider reports a quota limit, Proactiview tries the next configured model. Use **Switch model** under **More conversation controls** to switch manually. The new session receives recent messages as context. [Gemini API keys](https://aistudio.google.com/apikey) · [OpenAI Platform API keys](https://platform.openai.com/api-keys)
 
-On iPhone and iPad, open **Proactiview** in the Shortcuts app and run **Start conversation** to open the app and start a call with the configured model. During a call, **More conversation controls** opens a menu with a **Back** button.
+Gemini Live Duplex 1 supports free and paid Gemini API keys. It uses Gemini 4 Live settings by default. Clear “Use Gemini 4 Live settings” to configure it separately.
 
 GPT-Live requires an OpenAI Platform project with access to `gpt-live-1.2`. Its audio and video use WebRTC through WebKit. Choose a voice and play a preview in Settings. The preview uses the OpenAI API. [GPT-Live-1.2 documentation](https://developers.openai.com/api/docs/models/gpt-live-1.2)
+
+## Shortcuts and widget
+
+On iPhone or iPad, open **Shortcuts and widget** in **Settings** or **Help and contact**. The guide shows what your two in-call shortcuts do now. Open Shortcuts from the guide to see the three ready-to-use actions.
+
+- **Start conversation** opens Proactiview and starts a call after setup.
+- **Shortcut 1** takes a photo by default. **Shortcut 2** ends the call by default. Change either action in Proactiview settings. Existing shortcuts that use **Run a conversation shortcut** still work.
+
+To start a call from the Home Screen, touch and hold an empty area, then add the Proactiview widget. You can also touch and hold the app icon and choose **Start conversation**.
+
+To use [Back Tap](https://support.apple.com/guide/shortcuts/apd897693606/ios) on a supported iPhone, save a personal copy first.
+
+1. In Shortcuts, touch and hold the Proactiview shortcut you want. With VoiceOver, double-tap and hold on the second tap.
+2. Choose **New Shortcut**. The action is already there. Remember the name and go back to save it. If that option is missing, open **All Shortcuts**, tap the plus sign, search for Proactiview, add one action, name it and save it.
+3. In iPhone **Settings**, open **Accessibility**, **Touch**, then **Back Tap**. Choose **Double Tap** or **Triple Tap**, select the saved name under **Shortcuts** and go back. To remove the assignment, select **None** for that gesture.
 
 ## Requirements
 
 - macOS 14 or later for development.
-- Xcode 16 or later with the iOS 17 and macOS 14 SDKs.
+- Xcode 16 or later with the iOS 17.2 and macOS 14 SDKs.
 - [XcodeGen](https://github.com/yonaskolb/XcodeGen) 2.38 or later.
 - An Apple Development team for device builds.
 - An API key for the model you want to use.
 
-The deployed applications support iOS and iPadOS 17 or later and macOS 14 or later.
+The deployed applications support iOS and iPadOS 17.2 or later and macOS 14 or later.
 
 ## Generate and open the project
 

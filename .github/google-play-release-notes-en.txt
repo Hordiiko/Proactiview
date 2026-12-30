@@ -1,0 +1,5 @@
+Turn on “Show tabs during a conversation” and the shake gesture. During a conversation, choose a new voice in Settings. Shake to resume and shake again to pause. Try the TalkBack actions on the selected voice too.
+
+Turn Google Search off and back on. Ask Gemini to look up a museum’s opening hours. Try interrupting Gemini Live Duplex 1 on speaker and with headphones.
+
+In Settings, choose “Set up the connection to Meta glasses” to find all the glasses controls in one place.

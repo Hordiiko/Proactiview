@@ -76,6 +76,10 @@ final class LiveCameraController: NSObject, AVCaptureVideoDataOutputSampleBuffer
                         #endif
                     }
                     if !self.session.isRunning { self.session.startRunning() }
+                    guard self.session.isRunning else {
+                        self.stop()
+                        throw LiveCameraError.cameraUnavailable
+                    }
                     continuation.resume()
                 } catch {
                     continuation.resume(throwing: error)
@@ -282,7 +286,11 @@ final class LiveCameraController: NSObject, AVCaptureVideoDataOutputSampleBuffer
 
         session.beginConfiguration()
         defer { session.commitConfiguration() }
+        #if os(iOS)
+        session.sessionPreset = session.canSetSessionPreset(.vga640x480) ? .vga640x480 : .medium
+        #else
         session.sessionPreset = .medium
+        #endif
         session.inputs.forEach(session.removeInput)
         session.outputs.forEach(session.removeOutput)
         guard session.canAddInput(input), session.canAddOutput(output) else {

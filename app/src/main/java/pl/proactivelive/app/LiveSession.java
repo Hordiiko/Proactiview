@@ -6,6 +6,7 @@ abstract class LiveSession {
     abstract int replaceMicrophone();
     abstract int replaceCamera();
     abstract GeminiLive.MediaTokens pauseInputs();
+    void setInterrupted(boolean interrupted) {}
     abstract boolean audio(int token, byte[] pcm, int length);
     abstract void video(int token, byte[] jpeg);
     abstract boolean sendText(String text);

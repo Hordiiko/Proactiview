@@ -5,8 +5,8 @@ on:
     inputs:
       marketing_version:
         description: App Store marketing version
-        required: true
-        default: "1.0.0"
+        required: false
+        default: ""
       existing_build_number:
         description: Existing build number to assign without uploading again
         required: false
@@ -20,10 +20,16 @@ on:
         type: choice
         options: [self-hosted, xcode-27, macos-26]
         default: self-hosted
+      validate_only:
+        description: Archive and validate signing without uploading
+        type: boolean
+        default: false
   push:
     tags:
       - "v*"
       - "!v5.1"
+      - "!v5.3.4"
+      - "!v5.3.4.7"
 
 permissions:
   contents: read
@@ -42,6 +48,11 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           fetch-depth: 0
+
+      - name: Sprawdź zatwierdzoną wersję przed podpisaniem
+        env:
+          INPUT_MARKETING_VERSION: ${{ inputs.marketing_version }}
+        run: python3 .github/scripts/release_version.py
 
       - name: Select and verify Xcode 27
         if: ${{ inputs.existing_build_number == '' }}
@@ -78,12 +89,40 @@ jobs:
         if: ${{ inputs.existing_build_number == '' }}
         run: bash .github/scripts/prepare_apple_runner.sh build
 
-      - name: Import Apple distribution certificate
+      - name: Preserve Apple keychain search list
         if: ${{ inputs.existing_build_number == '' }}
-        uses: Apple-Actions/import-codesign-certs@95e84a1a18f2bdbc5c6ab9b7f4429372e4b13a8b
+        run: security list-keychains -d user > "$RUNNER_TEMP/proactiview-keychains.txt"
+
+      - name: Import Apple distribution certificate
+        id: import-distribution-certificate
+        if: ${{ inputs.existing_build_number == '' }}
+        uses: Apple-Actions/import-codesign-certs@288b8ec97b82c66b6f2a6baaf7acc8dfbcbe331c
         with:
           p12-file-base64: ${{ secrets.APPLE_DISTRIBUTION_CERTIFICATE_BASE64 }}
           p12-password: ${{ secrets.APPLE_DISTRIBUTION_CERTIFICATE_PASSWORD }}
+
+      - name: Import Mac installer distribution certificate
+        if: ${{ inputs.existing_build_number == '' }}
+        uses: Apple-Actions/import-codesign-certs@288b8ec97b82c66b6f2a6baaf7acc8dfbcbe331c
+        with:
+          keychain: signing_temp
+          create-keychain: false
+          keychain-password: ${{ steps.import-distribution-certificate.outputs.keychain-password }}
+          p12-file-base64: ${{ secrets.APPLE_INSTALLER_CERTIFICATE_BASE64 }}
+          p12-password: ${{ secrets.APPLE_INSTALLER_CERTIFICATE_PASSWORD }}
+
+      - name: Isolate Apple signing keychain
+        if: ${{ inputs.existing_build_number == '' }}
+        shell: bash
+        env:
+          SIGNING_KEYCHAIN_PASSWORD: ${{ steps.import-distribution-certificate.outputs.keychain-password }}
+        run: |
+          security unlock-keychain -p "$SIGNING_KEYCHAIN_PASSWORD" signing_temp.keychain
+          security list-keychains -d user -s signing_temp.keychain
+          security find-identity -v -p codesigning signing_temp.keychain
+          installer_sha1="$(security find-certificate -c '3rd Party Mac Developer Installer' -Z signing_temp.keychain | awk '/SHA-1 hash:/{print $3; exit}')"
+          test -n "$installer_sha1"
+          echo "MAC_INSTALLER_CERTIFICATE_SHA1=$installer_sha1" >> "$GITHUB_ENV"
 
       - name: Restore App Store Connect API key
         shell: bash
@@ -96,57 +135,89 @@ jobs:
           printf '%s' "$APP_STORE_CONNECT_API_KEY_BASE64" | base64 --decode > "$RUNNER_TEMP/appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8"
           chmod 600 "$RUNNER_TEMP/appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8"
 
-      - name: Generate Xcode project and export configuration
+      - name: Ensure Apple distribution profiles
+        id: distribution-profiles
+        if: ${{ inputs.existing_build_number == '' }}
+        shell: bash
+        env:
+          APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          APP_STORE_CONNECT_KEY_PATH: ${{ runner.temp }}/appstoreconnect/private_keys/AuthKey_${{ secrets.APP_STORE_CONNECT_KEY_ID }}.p8
+        run: |
+          certificate_sha1="$(security find-certificate -c 'Apple Distribution' -Z signing_temp.keychain | awk '/SHA-1 hash:/{print $3; exit}')"
+          test -n "$certificate_sha1"
+          APPLE_DISTRIBUTION_CERTIFICATE_SHA1="$certificate_sha1" \
+            ruby .github/scripts/ensure_apple_distribution_profiles.rb
+
+      - name: Generate Xcode project
+        if: ${{ inputs.existing_build_number == '' }}
+        shell: bash
+        run: |
+          cd Apple
+          xcodegen generate
+
+      - name: Select provisioning profiles and export configuration
         if: ${{ inputs.existing_build_number == '' }}
         shell: bash
         env:
           DEVELOPMENT_TEAM: ${{ vars.APPLE_DEVELOPMENT_TEAM }}
+          IOS_APP_PROFILE_NAME: ${{ steps.distribution-profiles.outputs.ios_app_profile_name }}
+          IOS_WIDGET_PROFILE_NAME: ${{ steps.distribution-profiles.outputs.ios_widget_profile_name }}
+          MAC_APP_PROFILE_NAME: ${{ steps.distribution-profiles.outputs.mac_app_profile_name }}
         run: |
-          cd Apple
-          xcodegen generate
-          cat > "$RUNNER_TEMP/ExportOptions.plist" <<PLIST
-          <?xml version="1.0" encoding="UTF-8"?>
-          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-          <plist version="1.0"><dict>
-            <key>destination</key><string>upload</string>
-            <key>method</key><string>app-store-connect</string>
-            <key>signingStyle</key><string>automatic</string>
-            <key>teamID</key><string>${DEVELOPMENT_TEAM}</string>
-            <key>uploadSymbols</key><true/>
-          </dict></plist>
-          PLIST
+          test -n "$IOS_APP_PROFILE_NAME"
+          test -n "$IOS_WIDGET_PROFILE_NAME"
+          test -n "$MAC_APP_PROFILE_NAME"
+          {
+            echo "IOS_APP_PROFILE_NAME=$IOS_APP_PROFILE_NAME"
+            echo "IOS_WIDGET_PROFILE_NAME=$IOS_WIDGET_PROFILE_NAME"
+            echo "MAC_APP_PROFILE_NAME=$MAC_APP_PROFILE_NAME"
+          } >> "$GITHUB_ENV"
+          python3 - <<'PY'
+          import os
+          import plistlib
+          from pathlib import Path
+
+          root = Path(os.environ["RUNNER_TEMP"])
+          common = {
+              "destination": "upload",
+              "method": "app-store-connect",
+              "signingCertificate": "Apple Distribution",
+              "signingStyle": "manual",
+              "teamID": os.environ["DEVELOPMENT_TEAM"],
+              "uploadSymbols": True,
+          }
+          ios = dict(common, provisioningProfiles={
+              "pl.proactivelive.app": os.environ["IOS_APP_PROFILE_NAME"],
+              "pl.proactivelive.app.widget": os.environ["IOS_WIDGET_PROFILE_NAME"],
+          })
+          mac = dict(common, provisioningProfiles={
+              "pl.proactivelive.app": os.environ["MAC_APP_PROFILE_NAME"],
+          })
+          mac["installerSigningCertificate"] = os.environ["MAC_INSTALLER_CERTIFICATE_SHA1"]
+          with (root / "ExportOptions-iOS.plist").open("wb") as handle:
+              plistlib.dump(ios, handle)
+          with (root / "ExportOptions-macOS.plist").open("wb") as handle:
+              plistlib.dump(mac, handle)
+          PY
 
       - name: Select build and marketing versions
         shell: bash
         env:
-          INPUT_MARKETING_VERSION: ${{ inputs.marketing_version }}
           EXISTING_BUILD_NUMBER: ${{ inputs.existing_build_number }}
           NEW_BUILD_NUMBER: ${{ inputs.new_build_number }}
         run: |
-          if [[ -n "$EXISTING_BUILD_NUMBER" ]]; then
-            [[ "$EXISTING_BUILD_NUMBER" =~ ^[0-9]+$ ]]
-            echo "BUILD_NUMBER=$EXISTING_BUILD_NUMBER" >> "$GITHUB_ENV"
-          elif [[ -n "$NEW_BUILD_NUMBER" ]]; then
-            [[ "$NEW_BUILD_NUMBER" =~ ^[0-9]+$ ]]
-            echo "BUILD_NUMBER=$NEW_BUILD_NUMBER" >> "$GITHUB_ENV"
+          build_number="${EXISTING_BUILD_NUMBER:-${NEW_BUILD_NUMBER:-$((GITHUB_RUN_NUMBER + 1000))}}"
+          [[ "$build_number" =~ ^[1-9][0-9]*$ ]]
+          echo "BUILD_NUMBER=$build_number" >> "$GITHUB_ENV"
+          if [[ "$APPLE_USE_STORE_NUMBER" == "1" ]]; then
+            echo "APP_BUILD=$build_number" >> "$GITHUB_ENV"
           else
-            echo "BUILD_NUMBER=$((GITHUB_RUN_NUMBER + 1000))" >> "$GITHUB_ENV"
-          fi
-          if [[ "$GITHUB_REF_TYPE" == "tag" ]]; then
-            release_version="${GITHUB_REF_NAME#v}"
-            [[ "$release_version" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]]
-            if [[ "$release_version" =~ ^([0-9]+)\.0([0-9]+)$ ]]; then
-              release_version="${BASH_REMATCH[1]}.0.$((10#${BASH_REMATCH[2]}))"
-            fi
-            echo "MARKETING_VERSION=$release_version" >> "$GITHUB_ENV"
-          elif [[ -n "$INPUT_MARKETING_VERSION" ]]; then
-            echo "MARKETING_VERSION=$INPUT_MARKETING_VERSION" >> "$GITHUB_ENV"
-          else
-            echo "MARKETING_VERSION=1.0.0" >> "$GITHUB_ENV"
+            echo "APP_BUILD=$RELEASE_BUILD" >> "$GITHUB_ENV"
           fi
 
-      - name: Prepare shared release notes
-        run: python3 .github/scripts/release_notes.py --max-chars 4000 > "$RUNNER_TEMP/release-notes.txt"
+      - name: Przygotuj polski i angielski opis testów
+        run: python3 .github/scripts/release_notes.py --store testflight --output-dir "$RUNNER_TEMP/testflight-notes"
 
       - name: Archive and upload iOS
         if: ${{ inputs.existing_build_number == '' }}
@@ -154,28 +225,45 @@ jobs:
         env:
           APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
           APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          VALIDATE_ONLY: ${{ inputs.validate_only }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_CLIENT_TOKEN: ${{ secrets.META_CLIENT_TOKEN }}
         run: |
+          if [[ -n "$META_APP_ID" && -n "$META_CLIENT_TOKEN" ]]; then
+            [[ "$META_APP_ID" =~ ^[0-9]+$ && "$META_CLIENT_TOKEN" =~ ^[a-zA-Z0-9._|+=-]+$ ]]
+            umask 077
+            config=Supporting/Meta.local.xcconfig
+            test ! -e "$config"
+            trap 'rm -f -- "$config"' EXIT
+            printf 'META_APP_ID = %s\nMETA_CLIENT_TOKEN = %s\n' "$META_APP_ID" "$META_CLIENT_TOKEN" > "$config"
+          fi
           KEY_PATH="$RUNNER_TEMP/appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8"
-          # Sign for distribution at export without creating a development certificate on this runner.
           xcodebuild -project Proactiview.xcodeproj \
             -scheme Proactiview-iOS \
             -configuration Release \
             -destination 'generic/platform=iOS' \
             -archivePath "$RUNNER_TEMP/Proactiview-iOS.xcarchive" \
             -derivedDataPath "$RUNNER_TEMP/Proactiview-DerivedData" \
-            CURRENT_PROJECT_VERSION="$BUILD_NUMBER" \
-            MARKETING_VERSION="$MARKETING_VERSION" \
-            CODE_SIGN_IDENTITY=- \
-            AD_HOC_CODE_SIGNING_ALLOWED=YES \
-            archive
-          xcodebuild -exportArchive \
-            -archivePath "$RUNNER_TEMP/Proactiview-iOS.xcarchive" \
-            -exportPath "$RUNNER_TEMP/Proactiview-iOS-upload" \
-            -exportOptionsPlist "$RUNNER_TEMP/ExportOptions.plist" \
             -allowProvisioningUpdates \
             -authenticationKeyPath "$KEY_PATH" \
             -authenticationKeyID "$APP_STORE_CONNECT_KEY_ID" \
-            -authenticationKeyIssuerID "$APP_STORE_CONNECT_ISSUER_ID"
+            -authenticationKeyIssuerID "$APP_STORE_CONNECT_ISSUER_ID" \
+            CURRENT_PROJECT_VERSION="$BUILD_NUMBER" \
+            PROACTIVIEW_RELEASE_BUILD="$APP_BUILD" \
+            MARKETING_VERSION="$MARKETING_VERSION" \
+            IOS_APP_PROFILE_NAME="$IOS_APP_PROFILE_NAME" \
+            IOS_WIDGET_PROFILE_NAME="$IOS_WIDGET_PROFILE_NAME" \
+            archive
+          if [[ "$VALIDATE_ONLY" != "true" ]]; then
+            xcodebuild -exportArchive \
+              -archivePath "$RUNNER_TEMP/Proactiview-iOS.xcarchive" \
+              -exportPath "$RUNNER_TEMP/Proactiview-iOS-upload" \
+              -exportOptionsPlist "$RUNNER_TEMP/ExportOptions-iOS.plist" \
+              -allowProvisioningUpdates \
+              -authenticationKeyPath "$KEY_PATH" \
+              -authenticationKeyID "$APP_STORE_CONNECT_KEY_ID" \
+              -authenticationKeyIssuerID "$APP_STORE_CONNECT_ISSUER_ID"
+          fi
 
       - name: Archive and upload macOS
         if: ${{ inputs.existing_build_number == '' }}
@@ -183,6 +271,7 @@ jobs:
         env:
           APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
           APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          VALIDATE_ONLY: ${{ inputs.validate_only }}
         run: |
           KEY_PATH="$RUNNER_TEMP/appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8"
           xcodebuild -project Proactiview.xcodeproj \
@@ -196,28 +285,35 @@ jobs:
             -authenticationKeyID "$APP_STORE_CONNECT_KEY_ID" \
             -authenticationKeyIssuerID "$APP_STORE_CONNECT_ISSUER_ID" \
             CURRENT_PROJECT_VERSION="$BUILD_NUMBER" \
+            PROACTIVIEW_RELEASE_BUILD="$APP_BUILD" \
             MARKETING_VERSION="$MARKETING_VERSION" \
+            MAC_APP_PROFILE_NAME="$MAC_APP_PROFILE_NAME" \
             archive
-          xcodebuild -exportArchive \
-            -archivePath "$RUNNER_TEMP/Proactiview-macOS.xcarchive" \
-            -exportPath "$RUNNER_TEMP/Proactiview-macOS-upload" \
-            -exportOptionsPlist "$RUNNER_TEMP/ExportOptions.plist" \
-            -allowProvisioningUpdates \
-            -authenticationKeyPath "$KEY_PATH" \
-            -authenticationKeyID "$APP_STORE_CONNECT_KEY_ID" \
-            -authenticationKeyIssuerID "$APP_STORE_CONNECT_ISSUER_ID"
+          if [[ "$VALIDATE_ONLY" != "true" ]]; then
+            xcodebuild -exportArchive \
+              -archivePath "$RUNNER_TEMP/Proactiview-macOS.xcarchive" \
+              -exportPath "$RUNNER_TEMP/Proactiview-macOS-upload" \
+              -exportOptionsPlist "$RUNNER_TEMP/ExportOptions-macOS.plist" \
+              -allowProvisioningUpdates \
+              -authenticationKeyPath "$KEY_PATH" \
+              -authenticationKeyID "$APP_STORE_CONNECT_KEY_ID" \
+              -authenticationKeyIssuerID "$APP_STORE_CONNECT_ISSUER_ID"
+          fi
 
       - name: Assign builds to TestFlight groups
+        if: ${{ !inputs.validate_only }}
         env:
           APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
           APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
           APP_STORE_CONNECT_KEY_PATH: ${{ runner.temp }}/appstoreconnect/private_keys/AuthKey_${{ secrets.APP_STORE_CONNECT_KEY_ID }}.p8
           APP_STORE_CONNECT_APP_ID: "6844072956"
           TESTFLIGHT_GROUP_NAMES: "wewnetrzni,Testerzy zewnętrzni"
-          RELEASE_NOTES_PATH: ${{ runner.temp }}/release-notes.txt
+          RELEASE_NOTES_PATH: ${{ runner.temp }}/testflight-notes/whatsnew-pl
+          RELEASE_NOTES_EN_PATH: ${{ runner.temp }}/testflight-notes/whatsnew-en-US
         run: ruby .github/scripts/assign_testflight_builds.rb
 
       - name: Summarize TestFlight delivery
+        if: ${{ !inputs.validate_only }}
         shell: bash
         run: |
           {
@@ -225,11 +321,35 @@ jobs:
             echo
             echo "Marketing version: $MARKETING_VERSION"
             echo "Build number: $BUILD_NUMBER"
+            echo "Numer w aplikacji: $APP_BUILD"
             echo "Platforms: iOS and macOS"
             echo "Groups: wewnetrzni, Testerzy zewnętrzni"
             echo
-            cat "$RUNNER_TEMP/release-notes.txt"
+            for locale in pl en-US; do
+              echo "### $locale"
+              cat "$RUNNER_TEMP/testflight-notes/whatsnew-$locale"
+              echo
+            done
           } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Restore Apple keychain search list
+        if: always() && inputs.existing_build_number == ''
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os
+          import subprocess
+          from pathlib import Path
+
+          saved = Path(os.environ["RUNNER_TEMP"]) / "proactiview-keychains.txt"
+          if saved.exists():
+              keychains = [line.strip().strip('"') for line in saved.read_text().splitlines() if line.strip()]
+              if keychains:
+                  subprocess.run(
+                      ["security", "list-keychains", "-d", "user", "-s", *keychains],
+                      check=True,
+                  )
+          PY
 
       - name: Clean isolated Apple runner resources
         if: always() && inputs.existing_build_number == ''

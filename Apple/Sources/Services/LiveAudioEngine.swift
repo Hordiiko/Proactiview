@@ -1,6 +1,93 @@
 import AVFoundation
 import Foundation
 
+#if os(iOS)
+/// Sesja systemowa jest wspólna dla rozmowy i próbek. Przed zmianą trybu
+/// trzeba poczekać na poprzednią operację, także po anulowaniu jej wywołania.
+@MainActor
+final class IOSAudioSession {
+    enum Mode: Sendable { case conversation, preview }
+    typealias Apply = @Sendable (Mode?) async throws -> Void
+
+    private let apply: Apply
+    private var owner: Mode?
+    private var active = false
+    private var pending: Task<Void, Error>?
+    private var revision = 0
+
+    init(apply: @escaping Apply = { try await IOSAudioSession.configure($0) }) {
+        self.apply = apply
+    }
+
+    func activate(_ mode: Mode) async throws {
+        try Task.checkCancellation()
+        guard mode != .preview || owner != .conversation else { throw CancellationError() }
+        let task = enqueue(mode)
+        let request = revision
+        try await task.value
+        guard request == revision else { throw CancellationError() }
+        try Task.checkCancellation()
+    }
+
+    func release(_ mode: Mode) {
+        guard owner == mode else { return }
+        _ = enqueue(nil)
+    }
+
+    func waitForRelease() async {
+        if owner == nil { _ = await pending?.result }
+    }
+
+    private func enqueue(_ mode: Mode?) -> Task<Void, Error> {
+        revision += 1
+        owner = mode
+        let previous = pending
+        let task = Task {
+            _ = await previous?.result
+            guard mode != nil || active else { return }
+            do {
+                try await apply(mode)
+                active = mode != nil
+            } catch {
+                if mode == nil { DiagnosticLog.shared.record(.audioError) }
+                throw error
+            }
+        }
+        pending = task
+        return task
+    }
+
+    private nonisolated static func configure(_ mode: Mode?) async throws {
+        let session = AVAudioSession.sharedInstance()
+        switch mode {
+        case .conversation:
+            try session.setCategory(.playAndRecord, mode: .voiceChat, options: [.allowBluetoothHFP, .defaultToSpeaker])
+            try session.setPreferredSampleRate(48_000)
+            try session.setPreferredIOBufferDuration(0.02)
+        case .preview:
+            try session.setCategory(.playback, mode: .spokenAudio, options: [.duckOthers])
+        case nil:
+            break
+        }
+        #if compiler(>=6.4)
+        if #available(iOS 27, *) {
+            let success = mode == nil
+                ? try await session.deactivate(options: .notifyOthersOnDeactivation)
+                : try await session.activate(options: [])
+            guard success else { throw LiveAudioError.microphoneUnavailable }
+            return
+        }
+        #endif
+        // W starszych SDK setActive blokuje wątek aż do odpowiedzi systemu.
+        try await Task.detached(priority: .userInitiated) {
+            try AVAudioSession.sharedInstance().setActive(
+                mode != nil, options: mode == nil ? .notifyOthersOnDeactivation : []
+            )
+        }.value
+    }
+}
+#endif
+
 final class LiveAudioEngine: @unchecked Sendable {
     static let inputSampleRate: Double = 16_000
     static let outputSampleRate: Double = 24_000
@@ -19,8 +106,13 @@ final class LiveAudioEngine: @unchecked Sendable {
     private var playbackPacketCount = 0
     private var observers: [NSObjectProtocol] = []
     private var restartInProgress = false
+    private var sessionInterrupted = false
     private var pendingPlaybackBuffers = 0
     private var playbackActivityHandler: (@Sendable (Bool) -> Void)?
+    private var playbackSuspended = false
+    #if os(iOS)
+    @MainActor lazy var session = IOSAudioSession()
+    #endif
 
     static func requestRecordPermission() async -> Bool {
         #if os(iOS)
@@ -30,12 +122,17 @@ final class LiveAudioEngine: @unchecked Sendable {
         #endif
     }
 
+    @MainActor
     func start(
+        captureEnabled: Bool = true,
         captureHandler: @escaping @Sendable (Data) -> Void,
         diagnosticHandler: @escaping @Sendable (String) -> Void = { _ in }
-    ) throws {
+    ) async throws {
         guard !engine.isRunning else { return }
-        try configurePlatformAudioSession()
+        lock.withLock { self.captureEnabled = captureEnabled }
+        #if os(iOS)
+        try await session.activate(.conversation)
+        #endif
 
         let input = engine.inputNode
         #if os(iOS)
@@ -65,7 +162,6 @@ final class LiveAudioEngine: @unchecked Sendable {
 
         self.converter = converter
         self.captureHandler = captureHandler
-        self.captureEnabled = true
         self.diagnosticHandler = diagnosticHandler
         self.inputBufferCount = 0
         self.convertedBufferCount = 0
@@ -82,7 +178,7 @@ final class LiveAudioEngine: @unchecked Sendable {
         engine.prepare()
         do {
             try engine.start()
-            player.play()
+            if !lock.withLock({ playbackSuspended }) { player.play() }
             #if os(iOS)
             let session = AVAudioSession.sharedInstance()
             let inputs = session.currentRoute.inputs.map { "\($0.portType.rawValue):\($0.portName)" }
@@ -97,13 +193,19 @@ final class LiveAudioEngine: @unchecked Sendable {
             healthCheckGeneration += 1
             scheduleHealthCheck(generation: healthCheckGeneration, attempt: 1)
         } catch {
-            stop()
+            await stop()
             throw LiveAudioError.cannotStart(error.localizedDescription)
         }
     }
 
     func enqueuePlayback(_ pcm: Data) throws {
         guard !pcm.isEmpty else { return }
+        // Bufor można bezpiecznie zaplanować podczas krótkiego restartu
+        // AVAudioEngine; zostanie odtworzony po wznowieniu silnika. Brak
+        // podłączenia węzła jest natomiast błędem i wcześniej powodował SIGABRT.
+        guard player.engine != nil else {
+            throw LiveAudioError.cannotStart("Silnik odtwarzania nie jest uruchomiony")
+        }
         guard let format = AVAudioFormat(
             commonFormat: .pcmFormatInt16,
             sampleRate: Self.outputSampleRate,
@@ -126,7 +228,7 @@ final class LiveAudioEngine: @unchecked Sendable {
         player.scheduleBuffer(buffer, completionCallbackType: .dataPlayedBack) { [weak self] _ in
             self?.playbackCompleted()
         }
-        if !player.isPlaying { player.play() }
+        if !lock.withLock({ playbackSuspended }), !player.isPlaying { player.play() }
         playbackPacketCount += 1
         if playbackPacketCount == 1 || playbackPacketCount.isMultiple(of: 10) {
             lock.withLock { diagnosticHandler }?(
@@ -183,6 +285,7 @@ final class LiveAudioEngine: @unchecked Sendable {
     }
 
     func interruptPlayback() {
+        guard tapInstalled else { return }
         player.stop()
         player.reset()
         let wasActive = lock.withLock { () -> Bool in
@@ -191,19 +294,36 @@ final class LiveAudioEngine: @unchecked Sendable {
             return active
         }
         if wasActive { lock.withLock { playbackActivityHandler }?(false) }
-        if engine.isRunning { player.play() }
+        if engine.isRunning, !lock.withLock({ playbackSuspended }) { player.play() }
     }
 
     func setPlaybackActivityHandler(_ handler: @escaping @Sendable (Bool) -> Void) {
         lock.withLock { playbackActivityHandler = handler }
     }
 
+    func setPlaybackSuspended(_ suspended: Bool) {
+        let changed = lock.withLock { () -> Bool in
+            guard playbackSuspended != suspended else { return false }
+            playbackSuspended = suspended
+            return true
+        }
+        guard changed, tapInstalled else { return }
+        if suspended {
+            player.pause()
+        } else if engine.isRunning, !player.isPlaying {
+            player.play()
+        }
+    }
+
     func setCaptureEnabled(_ enabled: Bool) {
         lock.withLock { captureEnabled = enabled }
     }
 
-    func stop() {
+    @MainActor
+    func stop() async {
         healthCheckGeneration += 1
+        restartInProgress = false
+        sessionInterrupted = false
         if tapInstalled {
             engine.inputNode.removeTap(onBus: 0)
             tapInstalled = false
@@ -217,10 +337,14 @@ final class LiveAudioEngine: @unchecked Sendable {
             diagnosticHandler = nil
             pendingPlaybackBuffers = 0
             playbackActivityHandler = nil
+            playbackSuspended = false
         }
         observers.forEach(NotificationCenter.default.removeObserver)
         observers.removeAll()
-        deactivatePlatformAudioSession()
+        #if os(iOS)
+        session.release(.conversation)
+        await session.waitForRelease()
+        #endif
     }
 
     private func convertAndDeliver(_ source: AVAudioPCMBuffer, targetFormat: AVAudioFormat) {
@@ -304,6 +428,12 @@ final class LiveAudioEngine: @unchecked Sendable {
             guard let self else { return }
             let type = note.userInfo?[AVAudioSessionInterruptionTypeKey] as? UInt ?? UInt.max
             let options = note.userInfo?[AVAudioSessionInterruptionOptionKey] as? UInt ?? 0
+            if type == AVAudioSession.InterruptionType.began.rawValue {
+                self.sessionInterrupted = true
+            } else if type == AVAudioSession.InterruptionType.ended.rawValue {
+                self.sessionInterrupted = false
+                self.restartAfterConfigurationChange()
+            }
             self.lock.withLock { self.diagnosticHandler }?(
                 "zdarzenie: przerwanie sesji typ=\(type) opcje=\(options)"
             )
@@ -331,8 +461,10 @@ final class LiveAudioEngine: @unchecked Sendable {
         #endif
     }
 
+    @MainActor
     private func scheduleHealthCheck(generation: Int, attempt: Int) {
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { [weak self] in
+        Task { @MainActor [weak self] in
+            try? await Task.sleep(for: .milliseconds(500))
             guard let self,
                   self.tapInstalled,
                   generation == self.healthCheckGeneration else { return }
@@ -351,60 +483,43 @@ final class LiveAudioEngine: @unchecked Sendable {
                 )
                 return
             }
-            do {
-                try self.configurePlatformAudioSession()
-                self.engine.prepare()
-                try self.engine.start()
-                if !self.player.isPlaying { self.player.play() }
-                self.lock.withLock { self.diagnosticHandler }?(
-                    "audio: wznowiono silnik, próba \(attempt)"
-                )
-            } catch {
-                self.lock.withLock { self.diagnosticHandler }?(
-                    "audio: błąd wznowienia nr \(attempt): \(error.localizedDescription)"
-                )
+            await self.restartIfNeeded(generation: generation)
+            if generation == self.healthCheckGeneration {
+                self.scheduleHealthCheck(generation: generation, attempt: attempt + 1)
             }
-            self.scheduleHealthCheck(generation: generation, attempt: attempt + 1)
         }
     }
 
     private func restartAfterConfigurationChange() {
-        guard tapInstalled, !restartInProgress, !engine.isRunning else { return }
-        restartInProgress = true
-        defer { restartInProgress = false }
-        do {
-            try configurePlatformAudioSession()
-            engine.prepare()
-            try engine.start()
-            if !player.isPlaying { player.play() }
-            lock.withLock { diagnosticHandler }?(
-                "audio: natychmiastowe wznowienie po zmianie konfiguracji running=\(engine.isRunning)"
-            )
-        } catch {
-            lock.withLock { diagnosticHandler }?(
-                "audio: błąd natychmiastowego wznowienia: \(error.localizedDescription)"
-            )
+        let generation = healthCheckGeneration
+        Task { @MainActor [weak self] in
+            await self?.restartIfNeeded(generation: generation)
         }
     }
 
-    private func configurePlatformAudioSession() throws {
-        #if os(iOS)
-        let session = AVAudioSession.sharedInstance()
-        try session.setCategory(
-            .playAndRecord,
-            mode: .voiceChat,
-            options: [.allowBluetoothHFP, .defaultToSpeaker]
-        )
-        try session.setPreferredSampleRate(48_000)
-        try session.setPreferredIOBufferDuration(0.02)
-        try session.setActive(true, options: [])
-        #endif
-    }
-
-    private func deactivatePlatformAudioSession() {
-        #if os(iOS)
-        try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
-        #endif
+    @MainActor
+    private func restartIfNeeded(generation: Int) async {
+        guard generation == healthCheckGeneration, tapInstalled, !sessionInterrupted,
+              !restartInProgress, !engine.isRunning else { return }
+        restartInProgress = true
+        defer { if generation == healthCheckGeneration { restartInProgress = false } }
+        do {
+            #if os(iOS)
+            try await session.activate(.conversation)
+            guard generation == healthCheckGeneration, tapInstalled, !sessionInterrupted, !engine.isRunning else { return }
+            #endif
+            engine.prepare()
+            try engine.start()
+            if !lock.withLock({ playbackSuspended }), !player.isPlaying { player.play() }
+            lock.withLock { diagnosticHandler }?(
+                "audio: wznowiono silnik po zmianie konfiguracji running=\(engine.isRunning)"
+            )
+        } catch {
+            guard generation == healthCheckGeneration else { return }
+            lock.withLock { diagnosticHandler }?(
+                "audio: błąd wznowienia silnika: \(error.localizedDescription)"
+            )
+        }
     }
 }
 

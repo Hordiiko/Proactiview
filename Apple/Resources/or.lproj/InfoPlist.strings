@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Proactiview Gemini / GPT ସହିତ ଭଏସ୍ ବାର୍ତ୍ତାଳାପ ପାଇଁ ମାଇକ୍ରୋଫୋନ୍ ବ୍ୟବହାର କରେ |";
-"NSCameraUsageDescription" = "Proactiview କ୍ୟାମେରା ବ୍ୟବହାର କରେ ତେଣୁ Gemini / GPT ଆପଣଙ୍କ ପରିବେଶକୁ ବର୍ଣ୍ଣନା କରିପାରିବ |";
+"NSMicrophoneUsageDescription" = "ମଡେଲ ସହିତ ଭଏସ୍ ବାର୍ତ୍ତାଳାପ ପାଇଁ ପ୍ରାକ୍ଟିଭ୍ୟୁ ମାଇକ୍ରୋଫୋନ୍ ବ୍ୟବହାର କରେ |";
+"NSCameraUsageDescription" = "ପ୍ରାକ୍ଟିଭ୍ୟୁ କ୍ୟାମେରା ବ୍ୟବହାର କରେ ତେଣୁ ମଡେଲ୍ ଆପଣଙ୍କ ପରିବେଶକୁ ବର୍ଣ୍ଣନା କରିପାରିବ |";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview Proactiview ଆଲବମକୁ ବାର୍ତ୍ତାଳାପ ସମୟରେ ଆପଣ ନେଇଥିବା ଫଟୋଗୁଡ଼ିକୁ ସଂରକ୍ଷଣ କରନ୍ତି |";
-"NSScreenCaptureUsageDescription" = "Proactiview ଆପଣଙ୍କର ସ୍କ୍ରିନ୍କୁ Gemini / GPT ସହିତ ଅଂଶୀଦାର କରେ ଯାହା ଆପଣଙ୍କୁ ଆପ୍ ବ୍ୟବହାର କରିବାରେ ଏବଂ ଯାହା ଦୃଶ୍ୟମାନ ହୁଏ ତାହା ବର୍ଣ୍ଣନା କରିବାରେ ସାହାଯ୍ୟ କରେ |";
+"NSScreenCaptureUsageDescription" = "ଦୃଶ୍ୟମାନ ହେଉଥିବା ବର୍ଣ୍ଣନା କରିବାକୁ ପ୍ରାକ୍ଟିଭ୍ୟୁ ଆପଣଙ୍କ ସ୍କ୍ରିନକୁ ମଡେଲ ସହିତ ଅଂଶୀଦାର କରେ |";
 "NSPhotoLibraryUsageDescription" = "କଏଦ ହୋଇଥିବା ପ୍ରତିଛବିଗୁଡିକ ଖୋଲନ୍ତୁ |";
+"START_CONVERSATION" = "ବାର୍ତ୍ତାଳାପ ଆରମ୍ଭ କରନ୍ତୁ |";
+"NSBluetoothAlwaysUsageDescription" = "ରାଇ-ବାନ୍ ମେଟା ଗ୍ଲାସ୍ ସହିତ ସଂଯୋଗ କରିବାକୁ ପ୍ରାକ୍ଟିଭ୍ୟୁ ବ୍ଲୁଟୁଥ୍ ବ୍ୟବହାର କରେ |";
+"NSLocalNetworkUsageDescription" = "ରାଇ-ବାନ୍ ମେଟା ଚଷମା ଠାରୁ ଭିଡିଓ ଗ୍ରହଣ କରିବାକୁ ପ୍ରାକ୍ଟିଭ୍ୟୁ ସ୍ଥାନୀୟ ନେଟୱାର୍କ ବ୍ୟବହାର କରେ |";

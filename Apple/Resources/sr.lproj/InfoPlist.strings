@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Proactiview користи микрофон за гласовне разговоре са Gemini / GPT.";
-"NSCameraUsageDescription" = "Proactiview користи камеру тако да Gemini / GPT може да опише ваше окружење.";
+"NSMicrophoneUsageDescription" = "Проацтивиев користи микрофон за гласовне разговоре са моделом.";
+"NSCameraUsageDescription" = "Проацтивиев користи камеру тако да модел може да опише ваше окружење.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview чува фотографије које снимите током разговора у албум Proactiview.";
-"NSScreenCaptureUsageDescription" = "Proactiview дели ваш екран са Gemini / GPT да вам помогне да користите апликације и опишете шта је видљиво.";
+"NSScreenCaptureUsageDescription" = "Проацтивиев дели ваш екран са моделом да би описао шта је видљиво.";
 "NSPhotoLibraryUsageDescription" = "Отворите снимљене слике";
+"START_CONVERSATION" = "Започните разговор";
+"NSBluetoothAlwaysUsageDescription" = "Проацтивиев користи Блуетоотх за повезивање са Раи-Бан Мета наочарима.";
+"NSLocalNetworkUsageDescription" = "Проацтивиев користи локалну мрежу за пријем видео записа са Раи-Бан Мета наочара.";

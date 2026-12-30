@@ -1,31 +1,33 @@
 # Proactiview for Windows
 
-Proactiview connects blind and low-vision users to Gemini 4 Live or GPT-Live-1.2 for live audio and video conversations. With Proactive Video, Gemini can describe useful changes in the camera view without waiting for a question. [Gemini Live API documentation](https://aistudio.google.com/docs/live-api/capabilities#proactive-video)
+Proactiview lets blind and low-vision people ask about their surroundings and hear live descriptions of the camera view. It supports Google’s Gemini 4 Live and Gemini Live Duplex 1, and OpenAI’s GPT-Live-1.2.
 
 [Download the latest Windows x64 release](https://github.com/paoscripts/Proactiview/releases/latest/download/Proactiview-Windows-x64.zip)
 
 ## GPT-Live-1.2
 
-Select **GPT-Live-1.2** in **Live conversation model** on the welcome screen or in **Settings**. Enter an OpenAI Platform API key for a project that can use Live sessions, then select **Save**. Use **Voice** in Settings to hear a sample and choose from the 48 built-in voices. Sample generation uses the OpenAI API. [OpenAI Platform API keys](https://platform.openai.com/api-keys) · [GPT-Live-1.2](https://developers.openai.com/api/docs/models/gpt-live-1.2)
+Enter an OpenAI Platform API key for a project that can use Live sessions. In **Settings > Models and API key configuration**, choose the OpenAI tab and select a voice to hear a sample. [OpenAI Platform API keys](https://platform.openai.com/api-keys) · [GPT-Live-1.2](https://developers.openai.com/api/docs/models/gpt-live-1.2)
 
 GPT-Live audio, camera and screen sharing use Microsoft Edge WebView2 Runtime. Each provider has its own API key, selected voice and web search setting. OpenAI web search starts off. [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)
 
-The OpenAI key is encrypted for the current Windows user. Portable exports include both keys when **Include API keys** is selected. When both keys are saved, you can switch models during a call. Proactiview can also switch automatically when a provider reports that you have reached your quota.
+## Model order and switching
+
+Use **Shift+Up** or **Shift+Down** to move a model in the list. Proactiview starts with the first model that has a key. Gemini Live Duplex 1 uses the Gemini 4 Live settings by default. Use **Switch model** during a call to move to the next configured model. Proactiview can also switch automatically after a connection failure or a quota limit.
 
 ## Get started
 
 1. Extract the ZIP to a writable folder and run `Proactiview.exe`. The package includes .NET.
-2. Select a default model, paste its API key with **Ctrl+V**, and select **Save**. The welcome screen also accepts both keys or a Proactiview data file. [Gemini API keys](https://aistudio.google.com/apikey) · [OpenAI Platform API keys](https://platform.openai.com/api-keys)
+2. On the welcome screen, set the model order, paste at least one API key with **Ctrl+V** and select **Get started**. You can also import a Proactiview data file. [Gemini API keys](https://aistudio.google.com/apikey) · [OpenAI Platform API keys](https://platform.openai.com/api-keys)
 3. Select **Start conversation**. Both the microphone and the camera start on. Proactiview uses the last selected camera, or prefers a rear camera on first use.
 4. Wait for the connection sound before speaking. Separate sounds indicate when the call ends and when you turn the microphone or camera on or off. To hang up by voice, say “End this call.”
 
 If a device is unavailable, check the permissions for desktop apps in Windows privacy settings. A call stays active when the window is minimized and ends when the window is closed.
 
-Enter text in the message field during a call. Press Enter or select **Send**.
+For Gemini 4 Live and GPT-Live, enter text in the message field during a call. Press Enter or select **Send**. Gemini Live Duplex 1 uses voice input.
 
 With the camera on, select **Take photo** or press **Ctrl+Shift+P**. You can also say “Take a photo and name it letter,” “Take a photo when my whole face is in frame,” or “Take a screenshot.” A sound confirms the save. Photo filenames begin with `img`, and screenshot filenames begin with `screen`. Settings lets you control automatic descriptions and date and time separately. The default folder is **Pictures/Proactiview**. Select **Open captured images** on the home screen to open it. Use Settings to choose a different folder.
 
-Proactiview checks GitHub at startup and downloads verified updates. **Open update** opens the ZIP. Close the app before replacing the executable in the same folder as your `settings.json`.
+Proactiview checks GitHub at startup and downloads verified updates, including newer builds of the same version. **Open update** opens the ZIP. Close the app before replacing the executable in the same folder as your `settings.json`.
 
 ## Use the keyboard
 
@@ -40,14 +42,14 @@ Proactiview checks GitHub at startup and downloads verified updates. **Open upda
 - Select a voice to hear a sample. The voice list uses the selected interface language when Gemini provides a catalog for it. Proactiview caches samples locally for up to seven days.
 - Edit the system instruction for the selected language. **Restore default** appears when the instruction differs from the default. **Save** applies the changes.
 - Open **Keyboard shortcuts during calls** to change the key combinations or make individual shortcuts global.
-- If Gemini repeatedly interrupts itself, enable **Extra echo protection** before the next call. The app pauses microphone transmission while Gemini speaks.
-- Clear **Allow Google Search** and save to turn off searching in new conversations. This may reduce the time it takes to receive a reply.
+- If the assistant repeatedly interrupts itself, enable **Extra echo protection**. The app pauses microphone transmission while the assistant speaks.
+- Clear **Allow web search** for the selected model and save to turn off searching in new conversations.
 - The credit balance button opens the billing page for the chosen provider. [Gemini billing](https://aistudio.google.com/billing) · [OpenAI billing](https://platform.openai.com/settings/organization/billing/overview)
 - Use **Create Start menu call shortcut** to launch `Proactiview.exe --call` from Start. Create the shortcut again if you move the app.
 
 ## Data file
 
-`settings.json` next to `Proactiview.exe` stores settings, credentials, and conversation history. The Gemini key and transcripts are readable in this file. The OpenAI key is protected for the current Windows user. Use the export option to move both keys between devices.
+`settings.json` next to `Proactiview.exe` stores settings, credentials and conversation history. The Gemini key and transcripts are readable in this file. The OpenAI key and any separate Duplex key are protected for the current Windows user. Use the export option to move keys between devices.
 
 Use **Export history and settings** for a portable copy. The **Include API keys** checkbox above the export button is selected by default. Clear it to export without keys. Importing that copy preserves the destination device's keys.
 

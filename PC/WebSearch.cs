@@ -53,7 +53,7 @@ internal sealed class WebSearch
     {
         lock (gate)
         {
-            if (Stopwatch.GetElapsedTime(lastSpeech).TotalSeconds > 5) Reset();
+            if (used || Stopwatch.GetElapsedTime(lastSpeech).TotalSeconds > 5) Reset();
             lastSpeech = Stopwatch.GetTimestamp();
             if (speech.Length <= 2_000) speech.Append(text);
         }

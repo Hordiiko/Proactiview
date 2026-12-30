@@ -1,1 +1,3 @@
 "Start a conversation in ${applicationName}" = "대화 시작 — ${applicationName}";
+"Run the first call shortcut in ${applicationName}" = "통화 단축 동작 1 — ${applicationName}";
+"Run the second call shortcut in ${applicationName}" = "통화 단축 동작 2 — ${applicationName}";

@@ -35,6 +35,23 @@ import okhttp3.Response;
 final class OpenAiLive extends LiveSession {
     static final String NAME = "GPT-Live-1.2";
     static final String MODEL = "gpt-live-1.2";
+    static String[] voicesFor(String language) {
+        switch (language.split("-")[0]) {
+            case "ar": return "nader yomna".split(" ");
+            case "de": return "flitz juni nuri".split(" ");
+            case "en": return "aabha beacon cinder delta gleam halo meridian pearl quartz ripple stone vesper willow".split(" ");
+            case "es": return "calandria compas destello hornero lino luciernaga senda".split(" ");
+            case "fr": return "brise sillage".split(" ");
+            case "hi": return "nira".split(" ");
+            case "ja": return "harema shida".split(" ");
+            case "ko": return "noeul sandeul".split(" ");
+            case "pt": return "bossa tempo".split(" ");
+            case "tr": return "orkun yaz".split(" ");
+            case "zh": return "bailin tanyang".split(" ");
+            default: return VOICES;
+        }
+    }
+
     static final String[] VOICES = ("aabha alloy ash bailin ballad beacon bossa brise calandria cedar cinder compas "
             + "coral delta destello echo flitz gleam halo harema hornero juni lino luciernaga marin meridian nader nira "
             + "noeul nuri orkun pearl quartz ripple sage sandeul senda shida shimmer sillage stone tanyang tempo verse "

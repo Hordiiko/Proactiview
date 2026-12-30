@@ -1,5 +1,8 @@
-"NSMicrophoneUsageDescription" = "Proactiview brûkt de mikrofoan foar stimpetearen mei Gemini / GPT.";
-"NSCameraUsageDescription" = "Proactiview brûkt de kamera sadat Gemini / GPT jo omjouwing kin beskriuwe.";
+"NSMicrophoneUsageDescription" = "Proactiview brûkt de mikrofoan foar stimpetearen mei it model.";
+"NSCameraUsageDescription" = "Proactiview brûkt de kamera sadat it model jo omjouwing kin beskriuwe.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview bewarret de foto's dy't jo nimme tidens in petear yn it Proactiview-album.";
-"NSScreenCaptureUsageDescription" = "Proactiview dielt jo skerm mei Gemini / GPT om jo te helpen apps te brûken en te beskriuwen wat sichtber is.";
+"NSScreenCaptureUsageDescription" = "Proactiview dielt jo skerm mei it model om te beskriuwen wat sichtber is.";
 "NSPhotoLibraryUsageDescription" = "Iepenje opnommen ôfbyldings";
+"START_CONVERSATION" = "Begjin petear";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview brûkt Bluetooth om te ferbinen mei Ray-Ban Meta bril.";
+"NSLocalNetworkUsageDescription" = "Proactiview brûkt it lokale netwurk om fideo te ûntfangen fan Ray-Ban Meta-bril.";

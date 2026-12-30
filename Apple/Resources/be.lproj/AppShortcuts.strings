@@ -1,1 +1,3 @@
 "Start a conversation in ${applicationName}" = "Пачаць размову — ${applicationName}";
+"Run the first call shortcut in ${applicationName}" = "Спалучэнне клавіш для размовы 1 — ${applicationName}";
+"Run the second call shortcut in ${applicationName}" = "Спалучэнне клавіш для размовы 2 — ${applicationName}";

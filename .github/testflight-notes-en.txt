@@ -1,0 +1,18 @@
+Proactiview 5.3.4
+
+We’d especially like your feedback on Google Search and changing voices during a conversation. Even one quick test helps.
+
+Google Search
+Ask Gemini 4 Live or Gemini Live Duplex 1 to look up what time a museum closes today. Ask for the source. During the same conversation, turn off “Allow web search”, resume and ask again. Then turn search back on and repeat the request. Does the assistant use Google only when you allow it?
+
+Try a new voice without leaving Settings
+On iPhone or iPad, turn on “Show tabs during a conversation” and “Shake gesture during a conversation”. Start a conversation and open Settings. The conversation should pause. Choose another voice for the model you’re using and shake your device while the sample plays. The sample should stop. Ask a question and listen for the new voice. Shake again to pause. Are you still on the same voice in the list?
+With VoiceOver, you can use the “Resume conversation” and “Pause conversation” actions on the selected voice instead of shaking. On Mac, change the voice and return to Home. Check that the assistant uses the new voice.
+
+Interrupt a reply
+Ask Gemini Live Duplex 1 to count slowly to thirty. Ask a different question while it’s counting. Does it stop counting and answer your question? If you can, compare the speaker with headphones.
+
+Meta glasses
+If you have access to the Meta beta on iPhone, open “Set up the connection to Meta glasses” in Settings. Check the connection status and go back. Does VoiceOver return to the setup button?
+
+If something goes wrong, open “Help and contact” and choose “Report a problem”. Include your device model, the AI model and what happened. Thank you for testing!

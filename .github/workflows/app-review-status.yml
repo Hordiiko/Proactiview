@@ -1,0 +1,96 @@
+name: App Review status monitor
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */6 * * *"
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: app-review-status-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    name: Monitor iOS and macOS review
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: app-store-testflight
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
+      - name: Restore App Store Connect API key
+        shell: bash
+        env:
+          APP_STORE_CONNECT_API_KEY_BASE64: ${{ secrets.APP_STORE_CONNECT_API_KEY_BASE64 }}
+          APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/appstoreconnect/private_keys"
+          printf '%s' "$APP_STORE_CONNECT_API_KEY_BASE64" | base64 --decode > "$RUNNER_TEMP/appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8"
+          chmod 600 "$RUNNER_TEMP/appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8"
+
+      - name: Read current App Review state
+        id: review
+        env:
+          APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          APP_STORE_CONNECT_KEY_PATH: ${{ runner.temp }}/appstoreconnect/private_keys/AuthKey_${{ secrets.APP_STORE_CONNECT_KEY_ID }}.p8
+          APP_STORE_CONNECT_APP_ID: "6844072956"
+          APP_REVIEW_REPORT_PATH: ${{ runner.temp }}/app-review-status.md
+          APP_REVIEW_JSON_PATH: ${{ runner.temp }}/app-review-status.json
+        shell: bash
+        run: |
+          ruby -c .github/scripts/check_app_review_status.rb
+          ruby .github/scripts/check_app_review_status.rb
+          cat "$APP_REVIEW_REPORT_PATH" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Maintain one status issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          CURRENT_CATEGORY: ${{ steps.review.outputs.category }}
+          CURRENT_FINGERPRINT: ${{ steps.review.outputs.fingerprint }}
+          REPORT_PATH: ${{ runner.temp }}/app-review-status.md
+        shell: bash
+        run: |
+          title="[App Review] Proactiview review status"
+          issue_json="$(gh issue list --repo "$GH_REPO" --state all --limit 200 --json number,title,state,body \
+            --jq "map(select(.title == \"$title\")) | first // {}")"
+          issue_number="$(jq -r '.number // empty' <<<"$issue_json")"
+          issue_state="$(jq -r '.state // empty' <<<"$issue_json")"
+          previous_fingerprint="$(jq -r '.body // ""' <<<"$issue_json" \
+            | sed -n 's/.*app-review-fingerprint:\([0-9a-f]*\).*/\1/p' | head -n 1)"
+          report="$(cat "$REPORT_PATH")"
+          body="<!-- app-review-fingerprint:${CURRENT_FINGERPRINT} -->
+          <!-- app-review-category:${CURRENT_CATEGORY} -->
+
+          ${report}"
+
+          if [[ -z "$issue_number" ]]; then
+            issue_url="$(gh issue create --repo "$GH_REPO" --title "$title" --body "$body")"
+            issue_number="${issue_url##*/}"
+            issue_state="OPEN"
+          elif [[ "$previous_fingerprint" != "$CURRENT_FINGERPRINT" ]]; then
+            if [[ "$issue_state" == "CLOSED" ]]; then
+              gh issue reopen "$issue_number" --repo "$GH_REPO"
+              issue_state="OPEN"
+            fi
+            gh issue comment "$issue_number" --repo "$GH_REPO" --body "$report"
+            gh issue edit "$issue_number" --repo "$GH_REPO" --body "$body"
+          fi
+
+          if [[ "$CURRENT_CATEGORY" == "complete" && "$issue_state" != "CLOSED" ]]; then
+            gh issue close "$issue_number" --repo "$GH_REPO" \
+              --comment "Both App Store versions reached a post-review release state."
+          elif [[ "$CURRENT_CATEGORY" != "complete" && "$issue_state" == "CLOSED" ]]; then
+            gh issue reopen "$issue_number" --repo "$GH_REPO"
+          fi
+
+      - name: Remove restored API key
+        if: always()
+        shell: bash
+        run: rm -rf "$RUNNER_TEMP/appstoreconnect"

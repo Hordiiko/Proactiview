@@ -25,6 +25,8 @@ internal sealed class LiveCall
     private readonly ILiveSession live;
     private readonly CallOutput output;
     private readonly LocalStore store;
+    private readonly long startedAt = Stopwatch.GetTimestamp();
+    private long? waitingForAudioSince;
     private readonly Settings settings;
     private readonly string apiKey;
     private readonly Strings strings;
@@ -62,15 +64,22 @@ internal sealed class LiveCall
     public bool EchoProtection
     {
         get => echoProtection;
-        set => echoProtection = value;
+        set
+        {
+            if (echoProtection == value) return;
+            echoProtection = value;
+            store.Diagnostics.Record(value ? DiagnosticEvent.ECHO_CALL_ON : DiagnosticEvent.ECHO_CALL_OFF);
+        }
     }
     public string? VideoError { get; private set; }
     public bool MicrophoneEnabled { get; private set; } = true;
     public bool CameraEnabled => videoSource == VideoSource.Camera;
     public bool SharingScreen => videoSource == VideoSource.Screen;
     public MediaState Media => new(MicrophoneEnabled, CameraEnabled, SharingScreen);
+    public bool HadConnection => hadConnection;
+    public string Provider => settings.WindowsLiveProvider ?? "gemini";
     public bool UsesOpenAi => settings.UsesOpenAi;
-    public bool CanSendText => ready && !ended;
+    public bool CanSendText => ready && !ended && live is not DuplexLive;
     public bool CanTakePhoto => !ended && ready && CameraEnabled && videoFrames?.Latest is not null && !savingPhoto;
     public CameraDevice[] Cameras { get; private set; } = [];
     public CameraDevice? SelectedCamera { get; private set; }
@@ -92,7 +101,17 @@ internal sealed class LiveCall
         }
         Conversation = previous is null ? Conversation.New() : previous with { Transcript = [.. previous.Transcript] };
         var transcript = Conversation.Transcript.ToArray();
-        if (settings.UsesOpenAi)
+        if (settings.UsesDuplex)
+        {
+            live = new DuplexLive(apiKey, instruction, transcript,
+                settings.DuplexUseGemini ? settings.AllowGoogleSearch : settings.AllowDuplexSearch,
+                settings.DuplexUseGemini ? settings.Voice : settings.DuplexVoice)
+            {
+                EndCommand = strings["call_end"],
+                PhotoCommand = strings["call_photo"]
+            };
+        }
+        else if (settings.UsesOpenAi)
         {
             var openAi = new OpenAiLive(dispatcher, owner, apiKey, instruction,
                 settings.OpenAiVoice ?? "", transcript, settings.AllowOpenAiSearch);
@@ -108,29 +127,59 @@ internal sealed class LiveCall
                 + "describe the relevant window or control by its label and location in the user's language.",
                 settings.Voice, transcript, allowGoogleSearch: settings.AllowGoogleSearch);
         }
-        live.Ready += () => OnUi(Ready);
+        live.Ready += () =>
+        {
+            lock (outputGate)
+            {
+                if (ended) return;
+                var now = Stopwatch.GetTimestamp();
+                waitingForAudioSince = now;
+                store.Diagnostics.Record(DiagnosticEvent.Connected, Stopwatch.GetElapsedTime(startedAt, now));
+            }
+            OnUi(Ready);
+        };
         live.Reconnecting += () => OnUi(Reconnecting);
         live.FirstAudioSent += token => OnUi(() => AudioSent(token));
         live.FirstVideoSent += token => OnUi(() => VideoSent(token));
         live.Audio += pcm =>
         {
             lock (outputGate)
-                if (!ended) output.Play(pcm);
+            {
+                if (ended) return;
+                if (waitingForAudioSince is { } start && pcm.Length > 0)
+                {
+                    waitingForAudioSince = null;
+                    store.Diagnostics.Record(DiagnosticEvent.FirstAudioAfterConnect, Stopwatch.GetElapsedTime(start));
+                }
+                output.Play(pcm);
+            }
         };
         live.Interrupted += () =>
         {
             lock (outputGate)
-                if (!ended) output.Interrupt();
+            {
+                if (ended) return;
+                store.Diagnostics.Record(DiagnosticEvent.Interrupted);
+                output.Interrupt();
+            }
         };
         live.Transcript += (gemini, text) => OnUi(() => SetTranscript(gemini, text));
         live.TurnComplete += () => OnUi(CompleteTurn);
         live.CaptureRequested = CaptureForModelAsync;
         saveTimer = new DispatcherTimer(TimeSpan.FromMilliseconds(800), DispatcherPriority.Background,
             (_, _) => SaveTranscript(), dispatcher);
+        saveTimer.Stop();
     }
 
     public async Task RunAsync()
     {
+        store.Diagnostics.Record(settings.UsesDuplex ? DiagnosticEvent.GeminiLiveDuplex1
+            : settings.UsesOpenAi ? DiagnosticEvent.GptLive12 : DiagnosticEvent.Gemini4Live);
+        store.Diagnostics.Record(echoProtection ? DiagnosticEvent.ECHO_CALL_ON : DiagnosticEvent.ECHO_CALL_OFF);
+        if (settings.UsesDuplex) store.Diagnostics.Record(DiagnosticEvent.ECHO_BYPASS_DUPLEX);
+        var search = settings.UsesOpenAi ? settings.AllowOpenAiSearch
+            : settings.UsesDuplex && !settings.DuplexUseGemini ? settings.AllowDuplexSearch : settings.AllowGoogleSearch;
+        store.Diagnostics.Record(search ? DiagnosticEvent.CALL_SEARCH_ON : DiagnosticEvent.CALL_SEARCH_OFF);
         try
         {
             output.Start();
@@ -164,6 +213,7 @@ internal sealed class LiveCall
 
     private void Reconnecting()
     {
+        store.Diagnostics.Record(DiagnosticEvent.Reconnecting);
         ready = false;
         output.Interrupt();
         CompleteTurn();
@@ -174,6 +224,7 @@ internal sealed class LiveCall
     {
         pausedMedia = null;
         MicrophoneEnabled = !MicrophoneEnabled;
+        store.Diagnostics.Record(MicrophoneEnabled ? DiagnosticEvent.MicrophoneOn : DiagnosticEvent.MicrophoneOff);
         HasMicrophoneError = false;
         enableMicCue = MicrophoneEnabled;
         if (MicrophoneEnabled)
@@ -193,6 +244,7 @@ internal sealed class LiveCall
         if (ended) return;
         if (pausedMedia is { } restore)
         {
+            store.Diagnostics.Record(DiagnosticEvent.Resumed);
             pausedMedia = null;
             MicrophoneEnabled = restore.Microphone;
             videoSource = restore.Screen ? VideoSource.Screen : restore.Camera ? VideoSource.Camera : VideoSource.Off;
@@ -204,6 +256,7 @@ internal sealed class LiveCall
             return;
         }
         if (!MicrophoneEnabled && videoSource == VideoSource.Off) return;
+        store.Diagnostics.Record(DiagnosticEvent.Paused);
         pausedMedia = Media;
         (microphoneToken, cameraToken) = live.PauseInputs();
         MicrophoneEnabled = false;
@@ -233,9 +286,12 @@ internal sealed class LiveCall
         var token = live.ReplaceMicrophone();
         microphoneToken = token;
         var device = new WaveInEvent { DeviceNumber = -1, WaveFormat = new WaveFormat(16_000, 16, 1), BufferMilliseconds = 40 };
+        var monitor = new EchoMonitor(kind => store.Diagnostics.Record(kind));
         device.DataAvailable += (_, args) =>
         {
-            if (!echoProtection || !output.IsSpeaking)
+            bool blocked = live is not DuplexLive && echoProtection && output.IsSpeaking;
+            monitor.Observe(blocked);
+            if (!blocked)
                 live.SendAudio(token, args.Buffer.AsSpan(0, args.BytesRecorded));
         };
         device.RecordingStopped += (_, args) =>
@@ -276,6 +332,7 @@ internal sealed class LiveCall
     private void MicrophoneFailed(int token)
     {
         if (token != microphoneToken) return;
+        store.Diagnostics.Record(DiagnosticEvent.MicrophoneError);
         StopMicrophone();
         MicrophoneEnabled = false;
         HasMicrophoneError = true;
@@ -285,6 +342,7 @@ internal sealed class LiveCall
     private void AudioSent(int token)
     {
         if (!ready || !MicrophoneEnabled || token != microphoneToken) return;
+        store.Diagnostics.Record(DiagnosticEvent.MicrophoneSent, Stopwatch.GetElapsedTime(startedAt));
         if (!connectedCue)
         {
             connectedCue = true;
@@ -327,6 +385,8 @@ internal sealed class LiveCall
 
     private void ChangeVideoSource(VideoSource source)
     {
+        store.Diagnostics.Record(source == VideoSource.Off ? DiagnosticEvent.VideoOff
+            : source == VideoSource.Camera ? DiagnosticEvent.CameraOn : DiagnosticEvent.ScreenOn);
         pausedMedia = null;
         StopVideo();
         videoSource = source;
@@ -465,6 +525,7 @@ internal sealed class LiveCall
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or System.Security.SecurityException
             or Win32Exception or InvalidOperationException or ArgumentException)
         {
+            store.Diagnostics.Record(DiagnosticEvent.PhotoError);
             return new(null, "The device could not save the image to the capture folder");
         }
         catch (OperationCanceledException) when (cancellation.IsCancellationRequested)
@@ -484,6 +545,8 @@ internal sealed class LiveCall
     private void VideoSent(int token)
     {
         if (!ready || videoSource == VideoSource.Off || token != cameraToken) return;
+        store.Diagnostics.Record(SharingScreen ? DiagnosticEvent.ScreenSent : DiagnosticEvent.CameraSent,
+            Stopwatch.GetElapsedTime(startedAt));
         if (enableVideoCue) output.Play(Cue.Enable);
         enableVideoCue = false;
         Changed?.Invoke();
@@ -491,6 +554,7 @@ internal sealed class LiveCall
 
     private void VideoFailed(VideoSource source)
     {
+        store.Diagnostics.Record(source == VideoSource.Screen ? DiagnosticEvent.ScreenError : DiagnosticEvent.CameraError);
         StopVideo();
         videoSource = VideoSource.Off;
         VideoError = source == VideoSource.Screen ? "screen_share_error" : "camera_error";
@@ -504,7 +568,7 @@ internal sealed class LiveCall
         if (body.Length == 0) return;
         var line = new TranscriptLine(gemini, body)
         {
-            Provider = gemini && settings.UsesOpenAi ? OpenAiLiveProtocol.Provider : null
+            Provider = gemini && Provider != "gemini" ? Provider : null
         };
         if (positions[speaker] == -1)
         {
@@ -517,8 +581,11 @@ internal sealed class LiveCall
 
     private void TranscriptUpdated()
     {
-        dirty = true;
-        if (!saveTimer.IsEnabled) saveTimer.Start();
+        if (Conversation.KeepHistory)
+        {
+            dirty = true;
+            if (!saveTimer.IsEnabled) saveTimer.Start();
+        }
         TranscriptChanged?.Invoke();
     }
 
@@ -532,7 +599,7 @@ internal sealed class LiveCall
     private void SaveTranscript()
     {
         saveTimer.Stop();
-        if (!dirty) return;
+        if (!Conversation.KeepHistory || !dirty) return;
         try
         {
             Conversation = Conversation with { Updated = DateTimeOffset.Now };
@@ -541,6 +608,7 @@ internal sealed class LiveCall
         }
         catch (Exception ex) when (LocalStore.IsStorageError(ex))
         {
+            store.Diagnostics.Record(DiagnosticEvent.HistoryError);
             SavingFailed?.Invoke();
         }
     }
@@ -553,6 +621,18 @@ internal sealed class LiveCall
             ended = true;
             output.Interrupt();
         }
+        store.Diagnostics.Record(status switch
+        {
+            "call_ended" => DiagnosticEvent.Ended,
+            "call_closed" => DiagnosticEvent.Disconnected,
+            "call_network_error" => DiagnosticEvent.NetworkError,
+            "call_quota_error" => DiagnosticEvent.QuotaError,
+            "call_api_error" => DiagnosticEvent.ApiError,
+            "call_audio_error" => DiagnosticEvent.AudioError,
+            "call_timeout" => DiagnosticEvent.Timeout,
+            "openai_runtime_required" => DiagnosticEvent.RuntimeMissing,
+            _ => DiagnosticEvent.OtherError
+        }, Stopwatch.GetElapsedTime(startedAt));
         lifetime.Cancel();
         output.Failed -= OnOutputFailed;
         StopMicrophone();

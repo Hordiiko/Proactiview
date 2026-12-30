@@ -14,10 +14,13 @@ import android.hardware.camera2.CameraCharacteristics;
 import android.hardware.camera2.CameraDevice;
 import android.hardware.camera2.CameraManager;
 import android.hardware.camera2.CaptureRequest;
+import android.hardware.camera2.params.OutputConfiguration;
+import android.hardware.camera2.params.SessionConfiguration;
 import android.hardware.camera2.params.StreamConfigurationMap;
 import android.hardware.display.DisplayManager;
 import android.media.Image;
 import android.media.ImageReader;
+import android.os.Build;
 import android.os.Handler;
 import android.os.HandlerThread;
 import android.os.Looper;
@@ -128,7 +131,13 @@ final class CameraFeed {
             }
             device = opened;
             try {
-                opened.createCaptureSession(Collections.singletonList(images.getSurface()), sessionCallback, main);
+                Surface output = images.getSurface();
+                if (Build.VERSION.SDK_INT >= 28) {
+                    opened.createCaptureSession(new SessionConfiguration(SessionConfiguration.SESSION_REGULAR,
+                            Collections.singletonList(new OutputConfiguration(output)), main::post, sessionCallback));
+                } else {
+                    createOreoSession(opened, output);
+                }
             } catch (CameraAccessException | RuntimeException error) {
                 fail();
             }
@@ -146,6 +155,12 @@ final class CameraFeed {
             fail();
         }
     };
+
+    // Android 8.0 i 8.1 nie mają jeszcze SessionConfiguration.
+    @SuppressWarnings("deprecation")
+    private void createOreoSession(CameraDevice opened, Surface output) throws CameraAccessException {
+        opened.createCaptureSession(Collections.singletonList(output), sessionCallback, main);
+    }
 
     private final CameraCaptureSession.StateCallback sessionCallback =
             new CameraCaptureSession.StateCallback() {

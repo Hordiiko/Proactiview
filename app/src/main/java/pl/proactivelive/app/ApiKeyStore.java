@@ -30,10 +30,15 @@ final class ApiKeyStore {
     }
 
     ApiKeyStore(Context context, boolean openAi) {
+        this(context, openAi ? "openai" : "gemini");
+    }
+
+    ApiKeyStore(Context context, String provider) {
         preferences = context.getSharedPreferences("private_settings", Context.MODE_PRIVATE);
-        alias = openAi ? "openai_api_key" : "gemini_api_key";
-        valueField = openAi ? "openai_ciphertext" : "ciphertext";
-        ivField = openAi ? "openai_iv" : "iv";
+        alias = provider + "_api_key";
+        String prefix = provider.equals("gemini") ? "" : provider + "_";
+        valueField = prefix + "ciphertext";
+        ivField = prefix + "iv";
     }
 
     SharedPreferences preferences() {

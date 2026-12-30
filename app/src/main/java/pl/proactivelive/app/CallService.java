@@ -36,6 +36,7 @@ public final class CallService extends Service implements ActiveCall.Listener {
     private ActiveCall call;
     private ActiveCall.Listener observer;
     private ShakeGesture shake;
+    private boolean stopShakeAfterResume;
     private boolean saveScheduled;
     private boolean projecting;
 
@@ -43,7 +44,10 @@ public final class CallService extends Service implements ActiveCall.Listener {
     public void onCreate() {
         super.onCreate();
         shake = new ShakeGesture(this, () -> {
-            if (call != null) call.toggleMediaPause();
+            if (call == null) return;
+            if (call.outsideCallTab()) {
+                if (observer != null) observer.onTabGesture();
+            } else call.toggleMediaPause();
         });
     }
 
@@ -70,7 +74,7 @@ public final class CallService extends Service implements ActiveCall.Listener {
         if (observer == listener) observer = null;
     }
 
-    ActiveCall begin(ActiveCall.Model model, ActiveCall.Model alternative, String instruction, boolean echoProtection,
+    ActiveCall begin(java.util.List<ActiveCall.Model> models, boolean echoProtection, boolean keepHistory,
                      HistoryStore.Conversation conversation, List<HistoryStore.Entry> entries) {
         if (call != null) return call;
         boolean microphone = hasPermission(Manifest.permission.RECORD_AUDIO);
@@ -83,8 +87,8 @@ public final class CallService extends Service implements ActiveCall.Listener {
             stopSelf();
             return null;
         }
-        call = new ActiveCall(this, ((ProactiviewApp) getApplication()).captures, instruction, model, alternative,
-                echoProtection, microphone, camera, conversation, entries, this);
+        call = new ActiveCall(this, ((ProactiviewApp) getApplication()).captures, models,
+                echoProtection, microphone, camera || glassesEnabled(), keepHistory, conversation, entries, this);
         call.start();
         return call;
     }
@@ -124,6 +128,10 @@ public final class CallService extends Service implements ActiveCall.Listener {
         return checkSelfPermission(permission) == PackageManager.PERMISSION_GRANTED;
     }
 
+    boolean glassesEnabled() {
+        return Build.VERSION.SDK_INT >= 29 && RayBan.enabled(this);
+    }
+
     boolean refreshMediaTypes() {
         if (call == null) return false;
         try {
@@ -157,6 +165,7 @@ public final class CallService extends Service implements ActiveCall.Listener {
         if (Build.VERSION.SDK_INT >= 29) {
             int types = ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK;
             if (projecting) types |= ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PROJECTION;
+            if (glassesEnabled()) types |= ServiceInfo.FOREGROUND_SERVICE_TYPE_CONNECTED_DEVICE;
             if (Build.VERSION.SDK_INT >= 30) {
                 if (microphone) types |= ServiceInfo.FOREGROUND_SERVICE_TYPE_MICROPHONE;
                 if (camera) types |= ServiceInfo.FOREGROUND_SERVICE_TYPE_CAMERA;
@@ -171,9 +180,25 @@ public final class CallService extends Service implements ActiveCall.Listener {
         return shake.start(sensitivity);
     }
 
+    void updateShake(boolean enabled, ShakeGesture.Sensitivity sensitivity) {
+        if (call == null) return;
+        stopShakeAfterResume = !enabled && call.manuallyPaused();
+        shake.stop();
+        if (enabled || stopShakeAfterResume) shake.start(sensitivity);
+    }
+
     @Override
     public void onStateChanged() {
+        if (stopShakeAfterResume && call != null && !call.isMediaPaused()) {
+            stopShakeAfterResume = false;
+            shake.stop();
+        }
         if (observer != null) observer.onStateChanged();
+    }
+
+    @Override
+    public void onModelSwitched(String id, int cause, String code) {
+        if (observer != null) observer.onModelSwitched(id, cause, code);
     }
 
     @Override
@@ -183,7 +208,7 @@ public final class CallService extends Service implements ActiveCall.Listener {
 
     @Override
     public void onTranscriptChanged() {
-        if (!saveScheduled) {
+        if (call != null && call.keepsHistory() && !saveScheduled) {
             saveScheduled = true;
             main.postDelayed(saveTranscript, 650);
         }
@@ -191,7 +216,7 @@ public final class CallService extends Service implements ActiveCall.Listener {
     }
 
     private void persist(ActiveCall source) {
-        if (source == null) return;
+        if (source == null || !source.keepsHistory()) return;
         List<HistoryStore.Entry> changes = source.takeChanges();
         if (changes.isEmpty()) return;
         ProactiviewApp app = (ProactiviewApp) getApplication();
@@ -199,6 +224,7 @@ public final class CallService extends Service implements ActiveCall.Listener {
             try {
                 app.history.save(source.id, source.startedAt, changes);
             } catch (RuntimeException error) {
+                app.record(DiagnosticLog.Event.HISTORY_ERROR);
                 main.post(() -> {
                     if (observer != null && (call == null || call == source)) {
                         observer.onMediaNotice(R.string.history_error);
@@ -223,6 +249,7 @@ public final class CallService extends Service implements ActiveCall.Listener {
 
     private boolean closeCall() {
         if (call == null) return false;
+        stopShakeAfterResume = false;
         shake.stop();
         main.removeCallbacks(saveTranscript);
         saveScheduled = false;

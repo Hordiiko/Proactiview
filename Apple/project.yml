@@ -7,16 +7,22 @@ options:
 settings:
   base:
     SWIFT_VERSION: 5.10
-    MARKETING_VERSION: "5.1"
-    CURRENT_PROJECT_VERSION: 4
+    MARKETING_VERSION: "5.3.4"
+    CURRENT_PROJECT_VERSION: 9
+    PROACTIVIEW_RELEASE_BUILD: "$(CURRENT_PROJECT_VERSION)"
     CODE_SIGN_STYLE: Automatic
     ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+
+packages:
+  MetaWearables:
+    url: https://github.com/meta/meta-wearables-dat-ios.git
+    exactVersion: '1.2.0'
 
 targets:
   Proactiview-iOS:
     type: application
     platform: iOS
-    deploymentTarget: "17.0"
+    deploymentTarget: "17.2"
     sources:
       - Sources
       - path: Resources
@@ -28,14 +34,33 @@ targets:
         CFBundleDisplayName: Proactiview
         CFBundleShortVersionString: "$(MARKETING_VERSION)"
         CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        ProactiviewReleaseBuild: "$(PROACTIVIEW_RELEASE_BUILD)"
         ITSAppUsesNonExemptEncryption: false
         UILaunchScreen: {}
-        NSMicrophoneUsageDescription: Proactiview używa mikrofonu do rozmów głosowych z Gemini lub GPT.
-        NSCameraUsageDescription: Proactiview używa kamery, aby Gemini lub GPT mogły opisywać otoczenie.
+        NSMicrophoneUsageDescription: Proactiview używa mikrofonu do rozmów głosowych z modelem.
+        NSCameraUsageDescription: Proactiview używa kamery, aby model mógł opisać Twoje otoczenie.
         NSPhotoLibraryAddUsageDescription: Proactiview zapisuje zdjęcia wykonane podczas rozmowy w albumie Proactiview.
         NSPhotoLibraryUsageDescription: Proactiview odczytuje zapisane zdjęcia z rozmów, aby pokazać je w aplikacji.
-        UIBackgroundModes:
-          - audio
+        NSBluetoothAlwaysUsageDescription: Bluetooth łączy Proactiview z okularami Ray-Ban Meta.
+        NSLocalNetworkUsageDescription: Sieć lokalna umożliwia odbiór obrazu z okularów.
+        NSBonjourServices: ["_bonjour._tcp"]
+        MWDAT:
+          AppLinkURLScheme: "https://proactiview.github.io/meta/return"
+          MetaAppID: "$(META_APP_ID)"
+          ClientToken: "$(META_CLIENT_TOKEN)"
+          TeamID: "$(DEVELOPMENT_TEAM)"
+          Analytics: { OptOut: true }
+          CrashReporting: { OptOut: true }
+        UISupportedExternalAccessoryProtocols: [com.meta.ar.wearable]
+        UIBackgroundModes: [audio, bluetooth-central, bluetooth-peripheral, external-accessory]
+        CFBundleURLTypes:
+          - CFBundleURLName: pl.proactivelive.app.start
+            CFBundleURLSchemes:
+              - "$(PROACTIVIEW_URL_SCHEME)"
+        UIApplicationShortcutItems:
+          - UIApplicationShortcutItemType: pl.proactivelive.app.start-conversation
+            UIApplicationShortcutItemIconSymbolName: waveform
+            UIApplicationShortcutItemTitle: START_CONVERSATION
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
           - UIInterfaceOrientationPortraitUpsideDown
@@ -53,13 +78,59 @@ targets:
         DEVELOPMENT_TEAM: 24746SFK95
         TARGETED_DEVICE_FAMILY: "1,2"
         SUPPORTS_MACCATALYST: NO
+        PROACTIVIEW_URL_SCHEME: proactiview
       configs:
         Debug:
           PRODUCT_BUNDLE_IDENTIFIER: pl.proactivelive.app.debug
+          PROACTIVIEW_URL_SCHEME: proactiview-debug
+        Release:
+          CODE_SIGN_STYLE: Manual
+          CODE_SIGN_IDENTITY: Apple Distribution
+          PROVISIONING_PROFILE_SPECIFIER: "$(IOS_APP_PROFILE_NAME)"
+          CODE_SIGN_ENTITLEMENTS: Supporting/Meta.entitlements
+    configFiles:
+      Release: Supporting/Meta.xcconfig
+    dependencies:
+      - package: MetaWearables
+        product: MWDATCore
+      - package: MetaWearables
+        product: MWDATCamera
+      - target: ProactiviewWidget
+        embed: true
     scheme:
       testTargets:
         - Proactiview-iOSTests
         - Proactiview-iOSUITests
+
+  ProactiviewWidget:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "17.2"
+    sources:
+      - Widget
+      - path: WidgetResources
+    info:
+      path: Supporting/Widget-Info.plist
+      properties:
+        CFBundleDisplayName: Proactiview
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: pl.proactivelive.app.widget
+        PRODUCT_NAME: ProactiviewWidget
+        DEVELOPMENT_TEAM: 24746SFK95
+        SKIP_INSTALL: YES
+        APPLICATION_EXTENSION_API_ONLY: YES
+      configs:
+        Debug:
+          PRODUCT_BUNDLE_IDENTIFIER: pl.proactivelive.app.debug.widget
+        Release:
+          CODE_SIGN_STYLE: Manual
+          CODE_SIGN_IDENTITY: Apple Distribution
+          PROVISIONING_PROFILE_SPECIFIER: "$(IOS_WIDGET_PROFILE_NAME)"
 
   Proactiview-macOS:
     type: application
@@ -76,22 +147,31 @@ targets:
         CFBundleDisplayName: Proactiview
         CFBundleShortVersionString: "$(MARKETING_VERSION)"
         CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        ProactiviewReleaseBuild: "$(PROACTIVIEW_RELEASE_BUILD)"
         LSApplicationCategoryType: public.app-category.utilities
         ITSAppUsesNonExemptEncryption: false
-        NSMicrophoneUsageDescription: Proactiview używa mikrofonu do rozmów głosowych z Gemini lub GPT.
-        NSCameraUsageDescription: Proactiview używa kamery, aby Gemini lub GPT mogły opisywać otoczenie.
-        NSScreenCaptureUsageDescription: Proactiview udostępnia ekran wybranemu modelowi, aby pomagać w obsłudze aplikacji i opisywać widoczne elementy.
+        NSMicrophoneUsageDescription: Proactiview używa mikrofonu do rozmów głosowych z modelem.
+        NSCameraUsageDescription: Proactiview używa kamery, aby model mógł opisać Twoje otoczenie.
+        NSScreenCaptureUsageDescription: Proactiview udostępnia ekran modelowi, aby opisywać widoczne elementy.
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: pl.proactivelive.app
         PRODUCT_NAME: Proactiview
+        DEVELOPMENT_TEAM: 24746SFK95
         CODE_SIGN_ENTITLEMENTS: Supporting/Proactiview-macOS.entitlements
+        # Skróty App Intents są kompilowane wyłącznie w aplikacji na iOS.
+        LM_SKIP_METADATA_EXTRACTION: YES
+      configs:
+        Release:
+          CODE_SIGN_STYLE: Manual
+          CODE_SIGN_IDENTITY: Apple Distribution
+          PROVISIONING_PROFILE_SPECIFIER: "$(MAC_APP_PROFILE_NAME)"
     scheme: {}
 
   Proactiview-iOSTests:
     type: bundle.unit-test
     platform: iOS
-    deploymentTarget: "17.0"
+    deploymentTarget: "17.2"
     hostApplication: Proactiview-iOS
     sources:
       - Tests
@@ -102,13 +182,15 @@ targets:
         GENERATE_INFOPLIST_FILE: YES
         DEVELOPMENT_TEAM: 24746SFK95
         PRODUCT_BUNDLE_IDENTIFIER: pl.proactivelive.app.tests
+        # Testy korzystają ze skrótów aplikacji i nie definiują własnych.
+        LM_SKIP_METADATA_EXTRACTION: YES
         TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Proactiview.app/Proactiview"
         BUNDLE_LOADER: "$(TEST_HOST)"
 
   Proactiview-iOSUITests:
     type: bundle.ui-testing
     platform: iOS
-    deploymentTarget: "17.0"
+    deploymentTarget: "17.2"
     sources:
       - UITests
     dependencies:
@@ -118,4 +200,5 @@ targets:
         GENERATE_INFOPLIST_FILE: YES
         DEVELOPMENT_TEAM: 24746SFK95
         PRODUCT_BUNDLE_IDENTIFIER: pl.proactivelive.app.uitests
+        LM_SKIP_METADATA_EXTRACTION: YES
         TEST_TARGET_NAME: Proactiview-iOS
