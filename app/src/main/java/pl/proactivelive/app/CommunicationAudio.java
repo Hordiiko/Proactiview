@@ -10,6 +10,8 @@ import android.os.Build;
 import android.os.Handler;
 import android.os.Looper;
 
+import java.util.function.Consumer;
+
 final class CommunicationAudio extends AudioDeviceCallback {
     private final AudioManager audio;
     private boolean closed;
@@ -24,15 +26,16 @@ final class CommunicationAudio extends AudioDeviceCallback {
     private boolean interruptionReported;
 
     @SuppressWarnings("deprecation")
-    CommunicationAudio(Context context, Runnable interrupted, Runnable resumed) {
+    CommunicationAudio(Context context, Runnable interrupted, Runnable resumed, Consumer<Boolean> duck) {
         audio = context.getSystemService(AudioManager.class);
         this.interrupted = interrupted;
         this.resumed = resumed;
         AudioManager.OnAudioFocusChangeListener focusListener = change -> {
-            if (change == AudioManager.AUDIOFOCUS_GAIN) setFocusInterrupted(false);
-            else if (change == AudioManager.AUDIOFOCUS_LOSS
-                    || change == AudioManager.AUDIOFOCUS_LOSS_TRANSIENT
-                    || change == AudioManager.AUDIOFOCUS_LOSS_TRANSIENT_CAN_DUCK) setFocusInterrupted(true);
+            if (closed) return;
+            if (change == AudioManager.AUDIOFOCUS_LOSS_TRANSIENT_CAN_DUCK) duck.accept(true);
+            else if (change == AudioManager.AUDIOFOCUS_GAIN) duck.accept(false);
+            focusInterrupted = nextFocusInterrupted(focusInterrupted, change);
+            updateInterruption();
         };
         AudioAttributes attributes = new AudioAttributes.Builder()
                 .setUsage(AudioAttributes.USAGE_VOICE_COMMUNICATION)
@@ -41,7 +44,6 @@ final class CommunicationAudio extends AudioDeviceCallback {
         focusRequest = new AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN_TRANSIENT)
                 .setAudioAttributes(attributes)
                 .setOnAudioFocusChangeListener(focusListener)
-                .setWillPauseWhenDucked(true)
                 .build();
         audio.requestAudioFocus(focusRequest);
         if (Build.VERSION.SDK_INT < 31) previousSpeakerphone = audio.isSpeakerphoneOn();
@@ -54,9 +56,14 @@ final class CommunicationAudio extends AudioDeviceCallback {
         audio.registerAudioDeviceCallback(this, new Handler(Looper.getMainLooper()));
     }
 
-    private void setFocusInterrupted(boolean value) {
-        focusInterrupted = value;
-        updateInterruption();
+    static boolean nextFocusInterrupted(boolean previous, int change) {
+        // TalkBack może poprosić o ściszenie w trakcie komunikatu o pauzie.
+        // Taki sygnał nie kończy wypowiedzi ani nie cofa trwającej przerwy.
+        return switch (change) {
+            case AudioManager.AUDIOFOCUS_LOSS, AudioManager.AUDIOFOCUS_LOSS_TRANSIENT -> true;
+            case AudioManager.AUDIOFOCUS_GAIN -> false;
+            default -> previous;
+        };
     }
 
     private void onAudioModeChanged(int mode) {

@@ -843,7 +843,10 @@ final class ActiveCall implements GeminiLive.Listener {
         if (speaker == null) {
             audioRoute = new CommunicationAudio(context,
                     () -> main.post(this::pauseForPhoneCall),
-                    () -> main.post(this::resumeAfterPhoneCall));
+                    () -> main.post(this::resumeAfterPhoneCall),
+                    duck -> main.post(() -> {
+                        if (!closed && speaker != null) speaker.setDucked(duck);
+                    }));
             speaker = new CallAudio.Speaker(() -> main.post(() -> {
                 if (closed) return;
                 playbackReady = true;

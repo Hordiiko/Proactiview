@@ -232,6 +232,12 @@ final class CallAudio {
             return SystemClock.elapsedRealtime() < echoUntil;
         }
 
+        void setDucked(boolean ducked) {
+            worker.post(() -> {
+                if (!closed && track != null) track.setVolume(ducked ? 0.5f : 1f);
+            });
+        }
+
         void pause() {
             worker.post(() -> {
                 if (closed || paused) return;
