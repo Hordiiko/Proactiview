@@ -1,3 +1,3 @@
-Gemini Live Duplex lepiej obsługuje polecenia głosowe. Powiedz „Zakończ rozmowę” lub „Zrób zdjęcie”. Na Androidzie oraz iOS możesz też powiedzieć „Włącz latarkę” lub „Wyłącz latarkę”.
-Potrząśnij telefonem, aby wstrzymać rozmowę. Asystent dokończy wypowiedź i zamilknie do kolejnego potrząśnięcia.
-W ustawieniach możesz dodać do menu i działań czytnika ekranu mikrofon, kamerę, zmianę aparatu, transkrypcję i zakończenie rozmowy.
+W ustawieniach włącz „Pokazuj zakładki podczas rozmowy”. Przejście do historii, pomocy lub ustawień wstrzymuje rozmowę. Powrót na stronę główną ją wznawia. Ręczna pauza pozostaje włączona.
+
+Z TalkBack potrząśnij telefonem podczas odpowiedzi. Mikrofon, kamera i latarka powinny wyłączyć się od razu. Asystent dokończy wypowiedź i zamilknie. Potrząśnij ponownie, aby przywrócić poprzedni stan. W Gemini Live Duplex sprawdź też wznowienie po rozmowie telefonicznej.

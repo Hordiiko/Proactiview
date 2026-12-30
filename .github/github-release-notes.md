@@ -1,4 +1,24 @@
-## Proactiview 5.3.4 build 7
+## Proactiview 5.3.4 build 8
+
+### Changes since build 7
+
+- On Android, iPhone, iPad and Mac, turn on “Show tabs during a conversation” in Settings to use Conversation history, Help and contact or Settings during a call. Tabs are hidden by default. Switching away from Home pauses the microphone, video and assistant. Returning to Home resumes the conversation unless another pause is still active. Your mute and camera choices are preserved.
+- Changing the active model’s voice, instructions or search settings opens a new model session on return. The app uses the available transcript for context and keeps the conversation’s history preference. An idle connection can still time out.
+- On Android, TalkBack can briefly lower the assistant’s volume without cutting off the current reply when you shake to pause. A second shake restores the previous microphone, camera and flashlight states.
+- On iPhone and iPad, Shortcuts offers “Start conversation”, “Shortcut 1” and “Shortcut 2” without asking for a number. The new “Shortcuts and widget” guide in Settings and Help and contact shows current assignments and explains the widget and Back Tap on supported iPhones. Existing shortcuts still work.
+- On iPhone and iPad, the rear camera starts by default when permitted. Its startup state is visible and a request to turn it off while connecting is respected. Show live transcript comes before More conversation controls. VoiceOver retains the familiar camera announcements. Audio session changes no longer block the interface.
+- Updated Android build tools and expanded automated checks for accessibility, audio interruptions, shortcuts and switching tabs. The Windows packages use the new build number and updated release notes.
+
+### Zmiany od kompilacji 7
+
+- Na Androidzie, iPhonie, iPadzie i Macu włącz w ustawieniach „Pokazuj zakładki podczas rozmowy”, aby skorzystać z historii, pomocy lub ustawień w trakcie połączenia. Domyślnie zakładki są ukryte. Zmiana zakładki wstrzymuje mikrofon, obraz i asystenta. Powrót na stronę główną wznawia rozmowę, o ile nie trwa inna przerwa. Aplikacja pamięta stan mikrofonu i kamery.
+- Po zmianie głosu, instrukcji lub wyszukiwania używanego modelu aplikacja przy powrocie otwiera nową sesję. Korzysta z dostępnej transkrypcji i zachowuje wybór zapisywania rozmowy. Dostawca może rozłączyć długo nieużywaną sesję.
+- Na Androidzie po potrząśnięciu TalkBack może chwilowo ściszyć odpowiedź, a asystent dokończy wypowiedź. Kolejne potrząśnięcie przywraca poprzedni stan mikrofonu, kamery i latarki.
+- Na iPhonie i iPadzie w aplikacji Skróty czekają „Rozpocznij rozmowę”, „Skrót 1” i „Skrót 2”. Poradnik „Skróty i widżet” w ustawieniach oraz pomocy pokazuje przypisane funkcje i opisuje dodawanie widżetu. Na obsługiwanych iPhone’ach wyjaśnia też stuknięcie w tył. Wcześniejsze skróty nadal działają.
+- Na iPhonie i iPadzie tylny aparat domyślnie włącza się po przyznaniu dostępu. Można go wyłączyć już podczas łączenia. Widać stan uruchamiania kamery. Przycisk transkrypcji znajduje się przed dodatkowymi opcjami. Zachowano znane komunikaty VoiceOver o kamerze i poprawiono płynność interfejsu przy zmianach stanu dźwięku.
+- Zaktualizowano narzędzia Androida i rozszerzono testy dostępności, przerw w odtwarzaniu, skrótów i zakładek. Pakiety dla Windows otrzymały nowy numer kompilacji i opis zmian.
+
+### Build 7
 
 ### Conversation controls
 

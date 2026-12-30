@@ -1,3 +1,3 @@
-Gemini Live Duplex now handles spoken commands more reliably. Try saying “End conversation” or “Take a photo”. On Android and iOS, you can also say “Turn on the flashlight” or “Turn off the flashlight”.
-Shake to pause the conversation. The assistant finishes its current reply and stays quiet until you shake again.
-Add microphone, camera, camera switching, live transcript and end conversation to the menu and screen reader actions in Settings.
+In Settings, turn on “Show tabs during a conversation”. Switching to history, help or settings pauses the conversation. Returning to Home resumes it. A manual pause stays in effect.
+
+With TalkBack on, shake the phone during a reply. The microphone, camera and flashlight should turn off immediately. The assistant should finish speaking and stay quiet. Shake again to restore the previous state. In Gemini Live Duplex, check that audio resumes after a phone call.

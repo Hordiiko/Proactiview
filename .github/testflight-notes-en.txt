@@ -1,24 +1,24 @@
 Proactiview 5.3.4 for iPhone, iPad and Mac
 
-Camera and call controls
-On iPhone or iPad, start a conversation with camera access granted. The rear camera should start automatically. Try turning the camera off while connecting and check that it stays off.
-Show live transcript now comes before More conversation controls. In Settings, add microphone, camera, camera switching, live transcript and end conversation to the menu or VoiceOver actions. These actions are unassigned by default.
-In Gemini Live Duplex, try “Turn on the flashlight”, “Turn off the flashlight”, “Take a photo” and “End conversation”. Shake the phone during a reply. The assistant should finish speaking and stay quiet until you shake again.
+Tabs during a conversation
+Tabs are hidden by default. In Settings, turn on “Show tabs during a conversation”. Start a conversation and switch to history, help or settings. The microphone, video and assistant should pause. Return to Home. Check that the conversation resumes and that a muted microphone stays muted. A manual pause should stay in effect.
+Change the current model’s voice while away from Home. Check the new voice and conversation context when you return. Changing the voice, instructions or search settings opens a new model session using the available transcript for context.
 
-Thanks to Guliwer777 for implementing WebRTC for Gemini Live Duplex and support for Ray-Ban Meta glasses on iOS.
-On iPhone, try Gemini Live Duplex with the camera on and off. Check mute, reconnecting and resuming after a phone call. If you have a Meta beta invitation, pair the glasses in Meta AI, connect in Settings and allow the glasses camera. Check the switch to the glasses and the return to the phone camera when the stream stops.
+Shortcuts on iPhone and iPad
+In Settings or “Help and contact”, open “Shortcuts and widget”. Check your assignments, then open the Shortcuts app. Choose “Start conversation”. During the conversation, try “Shortcut 1” and “Shortcut 2”. They should run their assigned actions without asking for a number. Try your existing shortcut, the widget and the Back Tap instructions on iPhone.
 
-Start a conversation without saving
-On iPhone or iPad, touch and hold “Start conversation” and choose “Start a conversation without saving”. With VoiceOver, use the action on the same button. On Mac, open the button’s context menu. Switch models during the conversation, then disconnect. Check that the conversation stays out of your history and that the next conversation you start normally is saved. Check that the new conversation starts without the previous conversation or its search context.
+Camera and audio
+On iPhone or iPad, grant camera access. Check that the rear camera starts and listen to the VoiceOver announcements. Turn the camera off while connecting. It should stay off. Turn it on and switch cameras several times. The label should name the camera you will switch to.
+On iPhone, turn on the flashlight and shake the phone during a reply. The microphone, video and flashlight should stop immediately. The assistant should finish speaking and stay quiet. Shake again and check that the previous settings return. Repeat with the flashlight off.
+If you receive a phone call, check that the assistant stays quiet during the call and can hear you again afterward. Check the video too. Try switching tabs quickly and disconnecting. The app should remain responsive.
 
-Model and camera
-The first item on the conversation screen says “You’re talking to” followed by the current model’s name. Check what VoiceOver reads before and after switching models. On iPhone and iPad, turn on the camera. Use the single camera control to switch between the front and rear cameras. Its label should tell you which camera you’ll switch to. Try tapping it several times in quick succession.
+Controls and accessibility
+Check that VoiceOver reads “You’re talking to” followed by the current model’s name before and after a model change. “Show live transcript” should come before “More conversation controls”. In Settings, add the microphone, camera, camera switch, transcript or end conversation command to the menu and VoiceOver actions. These commands are unassigned by default.
 
-Report a problem
-In “Help and contact”, choose “Report a problem”. On Mac as well as on iPhone and iPad, check that you can type immediately and that “Continue to email” becomes available only after you enter a description. Turn off “Include technical logs” and check that the draft contains only your description, with no settings or logs. Try again with the switch on. On Mac, the logs should be attached as a text file. On iPhone and iPad, short reports appear in the email body and longer reports open the share sheet. If preparing a report fails, your description should stay in the form. Cancel the form and reopen it. The description should be empty and the switch should be on again. There’s no need to send the email.
+Gemini Live Duplex and glasses
+On iPhone, try a conversation with and without video, muting and reconnecting. Say “Turn on the flashlight”, “Turn off the flashlight”, “Take a photo” or “End conversation”. If you have Meta beta access, connect Ray-Ban Meta glasses and check that video returns to the phone camera when the glasses stream stops. Thanks to Guliwer777 for WebRTC in Gemini Live Duplex and support for the glasses on iOS.
 
-Technical logs
-The app keeps up to 24 hours of events on your device, up to 1 MB. The date appears once per UTC day. Times show whole seconds. Older entries should use the new format and stay in order. Check that the report shows selected settings and changes to the model, microphone and camera. It should distinguish whether echo protection is enabled from when it actually blocks microphone audio. Logs should contain no API keys, conversation content, photos or recordings.
-
-Navigation and accessibility
-In “Help and contact”, check the version, build number and credits. Use VoiceOver to move through all four tabs, including “Conversation history”. Check that you can identify the selected tab and read the full labels. Rename a saved conversation after using Duplex. On Mac, close the window and reopen the app. For the full list of changes across platforms, open “What’s new”.
+History and reporting problems
+Touch and hold “Start conversation” or use its VoiceOver action. On Mac, open the context menu. Choose “Start a conversation without saving”. Switch models and disconnect. Check that the conversation stays out of history and that the next regular conversation is saved. On Mac, close the window and reopen the app.
+In “Help and contact”, choose “Report a problem”. Enter a description and try “Continue to email” with “Include technical logs” both on and off. With logs off, the draft should contain only your description. You don’t need to send it. Logs should contain no API keys or conversation content.
+For the full list of changes, open “What’s new”.
