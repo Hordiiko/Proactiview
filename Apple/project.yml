@@ -182,6 +182,8 @@ targets:
         GENERATE_INFOPLIST_FILE: YES
         DEVELOPMENT_TEAM: 24746SFK95
         PRODUCT_BUNDLE_IDENTIFIER: pl.proactivelive.app.tests
+        # Testy korzystają ze skrótów aplikacji i nie definiują własnych.
+        LM_SKIP_METADATA_EXTRACTION: YES
         TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Proactiview.app/Proactiview"
         BUNDLE_LOADER: "$(TEST_HOST)"
 
@@ -198,4 +200,5 @@ targets:
         GENERATE_INFOPLIST_FILE: YES
         DEVELOPMENT_TEAM: 24746SFK95
         PRODUCT_BUNDLE_IDENTIFIER: pl.proactivelive.app.uitests
+        LM_SKIP_METADATA_EXTRACTION: YES
         TEST_TARGET_NAME: Proactiview-iOS

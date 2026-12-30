@@ -492,8 +492,7 @@ final class AppModel: ObservableObject {
         previewingVoiceID = id
         defer {
             if voicePreviewGeneration == generation {
-                previewingVoiceID = nil
-                voicePreviewPlayer = nil
+                stopVoicePreview()
             }
         }
         do {
@@ -507,15 +506,14 @@ final class AppModel: ObservableObject {
                 data = try await GeminiVoiceService.preview(voice: voice, apiKey: key, sampleText: sample)
             }
             guard voicePreviewGeneration == generation else { return }
-            let player = try AVAudioPlayer(data: data)
 #if os(iOS)
             // Podczas rozmowy próbka korzysta z istniejącej sesji z mikrofonem.
             if !isCallActive {
-                let session = AVAudioSession.sharedInstance()
-                try session.setCategory(.playback, mode: .spokenAudio, options: [.duckOthers])
-                try session.setActive(true)
+                try await audio.session.activate(.preview)
             }
 #endif
+            guard voicePreviewGeneration == generation, !Task.isCancelled else { return }
+            let player = try AVAudioPlayer(data: data)
             voicePreviewPlayer = player
             player.prepareToPlay()
             let started = player.play()
@@ -524,7 +522,7 @@ final class AppModel: ObservableObject {
                 try await Task.sleep(for: .milliseconds(100))
             }
         } catch {
-            guard voicePreviewGeneration == generation else { return }
+            guard voicePreviewGeneration == generation, !Task.isCancelled else { return }
             log.record(.voiceError)
             presentedError = L("settings.voice_preview_error")
         }
@@ -535,6 +533,9 @@ final class AppModel: ObservableObject {
         voicePreviewPlayer?.stop()
         voicePreviewPlayer = nil
         previewingVoiceID = nil
+#if os(iOS)
+        audio.session.release(.preview)
+#endif
     }
 
     func toggleFavorite(_ id: UUID) async {
@@ -712,6 +713,11 @@ final class AppModel: ObservableObject {
                 useDuplex: activeProvider == "duplex"
             )
             log.record(configuration.allowGoogleSearch ? .searchOn : .searchOff)
+#if os(iOS)
+            // WebKit sam zarządza dźwiękiem. Nie może go wyłączyć spóźniona operacja po próbce.
+            await audio.session.waitForRelease()
+            guard callID == id else { return false }
+#endif
             try await transport.connect(apiKey: key, configuration: configuration, suspended: isMediaSuspended)
             return true
         } catch {
@@ -775,8 +781,9 @@ final class AppModel: ObservableObject {
         callState = .connecting
         if !automatic { eventTask?.cancel() }
         eventTask = nil
-        audio.stop()
         stopVideoSources()
+        await audio.stop()
+        guard callID == id else { return }
         isCameraEnabled = false
         isLightEnabled = false
         restoreScreenOnConnect = isScreenSharing || restoreScreenAfterPause || restoreScreenOnConnect
@@ -804,8 +811,9 @@ final class AppModel: ObservableObject {
         let id = UUID()
         callID = id
         eventTask = nil
-        audio.stop()
         stopVideoSources()
+        await audio.stop()
+        guard callID == id else { return }
         isCameraEnabled = false
         isLightEnabled = false
         await transport.close()
@@ -827,17 +835,21 @@ final class AppModel: ObservableObject {
         refreshAfterConnect = false
         resetInterruptions()
         resetShake()
-        callID = UUID()
+        let id = UUID()
+        callID = id
         restoreScreenOnConnect = false
         let wasConnected = callState == .connected || callState == .reconnecting
         eventTask?.cancel()
         eventTask = nil
-        audio.stop()
+        stopVoicePreview()
         stopVideoSources()
+        await audio.stop()
+        guard callID == id else { return }
         #if os(macOS) || os(iOS)
         await screenCapture.stop()
         #endif
         await transport.close()
+        guard callID == id else { return }
         activeTranscriptSpeaker = nil
         preConnectionResponseAudio.removeAll(keepingCapacity: true)
         callState = .ended
@@ -1359,8 +1371,10 @@ final class AppModel: ObservableObject {
     private func handle(_ event: GeminiLiveTransport.Event) async {
         switch event {
         case .connected:
+            let connection = callID
             if isMediaSuspended { await transport.suspendMedia() }
             if isShakePaused { await transport.setReplyPaused(true) }
+            guard connection == callID, !Task.isCancelled else { return }
             if usesDuplex && sessionReady && callState == .reconnecting {
                 callState = .connected
                 return
@@ -1402,13 +1416,14 @@ final class AppModel: ObservableObject {
                     // Zapobiega to konfliktowi sesji audio z AVAudioEngine.
                     if isMicrophoneEnabled && !isMediaSuspended { await transport.sendAudio(Data([0])) }
                 } else {
-                    try startAudioCapture()
+                    try await startAudioCapture()
                     updateAudioCapture()
                 }
                 #else
-                try startAudioCapture()
+                try await startAudioCapture()
                 updateAudioCapture()
                 #endif
+                guard connection == callID, !Task.isCancelled else { return }
                 if isMediaSuspended {
                     callState = .connected
                     connectionCuePlayed = true
@@ -1431,6 +1446,7 @@ final class AppModel: ObservableObject {
                     connectionCuePlayed = true
                 }
             } catch {
+                guard connection == callID, !Task.isCancelled else { return }
                 await finishWithError(error)
                 return
             }
@@ -1651,8 +1667,11 @@ final class AppModel: ObservableObject {
             }
             diagnostic("sesja zakończona")
             log.record(.disconnected)
-            audio.stop()
+            let connection = callID
+            stopVoicePreview()
             stopVideoSources()
+            await audio.stop()
+            guard callID == connection else { return }
             #if os(macOS) || os(iOS)
             await screenCapture.stop()
             #endif
@@ -1722,10 +1741,13 @@ final class AppModel: ObservableObject {
         restoringModelAfterFailedSwitch = false
         let shouldPlayDisconnect = connectionCuePlayed
         callSounds.cancelPendingConnectionCue()
+        let connection = callID
         eventTask?.cancel()
         eventTask = nil
-        audio.stop()
+        stopVoicePreview()
         stopVideoSources()
+        await audio.stop()
+        guard callID == connection else { return }
         #if os(macOS) || os(iOS)
         await screenCapture.stop()
         #endif
@@ -1775,7 +1797,7 @@ final class AppModel: ObservableObject {
         catch { log.record(.historyError); presentedError = error.localizedDescription }
     }
 
-    private func startAudioCapture() throws {
+    private func startAudioCapture() async throws {
         microphoneTechnicalState = "Uruchamianie mikrofonu"
         responsePlaybackActive = false
         let session = callID
@@ -1786,12 +1808,13 @@ final class AppModel: ObservableObject {
                 self.updateAudioCapture()
             }
         }
-        try audio.start(captureEnabled: isMicrophoneEnabled && !isShakePaused && !isMediaSuspended) { [transport] pcm in
+        try await audio.start(captureEnabled: isMicrophoneEnabled && !isShakePaused && !isMediaSuspended) { [transport] pcm in
             Task { await transport.sendAudio(pcm) }
         } diagnosticHandler: { [weak self] message in
             Task { @MainActor in
-                self?.diagnostic(message)
-                self?.microphoneTechnicalState = message
+                guard let self, self.callID == session else { return }
+                self.diagnostic(message)
+                self.microphoneTechnicalState = message
             }
         }
     }

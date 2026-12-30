@@ -1,8 +1,118 @@
+import AVFoundation
 import XCTest
 import WebKit
 @testable import Proactiview
 
 final class LiveMediaTests: XCTestCase {
+    private actor AudioOperations {
+        private(set) var changes: [IOSAudioSession.Mode?] = []
+        func record(_ mode: IOSAudioSession.Mode?) { changes.append(mode) }
+    }
+
+    @MainActor
+    func testZakonczenieBezSesjiLubPoProbceNieWylaczaDzwiekuRozmowy() async throws {
+        let calls = AudioOperations()
+        let session = IOSAudioSession { mode in await calls.record(mode) }
+        session.release(.conversation)
+        await session.waitForRelease()
+        try await session.activate(.conversation)
+        session.release(.preview)
+        do {
+            try await session.activate(.preview)
+            XCTFail("Próbka nie może przejąć sesji rozmowy")
+        } catch is CancellationError {}
+        session.release(.conversation)
+        session.release(.conversation)
+        await session.waitForRelease()
+        let changes = await calls.changes
+        XCTAssertEqual(changes, [.conversation, nil])
+    }
+
+    @MainActor
+    func testOpoznionaProbkaNieWylaczaNastepnejRozmowy() async throws {
+        let calls = AudioOperations()
+        let started = expectation(description: "Rozpoczęto aktywowanie próbki")
+        let gate = AsyncStream<Void>.makeStream()
+        let session = IOSAudioSession { mode in
+            await calls.record(mode)
+            if mode == .preview {
+                started.fulfill()
+                for await _ in gate.stream { break }
+            }
+        }
+        let preview = Task { try await session.activate(.preview) }
+        await fulfillment(of: [started], timeout: 3)
+        session.release(.preview)
+        let conversation = Task { try await session.activate(.conversation) }
+        await Task.yield()
+        let waiting = await calls.changes
+        gate.continuation.finish()
+        XCTAssertEqual(waiting, [.preview])
+        do {
+            try await preview.value
+            XCTFail("Nieaktualna próbka nie może rozpocząć odtwarzania")
+        } catch is CancellationError {}
+        try await conversation.value
+        session.release(.preview)
+        session.release(.conversation)
+        await session.waitForRelease()
+        let changes = await calls.changes
+        XCTAssertEqual(changes, [.preview, nil, .conversation, nil])
+    }
+
+    @MainActor
+    func testPoOdmowieAktywacjiMoznaPonowicBezZbednejDezaktywacji() async throws {
+        let calls = AudioOperations()
+        let session = IOSAudioSession { mode in
+            await calls.record(mode)
+            if mode == .preview { throw LiveAudioError.microphoneUnavailable }
+        }
+        do {
+            try await session.activate(.preview)
+            XCTFail("Oczekiwano odmowy aktywacji")
+        } catch LiveAudioError.microphoneUnavailable {}
+        session.release(.preview)
+        try await session.activate(.conversation)
+        session.release(.conversation)
+        await session.waitForRelease()
+        let changes = await calls.changes
+        XCTAssertEqual(changes, [.preview, .conversation, nil])
+    }
+
+    @MainActor
+    func testSesjaProbkiDzialaPonowniePoZwolnieniu() async throws {
+        let session = IOSAudioSession()
+        for _ in 0..<2 {
+            try await session.activate(.preview)
+            XCTAssertEqual(AVAudioSession.sharedInstance().category, .playback)
+            session.release(.preview)
+            await session.waitForRelease()
+        }
+    }
+
+    #if !targetEnvironment(simulator)
+    @MainActor
+    func testPonowneUruchomienieMikrofonuNaUrzadzeniu() async throws {
+        try XCTSkipUnless(AVAudioApplication.shared.recordPermission == .granted,
+                          "Próba wymaga udzielonej wcześniej zgody na mikrofon.")
+        let audio = LiveAudioEngine()
+        for _ in 0..<2 {
+            let received = expectation(description: "Dane mikrofonu bez zapisu i wysyłania")
+            received.assertForOverFulfill = false
+            do {
+                try await audio.start { data in
+                    if !data.isEmpty { received.fulfill() }
+                }
+                await fulfillment(of: [received], timeout: 6)
+            } catch {
+                await audio.stop()
+                throw error
+            }
+            await audio.stop()
+        }
+    }
+    #endif
+
     @MainActor
     func testKontynuowanejRozmowyNieMoznaUsunacPodczasPauzy() async {
         let model = AppModel()
