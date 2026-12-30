@@ -193,7 +193,7 @@
     <string name="tips">Uso nisqamanta yuyaychaykuna</string>
     <string name="speaker_gemini">Qatina</string>
     <string name="duplex_shared">Gemini 4 Live nisqapa churanankunata llamk’achiy</string>
-    <string name="rayban_title">Ray-Ban Meta lentes</string>
+    <string name="rayban_title">Meta ñawichakunawan tinkiyta wakichiy</string>
     <string name="rayban_instructions">Lentesniykikunata Meta AI nisqapi tupachiy. Kaypi tinkiy hinaspa lentes cámaraman yaykuyta saqiy. Video llamada kachkaptin, Proactiview lentesman tikran mayk\'aq siq\'i mana kuyusqachu. Sichus siq’i chinkapun chayqa, chay app kutiyta atinman telefono cámaraman ñawpaqpi kachkaspa sichus yaykuyta saqirqanki.</string>
     <string name="rayban_connect">Meta nisqawan tinkiy</string>
     <string name="rayban_disconnect">Meta nisqamanta t’aqanakuy</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Rimanakushaspa tablata rikuchiy</string>
     <string name="show_call_tabs_info">Huk tablaman riptikiqa rimanakuy kikinmanta ratulla sayan. Qallariy rap’iman kutiptikiqa rimanakuy qatillan.</string>
     <string name="call_state_paused">Rimanakuyqa huk ratulla sayasqa</string>
+    <string name="call_resume">Rimanakuyta qatipay</string>
+    <string name="call_pause">Rimanakuyta ratulla sayachiy</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

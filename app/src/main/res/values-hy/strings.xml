@@ -193,7 +193,7 @@
     <string name="tips">Օգտագործման խորհուրդներ</string>
     <string name="speaker_gemini">Մոդել</string>
     <string name="duplex_shared">Օգտագործել Gemini 4 Live-ի կարգավորումները</string>
-    <string name="rayban_title">Ray-Ban Meta ակնոցներ</string>
+    <string name="rayban_title">Meta ակնոցի հետ կապի կարգավորում</string>
     <string name="rayban_instructions">Միացրեք ձեր ակնոցները Meta AI-ում: Միացեք այստեղ և թույլ տվեք մուտք գործել ակնոցի տեսախցիկ: Տեսազանգի ժամանակ Proactiview-ն անցնում է ակնոցի, երբ նկարը կայուն է: Եթե ​​նկարը կորչում է, հավելվածը կարող է վերադառնալ հեռախոսի տեսախցիկ՝ առաջին պլանում լինելով, եթե թույլ եք տալիս մուտք գործել:</string>
     <string name="rayban_connect">Միացեք Meta-ին</string>
     <string name="rayban_disconnect">Անջատեք Meta-ից</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Զրույցի ընթացքում ցուցադրել ներդիրները</string>
     <string name="show_call_tabs_info">Այլ ներդիր անցնելիս զրույցն ինքնաբերաբար դադարեցվում է։ Գլխավոր էջ վերադառնալիս այն շարունակվում է։</string>
     <string name="call_state_paused">Զրույցը ժամանակավորապես դադարեցված է</string>
+    <string name="call_resume">Շարունակել զրույցը</string>
+    <string name="call_pause">Դադարեցնել զրույցը ժամանակավորապես</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s – %2$s</string>
 </resources>

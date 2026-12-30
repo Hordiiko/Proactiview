@@ -193,7 +193,7 @@
     <string name="tips">Anwendungstipps</string>
     <string name="speaker_gemini">Modell</string>
     <string name="duplex_shared">Einstellungen von Gemini 4 Live verwenden</string>
-    <string name="rayban_title">Ray-Ban Meta-Brille</string>
+    <string name="rayban_title">Verbindung zur Meta-Brille einrichten</string>
     <string name="rayban_instructions">Koppeln Sie Ihre Brille in Meta AI. Hier verbinden und Zugriff auf die Brillenkamera erlauben. Während eines Videoanrufs schaltet Proactiview auf die Brille um, wenn das Bild stabil ist. Wenn das Bild verloren geht, kann die App im Vordergrund zur Telefonkamera zurückkehren, sofern Sie den Zugriff erlaubt haben.</string>
     <string name="rayban_connect">Mit Meta verbinden</string>
     <string name="rayban_disconnect">Trennen Sie die Verbindung zu Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Tabs während des Gesprächs anzeigen</string>
     <string name="show_call_tabs_info">Beim Wechsel zu einem anderen Tab wird das Gespräch automatisch angehalten. Es wird fortgesetzt, wenn du zur Startseite zurückkehrst.</string>
     <string name="call_state_paused">Gespräch pausiert</string>
+    <string name="call_resume">Gespräch fortsetzen</string>
+    <string name="call_pause">Gespräch pausieren</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

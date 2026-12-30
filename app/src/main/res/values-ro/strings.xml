@@ -193,7 +193,7 @@
     <string name="tips">Sfaturi de utilizare</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Folosește setările Gemini 4 Live</string>
-    <string name="rayban_title">Ochelari Ray-Ban Meta</string>
+    <string name="rayban_title">Configurarea conexiunii cu ochelarii Meta</string>
     <string name="rayban_instructions">Împerechează-ți ochelarii în Meta AI. Conectați-vă aici și permiteți accesul la camera pentru ochelari. În timpul unui apel video, Proactiview trece la ochelari atunci când imaginea este stabilă. Dacă imaginea este pierdută, aplicația poate reveni la camera telefonului în prim-plan dacă ați permis accesul.</string>
     <string name="rayban_connect">Conectați-vă la Meta</string>
     <string name="rayban_disconnect">Deconectați-vă de la Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Afișează filele în timpul conversației</string>
     <string name="show_call_tabs_info">Când treci la altă filă, conversația se întrerupe automat. Se reia când revii la pagina principală.</string>
     <string name="call_state_paused">Conversație întreruptă temporar</string>
+    <string name="call_resume">Reia conversația</string>
+    <string name="call_pause">Întrerupe temporar conversația</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

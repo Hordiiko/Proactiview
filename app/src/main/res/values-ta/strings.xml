@@ -193,7 +193,7 @@
     <string name="tips">பயன்பாட்டு குறிப்புகள்</string>
     <string name="speaker_gemini">மாதிரி</string>
     <string name="duplex_shared">Gemini 4 Live அமைப்புகளைப் பயன்படுத்து</string>
-    <string name="rayban_title">ரே-பான் மெட்டா கண்ணாடிகள்</string>
+    <string name="rayban_title">Meta கண்ணாடிகளுடனான இணைப்பை அமைக்கவும்</string>
     <string name="rayban_instructions">Meta AI இல் உங்கள் கண்ணாடிகளை இணைக்கவும். இங்கே இணைத்து கண்ணாடி கேமராவை அணுக அனுமதிக்கவும். வீடியோ அழைப்பின் போது, ​​படம் நிலையாக இருக்கும்போது Proactiview கண்ணாடிகளுக்கு மாறுகிறது. படம் தொலைந்து விட்டால், நீங்கள் அணுகலை அனுமதித்தால், முன்புறத்தில் இருக்கும் போது ஆப்ஸ் ஃபோன் கேமராவிற்குத் திரும்பும்.</string>
     <string name="rayban_connect">மெட்டாவுடன் இணைக்கவும்</string>
     <string name="rayban_disconnect">மெட்டாவிலிருந்து துண்டிக்கவும்</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">உரையாடலின்போது தாவல்களைக் காட்டு</string>
     <string name="show_call_tabs_info">வேறொரு தாவலுக்கு மாறும்போது உரையாடல் தானாக இடைநிறுத்தப்படும். முகப்புப் பக்கத்திற்குத் திரும்பும்போது உரையாடல் தொடரும்.</string>
     <string name="call_state_paused">உரையாடல் இடைநிறுத்தப்பட்டுள்ளது</string>
+    <string name="call_resume">உரையாடலைத் தொடரவும்</string>
+    <string name="call_pause">உரையாடலை இடைநிறுத்தவும்</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

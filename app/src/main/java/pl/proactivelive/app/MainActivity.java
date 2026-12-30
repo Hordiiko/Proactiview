@@ -42,6 +42,7 @@ import android.util.DisplayMetrics;
 import android.view.Gravity;
 import android.view.KeyEvent;
 import android.view.View;
+import android.view.ViewGroup;
 import android.view.ViewConfiguration;
 import android.view.Window;
 import android.view.WindowInsets;
@@ -66,6 +67,8 @@ import android.widget.Toolbar;
 import android.window.OnBackInvokedDispatcher;
 
 import androidx.core.view.WindowCompat;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.AccessibilityActionCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 import java.io.File;
@@ -262,6 +265,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private boolean leavingSettings;
     private boolean settingsKeySaveFailed;
     private Dialog voicePicker;
+    private ListView voiceChoices;
     private boolean visible;
     private boolean destroyed;
     private boolean pendingShortcut;
@@ -333,6 +337,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                             conversationId, state.getLong("pendingConversationDate"), null, null, false);
                 }
                 showSettings(state.getBoolean("startAfterKey"), 0);
+                if (state.getBoolean("glassesOpen")) main.post(this::showGlasses);
                 return;
             }
             if (Screen.MODEL_SETTINGS.name().equals(savedScreen) || Screen.MODEL_ORDER.name().equals(savedScreen)) {
@@ -403,7 +408,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     @Override
     protected void onPostResume() {
         super.onPostResume();
-        if (screen == Screen.SETTINGS && glassesStatus != null) refreshGlasses();
+        if (glassesDialog != null) refreshGlasses();
         applyScreenConsent();
         if (callPermissionsReady) connect();
         processShortcut();
@@ -441,6 +446,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         state.putString("screen", screen.name());
         state.putBoolean("outsideCallTab", call != null && call.outsideCallTab() && screen != Screen.CALL);
         state.putBoolean("startAfterKey", startAfterKey);
+        state.putBoolean("glassesOpen", glassesDialog != null);
         state.putBoolean("pendingWithoutHistory", pendingWithoutHistory);
         state.putBoolean("favoritesOnly", favoritesOnly);
         state.putBoolean("automaticReleaseNotes", automaticReleaseNotes);
@@ -572,6 +578,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     @Override
     protected void onDestroy() {
         destroyed = true;
+        if (glassesDialog != null) glassesDialog.dismiss();
         if (voicePicker != null) voicePicker.dismiss();
         if (callControlsMenu != null) callControlsMenu.dismiss();
         if (messageComposer != null) messageComposer.dismiss();
@@ -971,7 +978,10 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
         add(content, button(R.string.model_configuration, ButtonStyle.SECONDARY,
                 this::showModelSettings), 8);
-        if (Build.VERSION.SDK_INT >= 29 && RayBan.available()) addGlassesSettings();
+        if (Build.VERSION.SDK_INT >= 29 && RayBan.available()) {
+            glassesSettings = button(R.string.rayban_title, ButtonStyle.SECONDARY, this::showGlasses);
+            add(content, glassesSettings, 8);
+        }
 
         if (continueToCall) {
             add(content, button(R.string.start_call, ButtonStyle.PRIMARY, () -> leaveSettings(true)), 8);
@@ -1022,7 +1032,9 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         sensitivity.check(levels.get(shakeSensitivity().ordinal()).getId());
         sensitivity.setOnCheckedChangeListener((group, checked) -> {
             int level = group.indexOfChild(group.findViewById(checked));
-            if (level >= 0) preferences.edit().putInt(SHAKE_SENSITIVITY, level).apply();
+            if (level < 0) return;
+            preferences.edit().putInt(SHAKE_SENSITIVITY, level).apply();
+            if (callService != null) callService.updateShake(shakeEnabled.isChecked(), shakeSensitivity());
         });
         sensitivity.setVisibility(View.GONE);
         Button sensitivityButton = button(R.string.shake_sensitivity, ButtonStyle.SECONDARY, null);
@@ -1036,6 +1048,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         add(content, sensitivity, 0);
         shakeEnabled.setOnCheckedChangeListener((view, enabled) -> {
             preferences.edit().putBoolean(SHAKE_ENABLED, enabled).apply();
+            if (callService != null) callService.updateShake(enabled, shakeSensitivity());
             sensitivityButton.setEnabled(enabled);
             levels.forEach(level -> level.setEnabled(enabled));
             if (!enabled) {
@@ -1064,32 +1077,79 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
     }
 
+    private Dialog glassesDialog;
+    private Button glassesSettings;
+    private TextView glassesNotice;
     private TextView glassesStatus;
     private Button glassesConnection;
     private Button glassesPermission;
     private final Runnable refreshGlassesStatus = this::refreshGlasses;
 
-    private void addGlassesSettings() {
-        add(content, label(R.string.rayban_title, 18), 16);
-        add(content, label(R.string.rayban_instructions, 15), 4);
+    private void showGlasses() {
+        if (destroyed || screen != Screen.SETTINGS || glassesDialog != null || glassesSettings == null
+                || Build.VERSION.SDK_INT < 29 || !RayBan.available()) return;
+        // Zachowaj pod spodem ustawienia z bieżącym przewinięciem i fokusem TalkBacka.
+        Dialog dialog = new Dialog(this, R.style.AppTheme);
+        glassesDialog = dialog;
+        Button target = glassesSettings;
+        if (Build.VERSION.SDK_INT >= 34) target.setAccessibilityDelegate(new View.AccessibilityDelegate() {
+            @Override public void onInitializeAccessibilityNodeInfo(View host, AccessibilityNodeInfo info) {
+                super.onInitializeAccessibilityNodeInfo(host, info);
+                info.setRequestInitialAccessibilityFocus(true);
+            }
+        });
+        LinearLayout layout = column();
+        layout.setAccessibilityPaneTitle(getText(R.string.rayban_title));
+        addUpToolbar(layout, dialog::dismiss);
+        ScrollView viewport = new ScrollView(this);
+        layout.addView(viewport, new LinearLayout.LayoutParams(-1, 0, 1));
+        LinearLayout body = column();
+        body.setPadding(dp(20), dp(14), dp(20), dp(24));
+        viewport.addView(body, new ScrollView.LayoutParams(-1, -2));
+        View title = heading(R.string.rayban_title, 26);
+        glassesHeading = title;
+        if (call != null) addTabGesture(title);
+        add(body, title, 4);
+        glassesNotice = label(0, 16);
+        glassesNotice.setVisibility(View.GONE);
+        glassesNotice.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
+        add(body, glassesNotice, 0);
+        add(body, label(R.string.rayban_instructions, 15), 4);
         glassesStatus = label(R.string.rayban_disconnected, 15);
         glassesStatus.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
-        add(content, glassesStatus, 4);
+        add(body, glassesStatus, 4);
         glassesConnection = button(R.string.rayban_connect, ButtonStyle.SECONDARY, this::toggleGlasses);
-        add(content, glassesConnection, 4);
+        add(body, glassesConnection, 4);
         glassesPermission = button(R.string.rayban_allow, ButtonStyle.SECONDARY, () -> {
             if (Build.VERSION.SDK_INT >= 29 && !RayBan.requestCamera(this, META_CAMERA)) {
                 setNotice(R.string.rayban_failed);
             }
         });
-        add(content, glassesPermission, 4);
-        add(content, label(R.string.rayban_hint, 15), 4);
+        add(body, glassesPermission, 4);
+        add(body, label(R.string.rayban_hint, 15), 4);
+        dialog.setOnDismissListener(ignored -> {
+            if (glassesDialog != dialog) return;
+            main.removeCallbacks(refreshGlassesStatus);
+            glassesDialog = null;
+            glassesNotice = null;
+            glassesStatus = null;
+            glassesConnection = null;
+            glassesPermission = null;
+            glassesHeading = null;
+            if (target.isAttachedToWindow()) target.post(target::requestFocusFromTouch);
+        });
+        Window window = dialog.getWindow();
+        if (Build.VERSION.SDK_INT >= 30 && window != null) WindowCompat.setDecorFitsSystemWindows(window, false);
+        applyInsets(layout);
+        dialog.setContentView(layout);
+        dialog.show();
+        if (window != null) window.setLayout(-1, -1);
         refreshGlasses();
     }
 
     private void refreshGlasses() {
         main.removeCallbacks(refreshGlassesStatus);
-        if (screen != Screen.SETTINGS || glassesStatus == null || Build.VERSION.SDK_INT < 29) return;
+        if (glassesDialog == null || !glassesDialog.isShowing() || glassesStatus == null || Build.VERSION.SDK_INT < 29) return;
         int status = RayBan.status(this);
         boolean connected = status != R.string.rayban_disconnected;
         textIfChanged(glassesStatus, status);
@@ -1167,6 +1227,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         Runnable update = () -> custom.setVisibility(shared.isChecked() ? View.GONE : View.VISIBLE);
         shared.setOnCheckedChangeListener((view, checked) -> {
             preferences.edit().putBoolean(SHARED, checked).apply();
+            pauseForSearchChange(SHARED);
             update.run();
         });
         update.run();
@@ -1490,10 +1551,29 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         } catch (SecurityException ignored) { }
     }
 
+    private void pauseForSearchChange(String preference) {
+        if (call == null || !call.outsideCallTab()) return;
+        String current = searchPreference(call.modelId(), preferences.getBoolean(SHARED, true));
+        if (preference.equals(current) || (call.usesDuplex() && preference.equals(SHARED))) {
+            ++resumeRequest;
+            if (!call.isMediaPaused()) call.pauseForTab();
+        }
+    }
+
+    static String searchPreference(String provider, boolean shared) {
+        return switch (provider) {
+            case "openai" -> OPEN_AI_SEARCH;
+            case "duplex" -> shared ? ALLOW_GOOGLE_SEARCH : DUPLEX_SEARCH;
+            default -> ALLOW_GOOGLE_SEARCH;
+        };
+    }
+
     private void settingsSwitch(int title, String preference, boolean fallback, int top) {
         Switch option = settingsSwitch(title, preferences.getBoolean(preference, fallback), top);
-        option.setOnCheckedChangeListener((view, checked) ->
-                preferences.edit().putBoolean(preference, checked).apply());
+        option.setOnCheckedChangeListener((view, checked) -> {
+            preferences.edit().putBoolean(preference, checked).apply();
+            pauseForSearchChange(preference);
+        });
     }
 
     private Switch settingsSwitch(int title, boolean checked, int top) {
@@ -1817,7 +1897,17 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         header.setTitleTextColor(INK);
 
         ListView list = new ListView(this);
-        list.setAdapter(new ArrayAdapter<>(this, android.R.layout.simple_list_item_single_choice, choices));
+        voiceChoices = list;
+        list.setAdapter(new ArrayAdapter<>(this, android.R.layout.simple_list_item_single_choice, choices) {
+            @Override public View getView(int position, View recycled, ViewGroup parent) {
+                View row = super.getView(position, recycled, parent);
+                // ListView najpierw instaluje własne działania wyboru i przewijania.
+                if (call != null) row.post(() -> {
+                    if (row.isAttachedToWindow() && list == voiceChoices) addTabGesture(row);
+                });
+                return row;
+            }
+        });
         list.setChoiceMode(ListView.CHOICE_MODE_SINGLE);
         if (selected >= 0) list.setItemChecked(selected, true);
         // Keep the default voice reachable before locale-specific entries, including with TalkBack.
@@ -1828,10 +1918,13 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         stop.setEnabled(false);
         add(layout, stop, 0);
         list.setOnItemClickListener((parent, row, index, itemId) -> {
+            ++resumeRequest;
             String id = ids.get(index);
             setVoiceChoice(button, id, choices.get(index));
             preferences.edit().putString(duplex ? DUPLEX_VOICE : openAi ? OPEN_AI_VOICE : VOICE_PREFERENCE, id).apply();
             voicePreview.stop();
+            if (call != null && !call.isMediaPaused()) call.pauseForTab();
+            if (call != null && !call.canToggleInTab()) return;
             boolean useDemo = id.isEmpty() || (voices.isEmpty() && VOICE_DEMOS.contains(id));
             stop.setEnabled(true);
             voicePreview.play(id, key, getString(R.string.voice_sample_text), useDemo, openAi, message -> {
@@ -1840,7 +1933,10 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             });
         });
         picker.setOnDismissListener(dialog -> {
-            if (voicePicker == picker) voicePicker = null;
+            if (voicePicker == picker) {
+                voicePicker = null;
+                voiceChoices = null;
+            }
             voicePreview.stop();
         });
         Window window = picker.getWindow();
@@ -1924,19 +2020,21 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private List<ActiveCall.Model> readModels() throws java.security.GeneralSecurityException, IOException {
         List<ActiveCall.Model> models = new ArrayList<>();
         String prompt = getString(R.string.assistant_instruction);
+        boolean shared = preferences.getBoolean(SHARED, true);
         for (String id : modelOrder()) {
             String key = switch (id) {
                 case "openai" -> openAiKeys.read();
-                case "duplex" -> preferences.getBoolean(SHARED, true) ? keys.read() : duplexKeys.read();
+                case "duplex" -> shared ? keys.read() : duplexKeys.read();
                 default -> keys.read();
             };
             if (key == null || key.isEmpty()) continue;
-            boolean custom = id.equals("duplex") && !preferences.getBoolean(SHARED, true);
+            boolean custom = id.equals("duplex") && !shared;
+            boolean search = preferences.getBoolean(searchPreference(id, shared), true);
             models.add(switch (id) {
                 case "openai" -> new ActiveCall.Model(id, key, preferences.getString(OPEN_AI_VOICE, "marin"),
-                        preferences.getBoolean(OPEN_AI_SEARCH, true), preferences.getString(OPEN_AI_SYSTEM_INSTRUCTION, prompt));
+                        search, preferences.getString(OPEN_AI_SYSTEM_INSTRUCTION, prompt));
                 default -> new ActiveCall.Model(id, key, preferences.getString(custom ? DUPLEX_VOICE : VOICE_PREFERENCE, ""),
-                        preferences.getBoolean(custom ? DUPLEX_SEARCH : ALLOW_GOOGLE_SEARCH, true),
+                        search,
                         preferences.getString(custom ? DUPLEX_PROMPT : systemPromptKey(), prompt));
             });
         }
@@ -2097,25 +2195,39 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         pinActions(footer, false);
         onStateChanged();
         if (restoreCallTranscript || call.transcriptExpanded) toggleTranscript(false);
-        if (call.outsideCallTab()) {
-            ActiveCall source = call;
-            boolean echo = preferences.getBoolean(ECHO_PROTECTION_PREFERENCE, false);
-            if (source.visitedSettings) {
-                if (callService != null) callService.updateShake(
-                        preferences.getBoolean(SHAKE_ENABLED, true), shakeSensitivity());
-                // Odczyt w tej samej kolejce co zapisy kluczy. Zmiana zakładki
-                // unieważnia wynik, zanim interfejs mógłby wznowić media.
-                load(this::readModels, models -> {
-                    if (call != source) return;
-                    if (ActiveCall.indexOfModel(models, source.modelId()) < 0) setNotice(R.string.key_missing);
-                    source.returnToCall(models, echo);
-                }, () -> {
-                    if (call != source) return;
-                    setNotice(R.string.key_error);
-                    source.returnToCall(null, echo);
-                });
-            } else source.returnToCall(null, echo);
+        if (call.outsideCallTab()) resumeFromTab(false);
+    }
+
+    private int resumeRequest;
+
+    @Override public void onTabGesture() {
+        if (!visible || call == null || !call.canToggleInTab()) return;
+        if (call.isMediaPaused()) resumeFromTab(true);
+        else call.toggleMediaPause();
+    }
+
+    private void resumeFromTab(boolean stay) {
+        voicePreview.stop();
+        if (flushSettingsKey != null) flushSettingsKey.run();
+        ActiveCall source = call;
+        int request = ++resumeRequest;
+        boolean echo = preferences.getBoolean(ECHO_PROTECTION_PREFERENCE, false);
+        if (!source.visitedSettings) {
+            source.resumeFromTab(null, echo, stay);
+            return;
         }
+        // Ponowne uruchomienie czujnika w trakcie gestu skasowałoby ochronę
+        // przed wielokrotnym wykryciem. Zmiany czułości stosujemy przy wyborze.
+        // Ta sama kolejka co zapis kluczy. Nie przebudowujemy ekranu ani listy głosów.
+        load(this::readModels, models -> {
+            if (call != source || request != resumeRequest || (stay && !visible)) return;
+            if (ActiveCall.indexOfModel(models, source.modelId()) < 0) setNotice(R.string.key_missing);
+            source.resumeFromTab(models, echo, stay);
+        }, () -> {
+            if (call != source || request != resumeRequest || (stay && !visible)) return;
+            setNotice(R.string.key_error);
+            if (!stay) source.resumeFromTab(null, echo, false);
+        });
     }
 
     private List<CallOption> allCallOptions() {
@@ -2517,7 +2629,17 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
     @Override
     public void onStateChanged() {
-        if (call == null || screen != Screen.CALL) return;
+        if (call == null) return;
+        if (screen != Screen.CALL) {
+            if (!call.canToggleInTab()) voicePreview.stop();
+            updateHomeTab();
+            if (voiceChoices != null) {
+                for (int i = 0; i < voiceChoices.getChildCount(); i++) addTabGesture(voiceChoices.getChildAt(i));
+            }
+            if (tabHeading != null) addTabGesture(tabHeading);
+            if (glassesHeading != null) addTabGesture(glassesHeading);
+            return;
+        }
         boolean controlsEnabled = !call.isMediaPaused();
         microphoneButton.setEnabled(controlsEnabled);
         cameraButton.setEnabled(controlsEnabled);
@@ -3029,8 +3151,13 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     }
 
     private void screen(Screen destination, int title, boolean back) {
+        homeTab = null;
+        glassesSettings = null;
+        tabHeading = null;
+        if (glassesDialog != null) glassesDialog.dismiss();
+        main.removeCallbacks(refreshGlassesStatus);
         if (call != null && destination != Screen.CALL) {
-            call.pauseForTab();
+            if (!call.outsideCallTab() || tabFor(screen) != tabFor(destination)) call.pauseForTab();
             if (destination == Screen.SETTINGS || destination == Screen.MODEL_SETTINGS) call.visitedSettings = true;
         }
         if (reportEditor != null) reportEditor.dismiss();
@@ -3070,6 +3197,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         setContentView(page);
         if (destination != Screen.CALL) {
             View heading = destination == Screen.HOME ? homeHeading() : heading(title, 30);
+            tabHeading = heading;
+            if (call != null) addTabGesture(heading);
             LinearLayout.LayoutParams titleLayout = new LinearLayout.LayoutParams(-1, -2);
             titleLayout.topMargin = dp(4);
             titleLayout.bottomMargin = dp(12);
@@ -3084,9 +3213,49 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         add(content, notice, 0);
     }
 
+    private static Screen tabFor(Screen page) {
+        if (page == null) return Screen.HOME;
+        return switch (page) {
+            case MODEL_SETTINGS, MODEL_ORDER -> Screen.SETTINGS;
+            case CONVERSATION -> Screen.HISTORY;
+            case TIPS, WHATS_NEW -> Screen.HELP;
+            default -> page;
+        };
+    }
+
+    private View tabHeading;
+    private View glassesHeading;
+
+    private void addTabGesture(View view) {
+        int id = R.id.toggle_call_in_tab;
+        int label = call == null || !call.canToggleInTab() ? 0
+                : call.isMediaPaused() ? R.string.call_resume : R.string.call_pause;
+        if (view.getTag(id) instanceof Integer previous && previous == label) return;
+        view.setTag(id, label);
+        if (label == 0) {
+            ViewCompat.removeAccessibilityAction(view, id);
+            return;
+        }
+        ViewCompat.replaceAccessibilityAction(view, new AccessibilityActionCompat(id, getText(label)),
+                getText(label), (host, args) -> {
+                    if (!host.isAttachedToWindow() || call == null || !call.canToggleInTab()) return false;
+                    onTabGesture();
+                    return true;
+                });
+    }
+
+    private Button homeTab;
+    private void updateHomeTab() {
+        if (homeTab == null || call == null) return;
+        addTabGesture(homeTab);
+        boolean paused = call.isMediaPaused();
+        homeTab.setCompoundDrawablesWithIntrinsicBounds(0, paused ? android.R.drawable.ic_media_pause : R.drawable.tab_home, 0, 0);
+        if (Build.VERSION.SDK_INT >= 30) homeTab.setStateDescription(paused ? getText(R.string.call_state_paused) : null);
+        else homeTab.setContentDescription(getString(R.string.home_tab) + (paused ? ". " + getString(R.string.call_state_paused) : ""));
+    }
+
     private void addTab(LinearLayout tabs, int title, int icon, Screen destination, Runnable action) {
         boolean selected = screen == destination || (screen == Screen.CALL && destination == Screen.HOME);
-        boolean paused = destination == Screen.HOME && call != null && screen != Screen.CALL && call.outsideCallTab();
         Button tab = button(title, ButtonStyle.SECONDARY, () -> {
             if (!selected && !backupBusy && !leavingSettings) action.run();
         });
@@ -3096,16 +3265,16 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         tab.setMinWidth(0);
         tab.setMinHeight(dp(60));
         tab.setPadding(dp(2), dp(4), dp(2), dp(4));
-        tab.setCompoundDrawablesWithIntrinsicBounds(0, paused ? android.R.drawable.ic_media_pause : icon, 0, 0);
+        tab.setCompoundDrawablesWithIntrinsicBounds(0, icon, 0, 0);
         tab.setCompoundDrawablePadding(dp(3));
         tab.setTextSize(12);
         tab.setMinLines(2);
         tab.setMaxLines(2);
         tab.setAutoSizeTextTypeUniformWithConfiguration(9, 12, 1, android.util.TypedValue.COMPLEX_UNIT_SP);
         tab.setContentDescription(getText(title));
-        if (paused) {
-            if (Build.VERSION.SDK_INT >= 30) tab.setStateDescription(getText(R.string.call_state_paused));
-            else tab.setContentDescription(getString(title) + ". " + getString(R.string.call_state_paused));
+        if (destination == Screen.HOME && call != null && screen != Screen.CALL) {
+            homeTab = tab;
+            updateHomeTab();
         }
         LinearLayout cell = column();
         cell.addView(tab, new LinearLayout.LayoutParams(-1, -2));
@@ -3193,6 +3362,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     }
 
     private void setNotice(int message) {
+        TextView notice = glassesDialog != null && glassesDialog.isShowing() ? glassesNotice : this.notice;
         if (message == R.string.call_background_error) {
             ((ProactiviewApp) getApplication()).record(DiagnosticLog.Event.BACKGROUND_ERROR);
         } else if (message == R.string.key_error || message == R.string.key_missing) {

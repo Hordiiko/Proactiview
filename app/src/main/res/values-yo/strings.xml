@@ -193,7 +193,7 @@
     <string name="tips">Awọn imọran lilo</string>
     <string name="speaker_gemini">Awoṣe</string>
     <string name="duplex_shared">Lo àwọn ètò Gemini 4 Live</string>
-    <string name="rayban_title">Ray-Ban Meta gilaasi</string>
+    <string name="rayban_title">Ṣètò ìsopọ̀ pẹ̀lú dígí Meta</string>
     <string name="rayban_instructions">So awọn gilaasi rẹ pọ ni Meta AI. Sopọ si ibi ati gba iraye si kamẹra gilaasi. Lakoko ipe fidio, Proactiview yipada si awọn gilaasi nigbati aworan ba wa ni iduroṣinṣin. Ti aworan ba sọnu, ohun elo naa le pada si kamẹra foonu lakoko ti o wa ni iwaju ti o ba gba iwọle si.</string>
     <string name="rayban_connect">Sopọ si Meta</string>
     <string name="rayban_disconnect">Ge asopọ lati Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Fi àwọn táàbù hàn nígbà ìjíròrò</string>
     <string name="show_call_tabs_info">Tí o bá yí sí táàbù mìíràn, ìjíròrò náà á dúró fún ìgbà díẹ̀ fúnra rẹ̀. Yóò tẹ̀ síwájú tí o bá padà sí ojú ìwé àkọ́kọ́.</string>
     <string name="call_state_paused">A ti dá ìjíròrò dúró fún ìgbà díẹ̀</string>
+    <string name="call_resume">Tẹ̀ síwájú nínú ìjíròrò</string>
+    <string name="call_pause">Dá ìjíròrò dúró díẹ̀</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

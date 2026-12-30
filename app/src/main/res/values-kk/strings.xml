@@ -193,7 +193,7 @@
     <string name="tips">Қолдану бойынша кеңестер</string>
     <string name="speaker_gemini">Үлгі</string>
     <string name="duplex_shared">Gemini 4 Live параметрлерін пайдалану</string>
-    <string name="rayban_title">Ray-Ban Meta көзілдірігі</string>
+    <string name="rayban_title">Meta көзілдірігімен байланысты реттеу</string>
     <string name="rayban_instructions">Meta AI жүйесінде көзілдірікті жұптаңыз. Осы жерге қосылып, көзілдірік камерасына кіруге рұқсат беріңіз. Бейне қоңырау кезінде Proactiview сурет тұрақты болған кезде көзілдірікке ауысады. Егер сурет жоғалса, қол жеткізуге рұқсат етсеңіз, қолданба телефон камерасына алдыңғы планда тұрғанда оралуы мүмкін.</string>
     <string name="rayban_connect">Метаға қосылыңыз</string>
     <string name="rayban_disconnect">Метадан ажыратыңыз</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Сөйлесу кезінде қойындыларды көрсету</string>
     <string name="show_call_tabs_info">Басқа қойындыға ауысқанда әңгіме автоматты түрде кідіртіледі. Басты бетке оралғанда әңгіме жалғасады.</string>
     <string name="call_state_paused">Әңгіме уақытша тоқтатылды</string>
+    <string name="call_resume">Әңгімені жалғастыру</string>
+    <string name="call_pause">Әңгімені кідірту</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

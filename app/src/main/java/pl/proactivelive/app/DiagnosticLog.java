@@ -34,7 +34,8 @@ final class DiagnosticLog {
         HISTORY_ERROR, KEY_ERROR,
         ECHO_SETTING_ON, ECHO_SETTING_OFF, ECHO_CALL_ON, ECHO_CALL_OFF, ECHO_BYPASS_DUPLEX,
         ECHO_BLOCK_START, ECHO_BLOCK_END, SYSTEM_AEC_ON, SYSTEM_AEC_OFF, SYSTEM_AEC_UNAVAILABLE, SYSTEM_AEC_UNKNOWN,
-        MIC_ON, MIC_OFF, CAMERA_ON, CAMERA_OFF, CALL_SEARCH_ON, CALL_SEARCH_OFF
+        MIC_ON, MIC_OFF, CAMERA_ON, CAMERA_OFF, CALL_SEARCH_ON, CALL_SEARCH_OFF,
+        DUPLEX_PLAYBACK_PEAK_MS, DUPLEX_MIC_DURING_REPLY, DUPLEX_MIC_GAP_MS
     }
 
     // Odrębny stan dla każdego uruchomienia mikrofonu. Nie zapisujemy zdarzenia dla każdej paczki PCM.
@@ -104,7 +105,8 @@ final class DiagnosticLog {
 
     private static Row row(long time, Event event, long elapsed) {
         boolean measured = event == Event.CONNECTED_MS || event == Event.FIRST_AUDIO_AFTER_CONNECT_MS
-                || event == Event.INPUT_TRANSCRIPT_TO_AUDIO_MS;
+                || event == Event.INPUT_TRANSCRIPT_TO_AUDIO_MS || event == Event.DUPLEX_PLAYBACK_PEAK_MS
+                || event == Event.DUPLEX_MIC_GAP_MS;
         String duration = measured ? " " + Math.max(0, Math.min(MAX_AGE_MS, elapsed)) : "";
         Instant at = Instant.ofEpochMilli(time);
         return new Row(time, at.toString().substring(0, 10) + " UTC\n",

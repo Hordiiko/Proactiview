@@ -13,6 +13,7 @@ import java.util.LinkedHashMap;
 import java.util.Locale;
 import java.util.concurrent.TimeUnit;
 import java.util.function.Consumer;
+import java.util.function.LongSupplier;
 import java.util.regex.Pattern;
 
 import okhttp3.Call;
@@ -46,18 +47,23 @@ final class WebSearch {
             .followRedirects(false).callTimeout(25, TimeUnit.SECONDS).build();
     private static final Pattern SPEECH_SEPARATORS = Pattern.compile("[^\\p{L}\\p{M}\\p{N}]+");
     private final StringBuilder speech = new StringBuilder();
+    private final LongSupplier clock;
+    private static final long REQUEST_WINDOW_MS = 5_000;
     private long lastSpeech;
     private boolean used;
 
+    WebSearch() { this(SystemClock::elapsedRealtime); }
+    WebSearch(LongSupplier clock) { this.clock = clock; }
+
     void hear(String text) {
-        long now = SystemClock.elapsedRealtime();
-        if (now - lastSpeech > 5_000) reset();
+        long now = clock.getAsLong();
+        if (used || now - lastSpeech > REQUEST_WINDOW_MS) reset();
         lastSpeech = now;
         if (speech.length() <= 2_000) speech.append(text);
     }
 
     boolean authorize(String spokenRequest) {
-        if (used || SystemClock.elapsedRealtime() - lastSpeech > 5_000 || speech.length() > 2_000) return false;
+        if (used || clock.getAsLong() - lastSpeech > REQUEST_WINDOW_MS || speech.length() > 2_000) return false;
         String quotedWords = normalizeSpeech(spokenRequest);
         if (quotedWords.length() < 3 || !normalizeSpeech(speech.toString()).contains(quotedWords)) return false;
         used = true;

@@ -193,7 +193,7 @@
     <string name="tips">Tegtal ci jëfandikoo gi</string>
     <string name="speaker_gemini">Royuwaay</string>
     <string name="duplex_shared">Jëfandikoo tëralinu Gemini 4 Live</string>
-    <string name="rayban_title">Lunett Meta Ray-Ban</string>
+    <string name="rayban_title">Tabax jokkoo ak lunet yu Meta</string>
     <string name="rayban_instructions">boole say weer ci Meta AI. Konekteel fii nga may jëfandikoo kameraa lonet yi. Sooy woote wideo, Proactiview dafay soppi ci lonet yi su nataal bi stabilee. Sudee nataal bi réer na, app bi mën na dellusi ci kameraa telefon bi fekk mu nekk ci kanam sudee nangu nga ko dugg.</string>
     <string name="rayban_connect">Jokko ak Meta</string>
     <string name="rayban_disconnect">Taqaloo ak Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Wone koñ yi ci waxtaan wi</string>
     <string name="show_call_tabs_info">Boo jàllee ci beneen koñ, waxtaan wi day taxaw ab diir ci boppam. Dina wéy boo dellusee ci xëtu dalal bi.</string>
     <string name="call_state_paused">Waxtaan wi taxaw na ab yoon</string>
+    <string name="call_resume">Yegg waxtaan wi</string>
+    <string name="call_pause">Taxawal waxtaan wi ab diir</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

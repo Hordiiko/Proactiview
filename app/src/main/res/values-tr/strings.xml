@@ -193,7 +193,7 @@
     <string name="tips">Kullanım ipuçları</string>
     <string name="speaker_gemini">Modeli</string>
     <string name="duplex_shared">Gemini 4 Live ayarlarını kullan</string>
-    <string name="rayban_title">Ray-Ban Meta gözlük</string>
+    <string name="rayban_title">Meta gözlük bağlantısını ayarla</string>
     <string name="rayban_instructions">Gözlüklerinizi Meta AI\'da eşleştirin. Buraya bağlanın ve gözlük kamerasına erişime izin verin. Görüntülü arama sırasında Proactiview, görüntü sabit olduğunda gözlüğe geçiş yapar. Resim kaybolursa, erişime izin verdiyseniz uygulama ön plandayken telefon kamerasına geri dönebilir.</string>
     <string name="rayban_connect">Meta\'ya bağlanın</string>
     <string name="rayban_disconnect">Meta ile bağlantıyı kes</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Görüşme sırasında sekmeleri göster</string>
     <string name="show_call_tabs_info">Başka bir sekmeye geçtiğinizde görüşme otomatik olarak duraklatılır. Ana sayfaya döndüğünüzde devam eder.</string>
     <string name="call_state_paused">Görüşme duraklatıldı</string>
+    <string name="call_resume">Konuşmayı sürdür</string>
+    <string name="call_pause">Konuşmayı duraklat</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

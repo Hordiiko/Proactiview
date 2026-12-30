@@ -193,7 +193,7 @@
     <string name="tips">Kasutusnõuanded</string>
     <string name="speaker_gemini">Mudel</string>
     <string name="duplex_shared">Kasuta Gemini 4 Live’i seadeid</string>
-    <string name="rayban_title">Ray-Ban Meta prillid</string>
+    <string name="rayban_title">Meta prillide ühenduse seadistamine</string>
     <string name="rayban_instructions">Siduge oma prillid Meta AI-s. Ühendage siin ja lubage juurdepääs prillide kaamerale. Videokõne ajal lülitub Proactiview prillidele, kui pilt on stabiilne. Kui pilt kaob, võib rakendus naasta esiplaanil olles telefoni kaamerasse, kui lubasite juurdepääsu.</string>
     <string name="rayban_connect">Ühendage Metaga</string>
     <string name="rayban_disconnect">Katkestage ühendus Metaga</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Näita vestluse ajal vahekaarte</string>
     <string name="show_call_tabs_info">Teisele vahekaardile minnes peatub vestlus automaatselt. Avalehele naastes vestlus jätkub.</string>
     <string name="call_state_paused">Vestlus on peatatud</string>
+    <string name="call_resume">Jätka vestlust</string>
+    <string name="call_pause">Peata vestlus ajutiselt</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

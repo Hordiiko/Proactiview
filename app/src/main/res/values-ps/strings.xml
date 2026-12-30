@@ -193,7 +193,7 @@
     <string name="tips">د کارولو لارښوونې</string>
     <string name="speaker_gemini">ماډل</string>
     <string name="duplex_shared">د Gemini 4 Live امستنې وکاروئ</string>
-    <string name="rayban_title">د Ray-بان میټا شیشې</string>
+    <string name="rayban_title">له Meta عینکو سره د اړیکې تنظیم</string>
     <string name="rayban_instructions">خپل شیشې په میټا AI کې جوړه کړئ. دلته وصل شئ او د شیشې کیمرې ته د لاسرسي اجازه ورکړئ. د ویډیو کال په جریان کې ، پروایکټیو شیشې ته واړوي کله چې عکس مستحکم وي. که عکس ورک شوی وي ، نو ایپ کولی شي د تلیفون کیمرې ته بیرته راستون شي پداسې حال کې چې په مخکینۍ برخه کې که تاسو لاسرسي ته اجازه ورکړئ.</string>
     <string name="rayban_connect">میټا سره وصل کړئ</string>
     <string name="rayban_disconnect">له میټا څخه جلا کړئ</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">د خبرو پر مهال ټبونه وښیه</string>
     <string name="show_call_tabs_info">بل ټب ته په تګ سره خبرې په اوتومات ډول ځنډېږي. اصلي پاڼې ته په بېرته راتګ سره خبرې بیا پیلېږي.</string>
     <string name="call_state_paused">خبرې اترې لنډمهاله درول شوې دي</string>
+    <string name="call_resume">خبرې بیا پیل کړئ</string>
+    <string name="call_pause">خبرې لنډ مهال ودروئ</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s۔ %2$s</string>
 </resources>

@@ -44,11 +44,10 @@ public final class CallService extends Service implements ActiveCall.Listener {
     public void onCreate() {
         super.onCreate();
         shake = new ShakeGesture(this, () -> {
-            if (call != null) call.toggleMediaPause();
-            if (stopShakeAfterResume && call != null && !call.isMediaPaused()) {
-                stopShakeAfterResume = false;
-                shake.stop();
-            }
+            if (call == null) return;
+            if (call.outsideCallTab()) {
+                if (observer != null) observer.onTabGesture();
+            } else call.toggleMediaPause();
         });
     }
 
@@ -190,6 +189,10 @@ public final class CallService extends Service implements ActiveCall.Listener {
 
     @Override
     public void onStateChanged() {
+        if (stopShakeAfterResume && call != null && !call.isMediaPaused()) {
+            stopShakeAfterResume = false;
+            shake.stop();
+        }
         if (observer != null) observer.onStateChanged();
     }
 

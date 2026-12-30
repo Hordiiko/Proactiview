@@ -193,7 +193,7 @@
     <string name="tips">Savjeti za korištenje</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Koristi postavke za Gemini 4 Live</string>
-    <string name="rayban_title">Ray-Ban Meta naočare</string>
+    <string name="rayban_title">Postavljanje veze s Meta naočalama</string>
     <string name="rayban_instructions">Uparite naočare u Meta AI. Povežite se ovdje i dozvolite pristup kameri naočala. Tokom video poziva, Proactiview se prebacuje na naočare kada je slika stabilna. Ako se slika izgubi, aplikacija se može vratiti na kameru telefona dok je u prvom planu ako ste dozvolili pristup.</string>
     <string name="rayban_connect">Povežite se na Meta</string>
     <string name="rayban_disconnect">Prekinite vezu sa Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Prikaži kartice tokom razgovora</string>
     <string name="show_call_tabs_info">Prelaskom na drugu karticu razgovor se automatski pauzira. Nastavlja se kad se vratite na početnu stranicu.</string>
     <string name="call_state_paused">Razgovor je pauziran</string>
+    <string name="call_resume">Nastavi razgovor</string>
+    <string name="call_pause">Pauziraj razgovor</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

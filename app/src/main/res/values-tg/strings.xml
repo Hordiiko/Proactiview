@@ -193,7 +193,7 @@
     <string name="tips">Маслиҳатҳои истифода</string>
     <string name="speaker_gemini">Модели</string>
     <string name="duplex_shared">Танзимоти Gemini 4 Live-ро истифода баред</string>
-    <string name="rayban_title">Айнакҳои Meta Ray-Ban</string>
+    <string name="rayban_title">Танзими пайвастшавӣ бо айнаки Meta</string>
     <string name="rayban_instructions">Айнакҳои худро дар Meta AI ҷуфт кунед. Дар ин ҷо пайваст шавед ва дастрасӣ ба камераи айнакро иҷозат диҳед. Ҳангоми занги видеоӣ, Proactiview ба айнак мегузарад, вақте ки тасвир устувор аст. Агар тасвир гум шавад, агар шумо ба дастрасӣ иҷозат дода бошед, барнома метавонад ба камераи телефон баргардад.</string>
     <string name="rayban_connect">Ба Meta пайваст шавед</string>
     <string name="rayban_disconnect">Аз Meta ҷудо кунед</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Намоиши варақаҳо ҳангоми суҳбат</string>
     <string name="show_call_tabs_info">Ҳангоми гузариш ба варақаи дигар суҳбат худкор таваққуф мекунад. Вақте ки ба саҳифаи асосӣ бармегардед, суҳбат идома меёбад.</string>
     <string name="call_state_paused">Суҳбат муваққатан боздошта шуд</string>
+    <string name="call_resume">Суҳбатро идома диҳед</string>
+    <string name="call_pause">Суҳбатро муваққатан боздоред</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

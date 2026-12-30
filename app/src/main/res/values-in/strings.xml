@@ -193,7 +193,7 @@
     <string name="tips">Kiat penggunaan</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Gunakan setelan Gemini 4 Live</string>
-    <string name="rayban_title">Kacamata Ray-Ban Meta</string>
+    <string name="rayban_title">Siapkan koneksi ke kacamata Meta</string>
     <string name="rayban_instructions">Pasangkan kacamata Anda di Meta AI. Hubungkan di sini dan izinkan akses ke kamera kacamata. Selama panggilan video, Proactiview beralih ke kacamata saat gambar stabil. Jika gambar hilang, aplikasi dapat kembali ke kamera ponsel saat berada di latar depan jika Anda mengizinkan akses.</string>
     <string name="rayban_connect">Hubungkan ke Meta</string>
     <string name="rayban_disconnect">Putuskan sambungan dari Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Tampilkan tab selama percakapan</string>
     <string name="show_call_tabs_info">Percakapan otomatis dijeda saat Anda beralih ke tab lain. Percakapan dilanjutkan saat Anda kembali ke Beranda.</string>
     <string name="call_state_paused">Percakapan dijeda</string>
+    <string name="call_resume">Lanjutkan percakapan</string>
+    <string name="call_pause">Jeda percakapan</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

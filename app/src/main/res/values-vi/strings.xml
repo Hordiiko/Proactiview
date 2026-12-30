@@ -193,7 +193,7 @@
     <string name="tips">Mẹo sử dụng</string>
     <string name="speaker_gemini">Người mẫu</string>
     <string name="duplex_shared">Dùng cài đặt của Gemini 4 Live</string>
-    <string name="rayban_title">Kính Ray-Ban Meta</string>
+    <string name="rayban_title">Thiết lập kết nối với kính Meta</string>
     <string name="rayban_instructions">Ghép nối kính của bạn trong Meta AI. Kết nối tại đây và cho phép truy cập vào camera kính. Trong cuộc gọi điện video, Proactivview chuyển sang đeo kính khi hình ảnh ổn định. Nếu hình ảnh bị mất, ứng dụng có thể quay lại camera điện thoại khi ở nền trước nếu bạn cho phép truy cập.</string>
     <string name="rayban_connect">Kết nối với Meta</string>
     <string name="rayban_disconnect">Ngắt kết nối khỏi Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Hiện các thẻ trong khi trò chuyện</string>
     <string name="show_call_tabs_info">Cuộc trò chuyện tự động tạm dừng khi bạn chuyển sang thẻ khác và tiếp tục khi bạn quay lại trang chủ.</string>
     <string name="call_state_paused">Đã tạm dừng cuộc trò chuyện</string>
+    <string name="call_resume">Tiếp tục cuộc trò chuyện</string>
+    <string name="call_pause">Tạm dừng cuộc trò chuyện</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

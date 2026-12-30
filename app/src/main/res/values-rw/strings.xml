@@ -193,7 +193,7 @@
     <string name="tips">Inama zikoreshwa</string>
     <string name="speaker_gemini">Icyitegererezo</string>
     <string name="duplex_shared">Koresha igenamiterere rya Gemini 4 Live</string>
-    <string name="rayban_title">Ray-Ban Meta ibirahure</string>
+    <string name="rayban_title">Gushyiraho ihuza n’amadarubindi ya Meta</string>
     <string name="rayban_instructions">Huza ibirahuri byawe muri Meta AI. Ihuze hano hanyuma wemerere kugera kuri kamera yikirahure. Mugihe cyo guhamagara kuri videwo, Proactiview ihindura ibirahuri iyo ishusho ihagaze. Niba ifoto yatakaye, porogaramu irashobora gusubira kuri kamera ya terefone mugihe uri imbere niba wemereye kwinjira.</string>
     <string name="rayban_connect">Ihuze na Meta</string>
     <string name="rayban_disconnect">Guhagarika Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Erekana uturango twa paji mu kiganiro</string>
     <string name="show_call_tabs_info">Iyo ugiye ku yindi paji, ikiganiro gihita gihagarara by’agateganyo. Kirakomeza iyo ugarutse ku ipaji ibanza.</string>
     <string name="call_state_paused">Ikiganiro cyahagaritswe by’agateganyo</string>
+    <string name="call_resume">Komeza ikiganiro</string>
+    <string name="call_pause">Hagarika ikiganiro gato</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

@@ -1,24 +1,18 @@
-Proactiview 5.3.4 for iPhone, iPad and Mac
+Proactiview 5.3.4
 
-Tabs during a conversation
-Tabs are hidden by default. In Settings, turn on “Show tabs during a conversation”. Start a conversation and switch to history, help or settings. The microphone, video and assistant should pause. Return to Home. Check that the conversation resumes and that a muted microphone stays muted. A manual pause should stay in effect.
-Change the current model’s voice while away from Home. Check the new voice and conversation context when you return. Changing the voice, instructions or search settings opens a new model session using the available transcript for context.
+We’d especially like your feedback on Google Search and changing voices during a conversation. Even one quick test helps.
 
-Shortcuts on iPhone and iPad
-In Settings or “Help and contact”, open “Shortcuts and widget”. Check your assignments, then open the Shortcuts app. Choose “Start conversation”. During the conversation, try “Shortcut 1” and “Shortcut 2”. They should run their assigned actions without asking for a number. Try your existing shortcut, the widget and the Back Tap instructions on iPhone.
+Google Search
+Ask Gemini 4 Live or Gemini Live Duplex 1 to look up what time a museum closes today. Ask for the source. During the same conversation, turn off “Allow web search”, resume and ask again. Then turn search back on and repeat the request. Does the assistant use Google only when you allow it?
 
-Camera and audio
-On iPhone or iPad, grant camera access. Check that the rear camera starts and listen to the VoiceOver announcements. Turn the camera off while connecting. It should stay off. Turn it on and switch cameras several times. The label should name the camera you will switch to.
-On iPhone, turn on the flashlight and shake the phone during a reply. The microphone, video and flashlight should stop immediately. The assistant should finish speaking and stay quiet. Shake again and check that the previous settings return. Repeat with the flashlight off.
-If you receive a phone call, check that the assistant stays quiet during the call and can hear you again afterward. Check the video too. Try switching tabs quickly and disconnecting. The app should remain responsive.
+Try a new voice without leaving Settings
+On iPhone or iPad, turn on “Show tabs during a conversation” and “Shake gesture during a conversation”. Start a conversation and open Settings. The conversation should pause. Choose another voice for the model you’re using and shake your device while the sample plays. The sample should stop. Ask a question and listen for the new voice. Shake again to pause. Are you still on the same voice in the list?
+With VoiceOver, you can use the “Resume conversation” and “Pause conversation” actions on the selected voice instead of shaking. On Mac, change the voice and return to Home. Check that the assistant uses the new voice.
 
-Controls and accessibility
-Check that VoiceOver reads “You’re talking to” followed by the current model’s name before and after a model change. “Show live transcript” should come before “More conversation controls”. In Settings, add the microphone, camera, camera switch, transcript or end conversation command to the menu and VoiceOver actions. These commands are unassigned by default.
+Interrupt a reply
+Ask Gemini Live Duplex 1 to count slowly to thirty. Ask a different question while it’s counting. Does it stop counting and answer your question? If you can, compare the speaker with headphones.
 
-Gemini Live Duplex and glasses
-On iPhone, try a conversation with and without video, muting and reconnecting. Say “Turn on the flashlight”, “Turn off the flashlight”, “Take a photo” or “End conversation”. If you have Meta beta access, connect Ray-Ban Meta glasses and check that video returns to the phone camera when the glasses stream stops. Thanks to Guliwer777 for WebRTC in Gemini Live Duplex and support for the glasses on iOS.
+Meta glasses
+If you have access to the Meta beta on iPhone, open “Set up the connection to Meta glasses” in Settings. Check the connection status and go back. Does VoiceOver return to the setup button?
 
-History and reporting problems
-Touch and hold “Start conversation” or use its VoiceOver action. On Mac, open the context menu. Choose “Start a conversation without saving”. Switch models and disconnect. Check that the conversation stays out of history and that the next regular conversation is saved. On Mac, close the window and reopen the app.
-In “Help and contact”, choose “Report a problem”. Enter a description and try “Continue to email” with “Include technical logs” both on and off. With logs off, the draft should contain only your description. You don’t need to send it. Logs should contain no API keys or conversation content.
-For the full list of changes, open “What’s new”.
+If something goes wrong, open “Help and contact” and choose “Report a problem”. Include your device model, the AI model and what happened. Thank you for testing!

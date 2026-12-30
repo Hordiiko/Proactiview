@@ -193,7 +193,7 @@
     <string name="tips">استعمال جون صلاحون</string>
     <string name="speaker_gemini">ماڊل</string>
     <string name="duplex_shared">Gemini 4 Live جون سيٽنگون استعمال ڪريو</string>
-    <string name="rayban_title">Ray-Ban Meta چشما</string>
+    <string name="rayban_title">Meta جي چشمي سان ڪنيڪشن سيٽ ڪريو</string>
     <string name="rayban_instructions">Meta AI ۾ پنهنجا چشما جوڙيو. هتي رابطو ڪريو ۽ شيشي جي ڪئميرا تائين رسائي جي اجازت ڏيو. هڪ وڊيو ڪال دوران، Proactivew شيشي کي تبديل ڪري ٿو جڏهن تصوير مستحڪم آهي. جيڪڏهن تصوير گم ٿي وئي آهي، جيڪڏهن توهان رسائي جي اجازت ڏني آهي ته ايپ فون جي ڪئميرا ڏانهن واپس اچي سگهي ٿي.</string>
     <string name="rayban_connect">Meta سان ڳنڍيو</string>
     <string name="rayban_disconnect">ميٽا کان ڌار ڪريو</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">ڳالهه ٻولهه دوران ٽيب ڏيکاريو</string>
     <string name="show_call_tabs_info">ٻي ٽيب تي وڃڻ سان ڳالهه ٻولهه پاڻمرادو عارضي طور رڪجي ويندي. هوم پيج تي واپس اچڻ سان اها ٻيهر شروع ٿيندي.</string>
     <string name="call_state_paused">ڳالهه ٻولهه عارضي طور روڪيل آهي</string>
+    <string name="call_resume">گفتگو ٻيهر شروع ڪريو</string>
+    <string name="call_pause">گفتگو عارضي طور روڪيو</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s، %2$s</string>
 </resources>

@@ -193,7 +193,7 @@
     <string name="tips">เคล็ดลับการใช้งาน</string>
     <string name="speaker_gemini">แบบอย่าง</string>
     <string name="duplex_shared">ใช้การตั้งค่าของ Gemini 4 Live</string>
-    <string name="rayban_title">แว่น Ray Ban Meta</string>
+    <string name="rayban_title">ตั้งค่าการเชื่อมต่อกับแว่นตา Meta</string>
     <string name="rayban_instructions">จับคู่แว่นตาของคุณใน Meta AI เชื่อมต่อที่นี่และอนุญาตให้เข้าถึงกล้องแว่นตา ในระหว่างการโทรวิดีโอ Proactiview จะสลับไปที่แว่นตาเมื่อภาพมีเสถียรภาพ หากรูปภาพหายไป แอปสามารถกลับไปที่กล้องของโทรศัพท์ได้ในขณะที่อยู่เบื้องหน้าหากคุณอนุญาตให้เข้าถึงได้</string>
     <string name="rayban_connect">เชื่อมต่อกับเมตา</string>
     <string name="rayban_disconnect">ตัดการเชื่อมต่อจาก Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">แสดงแท็บระหว่างการสนทนา</string>
     <string name="show_call_tabs_info">เมื่อเปลี่ยนไปที่แท็บอื่น การสนทนาจะหยุดชั่วคราวโดยอัตโนมัติ และจะดำเนินต่อเมื่อกลับไปที่หน้าแรก</string>
     <string name="call_state_paused">หยุดการสนทนาชั่วคราว</string>
+    <string name="call_resume">สนทนาต่อ</string>
+    <string name="call_pause">พักการสนทนา</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s – %2$s</string>
 </resources>

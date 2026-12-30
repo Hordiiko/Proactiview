@@ -193,7 +193,7 @@
     <string name="tips">ಬಳಕೆಯ ಸಲಹೆಗಳು</string>
     <string name="speaker_gemini">ಮಾದರಿ</string>
     <string name="duplex_shared">Gemini 4 Live ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಬಳಸಿ</string>
-    <string name="rayban_title">ರೇ-ಬಾನ್ ಮೆಟಾ ಕನ್ನಡಕ</string>
+    <string name="rayban_title">Meta ಕನ್ನಡಕದ ಸಂಪರ್ಕವನ್ನು ಹೊಂದಿಸಿ</string>
     <string name="rayban_instructions">ಮೆಟಾ AI ನಲ್ಲಿ ನಿಮ್ಮ ಕನ್ನಡಕವನ್ನು ಜೋಡಿಸಿ. ಇಲ್ಲಿ ಸಂಪರ್ಕಿಸಿ ಮತ್ತು ಗ್ಲಾಸ್ ಕ್ಯಾಮರಾಗೆ ಪ್ರವೇಶವನ್ನು ಅನುಮತಿಸಿ. ವೀಡಿಯೊ ಕರೆಯ ಸಮಯದಲ್ಲಿ, ಚಿತ್ರವು ಸ್ಥಿರವಾಗಿದ್ದಾಗ Proactiview ಕನ್ನಡಕಕ್ಕೆ ಬದಲಾಯಿಸುತ್ತದೆ. ಚಿತ್ರವು ಕಳೆದುಹೋದರೆ, ನೀವು ಪ್ರವೇಶವನ್ನು ಅನುಮತಿಸಿದರೆ ಅಪ್ಲಿಕೇಶನ್ ಮುಂಭಾಗದಲ್ಲಿರುವಾಗ ಫೋನ್ ಕ್ಯಾಮರಾಗೆ ಹಿಂತಿರುಗಬಹುದು.</string>
     <string name="rayban_connect">ಮೆಟಾಗೆ ಸಂಪರ್ಕಪಡಿಸಿ</string>
     <string name="rayban_disconnect">ಮೆಟಾದಿಂದ ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸಿ</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">ಸಂಭಾಷಣೆಯ ಸಮಯದಲ್ಲಿ ಟ್ಯಾಬ್‌ಗಳನ್ನು ತೋರಿಸಿ</string>
     <string name="show_call_tabs_info">ಬೇರೊಂದು ಟ್ಯಾಬ್‌ಗೆ ಹೋದಾಗ ಸಂಭಾಷಣೆ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ವಿರಾಮಗೊಳ್ಳುತ್ತದೆ. ಮುಖಪುಟಕ್ಕೆ ಹಿಂತಿರುಗಿದಾಗ ಅದು ಮುಂದುವರಿಯುತ್ತದೆ.</string>
     <string name="call_state_paused">ಸಂಭಾಷಣೆಯನ್ನು ತಾತ್ಕಾಲಿಕವಾಗಿ ನಿಲ್ಲಿಸಲಾಗಿದೆ</string>
+    <string name="call_resume">ಸಂಭಾಷಣೆಯನ್ನು ಮುಂದುವರಿಸಿ</string>
+    <string name="call_pause">ಸಂಭಾಷಣೆಯನ್ನು ವಿರಾಮಗೊಳಿಸಿ</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

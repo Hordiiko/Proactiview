@@ -89,6 +89,7 @@ struct RootView: View {
     }
 
     private func selectTab(_ tab: String) {
+        guard selectedTab != tab else { return }
         if selectedTab == "home.settings" && tab != selectedTab { model.flushSettings() }
         // Zablokuj przekazywanie obrazu, zanim pokażesz np. klucze w ustawieniach.
         model.setInterruption(.otherTab, active: tab != "home_tab")
@@ -123,6 +124,9 @@ struct RootView: View {
         .accessibilityLabel(L(title))
         .accessibilityValue(paused ? L("call.state_paused") : "")
         .accessibilityAddTraits(selectedTab == title ? .isSelected : [])
+        .accessibilityActions {
+            if title == "home_tab" { TabCallAction() }
+        }
     }
 
     private var homeList: some View {
@@ -1085,6 +1089,10 @@ private func conversationShareText(_ conversation: Conversation) -> String {
 }
 
 private struct SettingsView: View {
+    #if os(iOS)
+    @AccessibilityFocusState private var glassesFocused: Bool
+    @State private var returningFromGlasses = false
+    #endif
     @EnvironmentObject private var model: AppModel
     @State private var confirmation = ""
     @State private var draft = AppSettings()
@@ -1101,17 +1109,20 @@ private struct SettingsView: View {
 
     var body: some View {
         Form {
-            #if os(iOS)
-            if RayBan.configured {
-                NavigationLink(L("rayban.title")) { RayBanSettings() }
-            }
-            #endif
             NavigationLink(L("settings.model_configuration")) {
                 ModelSettingsView(draft: Binding(get: { draft }, set: {
                     draft = $0
                     model.stageSettings($0)
                 }))
             }
+            #if os(iOS)
+            if RayBan.configured {
+                NavigationLink(L("rayban.title")) {
+                    RayBanSettings().onAppear { returningFromGlasses = true }
+                }
+                .accessibilityFocused($glassesFocused)
+            }
+            #endif
 
             Section(L("settings.conversation_section")) {
                 Button {
@@ -1236,6 +1247,14 @@ private struct SettingsView: View {
                 .frame(width: 0, height: 0)
 #endif
         }
+        #if os(iOS)
+        .onAppear {
+            if returningFromGlasses {
+                returningFromGlasses = false
+                glassesFocused = true
+            }
+        }
+        #endif
         .task {
             guard !didLoadDraft else { return }
             didLoadDraft = true
@@ -1824,6 +1843,18 @@ private struct ShakeSensitivityPickerView: View {
     }
 }
 
+private struct TabCallAction: View {
+    @EnvironmentObject private var model: AppModel
+
+    var body: some View {
+        if model.canToggleInTab {
+            Button(L(model.isMediaSuspended || model.isShakePaused ? "call.resume" : "call.pause")) {
+                Task { await model.handleShakeGesture() }
+            }
+        }
+    }
+}
+
 private struct VoicePickerView: View {
     @EnvironmentObject private var model: AppModel
     @Environment(\.dismiss) private var dismiss
@@ -1841,6 +1872,9 @@ private struct VoicePickerView: View {
                 let choices = model.assistantVoices
                 ForEach(choices) { voice in
                     Button {
+                        if model.canToggleInTab && !model.isMediaSuspended && !model.isShakePaused {
+                            model.setInterruption(.otherTab, active: true)
+                        }
                         selection = voice.id
                         previewTask?.cancel()
                         model.stopVoicePreview()
@@ -1862,6 +1896,7 @@ private struct VoicePickerView: View {
                         ? L("settings.voice_selected")
                         : "")
                     .accessibilityHint(L("settings.voice_choice_hint"))
+                    .accessibilityActions { TabCallAction() }
                 }
             }
             .navigationTitle(L("settings.voice"))

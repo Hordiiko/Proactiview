@@ -8,6 +8,19 @@ import java.util.List;
 import org.junit.Test;
 
 public final class CallInterruptionsTest {
+    @Test public void gestMozeZdjacTylkoPauzeZakladki() {
+        var state = new CallInterruptions();
+        assertTrue(state.first(TAB, false));
+        assertTrue(state.canToggleMedia());
+        assertFalse(state.first(PHONE, true));
+        assertFalse(state.canToggleMedia());
+        assertFalse(state.last(PHONE));
+        assertTrue(state.outsideCall());
+        assertTrue(state.canToggleMedia());
+        assertTrue(state.last(TAB));
+        assertTrue(state.shouldResumeInputs());
+    }
+
     @Test public void powrotNaStroneGlownaNieWznawiaPodczasTelefonu() {
         for (boolean phoneFirst : new boolean[]{true, false}) {
             for (boolean homeFirst : new boolean[]{true, false}) {

@@ -193,7 +193,7 @@
     <string name="tips">Vidokezo vya matumizi</string>
     <string name="speaker_gemini">Mfano</string>
     <string name="duplex_shared">Tumia mipangilio ya Gemini 4 Live</string>
-    <string name="rayban_title">Ray-Ban glasi za Meta</string>
+    <string name="rayban_title">Sanidi muunganisho wa miwani ya Meta</string>
     <string name="rayban_instructions">Oanisha miwani yako katika Meta AI. Unganisha hapa na uruhusu ufikiaji wa kamera ya miwani. Wakati wa simu ya video, Proactiview hubadilisha hadi miwani wakati picha ni thabiti. Ikiwa picha itapotea, programu inaweza kurudi kwenye kamera ya simu ikiwa iko mbele ikiwa umeruhusu ufikiaji.</string>
     <string name="rayban_connect">Unganisha kwa Meta</string>
     <string name="rayban_disconnect">Tenganisha kutoka kwa Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Onyesha vichupo wakati wa mazungumzo</string>
     <string name="show_call_tabs_info">Ukibadilisha kichupo, mazungumzo husitishwa kiotomatiki. Huendelea unaporudi kwenye ukurasa wa mwanzo.</string>
     <string name="call_state_paused">Mazungumzo yamesitishwa kwa muda</string>
+    <string name="call_resume">Endelea na mazungumzo</string>
+    <string name="call_pause">Sitisha mazungumzo</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

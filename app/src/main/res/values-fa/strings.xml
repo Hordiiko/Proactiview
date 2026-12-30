@@ -193,7 +193,7 @@
     <string name="tips">نکات استفاده</string>
     <string name="speaker_gemini">مدل</string>
     <string name="duplex_shared">استفاده از تنظیمات Gemini 4 Live</string>
-    <string name="rayban_title">عینک Ray-Ban Meta</string>
+    <string name="rayban_title">تنظیم اتصال به عینک Meta</string>
     <string name="rayban_instructions">عینک خود را در Meta AI جفت کنید. به اینجا متصل شوید و اجازه دسترسی به دوربین عینک را بدهید. در طول یک تماس ویدیویی، وقتی تصویر ثابت است، Proactiview به عینک سوئیچ می‌کند. اگر تصویر گم شود، در صورتی که اجازه دسترسی داشته باشید، برنامه می‌تواند در حالی که در پیش‌زمینه است به دوربین تلفن بازگردد.</string>
     <string name="rayban_connect">به متا متصل شوید</string>
     <string name="rayban_disconnect">از متا جدا شوید</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">نمایش برگه‌ها هنگام مکالمه</string>
     <string name="show_call_tabs_info">با رفتن به برگه‌ای دیگر، مکالمه به‌طور خودکار متوقف می‌شود. با بازگشت به صفحهٔ اصلی، مکالمه ادامه می‌یابد.</string>
     <string name="call_state_paused">گفتگو موقتاً متوقف شده است</string>
+    <string name="call_resume">ادامهٔ گفتگو</string>
+    <string name="call_pause">توقف موقت گفتگو</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s، %2$s</string>
 </resources>

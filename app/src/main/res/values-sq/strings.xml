@@ -193,7 +193,7 @@
     <string name="tips">Këshilla për përdorimin</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Përdor cilësimet e Gemini 4 Live</string>
-    <string name="rayban_title">Syzet Ray-Ban Meta</string>
+    <string name="rayban_title">Konfiguro lidhjen me syzet Meta</string>
     <string name="rayban_instructions">Çiftoni syzet tuaja në Meta AI. Lidhu këtu dhe lejo qasjen te kamera e syzeve. Gjatë një videotelefonate, Proactiview kalon te syzet kur fotografia është e qëndrueshme. Nëse fotografia humbet, aplikacioni mund të kthehet në kamerën e telefonit ndërsa është në plan të parë, nëse e keni lejuar aksesin.</string>
     <string name="rayban_connect">Lidhu me Meta</string>
     <string name="rayban_disconnect">Shkëputeni nga Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Shfaq skedat gjatë bisedës</string>
     <string name="show_call_tabs_info">Kur kaloni në një skedë tjetër, biseda ndalet përkohësisht në mënyrë automatike. Ajo vazhdon kur ktheheni te faqja kryesore.</string>
     <string name="call_state_paused">Biseda është pezulluar përkohësisht</string>
+    <string name="call_resume">Vazhdo bisedën</string>
+    <string name="call_pause">Pezullo bisedën</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

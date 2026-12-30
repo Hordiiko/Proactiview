@@ -45,6 +45,7 @@ final class ActiveCall implements GeminiLive.Listener {
         void onCallEnded(int status);
         default void onScreenSharingStopped() { }
         default boolean requestScreenshotConsent() { return false; }
+        default void onTabGesture() { }
     }
 
     final String id;
@@ -113,6 +114,7 @@ final class ActiveCall implements GeminiLive.Listener {
     private String apiKey;
     private MediaBeforePause paused;
     private final CallInterruptions interruptions = new CallInterruptions();
+    private volatile boolean browsing;
     private boolean composingMessage;
     private boolean restoreFlashlight;
     private boolean automaticLightAllowed = true;
@@ -321,11 +323,14 @@ final class ActiveCall implements GeminiLive.Listener {
 
     private void pauseForPhoneCall() {
         interrupt(CallInterruptions.Reason.PHONE);
+        if (!closed && browsing) listener.onStateChanged();
     }
 
-    boolean outsideCallTab() { return interruptions.outsideCall(); }
+    boolean outsideCallTab() { return browsing; }
+    boolean canToggleInTab() { return !closed && browsing && interruptions.canToggleMedia(); }
 
     void pauseForTab() {
+        browsing = true;
         interrupt(CallInterruptions.Reason.TAB);
     }
 
@@ -343,10 +348,11 @@ final class ActiveCall implements GeminiLive.Listener {
 
     private void resumeAfterPhoneCall() {
         resumeAfter(CallInterruptions.Reason.PHONE);
+        if (!closed && browsing) listener.onStateChanged();
     }
 
-    void returnToCall(List<Model> updated, boolean echoSetting) {
-        if (closed || !outsideCallTab()) return;
+    void resumeFromTab(List<Model> updated, boolean echoSetting, boolean stayInTab) {
+        if (closed || !browsing || (stayInTab && !canToggleInTab())) return;
         if (updated != null) {
             models = List.copyOf(updated);
             modelIndex = indexOfModel(models, model.id);
@@ -356,8 +362,16 @@ final class ActiveCall implements GeminiLive.Listener {
             echoProtection = echoSetting;
             app.record(echoProtection ? Event.ECHO_CALL_ON : Event.ECHO_CALL_OFF);
         }
-        visitedSettings = false;
+        if (!isMediaPaused() && modelIndex >= 0 && !model.equals(models.get(modelIndex))) {
+            interrupt(CallInterruptions.Reason.TAB);
+        }
+        boolean alreadyResumed = !isMediaPaused();
+        browsing = stayInTab;
+        if (!stayInTab) visitedSettings = false;
         resumeAfter(CallInterruptions.Reason.TAB);
+        // Jawny gest może też cofnąć wcześniejszą ręczną pauzę. Sam powrót nie może.
+        if (stayInTab && isMediaPaused() && !interruptions.active()) resumeInputs();
+        if (!stayInTab && alreadyResumed && screenFeed != null) updateScreenPause();
     }
 
     static int indexOfModel(List<Model> available, String id) {
@@ -468,7 +482,7 @@ final class ActiveCall implements GeminiLive.Listener {
 
     @Override
     public void onCaptureRequested(boolean screenshot, String name, boolean userNamed, Consumer<CallPhoto.Result> complete) {
-        if (!canEndByVoice() || composingMessage) {
+        if (!canEndByVoice() || composingMessage || (screenshot && browsing)) {
             complete.accept(CallPhoto.Result.failed("Live capture is paused or unavailable"));
             return;
         }
@@ -612,7 +626,7 @@ final class ActiveCall implements GeminiLive.Listener {
     boolean startScreenSharing(MediaProjection projection, int width, int height, int density) {
         int generation = ++screenGeneration;
         ScreenFeed source = new ScreenFeed(context, projection, density, jpeg -> {
-            if (screenGeneration == generation) gemini.video(screenToken, jpeg);
+            if (screenGeneration == generation && !browsing) gemini.video(screenToken, jpeg);
         }, () -> stopScreenSharing(true));
         try {
             source.start(width, height);
@@ -632,7 +646,7 @@ final class ActiveCall implements GeminiLive.Listener {
 
     private void updateScreenPause() {
         if (screenFeed == null) return;
-        boolean suspend = isMediaPaused() || composingMessage;
+        boolean suspend = browsing || isMediaPaused() || composingMessage;
         if (!suspend) screenToken = gemini.replaceCamera();
         try { screenFeed.setPaused(suspend); }
         catch (RuntimeException error) { stopScreenSharing(false); }
@@ -669,10 +683,13 @@ final class ActiveCall implements GeminiLive.Listener {
         int token = microphoneToken = session.replaceMicrophone();
         CallAudio.Speaker playback = speaker;
         var monitor = new DiagnosticLog.EchoMonitor(app::record);
+        var duplexMonitor = new DuplexMicMonitor();
         microphone = new CallAudio.Microphone(context, (pcm, length) -> {
                     boolean blocked = !(session instanceof DuplexLive) && echoProtection && playback.mayEcho();
                     monitor.observe(blocked);
-                    return !blocked && session.audio(token, pcm, length);
+                    boolean sent = !blocked && session.audio(token, pcm, length);
+                    if (sent && session instanceof DuplexLive) duplexMonitor.sent(playback.playingSpeech());
+                    return sent;
                 },
                 () -> main.post(() -> {
                     if (closed || session != gemini || token != microphoneToken) return;
@@ -696,6 +713,21 @@ final class ActiveCall implements GeminiLive.Listener {
                     listener.onStateChanged();
                 }));
         microphone.start();
+    }
+
+    private final class DuplexMicMonitor {
+        private long previous;
+        private boolean confirmed;
+
+        void sent(boolean playingSpeech) {
+            long now = SystemClock.elapsedRealtime();
+            if (playingSpeech && !confirmed) {
+                app.record(Event.DUPLEX_MIC_DURING_REPLY);
+                confirmed = true;
+            }
+            if (previous != 0 && now - previous >= 250) app.record(Event.DUPLEX_MIC_GAP_MS, now - previous);
+            previous = now;
+        }
     }
 
     private void stopMicrophone() {
@@ -847,7 +879,7 @@ final class ActiveCall implements GeminiLive.Listener {
                     duck -> main.post(() -> {
                         if (!closed && speaker != null) speaker.setDucked(duck);
                     }));
-            speaker = new CallAudio.Speaker(() -> main.post(() -> {
+            speaker = new CallAudio.Speaker(app, () -> main.post(() -> {
                 if (closed) return;
                 playbackReady = true;
                 playConnectionCueWhenReady();
@@ -903,7 +935,7 @@ final class ActiveCall implements GeminiLive.Listener {
             app.record(Event.INPUT_TRANSCRIPT_TO_AUDIO_MS, SystemClock.elapsedRealtime() - lastInputTranscript);
             lastInputTranscript = -1;
         }
-        if (speaker != null && !interruptions.active()) speaker.play(pcm);
+        if (speaker != null && !interruptions.active()) speaker.play(pcm, usesDuplex());
     }
 
     @Override

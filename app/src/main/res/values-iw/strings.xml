@@ -193,7 +193,7 @@
     <string name="tips">טיפים לשימוש</string>
     <string name="speaker_gemini">דֶגֶם</string>
     <string name="duplex_shared">שימוש בהגדרות של Gemini 4 Live</string>
-    <string name="rayban_title">משקפי Ray-Ban Meta</string>
+    <string name="rayban_title">הגדרת החיבור למשקפי Meta</string>
     <string name="rayban_instructions">חבר את המשקפיים שלך ב-Meta AI. התחבר לכאן ואפשר גישה למצלמת המשקפיים. במהלך שיחת וידאו, Proactiview עוברת למשקפיים כאשר התמונה יציבה. אם התמונה אבדה, האפליקציה יכולה לחזור למצלמת הטלפון כשהיא בחזית אם אפשרת גישה.</string>
     <string name="rayban_connect">התחבר למטא</string>
     <string name="rayban_disconnect">התנתק ממטא</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">הצגת כרטיסיות במהלך השיחה</string>
     <string name="show_call_tabs_info">מעבר לכרטיסייה אחרת משהה את השיחה באופן אוטומטי. השיחה מתחדשת עם החזרה למסך הבית.</string>
     <string name="call_state_paused">השיחה מושהית</string>
+    <string name="call_resume">המשך השיחה</string>
+    <string name="call_pause">השהיית השיחה</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s، %2$s</string>
 </resources>

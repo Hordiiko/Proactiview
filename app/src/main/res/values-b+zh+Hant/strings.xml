@@ -193,7 +193,7 @@
     <string name="tips">使用技巧</string>
     <string name="speaker_gemini">模型</string>
     <string name="duplex_shared">使用 Gemini 4 Live 的設定</string>
-    <string name="rayban_title">雷朋 Meta 眼鏡</string>
+    <string name="rayban_title">設定與 Meta 眼鏡的連線</string>
     <string name="rayban_instructions">在 Meta AI 中配對您的眼鏡。連接此處並允許存取眼鏡相機。在視訊通話期間，當影像穩定時，Proactiview 會切換到眼鏡。如果圖片遺失，如果您允許訪問，應用程式可以在前台返回手機相機。</string>
     <string name="rayban_connect">連接到元</string>
     <string name="rayban_disconnect">與元斷開連接</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">對話時顯示分頁</string>
     <string name="show_call_tabs_info">切換到其他分頁時，對話會自動暫停。返回首頁後，對話會繼續。</string>
     <string name="call_state_paused">對話已暫停</string>
+    <string name="call_resume">繼續對話</string>
+    <string name="call_pause">暫停對話</string>
     <string name="provider_action">%1$s（%2$s）</string>
     <string name="model_option">%1$s。%2$s</string>
 </resources>

@@ -193,7 +193,7 @@
     <string name="tips">Dikeletso tsa tiriso</string>
     <string name="speaker_gemini">Mmotlolo</string>
     <string name="duplex_shared">Dirisa dipeakanyo tsa Gemini 4 Live</string>
-    <string name="rayban_title">Digalase tsa Meta tsa Ray-Ban</string>
+    <string name="rayban_title">Rulaganya kgolagano le digalase tsa Meta</string>
     <string name="rayban_instructions">Para digalase tsa gago mo Meta AI. Golagana fa mme o letle phitlhelelo ya khamera ya digalase. Ka nako ya mogala wa bidio, Proactiview e fetogela kwa digalaseng fa setshwantsho se tlhomame. Fa setshwantsho se latlhegile, tiriswa e ka boela kwa khamera ya founo fa e le kwa pele fa o letlile go tsena.</string>
     <string name="rayban_connect">Golagana le Meta</string>
     <string name="rayban_disconnect">Kgaoganya le Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Bontsha dithepo ka nako ya motlotlo</string>
     <string name="show_call_tabs_info">Fa o fetogela mo thepong e nngwe, motlotlo o ema ka nakwana ka boone. O tswelela fa o boela kwa tsebeng ya ntlha.</string>
     <string name="call_state_paused">Motlotlo o emisitswe nakwana</string>
+    <string name="call_resume">Tsweletsa motlotlo</string>
+    <string name="call_pause">Emisa motlotlo nakwana</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

@@ -193,7 +193,7 @@
     <string name="tips">Litlhahiso tsa tšebeliso</string>
     <string name="speaker_gemini">Mohlala</string>
     <string name="duplex_shared">Sebelisa litlhophiso tsa Gemini 4 Live</string>
-    <string name="rayban_title">Ray-Ban Meta likhalase</string>
+    <string name="rayban_title">Hlophisa khokahano le likhalase tsa Meta</string>
     <string name="rayban_instructions">Kopanya likhalase tsa hau ho Meta AI. Hokela mona \'me u lumelle ho fihlella khamera ea likhalase. Nakong ea call ea video, Proactiview e fetohela likhalaseng ha setšoantšo se tsitsitse. Haeba foto e lahlehile, sesebelisoa se ka khutlela khamera ea mohala ha e ntse e le ka pele haeba u lumelletse ho kena.</string>
     <string name="rayban_connect">Hokela ho Meta</string>
     <string name="rayban_disconnect">Tlosa ho tsoa ho Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Bontša li-tab nakong ea moqoqo</string>
     <string name="show_call_tabs_info">Ha u ea ho tab e ’ngoe, moqoqo o ema ka nakoana ka boona. O tsoela pele ha u khutlela leqepheng la lapeng.</string>
     <string name="call_state_paused">Moqoqo o emisitsoe ka nakoana</string>
+    <string name="call_resume">Ntšetsa puisano pele</string>
+    <string name="call_pause">Emisa puisano hanyane</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

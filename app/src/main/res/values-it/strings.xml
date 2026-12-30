@@ -193,7 +193,7 @@
     <string name="tips">Consigli per l\'uso</string>
     <string name="speaker_gemini">Modello</string>
     <string name="duplex_shared">Usa le impostazioni di Gemini 4 Live</string>
-    <string name="rayban_title">Occhiali Ray-Ban Meta</string>
+    <string name="rayban_title">Configura la connessione agli occhiali Meta</string>
     <string name="rayban_instructions">Abbina i tuoi occhiali in Meta AI. Connettiti qui e consenti l\'accesso alla fotocamera degli occhiali. Durante una videochiamata, Proactiview passa agli occhiali quando l\'immagine è stabile. Se l\'immagine viene persa, l\'app può tornare alla fotocamera del telefono mentre è in primo piano se hai consentito l\'accesso.</string>
     <string name="rayban_connect">Connettiti a Meta</string>
     <string name="rayban_disconnect">Disconnettiti da Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Mostra le schede durante la conversazione</string>
     <string name="show_call_tabs_info">Quando passi a un’altra scheda, la conversazione viene messa in pausa automaticamente. Riprende quando torni alla pagina iniziale.</string>
     <string name="call_state_paused">Conversazione in pausa</string>
+    <string name="call_resume">Riprendi la conversazione</string>
+    <string name="call_pause">Metti in pausa la conversazione</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

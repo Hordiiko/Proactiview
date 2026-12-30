@@ -193,7 +193,7 @@
     <string name="tips">İstifadə məsləhətləri</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Gemini 4 Live ayarlarından istifadə et</string>
-    <string name="rayban_title">Ray-Ban Meta eynəkləri</string>
+    <string name="rayban_title">Meta eynəyi ilə əlaqəni qurun</string>
     <string name="rayban_instructions">Eynəklərinizi Meta AI-də birləşdirin. Bura qoşulun və eynək kamerasına girişə icazə verin. Video zəng zamanı şəkil sabit olduqda Proactiview eynəklərə keçir. Şəkil itirilsə, girişə icazə versəniz, proqram ön planda olarkən telefon kamerasına qayıda bilər.</string>
     <string name="rayban_connect">Meta ilə əlaqə saxlayın</string>
     <string name="rayban_disconnect">Meta ilə əlaqəni kəsin</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Söhbət zamanı vərəqləri göstər</string>
     <string name="show_call_tabs_info">Başqa vərəqə keçəndə söhbət avtomatik dayandırılır. Əsas səhifəyə qayıdanda söhbət davam edir.</string>
     <string name="call_state_paused">Söhbət müvəqqəti dayandırılıb</string>
+    <string name="call_resume">Söhbəti davam etdir</string>
+    <string name="call_pause">Söhbəti dayandır</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

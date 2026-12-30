@@ -192,7 +192,7 @@
     <string name="switch_to_back">Switch to the rear camera</string>
     <string name="tips">Usage tips</string>
     <string name="duplex_shared">Use Gemini 4 Live settings</string>
-    <string name="rayban_title">Ray-Ban Meta glasses</string>
+    <string name="rayban_title">Set up the connection to Meta glasses</string>
     <string name="rayban_instructions">Pair your glasses in Meta AI. Connect here and allow access to the glasses camera. During a video call, Proactiview switches to the glasses when the picture is stable. If the picture is lost, the app can return to the phone camera while in the foreground if you allowed access.</string>
     <string name="rayban_connect">Connect to Meta</string>
     <string name="rayban_disconnect">Disconnect from Meta</string>
@@ -211,8 +211,10 @@
     <string name="call_switch_camera">Switch camera</string>
     <string name="call_toggle_transcript">Toggle live transcript</string>
     <string name="show_call_tabs">Show tabs during a conversation</string>
-    <string name="show_call_tabs_info">Switching to another tab automatically pauses the conversation. Returning to Home resumes it.</string>
+    <string name="show_call_tabs_info">Switching tabs pauses the conversation. Returning to Home resumes it. You can also enable the shake gesture to resume and pause in any tab.</string>
     <string name="call_state_paused">Conversation paused</string>
+    <string name="call_resume">Resume conversation</string>
+    <string name="call_pause">Pause conversation</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

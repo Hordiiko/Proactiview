@@ -193,7 +193,7 @@
     <string name="tips">ការណែនាំអំពីការប្រើប្រាស់</string>
     <string name="speaker_gemini">គំរូ</string>
     <string name="duplex_shared">ប្រើការកំណត់របស់ Gemini 4 Live</string>
-    <string name="rayban_title">វ៉ែនតា Ray-Ban Meta</string>
+    <string name="rayban_title">រៀបចំការតភ្ជាប់ទៅវ៉ែនតា Meta</string>
     <string name="rayban_instructions">ផ្គូផ្គងវ៉ែនតារបស់អ្នកនៅក្នុង Meta AI ។ ភ្ជាប់នៅទីនេះ ហើយអនុញ្ញាតឱ្យចូលប្រើកាមេរ៉ាវ៉ែនតា។ កំឡុងពេលហៅជាវីដេអូ Proactiview ប្តូរទៅវ៉ែនតា នៅពេលដែលរូបភាពមានស្ថេរភាព។ ប្រសិនបើរូបភាពត្រូវបានបាត់បង់ កម្មវិធីអាចត្រឡប់ទៅកាមេរ៉ាទូរសព្ទវិញ ខណៈពេលដែលនៅផ្ទៃខាងមុខ ប្រសិនបើអ្នកបានអនុញ្ញាតឱ្យចូលប្រើ។</string>
     <string name="rayban_connect">ភ្ជាប់ទៅមេតា</string>
     <string name="rayban_disconnect">ផ្តាច់ចេញពីមេតា</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">បង្ហាញផ្ទាំងពេលសន្ទនា</string>
     <string name="show_call_tabs_info">ពេលប្ដូរទៅផ្ទាំងផ្សេង ការសន្ទនានឹងផ្អាកដោយស្វ័យប្រវត្តិ។ ការសន្ទនានឹងបន្តពេលអ្នកត្រឡប់ទៅទំព័រដើម។</string>
     <string name="call_state_paused">ការសន្ទនាត្រូវបានផ្អាកបណ្ដោះអាសន្ន</string>
+    <string name="call_resume">បន្តការសន្ទនា</string>
+    <string name="call_pause">ផ្អាកការសន្ទនា</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s – %2$s</string>
 </resources>

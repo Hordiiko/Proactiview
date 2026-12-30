@@ -193,7 +193,7 @@
     <string name="tips">Naudojimo patarimai</string>
     <string name="speaker_gemini">Modelis</string>
     <string name="duplex_shared">Naudoti „Gemini 4 Live“ nustatymus</string>
-    <string name="rayban_title">Ray-Ban Meta akiniai</string>
+    <string name="rayban_title">Ryšio su „Meta“ akiniais nustatymas</string>
     <string name="rayban_instructions">Susiekite akinius naudodami Meta AI. Prisijunkite čia ir leiskite pasiekti akinių kamerą. Vaizdo skambučio metu „Proactiview“ persijungia į akinius, kai vaizdas yra stabilus. Jei vaizdas prarandamas, programa gali grįžti į telefono kamerą, kai ji yra pirmame plane, jei leidote prieigą.</string>
     <string name="rayban_connect">Prisijunkite prie Meta</string>
     <string name="rayban_disconnect">Atsijungti nuo Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Rodyti korteles pokalbio metu</string>
     <string name="show_call_tabs_info">Perėjus į kitą kortelę pokalbis automatiškai pristabdomas. Grįžus į pradžios puslapį pokalbis tęsiamas.</string>
     <string name="call_state_paused">Pokalbis pristabdytas</string>
+    <string name="call_resume">Tęsti pokalbį</string>
+    <string name="call_pause">Pristabdyti pokalbį</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

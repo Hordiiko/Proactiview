@@ -72,6 +72,20 @@ final class AccessibilityAuditTests: XCTestCase {
 #endif
     }
 
+    func testKonfiguracjaOkularowNaOsobnymEkranie() throws {
+        app.buttons["Ustawienia"].tap()
+        let link = app.buttons["Konfiguracja połączenia z okularami Meta"]
+        try XCTSkipUnless(link.waitForExistence(timeout: 3), "Ten wariant nie ma konfiguracji Meta.")
+        let allow = app.buttons["Zezwól na dostęp do kamery okularów"]
+        XCTAssertFalse(allow.exists)
+        link.tap()
+        XCTAssertTrue(allow.waitForExistence(timeout: 4))
+        XCTAssertTrue(app.buttons["Połącz z Meta"].exists || app.buttons["Rozłącz z Meta"].exists)
+        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertTrue(link.waitForExistence(timeout: 3))
+        XCTAssertFalse(allow.exists)
+    }
+
     func testGlowneEkranyMajaDostepneKontrolki() throws {
         let start = app.buttons["Rozpocznij rozmowę"]
         let historia = app.buttons["Historia rozmów"]

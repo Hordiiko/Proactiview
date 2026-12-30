@@ -193,7 +193,7 @@
     <string name="tips">ব্যবহারের টিপস</string>
     <string name="speaker_gemini">মডেল</string>
     <string name="duplex_shared">Gemini 4 Live-এর সেটিংস ব্যবহার করুন</string>
-    <string name="rayban_title">রে-ব্যান মেটা চশমা</string>
+    <string name="rayban_title">Meta চশমার সঙ্গে সংযোগ সেট আপ করুন</string>
     <string name="rayban_instructions">মেটা এআই-তে আপনার চশমা যুক্ত করুন। এখানে সংযোগ করুন এবং চশমা ক্যামেরা অ্যাক্সেসের অনুমতি দিন। একটি ভিডিও কল চলাকালীন, ছবি স্থিতিশীল হলে Proactivew চশমায় সুইচ করে। ছবি হারিয়ে গেলে, আপনি অ্যাক্সেসের অনুমতি দিলে অ্যাপটি ফোরগ্রাউন্ডে থাকা অবস্থায় ফোনের ক্যামেরায় ফিরে যেতে পারে।</string>
     <string name="rayban_connect">মেটাতে সংযোগ করুন</string>
     <string name="rayban_disconnect">মেটা থেকে সংযোগ বিচ্ছিন্ন করুন</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">কথোপকথনের সময় ট্যাব দেখান</string>
     <string name="show_call_tabs_info">অন্য ট্যাবে গেলে কথোপকথন নিজে থেকেই সাময়িকভাবে থেমে যায়। হোম পৃষ্ঠায় ফিরলে আবার শুরু হয়।</string>
     <string name="call_state_paused">কথোপকথন সাময়িকভাবে থামানো হয়েছে</string>
+    <string name="call_resume">কথোপকথন আবার শুরু করুন</string>
+    <string name="call_pause">কথোপকথন সাময়িকভাবে থামান</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s। %2$s</string>
 </resources>

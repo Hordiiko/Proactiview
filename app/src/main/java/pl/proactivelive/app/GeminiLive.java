@@ -240,6 +240,10 @@ final class GeminiLive extends LiveSession {
     }
 
     int replaceMicrophone() {
+        if (webSearch != null) {
+            cancelSearch();
+            webSearch.reset();
+        }
         synchronized (mediaLock) {
             if (ready && sentAudio) {
                 socket.send(json("realtimeInput", json("audioStreamEnd", true)).toString());
@@ -415,6 +419,9 @@ final class GeminiLive extends LiveSession {
             }
             JSONObject toolCall = data.optJSONObject("toolCall");
             if (toolCall != null && ready) respondToTools(toolCall.optJSONArray("functionCalls"));
+            if (content != null && content.optBoolean("turnComplete") && webSearch != null && pendingSearchId == null) {
+                webSearch.reset();
+            }
         } catch (JSONException | IllegalArgumentException error) {
             end(R.string.call_api_error);
         }
@@ -485,7 +492,8 @@ final class GeminiLive extends LiveSession {
             else if (pendingSearchId != null) error = "A web search is already in progress";
             if (error == null) {
                 pendingSearchId = id;
-                main.postDelayed(() -> authorizeSearch(source, id, query, spokenRequest, 0), 500);
+                // Cytat może być kompletny już teraz. Czekamy tylko na brakujące fragmenty transkrypcji.
+                authorizeSearch(source, id, query, spokenRequest, 0);
             } else {
                 responses.put(searchResponse(id, json("error", error)));
             }
@@ -527,7 +535,7 @@ final class GeminiLive extends LiveSession {
         if (!current(source) || !ready || !id.equals(pendingSearchId)) return;
         if (hasVoiceInput() && webSearch.authorize(spokenRequest)) {
             searchCall = WebSearch.query(apiKey, query, result -> main.post(() -> finishSearch(source, id, result)));
-        } else if (attempt < 8) {
+        } else if (attempt < 10) {
             main.postDelayed(() -> authorizeSearch(source, id, query, spokenRequest, attempt + 1), 200);
         } else {
             finishSearch(source, id, json("error", WebSearch.PERMISSION_ERROR));
@@ -618,7 +626,6 @@ final class GeminiLive extends LiveSession {
         }
         boolean turnComplete = content.optBoolean("turnComplete");
         if (turnComplete) {
-            if (webSearch != null && pendingSearchId == null) webSearch.reset();
             listener.onTurnComplete();
         }
     }
@@ -627,7 +634,7 @@ final class GeminiLive extends LiveSession {
         if (entry == null) return;
         String text = entry.optString("text");
         if (!text.isEmpty()) {
-            if (!gemini && webSearch != null) webSearch.hear(text);
+            if (!gemini && webSearch != null && hasVoiceInput()) webSearch.hear(text);
             listener.onTranscript(gemini, text);
         }
     }

@@ -193,7 +193,7 @@
     <string name="tips">వినియోగ చిట్కాలు</string>
     <string name="speaker_gemini">మోడల్</string>
     <string name="duplex_shared">Gemini 4 Live సెట్టింగ్‌లను ఉపయోగించండి</string>
-    <string name="rayban_title">రే-బాన్ మెటా గ్లాసెస్</string>
+    <string name="rayban_title">Meta కళ్లద్దాలకు కనెక్షన్‌ను సెటప్ చేయండి</string>
     <string name="rayban_instructions">Meta AIలో మీ అద్దాలను జత చేయండి. ఇక్కడ కనెక్ట్ చేసి, గ్లాసెస్ కెమెరాకు యాక్సెస్‌ను అనుమతించండి. వీడియో కాల్ సమయంలో, చిత్రం స్థిరంగా ఉన్నప్పుడు ప్రోయాక్టివ్యూ గ్లాసెస్‌కి మారుతుంది. చిత్రం పోయినట్లయితే, మీరు యాక్సెస్‌ని అనుమతించినట్లయితే, యాప్ ముందుభాగంలో ఉన్నప్పుడు ఫోన్ కెమెరాకు తిరిగి వస్తుంది.</string>
     <string name="rayban_connect">మెటాకు కనెక్ట్ చేయండి</string>
     <string name="rayban_disconnect">మెటా నుండి డిస్‌కనెక్ట్ చేయండి</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">సంభాషణ సమయంలో ట్యాబ్‌లను చూపించు</string>
     <string name="show_call_tabs_info">వేరే ట్యాబ్‌కు మారినప్పుడు సంభాషణ స్వయంచాలకంగా ఆగుతుంది. హోమ్ పేజీకి తిరిగి వచ్చినప్పుడు మళ్లీ కొనసాగుతుంది.</string>
     <string name="call_state_paused">సంభాషణ తాత్కాలికంగా ఆపివేయబడింది</string>
+    <string name="call_resume">సంభాషణను కొనసాగించండి</string>
+    <string name="call_pause">సంభాషణను పాజ్ చేయండి</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

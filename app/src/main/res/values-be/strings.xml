@@ -193,7 +193,7 @@
     <string name="tips">Парады па выкарыстанні</string>
     <string name="speaker_gemini">мадэль</string>
     <string name="duplex_shared">Выкарыстоўваць налады Gemini 4 Live</string>
-    <string name="rayban_title">Акуляры Ray-Ban Meta</string>
+    <string name="rayban_title">Наладжванне злучэння з акулярамі Meta</string>
     <string name="rayban_instructions">Спалучайце акуляры ў Meta AI. Падключыцеся тут і дазвольце доступ да камеры акуляраў. Падчас відэазванка Proactiview пераключаецца на акуляры, калі карцінка стабільная. Калі здымак страчаны, праграма можа вярнуцца да камеры тэлефона, знаходзячыся на пярэднім плане, калі вы дазволілі доступ.</string>
     <string name="rayban_connect">Падключыцеся да Meta</string>
     <string name="rayban_disconnect">Адключыцеся ад Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Паказваць укладкі падчас размовы</string>
     <string name="show_call_tabs_info">Пры пераходзе на іншую ўкладку размова аўтаматычна прыпыняецца. Калі вы вяртаецеся на галоўную старонку, размова працягваецца.</string>
     <string name="call_state_paused">Размова прыпыненая</string>
+    <string name="call_resume">Аднавіць размову</string>
+    <string name="call_pause">Прыпыніць размову</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

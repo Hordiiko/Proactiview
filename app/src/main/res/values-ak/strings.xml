@@ -193,7 +193,7 @@
     <string name="tips">Afotu a ɛfa sɛnea wɔde bedi dwuma ho</string>
     <string name="speaker_gemini">Nhwɛsoɔ</string>
     <string name="duplex_shared">Fa Gemini 4 Live nhyehyɛe no di dwuma</string>
-    <string name="rayban_title">Ray-Ban Meta ahwehwɛ a wɔde yɛ ahwehwɛ</string>
+    <string name="rayban_title">Hyehyɛ Meta ahwehwɛ no nkitahodi</string>
     <string name="rayban_instructions">Fa w’aniwa ahwehwɛ no bom wɔ Meta AI mu. Fa wo ho hyɛ ha na ma kwan ma wokɔ ahwehwɛ mfoninitwa afiri no so. Wɔ video frɛ mu no, Proactiview dan kɔ ahwehwɛ no so bere a mfonini no gyina hɔ pintinn no. Sɛ mfonini no yera a, app no ​​betumi asan akɔ telefon no mfoninitwa afiri no so bere a ɛwɔ anim no sɛ womaa kwan sɛ wobɛkɔ mu a.</string>
     <string name="rayban_connect">Fa wo ho to Meta so</string>
     <string name="rayban_disconnect">Twa nkitahodi mu fi Meta ho</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Kyerɛ tab ahorow no wɔ nkɔmmɔbɔ mu</string>
     <string name="show_call_tabs_info">Sɛ wokɔ kratafa foforo so a, nkɔmmɔbɔ no gyina kakra. Sɛ wosan kɔ kratafa titiriw no so a, ɛtoa so.</string>
     <string name="call_state_paused">Wɔagyina nkɔmmɔbɔ no kakra</string>
+    <string name="call_resume">Toa nkɔmmɔ no so</string>
+    <string name="call_pause">Gyae nkɔmmɔ no kakra</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

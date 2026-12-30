@@ -193,7 +193,7 @@
     <string name="tips">Awgrymiadau defnydd</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Defnyddio gosodiadau Gemini 4 Live</string>
-    <string name="rayban_title">Sbectol Ray-Ban Meta</string>
+    <string name="rayban_title">Sefydlu cysylltiad â sbectol Meta</string>
     <string name="rayban_instructions">Pârwch eich sbectol yn Meta AI. Cysylltwch yma a chaniatáu mynediad i\'r camera sbectol. Yn ystod galwad fideo, mae Proactiview yn newid i\'r sbectol pan fydd y llun yn sefydlog. Os collir y llun, gall yr ap ddychwelyd i gamera\'r ffôn tra yn y blaendir os gwnaethoch ganiatáu mynediad.</string>
     <string name="rayban_connect">Cysylltwch â Meta</string>
     <string name="rayban_disconnect">Datgysylltwch o Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Dangos tabiau yn ystod sgwrs</string>
     <string name="show_call_tabs_info">Mae newid i dab arall yn oedi’r sgwrs yn awtomatig. Mae’r sgwrs yn ailddechrau pan fyddwch yn dychwelyd i’r hafan.</string>
     <string name="call_state_paused">Sgwrs wedi’i seibio</string>
+    <string name="call_resume">Ailddechrau’r sgwrs</string>
+    <string name="call_pause">Oedi’r sgwrs</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

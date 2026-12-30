@@ -193,7 +193,7 @@
     <string name="tips">Ulanyş maslahatlary</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Gemini 4 Live sazlamalaryny ulan</string>
-    <string name="rayban_title">Reý-Ban Meta äýnegi</string>
+    <string name="rayban_title">Meta äýnegi bilen baglanyşygy sazla</string>
     <string name="rayban_instructions">Aýnalaryňyzy Meta AI-de jübütläň. Bu ýere birigiň we äýnek kamerasyna girmäge rugsat beriň. Wideo jaň wagtynda “Proactiview” surat durnukly bolanda äýnege geçýär. Surat ýitirilen bolsa, girmäge rugsat berseňiz, programma öňdäki hatarda telefon kamerasyna gaýdyp biler.</string>
     <string name="rayban_connect">Meta birikdiriň</string>
     <string name="rayban_disconnect">Metadan aýryň</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Söhbet wagtynda goýmalary görkez</string>
     <string name="show_call_tabs_info">Başga goýma geçeniňizde söhbet awtomatik usulda säginýär. Baş sahypa dolananyňyzda söhbet dowam edýär.</string>
     <string name="call_state_paused">Söhbet wagtlaýyn saklandy</string>
+    <string name="call_resume">Söhbetdeşligi dowam etdir</string>
+    <string name="call_pause">Söhbetdeşligi wagtlaýyn duruz</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

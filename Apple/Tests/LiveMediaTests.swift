@@ -4,6 +4,99 @@ import WebKit
 @testable import Proactiview
 
 final class LiveMediaTests: XCTestCase {
+    @MainActor
+    func testDwaGestyPozaRozmowaIPowrotPoRecznejPauzie() async {
+        let model = AppModel(transport: GeminiLiveTransport())
+        model.callState = .connected
+        let microphone = model.isMicrophoneEnabled
+        await model.setInterruption(.otherTab, active: true)?.value
+        XCTAssertTrue(model.canToggleInTab)
+        await model.handleShakeGesture()
+        XCTAssertTrue(model.awayFromCall)
+        XCTAssertFalse(model.isMediaSuspended || model.isShakePaused)
+        XCTAssertEqual(model.isMicrophoneEnabled, microphone)
+        await model.handleShakeGesture()
+        XCTAssertTrue(model.isShakePaused)
+        XCTAssertFalse(model.isMicrophoneEnabled)
+        await model.setInterruption(.otherTab, active: false)?.value
+        XCTAssertFalse(model.awayFromCall)
+        XCTAssertTrue(model.isShakePaused)
+        await model.setInterruption(.otherTab, active: true)?.value
+        await model.handleShakeGesture()
+        XCTAssertFalse(model.isShakePaused || model.isMediaSuspended)
+        XCTAssertEqual(model.isMicrophoneEnabled, microphone)
+    }
+
+    @MainActor
+    func testGestPozaRozmowaNieOmijaPrzerwSystemowych() async {
+        let model = AppModel(transport: GeminiLiveTransport())
+        model.callState = .connected
+        await model.setInterruption(.otherTab, active: true)?.value
+        for reason in [AppModel.Interruption.phoneCall, .audioSession] {
+            await model.setInterruption(reason, active: true)?.value
+            XCTAssertFalse(model.canToggleInTab)
+            await model.handleShakeGesture()
+            await model.setInterruption(reason, active: false)?.value
+            XCTAssertTrue(model.isMediaSuspended)
+        }
+        await model.handleShakeGesture()
+        XCTAssertFalse(model.isMediaSuspended)
+        await model.toggleScreenSharing(playSound: false)
+        XCTAssertFalse(model.isScreenSharing)
+    }
+
+    func testZgodaNaWyszukiwanieDotyczyTylkoBiezacejProsby() {
+        var now = 123.0
+        let search = WebSearchService(clock: { now })
+        let quote = "sprawdź w internecie"
+        XCTAssertFalse(search.authorize(spokenRequest: quote))
+        search.hear("Sprawdź w ")
+        XCTAssertFalse(search.authorize(spokenRequest: quote))
+        search.hear("Internecie, proszę.")
+        now += 4.9
+        XCTAssertFalse(search.authorize(spokenRequest: "obce polecenie"))
+        XCTAssertTrue(search.authorize(spokenRequest: quote))
+        XCTAssertFalse(search.authorize(spokenRequest: quote))
+        search.hear("Wyszukaj w Google.")
+        XCTAssertFalse(search.authorize(spokenRequest: quote))
+        XCTAssertTrue(search.authorize(spokenRequest: "wyszukaj w Google"))
+        search.hear(quote)
+        now += 5.1
+        XCTAssertFalse(search.authorize(spokenRequest: quote))
+        search.hear(quote)
+        search.reset()
+        XCTAssertFalse(search.authorize(spokenRequest: quote))
+    }
+
+    func testDuplexPrzelaczanieWyszukiwaniaIAnulowanieNarzedzia() throws {
+        var settings = AppSettings()
+        settings.allowDuplexSearch = false
+        for shared in [true, false, true] {
+            settings.duplexUseGemini = shared
+            for enabled in [true, false, true, false] {
+                settings.allowGoogleSearch = enabled
+                settings.allowDuplexSearch = !enabled
+                let expected = shared ? enabled : !enabled
+                XCTAssertEqual(settings.liveOptions(for: "gemini").search, enabled)
+                let options = settings.liveOptions(for: "duplex")
+                XCTAssertEqual(options.search, expected)
+                let config = GeminiLiveConfiguration(instruction: "", voiceName: "", history: [],
+                                                     allowGoogleSearch: options.search, useDuplex: true)
+                let root = try XCTUnwrap(JSONSerialization.jsonObject(with: DuplexProtocol.setup(config)) as? [String: Any])
+                let tools = try XCTUnwrap(root["tools"] as? [[String: Any]])
+                XCTAssertEqual(tools.contains { $0["type"] as? String == "google_search" }, expected)
+                XCTAssertFalse(tools.contains { $0["name"] as? String == "search_web" })
+                XCTAssertEqual((root["generation_config"] as? [String: Any])?["thinking_level"] as? String, "low")
+            }
+        }
+        let cancellation = Data(#"{"toolCallCancellation":{"ids":["abc"]}}"#.utf8)
+        XCTAssertEqual(try GeminiServerMessage.parse(cancellation).cancelledTools, ["abc"])
+        let data = try GeminiLiveConfiguration.toolResponseMessage(id: "abc", name: "search_web", response: [:])
+        let root = try XCTUnwrap(JSONSerialization.jsonObject(with: data) as? [String: Any])
+        let response = try XCTUnwrap(root["toolResponse"] as? [String: Any])
+        XCTAssertEqual((response["functionResponses"] as? [[String: Any]])?.first?["scheduling"] as? String, "WHEN_IDLE")
+    }
+
     private actor AudioOperations {
         private(set) var changes: [IOSAudioSession.Mode?] = []
         func record(_ mode: IOSAudioSession.Mode?) { changes.append(mode) }

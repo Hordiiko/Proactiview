@@ -48,6 +48,8 @@ final class AppModel: ObservableObject {
     private let audio = LiveAudioEngine()
     private let callSounds = CallSoundPlayer()
     private let webSearch = WebSearchService()
+    private var pendingSearch: Task<Void, Never>?
+    private var searchID: String?
     private lazy var camera = LiveCameraController()
     #if os(macOS)
     private let screenCapture = MacScreenCaptureController()
@@ -103,7 +105,13 @@ final class AppModel: ObservableObject {
     private var shakeRestoreState: (microphone: Bool, camera: Bool, screen: Bool, light: Bool)?
     private var textEntryVideoRestoreState: (camera: Bool, screen: Bool)?
     enum Interruption: Hashable { case otherTab, phoneCall, audioSession }
-    private var interruptions = Set<Interruption>()
+    @Published private var interruptions = Set<Interruption>()
+    @Published private(set) var awayFromCall = false
+    private var changingPause = false
+    var canToggleInTab: Bool {
+        isCallActive && awayFromCall && interruptions.isSubset(of: [.otherTab])
+            && (!isMediaSuspended || interruptions.contains(.otherTab))
+    }
     @Published private(set) var isMediaSuspended = false
     private var interruptionTask: Task<Void, Never>?
     private var interruptionID = UUID()
@@ -167,9 +175,24 @@ final class AppModel: ObservableObject {
     // Zmiana zakładki, telefon i sesja audio kończą się niezależnie. Ręczna
     // pauza ma własny stan i nigdy nie jest cofana przez powrót na stronę główną.
     @discardableResult
-    func setInterruption(_ reason: Interruption, active: Bool) -> Task<Void, Never>? {
+    func setInterruption(_ reason: Interruption, active: Bool, stayInTab: Bool = false) -> Task<Void, Never>? {
         guard isCallActive else { return nil }
+        if reason == .otherTab {
+            awayFromCall = active || stayInTab
+            if !active { stopVoicePreview() }
+            if !awayFromCall && !isShakePaused && !isMediaSuspended && (restoreScreenAfterPause || restoreScreenOnConnect) {
+                let id = interruptionID
+                return Task { [weak self] in
+                    guard let self, self.interruptionID == id, !self.awayFromCall, self.isCallActive,
+                          !self.isMediaSuspended, !self.isShakePaused, !self.isScreenSharing else { return }
+                    self.restoreScreenAfterPause = false
+                    self.restoreScreenOnConnect = false
+                    await self.toggleScreenSharing(playSound: false)
+                }
+            }
+        }
         if active {
+            stopVoicePreview()
             guard interruptions.insert(reason).inserted else { return interruptionTask }
             guard interruptions.count == 1 else { return interruptionTask }
         } else {
@@ -181,6 +204,7 @@ final class AppModel: ObservableObject {
         if active {
             interruptionTask?.cancel()
             let firstPause = !isMediaSuspended
+            cancelSearch()
             isMediaSuspended = true
             restoreLightAfterPause = restoreLightAfterPause || isLightEnabled
             restoreScreenAfterPause = restoreScreenAfterPause || stopScreen
@@ -235,7 +259,7 @@ final class AppModel: ObservableObject {
             self.log.record(reason == .otherTab ? .tabResume : .phoneResume)
             guard !self.isShakePaused else { return }
             if reason == .otherTab { self.callSounds.play(.shakeon) }
-            if self.restoreScreenAfterPause || self.restoreScreenOnConnect {
+            if !self.awayFromCall && (self.restoreScreenAfterPause || self.restoreScreenOnConnect) {
                 self.restoreScreenOnConnect = false
                 await self.toggleScreenSharing(playSound: false)
                 if self.interruptionID == id && !self.isMediaSuspended { self.restoreScreenAfterPause = false }
@@ -247,10 +271,12 @@ final class AppModel: ObservableObject {
     }
 
     private func resetInterruptions() {
+        cancelSearch()
         interruptionID = UUID()
         interruptionTask?.cancel()
         interruptionTask = nil
         interruptions.removeAll()
+        awayFromCall = false
         isMediaSuspended = false
         restoreLightAfterPause = false
         restoreScreenAfterPause = false
@@ -296,6 +322,10 @@ final class AppModel: ObservableObject {
 
     func stageSettings(_ value: AppSettings) {
         guard value != pendingSettings else { return }
+        if awayFromCall && !isMediaSuspended && !isShakePaused,
+           settings.liveOptions(for: activeProvider) != value.liveOptions(for: activeProvider) {
+            setInterruption(.otherTab, active: true)
+        }
         settingsSaveTask?.cancel()
         pendingSettings = value == settings ? nil : value
         guard pendingSettings != nil else { return }
@@ -481,6 +511,7 @@ final class AppModel: ObservableObject {
     }
 
     func previewAssistantVoice(id: String, useOpenAi: Bool = false, draftKey: String? = nil) async {
+        guard !Task.isCancelled, !isCallActive || (canToggleInTab && (isMediaSuspended || isShakePaused)) else { return }
         if let current = previewingVoiceID {
             stopVoicePreview()
             if current == id { return }
@@ -769,6 +800,7 @@ final class AppModel: ObservableObject {
     }
 
     private func replaceSession(provider: String, automatic: Bool) async {
+        cancelSearch()
         switchingModel = true
         attempts = automatic ? attempts + 1 : 1
         let id = UUID()
@@ -868,6 +900,7 @@ final class AppModel: ObservableObject {
     func toggleMicrophone(playSound: Bool = true) {
         guard (!isMediaSuspended && !isShakePaused) || !playSound else { return }
         isMicrophoneEnabled.toggle()
+        if !isMicrophoneEnabled { cancelSearch() }
         log.record(isMicrophoneEnabled ? .microphoneOn : .microphoneOff)
         updateAudioCapture()
 #if os(iOS)
@@ -976,13 +1009,26 @@ final class AppModel: ObservableObject {
     }
 
     func handleShakeGesture() async {
-        guard isCallActive, !isMediaSuspended else { return }
+        guard isCallActive, !changingPause, !awayFromCall || canToggleInTab else { return }
+        changingPause = true
+        defer { changingPause = false }
+        if awayFromCall {
+            let id = interruptionID
+            stopVoicePreview()
+            flushSettings()
+            if interruptions.contains(.otherTab) {
+                await setInterruption(.otherTab, active: false, stayInTab: true)?.value
+                // Ręczna pauza sprzed zmiany zakładki wymaga również przywrócenia źródeł.
+                guard interruptionID == id, isCallActive, isShakePaused, canToggleInTab else { return }
+            }
+        }
+        guard !isMediaSuspended else { return }
         if let restore = shakeRestoreState {
             resetShake()
             if needsSessionRefresh {
                 isMicrophoneEnabled = restore.microphone
                 isCameraRequestedEnabled = restore.camera
-                restoreScreenOnConnect = restore.screen
+                restoreScreenOnConnect = restore.screen || restoreScreenAfterPause || restoreScreenOnConnect
                 restoreLightAfterPause = restore.light
                 await refreshSession()
                 return
@@ -991,7 +1037,14 @@ final class AppModel: ObservableObject {
             await transport.setReplyPaused(false)
             if restore.camera, !isCameraEnabled { await applyCameraState(enabled: true, playSound: false) }
             #if os(macOS) || os(iOS)
-            if restore.screen, !isScreenSharing { await toggleScreenSharing(playSound: false) }
+            if restore.screen || restoreScreenAfterPause || restoreScreenOnConnect {
+                if awayFromCall { restoreScreenAfterPause = true }
+                else if !isScreenSharing && !isMediaSuspended {
+                    restoreScreenAfterPause = false
+                    restoreScreenOnConnect = false
+                    await toggleScreenSharing(playSound: false)
+                }
+            }
             #endif
             if restore.light, isCameraEnabled { try? await setLight(enabled: true) }
             AccessibilityAnnouncer.announce(L("call.media_resumed"))
@@ -1071,7 +1124,7 @@ final class AppModel: ObservableObject {
 
     #if os(macOS) || os(iOS)
     func toggleScreenSharing(playSound: Bool = true) async {
-        guard !isShakePaused, !isMediaSuspended else { return }
+        guard !awayFromCall, !isShakePaused, !isMediaSuspended else { return }
         if isScreenSharing {
             screenID = UUID()
             log.record(.screenOff)
@@ -1458,12 +1511,13 @@ final class AppModel: ObservableObject {
                 }
             }
 #if os(macOS) || os(iOS)
-            if restoreScreenOnConnect && !isShakePaused && !isMediaSuspended {
+            if restoreScreenOnConnect && !awayFromCall && !isShakePaused && !isMediaSuspended {
                 restoreScreenOnConnect = false
                 await toggleScreenSharing()
             }
 #endif
         case .reconnecting:
+            cancelSearch()
             endReply()
             log.record(.reconnecting)
             connectionStart = ProcessInfo.processInfo.systemUptime
@@ -1472,7 +1526,7 @@ final class AppModel: ObservableObject {
         case let .inputTranscript(text):
             guard !isShakePaused, !isMediaSuspended else { return }
             diagnostic("transkrypcja wejścia znaki=\(text.count)")
-            webSearch.hear(text)
+            if canSearch { webSearch.hear(text) }
             appendTranscript(gemini: false, text: text)
             if usesDuplex && isMicrophoneEnabled && connectionCuePlayed {
                 await handleSpokenCommand(text)
@@ -1495,6 +1549,7 @@ final class AppModel: ObservableObject {
             }
             await playResponseAudio(data)
         case .interrupted:
+            cancelSearch()
             endReply()
             log.record(.interrupted)
             diagnostic("PRZERWANIE OD MODELU")
@@ -1504,6 +1559,7 @@ final class AppModel: ObservableObject {
         case .replyFinished:
             endReply()
         case .turnComplete:
+            if pendingSearch == nil { webSearch.reset() }
             if !usesDuplex { endReply() }
             diagnostic("koniec tury")
             activeTranscriptSpeaker = nil
@@ -1535,6 +1591,8 @@ final class AppModel: ObservableObject {
             }
         case let .mediaMetrics(message):
             diagnostic(message)
+        case let .toolsCancelled(ids):
+            if let searchID, ids.contains(searchID) { cancelSearch() }
         case let .toolRequested(call):
             if usesDuplex && !duplexToolIDs.insert(call.id).inserted { return }
             if isMediaSuspended || isShakePaused || (usesDuplex && !isMicrophoneEnabled) {
@@ -1542,13 +1600,8 @@ final class AppModel: ObservableObject {
                 return
             }
             if call.name == WebSearchService.toolName {
-                guard sessionOptions?.search == true, settings.allowGoogleSearch,
-                      isMicrophoneEnabled,
-                      let query = call.query,
-                      let spokenRequest = call.spokenRequest,
-                      webSearch.authorize(spokenRequest: spokenRequest),
-                      let key = try? keyStore.read(),
-                      !key.isEmpty else {
+                guard pendingSearch == nil, canSearch, let query = call.query,
+                      let quote = call.spokenRequest, !quote.isEmpty, quote.count <= 2_000 else {
                     try? await transport.sendToolResponse(
                         id: call.id,
                         name: call.name,
@@ -1556,8 +1609,7 @@ final class AppModel: ObservableObject {
                     )
                     return
                 }
-                let response = await webSearch.search(apiKey: key, query: query)
-                try? await transport.sendToolResponse(id: call.id, name: call.name, response: response)
+                startSearch(id: call.id, query: query, quote: quote)
                 return
             }
             if call.name == "end_call" {
@@ -1705,13 +1757,54 @@ final class AppModel: ObservableObject {
         continuedConversationID = conversation?.id
     }
 
+    private var canSearch: Bool {
+        isCallActive && !usesDuplex && !usesOpenAi && isMicrophoneEnabled && !isShakePaused
+            && !isMediaSuspended && sessionOptions?.search == true && settings.allowGoogleSearch
+    }
+
+    private func cancelSearch() {
+        pendingSearch?.cancel()
+        pendingSearch = nil
+        searchID = nil
+        webSearch.reset()
+    }
+
+    // Transkrypcja i żądanie narzędzia docierają osobno. Odbiór głosu i zdarzeń
+    // musi działać także wtedy, gdy czekamy na brakujący fragment lub wynik Google.
+    private func startSearch(id: String, query: String, quote: String) {
+        let session = callID
+        searchID = id
+        pendingSearch = Task { [weak self] in
+            guard let self else { return }
+            defer {
+                if !Task.isCancelled && self.searchID == id {
+                    self.pendingSearch = nil
+                    self.searchID = nil
+                }
+            }
+            var response: [String: Any] = ["error": WebSearchService.permissionError]
+            for attempt in 0...10 {
+                if attempt > 0 { try? await Task.sleep(for: .milliseconds(200)) }
+                guard !Task.isCancelled, self.callID == session, self.canSearch else { return }
+                if self.sentAudio && self.webSearch.authorize(spokenRequest: quote) {
+                    if let key = try? self.keyStore.read(), !key.isEmpty {
+                        response = await self.webSearch.search(apiKey: key, query: query)
+                    }
+                    break
+                }
+            }
+            guard !Task.isCancelled, self.callID == session, self.canSearch else { return }
+            try? await self.transport.sendToolResponse(id: id, name: WebSearchService.toolName, response: response)
+        }
+    }
+
     private func clearCallContext() {
         liveTranscript = []
         continuedConversationID = nil
         activeTranscriptSpeaker = nil
         switchConversation = nil
         switchRollbackProvider = nil
-        webSearch.reset()
+        cancelSearch()
     }
 
     private func appendTranscript(gemini: Bool, text: String) {

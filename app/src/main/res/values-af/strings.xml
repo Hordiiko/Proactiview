@@ -193,7 +193,7 @@
     <string name="tips">Gebruik wenke</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Gebruik Gemini 4 Live se instellings</string>
-    <string name="rayban_title">Ray-Ban Meta bril</string>
+    <string name="rayban_title">Stel die verbinding met Meta-bril op</string>
     <string name="rayban_instructions">Koppel jou bril in Meta AI. Koppel hier en laat toegang tot die brilkamera toe. Tydens \'n video-oproep skakel Proactiview oor na die bril wanneer die prentjie stabiel is. As die prentjie verlore gaan, kan die toepassing terugkeer na die foonkamera terwyl dit op die voorgrond is as u toegang toegelaat het.</string>
     <string name="rayban_connect">Koppel aan Meta</string>
     <string name="rayban_disconnect">Ontkoppel van Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Wys oortjies tydens ’n gesprek</string>
     <string name="show_call_tabs_info">Wanneer jy na ’n ander oortjie gaan, word die gesprek outomaties onderbreek. Dit gaan voort wanneer jy na die tuisblad terugkeer.</string>
     <string name="call_state_paused">Gesprek onderbreek</string>
+    <string name="call_resume">Hervat gesprek</string>
+    <string name="call_pause">Onderbreek gesprek</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

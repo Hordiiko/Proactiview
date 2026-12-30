@@ -193,7 +193,7 @@
     <string name="tips">የአጠቃቀም ምክሮች</string>
     <string name="speaker_gemini">ሞዴል</string>
     <string name="duplex_shared">የGemini 4 Live ቅንብሮችን ተጠቀም</string>
-    <string name="rayban_title">Ray-Ban Meta መነጽሮች</string>
+    <string name="rayban_title">የMeta መነጽር ግንኙነት ቅንብር</string>
     <string name="rayban_instructions">መነጽርዎን በMeta AI ውስጥ ያጣምሩ። እዚህ ይገናኙ እና ወደ መነፅር ካሜራ መዳረሻ ይፍቀዱ። በቪዲዮ ጥሪ ጊዜ ፕሮአክቲቪው ምስሉ ሲረጋጋ ወደ መነጽሮች ይቀየራል። ምስሉ ከጠፋ፣ መዳረሻ ከፈቀዱ አፕሊኬሽኑ ወደ ስልኩ ካሜራ ሊመለስ ይችላል።</string>
     <string name="rayban_connect">ከሜታ ጋር ይገናኙ</string>
     <string name="rayban_disconnect">ከሜታ ግንኙነት አቋርጥ</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">በውይይት ጊዜ ትሮችን አሳይ</string>
     <string name="show_call_tabs_info">ወደ ሌላ ትር ሲቀይሩ ውይይቱ በራስ ሰር ለጊዜው ይቆማል። ወደ መነሻ ገጹ ሲመለሱ ይቀጥላል።</string>
     <string name="call_state_paused">ውይይቱ ለጊዜው ቆሟል</string>
+    <string name="call_resume">ውይይቱን ቀጥል</string>
+    <string name="call_pause">ውይይቱን ለአፍታ አቁም</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s – %2$s</string>
 </resources>

@@ -193,7 +193,7 @@
     <string name="tips">Lietošanas padomi</string>
     <string name="speaker_gemini">Modelis</string>
     <string name="duplex_shared">Izmantot Gemini 4 Live iestatījumus</string>
-    <string name="rayban_title">Ray-Ban Meta brilles</string>
+    <string name="rayban_title">Savienojuma ar Meta brillēm iestatīšana</string>
     <string name="rayban_instructions">Savienojiet savas brilles, izmantojot Meta AI. Pievienojieties šeit un atļaujiet piekļuvi briļļu kamerai. Videozvana laikā Proactiview pārslēdzas uz brillēm, kad attēls ir stabils. Ja attēls tiek pazaudēts, lietotne var atgriezties tālruņa kamerā, atrodoties priekšplānā, ja esat atļāvis piekļuvi.</string>
     <string name="rayban_connect">Izveidojiet savienojumu ar Meta</string>
     <string name="rayban_disconnect">Atvienojieties no Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Sarunas laikā rādīt cilnes</string>
     <string name="show_call_tabs_info">Pārejot uz citu cilni, saruna tiek automātiski pauzēta. Atgriežoties sākumlapā, saruna turpinās.</string>
     <string name="call_state_paused">Saruna apturēta</string>
+    <string name="call_resume">Atsākt sarunu</string>
+    <string name="call_pause">Pauzēt sarunu</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

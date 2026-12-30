@@ -193,7 +193,7 @@
     <string name="tips">Käyttövinkkejä</string>
     <string name="speaker_gemini">Malli</string>
     <string name="duplex_shared">Käytä Gemini 4 Liven asetuksia</string>
-    <string name="rayban_title">Ray-Ban Meta lasit</string>
+    <string name="rayban_title">Meta-lasien yhteysasetukset</string>
     <string name="rayban_instructions">Yhdistä silmälasit Meta AI:lla. Yhdistä tähän ja salli pääsy lasien kameraan. Videopuhelun aikana Proactiview vaihtaa laseihin, kun kuva on vakaa. Jos kuva katoaa, sovellus voi palata puhelimen kameraan ollessasi etualalla, jos sallit pääsyn.</string>
     <string name="rayban_connect">Yhdistä Metaan</string>
     <string name="rayban_disconnect">Katkaise yhteys Metaan</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Näytä välilehdet keskustelun aikana</string>
     <string name="show_call_tabs_info">Toiselle välilehdelle siirtyminen keskeyttää keskustelun automaattisesti. Keskustelu jatkuu, kun palaat etusivulle.</string>
     <string name="call_state_paused">Keskustelu on tauolla</string>
+    <string name="call_resume">Jatka keskustelua</string>
+    <string name="call_pause">Keskeytä keskustelu</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

@@ -193,7 +193,7 @@
     <string name="tips">Nýtsluráð</string>
     <string name="speaker_gemini">Modell</string>
     <string name="duplex_shared">Brúka stillingarnar hjá Gemini 4 Live</string>
-    <string name="rayban_title">Ray-Ban Meta brillur</string>
+    <string name="rayban_title">Set sambandið við Meta-brillur upp</string>
     <string name="rayban_instructions">Para brillurnar í Meta AI. Set samband her og gev atgongd til brillumyndatólið. Undir videosamrøðu skiftir Proactiview til brillurnar, tá myndin er støðug. Um myndin er burtur, kann appin venda aftur til telefonmyndatólið, meðan hon er í forgrundini, um tú loyvdi atgongd.</string>
     <string name="rayban_connect">Set teg í samband við Meta</string>
     <string name="rayban_disconnect">Kopla sambandið frá Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Vís fanur undir samrøðuni</string>
     <string name="show_call_tabs_info">Tá ið tú skiftir til eina aðra fanu, steðgar samrøðan sjálvvirkandi á. Hon heldur fram, tá ið tú kemur aftur á forsíðuna.</string>
     <string name="call_state_paused">Samrøðan er steðgað fyribils</string>
+    <string name="call_resume">Halt fram við samrøðuni</string>
+    <string name="call_pause">Steðga samrøðuni fyribils</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

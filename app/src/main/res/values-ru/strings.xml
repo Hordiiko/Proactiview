@@ -193,7 +193,7 @@
     <string name="tips">Советы по использованию</string>
     <string name="speaker_gemini">Модель</string>
     <string name="duplex_shared">Использовать настройки Gemini 4 Live</string>
-    <string name="rayban_title">очки Ray-Ban Meta</string>
+    <string name="rayban_title">Настройка подключения к очкам Meta</string>
     <string name="rayban_instructions">Соедините свои очки с помощью Meta AI. Подключитесь здесь и разрешите доступ к камере очков. Во время видеозвонка Proactiview переключается на очки, когда изображение становится стабильным. Если изображение потеряно, приложение может вернуться к камере телефона, находясь на переднем плане, если вы разрешили доступ.</string>
     <string name="rayban_connect">Подключиться к Мете</string>
     <string name="rayban_disconnect">Отключиться от Меты</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Показывать вкладки во время разговора</string>
     <string name="show_call_tabs_info">При переходе на другую вкладку разговор автоматически приостанавливается. Когда вы возвращаетесь на главную страницу, разговор возобновляется.</string>
     <string name="call_state_paused">Разговор приостановлен</string>
+    <string name="call_resume">Возобновить разговор</string>
+    <string name="call_pause">Приостановить разговор</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

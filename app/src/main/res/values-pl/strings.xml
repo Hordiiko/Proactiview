@@ -191,7 +191,7 @@
     <string name="tips">Porady na temat użytkowania</string>
     <string name="speaker_gemini">Odpowiedź modelu</string>
     <string name="duplex_shared">Użyj ustawień Gemini 4 Live</string>
-    <string name="rayban_title">Okulary Ray-Ban Meta</string>
+    <string name="rayban_title">Konfiguracja połączenia z okularami Meta</string>
     <string name="rayban_instructions">Sparuj okulary w Meta AI. Połącz je tutaj i zezwól na dostęp do kamery okularów. Podczas rozmowy wideo Proactiview przełączy się na okulary, gdy obraz będzie stabilny. Po utracie obrazu aplikacja może wrócić do aparatu telefonu, jeśli jest na pierwszym planie i ma do niego dostęp.</string>
     <string name="rayban_connect">Połącz z Meta</string>
     <string name="rayban_disconnect">Rozłącz z Meta</string>
@@ -210,8 +210,10 @@
     <string name="call_switch_camera">Zmień aparat</string>
     <string name="call_toggle_transcript">Pokaż lub ukryj transkrypcję na żywo</string>
     <string name="show_call_tabs">Pokazuj zakładki podczas rozmowy</string>
-    <string name="show_call_tabs_info">Przejście do innej zakładki automatycznie wstrzymuje rozmowę. Powrót na stronę główną ją wznawia.</string>
+    <string name="show_call_tabs_info">Zmiana zakładki wstrzymuje rozmowę. Powrót na stronę główną ją wznawia. Możesz też włączyć gest potrząśnięcia, aby wznawiać i wstrzymywać rozmowę w dowolnej zakładce.</string>
     <string name="call_state_paused">Rozmowa wstrzymana</string>
+    <string name="call_resume">Wznów rozmowę</string>
+    <string name="call_pause">Wstrzymaj rozmowę</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

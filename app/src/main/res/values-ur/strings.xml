@@ -193,7 +193,7 @@
     <string name="tips">استعمال کی تجاویز</string>
     <string name="speaker_gemini">ماڈل</string>
     <string name="duplex_shared">Gemini 4 Live کی ترتیبات استعمال کریں</string>
-    <string name="rayban_title">رے بان میٹا شیشے</string>
+    <string name="rayban_title">Meta چشمے کا کنکشن سیٹ اپ کریں</string>
     <string name="rayban_instructions">اپنے شیشوں کو میٹا اے آئی میں جوڑیں۔ یہاں جڑیں اور شیشے والے کیمرے تک رسائی کی اجازت دیں۔ ویڈیو کال کے دوران، تصویر کے مستحکم ہونے پر Proactivew شیشے پر سوئچ کرتا ہے۔ اگر تصویر گم ہو جاتی ہے، اگر آپ رسائی کی اجازت دیتے ہیں تو ایپ پیش منظر میں رہتے ہوئے فون کے کیمرے پر واپس آ سکتی ہے۔</string>
     <string name="rayban_connect">میٹا سے جڑیں۔</string>
     <string name="rayban_disconnect">میٹا سے رابطہ منقطع کریں۔</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">گفتگو کے دوران ٹیب دکھائیں</string>
     <string name="show_call_tabs_info">دوسرے ٹیب پر جانے سے گفتگو خود بخود رک جاتی ہے۔ ہوم پیج پر واپس آنے پر گفتگو دوبارہ شروع ہو جاتی ہے۔</string>
     <string name="call_state_paused">گفتگو عارضی طور پر روک دی گئی ہے</string>
+    <string name="call_resume">گفتگو دوبارہ شروع کریں</string>
+    <string name="call_pause">گفتگو عارضی طور پر روکیں</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s۔ %2$s</string>
 </resources>

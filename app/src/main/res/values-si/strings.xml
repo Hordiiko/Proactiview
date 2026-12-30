@@ -193,7 +193,7 @@
     <string name="tips">භාවිත ඉඟි</string>
     <string name="speaker_gemini">ආකෘතිය</string>
     <string name="duplex_shared">Gemini 4 Live සැකසුම් භාවිත කරන්න</string>
-    <string name="rayban_title">රේ-බෑන් මෙටා වීදුරු</string>
+    <string name="rayban_title">Meta ඇස් කණ්ණාඩි සම්බන්ධතාව සකසන්න</string>
     <string name="rayban_instructions">Meta AI හි ඔබේ කණ්ණාඩි යුගල කරන්න. මෙහි සම්බන්ධ වී වීදුරු කැමරාවට ප්‍රවේශ වීමට ඉඩ දෙන්න. වීඩියෝ ඇමතුමක් අතරතුර, පින්තූරය ස්ථායී වූ විට Proactiview වීදුරු වෙත මාරු වේ. පින්තූරය නැති වුවහොත්, ඔබ ප්‍රවේශයට ඉඩ දුන්නේ නම්, යෙදුමට පෙරබිමේ සිටියදී දුරකථන කැමරාව වෙත ආපසු යා හැක.</string>
     <string name="rayban_connect">Meta වෙත සම්බන්ධ කරන්න</string>
     <string name="rayban_disconnect">Meta වෙතින් විසන්ධි කරන්න</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">සංවාදය අතරතුර ටැබ් පෙන්වන්න</string>
     <string name="show_call_tabs_info">වෙනත් ටැබයකට මාරු වූ විට සංවාදය ස්වයංක්‍රීයව විරාම ගැන්වේ. මුල් පිටුවට ආපසු පැමිණි විට එය යළි ඇරඹේ.</string>
     <string name="call_state_paused">සංවාදය තාවකාලිකව නවත්වා ඇත</string>
+    <string name="call_resume">සංවාදය යළි අරඹන්න</string>
+    <string name="call_pause">සංවාදය මඳකට නවත්වන්න</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

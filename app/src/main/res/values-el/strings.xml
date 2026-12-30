@@ -193,7 +193,7 @@
     <string name="tips">Συμβουλές χρήσης</string>
     <string name="speaker_gemini">Μοντέλο</string>
     <string name="duplex_shared">Χρήση των ρυθμίσεων του Gemini 4 Live</string>
-    <string name="rayban_title">Γυαλιά Ray-Ban Meta</string>
+    <string name="rayban_title">Ρύθμιση σύνδεσης με τα γυαλιά Meta</string>
     <string name="rayban_instructions">Συνδυάστε τα γυαλιά σας στο Meta AI. Συνδεθείτε εδώ και επιτρέψτε την πρόσβαση στην κάμερα των γυαλιών. Κατά τη διάρκεια μιας βιντεοκλήσης, το Proactiview αλλάζει στα γυαλιά όταν η εικόνα είναι σταθερή. Εάν η εικόνα χαθεί, η εφαρμογή μπορεί να επιστρέψει στην κάμερα του τηλεφώνου ενώ βρίσκεται στο προσκήνιο, εάν επιτρέψετε την πρόσβαση.</string>
     <string name="rayban_connect">Συνδεθείτε στο Meta</string>
     <string name="rayban_disconnect">Αποσύνδεση από το Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Εμφάνιση καρτελών κατά τη συνομιλία</string>
     <string name="show_call_tabs_info">Η μετάβαση σε άλλη καρτέλα διακόπτει προσωρινά τη συνομιλία. Η συνομιλία συνεχίζεται αυτόματα όταν επιστρέφετε στην αρχική σελίδα.</string>
     <string name="call_state_paused">Η συνομιλία τέθηκε σε παύση</string>
+    <string name="call_resume">Συνέχιση συνομιλίας</string>
+    <string name="call_pause">Παύση συνομιλίας</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

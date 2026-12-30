@@ -193,7 +193,7 @@
     <string name="tips">ਵਰਤੋਂ ਦੇ ਸੁਝਾਅ</string>
     <string name="speaker_gemini">ਮਾਡਲ</string>
     <string name="duplex_shared">Gemini 4 Live ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਵਰਤੋ</string>
-    <string name="rayban_title">ਰੇ-ਬੈਨ ਮੈਟਾ ਗਲਾਸ</string>
+    <string name="rayban_title">Meta ਐਨਕਾਂ ਨਾਲ ਕਨੈਕਸ਼ਨ ਸੈੱਟ ਕਰੋ</string>
     <string name="rayban_instructions">Meta AI ਵਿੱਚ ਆਪਣੇ ਐਨਕਾਂ ਨੂੰ ਜੋੜੋ। ਇੱਥੇ ਕਨੈਕਟ ਕਰੋ ਅਤੇ ਐਨਕਾਂ ਵਾਲੇ ਕੈਮਰੇ ਤੱਕ ਪਹੁੰਚ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ। ਵੀਡੀਓ ਕਾਲ ਦੇ ਦੌਰਾਨ, ਜਦੋਂ ਤਸਵੀਰ ਸਥਿਰ ਹੁੰਦੀ ਹੈ ਤਾਂ ਪ੍ਰੋਐਕਟਿਵਿਊ ਐਨਕਾਂ \'ਤੇ ਸਵਿਚ ਕਰਦਾ ਹੈ। ਜੇਕਰ ਤਸਵੀਰ ਗੁੰਮ ਹੋ ਜਾਂਦੀ ਹੈ, ਜੇਕਰ ਤੁਸੀਂ ਐਕਸੈਸ ਦੀ ਇਜਾਜ਼ਤ ਦਿੰਦੇ ਹੋ, ਤਾਂ ਐਪ ਫੋਰਗਰਾਉਂਡ ਵਿੱਚ ਹੁੰਦੇ ਹੋਏ ਫ਼ੋਨ ਕੈਮਰੇ \'ਤੇ ਵਾਪਸ ਆ ਸਕਦੀ ਹੈ।</string>
     <string name="rayban_connect">ਮੈਟਾ ਨਾਲ ਕਨੈਕਟ ਕਰੋ</string>
     <string name="rayban_disconnect">ਮੈਟਾ ਤੋਂ ਡਿਸਕਨੈਕਟ ਕਰੋ</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">ਗੱਲਬਾਤ ਦੌਰਾਨ ਟੈਬਾਂ ਦਿਖਾਓ</string>
     <string name="show_call_tabs_info">ਕਿਸੇ ਹੋਰ ਟੈਬ ’ਤੇ ਜਾਣ ਨਾਲ ਗੱਲਬਾਤ ਆਪਣੇ ਆਪ ਰੁਕ ਜਾਂਦੀ ਹੈ। ਮੁੱਖ ਪੰਨੇ ’ਤੇ ਪਰਤਣ ਨਾਲ ਇਹ ਮੁੜ ਸ਼ੁਰੂ ਹੋ ਜਾਂਦੀ ਹੈ।</string>
     <string name="call_state_paused">ਗੱਲਬਾਤ ਕੁਝ ਸਮੇਂ ਲਈ ਰੋਕੀ ਗਈ ਹੈ</string>
+    <string name="call_resume">ਗੱਲਬਾਤ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ</string>
+    <string name="call_pause">ਗੱਲਬਾਤ ਰੋਕੋ</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s। %2$s</string>
 </resources>

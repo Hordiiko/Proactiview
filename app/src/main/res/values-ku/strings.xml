@@ -193,7 +193,7 @@
     <string name="tips">Serişteyên Bikaranîna</string>
     <string name="speaker_gemini">Cins</string>
     <string name="duplex_shared">Mîhengên Gemini 4 Live bi kar bîne</string>
-    <string name="rayban_title">qedehên Ray-Ban Meta</string>
+    <string name="rayban_title">Girêdana bi berçavkên Meta re saz bike</string>
     <string name="rayban_instructions">Çavên xwe di Meta AI-ê de hev bikin. Li vir girêdin û destûr bidin ku bigihîjin kameraya qedehan. Di dema têlefonek vîdyoyê de, Proactiview gava ku wêne aram be, li şûşeyan diguhere. Ger wêne winda bibe, heke hûn destûr bidin ku hûn gihîştinê, sepan dikare vegere kameraya têlefonê dema ku li pêşiyê ye.</string>
     <string name="rayban_connect">Bi Meta ve girêdayî ye</string>
     <string name="rayban_disconnect">Ji Meta veqetin</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Di dema axaftinê de hilpekînan nîşan bide</string>
     <string name="show_call_tabs_info">Dema ku hûn derbasî hilpekîneke din dibin, axaftin bixweber raweste. Dema ku hûn vedigerin rûpela sereke, ew berdewam dike.</string>
     <string name="call_state_paused">Axaftin demkî hatiye rawestandin</string>
+    <string name="call_resume">Axaftinê bidomîne</string>
+    <string name="call_pause">Axaftinê rawestîne</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

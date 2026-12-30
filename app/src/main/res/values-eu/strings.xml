@@ -193,7 +193,7 @@
     <string name="tips">Erabilerarako aholkuak</string>
     <string name="speaker_gemini">Eredua</string>
     <string name="duplex_shared">Erabili Gemini 4 Live-ren ezarpenak</string>
-    <string name="rayban_title">Ray-Ban Meta betaurrekoak</string>
+    <string name="rayban_title">Konfiguratu Meta betaurrekoekiko konexioa</string>
     <string name="rayban_instructions">Parekatu betaurrekoak Meta AI-n. Konektatu hemen eta baimendu betaurrekoen kamerarako sarbidea. Bideo-dei batean, Proactiview betaurrekoetara aldatzen da argazkia egonkorra denean. Argazkia galtzen bada, aplikazioa telefonoaren kamerara itzul daiteke lehen planoan dagoen bitartean sarbidea baimentzen baduzu.</string>
     <string name="rayban_connect">Konektatu Meta-ra</string>
     <string name="rayban_disconnect">Deskonektatu Metatik</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Erakutsi fitxak elkarrizketan zehar</string>
     <string name="show_call_tabs_info">Beste fitxa batera aldatzean, elkarrizketa automatikoki eteten da. Hasierako orrira itzultzean, elkarrizketak jarraitzen du.</string>
     <string name="call_state_paused">Elkarrizketa pausatuta</string>
+    <string name="call_resume">Jarraitu elkarrizketarekin</string>
+    <string name="call_pause">Pausatu elkarrizketa</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

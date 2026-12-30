@@ -193,7 +193,7 @@
     <string name="tips">გამოყენების რჩევები</string>
     <string name="speaker_gemini">მოდელი</string>
     <string name="duplex_shared">Gemini 4 Live-ის პარამეტრების გამოყენება</string>
-    <string name="rayban_title">Ray-Ban Meta სათვალე</string>
+    <string name="rayban_title">Meta-ს სათვალესთან კავშირის გამართვა</string>
     <string name="rayban_instructions">დააწყვილეთ სათვალე Meta AI-ში. დაუკავშირდით აქ და მიეცით წვდომა სათვალეების კამერაზე. ვიდეო ზარის დროს Proactiview გადადის სათვალეზე, როდესაც სურათი სტაბილურია. თუ სურათი დაიკარგება, აპს შეუძლია დაუბრუნდეს ტელეფონის კამერას წინა პლანზე ყოფნისას, თუ წვდომის უფლებას მისცემთ.</string>
     <string name="rayban_connect">დაუკავშირდით Meta-ს</string>
     <string name="rayban_disconnect">გათიშეთ Meta-დან</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">საუბრისას ჩანართების ჩვენება</string>
     <string name="show_call_tabs_info">სხვა ჩანართზე გადასვლისას საუბარი ავტომატურად შეჩერდება. მთავარ გვერდზე დაბრუნებისას საუბარი გაგრძელდება.</string>
     <string name="call_state_paused">საუბარი დროებით შეჩერებულია</string>
+    <string name="call_resume">საუბრის გაგრძელება</string>
+    <string name="call_pause">საუბრის შეჩერება</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s – %2$s</string>
 </resources>

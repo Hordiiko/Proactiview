@@ -193,7 +193,7 @@
     <string name="tips">အသုံးပြုမှုအကြံပြုချက်များ</string>
     <string name="speaker_gemini">မော်ဒယ်</string>
     <string name="duplex_shared">Gemini 4 Live ၏ ဆက်တင်များကို သုံးပါ</string>
-    <string name="rayban_title">Ray-Ban Meta မျက်မှန်</string>
+    <string name="rayban_title">Meta မျက်မှန်နှင့် ချိတ်ဆက်မှု သတ်မှတ်ရန်</string>
     <string name="rayban_instructions">Meta AI တွင် သင့်မျက်မှန်ကို တွဲချိတ်ပါ။ ဤနေရာတွင် ချိတ်ဆက်ပြီး မျက်မှန်ကင်မရာကို အသုံးပြုခွင့်ပေးပါ။ ဗီဒီယိုခေါ်ဆိုမှုတစ်ခုအတွင်း၊ ရုပ်ပုံတည်ငြိမ်သောအခါတွင် Proactiview သည် မျက်မှန်သို့ပြောင်းသည်။ အကယ်၍ ဓာတ်ပုံပျောက်ဆုံးသွားပါက၊ သင်ဝင်ရောက်ခွင့်ပြုပါက အက်ပ်သည် အရှေ့ဘက်တွင်ရှိနေစဉ် ဖုန်းကင်မရာသို့ ပြန်သွားနိုင်သည်။</string>
     <string name="rayban_connect">Meta သို့ ချိတ်ဆက်ပါ။</string>
     <string name="rayban_disconnect">Meta မှ ချိတ်ဆက်မှုဖြုတ်ပါ။</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">စကားပြောနေစဉ် တဘ်များကို ပြပါ</string>
     <string name="show_call_tabs_info">အခြားတဘ်သို့ ပြောင်းသည့်အခါ စကားဝိုင်းကို အလိုအလျောက် ခေတ္တရပ်ပါမည်။ ပင်မစာမျက်နှာသို့ ပြန်ရောက်သည့်အခါ ဆက်လက်ပြောဆိုနိုင်ပါမည်။</string>
     <string name="call_state_paused">စကားပြောဆိုမှုကို ခေတ္တရပ်ထားသည်</string>
+    <string name="call_resume">စကားပြောခြင်းကို ဆက်လုပ်ရန်</string>
+    <string name="call_pause">စကားပြောခြင်းကို ခဏရပ်ရန်</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s – %2$s</string>
 </resources>

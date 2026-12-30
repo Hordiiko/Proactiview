@@ -193,7 +193,7 @@
     <string name="tips">Dicas de uso</string>
     <string name="speaker_gemini">Modelo</string>
     <string name="duplex_shared">Usar as configurações do Gemini 4 Live</string>
-    <string name="rayban_title">Óculos Ray Ban Meta</string>
+    <string name="rayban_title">Configurar a conexão com os óculos Meta</string>
     <string name="rayban_instructions">Emparelhe seus óculos no Meta AI. Conecte-se aqui e permita o acesso à câmera dos óculos. Durante uma videochamada, o Proactivview muda para os óculos quando a imagem está estável. Se a imagem for perdida, o aplicativo poderá retornar para a câmera do telefone enquanto estiver em primeiro plano, se você tiver permitido o acesso.</string>
     <string name="rayban_connect">Conecte-se ao Meta</string>
     <string name="rayban_disconnect">Desconectar-se do Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Mostrar abas durante a conversa</string>
     <string name="show_call_tabs_info">Ao mudar de aba, a conversa é pausada automaticamente. Ela é retomada quando você volta à tela inicial.</string>
     <string name="call_state_paused">Conversa pausada</string>
+    <string name="call_resume">Retomar a conversa</string>
+    <string name="call_pause">Pausar a conversa</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

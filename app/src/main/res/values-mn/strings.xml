@@ -193,7 +193,7 @@
     <string name="tips">Хэрэглэх зөвлөмжүүд</string>
     <string name="speaker_gemini">Загвар</string>
     <string name="duplex_shared">Gemini 4 Live-ийн тохиргоог ашиглах</string>
-    <string name="rayban_title">Рэй-Бан Мета нүдний шил</string>
+    <string name="rayban_title">Meta нүдний шилний холболтыг тохируулах</string>
     <string name="rayban_instructions">Мета AI дээр нүдний шилээ хослуулаарай. Энд холбогдож, нүдний шилний камерт хандахыг зөвшөөрнө үү. Видео дуудлагын үеэр зураг тогтвортой байх үед Proactiview нүдний шил рүү шилждэг. Хэрэв зураг алдагдсан бол, хэрэв та хандахыг зөвшөөрвөл програм нь утасны камер руу буцаж очих боломжтой.</string>
     <string name="rayban_connect">Мета руу холбогдоно уу</string>
     <string name="rayban_disconnect">Метагаас салгах</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Ярилцаж байхдаа табуудыг харуулах</string>
     <string name="show_call_tabs_info">Өөр таб руу шилжихэд яриа автоматаар түр зогсоно. Нүүр хуудас руу буцахад яриа үргэлжилнэ.</string>
     <string name="call_state_paused">Яриаг түр зогсоосон</string>
+    <string name="call_resume">Яриаг үргэлжлүүлэх</string>
+    <string name="call_pause">Яриаг түр зогсоох</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

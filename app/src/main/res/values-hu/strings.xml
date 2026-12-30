@@ -193,7 +193,7 @@
     <string name="tips">Használati tippek</string>
     <string name="speaker_gemini">Modell</string>
     <string name="duplex_shared">A Gemini 4 Live beállításainak használata</string>
-    <string name="rayban_title">Ray-Ban Meta szemüveg</string>
+    <string name="rayban_title">A Meta szemüveg kapcsolatának beállítása</string>
     <string name="rayban_instructions">Párosítsa szemüvegét a Meta AI segítségével. Csatlakozzon ide, és engedélyezze a hozzáférést a szemüveg kamerájához. Videohívás közben a Proactiview szemüvegre vált, ha a kép stabil. Ha a kép elveszik, az alkalmazás visszatérhet a telefon kamerájához, miközben az előtérben van, ha engedélyezte a hozzáférést.</string>
     <string name="rayban_connect">Csatlakozzon a Metához</string>
     <string name="rayban_disconnect">Szüntesse meg a kapcsolatot a Metával</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Lapok megjelenítése beszélgetés közben</string>
     <string name="show_call_tabs_info">Másik lapra váltáskor a beszélgetés automatikusan szünetel. A kezdőlapra visszatérve folytatódik.</string>
     <string name="call_state_paused">A beszélgetés szünetel</string>
+    <string name="call_resume">Beszélgetés folytatása</string>
+    <string name="call_pause">Beszélgetés szüneteltetése</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

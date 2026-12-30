@@ -193,7 +193,7 @@
     <string name="tips">ବ୍ୟବହାର ଟିପ୍ସ |</string>
     <string name="speaker_gemini">ମଡେଲ୍ |</string>
     <string name="duplex_shared">Gemini 4 Liveର ସେଟିଂ ବ୍ୟବହାର କରନ୍ତୁ</string>
-    <string name="rayban_title">ରେ-ବାନ୍ ମେଟା ଗ୍ଲାସ୍ |</string>
+    <string name="rayban_title">Meta ଚଷମା ସହ ସଂଯୋଗ ସେଟ୍ ଅପ୍ କରନ୍ତୁ</string>
     <string name="rayban_instructions">ମେଟା AI ରେ ତୁମର ଚଷମା ଯୋଡ | ଏଠାରେ ସଂଯୋଗ କରନ୍ତୁ ଏବଂ ଗ୍ଲାସ୍ କ୍ୟାମେରାକୁ ପ୍ରବେଶ କରିବାକୁ ଅନୁମତି ଦିଅନ୍ତୁ | ଏକ ଭିଡିଓ କଲ୍ ସମୟରେ, ଚିତ୍ର ସ୍ଥିର ଥିବାବେଳେ ପ୍ରାକ୍ଟିଭ୍ୟୁ ଗ୍ଲାସ୍କୁ ସୁଇଚ୍ କରେ | ଯଦି ଚିତ୍ର ହଜିଯାଇଛି, ଯଦି ଆପଣ ପ୍ରବେଶ ଅନୁମତି ଦିଅନ୍ତି ତେବେ ଅଗ୍ରଭାଗରେ ଥିବାବେଳେ ଆପ୍ ଫୋନ୍ କ୍ୟାମେରାକୁ ଫେରିପାରିବ |</string>
     <string name="rayban_connect">ମେଟା ସହିତ ସଂଯୋଗ କରନ୍ତୁ |</string>
     <string name="rayban_disconnect">ମେଟା ଠାରୁ ବିଚ୍ଛିନ୍ନ କରନ୍ତୁ |</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">କଥାବାର୍ତ୍ତା ସମୟରେ ଟ୍ୟାବ୍ ଦେଖାନ୍ତୁ</string>
     <string name="show_call_tabs_info">ଅନ୍ୟ ଟ୍ୟାବ୍‌କୁ ଗଲେ କଥାବାର୍ତ୍ତା ଆପେଆପେ କିଛି ସମୟ ପାଇଁ ବନ୍ଦ ହୁଏ। ମୂଳ ପୃଷ୍ଠାକୁ ଫେରିଲେ ଏହା ପୁଣି ଆରମ୍ଭ ହୁଏ।</string>
     <string name="call_state_paused">କଥୋପକଥନ ସାମୟିକ ଭାବେ ବନ୍ଦ ଅଛି</string>
+    <string name="call_resume">କଥାବାର୍ତ୍ତା ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ</string>
+    <string name="call_pause">କଥାବାର୍ତ୍ତା ସାମୟିକ ଭାବେ ରୋକନ୍ତୁ</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s। %2$s</string>
 </resources>

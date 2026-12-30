@@ -193,7 +193,7 @@
     <string name="tips">Gorsa itti fayyadama</string>
     <string name="speaker_gemini">Adda duree</string>
     <string name="duplex_shared">Qindaa’ina Gemini 4 Live fayyadami</string>
-    <string name="rayban_title">Ray-Ban Meetaa koochoo</string>
+    <string name="rayban_title">Walqunnamtii kofoo Meta waliin saagi</string>
     <string name="rayban_instructions">Meta AI keessatti koochoo keessan walfaana kaa\'aa. Asitti walqabsiisaa fi kaameeraa koobilii akka seenan hayyamaa. Yeroo bilbila viidiyoo, Proactiview yeroo suuraan tasgabbaa\'u gara koochootti jijjiira. Yoo suuraan sun bade, appichi yoo akka seenu hayyamte osoo fuuldura jiruu gara kaameraa bilbilaa deebi\'uu danda\'a.</string>
     <string name="rayban_connect">Meeta waliin wal qunnamsiisaa</string>
     <string name="rayban_disconnect">Meetaa irraa walitti hidhamiinsa addaan kutuu</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Yeroo haasawaatti caancaloota agarsiisi</string>
     <string name="show_call_tabs_info">Yeroo gara caancala biraatti ceetu haasawni ofumaan yeroo muraasaaf dhaabata. Gara fuula jalqabaatti yeroo deebitu itti fufa.</string>
     <string name="call_state_paused">Mariin yeroo muraasaaf dhaabbateera</string>
+    <string name="call_resume">Haasawa itti fufi</string>
+    <string name="call_pause">Haasawa yeroof dhaabi</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

@@ -193,7 +193,7 @@
     <string name="tips">ব্যৱহাৰৰ টিপছ</string>
     <string name="speaker_gemini">মডেল</string>
     <string name="duplex_shared">Gemini 4 Live ৰ ছেটিংছ ব্যৱহাৰ কৰক</string>
-    <string name="rayban_title">ৰে-বেন মেটা চশমা</string>
+    <string name="rayban_title">Meta চশমাৰ সৈতে সংযোগৰ ছেটআপ</string>
     <string name="rayban_instructions">আপোনাৰ চশমা মেটা এআইত যোৰ কৰক। ইয়াত সংযোগ কৰক আৰু চশমাৰ কেমেৰালৈ প্ৰৱেশৰ অনুমতি দিয়ক। ভিডিঅ’ কলৰ সময়ত ছবিখন সুস্থিৰ হ’লে প্ৰ’এক্টিভিয়ে চশমালৈ সলনি হয়। যদি ছবিখন হেৰাই যায়, তেন্তে আপুনি প্ৰৱেশৰ অনুমতি দিলে এপটোৱে অগ্ৰভূমিত থকাৰ সময়ত ফোনটোৰ কেমেৰালৈ উভতি যাব পাৰে।</string>
     <string name="rayban_connect">মেটাৰ সৈতে সংযোগ কৰক</string>
     <string name="rayban_disconnect">মেটাৰ পৰা সংযোগ বিচ্ছিন্ন কৰক</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">কথোপকথনৰ সময়ত টেবসমূহ দেখুৱাওক</string>
     <string name="show_call_tabs_info">আন এটা টেবলৈ গ’লে কথোপকথন স্বয়ংক্ৰিয়ভাৱে সাময়িকভাৱে বন্ধ হয়। মুখ্য পৃষ্ঠালৈ ঘূৰি আহিলে ই পুনৰ আৰম্ভ হয়।</string>
     <string name="call_state_paused">কথোপকথন সাময়িকভাৱে স্থগিত ৰখা হৈছে</string>
+    <string name="call_resume">কথোপকথন পুনৰ আৰম্ভ কৰক</string>
+    <string name="call_pause">কথোপকথন সাময়িকভাৱে বন্ধ কৰক</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s। %2$s</string>
 </resources>

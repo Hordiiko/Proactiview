@@ -193,7 +193,7 @@
     <string name="tips">Suġġerimenti dwar l-użu</string>
     <string name="speaker_gemini">Mudell</string>
     <string name="duplex_shared">Uża s-settings ta’ Gemini 4 Live</string>
-    <string name="rayban_title">Nuċċalijiet Ray-Ban Meta</string>
+    <string name="rayban_title">Issettja l-konnessjoni man-nuċċalijiet Meta</string>
     <string name="rayban_instructions">Għaqqad in-nuċċali tiegħek f\'Meta AI. Qabbad hawn u ħalli aċċess għall-kamera tan-nuċċalijiet. Waqt sejħa bil-vidjo, Proactiview jaqleb għan-nuċċalijiet meta l-istampa tkun stabbli. Jekk l-istampa tintilef, l-app tista’ terġa’ lura għall-kamera tat-telefon waqt li tkun fit-tagħrif miksub jekk ppermettiet aċċess.</string>
     <string name="rayban_connect">Qabbad mal-Meta</string>
     <string name="rayban_disconnect">Skonnettja minn Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Uri t-tabs waqt il-konversazzjoni</string>
     <string name="show_call_tabs_info">Meta taqleb għal tab oħra, il-konversazzjoni tieqaf temporanjament b’mod awtomatiku. Tkompli meta terġa’ lura għall-paġna ewlenija.</string>
     <string name="call_state_paused">Il-konverżazzjoni twaqqfet għal ftit</string>
+    <string name="call_resume">Kompli l-konverżazzjoni</string>
+    <string name="call_pause">Waqqaf il-konverżazzjoni għal ftit</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

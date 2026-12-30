@@ -193,7 +193,7 @@
     <string name="tips">Consells d\'ús</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Utilitza la configuració de Gemini 4 Live</string>
-    <string name="rayban_title">Ulleres Ray-Ban Meta</string>
+    <string name="rayban_title">Configuració de la connexió amb les ulleres Meta</string>
     <string name="rayban_instructions">Combina les teves ulleres amb Meta AI. Connecta\'t aquí i permet l\'accés a la càmera de les ulleres. Durant una videotrucada, Proactiview canvia a les ulleres quan la imatge és estable. Si es perd la imatge, l\'aplicació pot tornar a la càmera del telèfon mentre està en primer pla si n\'hi permets l\'accés.</string>
     <string name="rayban_connect">Connecteu-vos a Meta</string>
     <string name="rayban_disconnect">Desconnecteu-vos de Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Mostra les pestanyes durant la conversa</string>
     <string name="show_call_tabs_info">En canviar de pestanya, la conversa es posa en pausa automàticament. Es reprèn quan tornes a l’inici.</string>
     <string name="call_state_paused">Conversa en pausa</string>
+    <string name="call_resume">Reprèn la conversa</string>
+    <string name="call_pause">Posa la conversa en pausa</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

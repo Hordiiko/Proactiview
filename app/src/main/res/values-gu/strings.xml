@@ -193,7 +193,7 @@
     <string name="tips">ઉપયોગ ટિપ્સ</string>
     <string name="speaker_gemini">મોડલ</string>
     <string name="duplex_shared">Gemini 4 Liveની સેટિંગ્સ વાપરો</string>
-    <string name="rayban_title">રે-બાન મેટા ચશ્મા</string>
+    <string name="rayban_title">Meta ચશ્મા સાથેનું કનેક્શન સેટ કરો</string>
     <string name="rayban_instructions">તમારા ચશ્માને Meta AI માં જોડો. અહીં કનેક્ટ કરો અને ચશ્મા કેમેરાની ઍક્સેસની મંજૂરી આપો. વિડિઓ કૉલ દરમિયાન, જ્યારે ચિત્ર સ્થિર હોય ત્યારે પ્રોએક્ટિવ્યુ ચશ્મા પર સ્વિચ કરે છે. જો ચિત્ર ખોવાઈ જાય, તો જો તમે ઍક્સેસની મંજૂરી આપો તો એપ ફોરગ્રાઉન્ડમાં હોય ત્યારે ફોન કેમેરા પર પાછી આવી શકે છે.</string>
     <string name="rayban_connect">મેટા સાથે કનેક્ટ કરો</string>
     <string name="rayban_disconnect">મેટાથી ડિસ્કનેક્ટ કરો</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">વાતચીત દરમિયાન ટૅબ બતાવો</string>
     <string name="show_call_tabs_info">બીજી ટૅબ પર જતાં વાતચીત આપમેળે થોભે છે. હોમ પેજ પર પાછા ફરતાં તે ફરી શરૂ થાય છે.</string>
     <string name="call_state_paused">વાતચીત થોડી વાર માટે રોકવામાં આવી છે</string>
+    <string name="call_resume">વાતચીત ફરી શરૂ કરો</string>
+    <string name="call_pause">વાતચીત થોભાવો</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

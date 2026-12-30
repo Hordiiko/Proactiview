@@ -193,7 +193,7 @@
     <string name="tips">Tukwici na amfani</string>
     <string name="speaker_gemini">Samfura</string>
     <string name="duplex_shared">Yi amfani da saitunan Gemini 4 Live</string>
-    <string name="rayban_title">Ray-Ban Meta tabarau</string>
+    <string name="rayban_title">Saita haɗi da tabarau na Meta</string>
     <string name="rayban_instructions">Haɗa gilashin ku a cikin Meta AI. Haɗa anan kuma ba da damar shiga kyamarar tabarau. Yayin kiran bidiyo, Proactiview yana juyawa zuwa tabarau lokacin da hoton ya tsaya tsayin daka. Idan hoton ya ɓace, ƙa\'idar na iya komawa zuwa kyamarar wayar yayin da ke gaba idan kun ba da izinin shiga.</string>
     <string name="rayban_connect">Haɗa zuwa Meta</string>
     <string name="rayban_disconnect">Cire haɗin kai daga Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Nuna shafuka yayin tattaunawa</string>
     <string name="show_call_tabs_info">Idan ka koma wani shafi, tattaunawar za ta tsaya na ɗan lokaci kai tsaye. Za ta ci gaba idan ka koma babban shafi.</string>
     <string name="call_state_paused">An dakatar da hira na ɗan lokaci</string>
+    <string name="call_resume">Ci gaba da tattaunawa</string>
+    <string name="call_pause">Dakata da tattaunawa</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

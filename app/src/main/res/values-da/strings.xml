@@ -193,7 +193,7 @@
     <string name="tips">Brugstips</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Brug indstillingerne for Gemini 4 Live</string>
-    <string name="rayban_title">Ray-Ban Meta briller</string>
+    <string name="rayban_title">Konfigurer forbindelsen til Meta-briller</string>
     <string name="rayban_instructions">Par dine briller i Meta AI. Tilslut her og tillad adgang til brillekameraet. Under et videoopkald skifter Proactiview til brillerne, når billedet er stabilt. Hvis billedet går tabt, kan appen vende tilbage til telefonens kamera, mens du er i forgrunden, hvis du gav adgang.</string>
     <string name="rayban_connect">Opret forbindelse til Meta</string>
     <string name="rayban_disconnect">Afbryd forbindelsen til Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Vis faner under samtalen</string>
     <string name="show_call_tabs_info">Når du skifter til en anden fane, sættes samtalen automatisk på pause. Den fortsætter, når du vender tilbage til startsiden.</string>
     <string name="call_state_paused">Samtalen er sat på pause</string>
+    <string name="call_resume">Genoptag samtalen</string>
+    <string name="call_pause">Sæt samtalen på pause</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

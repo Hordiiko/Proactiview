@@ -193,7 +193,7 @@
     <string name="tips">نصائح الاستخدام</string>
     <string name="speaker_gemini">نموذج</string>
     <string name="duplex_shared">استخدام إعدادات Gemini 4 Live</string>
-    <string name="rayban_title">نظارات راي بان ميتا</string>
+    <string name="rayban_title">إعداد الاتصال بنظارات Meta</string>
     <string name="rayban_instructions">قم بإقران نظارتك في Meta AI. اتصل هنا واسمح بالوصول إلى كاميرا النظارات. أثناء مكالمة فيديو، يتحول Proactiview إلى النظارات عندما تكون الصورة مستقرة. إذا فقدت الصورة، يمكن للتطبيق العودة إلى كاميرا الهاتف أثناء وجوده في المقدمة إذا سمحت له بالوصول.</string>
     <string name="rayban_connect">الاتصال ميتا</string>
     <string name="rayban_disconnect">قطع الاتصال من ميتا</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">إظهار علامات التبويب أثناء المحادثة</string>
     <string name="show_call_tabs_info">عند الانتقال إلى علامة تبويب أخرى، تتوقف المحادثة مؤقتًا بشكل تلقائي. وتُستأنف عند العودة إلى الصفحة الرئيسية.</string>
     <string name="call_state_paused">تم إيقاف المحادثة مؤقتًا</string>
+    <string name="call_resume">استئناف المحادثة</string>
+    <string name="call_pause">إيقاف المحادثة مؤقتًا</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s، %2$s</string>
 </resources>

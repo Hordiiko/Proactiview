@@ -193,7 +193,7 @@
     <string name="tips">Nga tohutohu whakamahi</string>
     <string name="speaker_gemini">Tauira</string>
     <string name="duplex_shared">Whakamahia ngā tautuhinga o Gemini 4 Live</string>
-    <string name="rayban_title">Mohiti Ray-Ban Meta</string>
+    <string name="rayban_title">Whakaritea te hononga ki ngā mōhiti Meta</string>
     <string name="rayban_instructions">Whakauruhia o mohiti ki te Meta AI. Tūhono ki konei ka tuku uru ki te kāmera mōhiti. I te wa o te waea ataata, ka huri a Proactiview ki nga mohiti i te wa e mau ana te pikitia. Mena kua ngaro te pikitia, ka taea e te taupānga te hoki ki te kaamera waea i a koe i te papa o mua mena ka whakaae koe ki te uru.</string>
     <string name="rayban_connect">Hono atu ki te Meta</string>
     <string name="rayban_disconnect">Momotu mai i te Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Whakaaturia ngā ripa i te wā e kōrero ana</string>
     <string name="show_call_tabs_info">Ka tū aunoa te kōrero mō tētahi wā ina huri koe ki ripa kē. Ka haere tonu ina hoki koe ki te whārangi kāinga.</string>
     <string name="call_state_paused">Kua whakatārewatia te kōrerorero</string>
+    <string name="call_resume">Haere tonu ki te kōrero</string>
+    <string name="call_pause">Taihoa te kōrero</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

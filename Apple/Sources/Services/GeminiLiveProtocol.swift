@@ -111,9 +111,11 @@ struct GeminiLiveConfiguration: Sendable {
     }
 
     static func toolResponseMessage(id: String, name: String, response: [String: Any]) throws -> Data {
-        try JSONSerialization.data(withJSONObject: [
+        var result: [String: Any] = ["id": id, "name": name, "response": response]
+        if name == WebSearchService.toolName { result["scheduling"] = "WHEN_IDLE" }
+        return try JSONSerialization.data(withJSONObject: [
             "toolResponse": [
-                "functionResponses": [["id": id, "name": name, "response": response]]
+                "functionResponses": [result]
             ]
         ])
     }
@@ -215,6 +217,7 @@ struct GeminiServerMessage: Sendable {
     var outputTranscript: String?
     var audioChunks: [Data] = []
     var toolCalls: [ToolCall] = []
+    var cancelledTools: [String] = []
     var serviceError: GeminiLiveError?
 
     static func parse(_ data: Data) throws -> GeminiServerMessage {
@@ -253,6 +256,9 @@ struct GeminiServerMessage: Sendable {
                     return Data(base64Encoded: encoded)
                 }
             }
+        }
+        if let cancellation = root["toolCallCancellation"] as? [String: Any] {
+            result.cancelledTools = cancellation["ids"] as? [String] ?? []
         }
         if let toolCall = root["toolCall"] as? [String: Any],
            let calls = toolCall["functionCalls"] as? [[String: Any]] {

@@ -193,7 +193,7 @@
     <string name="tips">Савети за употребу</string>
     <string name="speaker_gemini">Модел</string>
     <string name="duplex_shared">Користи подешавања за Gemini 4 Live</string>
-    <string name="rayban_title">Раи-Бан Мета наочаре</string>
+    <string name="rayban_title">Подешавање везе са Meta наочарима</string>
     <string name="rayban_instructions">Упарите наочаре у Мета АИ. Повежите се овде и дозволите приступ камери наочара. Током видео позива, Проацтивиев се пребацује на наочаре када је слика стабилна. Ако се слика изгуби, апликација може да се врати на камеру телефона док је у првом плану ако сте дозволили приступ.</string>
     <string name="rayban_connect">Повежите се на Мета</string>
     <string name="rayban_disconnect">Прекините везу са Мета</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Прикажи картице током разговора</string>
     <string name="show_call_tabs_info">Када пређете на другу картицу, разговор се аутоматски паузира. Наставља се када се вратите на почетну страницу.</string>
     <string name="call_state_paused">Разговор је паузиран</string>
+    <string name="call_resume">Настави разговор</string>
+    <string name="call_pause">Паузирај разговор</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

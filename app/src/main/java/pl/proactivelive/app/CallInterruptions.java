@@ -11,6 +11,7 @@ final class CallInterruptions {
     boolean active() { return !reasons.isEmpty(); }
     boolean ownsPause() { return active() && ownsPause; }
     boolean outsideCall() { return reasons.contains(Reason.TAB); }
+    boolean canToggleMedia() { return !reasons.contains(Reason.PHONE); }
 
     boolean first(Reason reason, boolean alreadyPaused) {
         if (!reasons.add(reason) || reasons.size() != 1) return false;

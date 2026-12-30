@@ -193,7 +193,7 @@
     <string name="tips">Foydalanish bo\'yicha maslahatlar</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Gemini 4 Live sozlamalaridan foydalanish</string>
-    <string name="rayban_title">Ray-Ban Meta ko\'zoynaklari</string>
+    <string name="rayban_title">Meta koʻzoynagi bilan ulanishni sozlash</string>
     <string name="rayban_instructions">Ko\'zoynaklaringizni Meta AI-da ulang. Bu yerga ulaning va ko\'zoynak kamerasiga kirishga ruxsat bering. Video qo\'ng\'iroq paytida Proactiview tasvir barqaror bo\'lganda ko\'zoynakga o\'tadi. Agar rasm yo\'qolsa, kirishga ruxsat bergan bo\'lsangiz, ilova oldingi planda telefon kamerasiga qaytishi mumkin.</string>
     <string name="rayban_connect">Meta-ga ulaning</string>
     <string name="rayban_disconnect">Meta-dan uzing</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Suhbat paytida varaqlarni koʻrsatish</string>
     <string name="show_call_tabs_info">Boshqa varaqqa oʻtganingizda suhbat avtomatik ravishda toʻxtatib turiladi. Bosh sahifaga qaytganingizda suhbat davom etadi.</string>
     <string name="call_state_paused">Suhbat vaqtincha toʻxtatildi</string>
+    <string name="call_resume">Suhbatni davom ettirish</string>
+    <string name="call_pause">Suhbatni pauza qilish</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

@@ -193,7 +193,7 @@
     <string name="tips">Cussegls d\'utilisaziun</string>
     <string name="speaker_gemini">Modello</string>
     <string name="duplex_shared">Duvrar las configuraziuns da Gemini 4 Live</string>
-    <string name="rayban_title">Egliers Ray-Ban Meta</string>
+    <string name="rayban_title">Endrizzar la connexiun cun ils egliers Meta</string>
     <string name="rayban_instructions">Collegia tes egliers en Meta AI. Connectescha els qua e permetta l\'access a la camera dals egliers. Durant ina conversaziun cun video mida Proactiview als egliers uschespert che l maletg è stabil. Sche l maletg svanescha, po l app turnar a la camera dal telefon, sch ella è en il prim plan e sche ti has permess l\'access.</string>
     <string name="rayban_connect">Connectar cun Meta</string>
     <string name="rayban_disconnect">Interrumper la connexiun cun Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Mussar ils registers durant il discurs</string>
     <string name="show_call_tabs_info">Cun midar register vegn il discurs interrut automaticamain. El cuntinuescha cur che ti turnas a la pagina iniziala.</string>
     <string name="call_state_paused">Conversaziun en pausa</string>
+    <string name="call_resume">Cuntinuar il discurs</string>
+    <string name="call_pause">Interrumper il discurs</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

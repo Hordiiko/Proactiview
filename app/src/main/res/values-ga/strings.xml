@@ -193,7 +193,7 @@
     <string name="tips">Leideanna úsáide</string>
     <string name="speaker_gemini">Múnla</string>
     <string name="duplex_shared">Úsáid socruithe Gemini 4 Live</string>
-    <string name="rayban_title">Gloiní Ray-Ban Meta</string>
+    <string name="rayban_title">Socraigh an nasc le spéaclaí Meta</string>
     <string name="rayban_instructions">Péireáil do spéaclaí i Meta AI. Ceangail anseo agus cead a thabhairt rochtain ar an gceamara spéaclaí. Le linn físghlao, aistríonn Proactiview chuig na spéaclaí nuair a bhíonn an pictiúr cobhsaí. Má chailltear an pictiúr, is féidir leis an aip filleadh ar cheamara an ghutháin agus é sa tulra má cheadaíonn tú rochtain.</string>
     <string name="rayban_connect">Ceangail le Meta</string>
     <string name="rayban_disconnect">Dícheangail ó Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Taispeáin cluaisíní le linn comhrá</string>
     <string name="show_call_tabs_info">Cuirtear an comhrá ar sos go huathoibríoch nuair a athraíonn tú go cluaisín eile. Leanann sé ar aghaidh nuair a fhilleann tú ar an leathanach baile.</string>
     <string name="call_state_paused">Comhrá curtha ar sos</string>
+    <string name="call_resume">Lean leis an gcomhrá</string>
+    <string name="call_pause">Cuir an comhrá ar sos</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

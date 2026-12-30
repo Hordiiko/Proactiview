@@ -1,24 +1,18 @@
-Proactiview 5.3.4 na iPhone’a, iPada i Maca
+Proactiview 5.3.4
 
-Zakładki podczas rozmowy
-Domyślnie są ukryte. W ustawieniach włącz „Pokazuj zakładki podczas rozmowy”. Rozpocznij rozmowę i przejdź do historii, pomocy lub ustawień. Mikrofon, obraz i odpowiedzi asystenta powinny się zatrzymać. Wróć na stronę główną. Sprawdź, czy rozmowa się wznowiła i czy wyciszony mikrofon pozostał wyciszony. Ręczna pauza powinna pozostać włączona.
-Zmień głos używanego modelu podczas przerwy. Po powrocie sprawdź nowy głos i ciągłość rozmowy. Zmiana głosu, instrukcji lub wyszukiwania otwiera nową sesję modelu z kontekstem z dostępnej transkrypcji.
+W tej kompilacji szczególnie zależy nam na sprawdzeniu wyszukiwania w Google i zmiany głosu podczas rozmowy. Wystarczy jedna krótka próba.
 
-Skróty na iPhonie i iPadzie
-W ustawieniach lub w zakładce „Pomoc i kontakt” otwórz „Skróty i widżet”. Sprawdź przypisania, a potem przejdź do aplikacji Skróty. Wybierz „Rozpocznij rozmowę”. W trakcie rozmowy wypróbuj „Skrót 1” i „Skrót 2”. Powinny wykonać przypisane czynności bez pytania o numer. Sprawdź też swój wcześniejszy skrót, widżet i instrukcję stuknięcia w tył na iPhonie.
+Wyszukiwanie w Google
+Poproś Gemini 4 Live lub Gemini Live Duplex 1 o sprawdzenie w internecie, o której dziś zamykają wybrane muzeum. Zapytaj o źródło. W trakcie tej samej rozmowy wyłącz opcję „Zezwalaj na wyszukiwanie w internecie”, wznów rozmowę i powtórz prośbę. Potem włącz wyszukiwanie ponownie. Czy model korzysta z Google tylko wtedy, gdy mu na to pozwalasz?
 
-Kamera i dźwięk
-Na iPhonie lub iPadzie zezwól na dostęp do aparatu. Sprawdź uruchamianie tylnej kamery i komunikaty VoiceOver. Wyłącz kamerę podczas łączenia. Powinna pozostać wyłączona. Włącz ją ponownie i kilka razy zmień aparat. Etykieta powinna wskazywać, na który aparat przełączysz się po naciśnięciu.
-Na iPhonie potrząśnij podczas odpowiedzi z włączoną latarką. Mikrofon, obraz i światło powinny wyłączyć się od razu. Asystent powinien dokończyć wypowiedź i zamilknąć. Potrząśnij ponownie i sprawdź, czy wrócił poprzedni stan. Powtórz z wyłączoną latarką.
-Jeśli ktoś zadzwoni, sprawdź, czy asystent milczy podczas połączenia i czy po nim znów Cię słyszy. Sprawdź też obraz i płynność aplikacji przy szybkim przełączaniu zakładek oraz rozłączaniu.
+Zmiana głosu bez wychodzenia z ustawień
+Na iPhonie lub iPadzie włącz „Pokazuj zakładki podczas rozmowy” i „Gest potrząśnięcia podczas rozmowy”. Rozpocznij rozmowę i przejdź do ustawień. Rozmowa powinna się wstrzymać. Wybierz inny głos używanego modelu i potrząśnij urządzeniem podczas odtwarzania próbki. Próbka powinna się zatrzymać, a asystent odpowiedzieć nowym głosem na kolejne pytanie. Potrząśnij ponownie, żeby wstrzymać rozmowę. Czy kursor pozostał na wybranym głosie?
+Z VoiceOver możesz zamiast gestu użyć czynności „Wznów rozmowę” i „Wstrzymaj rozmowę” na wybranym głosie. Na Macu po zmianie głosu wróć na stronę główną i sprawdź, czy słyszysz nowy głos.
 
-Sterowanie i dostępność
-Sprawdź, czy VoiceOver odczytuje „Rozmawiasz z…” i nazwę modelu przed zmianą i po niej. „Pokaż transkrypcję na żywo” powinno być przed „Więcej opcji sterowania rozmową”. W ustawieniach dodaj do menu i czynności VoiceOver mikrofon, kamerę, zmianę aparatu, transkrypcję lub zakończenie rozmowy. Domyślnie są nieprzypisane.
+Przerywanie odpowiedzi
+Poproś Gemini Live Duplex 1, żeby powoli liczył do trzydziestu. W trakcie liczenia zadaj inne pytanie. Czy asystent przestał liczyć i odpowiedział na pytanie? Jeśli możesz, porównaj głośnik ze słuchawkami.
 
-Gemini Live Duplex i okulary
-Na iPhonie sprawdź rozmowę z kamerą i bez niej, wyciszanie i ponowne połączenie. Powiedz „Włącz latarkę”, „Wyłącz latarkę”, „Zrób zdjęcie” lub „Zakończ rozmowę”. Jeśli masz dostęp do testów beta Meta, połącz okulary Ray-Ban Meta i sprawdź powrót do kamery telefonu po utracie obrazu. Dziękujemy Guliwer777 za WebRTC dla Gemini Live Duplex oraz obsługę okularów na iOS.
+Okulary Meta
+Jeśli masz dostęp do testów Meta na iPhonie, otwórz w ustawieniach „Konfiguracja połączenia z okularami Meta”. Sprawdź stan połączenia i wróć. Czy VoiceOver wrócił na przycisk konfiguracji?
 
-Historia i zgłaszanie problemów
-Przytrzymaj „Rozpocznij rozmowę” albo użyj czynności VoiceOver. Na Macu otwórz menu kontekstowe. Wybierz „Rozpocznij rozmowę bez zapisywania”. Zmień model i zakończ rozmowę. Sprawdź, czy nie ma jej w historii, a następna zwykła rozmowa się zapisuje. Na Macu zamknij okno i ponownie otwórz aplikację.
-W „Pomocy i kontakcie” wybierz „Zgłoś problem”. Wpisz opis i sprawdź „Przejdź do poczty” z włączonym i wyłączonym przełącznikiem „Dołącz logi techniczne”. Po wyłączeniu w szkicu powinien być tylko opis. Nie musisz wysyłać wiadomości. W logach nie powinno być kluczy API ani treści rozmów.
-Pełna lista zmian jest w „Co nowego”.
+Jeśli coś nie zadziała, wybierz „Pomoc i kontakt”, a następnie „Zgłoś problem”. Podaj model urządzenia, nazwę modelu AI i opisz, co się stało. Dziękujemy za pomoc!

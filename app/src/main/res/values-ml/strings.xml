@@ -193,7 +193,7 @@
     <string name="tips">ഉപയോഗ നുറുങ്ങുകൾ</string>
     <string name="speaker_gemini">മോഡൽ</string>
     <string name="duplex_shared">Gemini 4 Live-ന്റെ ക്രമീകരണങ്ങൾ ഉപയോഗിക്കുക</string>
-    <string name="rayban_title">റേ-ബാൻ മെറ്റാ ഗ്ലാസുകൾ</string>
+    <string name="rayban_title">Meta കണ്ണടയുമായുള്ള കണക്ഷൻ സജ്ജീകരിക്കുക</string>
     <string name="rayban_instructions">Meta AI-യിൽ നിങ്ങളുടെ കണ്ണട ജോടിയാക്കുക. ഇവിടെ കണക്‌റ്റ് ചെയ്‌ത് കണ്ണട ക്യാമറയിലേക്ക് ആക്‌സസ് അനുവദിക്കുക. ഒരു വീഡിയോ കോളിനിടെ, ചിത്രം സ്ഥിരതയുള്ളപ്പോൾ Proactiview ഗ്ലാസുകളിലേക്ക് മാറുന്നു. ചിത്രം നഷ്‌ടപ്പെട്ടാൽ, നിങ്ങൾ ആക്‌സസ് അനുവദിച്ചാൽ, മുൻഭാഗത്തായിരിക്കുമ്പോൾ ആപ്പിന് ഫോൺ ക്യാമറയിലേക്ക് മടങ്ങാനാകും.</string>
     <string name="rayban_connect">മെറ്റായിലേക്ക് കണക്റ്റുചെയ്യുക</string>
     <string name="rayban_disconnect">മെറ്റായിൽ നിന്ന് വിച്ഛേദിക്കുക</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">സംഭാഷണത്തിനിടെ ടാബുകൾ കാണിക്കുക</string>
     <string name="show_call_tabs_info">മറ്റൊരു ടാബിലേക്ക് മാറുമ്പോൾ സംഭാഷണം തനിയെ താൽക്കാലികമായി നിർത്തും. ഹോം പേജിലേക്ക് മടങ്ങുമ്പോൾ തുടരും.</string>
     <string name="call_state_paused">സംഭാഷണം താൽക്കാലികമായി നിർത്തി</string>
+    <string name="call_resume">സംഭാഷണം പുനരാരംഭിക്കുക</string>
+    <string name="call_pause">സംഭാഷണം താൽക്കാലികമായി നിർത്തുക</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

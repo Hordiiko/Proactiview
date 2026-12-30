@@ -1,3 +1,5 @@
-W ustawieniach włącz „Pokazuj zakładki podczas rozmowy”. Przejście do historii, pomocy lub ustawień wstrzymuje rozmowę. Powrót na stronę główną ją wznawia. Ręczna pauza pozostaje włączona.
+Włącz „Pokazuj zakładki podczas rozmowy” i gest potrząśnięcia. W trakcie rozmowy zmień głos w ustawieniach. Potrząśnij telefonem, by wznowić rozmowę, i ponownie, by ją wstrzymać. Sprawdź działania TalkBacka na wybranym głosie.
 
-Z TalkBack potrząśnij telefonem podczas odpowiedzi. Mikrofon, kamera i latarka powinny wyłączyć się od razu. Asystent dokończy wypowiedź i zamilknie. Potrząśnij ponownie, aby przywrócić poprzedni stan. W Gemini Live Duplex sprawdź też wznowienie po rozmowie telefonicznej.
+Wyłącz i ponownie włącz wyszukiwanie w Google. Poproś Gemini o sprawdzenie godzin otwarcia muzeum. Spróbuj przerwać odpowiedź Gemini Live Duplex 1 na głośniku i w słuchawkach.
+
+W ustawieniach wybierz „Konfiguracja połączenia z okularami Meta”.

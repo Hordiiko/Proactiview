@@ -193,7 +193,7 @@
     <string name="tips">Notkunarráð</string>
     <string name="speaker_gemini">Fyrirmynd</string>
     <string name="duplex_shared">Nota stillingar Gemini 4 Live</string>
-    <string name="rayban_title">Ray-Ban Meta gleraugu</string>
+    <string name="rayban_title">Setja upp tengingu við Meta-gleraugu</string>
     <string name="rayban_instructions">Paraðu gleraugun þín í Meta AI. Tengstu hér og leyfðu aðgang að gleraugnamyndavélinni. Meðan á myndsímtali stendur skiptir Proactiview yfir í gleraugun þegar myndin er stöðug. Ef myndin týnist getur appið farið aftur í myndavél símans á meðan það er í forgrunni ef þú leyfðir aðgang.</string>
     <string name="rayban_connect">Tengstu Meta</string>
     <string name="rayban_disconnect">Aftengjast Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Sýna flipa meðan á samtali stendur</string>
     <string name="show_call_tabs_info">Samtalið fer sjálfkrafa í bið þegar þú skiptir um flipa. Það heldur áfram þegar þú ferð aftur á heimasíðuna.</string>
     <string name="call_state_paused">Samtal í bið</string>
+    <string name="call_resume">Halda samtali áfram</string>
+    <string name="call_pause">Gera hlé á samtali</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

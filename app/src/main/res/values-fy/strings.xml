@@ -193,7 +193,7 @@
     <string name="tips">Tips foar gebrûk</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Brûk de ynstellingen fan Gemini 4 Live</string>
-    <string name="rayban_title">Ray-Ban Meta bril</string>
+    <string name="rayban_title">Ferbining mei de Meta-bril ynstelle</string>
     <string name="rayban_instructions">Koppelje jo bril yn Meta AI. Ferbine hjir en tastean tagong ta de bril kamera. Tidens in fideoprop skeakelt Proactiview oer nei de bril as de ôfbylding stabyl is. As de foto ferlern is, kin de app weromgean nei de tillefoankamera wylst jo op \'e foargrûn binne as jo tagong hawwe tastien.</string>
     <string name="rayban_connect">Ferbine mei Meta</string>
     <string name="rayban_disconnect">Ferbine mei Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Ljepblêden sjen litte ûnder it petear</string>
     <string name="show_call_tabs_info">As jo nei in oar ljepblêd geane, wurdt it petear automatysk ûnderbrutsen. It giet fierder as jo weromgeane nei de startside.</string>
     <string name="call_state_paused">Petear ûnderbrutsen</string>
+    <string name="call_resume">Petear ferfetsje</string>
+    <string name="call_pause">Petear ûnderbrekke</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

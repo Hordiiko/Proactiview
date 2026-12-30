@@ -1,4 +1,5 @@
 <resources>
+    <item type="id" name="toggle_call_in_tab" />
     <item type="id" name="start_without_history" />
     <item type="id" name="history_open" />
     <item type="id" name="history_continue" />

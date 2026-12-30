@@ -193,7 +193,7 @@
     <string name="tips">प्रयोग सुझावहरू</string>
     <string name="speaker_gemini">मोडेल</string>
     <string name="duplex_shared">Gemini 4 Live का सेटिङहरू प्रयोग गर्नुहोस्</string>
-    <string name="rayban_title">रे-ब्यान मेटा चश्मा</string>
+    <string name="rayban_title">Meta चस्मासँगको जडान सेट गर्नुहोस्</string>
     <string name="rayban_instructions">Meta AI मा आफ्नो चश्मा जोडा। यहाँ जडान गर्नुहोस् र चश्मा क्यामेरामा पहुँच अनुमति दिनुहोस्। भिडियो कलको बेला, तस्विर स्थिर हुँदा Proactivew ले चश्मामा स्विच गर्छ। यदि तस्बिर हराएको छ भने, यदि तपाईंले पहुँच अनुमति दिनुभयो भने एप अग्रभूमिमा हुँदा फोनको क्यामेरामा फर्कन सक्छ।</string>
     <string name="rayban_connect">Meta मा जडान गर्नुहोस्</string>
     <string name="rayban_disconnect">मेटाबाट जडान विच्छेद गर्नुहोस्</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">कुराकानीका क्रममा ट्याबहरू देखाउनुहोस्</string>
     <string name="show_call_tabs_info">अर्को ट्याबमा जाँदा कुराकानी स्वतः रोकिन्छ। गृहपृष्ठमा फर्किँदा कुराकानी फेरि सुरु हुन्छ।</string>
     <string name="call_state_paused">कुराकानी अस्थायी रूपमा रोकिएको छ</string>
+    <string name="call_resume">कुराकानी फेरि सुरु गर्नुहोस्</string>
+    <string name="call_pause">कुराकानी रोक्नुहोस्</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s। %2$s</string>
 </resources>

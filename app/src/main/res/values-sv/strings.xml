@@ -193,7 +193,7 @@
     <string name="tips">Användningstips</string>
     <string name="speaker_gemini">Modell</string>
     <string name="duplex_shared">Använd inställningarna för Gemini 4 Live</string>
-    <string name="rayban_title">Ray-Ban Meta glasögon</string>
+    <string name="rayban_title">Ställ in anslutningen till Meta-glasögon</string>
     <string name="rayban_instructions">Para ihop dina glasögon i Meta AI. Anslut här och ge åtkomst till glasögonkameran. Under ett videosamtal växlar Proactiview till glasögonen när bilden är stabil. Om bilden försvinner kan appen återgå till telefonkameran i förgrunden om du tillät åtkomst.</string>
     <string name="rayban_connect">Anslut till Meta</string>
     <string name="rayban_disconnect">Koppla från Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Visa flikar under samtalet</string>
     <string name="show_call_tabs_info">Samtalet pausas automatiskt när du byter flik. Det fortsätter när du går tillbaka till startsidan.</string>
     <string name="call_state_paused">Samtalet är pausat</string>
+    <string name="call_resume">Återuppta samtalet</string>
+    <string name="call_pause">Pausa samtalet</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

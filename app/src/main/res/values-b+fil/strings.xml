@@ -193,7 +193,7 @@
     <string name="tips">Mga tip sa paggamit</string>
     <string name="speaker_gemini">Modelo</string>
     <string name="duplex_shared">Gamitin ang mga setting ng Gemini 4 Live</string>
-    <string name="rayban_title">Salamin ng Ray-Ban Meta</string>
+    <string name="rayban_title">I-set up ang koneksyon sa salamin ng Meta</string>
     <string name="rayban_instructions">Ipares ang iyong salamin sa Meta AI. Kumonekta dito at payagan ang access sa camera ng salamin. Sa isang video call, lilipat ang Proactiview sa mga salamin kapag ang larawan ay stable. Kung nawala ang larawan, maaaring bumalik ang app sa camera ng telepono habang nasa foreground kung pinapayagan mo ang pag-access.</string>
     <string name="rayban_connect">Kumonekta sa Meta</string>
     <string name="rayban_disconnect">Idiskonekta mula sa Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Ipakita ang mga tab habang nakikipag-usap</string>
     <string name="show_call_tabs_info">Awtomatikong pansamantalang hihinto ang pag-uusap kapag lumipat ka sa ibang tab. Magpapatuloy ito pagbalik mo sa Home.</string>
     <string name="call_state_paused">Pansamantalang itinigil ang pag-uusap</string>
+    <string name="call_resume">Ipagpatuloy ang pag-uusap</string>
+    <string name="call_pause">I-pause ang pag-uusap</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

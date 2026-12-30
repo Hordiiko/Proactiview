@@ -193,7 +193,7 @@
     <string name="tips">Tipy k použití</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Použít nastavení modelu Gemini 4 Live</string>
-    <string name="rayban_title">Brýle Ray-Ban Meta</string>
+    <string name="rayban_title">Nastavení připojení k brýlím Meta</string>
     <string name="rayban_instructions">Spárujte si brýle v Meta AI. Připojte se zde a povolte přístup ke kameře brýlí. Během videohovoru se Proactiview přepne na brýle, když je obraz stabilní. Pokud se obrázek ztratí, aplikace se může vrátit do fotoaparátu telefonu v popředí, pokud jste povolili přístup.</string>
     <string name="rayban_connect">Připojte se k Meta</string>
     <string name="rayban_disconnect">Odpojte se od Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Zobrazovat karty během hovoru</string>
     <string name="show_call_tabs_info">Při přechodu na jinou kartu se hovor automaticky pozastaví. Po návratu na hlavní stránku bude pokračovat.</string>
     <string name="call_state_paused">Konverzace pozastavena</string>
+    <string name="call_resume">Pokračovat v konverzaci</string>
+    <string name="call_pause">Pozastavit konverzaci</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

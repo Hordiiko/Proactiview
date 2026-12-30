@@ -193,7 +193,7 @@
     <string name="tips">Tilmaamaha isticmaalka</string>
     <string name="speaker_gemini">Qaabka</string>
     <string name="duplex_shared">Adeegso dejimaha Gemini 4 Live</string>
-    <string name="rayban_title">muraayadaha Ray-Ban Meta</string>
+    <string name="rayban_title">Deji xiriirka muraayadaha Meta</string>
     <string name="rayban_instructions">Ku xidh muraayadahaaga Meta AI. Halkan ku xidh oo oggolow gelitaanka kamaradda muraayadaha Inta lagu jiro wicitaanka fiidyowga, Proactiview wuxuu u wareegayaa muraayadaha marka sawirku xasiloon yahay. Haddii sawirku lumo, abka waxa uu ku soo noqon karaa kamarada telefoonka inta uu ku jiro goobta hore haddii aad ogolaatay gelitaanka.</string>
     <string name="rayban_connect">Ku xidh Meta</string>
     <string name="rayban_disconnect">Ka jar Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Muuji tabyada inta wada sheekaysigu socdo</string>
     <string name="show_call_tabs_info">Markaad u wareegto tab kale, wada sheekaysigu si toos ah ayuu u hakadaa. Wuxuu sii socdaa markaad ku soo noqoto bogga hore.</string>
     <string name="call_state_paused">Wadahadalka si ku meel gaar ah ayaa loo hakiyey</string>
+    <string name="call_resume">Sii wad wada hadalka</string>
+    <string name="call_pause">Haki wada hadalka</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

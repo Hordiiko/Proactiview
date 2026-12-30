@@ -193,7 +193,7 @@
     <string name="tips">Mga tip sa paggamit</string>
     <string name="speaker_gemini">Modelo</string>
     <string name="duplex_shared">Gamita ang mga setting sa Gemini 4 Live</string>
-    <string name="rayban_title">Ray-Ban Meta nga baso</string>
+    <string name="rayban_title">I-set up ang koneksyon sa antipara sa Meta</string>
     <string name="rayban_instructions">Ipares ang imong baso sa Meta AI. Sumpaysumpaya dinhi ug tugoti ang access sa mga baso camera. Atol sa usa ka tawag sa video, ang Proactiview mobalhin sa mga baso kung ang litrato lig-on. Kung nawala ang litrato, ang app mahimong makabalik sa camera sa telepono samtang naa sa foreground kung gitugotan nimo ang pag-access.</string>
     <string name="rayban_connect">Sumpaysumpaya sa Meta</string>
     <string name="rayban_disconnect">Pagdiskonekta gikan sa Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Ipakita ang mga tab samtang nag-istorya</string>
     <string name="show_call_tabs_info">Awtomatikong mohunong kadiyot ang panag-istorya kon mobalhin ka sa laing tab. Mopadayon kini kon mobalik ka sa unang panid.</string>
     <string name="call_state_paused">Gihunong kadiyot ang panag-istorya</string>
+    <string name="call_resume">Ipadayon ang panag-istorya</string>
+    <string name="call_pause">Ihunong kadiyot ang panag-istorya</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

@@ -1,3 +1,5 @@
-In Settings, turn on “Show tabs during a conversation”. Switching to history, help or settings pauses the conversation. Returning to Home resumes it. A manual pause stays in effect.
+Turn on “Show tabs during a conversation” and the shake gesture. During a conversation, choose a new voice in Settings. Shake to resume and shake again to pause. Try the TalkBack actions on the selected voice too.
 
-With TalkBack on, shake the phone during a reply. The microphone, camera and flashlight should turn off immediately. The assistant should finish speaking and stay quiet. Shake again to restore the previous state. In Gemini Live Duplex, check that audio resumes after a phone call.
+Turn Google Search off and back on. Ask Gemini to look up a museum’s opening hours. Try interrupting Gemini Live Duplex 1 on speaker and with headphones.
+
+In Settings, choose “Set up the connection to Meta glasses” to find all the glasses controls in one place.

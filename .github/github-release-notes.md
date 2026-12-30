@@ -1,4 +1,22 @@
-## Proactiview 5.3.4 build 8
+## Proactiview 5.3.4 build 9
+
+### Changes since build 8
+
+- On Android, iPhone and iPad, shake to resume a conversation in another tab. Shake again to pause. Try a new voice without leaving the voice list. Resuming stops the sample and keeps your place. TalkBack and VoiceOver also offer “Resume conversation” and “Pause conversation” on the selected voice and the Home tab.
+- Switching tabs still pauses the conversation. A phone call takes priority, and screen sharing stays paused until you return to Home. On Android, a single shake is less likely to trigger several times.
+- Improved Google Search in Gemini 4 Live and Gemini Live Duplex 1. Gemini 4 Live can wait briefly for a delayed transcript of a spoken search request. Duplex uses the Gemini search setting when the two models share settings and its own setting otherwise.
+- On Android, Duplex trims excess silence when playback falls behind. Technical logs now include playback queue duration and microphone activity during replies to help diagnose interruptions.
+- Where Meta glasses are supported, open “Set up the connection to Meta glasses” in Settings to find connection status, camera permissions and setup instructions in one place.
+
+### Zmiany od kompilacji 8
+
+- Na Androidzie, iPhonie i iPadzie możesz potrząsnąć urządzeniem, aby wznowić rozmowę w innej zakładce. Potrząśnij ponownie, żeby ją wstrzymać. Nowy głos wypróbujesz bez wychodzenia z listy. Po wznowieniu próbka się zatrzyma, a kursor pozostanie na wybranym głosie. Na głosie i zakładce „Strona główna” znajdziesz też polecenia „Wznów rozmowę” i „Wstrzymaj rozmowę” w TalkBacku i VoiceOver.
+- Zmiana zakładki nadal wstrzymuje rozmowę. Połączenie telefoniczne ma pierwszeństwo, a udostępnianie ekranu pozostaje wstrzymane do powrotu na stronę główną. Na Androidzie ograniczyliśmy wielokrotne wykrywanie jednego potrząśnięcia.
+- Usprawniliśmy wyszukiwanie w Google w modelach Gemini 4 Live i Gemini Live Duplex 1. Gemini 4 Live może chwilę poczekać na brakujący fragment transkrypcji prośby. Jeśli modele współdzielą ustawienia, Duplex korzysta z przełącznika wyszukiwania Gemini. W przeciwnym razie ma własny przełącznik.
+- Na Androidzie Duplex pomija nadmiar ciszy, gdy odtwarzanie się opóźnia. Aby ułatwić diagnozowanie problemów z przerywaniem odpowiedzi, w logach technicznych dodaliśmy czas oczekiwania dźwięku w kolejce i informacje o pracy mikrofonu podczas odpowiedzi.
+- Na obsługiwanych urządzeniach wybierz w ustawieniach „Konfiguracja połączenia z okularami Meta”. W jednym miejscu sprawdzisz stan połączenia, uprawnienia kamery i instrukcję konfiguracji.
+
+### Build 8
 
 ### Changes since build 7
 

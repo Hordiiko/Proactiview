@@ -193,7 +193,7 @@
     <string name="tips">Gebruikstips</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Instellingen van Gemini 4 Live gebruiken</string>
-    <string name="rayban_title">Ray-Ban Meta-bril</string>
+    <string name="rayban_title">Verbinding met Meta-bril instellen</string>
     <string name="rayban_instructions">Koppel uw bril in Meta AI. Maak hier verbinding en geef toegang tot de brilcamera. Tijdens een videogesprek schakelt Proactivie over naar de bril als het beeld stabiel is. Als de foto verloren gaat, kan de app terugkeren naar de telefooncamera terwijl deze zich op de voorgrond bevindt, als u toegang hebt verleend.</string>
     <string name="rayban_connect">Maak verbinding met Meta</string>
     <string name="rayban_disconnect">Verbreek de verbinding met Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Tabbladen tonen tijdens een gesprek</string>
     <string name="show_call_tabs_info">Als je naar een ander tabblad gaat, wordt het gesprek automatisch gepauzeerd. Het gaat verder zodra je terugkeert naar de startpagina.</string>
     <string name="call_state_paused">Gesprek gepauzeerd</string>
+    <string name="call_resume">Gesprek hervatten</string>
+    <string name="call_pause">Gesprek pauzeren</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>

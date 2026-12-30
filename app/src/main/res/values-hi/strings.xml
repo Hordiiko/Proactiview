@@ -193,7 +193,7 @@
     <string name="tips">उपयोग युक्तियाँ</string>
     <string name="speaker_gemini">नमूना</string>
     <string name="duplex_shared">Gemini 4 Live की सेटिंग का इस्तेमाल करें</string>
-    <string name="rayban_title">रे-बैन मेटा चश्मा</string>
+    <string name="rayban_title">Meta चश्मे का कनेक्शन सेट करें</string>
     <string name="rayban_instructions">मेटा एआई में अपने चश्मे को जोड़ें। यहां कनेक्ट करें और चश्मे के कैमरे तक पहुंच की अनुमति दें। वीडियो कॉल के दौरान, तस्वीर स्थिर होने पर प्रोएक्टिवव्यू चश्मे पर स्विच हो जाता है। यदि चित्र खो जाता है, तो यदि आपने पहुंच की अनुमति दी है तो ऐप अग्रभूमि में रहते हुए फ़ोन कैमरे पर वापस आ सकता है।</string>
     <string name="rayban_connect">मेटा से कनेक्ट करें</string>
     <string name="rayban_disconnect">मेटा से डिस्कनेक्ट करें</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">बातचीत के दौरान टैब दिखाएँ</string>
     <string name="show_call_tabs_info">दूसरे टैब पर जाने से बातचीत अपने आप रुक जाती है। होम पेज पर लौटने पर यह फिर से शुरू हो जाती है।</string>
     <string name="call_state_paused">बातचीत कुछ समय के लिए रोकी गई है</string>
+    <string name="call_resume">बातचीत फिर शुरू करें</string>
+    <string name="call_pause">बातचीत रोकें</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s। %2$s</string>
 </resources>

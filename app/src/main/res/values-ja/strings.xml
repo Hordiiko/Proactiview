@@ -193,7 +193,7 @@
     <string name="tips">使い方のヒント</string>
     <string name="speaker_gemini">モデル</string>
     <string name="duplex_shared">Gemini 4 Live の設定を使用する</string>
-    <string name="rayban_title">レイバン メタ メガネ</string>
+    <string name="rayban_title">Metaグラスの接続設定</string>
     <string name="rayban_instructions">Meta AI でメガネをペアリングします。ここに接続し、メガネ型カメラへのアクセスを許可します。ビデオ通話中、画像が安定すると Proactiview はメガネに切り替わります。写真が失われた場合、アクセスを許可していれば、アプリはフォアグラウンドで携帯電話のカメラに戻ることができます。</string>
     <string name="rayban_connect">メタに接続する</string>
     <string name="rayban_disconnect">メタから切断する</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">会話中にタブを表示</string>
     <string name="show_call_tabs_info">別のタブに切り替えると会話が自動的に一時停止し、ホームに戻ると再開します。</string>
     <string name="call_state_paused">会話を一時停止中</string>
+    <string name="call_resume">会話を再開</string>
+    <string name="call_pause">会話を一時停止</string>
     <string name="provider_action">%1$s（%2$s）</string>
     <string name="model_option">%1$s。%2$s</string>
 </resources>

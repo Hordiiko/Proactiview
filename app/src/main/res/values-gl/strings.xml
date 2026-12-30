@@ -193,7 +193,7 @@
     <string name="tips">Consellos de uso</string>
     <string name="speaker_gemini">Modelo</string>
     <string name="duplex_shared">Usar a configuración de Gemini 4 Live</string>
-    <string name="rayban_title">Gafas Ray-Ban Meta</string>
+    <string name="rayban_title">Configurar a conexión coas lentes Meta</string>
     <string name="rayban_instructions">Empareja as túas lentes en Meta AI. Conéctate aquí e permite o acceso á cámara das lentes. Durante unha videochamada, Proactiview cambia ás lentes cando a imaxe está estable. Se a imaxe se perde, a aplicación pode volver á cámara do teléfono mentres estea en primeiro plano se permitiu o acceso.</string>
     <string name="rayban_connect">Conéctate a Meta</string>
     <string name="rayban_disconnect">Desconectar de Meta</string>
@@ -214,6 +214,8 @@
     <string name="show_call_tabs">Amosar as lapelas durante a conversa</string>
     <string name="show_call_tabs_info">Ao cambiar de lapela, a conversa ponse en pausa automaticamente. Continúa ao volver á páxina de inicio.</string>
     <string name="call_state_paused">Conversa en pausa</string>
+    <string name="call_resume">Continuar a conversa</string>
+    <string name="call_pause">Pausar a conversa</string>
     <string name="provider_action">%1$s (%2$s)</string>
     <string name="model_option">%1$s. %2$s</string>
 </resources>
