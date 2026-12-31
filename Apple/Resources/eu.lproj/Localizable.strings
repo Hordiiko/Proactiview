@@ -12,6 +12,8 @@
 "history.empty" = "Oraindik ez duzu gordetako elkarrizketarik.";
 "favorites.empty" = "Oraindik ez duzu gogoko elkarrizketarik.";
 "call.preparing" = "Elkarrizketa prestatzen";
+"common.retry" = "Saiatu berriro";
+"history.error" = "Aplikazioak ezin izan du elkarrizketen historiara sartu.";
 "common.error" = "Errorea";
 "call.title" = "Elkarrizketa";
 "call.start" = "Hasi deia";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Harrapatzeko karpeta\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Datuak eta babeskopia";
-"settings.import" = "Inportatu ezarpenak eta elkarrizketak JSON-tik";
-"settings.export" = "Esportatu ezarpenak eta elkarrizketak JSON-ra";
+"settings.import" = "Inportatu historia eta ezarpenak";
+"settings.export" = "Esportatu historia eta ezarpenak";
 "settings.export_api_key" = "Sartu API gakoak";
 "settings.export_api_key_safe" = "API gakoa ez da sartuko. Hau da lehenetsi segurua.";
 "settings.export_api_key_warning" = "Abisua: API gakoa testu arrunt gisa gordeko da JSON fitxategian. Babestu fitxategi hau eta ez partekatu.";

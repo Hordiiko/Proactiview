@@ -17,6 +17,8 @@
 "history.empty" = "کوئی گفتگو محفوظ نہیں ہے۔";
 "favorites.empty" = "کوئی پسندیدہ گفتگو نہیں ہے۔";
 "call.preparing" = "گفتگو کی تیاری";
+"common.retry" = "دوبارہ کوشش کریں";
+"history.error" = "گفتگو کی سرگزشت تک رسائی نہیں ہو سکی۔";
 "common.error" = "خرابی";
 "call.title" = "براہ راست گفتگو";
 "call.start" = "گفتگو شروع کریں";

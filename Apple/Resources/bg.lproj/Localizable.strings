@@ -12,6 +12,8 @@
 "history.empty" = "Все още нямате запазени разговори.";
 "favorites.empty" = "Все още нямате любими разговори.";
 "call.preparing" = "Подготовка на разговора";
+"common.retry" = "Нов опит";
+"history.error" = "Приложението не можа да получи достъп до хронологията на разговорите.";
 "common.error" = "Грешка";
 "call.title" = "Разговор";
 "call.start" = "Започнете разговор";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Папка за заснемане\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Данни и архивиране";
-"settings.import" = "Импортиране на настройки и разговори от JSON";
-"settings.export" = "Експортирайте настройки и разговори в JSON";
+"settings.import" = "Импортиране на история и настройки";
+"settings.export" = "Експортиране на история и настройки";
 "settings.export_api_key" = "Включи ключовете за API";
 "settings.export_api_key_safe" = "Ключът API няма да бъде включен. Това е безопасната настройка по подразбиране.";
 "settings.export_api_key_warning" = "Предупреждение: ключът API ще бъде съхранен като обикновен текст във файла JSON. Защитете този файл и не го споделяйте.";

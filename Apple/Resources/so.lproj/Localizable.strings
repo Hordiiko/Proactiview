@@ -12,6 +12,8 @@
 "history.empty" = "Weli ma aadan yeelan wax wada hadal ah oo keydsan.";
 "favorites.empty" = "Weli ma haysatid wax wada hadal ah oo aad jeceshahay.";
 "call.preparing" = "Diyaarinta wada hadalka";
+"common.retry" = "Isku day mar kale";
+"history.error" = "Abka ma geli karo taariikhda wada sheekaysiga";
 "common.error" = "Khalad";
 "call.title" = "Wada sheekeysi";
 "call.start" = "Bilow wac";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Qabo gal\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Xogta iyo kaydinta";
-"settings.import" = "Ka soo deji dejinta iyo wada sheekaysiga JSON";
-"settings.export" = "U rar dejinta dejinta iyo wada sheekaysiga JSON";
+"settings.import" = "Soo dejinta taariikhda iyo dejinta";
+"settings.export" = "Taariikhda dhoofinta iyo dejinta";
 "settings.export_api_key" = "Ku dar furayaasha API";
 "settings.export_api_key_safe" = "Furaha API laguma dari doono Tani waa badbaadada badbaadada leh.";
 "settings.export_api_key_warning" = "Digniin: furaha API waxa loo kaydin doonaa si qoraal cad ah faylka JSON Ilaali faylkan oo ha wadaagin";

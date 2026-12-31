@@ -12,6 +12,8 @@
 "history.empty" = "Ha o so be le lipuisano tse bolokiloeng hajoale.";
 "favorites.empty" = "Ha u so be le lipuisano tseo u li ratang.";
 "call.preparing" = "Ho lokisetsa moqoqo";
+"common.retry" = "Leka hape";
+"history.error" = "Sesebelisoa ha se khone ho fihlella nalane ea lipuisano.";
 "common.error" = "Phoso";
 "call.title" = "Moqoqo";
 "call.start" = "Qala mohala";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Tšoara sephutheli\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Data le bekapo";
-"settings.import" = "Kenya litlhophiso le lipuisano ho tsoa ho JSON";
-"settings.export" = "Romella litlhophiso le lipuisano ho JSON";
+"settings.import" = "Kenya nalane le litlhophiso";
+"settings.export" = "Romella nalane le litlhophiso";
 "settings.export_api_key" = "Kenyelletsa linotlolo tsa API";
 "settings.export_api_key_safe" = "Senotlolo sa API se ke ke sa kenyelletsoa. Ena ke mokhoa o sireletsehileng oa kamehla.";
 "settings.export_api_key_warning" = "Tlhokomeliso: konopo ea API e tla bolokoa e le mongolo o hlakileng faeleng ea JSON. Sireletsa faele ena 'me u se ke ua e arolelana.";

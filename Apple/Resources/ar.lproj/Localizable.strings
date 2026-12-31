@@ -17,6 +17,8 @@
 "history.empty" = "لا توجد محادثات محفوظة.";
 "favorites.empty" = "لا توجد محادثات مفضلة.";
 "call.preparing" = "تحضير المحادثة";
+"common.retry" = "إعادة المحاولة";
+"history.error" = "تعذّر الوصول إلى سجل المحادثات.";
 "common.error" = "خطأ";
 "call.title" = "محادثة مباشرة";
 "call.start" = "بدء محادثة";

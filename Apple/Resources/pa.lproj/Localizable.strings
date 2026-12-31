@@ -12,6 +12,8 @@
 "history.empty" = "ਤੁਹਾਡੇ ਕੋਲ ਅਜੇ ਤੱਕ ਕੋਈ ਵੀ ਸੁਰੱਖਿਅਤ ਕੀਤੀ ਗੱਲਬਾਤ ਨਹੀਂ ਹੈ।";
 "favorites.empty" = "ਤੁਹਾਡੇ ਕੋਲ ਅਜੇ ਤੱਕ ਕੋਈ ਮਨਪਸੰਦ ਗੱਲਬਾਤ ਨਹੀਂ ਹੈ।";
 "call.preparing" = "ਗੱਲਬਾਤ ਦੀ ਤਿਆਰੀ ਕਰ ਰਿਹਾ ਹੈ";
+"common.retry" = "ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ";
+"history.error" = "ਐਪ ਗੱਲਬਾਤ ਇਤਿਹਾਸ ਤੱਕ ਪਹੁੰਚ ਨਹੀਂ ਕਰ ਸਕਿਆ।";
 "common.error" = "ਗਲਤੀ";
 "call.title" = "ਗੱਲਬਾਤ";
 "call.start" = "ਕਾਲ ਸ਼ੁਰੂ ਕਰੋ";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "ਫੋਲਡਰ ਕੈਪਚਰ ਕਰੋ\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "ਡਾਟਾ ਅਤੇ ਬੈਕਅੱਪ";
-"settings.import" = "JSON ਤੋਂ ਸੈਟਿੰਗਾਂ ਅਤੇ ਗੱਲਬਾਤ ਆਯਾਤ ਕਰੋ";
-"settings.export" = "ਸੈਟਿੰਗਾਂ ਅਤੇ ਗੱਲਬਾਤ ਨੂੰ JSON ਵਿੱਚ ਨਿਰਯਾਤ ਕਰੋ";
+"settings.import" = "ਇਤਿਹਾਸ ਅਤੇ ਸੈਟਿੰਗਾਂ ਆਯਾਤ ਕਰੋ";
+"settings.export" = "ਇਤਿਹਾਸ ਅਤੇ ਸੈਟਿੰਗਾਂ ਨੂੰ ਨਿਰਯਾਤ ਕਰੋ";
 "settings.export_api_key" = "API ਕੁੰਜੀਆਂ ਸ਼ਾਮਲ ਕਰੋ";
 "settings.export_api_key_safe" = "API ਕੁੰਜੀ ਸ਼ਾਮਲ ਨਹੀਂ ਕੀਤੀ ਜਾਵੇਗੀ। ਇਹ ਸੁਰੱਖਿਅਤ ਡਿਫੌਲਟ ਹੈ।";
 "settings.export_api_key_warning" = "ਚੇਤਾਵਨੀ: API ਕੁੰਜੀ ਨੂੰ JSON ਫ਼ਾਈਲ ਵਿੱਚ ਪਲੇਨ ਟੈਕਸਟ ਵਜੋਂ ਸਟੋਰ ਕੀਤਾ ਜਾਵੇਗਾ। ਇਸ ਫਾਈਲ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰੋ ਅਤੇ ਇਸਨੂੰ ਸਾਂਝਾ ਨਾ ਕਰੋ।";

@@ -12,6 +12,8 @@
 "history.empty" = "您還沒有任何已儲存的對話。";
 "favorites.empty" = "您還沒有任何最喜歡的對話。";
 "call.preparing" = "準備對話";
+"common.retry" = "重試";
+"history.error" = "該應用程式無法存取對話歷史記錄。";
 "common.error" = "錯誤";
 "call.title" = "對話";
 "call.start" = "開始通話";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "捕獲資料夾\\n%@";
 "settings.capture_default_name" = "照片圖庫";
 "settings.data_section" = "資料和備份";
-"settings.import" = "從 JSON 匯入設定和對話";
-"settings.export" = "將設定和對話匯出到 JSON";
+"settings.import" = "導入歷史記錄和設定";
+"settings.export" = "匯出歷史記錄和設置";
 "settings.export_api_key" = "包含 API 金鑰";
 "settings.export_api_key_safe" = "不包括 API 密鑰。這是安全的預設值。";
 "settings.export_api_key_warning" = "警告：API 金鑰將以純文字形式儲存在 JSON 檔案中。保護此文件，不要共用它。";

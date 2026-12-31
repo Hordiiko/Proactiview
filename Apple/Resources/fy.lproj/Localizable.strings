@@ -12,6 +12,8 @@
 "history.empty" = "Jo hawwe noch gjin bewarre konversaasjes.";
 "favorites.empty" = "Jo hawwe noch gjin favorite konversaasjes.";
 "call.preparing" = "It tarieden fan it petear";
+"common.retry" = "Besykje it opnij";
+"history.error" = "De app koe gjin tagong krije ta de konversaasjeskiednis.";
 "common.error" = "Fersin";
 "call.title" = "Petear";
 "call.start" = "Begjin oprop";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Capture map\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Gegevens en reservekopy";
-"settings.import" = "Ymportearje ynstellings en petearen fan JSON";
-"settings.export" = "Eksportearje ynstellings en petearen nei JSON";
+"settings.import" = "Ymportearje skiednis en ynstellings";
+"settings.export" = "Eksportearje skiednis en ynstellings";
 "settings.export_api_key" = "API-kaaien opnimme";
 "settings.export_api_key_safe" = "De API-kaai sil net opnommen wurde. Dit is de feilige standert.";
 "settings.export_api_key_warning" = "Warskôging: de API-kaai wurdt opslein as platte tekst yn it JSON-bestân. Beskermje dizze triem en diel it net.";

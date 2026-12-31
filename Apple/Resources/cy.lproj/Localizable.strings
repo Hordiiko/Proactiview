@@ -12,6 +12,8 @@
 "history.empty" = "Nid oes gennych unrhyw sgyrsiau wedi'u cadw eto.";
 "favorites.empty" = "Nid oes gennych unrhyw hoff sgyrsiau eto.";
 "call.preparing" = "Paratoi'r sgwrs";
+"common.retry" = "Rhowch gynnig arall arni";
+"history.error" = "Ni allai'r ap gael mynediad i'r hanes sgwrsio.";
 "common.error" = "Gwall";
 "call.title" = "Sgwrs";
 "call.start" = "Dechrau galwad";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Cipio ffolder\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Data a gwneud copi wrth gefn";
-"settings.import" = "Mewnforio gosodiadau a sgyrsiau o JSON";
-"settings.export" = "Allforio gosodiadau a sgyrsiau i JSON";
+"settings.import" = "Mewnforio hanes a gosodiadau";
+"settings.export" = "Hanes allforio a gosodiadau";
 "settings.export_api_key" = "Cynnwys allweddi API";
 "settings.export_api_key_safe" = "Ni fydd yr allwedd API yn cael ei gynnwys. Dyma'r rhagosodiad diogel.";
 "settings.export_api_key_warning" = "Rhybudd: bydd yr allwedd API yn cael ei storio fel testun plaen yn y ffeil JSON. Diogelwch y ffeil hon a pheidiwch â'i rhannu.";

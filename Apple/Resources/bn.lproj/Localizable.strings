@@ -17,6 +17,8 @@
 "history.empty" = "সংরক্ষিত কথোপকথন নেই।";
 "favorites.empty" = "পছন্দের কথোপকথন নেই।";
 "call.preparing" = "কথোপকথনের প্রস্তুতি নিচ্ছেন";
+"common.retry" = "আবার চেষ্টা করুন";
+"history.error" = "কথোপকথনের ইতিহাস খোলা গেল না।";
 "common.error" = "ত্রুটি";
 "call.title" = "লাইভ কথোপকথন";
 "call.start" = "কথোপকথন শুরু করুন";

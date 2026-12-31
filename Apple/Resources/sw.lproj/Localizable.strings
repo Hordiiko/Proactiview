@@ -12,6 +12,8 @@
 "history.empty" = "Bado huna mazungumzo yoyote yaliyohifadhiwa.";
 "favorites.empty" = "Bado huna mazungumzo yoyote unayopenda.";
 "call.preparing" = "Kutayarisha mazungumzo";
+"common.retry" = "Jaribu tena";
+"history.error" = "Programu haikuweza kufikia historia ya mazungumzo.";
 "common.error" = "Hitilafu";
 "call.title" = "Mazungumzo";
 "call.start" = "Anza simu";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Nasa folda\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Data na chelezo";
-"settings.import" = "Ingiza mipangilio na mazungumzo kutoka JSON";
-"settings.export" = "Hamisha mipangilio na mazungumzo kwa JSON";
+"settings.import" = "Ingiza historia na mipangilio";
+"settings.export" = "Hamisha historia na mipangilio";
 "settings.export_api_key" = "Jumuisha funguo za API";
 "settings.export_api_key_safe" = "Kitufe cha API hakitajumuishwa. Hii ndiyo chaguo-msingi salama.";
 "settings.export_api_key_warning" = "Onyo: kitufe cha API kitahifadhiwa kama maandishi wazi katika faili ya JSON. Linda faili hii na usiishiriki.";

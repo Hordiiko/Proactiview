@@ -12,6 +12,8 @@
 "history.empty" = "У вас яшчэ няма захаваных размоў.";
 "favorites.empty" = "У вас яшчэ няма любімых размоў.";
 "call.preparing" = "Падрыхтоўка гутаркі";
+"common.retry" = "Паспрабаваць яшчэ раз";
+"history.error" = "Праграма не можа атрымаць доступ да гісторыі размоў.";
 "common.error" = "Памылка";
 "call.title" = "Гутарка";
 "call.start" = "Пачаць выклік";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Захоп тэчкі\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Дадзеныя і рэзервовае капіраванне";
-"settings.import" = "Імпарт налад і размоў з JSON";
-"settings.export" = "Экспарт налад і размоў у JSON";
+"settings.import" = "Імпарт гісторыі і налад";
+"settings.export" = "Экспарт гісторыі і налад";
 "settings.export_api_key" = "Уключыць ключы API";
 "settings.export_api_key_safe" = "Ключ API не будзе ўключаны. Гэта бяспечнае па змаўчанні.";
 "settings.export_api_key_warning" = "Увага: ключ API будзе захаваны ў выглядзе звычайнага тэксту ў файле JSON. Абараніце гэты файл і не абагульвайце яго.";

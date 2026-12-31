@@ -4,6 +4,62 @@ import WebKit
 @testable import Proactiview
 
 final class LiveMediaTests: XCTestCase {
+    func testProgiPotrzasnieciaNaKazdymPoziomie() {
+        let rest = SIMD3<Double>(0, 0, 1)
+        func shake(_ level: Int, _ magnitude: Double) -> Bool {
+            var pattern = ShakePattern(sensitivity: level)
+            XCTAssertFalse(pattern.detect(rest, at: 0))
+            let motion = SIMD3<Double>(sqrt(magnitude * magnitude - 1), 0, 0)
+            XCTAssertFalse(pattern.detect(rest + motion, at: 0.1))
+            return pattern.detect(rest - motion, at: 0.24)
+        }
+        for (level, oldPeak, newPeak) in [(0, 2.8, 3.2), (1, 2.3, 2.65), (2, 1.8, 2.1)] {
+            XCTAssertFalse(shake(level, oldPeak + 0.05))
+            XCTAssertTrue(shake(level, newPeak + 0.05))
+        }
+        XCTAssertFalse(shake(0, 2.9))
+        XCTAssertTrue(shake(1, 2.9))
+        XCTAssertFalse(shake(1, 2.3))
+        XCTAssertTrue(shake(2, 2.3))
+        XCTAssertEqual(shake(-1, 2.3), shake(1, 2.3))
+    }
+
+    func testPojedynczyWstrzasObrotIOdlegleRuchyNieWstrzymujaRozmowy() {
+        for level in 0...2 {
+            let rest = SIMD3<Double>(0, 0, 1)
+            let peak = SIMD3<Double>(4, 0, 0)
+            var pattern = ShakePattern(sensitivity: level)
+            XCTAssertFalse(pattern.detect(rest, at: 0))
+            XCTAssertFalse(pattern.detect(rest + peak, at: 0.1))
+            XCTAssertFalse(pattern.detect(rest, at: 0.18))
+            XCTAssertFalse(pattern.detect(rest + peak, at: 0.3))
+            XCTAssertFalse(pattern.detect(rest - peak, at: 0.9))
+            XCTAssertFalse(pattern.detect(rest + peak, at: 0.93))
+            XCTAssertFalse(pattern.detect(rest + SIMD3(0, 4, 0), at: 1.1))
+            for step in 0...40 {
+                let angle = Double(step) * .pi / 40
+                XCTAssertFalse(pattern.detect(SIMD3(sin(angle), 0, cos(angle)), at: 2 + Double(step) * 0.04))
+            }
+        }
+    }
+
+    func testCiaglyRuchToJedenGestANastepnyPoUspokojeniu() {
+        for level in 0...2 {
+            var pattern = ShakePattern(sensitivity: level)
+            let rest = SIMD3<Double>(0, 1, 0)
+            XCTAssertFalse(pattern.detect(rest, at: 0))
+            var count = 0
+            for step in 1...20 {
+                let impulse = SIMD3<Double>(0, 0, step.isMultiple(of: 2) ? -3.4 : 3.4)
+                if pattern.detect(rest + impulse, at: Double(step) * 0.12) { count += 1 }
+            }
+            XCTAssertEqual(count, 1)
+            XCTAssertFalse(pattern.detect(rest, at: 2.9))
+            XCTAssertFalse(pattern.detect(SIMD3(0, -0.5, 0), at: 3))
+            XCTAssertTrue(pattern.detect(SIMD3(0, 3.5, 0), at: 3.14))
+        }
+    }
+
     @MainActor
     func testOdswiezenieUstawienOdtwarzaTylkoWznowienie() throws {
         for microphone in [true, false] {

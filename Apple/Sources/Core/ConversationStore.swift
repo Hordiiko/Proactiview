@@ -1,7 +1,12 @@
 import Foundation
 
+struct HistoryUnavailable: LocalizedError {
+    var errorDescription: String? { L("history.error") }
+}
+
 actor ConversationStore {
     private let fileURL: URL
+    private var readFailure: Error?
     private let decoder = JSONDecoder()
     private let encoder: JSONEncoder = {
         let encoder = JSONEncoder()
@@ -21,14 +26,27 @@ actor ConversationStore {
     }
 
     func load() throws -> [Conversation] {
-        guard FileManager.default.fileExists(atPath: fileURL.path) else { return [] }
-        return try decoder.decode([Conversation].self, from: Data(contentsOf: fileURL))
+        do {
+            let result = try decoder.decode([Conversation].self, from: Data(contentsOf: fileURL))
+            readFailure = nil
+            return result
+        } catch CocoaError.fileReadNoSuchFile {
+            // Po wcześniejszej odmowie zniknięcie pliku nie oznacza pierwszego uruchomienia.
+            if let readFailure { throw readFailure }
+            return []
+        } catch {
+            readFailure = error
+            throw error
+        }
     }
 
-    func save(_ conversations: [Conversation]) throws {
+    func save(_ conversations: [Conversation], replacingHistory: Bool = false) throws {
+        // Zwykła rozmowa nie może zastąpić historii, której nie udało się odczytać.
+        if let readFailure, !replacingHistory || !(readFailure is DecodingError) { throw readFailure }
         let directory = fileURL.deletingLastPathComponent()
         try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
         try encoder.encode(conversations).write(to: fileURL, options: [.atomic, .completeFileProtection])
+        readFailure = nil
     }
 
     func importArchive(_ data: Data) throws -> PortableArchive {

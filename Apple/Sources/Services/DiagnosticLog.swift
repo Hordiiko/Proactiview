@@ -9,6 +9,7 @@ enum DiagnosticEvent: String, Sendable {
     case cameraReady, cameraOff, cameraFront, cameraBack, screenOn, screenOff, audioDropped, videoDropped
     case keyError, apiError, quotaError, networkError, timeout, invalidResponse, disconnected
     case microphoneError, cameraError, screenError, audioError, historyError, otherError
+    case historyReadDenied, historyReadRecovered, historyWriteDeferred, historyWriteError, historyWriteRecovered
     case voiceCatalog, voiceCacheHit, voiceCacheMiss, voiceFallback, voicePlayback, voiceError
     case echoSettingOn = "ECHO_SETTING_ON", echoSettingOff = "ECHO_SETTING_OFF"
     case echoCallOn = "ECHO_CALL_ON", echoCallOff = "ECHO_CALL_OFF"

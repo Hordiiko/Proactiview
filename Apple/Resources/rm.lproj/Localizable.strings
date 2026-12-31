@@ -12,6 +12,8 @@
 "history.empty" = "Els n’han anc fatg nagins discurs.";
 "favorites.empty" = "Ellas n’han anc betg tschernì in discurs preferì.";
 "call.preparing" = "Preparaziun da la conversaziun";
+"common.retry" = "Empruvar anc ina giada";
+"history.error" = "L’app n’ha betg gì access a l’andament dal chat.";
 "common.error" = "Errurs";
 "call.title" = "Discurs";
 "call.start" = "Inoltrar in telefon";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Ordinatur d’admissiun\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Datas e segirezza da datas";
-"settings.import" = "Importaziuns da parameters e conversaziuns da JSON.";
-"settings.export" = "Exportar parameters d’export e conversaziuns a JSON.";
+"settings.import" = "Importai il decurs e las parameters.";
+"settings.export" = "Exportai il decurs e las preferenzas.";
 "settings.export_api_key" = "Includer las clavs API";
 "settings.export_api_key_safe" = "La clav API na vegn betg ad esser cuntegnida. Quai è la regulaziun segira dal standard.";
 "settings.export_api_key_warning" = "Attenziun: La clav API vegn memorisada sco text fitgà en la datoteca da JSON. Protegia questa datoteca e na la dat betg vinavant.";

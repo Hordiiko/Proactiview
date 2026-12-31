@@ -12,6 +12,8 @@
 "history.empty" = "તમારી પાસે હજી સુધી કોઈ સાચવેલ વાર્તાલાપ નથી.";
 "favorites.empty" = "તમારી પાસે હજી સુધી કોઈ મનપસંદ વાર્તાલાપ નથી.";
 "call.preparing" = "વાતચીતની તૈયારી કરી રહ્યા છીએ";
+"common.retry" = "ફરી પ્રયાસ કરો";
+"history.error" = "એપ્લિકેશન વાતચીત ઇતિહાસને ઍક્સેસ કરી શકી નથી.";
 "common.error" = "ભૂલ";
 "call.title" = "વાતચીત";
 "call.start" = "કૉલ શરૂ કરો";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "કેપ્ચર ફોલ્ડર\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "ડેટા અને બેકઅપ";
-"settings.import" = "JSON થી સેટિંગ્સ અને વાર્તાલાપ આયાત કરો";
-"settings.export" = "JSON માં સેટિંગ્સ અને વાર્તાલાપ નિકાસ કરો";
+"settings.import" = "ઇતિહાસ અને સેટિંગ્સ આયાત કરો";
+"settings.export" = "નિકાસ ઇતિહાસ અને સેટિંગ્સ";
 "settings.export_api_key" = "API કી સામેલ કરો";
 "settings.export_api_key_safe" = "API કી શામેલ કરવામાં આવશે નહીં. આ સલામત ડિફોલ્ટ છે.";
 "settings.export_api_key_warning" = "ચેતવણી: API કી JSON ફાઇલમાં સાદા ટેક્સ્ટ તરીકે સંગ્રહિત કરવામાં આવશે. આ ફાઇલને સુરક્ષિત કરો અને તેને શેર કરશો નહીં.";

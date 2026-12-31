@@ -12,6 +12,8 @@
 "history.empty" = "Dar neturite išsaugotų pokalbių.";
 "favorites.empty" = "Dar neturite mėgstamiausių pokalbių.";
 "call.preparing" = "Pokalbio ruošimas";
+"common.retry" = "Bandyti dar kartą";
+"history.error" = "Programa negalėjo pasiekti pokalbių istorijos.";
 "common.error" = "Klaida";
 "call.title" = "Pokalbis";
 "call.start" = "Pradėti skambutį";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Užfiksuoti aplanką\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Duomenys ir atsarginė kopija";
-"settings.import" = "Importuokite nustatymus ir pokalbius iš JSON";
-"settings.export" = "Eksportuokite nustatymus ir pokalbius į JSON";
+"settings.import" = "Importuoti istoriją ir nustatymus";
+"settings.export" = "Eksportuoti istoriją ir nustatymus";
 "settings.export_api_key" = "Įtraukti API raktus";
 "settings.export_api_key_safe" = "Raktas API nebus įtrauktas. Tai yra saugus numatytasis nustatymas.";
 "settings.export_api_key_warning" = "Įspėjimas: API raktas bus išsaugotas kaip paprastas tekstas JSON faile. Apsaugokite šį failą ir nesidalykite juo.";

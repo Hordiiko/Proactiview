@@ -12,6 +12,8 @@
 "history.empty" = "Ba ku da wani ajiyayyun tattaunawa tukuna.";
 "favorites.empty" = "Ba ku da tattaunawar da kuka fi so tukuna.";
 "call.preparing" = "Ana shirya tattaunawar";
+"common.retry" = "Sake gwadawa";
+"history.error" = "Ka'idar ta kasa samun shiga tarihin tattaunawar.";
 "common.error" = "Kuskure";
 "call.title" = "Tattaunawa";
 "call.start" = "Fara kira";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Ɗauki babban fayil\\nSaukewa: %@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Data da madadin";
-"settings.import" = "Shigo da saituna da tattaunawa daga JSON";
-"settings.export" = "Fitar da saituna da tattaunawa zuwa JSON";
+"settings.import" = "Shigo tarihi da saituna";
+"settings.export" = "Export tarihi da saituna";
 "settings.export_api_key" = "Haɗa maɓallan API";
 "settings.export_api_key_safe" = "Ba za a haɗa maɓallin API ba. Wannan shi ne amintaccen tsoho.";
 "settings.export_api_key_warning" = "Gargaɗi: Za a adana maɓallin API azaman rubutu bayyananne a cikin fayil ɗin JSON. Kare wannan fayil ɗin kuma kar a raba shi.";

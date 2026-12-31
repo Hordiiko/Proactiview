@@ -12,6 +12,8 @@
 "history.empty" = "Jums vēl nav nevienas saglabātas sarunas.";
 "favorites.empty" = "Jums vēl nav nevienas iecienītākās sarunas.";
 "call.preparing" = "Sarunas sagatavošana";
+"common.retry" = "Mēģināt vēlreiz";
+"history.error" = "Lietotne nevarēja piekļūt sarunu vēsturei.";
 "common.error" = "Kļūda";
 "call.title" = "Saruna";
 "call.start" = "Sāciet zvanu";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Uzņemšanas mape\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Dati un dublējums";
-"settings.import" = "Importējiet iestatījumus un sarunas no JSON";
-"settings.export" = "Eksportējiet iestatījumus un sarunas uz JSON";
+"settings.import" = "Importēt vēsturi un iestatījumus";
+"settings.export" = "Eksportēt vēsturi un iestatījumus";
 "settings.export_api_key" = "Iekļaut API atslēgas";
 "settings.export_api_key_safe" = "API atslēga netiks iekļauta. Šis ir drošais noklusējuma iestatījums.";
 "settings.export_api_key_warning" = "Brīdinājums: atslēga API tiks saglabāta kā vienkāršs teksts failā JSON. Aizsargājiet šo failu un nekoplietojiet to.";

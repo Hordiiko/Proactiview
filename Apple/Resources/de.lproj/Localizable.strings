@@ -17,6 +17,8 @@
 "history.empty" = "Keine gespeicherten Gespräche.";
 "favorites.empty" = "Keine favorisierten Gespräche.";
 "call.preparing" = "Das Gespräch vorbereiten";
+"common.retry" = "Erneut versuchen";
+"history.error" = "Die App konnte nicht auf den Gesprächsverlauf zugreifen.";
 "common.error" = "Fehler";
 "call.title" = "Live-Gespräch";
 "call.start" = "Gespräch starten";

@@ -17,6 +17,8 @@
 "history.empty" = "没有已保存的对话。";
 "favorites.empty" = "没有收藏的对话。";
 "call.preparing" = "准备对话";
+"common.retry" = "重试";
+"history.error" = "无法访问对话记录。";
 "common.error" = "错误";
 "call.title" = "实时对话";
 "call.start" = "开始对话";

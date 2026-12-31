@@ -17,6 +17,8 @@
 "history.empty" = "कोई सहेजी गई बातचीत नहीं है।";
 "favorites.empty" = "कोई पसंदीदा बातचीत नहीं है।";
 "call.preparing" = "बातचीत की तैयारी";
+"common.retry" = "फिर कोशिश करें";
+"history.error" = "बातचीत का इतिहास नहीं खोला जा सका।";
 "common.error" = "त्रुटि";
 "call.title" = "लाइव बातचीत";
 "call.start" = "बातचीत शुरू करें";

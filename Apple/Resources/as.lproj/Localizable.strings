@@ -12,6 +12,8 @@
 "history.empty" = "আপোনাৰ এতিয়াও কোনো সংৰক্ষিত কথোপকথন নাই।";
 "favorites.empty" = "আপোনাৰ এতিয়াও কোনো প্ৰিয় কথা-বতৰা হোৱা নাই।";
 "call.preparing" = "কথা-বতৰা প্ৰস্তুত কৰা";
+"common.retry" = "পুনৰ চেষ্টা কৰক";
+"history.error" = "এপটোৱে কথোপকথনৰ ইতিহাসত প্ৰৱেশ কৰিব পৰা নাছিল।";
 "common.error" = "আঁসোৱাহ";
 "call.title" = "কথা-বাৰ্তা";
 "call.start" = "কল আৰম্ভ কৰক";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "কেপচাৰ ফোল্ডাৰ\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "ডাটা আৰু বেকআপ";
-"settings.import" = "JSON ৰ পৰা সংহতিসমূহ আৰু কথোপকথনসমূহ আমদানি কৰক";
-"settings.export" = "সংহতিসমূহ আৰু কথোপকথনসমূহ JSON লৈ ৰপ্তানি কৰক";
+"settings.import" = "ইতিহাস আৰু সংহতিসমূহ আমদানি কৰক";
+"settings.export" = "ইতিহাস আৰু সংহতিসমূহ ৰপ্তানি কৰক";
 "settings.export_api_key" = "API কীসমূহ অন্তৰ্ভুক্ত কৰক";
 "settings.export_api_key_safe" = "API কি' অন্তৰ্ভুক্ত কৰা নহ'ব। এইটো নিৰাপদ অবিকল্পিত।";
 "settings.export_api_key_warning" = "সতৰ্কবাণী: API কি'ক JSON ফাইলত সাধাৰণ লিখনী হিচাপে সংৰক্ষণ কৰা হব। এই ফাইলটো সুৰক্ষিত কৰক আৰু ইয়াক অংশীদাৰী নকৰিব।";

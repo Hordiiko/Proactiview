@@ -12,6 +12,8 @@
 "history.empty" = "Teil pole veel ühtegi salvestatud vestlust.";
 "favorites.empty" = "Teil pole veel lemmikvestlusi.";
 "call.preparing" = "Vestluse ettevalmistamine";
+"common.retry" = "Proovi uuesti";
+"history.error" = "Rakendus ei pääsenud vestluste ajaloole juurde.";
 "common.error" = "Viga";
 "call.title" = "Vestlus";
 "call.start" = "Alustage kõnet";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Pildista kaust\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Andmed ja varundamine";
-"settings.import" = "Importige seaded ja vestlused rakendusest JSON";
-"settings.export" = "Ekspordi seaded ja vestlused JSON-sse";
+"settings.import" = "Impordi ajalugu ja seaded";
+"settings.export" = "Ekspordi ajalugu ja seaded";
 "settings.export_api_key" = "Kaasa API võtmed";
 "settings.export_api_key_safe" = "Võti API ei kuulu komplekti. See on turvaline vaikeseade.";
 "settings.export_api_key_warning" = "Hoiatus: võti API salvestatakse lihttekstina faili JSON. Kaitske seda faili ja ärge jagage seda.";

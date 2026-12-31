@@ -17,6 +17,8 @@
 "history.empty" = "Aucune conversation enregistrée.";
 "favorites.empty" = "Aucune conversation favorite.";
 "call.preparing" = "Préparer la conversation";
+"common.retry" = "Réessayer";
+"history.error" = "Impossible d’accéder à l’historique des conversations.";
 "common.error" = "Erreur";
 "call.title" = "Conversation en direct";
 "call.start" = "Démarrer une conversation";

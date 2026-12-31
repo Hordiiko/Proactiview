@@ -12,6 +12,8 @@
 "history.empty" = "Je hebt nog geen opgeslagen gesprekken.";
 "favorites.empty" = "Je hebt nog geen favoriete gesprekken.";
 "call.preparing" = "Het gesprek voorbereiden";
+"common.retry" = "Opnieuw proberen";
+"history.error" = "De app heeft geen toegang tot de gespreksgeschiedenis.";
 "common.error" = "Fout";
 "call.title" = "Gesprek";
 "call.start" = "Bel starten";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Map vastleggen\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Gegevens en back-up";
-"settings.import" = "Importeer instellingen en gesprekken uit JSON";
-"settings.export" = "Exporteer instellingen en gesprekken naar JSON";
+"settings.import" = "Geschiedenis en instellingen importeren";
+"settings.export" = "Geschiedenis en instellingen exporteren";
 "settings.export_api_key" = "API-sleutels opnemen";
 "settings.export_api_key_safe" = "De API sleutel wordt niet meegeleverd. Dit is de veilige standaard.";
 "settings.export_api_key_warning" = "Waarschuwing: de API-sleutel wordt als platte tekst opgeslagen in het JSON-bestand. Bescherm dit bestand en deel het niet.";

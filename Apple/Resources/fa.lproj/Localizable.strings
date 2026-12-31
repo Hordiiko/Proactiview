@@ -12,6 +12,8 @@
 "history.empty" = "شما هنوز هیچ مکالمه ذخیره شده ای ندارید.";
 "favorites.empty" = "شما هنوز هیچ مکالمه مورد علاقه ای ندارید.";
 "call.preparing" = "آماده سازی گفتگو";
+"common.retry" = "تلاش مجدد";
+"history.error" = "برنامه نمی تواند به سابقه مکالمه دسترسی پیدا کند.";
 "common.error" = "خطا";
 "call.title" = "گفتگو";
 "call.start" = "تماس را شروع کنید";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "پوشه ضبط\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "داده ها و پشتیبان گیری";
-"settings.import" = "تنظیمات و مکالمات را از JSON وارد کنید";
-"settings.export" = "تنظیمات و مکالمات را به JSON صادر کنید";
+"settings.import" = "تاریخچه و تنظیمات را وارد کنید";
+"settings.export" = "تاریخچه و تنظیمات صادر کنید";
 "settings.export_api_key" = "گنجاندن کلیدهای API";
 "settings.export_api_key_safe" = "کلید API شامل نخواهد شد. این پیش فرض امن است.";
 "settings.export_api_key_warning" = "هشدار: کلید API به صورت متن ساده در فایل JSON ذخیره می شود. از این فایل محافظت کنید و آن را به اشتراک نگذارید.";

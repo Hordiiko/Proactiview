@@ -12,6 +12,8 @@
 "history.empty" = "ଆପଣଙ୍କର ଏପର୍ଯ୍ୟନ୍ତ କ saved ଣସି ସଞ୍ଚିତ ବାର୍ତ୍ତାଳାପ ନାହିଁ |";
 "favorites.empty" = "ଆପଣଙ୍କର ଏପର୍ଯ୍ୟନ୍ତ କ favorite ଣସି ପ୍ରିୟ ବାର୍ତ୍ତାଳାପ ନାହିଁ |";
 "call.preparing" = "ବାର୍ତ୍ତାଳାପ ପ୍ରସ୍ତୁତ କରୁଛି |";
+"common.retry" = "ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ";
+"history.error" = "ଆପ୍ ବାର୍ତ୍ତାଳାପ ଇତିହାସକୁ ପ୍ରବେଶ କରିପାରିଲା ନାହିଁ |";
 "common.error" = "ତ୍ରୁଟି |";
 "call.title" = "ବାର୍ତ୍ତାଳାପ";
 "call.start" = "କଲ୍ ଆରମ୍ଭ କରନ୍ତୁ |";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "ଫୋଲ୍ଡର କ୍ୟାପଚର କରନ୍ତୁ |\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "ଡାଟା ଏବଂ ବ୍ୟାକଅପ୍ |";
-"settings.import" = "JSON ରୁ ସେଟିଂ ଏବଂ ବାର୍ତ୍ତାଳାପ ଆମଦାନୀ କରନ୍ତୁ |";
-"settings.export" = "JSON କୁ ସେଟିଂ ଏବଂ ବାର୍ତ୍ତାଳାପ ରପ୍ତାନି କରନ୍ତୁ |";
+"settings.import" = "ଇତିହାସ ଏବଂ ସେଟିଂସମୂହ ଆମଦାନୀ କରନ୍ତୁ |";
+"settings.export" = "ଇତିହାସ ଏବଂ ସେଟିଂସମୂହ ରପ୍ତାନି କରନ୍ତୁ |";
 "settings.export_api_key" = "API କିଗୁଡ଼ିକ ଅନ୍ତର୍ଭୁକ୍ତ କରନ୍ତୁ";
 "settings.export_api_key_safe" = "API କି ଅନ୍ତର୍ଭୂକ୍ତ ହେବ ନାହିଁ | ଏହା ହେଉଛି ସୁରକ୍ଷିତ ଡିଫଲ୍ଟ |";
 "settings.export_api_key_warning" = "ଚେତାବନୀ: API କି JSON ଫାଇଲରେ ସାଧା ପାଠ୍ୟ ଭାବରେ ଗଚ୍ଛିତ ହେବ | ଏହି ଫାଇଲକୁ ସୁରକ୍ଷିତ କରନ୍ତୁ ଏବଂ ଏହାକୁ ଅଂଶୀଦାର କରନ୍ତୁ ନାହିଁ |";

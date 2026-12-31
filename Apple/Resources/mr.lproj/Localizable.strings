@@ -12,6 +12,8 @@
 "history.empty" = "तुमच्याकडे अद्याप कोणतीही जतन केलेली संभाषणे नाहीत.";
 "favorites.empty" = "आपल्याकडे अद्याप कोणतेही आवडते संभाषणे नाहीत.";
 "call.preparing" = "संभाषणाची तयारी करत आहे";
+"common.retry" = "पुन्हा प्रयत्न करा";
+"history.error" = "ॲप संभाषण इतिहासात प्रवेश करू शकला नाही.";
 "common.error" = "त्रुटी";
 "call.title" = "संभाषण";
 "call.start" = "कॉल सुरू करा";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "फोल्डर कॅप्चर करा\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "डेटा आणि बॅकअप";
-"settings.import" = "JSON वरून सेटिंग्ज आणि संभाषणे आयात करा";
-"settings.export" = "JSON वर सेटिंग्ज आणि संभाषणे निर्यात करा";
+"settings.import" = "इतिहास आणि सेटिंग्ज आयात करा";
+"settings.export" = "इतिहास आणि सेटिंग्ज निर्यात करा";
 "settings.export_api_key" = "API की समाविष्ट करा";
 "settings.export_api_key_safe" = "API की समाविष्ट केली जाणार नाही. हे सुरक्षित डीफॉल्ट आहे.";
 "settings.export_api_key_warning" = "चेतावणी: API की JSON फाइलमध्ये साधा मजकूर म्हणून संग्रहित केली जाईल. ही फाईल संरक्षित करा आणि ती सामायिक करू नका.";

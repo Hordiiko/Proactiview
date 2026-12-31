@@ -12,6 +12,8 @@
 "history.empty" = "Te hîn danûstandinên tomarkirî nînin.";
 "favorites.empty" = "Hûn hîna tu danûstendinên bijare nînin.";
 "call.preparing" = "Amadekirina axaftinê";
+"common.retry" = "Dîsa biceribîne";
+"history.error" = "Serlêdan nekarî xwe bigihîne dîroka danûstendinê.";
 "common.error" = "Şaşî";
 "call.title" = "Kêfî";
 "call.start" = "Destpêkirina bangê";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Peldanka girtin\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Dane û hilanînê";
-"settings.import" = "Mîheng û danûstendinên ji JSON derxînin";
-"settings.export" = "Mîheng û danûstandinan ji JSON re derxînin";
+"settings.import" = "Dîrok û mîhengan Import";
+"settings.export" = "Dîrok û mîhengên Export";
 "settings.export_api_key" = "Mifteyên API tê de bike";
 "settings.export_api_key_safe" = "Bişkojka API dê nebe. Ev standarda ewledar e.";
 "settings.export_api_key_warning" = "Hişyarî: Bişkoka API dê di pelê JSON de wekî nivîsek sade were hilanîn. Vê pelê biparêzin û parve nekin.";

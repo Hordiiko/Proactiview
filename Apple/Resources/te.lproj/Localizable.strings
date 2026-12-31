@@ -12,6 +12,8 @@
 "history.empty" = "మీకు ఇంకా సేవ్ చేయబడిన సంభాషణలు ఏవీ లేవు.";
 "favorites.empty" = "మీకు ఇంకా ఇష్టమైన సంభాషణలు ఏవీ లేవు.";
 "call.preparing" = "సంభాషణను సిద్ధం చేస్తోంది";
+"common.retry" = "మళ్లీ ప్రయత్నించండి";
+"history.error" = "యాప్ సంభాషణ చరిత్రను యాక్సెస్ చేయలేకపోయింది.";
 "common.error" = "లోపం";
 "call.title" = "సంభాషణ";
 "call.start" = "కాల్ ప్రారంభించండి";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "క్యాప్చర్ ఫోల్డర్\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "డేటా మరియు బ్యాకప్";
-"settings.import" = "JSON నుండి సెట్టింగ్‌లు మరియు సంభాషణలను దిగుమతి చేయండి";
-"settings.export" = "JSONకి సెట్టింగ్‌లు మరియు సంభాషణలను ఎగుమతి చేయండి";
+"settings.import" = "చరిత్ర మరియు సెట్టింగ్‌లను దిగుమతి చేయండి";
+"settings.export" = "ఎగుమతి చరిత్ర మరియు సెట్టింగ్‌లు";
 "settings.export_api_key" = "API కీలను చేర్చండి";
 "settings.export_api_key_safe" = "API కీ చేర్చబడదు. ఇది సురక్షితమైన డిఫాల్ట్.";
 "settings.export_api_key_warning" = "హెచ్చరిక: API కీ JSON ఫైల్‌లో సాదా వచనంగా నిల్వ చేయబడుతుంది. ఈ ఫైల్‌ను రక్షించండి మరియు దీన్ని భాగస్వామ్యం చేయవద్దు.";

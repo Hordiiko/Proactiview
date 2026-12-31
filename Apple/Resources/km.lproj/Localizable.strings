@@ -12,6 +12,8 @@
 "history.empty" = "អ្នកមិនទាន់មានការសន្ទនាដែលបានរក្សាទុកណាមួយនៅឡើយទេ។";
 "favorites.empty" = "អ្នកមិនទាន់មានការសន្ទនាដែលអ្នកចូលចិត្តនៅឡើយទេ។";
 "call.preparing" = "កំពុងរៀបចំការសន្ទនា";
+"common.retry" = "ព្យាយាមម្តងទៀត";
+"history.error" = "កម្មវិធីនេះមិនអាចចូលប្រើប្រវត្តិសន្ទនាបានទេ។";
 "common.error" = "កំហុស";
 "call.title" = "ការសន្ទនា";
 "call.start" = "ចាប់ផ្តើមការហៅទូរសព្ទ";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "ថតឯកសារ\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "ទិន្នន័យ និងការបម្រុងទុក";
-"settings.import" = "នាំចូលការកំណត់ និងការសន្ទនាពី JSON";
-"settings.export" = "នាំចេញការកំណត់ និងការសន្ទនាទៅ JSON";
+"settings.import" = "នាំចូលប្រវត្តិ និងការកំណត់";
+"settings.export" = "នាំចេញប្រវត្តិ និងការកំណត់";
 "settings.export_api_key" = "រួមបញ្ចូលសោ API";
 "settings.export_api_key_safe" = "គ្រាប់ចុច API នឹងមិនត្រូវបានរួមបញ្ចូលទេ។ នេះគឺជាលំនាំដើមសុវត្ថិភាព។";
 "settings.export_api_key_warning" = "ការព្រមាន៖ គ្រាប់ចុច API នឹងត្រូវបានរក្សាទុកជាអត្ថបទធម្មតានៅក្នុងឯកសារ JSON ។ ការពារឯកសារនេះ ហើយកុំចែករំលែកវា។";

@@ -12,6 +12,8 @@
 "history.empty" = "Bạn chưa lưu bất kỳ cuộc trò chuyện nào.";
 "favorites.empty" = "Bạn chưa có cuộc trò chuyện yêu thích nào.";
 "call.preparing" = "Chuẩn bị cuộc trò chuyện";
+"common.retry" = "Thử lại";
+"history.error" = "Ứng dụng không thể truy cập lịch sử cuộc trò chuyện.";
 "common.error" = "Lỗi";
 "call.title" = "Cuộc hội thoại";
 "call.start" = "Bắt đầu cuộc gọi";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Chụp thư mục\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Dữ liệu và sao lưu";
-"settings.import" = "Nhập cài đặt và cuộc hội thoại từ JSON";
-"settings.export" = "Xuất cài đặt và cuộc hội thoại sang JSON";
+"settings.import" = "Nhập lịch sử và cài đặt";
+"settings.export" = "Xuất lịch sử và cài đặt";
 "settings.export_api_key" = "Bao gồm các khóa API";
 "settings.export_api_key_safe" = "Khóa API sẽ không được bao gồm. Đây là mặc định an toàn.";
 "settings.export_api_key_warning" = "Cảnh báo: khóa API sẽ được lưu trữ dưới dạng văn bản thuần túy trong tệp JSON. Bảo vệ tập tin này và không chia sẻ nó.";

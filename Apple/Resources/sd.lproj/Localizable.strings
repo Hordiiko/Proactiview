@@ -12,6 +12,8 @@
 "history.empty" = "توهان وٽ اڃا تائين ڪا به محفوظ ٿيل ڳالهه ٻولهه نه آهي.";
 "favorites.empty" = "توهان وٽ اڃا تائين ڪا به پسنديده گفتگو نه آهي.";
 "call.preparing" = "گفتگو تيار ڪرڻ";
+"common.retry" = "ٻيهر ڪوشش ڪريو";
+"history.error" = "ايپ گفتگو جي تاريخ تائين رسائي نه ٿي سگھي.";
 "common.error" = "نقص";
 "call.title" = "ڳالهه ٻولهه";
 "call.start" = "ڪال شروع ڪريو";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "ڪيپچر فولڊر\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "ڊيٽا ۽ بيڪ اپ";
-"settings.import" = "JSON کان سيٽنگون ۽ گفتگو درآمد ڪريو";
-"settings.export" = "JSON ڏانهن سيٽنگون ۽ گفتگو برآمد ڪريو";
+"settings.import" = "تاريخ ۽ سيٽنگون درآمد ڪريو";
+"settings.export" = "تاريخ ۽ سيٽنگون برآمد ڪريو";
 "settings.export_api_key" = "API جون ڪنجيون شامل ڪريو";
 "settings.export_api_key_safe" = "API چيڪ شامل نه ڪيو ويندو. هي محفوظ ڊفالٽ آهي.";
 "settings.export_api_key_warning" = "خبردار: API چاٻي کي JSON فائل ۾ سادي متن جي طور تي ذخيرو ڪيو ويندو. هن فائل کي محفوظ ڪريو ۽ ان کي حصيداري نه ڪريو.";

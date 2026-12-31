@@ -12,6 +12,8 @@
 "history.empty" = "Ainda não tem nenhuma conversa guardada.";
 "favorites.empty" = "Ainda não tem conversas favoritas.";
 "call.preparing" = "Preparar a conversa";
+"common.retry" = "Tentar novamente";
+"history.error" = "A aplicação não conseguiu aceder ao histórico de conversas.";
 "common.error" = "Erro";
 "call.title" = "Conversa";
 "call.start" = "Iniciar chamada";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Pasta de captura\\n%@";
 "settings.capture_default_name" = "Fototeca";
 "settings.data_section" = "Dados e backup";
-"settings.import" = "Importe as definições e conversas do JSON";
-"settings.export" = "Exporte as definições e conversas para JSON";
+"settings.import" = "Importar histórico e definições";
+"settings.export" = "Exportar histórico e definições";
 "settings.export_api_key" = "Incluir as chaves da API";
 "settings.export_api_key_safe" = "A chave API não será incluída. Este é o padrão seguro.";
 "settings.export_api_key_warning" = "Atenção: a chave API será guardada como texto simples no ficheiro JSON. Proteja este ficheiro e não o partilhe.";

@@ -17,6 +17,8 @@
 "history.empty" = "Não há conversas salvas.";
 "favorites.empty" = "Não há conversas favoritas.";
 "call.preparing" = "Preparando a conversa";
+"common.retry" = "Tentar novamente";
+"history.error" = "Não foi possível acessar o histórico de conversas.";
 "common.error" = "Erro";
 "call.title" = "Conversa ao vivo";
 "call.start" = "Iniciar conversa";

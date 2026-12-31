@@ -53,6 +53,11 @@ final class AccessibilityAuditTests: XCTestCase {
             "pl_PL"
         ]
 #if targetEnvironment(simulator)
+        if name.contains("testEtykietyPolKluczyAPI") {
+            app.launchArguments += ["-UITestLocalCall", "-UITestWelcome"]
+            app.launch()
+            return
+        }
         if name.contains("testKameraOkularowWTrakcieRozmowy") {
             app.launchArguments += ["-UITestLocalCall", "-UITestGlassesVideo"]
             app.launch()
@@ -62,6 +67,9 @@ final class AccessibilityAuditTests: XCTestCase {
             app.launchArguments += ["-UITestLocalCall", "-UITestMeta"]
             app.launch()
             return
+        }
+        if name.contains("testKolejnoscIWyszukiwaniePoWyjsciuZUstawien") {
+            app.launchEnvironment["PROACTIVIEW_UI_SETTINGS"] = UUID().uuidString
         }
         let localTests = ["testZakladkiPodczasRozmowy", "testPoradnikSkrotow", "testDodatkowePoleceniaRozmowy"]
         if localTests.contains(where: { name.contains($0) }) {
@@ -126,6 +134,33 @@ final class AccessibilityAuditTests: XCTestCase {
     }
 
     #if targetEnvironment(simulator)
+    func testEtykietyPolKluczyAPI() {
+        let shared = app.switches["Gemini Live Duplex 1. Użyj ustawień Gemini 4 Live"]
+        XCTAssertTrue(shared.waitForExistence(timeout: 5))
+        XCTAssertFalse(app.textFields["Klucz API (Gemini Live Duplex 1)"].exists)
+        shared.coordinate(withNormalizedOffset: CGVector(dx: 0.92, dy: 0.5)).tap()
+        for provider in ["Gemini", "OpenAI", "Gemini Live Duplex 1"] {
+            let title = "Klucz API (\(provider))"
+            let fields = app.textFields.matching(identifier: title)
+            let field = fields.firstMatch
+            XCTAssertTrue(reveal(field))
+            XCTAssertEqual(fields.count, 1)
+            XCTAssertEqual(field.label, title)
+            XCTAssertGreaterThanOrEqual(field.frame.height.rounded(), 44)
+            XCTAssertFalse(app.staticTexts[title].exists)
+            field.tap()
+            field.typeText("Test")
+            XCTAssertTrue(field.value as? String == "Test")
+            XCTAssertEqual(field.label, title)
+            XCTAssertFalse(app.staticTexts[title].exists)
+            field.typeText(String(repeating: XCUIKeyboardKey.delete.rawValue, count: 4))
+            XCTAssertTrue((field.value as? String ?? "").isEmpty)
+            XCTAssertEqual(field.label, title)
+        }
+        shared.coordinate(withNormalizedOffset: CGVector(dx: 0.92, dy: 0.5)).tap()
+        XCTAssertFalse(app.textFields["Klucz API (Gemini Live Duplex 1)"].exists)
+    }
+
     func testKameraOkularowWTrakcieRozmowy() {
         app.buttons["Rozpocznij rozmowę"].tap()
         let source = app.descendants(matching: .any)["Kamera okularów Ray-Ban"].firstMatch
@@ -165,8 +200,12 @@ final class AccessibilityAuditTests: XCTestCase {
         XCTAssertTrue(configuration.waitForExistence(timeout: 3))
         configuration.tap()
         XCTAssertTrue(app.textFields["Klucz API (Gemini)"].waitForExistence(timeout: 3))
-        XCTAssertTrue(reveal(app.textFields["Klucz API (OpenAI)"]))
         XCTAssertFalse(app.buttons["Wklej klucz ze schowka · Gemini"].exists)
+        for title in ["Klucz API (Gemini)", "Klucz API (OpenAI)"] {
+            XCTAssertTrue(reveal(app.textFields[title]))
+            XCTAssertEqual(app.textFields[title].label, title)
+            XCTAssertFalse(app.staticTexts[title].exists)
+        }
 
         app.navigationBars.buttons.firstMatch.tap()
         XCTAssertTrue(configuration.waitForExistence(timeout: 3))
@@ -174,6 +213,14 @@ final class AccessibilityAuditTests: XCTestCase {
         dismissNotificationBannerIfNeeded()
         historia.tap()
         XCTAssertTrue(app.navigationBars["Historia rozmów"].waitForExistence(timeout: 3))
+    }
+
+    func testEtykietyImportuIEksportuHistorii() {
+        let settings = app.buttons["Ustawienia"]
+        XCTAssertTrue(settings.waitForExistence(timeout: 5))
+        settings.tap()
+        XCTAssertTrue(reveal(app.buttons["Zaimportuj historię i ustawienia"]))
+        XCTAssertTrue(reveal(app.buttons["Wyeksportuj historię i ustawienia"]))
     }
 
     @available(iOS 17.0, *)
@@ -198,6 +245,45 @@ final class AccessibilityAuditTests: XCTestCase {
         XCTAssertTrue(app.buttons["Ulubione rozmowy"].exists)
         XCTAssertTrue(app.buttons["Ustawienia"].exists)
     }
+
+    #if targetEnvironment(simulator)
+    func testKolejnoscIWyszukiwaniePoWyjsciuZUstawien() throws {
+        let settings = app.buttons["Ustawienia"]
+        let configuration = app.buttons["Konfiguracja modeli i kluczy API"]
+        let order = app.buttons["Kolejność modeli"]
+        let firstSearch = app.switches.matching(identifier: "Zezwalaj na wyszukiwanie w internecie").firstMatch
+        let gpt = app.buttons["GPT-Live-1.2"]
+        let gemini = app.buttons["Gemini 4 Live"]
+        func openConfiguration() {
+            XCTAssertTrue(settings.waitForExistence(timeout: 5))
+            settings.tap()
+            XCTAssertTrue(configuration.waitForExistence(timeout: 3))
+            configuration.tap()
+            XCTAssertTrue(order.waitForExistence(timeout: 3))
+        }
+        openConfiguration()
+        XCTAssertTrue(firstSearch.waitForExistence(timeout: 3))
+        XCTAssertEqual(firstSearch.value as? String, "1")
+        firstSearch.coordinate(withNormalizedOffset: CGVector(dx: 0.92, dy: 0.5)).tap()
+        order.tap()
+        XCTAssertTrue(gpt.waitForExistence(timeout: 3))
+        gpt.tap()
+        app.buttons["Przenieś w górę"].tap()
+        app.buttons["Strona główna"].tap()
+        func checkPreferences() {
+            openConfiguration()
+            XCTAssertTrue(firstSearch.waitForExistence(timeout: 3))
+            XCTAssertEqual(firstSearch.value as? String, "0")
+            order.tap()
+            XCTAssertTrue(gpt.waitForExistence(timeout: 3))
+            XCTAssertLessThan(gpt.frame.minY, gemini.frame.minY)
+        }
+        checkPreferences()
+        app.terminate()
+        app.launch()
+        checkPreferences()
+    }
+    #endif
 
     func testNoweEkranyModeliIPomocySaDostepne() throws {
         app.buttons["Ustawienia"].tap()

@@ -17,6 +17,8 @@
 "history.empty" = "保存された会話はありません。";
 "favorites.empty" = "お気に入りの会話はありません。";
 "call.preparing" = "会話の準備";
+"common.retry" = "再試行";
+"history.error" = "会話履歴を開けませんでした。";
 "common.error" = "エラー";
 "call.title" = "ライブ会話";
 "call.start" = "会話を始める";

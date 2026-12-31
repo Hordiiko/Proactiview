@@ -12,6 +12,8 @@
 "history.empty" = "Ჯერ არ გაქვთ შენახული მიმოწერა.";
 "favorites.empty" = "Ჯერ არ გაქვთ საყვარელი საუბრები.";
 "call.preparing" = "საუბრის მომზადება";
+"common.retry" = "ხელახლა ცდა";
+"history.error" = "Აპს არ შეეძლო მიმოწერის ისტორიაზე წვდომა.";
 "common.error" = "Შეცდომა";
 "call.title" = "Საუბარი";
 "call.start" = "Ზარის დაწყება";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Საქაღალდის გადაღება\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Მონაცემები და სარეზერვო";
-"settings.import" = "Პარამეტრების და საუბრების იმპორტი JSON-დან";
-"settings.export" = "Პარამეტრების და საუბრების ექსპორტი JSON-ში";
+"settings.import" = "Ისტორიისა და პარამეტრების იმპორტი";
+"settings.export" = "Ექსპორტის ისტორია და პარამეტრები";
 "settings.export_api_key" = "API გასაღებების ჩართვა";
 "settings.export_api_key_safe" = "API გასაღები არ შედის. ეს არის უსაფრთხო ნაგულისხმევი.";
 "settings.export_api_key_warning" = "Გაფრთხილება: API გასაღები შეინახება როგორც ჩვეულებრივი ტექსტი JSON ფაილში. დაიცავით ეს ფაილი და არ გააზიაროთ.";

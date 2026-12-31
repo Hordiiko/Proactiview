@@ -17,6 +17,8 @@
 "history.empty" = "No hay conversaciones guardadas.";
 "favorites.empty" = "No hay conversaciones favoritas.";
 "call.preparing" = "Preparando la conversación";
+"common.retry" = "Volver a intentar";
+"history.error" = "No se pudo acceder al historial de conversaciones.";
 "common.error" = "Error";
 "call.title" = "Conversación en directo";
 "call.start" = "Iniciar conversación";

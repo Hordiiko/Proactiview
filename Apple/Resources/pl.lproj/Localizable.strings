@@ -12,6 +12,8 @@
 "history.empty" = "Nie masz jeszcze zapisanych rozmów.";
 "favorites.empty" = "Nie masz jeszcze ulubionych rozmów.";
 "call.preparing" = "Przygotowywanie rozmowy";
+"common.retry" = "Spróbuj ponownie";
+"history.error" = "Nie udało się uzyskać dostępu do historii rozmów.";
 "common.error" = "Błąd";
 "call.title" = "Rozmowa";
 "call.start" = "Rozpocznij połączenie";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Folder zapisu\\n%@";
 "settings.capture_default_name" = "Biblioteka zdjęć";
 "settings.data_section" = "Dane i kopia zapasowa";
-"settings.import" = "Importuj ustawienia i rozmowy z JSON";
-"settings.export" = "Eksportuj ustawienia i rozmowy do JSON";
+"settings.import" = "Zaimportuj historię i ustawienia";
+"settings.export" = "Wyeksportuj historię i ustawienia";
 "settings.export_api_key" = "Dołącz klucze API";
 "settings.export_api_key_safe" = "Klucz API nie zostanie dołączony. To bezpieczne ustawienie domyślne.";
 "settings.export_api_key_warning" = "Uwaga: klucz API zostanie zapisany w pliku JSON jako jawny tekst. Chroń ten plik i nikomu go nie udostępniaj.";

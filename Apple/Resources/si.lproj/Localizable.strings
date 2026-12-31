@@ -12,6 +12,8 @@
 "history.empty" = "ඔබට තවමත් සුරැකි සංවාද කිසිවක් නොමැත.";
 "favorites.empty" = "ඔබට තවමත් ප්‍රියතම සංවාද කිසිවක් නොමැත.";
 "call.preparing" = "සංවාදය සූදානම් කිරීම";
+"common.retry" = "නැවත උත්සාහ කරන්න";
+"history.error" = "යෙදුමට සංවාද ඉතිහාසයට ප්‍රවේශ විය නොහැක.";
 "common.error" = "දෝෂයකි";
 "call.title" = "සංවාදය";
 "call.start" = "ඇමතුම අරඹන්න";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "ෆෝල්ඩරය ග්‍රහණය කරන්න\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "දත්ත සහ උපස්ථ";
-"settings.import" = "JSON වෙතින් සැකසුම් සහ සංවාද ආයාත කරන්න";
-"settings.export" = "JSON වෙත සැකසුම් සහ සංවාද අපනයනය කරන්න";
+"settings.import" = "ආයාත ඉතිහාසය සහ සැකසුම්";
+"settings.export" = "අපනයන ඉතිහාසය සහ සැකසුම්";
 "settings.export_api_key" = "API යතුරු ඇතුළත් කරන්න";
 "settings.export_api_key_safe" = "API යතුර ඇතුළත් නොවේ. මෙය ආරක්ෂිත පෙරනිමියයි.";
 "settings.export_api_key_warning" = "අවවාදයයි: API යතුර JSON ගොනුවේ සරල පෙළ ලෙස ගබඩා කෙරේ. මෙම ගොනුව ආරක්ෂා කර එය බෙදා නොගන්න.";

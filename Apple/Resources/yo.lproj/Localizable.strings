@@ -12,6 +12,8 @@
 "history.empty" = "O ko ni awọn ibaraẹnisọrọ eyikeyi ti o fipamọ sibẹsibẹ.";
 "favorites.empty" = "O ko ni awọn ibaraẹnisọrọ ayanfẹ eyikeyi sibẹsibẹ.";
 "call.preparing" = "Ngbaradi ibaraẹnisọrọ naa";
+"common.retry" = "Gbìyànjú lẹ́ẹ̀kan sí i";
+"history.error" = "Ìfilọlẹ naa ko le wọle si itan-akọọlẹ ibaraẹnisọrọ naa.";
 "common.error" = "Asise";
 "call.title" = "Ifọrọwanilẹnuwo";
 "call.start" = "Bẹrẹ ipe";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Yaworan folda\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Data ati afẹyinti";
-"settings.import" = "Ṣe agbewọle eto ati awọn ibaraẹnisọrọ lati JSON";
-"settings.export" = "Gbejade eto ati awọn ibaraẹnisọrọ si JSON";
+"settings.import" = "Gbe wọle itan ati eto";
+"settings.export" = "Itan okeere ati eto";
 "settings.export_api_key" = "Fi àwọn kọ́kọ́rọ́ API kún un";
 "settings.export_api_key_safe" = "Bọtini API kii yoo wa. Eyi ni aiyipada ailewu.";
 "settings.export_api_key_warning" = "Ikilọ: bọtini API yoo wa ni ipamọ bi ọrọ itele ninu faili JSON. Dabobo faili yii ki o ma ṣe pin rẹ.";

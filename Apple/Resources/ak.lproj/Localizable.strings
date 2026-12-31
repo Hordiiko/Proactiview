@@ -12,6 +12,8 @@
 "history.empty" = "Wonnyaa nkɔmmɔbɔ biara a wɔakora so.";
 "favorites.empty" = "Wonnya nnyaa nkɔmmɔbɔ biara a w’ani gye ho.";
 "call.preparing" = "Nkɔmmɔbɔ no ho ahosiesie";
+"common.retry" = "San sɔ hwɛ";
+"history.error" = "App no ​​antumi ankɔ nkɔmmɔbɔ abakɔsɛm no mu.";
 "common.error" = "Mfomsoɔ";
 "call.title" = "Nkɔmmɔdie";
 "call.start" = "Fi ase frɛ";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Capture folda no\\n%@ na ɔkyerɛwee";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Data ne backup a wɔde yɛ adwuma";
-"settings.import" = "Fa nhyehyɛe ne nkɔmmɔbɔ fi JSON mu ba";
-"settings.export" = "Fa nhyehyɛe ne nkɔmmɔbɔ kɔ JSON";
+"settings.import" = "Fa abakɔsɛm ne nhyehyɛe ahorow ba";
+"settings.export" = "Export abakɔsɛm ne nhyehyɛe ahorow";
 "settings.export_api_key" = "Fa API safoa ahorow ka ho";
 "settings.export_api_key_safe" = "API safoa no renka ho. Eyi ne default a ahobammɔ wom.";
 "settings.export_api_key_warning" = "Kɔkɔbɔ: wɔbɛkora API safoa no sɛ nsɛm a ɛnyɛ den wɔ JSON fael no mu. Bɔ fael yi ho ban na nkyɛ.";

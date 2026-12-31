@@ -27,12 +27,25 @@ for marker, description in (
 ):
     require(android, marker, description)
 
-edit_text_count = len(re.findall(r"new\s+EditText\s*\(", android))
-hint_count = len(re.findall(r"\.setHint\s*\(", android))
-if hint_count < edit_text_count:
-    errors.append(
-        f"Android has {edit_text_count} editable fields but only {hint_count} accessible hints."
-    )
+for editor in re.finditer(r"new\s+EditText\s*\(", android):
+    line = android.count("\n", 0, editor.start()) + 1
+    binding = re.search(r"(\w+)\s*=\s*$", android[android.rfind("\n", 0, editor.start()) + 1:editor.start()])
+    if not binding:
+        errors.append(f"MainActivity.java:{line} — nie można ustalić nazwy pola edycji.")
+        continue
+    name = binding.group(1)
+    # Podpowiedź dla jednego pola nie może zaliczyć kontroli innego pola.
+    body = android[editor.end():].split("\n    }", 1)[0]
+    hint = re.search(rf"\b{name}\.setHint\s*\(", body)
+    label = re.search(rf"\.setLabelFor\(\s*{name}\.getId\(\)\s*\)", body)
+    delegate = re.search(rf"\b{name}\.setAccessibilityDelegate\((.*?)\n\s*}}\);", body, re.S)
+    if not (hint or label or (delegate and ".setHintText(" in delegate.group(1))):
+        errors.append(f"MainActivity.java:{line} — pole {name} nie ma dostępnej nazwy.")
+
+key_editor = android.partition("private EditText addKeyEditor(")[2].partition("\n    }")[0]
+require(key_editor, "info.setText(title)", "Wypełnione pole klucza API musi mieć nazwę dla TalkBacka.")
+require(key_editor, "caption.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO)",
+        "Podpis pola klucza API nie powinien powtarzać się osobno w TalkBacku.")
 
 apple_path = ROOT / "Apple/Sources/App/RootView.swift"
 apple = apple_path.read_text(encoding="utf-8")
@@ -41,6 +54,9 @@ for marker, description in (
     (".accessibilityAction(named:", "Apple conversation rows must keep named VoiceOver actions."),
 ):
     require(apple, marker, description)
+
+key_field = apple.partition("struct ProviderKeyField: View")[2].partition("\n}")[0]
+require(key_field, ".accessibilityLabel(Text(title))", "VoiceOver musi otrzymać nazwę pola klucza API.")
 
 if 'Menu(L("history.selected_menu"))' in apple:
     errors.append(
@@ -67,4 +83,4 @@ if errors:
     print("\n".join(f"- {error}" for error in errors))
     sys.exit(1)
 
-print("Android and Windows accessibility contracts passed.")
+print("Kontrola dostępności Androida, Apple i Windows zakończona pomyślnie.")

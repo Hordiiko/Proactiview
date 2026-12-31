@@ -12,6 +12,8 @@
 "history.empty" = "Танд хадгалсан харилцан яриа хараахан алга.";
 "favorites.empty" = "Танд одоохондоо дуртай яриа байхгүй байна.";
 "call.preparing" = "Ярилцлага бэлдэж байна";
+"common.retry" = "Дахин оролдох";
+"history.error" = "Апп нь харилцан ярианы түүхэнд хандаж чадсангүй.";
 "common.error" = "Алдаа";
 "call.title" = "Яриа";
 "call.start" = "Дуудлага эхлүүлэх";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Хавтас авах\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Өгөгдөл ба нөөцлөлт";
-"settings.import" = "JSON-аас тохиргоо болон харилцан яриаг импортлох";
-"settings.export" = "Тохиргоо болон харилцан яриаг JSON руу экспортлох";
+"settings.import" = "Түүх болон тохиргоог импортлох";
+"settings.export" = "Экспортын түүх болон тохиргоо";
 "settings.export_api_key" = "API түлхүүрүүдийг оруулах";
 "settings.export_api_key_safe" = "API түлхүүрийг оруулахгүй. Энэ бол аюулгүй стандарт юм.";
 "settings.export_api_key_warning" = "Анхааруулга: API түлхүүр нь JSON файлд энгийн текст хэлбэрээр хадгалагдах болно. Энэ файлыг хамгаалж, хуваалцаж болохгүй.";

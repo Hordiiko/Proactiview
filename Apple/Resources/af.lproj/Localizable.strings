@@ -12,6 +12,8 @@
 "history.empty" = "Jy het nog geen gestoorde gesprekke nie.";
 "favorites.empty" = "Jy het nog geen gunsteling gesprekke nie.";
 "call.preparing" = "Berei die gesprek voor";
+"common.retry" = "Probeer weer";
+"history.error" = "Die toepassing kon nie toegang tot die gesprekgeskiedenis kry nie.";
 "common.error" = "Fout";
 "call.title" = "Gesprek";
 "call.start" = "Begin oproep";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Vang gids\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Data en rugsteun";
-"settings.import" = "Voer instellings en gesprekke vanaf JSON in";
-"settings.export" = "Voer instellings en gesprekke uit na JSON";
+"settings.import" = "Voer geskiedenis en instellings in";
+"settings.export" = "Voer geskiedenis en instellings uit";
 "settings.export_api_key" = "Sluit API-sleutels in";
 "settings.export_api_key_safe" = "Die API-sleutel sal nie ingesluit word nie. Dit is die veilige verstek.";
 "settings.export_api_key_warning" = "Waarskuwing: die API-sleutel sal as gewone teks in die JSON-lêer gestoor word. Beskerm hierdie lêer en moenie dit deel nie.";

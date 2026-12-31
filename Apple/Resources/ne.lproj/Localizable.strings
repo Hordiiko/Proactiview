@@ -12,6 +12,8 @@
 "history.empty" = "तपाईंसँग अहिलेसम्म कुनै पनि सुरक्षित कुराकानीहरू छैनन्।";
 "favorites.empty" = "तपाईंसँग अहिलेसम्म कुनै पनि मनपर्ने कुराकानीहरू छैनन्।";
 "call.preparing" = "कुराकानीको तयारी गर्दै";
+"common.retry" = "फेरि प्रयास गर्नुहोस्";
+"history.error" = "एपले कुराकानीको इतिहास पहुँच गर्न सकेन।";
 "common.error" = "त्रुटि";
 "call.title" = "कुराकानी";
 "call.start" = "कल सुरु गर्नुहोस्";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "क्याप्चर फोल्डर\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "डाटा र ब्याकअप";
-"settings.import" = "JSON बाट सेटिङहरू र कुराकानीहरू आयात गर्नुहोस्";
-"settings.export" = "JSON मा सेटिङहरू र कुराकानीहरू निर्यात गर्नुहोस्";
+"settings.import" = "इतिहास र सेटिङहरू आयात गर्नुहोस्";
+"settings.export" = "इतिहास र सेटिङहरू निर्यात गर्नुहोस्";
 "settings.export_api_key" = "API कुञ्जीहरू समावेश गर्नुहोस्";
 "settings.export_api_key_safe" = "API कुञ्जी समावेश गरिने छैन। यो सुरक्षित पूर्वनिर्धारित हो।";
 "settings.export_api_key_warning" = "चेतावनी: API कुञ्जी JSON फाइलमा सादा पाठको रूपमा भण्डारण गरिनेछ। यो फाइल सुरक्षित गर्नुहोस् र यसलाई साझेदारी नगर्नुहोस्।";

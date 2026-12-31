@@ -12,6 +12,8 @@
 "history.empty" = "Nimate še nobenega shranjenega pogovora.";
 "favorites.empty" = "Nimate še nobenega priljubljenega pogovora.";
 "call.preparing" = "Priprava pogovora";
+"common.retry" = "Poskusi znova";
+"history.error" = "Aplikacija ni mogla dostopati do zgodovine pogovorov.";
 "common.error" = "Napaka";
 "call.title" = "Pogovor";
 "call.start" = "Začni klic";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Zajemite mapo\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Podatki in varnostna kopija";
-"settings.import" = "Uvozite nastavitve in pogovore iz JSON";
-"settings.export" = "Izvozi nastavitve in pogovore v JSON";
+"settings.import" = "Uvoz zgodovine in nastavitev";
+"settings.export" = "Izvoz zgodovine in nastavitev";
 "settings.export_api_key" = "Vključi ključe API";
 "settings.export_api_key_safe" = "Ključ API ne bo vključen. To je varna privzeta vrednost.";
 "settings.export_api_key_warning" = "Opozorilo: ključ API bo shranjen kot golo besedilo v datoteki JSON. Zaščitite to datoteko in je ne delite z drugimi.";

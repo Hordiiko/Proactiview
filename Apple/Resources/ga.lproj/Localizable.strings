@@ -12,6 +12,8 @@
 "history.empty" = "Níl aon chomhráite sábháilte agat fós.";
 "favorites.empty" = "Níl aon chomhráite is fearr leat fós.";
 "call.preparing" = "Ag ullmhú an chomhrá";
+"common.retry" = "Bain triail eile as";
+"history.error" = "Níorbh fhéidir leis an aip rochtain a fháil ar stair an chomhrá.";
 "common.error" = "Earráid";
 "call.title" = "Comhrá";
 "call.start" = "Tosaigh glao";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Gabháil fillteán\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Sonraí agus cúltaca";
-"settings.import" = "Iompórtáil socruithe agus comhráite ó JSON";
-"settings.export" = "Easpórtáil socruithe agus comhráite go JSON";
+"settings.import" = "Iompórtáil stair agus socruithe";
+"settings.export" = "Stair easpórtála agus socruithe";
 "settings.export_api_key" = "Cuir na heochracha API san áireamh";
 "settings.export_api_key_safe" = "Ní bheidh an eochair API san áireamh. Is é seo an réamhshocrú sábháilte.";
 "settings.export_api_key_warning" = "Rabhadh: stórálfar an eochair API mar ghnáth-théacs sa chomhad JSON. Cosain an comhad seo agus ná roinn é.";

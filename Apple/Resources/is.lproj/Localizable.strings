@@ -12,6 +12,8 @@
 "history.empty" = "Þú ert ekki með nein vistuð samtöl ennþá.";
 "favorites.empty" = "Þú átt engin uppáhaldssamtöl ennþá.";
 "call.preparing" = "Að undirbúa samtalið";
+"common.retry" = "Reyna aftur";
+"history.error" = "Forritið gat ekki nálgast samtalsferilinn.";
 "common.error" = "Villa";
 "call.title" = "Samtal";
 "call.start" = "Byrjaðu að hringja";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Handtaka mappa\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Gögn og öryggisafrit";
-"settings.import" = "Flytja inn stillingar og samtöl frá JSON";
-"settings.export" = "Flytja út stillingar og samtöl til JSON";
+"settings.import" = "Flytja inn feril og stillingar";
+"settings.export" = "Flytja út feril og stillingar";
 "settings.export_api_key" = "Hafa API-lykla með";
 "settings.export_api_key_safe" = "API lykillinn verður ekki innifalinn. Þetta er öruggt sjálfgefið.";
 "settings.export_api_key_warning" = "Viðvörun: API lykillinn verður geymdur sem venjulegur texti í JSON skránni. Verndaðu þessa skrá og ekki deila henni.";

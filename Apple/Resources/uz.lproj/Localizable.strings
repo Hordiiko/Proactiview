@@ -12,6 +12,8 @@
 "history.empty" = "Sizda hali saqlangan suhbatlar yoʻq.";
 "favorites.empty" = "Sizda hali sevimli suhbatlar yoʻq.";
 "call.preparing" = "Suhbatni tayyorlash";
+"common.retry" = "Qayta urinish";
+"history.error" = "Ilova suhbatlar tarixiga kira olmadi.";
 "common.error" = "Xato";
 "call.title" = "Suhbat";
 "call.start" = "Qo'ng'iroqni boshlash";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Jildni suratga olish\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Ma'lumotlar va zaxira";
-"settings.import" = "JSON dan sozlamalar va suhbatlarni import qiling";
-"settings.export" = "Sozlamalar va suhbatlarni JSON ga eksport qiling";
+"settings.import" = "Import tarixi va sozlamalari";
+"settings.export" = "Eksport tarixi va sozlamalari";
 "settings.export_api_key" = "API kalitlarini qo‘shish";
 "settings.export_api_key_safe" = "API kaliti qo'shilmaydi. Bu xavfsiz standart hisoblanadi.";
 "settings.export_api_key_warning" = "Ogohlantirish: API kaliti JSON faylida oddiy matn sifatida saqlanadi. Ushbu faylni himoya qiling va uni baham ko'rmang.";

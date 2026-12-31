@@ -12,6 +12,8 @@
 "history.empty" = "Сізде әлі сақталған сөйлесулер жоқ.";
 "favorites.empty" = "Сізде әлі таңдаулы әңгіме жоқ.";
 "call.preparing" = "Әңгімелесуді дайындау";
+"common.retry" = "Қайталап көру";
+"history.error" = "Қолданба сөйлесу тарихына қол жеткізе алмады.";
 "common.error" = "Қате";
 "call.title" = "Әңгімелесу";
 "call.start" = "Қоңырауды бастау";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Қалтаны түсіру\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Деректер және сақтық көшірме";
-"settings.import" = "JSON ішінен параметрлер мен сөйлесулерді импорттау";
-"settings.export" = "Параметрлер мен сөйлесулерді JSON жүйесіне экспорттау";
+"settings.import" = "Импорттау журналы мен параметрлері";
+"settings.export" = "Экспорттау тарихы мен параметрлері";
 "settings.export_api_key" = "API кілттерін қосу";
 "settings.export_api_key_safe" = "API кілті қосылмайды. Бұл қауіпсіз әдепкі.";
 "settings.export_api_key_warning" = "Ескерту: API кілті JSON файлында кәдімгі мәтін ретінде сақталады. Бұл файлды қорғаңыз және оны бөліспеңіз.";

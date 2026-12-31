@@ -12,6 +12,8 @@
 "history.empty" = "እስካሁን ምንም የተቀመጡ ንግግሮች የሎትም።";
 "favorites.empty" = "እስካሁን ምንም ተወዳጅ ንግግሮች የሉዎትም።";
 "call.preparing" = "ውይይቱን በማዘጋጀት ላይ";
+"common.retry" = "እንደገና ሞክር";
+"history.error" = "መተግበሪያው የውይይት ታሪክን መድረስ አልቻለም።";
 "common.error" = "ስህተት";
 "call.title" = "ውይይት";
 "call.start" = "ጥሪ ጀምር";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "አቃፊ ያንሱ\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "ውሂብ እና ምትኬ";
-"settings.import" = "ቅንብሮችን እና ንግግሮችን ከJSON አስመጣ";
-"settings.export" = "ቅንብሮችን እና ንግግሮችን ወደ JSON ይላኩ።";
+"settings.import" = "ታሪክ እና ቅንብሮችን አስመጣ";
+"settings.export" = "ታሪክ እና ቅንብሮችን ወደ ውጪ ላክ";
 "settings.export_api_key" = "የAPI ቁልፎችን አካትት";
 "settings.export_api_key_safe" = "የAPI ቁልፍ አይካተትም። ይህ ደህንነቱ የተጠበቀ ነባሪ ነው።";
 "settings.export_api_key_warning" = "ማስጠንቀቂያ፡ የAPI ቁልፉ በJSON ፋይል ውስጥ እንደ ግልፅ ጽሑፍ ይከማቻል። ይህን ፋይል ይጠብቁ እና አያጋሩት።";

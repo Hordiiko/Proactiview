@@ -12,6 +12,8 @@
 "history.empty" = "تاسو لا تر اوسه هیڅ خوندي شوي خبرې نه لرئ.";
 "favorites.empty" = "تاسو لا تر اوسه د خوښې وړ خبرې نه لرئ.";
 "call.preparing" = "د خبرو اترو چمتو کول";
+"common.retry" = "بیا هڅه وکړئ";
+"history.error" = "ایپ نشي کولی د خبرو اترو تاریخ ته لاسرسی ومومي.";
 "common.error" = "تېروتنه";
 "call.title" = "خبرې اترې";
 "call.start" = "تلیفون پیل کړئ";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "فولډر نیول\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "ډاټا او بیک اپ";
-"settings.import" = "د JSON څخه ترتیبات او خبرې وارد کړئ";
-"settings.export" = "JSON ته ترتیبات او خبرې صادر کړئ";
+"settings.import" = "تاریخ او ترتیبات وارد کړئ";
+"settings.export" = "تاریخ او تنظیمات صادر کړئ";
 "settings.export_api_key" = "د API کیلي شاملې کړئ";
 "settings.export_api_key_safe" = "د API کیلي به شامل نه وي. دا خوندي ډیفالټ دی.";
 "settings.export_api_key_warning" = "خبرداری: د API کیلي به د JSON فایل کې د ساده متن په توګه زیرمه شي. دا فایل خوندي کړئ او شریک یې مه کوئ.";

@@ -12,6 +12,8 @@
 "history.empty" = "Henüz kayıtlı görüşmeniz yok.";
 "favorites.empty" = "Henüz favori sohbetiniz yok.";
 "call.preparing" = "Konuşmayı hazırlamak";
+"common.retry" = "Tekrar dene";
+"history.error" = "Uygulama konuşma geçmişine erişemedi.";
 "common.error" = "Hata";
 "call.title" = "Konuşma";
 "call.start" = "Aramayı başlat";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Klasörü yakala\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Veri ve yedekleme";
-"settings.import" = "Ayarları ve konuşmaları JSON'den içe aktarın";
-"settings.export" = "Ayarları ve konuşmaları JSON'ye aktarın";
+"settings.import" = "Geçmişi ve ayarları içe aktar";
+"settings.export" = "Geçmişi ve ayarları dışa aktar";
 "settings.export_api_key" = "API anahtarlarını dahil et";
 "settings.export_api_key_safe" = "API anahtarı dahil edilmeyecektir. Bu güvenli varsayılandır.";
 "settings.export_api_key_warning" = "Uyarı: API anahtarı, JSON dosyasında düz metin olarak saklanacaktır. Bu dosyayı koruyun ve paylaşmayın.";

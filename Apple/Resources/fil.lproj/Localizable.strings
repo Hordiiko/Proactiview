@@ -12,6 +12,8 @@
 "history.empty" = "Wala ka pang naka-save na pag-uusap.";
 "favorites.empty" = "Wala ka pang paboritong pag-uusap.";
 "call.preparing" = "Paghahanda ng usapan";
+"common.retry" = "Subukang muli";
+"history.error" = "Hindi ma-access ng app ang history ng pag-uusap.";
 "common.error" = "Error";
 "call.title" = "Pag-uusap";
 "call.start" = "Simulan ang tawag";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Kunan ang folder\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Data at backup";
-"settings.import" = "Mag-import ng mga setting at pag-uusap mula sa JSON";
-"settings.export" = "I-export ang mga setting at pag-uusap sa JSON";
+"settings.import" = "Mag-import ng kasaysayan at mga setting";
+"settings.export" = "I-export ang history at mga setting";
 "settings.export_api_key" = "Isama ang mga API key";
 "settings.export_api_key_safe" = "Hindi isasama ang API key. Ito ang ligtas na default.";
 "settings.export_api_key_warning" = "Babala: ang API key ay maiimbak bilang plain text sa JSON file. Protektahan ang file na ito at huwag ibahagi ito.";

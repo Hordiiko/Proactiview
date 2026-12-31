@@ -12,6 +12,8 @@
 "history.empty" = "Još uvijek nemate sačuvanih razgovora.";
 "favorites.empty" = "Još uvijek nemate nijedan omiljeni razgovor.";
 "call.preparing" = "Priprema razgovora";
+"common.retry" = "Pokušaj ponovo";
+"history.error" = "Aplikacija nije mogla pristupiti historiji razgovora.";
 "common.error" = "Greška";
 "call.title" = "Razgovor";
 "call.start" = "Započni poziv";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Folder za snimanje\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Podaci i sigurnosna kopija";
-"settings.import" = "Uvezite postavke i razgovore iz JSON";
-"settings.export" = "Izvezite postavke i razgovore u JSON";
+"settings.import" = "Uvoz historije i postavki";
+"settings.export" = "Izvezite historiju i postavke";
 "settings.export_api_key" = "Uključi API ključeve";
 "settings.export_api_key_safe" = "Ključ API neće biti uključen. Ovo je sigurno zadano.";
 "settings.export_api_key_warning" = "Upozorenje: ključ API će biti pohranjen kao običan tekst u datoteci JSON. Zaštitite ovu datoteku i nemojte je dijeliti.";

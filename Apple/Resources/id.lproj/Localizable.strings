@@ -17,6 +17,8 @@
 "history.empty" = "Belum ada percakapan tersimpan.";
 "favorites.empty" = "Belum ada percakapan favorit.";
 "call.preparing" = "Mempersiapkan percakapan";
+"common.retry" = "Coba lagi";
+"history.error" = "Riwayat percakapan tidak dapat diakses.";
 "common.error" = "Kesalahan";
 "call.title" = "Percakapan langsung";
 "call.start" = "Mulai percakapan";

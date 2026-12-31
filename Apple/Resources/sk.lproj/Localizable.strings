@@ -12,6 +12,8 @@
 "history.empty" = "Zatiaľ nemáte žiadne uložené konverzácie.";
 "favorites.empty" = "Zatiaľ nemáte žiadne obľúbené konverzácie.";
 "call.preparing" = "Príprava rozhovoru";
+"common.retry" = "Skúsiť znova";
+"history.error" = "Aplikácii sa nepodarilo získať prístup k histórii konverzácií.";
 "common.error" = "Chyba";
 "call.title" = "Konverzácia";
 "call.start" = "Začať hovor";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Priečinok zachytávania\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Dáta a zálohovanie";
-"settings.import" = "Importujte nastavenia a konverzácie zo JSON";
-"settings.export" = "Export nastavení a konverzácií do JSON";
+"settings.import" = "Importujte históriu a nastavenia";
+"settings.export" = "Exportujte históriu a nastavenia";
 "settings.export_api_key" = "Zahrnúť kľúče API";
 "settings.export_api_key_safe" = "Kľúč API nebude súčasťou balenia. Toto je bezpečné predvolené nastavenie.";
 "settings.export_api_key_warning" = "Upozornenie: Kľúč API bude uložený ako čistý text v súbore JSON. Chráňte tento súbor a nezdieľajte ho.";

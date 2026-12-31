@@ -12,6 +12,8 @@
 "history.empty" = "คุณยังไม่มีการสนทนาที่บันทึกไว้";
 "favorites.empty" = "คุณยังไม่มีการสนทนาที่ชื่นชอบ";
 "call.preparing" = "การเตรียมการสนทนา";
+"common.retry" = "ลองอีกครั้ง";
+"history.error" = "แอปไม่สามารถเข้าถึงประวัติการสนทนา";
 "common.error" = "ข้อผิดพลาด";
 "call.title" = "การสนทนา";
 "call.start" = "เริ่มการโทร";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "จับภาพโฟลเดอร์\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "ข้อมูลและการสำรองข้อมูล";
-"settings.import" = "นำเข้าการตั้งค่าและการสนทนาจาก JSON";
-"settings.export" = "ส่งออกการตั้งค่าและการสนทนาไปยัง JSON";
+"settings.import" = "ประวัติการนำเข้าและการตั้งค่า";
+"settings.export" = "ประวัติการส่งออกและการตั้งค่า";
 "settings.export_api_key" = "รวมคีย์ API";
 "settings.export_api_key_safe" = "คีย์ API จะไม่รวมอยู่ด้วย นี่คือค่าเริ่มต้นที่ปลอดภัย";
 "settings.export_api_key_warning" = "คำเตือน: คีย์ API จะถูกจัดเก็บเป็นข้อความธรรมดาในไฟล์ JSON ป้องกันไฟล์นี้และอย่าแชร์";

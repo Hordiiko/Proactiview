@@ -12,6 +12,8 @@
 "history.empty" = "Ammatti haasawa qusatame hin qabdu.";
 "favorites.empty" = "Haasawa jaallattan hanga ammaatti hin qabdan.";
 "call.preparing" = "Haasaa qopheessuu";
+"common.retry" = "Irra deebi’ii yaali";
+"history.error" = "Appichi seenaa haasawa kana argachuu hin dandeenye.";
 "common.error" = "Dogoggora";
 "call.title" = "Haasaa";
 "call.start" = "Bilbila jalqabaa";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Galmee qabachuu\\n%@ jedhamuun beekama";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Daataa fi duwwaa";
-"settings.import" = "Sajoo fi haasawa JSON irraa galchi";
-"settings.export" = "Sajoo fi haasawa gara JSON tti ergi";
+"settings.import" = "Seenaa fi qindaa'inoota galchi";
+"settings.export" = "Seenaa fi qindaa'inoota erguu";
 "settings.export_api_key" = "Furtuuwwan API dabali";
 "settings.export_api_key_safe" = "Furtuu API hin dabalamu. Kun durtii nageenya qabuudha.";
 "settings.export_api_key_warning" = "Akeekkachiisa: furtuun API akka barruu ifa ta'etti faayilii JSON keessatti ni kuufama. Faayila kana eegaa malee hin qoodinaa.";

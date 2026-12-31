@@ -12,6 +12,8 @@
 "history.empty" = "Entek ýatda saklanan gepleşikleriňiz ýok.";
 "favorites.empty" = "Entek halaýan gepleşikleriňiz ýok.";
 "call.preparing" = "Gepleşigi taýýarlamak";
+"common.retry" = "Gaýtadan synanyş";
+"history.error" = "Programma söhbetdeşlik taryhyna girip bilmedi.";
 "common.error" = "Roralňyşlyk";
 "call.title" = "Söhbet";
 "call.start" = "Jaň edip başlaň";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Papkany al\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Maglumatlar we ätiýaçlyk nusga";
-"settings.import" = "JSON-den sazlamalary we gepleşikleri import ediň";
-"settings.export" = "Sazlamalary we gepleşikleri JSON-a eksport ediň";
+"settings.import" = "Taryhy we sazlamalary import ediň";
+"settings.export" = "Taryhy we sazlamalary eksport ediň";
 "settings.export_api_key" = "API açarlaryny goş";
 "settings.export_api_key_safe" = "API açary goşulmaz. Bu ygtybarly başlangyç.";
 "settings.export_api_key_warning" = "Duýduryş: API açary JSON faýlynda açyk tekst hökmünde saklanar. Bu faýly goraň we paýlaşmaň.";

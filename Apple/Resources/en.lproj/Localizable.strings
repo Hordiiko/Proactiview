@@ -12,6 +12,8 @@
 "history.empty" = "You do not have any saved conversations yet.";
 "favorites.empty" = "You do not have any favorite conversations yet.";
 "call.preparing" = "Preparing the conversation";
+"common.retry" = "Try again";
+"history.error" = "The app could not access the conversation history.";
 "common.error" = "Error";
 "call.title" = "Conversation";
 "call.start" = "Start call";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Capture folder\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Data and backup";
-"settings.import" = "Import settings and conversations from JSON";
-"settings.export" = "Export settings and conversations to JSON";
+"settings.import" = "Import history and settings";
+"settings.export" = "Export history and settings";
 "settings.export_api_key" = "Include API keys";
 "settings.export_api_key_safe" = "The API key will not be included. This is the safe default.";
 "settings.export_api_key_warning" = "Warning: the API key will be stored as plain text in the JSON file. Protect this file and do not share it.";

@@ -12,6 +12,8 @@
 "history.empty" = "Tú hevur ongar goymdar samrøður enn.";
 "favorites.empty" = "Tú hevur ongar yndissamrøður enn.";
 "call.preparing" = "At fyrireika samrøðuna";
+"common.retry" = "Royn aftur";
+"history.error" = "Appin fekk ikki atgongd til samrøðusøguna.";
 "common.error" = "Feilur";
 "call.title" = "Samrøða";
 "call.start" = "Byrja samrøðuna";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Fanga mappu\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Dátur og backup";
-"settings.import" = "Innflyt innstillingar og samrøður frá JSON";
-"settings.export" = "Útflyt innstillingar og samrøður til JSON .";
+"settings.import" = "Innflyt søgu og innstillingar";
+"settings.export" = "Útflyt søgu og innstillingar";
 "settings.export_api_key" = "Tak API-lyklar við";
 "settings.export_api_key_safe" = "API lykilin verður ikki við. Hetta er trygga forsetta.";
 "settings.export_api_key_warning" = "Ávaring: API lykilin verður goymdur sum vanligur tekstur í JSON fíluni. Verja hesa fíluna og deil hana ikki.";

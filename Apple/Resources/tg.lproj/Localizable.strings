@@ -12,6 +12,8 @@
 "history.empty" = "Шумо ҳоло ягон сӯҳбати захирашуда надоред.";
 "favorites.empty" = "Шумо ҳоло ягон сӯҳбати дӯстдошта надоред.";
 "call.preparing" = "Тайёр кардани сӯҳбат";
+"common.retry" = "Аз нав кӯшиш кардан";
+"history.error" = "Барнома ба таърихи сӯҳбат дастрасӣ пайдо карда натавонист.";
 "common.error" = "Хатогӣ";
 "call.title" = "Сухбат";
 "call.start" = "Зангро оғоз кунед";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Гирифтани папка\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Маълумот ва нусхабардорӣ";
-"settings.import" = "Танзимотҳо ва сӯҳбатҳоро аз JSON ворид кунед";
-"settings.export" = "Танзимотҳо ва гуфтугӯҳоро ба JSON содир кунед";
+"settings.import" = "Таърих ва танзимоти воридотӣ";
+"settings.export" = "Таърих ва танзимоти содирот";
 "settings.export_api_key" = "Калидҳои API-ро дохил кунед";
 "settings.export_api_key_safe" = "Калиди API дохил карда намешавад. Ин пешфарз бехатар аст.";
 "settings.export_api_key_warning" = "Огоҳӣ: калиди API ҳамчун матни оддӣ дар файли JSON нигоҳ дошта мешавад. Ин файлро муҳофизат кунед ва онро мубодила накунед.";

@@ -12,6 +12,8 @@
 "history.empty" = "Ntabwo ufite ikiganiro cyakijijwe kugeza ubu.";
 "favorites.empty" = "Ntabwo ufite ibiganiro ukunda kugeza ubu.";
 "call.preparing" = "Gutegura ikiganiro";
+"common.retry" = "Ongera ugerageze";
+"history.error" = "Porogaramu ntishobora kubona amateka y'ibiganiro.";
 "common.error" = "Ikosa";
 "call.title" = "Ikiganiro";
 "call.start" = "Tangira guhamagara";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Gufata ububiko\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Ibyatanzwe na backup";
-"settings.import" = "Kuzana igenamiterere n'ibiganiro kuva JSON";
-"settings.export" = "Kohereza ibicuruzwa hamwe n'ibiganiro kuri JSON";
+"settings.import" = "Kuzana amateka nigenamiterere";
+"settings.export" = "Kohereza amateka n'amiterere";
 "settings.export_api_key" = "Shyiramo imfunguzo za API";
 "settings.export_api_key_safe" = "Urufunguzo rwa API ntiruzaba rurimo. Nibisanzwe bifite umutekano.";
 "settings.export_api_key_warning" = "Icyitonderwa: urufunguzo rwa API ruzabikwa nk'inyandiko isanzwe muri dosiye ya JSON. Rinda iyi dosiye kandi ntuyisangire.";

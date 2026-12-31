@@ -12,6 +12,8 @@
 "history.empty" = "Du har ikke nogen gemte samtaler endnu.";
 "favorites.empty" = "Du har ikke nogen yndlingssamtaler endnu.";
 "call.preparing" = "Forbereder samtalen";
+"common.retry" = "Prøv igen";
+"history.error" = "Appen kunne ikke få adgang til samtalehistorikken.";
 "common.error" = "Fejl";
 "call.title" = "Samtale";
 "call.start" = "Start opkald";
@@ -127,8 +129,8 @@
 "settings.capture_path" = "Optag mappe\\n%@";
 "settings.capture_default_name" = "Photo Library";
 "settings.data_section" = "Data og backup";
-"settings.import" = "Importer indstillinger og samtaler fra JSON";
-"settings.export" = "Eksporter indstillinger og samtaler til JSON";
+"settings.import" = "Importer historik og indstillinger";
+"settings.export" = "Eksporter historik og indstillinger";
 "settings.export_api_key" = "Medtag API-nøgler";
 "settings.export_api_key_safe" = "API-nøglen medfølger ikke. Dette er den sikre standard.";
 "settings.export_api_key_warning" = "Advarsel: API-nøglen vil blive gemt som almindelig tekst i JSON-filen. Beskyt denne fil og del den ikke.";
