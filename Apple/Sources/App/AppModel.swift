@@ -28,6 +28,18 @@ final class AppModel: ObservableObject {
     @Published private(set) var settings = AppSettings()
     private var pendingSettings: AppSettings?
     private var settingsSaveTask: Task<Void, Never>?
+    private var settingsWriteTask: Task<Void, Never>?
+    private var retrySettingsWrite = false
+    private var loading = false
+    private var resumeAfterLoad = false
+    private let protectedDataAvailable: @MainActor () -> Bool
+    private var historyWriteTask: Task<Void, Never>?
+    private var retryHistoryWrite = false
+    @Published private(set) var historyReadFailed = false
+    var canRetryHistory: Bool {
+        (historyReadFailed || retryHistoryWrite) && presentedError == L("history.error")
+    }
+    @Published private(set) var startupError: String?
     @Published private(set) var didLoad = false
     @Published private(set) var hasCredentials = false
     @Published private(set) var canSwitchModel = false
@@ -128,12 +140,20 @@ final class AppModel: ObservableObject {
         store: ConversationStore = ConversationStore(),
         keyStore: APIKeyStore = APIKeyStore(),
         settingsStore: AppSettingsStore = AppSettingsStore(),
-        transport: GeminiLiveTransport = GeminiLiveTransport()
+        transport: GeminiLiveTransport = GeminiLiveTransport(),
+        protectedDataAvailable: @escaping @MainActor () -> Bool = {
+#if os(iOS)
+            UIApplication.shared.isProtectedDataAvailable
+#else
+            true
+#endif
+        }
     ) {
         self.store = store
         self.keyStore = keyStore
         self.settingsStore = settingsStore
         self.transport = transport
+        self.protectedDataAvailable = protectedDataAvailable
         log.record(.appStart)
         #if os(iOS)
         phoneInterruptionObserver = NotificationCenter.default.addObserver(
@@ -284,24 +304,34 @@ final class AppModel: ObservableObject {
     }
 
     func load() async {
+        // Skrót może otworzyć aplikację, zanim system odblokuje chronione pliki.
+        guard !didLoad, !loading, protectedDataAvailable() else { return }
+        loading = true
+        startupError = nil
+        defer {
+            loading = false
+            // Odblokowanie może nadejść, gdy wciąż trwa poprzednia próba odczytu.
+            if resumeAfterLoad {
+                resumeAfterLoad = false
+                Task { await self.resumeStorage() }
+            }
+        }
 #if DEBUG && targetEnvironment(simulator)
         if ProcessInfo.processInfo.arguments.contains("-UITestLocalCall") {
-            conversations = [Conversation(name: "Próba historii", transcript: [
-                TranscriptEntry(gemini: true, text: "Poprzednia odpowiedź")
-            ])]
+            if !ProcessInfo.processInfo.arguments.contains("-UITestWelcome") {
+                conversations = [Conversation(name: "Próba historii", transcript: [
+                    TranscriptEntry(gemini: true, text: "Poprzednia odpowiedź")
+                ])]
+            }
             didLoad = true
             return
         }
 #endif
-        defer { refreshKeys(); didLoad = true }
         do {
-            conversations = try await store.load().sorted { $0.updatedAt > $1.updatedAt }
             var loadedSettings = try await settingsStore.load()
-            if !loadedSettings.openAiSearchDefaultMigrated {
-                loadedSettings.allowOpenAiSearch = true
-                loadedSettings.openAiSearchDefaultMigrated = true
-                try await settingsStore.save(loadedSettings)
-            }
+            let original = loadedSettings
+            // Dekoder ustawia domyślną zgodę tylko przy braku pola w starszym pliku.
+            loadedSettings.openAiSearchDefaultMigrated = true
 #if os(iOS)
             if !loadedSettings.iosScreenCommandMigrated {
                 if !loadedSettings.callControlMenuCommands.contains(.screen) {
@@ -311,18 +341,110 @@ final class AppModel: ObservableObject {
                     loadedSettings.callControlActionCommands.append(.screen)
                 }
                 loadedSettings.iosScreenCommandMigrated = true
-                try await settingsStore.save(loadedSettings)
             }
 #endif
             AppLocalization.setLanguage(loadedSettings.languageCode)
             settings = loadedSettings
+            if loadedSettings != original { await persistSettings(loadedSettings) }
         } catch {
-            presentedError = error.localizedDescription
+            if protectedDataAvailable() { startupError = error.localizedDescription }
+            return
+        }
+        guard protectedDataAvailable() else { return }
+        do {
+            try await loadHistory()
+        } catch {
+            // Uszkodzone dane można zastąpić świadomym importem. Odmowa dostępu
+            // nie może otworzyć pustej historii ani uruchomić oczekującego skrótu.
+            guard error is DecodingError else {
+                if protectedDataAvailable() { startupError = L("history.error") }
+                return
+            }
+            presentedError = L("history.error")
+        }
+        guard protectedDataAvailable() else { return }
+        refreshKeys()
+        didLoad = true
+    }
+
+    func resumeStorage() async {
+        guard protectedDataAvailable() else { return }
+        if loading {
+            resumeAfterLoad = true
+            return
+        }
+        if !didLoad { await load(); return }
+        // Gdy powiadomienie o odblokowaniu wyprzedzi wynik zapisu, zaczekaj
+        // na niego przed sprawdzeniem, czy trzeba powtórzyć operację.
+        await settingsWriteTask?.value
+        await historyWriteTask?.value
+        if retrySettingsWrite {
+            retrySettingsWrite = false
+            await enqueueSettingsWrite(settings).value
+        }
+        if retryHistoryWrite { await saveHistory() }
+    }
+
+    private func loadHistory() async throws {
+        do {
+            conversations = try await store.load().sorted { $0.updatedAt > $1.updatedAt }
+            if historyReadFailed {
+                log.record(.historyReadRecovered)
+                if presentedError == L("history.error") { presentedError = nil }
+            }
+            historyReadFailed = false
+        } catch {
+            historyReadFailed = true
+            if case CocoaError.fileReadNoPermission = error {
+                log.record(.historyReadDenied)
+            } else {
+                log.record(.historyError)
+            }
+            throw error
         }
     }
 
+    func retryHistory() async {
+        guard didLoad, protectedDataAvailable() else { return }
+        if historyReadFailed {
+            do { try await loadHistory() }
+            catch { presentedError = L("history.error") }
+        } else if retryHistoryWrite {
+            await saveHistory()
+        }
+    }
+
+    // Każda operacja zapisuje całą listę. Po odblokowaniu wystarczy zapisać
+    // jej najnowszy stan, bez powtarzania dodawania lub usuwania rozmów.
+    private func saveHistory() async {
+        guard !historyReadFailed else { return }
+        let previous = historyWriteTask
+        let task = Task {
+            await previous?.value
+            guard protectedDataAvailable() else {
+                if !retryHistoryWrite { log.record(.historyWriteDeferred) }
+                retryHistoryWrite = true
+                return
+            }
+            do {
+                try await store.save(conversations)
+                if retryHistoryWrite {
+                    log.record(.historyWriteRecovered)
+                    if presentedError == L("history.error") { presentedError = nil }
+                }
+                retryHistoryWrite = false
+            } catch {
+                retryHistoryWrite = true
+                log.record(.historyWriteError)
+                if protectedDataAvailable() { presentedError = L("history.error") }
+            }
+        }
+        historyWriteTask = task
+        await task.value
+    }
+
     func stageSettings(_ value: AppSettings) {
-        guard value != pendingSettings else { return }
+        guard didLoad, value != pendingSettings else { return }
         if awayFromCall && !isMediaSuspended && !isShakePaused,
            settings.liveOptions(for: activeProvider) != value.liveOptions(for: activeProvider) {
             setInterruption(.otherTab, active: true)
@@ -330,6 +452,15 @@ final class AppModel: ObservableObject {
         settingsSaveTask?.cancel()
         pendingSettings = value == settings ? nil : value
         guard pendingSettings != nil else { return }
+        // Zmiana modelu lub zgody na wyszukiwanie obowiązuje od razu, nawet
+        // gdy zaraz potem użytkownik uruchomi skrót albo zablokuje telefon.
+        if value.modelOrder != settings.modelOrder || value.duplexUseGemini != settings.duplexUseGemini
+            || value.allowOpenAiSearch != settings.allowOpenAiSearch
+            || value.allowGoogleSearch != settings.allowGoogleSearch
+            || value.allowDuplexSearch != settings.allowDuplexSearch {
+            flushSettings()
+            return
+        }
         settingsSaveTask = Task { [weak self] in
             try? await Task.sleep(for: .milliseconds(350))
             guard !Task.isCancelled else { return }
@@ -344,7 +475,24 @@ final class AppModel: ObservableObject {
         settingsSaveTask?.cancel()
         pendingSettings = nil
         applySettings(value)
-        Task { await persistSettings(value) }
+        enqueueSettingsWrite(value)
+    }
+
+    // Zapis starszej kopii ustawień nie może zakończyć się po nowszej.
+    @discardableResult
+    private func enqueueSettingsWrite(_ value: AppSettings) -> Task<Void, Never> {
+        let previous = settingsWriteTask
+        let task = Task {
+            await previous?.value
+            await persistSettings(value)
+        }
+        settingsWriteTask = task
+        return task
+    }
+
+    func finishSettingsWrites() async {
+        flushSettings()
+        await settingsWriteTask?.value
     }
 
     private func applySettings(_ newSettings: AppSettings) {
@@ -361,22 +509,32 @@ final class AppModel: ObservableObject {
     }
 
     func saveSettings(_ newSettings: AppSettings) async {
+        guard didLoad else { return }
+        settingsSaveTask?.cancel()
+        pendingSettings = nil
         applySettings(newSettings)
-        await persistSettings(newSettings)
+        await enqueueSettingsWrite(newSettings).value
     }
 
     private func persistSettings(_ newSettings: AppSettings) async {
 #if DEBUG && targetEnvironment(simulator)
         if ProcessInfo.processInfo.arguments.contains("-UITestLocalCall") { return }
 #endif
+        guard protectedDataAvailable() else {
+            retrySettingsWrite = true
+            return
+        }
         do {
             try await settingsStore.save(newSettings)
+            retrySettingsWrite = false
         } catch {
-            presentedError = error.localizedDescription
+            retrySettingsWrite = true
+            if protectedDataAvailable() { presentedError = error.localizedDescription }
         }
     }
 
     func exportArchive(includeAPIKey: Bool) throws -> ProactiviewArchiveDocument {
+        guard didLoad, !historyReadFailed, protectedDataAvailable() else { throw HistoryUnavailable() }
         let archive = PortableArchive(
             format: "Proactiview",
             version: 1,
@@ -411,7 +569,13 @@ final class AppModel: ObservableObject {
         return ProactiviewArchiveDocument(data: try encoder.encode(archive))
     }
 
-    func importArchive(_ data: Data) async {
+    @discardableResult
+    func importArchive(_ data: Data) async -> Bool {
+        guard didLoad, protectedDataAvailable() else { return false }
+        await finishSettingsWrites()
+        await historyWriteTask?.value
+        if retryHistoryWrite { await saveHistory() }
+        guard !retryHistoryWrite, protectedDataAvailable() else { return false }
         do {
             let archive = try await store.importArchive(data)
             if let key = archive.settings.apiKey, !key.isEmpty { try keyStore.save(key) }
@@ -448,7 +612,7 @@ final class AppModel: ObservableObject {
                 importedSettings.firstCallShortcutMessage = String(decoding: shortcuts.firstMessage.utf16.prefix(4000), as: UTF16.self)
                 importedSettings.secondCallShortcutMessage = String(decoding: shortcuts.secondMessage.utf16.prefix(4000), as: UTF16.self)
             }
-            importedSettings.allowGoogleSearch = archive.settings.allowGoogleSearch ?? true
+            importedSettings.allowGoogleSearch = archive.settings.allowGoogleSearch ?? importedSettings.allowGoogleSearch
             let importedLanguage = archive.settings.language ?? AppSettings.defaultLanguageCode
             importedSettings.languageCode = AppSettings.localizedLanguageCode(importedLanguage) ?? AppSettings.defaultLanguageCode
             let importedInstruction = archive.settings.prompts?[importedSettings.languageCode]
@@ -459,13 +623,16 @@ final class AppModel: ObservableObject {
             importedSettings.openAiSystemInstruction = archive.settings.openAiSystemInstruction
                 ?? importedSettings.systemInstruction
             try await settingsStore.save(importedSettings)
-            try await store.save(archive.conversations)
+            try await store.save(archive.conversations, replacingHistory: true)
             AppLocalization.setLanguage(importedSettings.languageCode)
             settings = importedSettings
             refreshKeys()
             conversations = archive.conversations.sorted { $0.updatedAt > $1.updatedAt }
+            historyReadFailed = false
+            return true
         } catch {
             presentedError = error.localizedDescription
+            return false
         }
     }
 
@@ -577,15 +744,13 @@ final class AppModel: ObservableObject {
         guard let index = conversations.firstIndex(where: { $0.id == id }) else { return }
         conversations[index].favorite.toggle()
         conversations[index].updatedAt = Int64(Date().timeIntervalSince1970 * 1_000)
-        do { try await store.save(conversations) }
-        catch { presentedError = error.localizedDescription }
+        await saveHistory()
     }
 
     func deleteConversation(_ id: UUID) async {
         guard canDeleteConversation(id) else { return }
         conversations.removeAll { $0.id == id }
-        do { try await store.save(conversations) }
-        catch { presentedError = error.localizedDescription }
+        await saveHistory()
     }
 
     func canDeleteConversation(_ id: UUID) -> Bool {
@@ -595,8 +760,7 @@ final class AppModel: ObservableObject {
     func deleteConversations(_ ids: Set<UUID>) async {
         guard ids.allSatisfy({ canDeleteConversation($0) }) else { return }
         conversations.removeAll { ids.contains($0.id) }
-        do { try await store.save(conversations) }
-        catch { presentedError = error.localizedDescription }
+        await saveHistory()
     }
 
     func setFavorite(_ ids: Set<UUID>, favorite: Bool) async {
@@ -604,8 +768,7 @@ final class AppModel: ObservableObject {
             conversations[index].favorite = favorite
             conversations[index].updatedAt = Int64(Date().timeIntervalSince1970 * 1_000)
         }
-        do { try await store.save(conversations) }
-        catch { presentedError = error.localizedDescription }
+        await saveHistory()
     }
 
     func renameConversation(_ id: UUID, name: String) async {
@@ -614,14 +777,18 @@ final class AppModel: ObservableObject {
               let index = conversations.firstIndex(where: { $0.id == id }) else { return }
         conversations[index].name = normalized
         conversations[index].updatedAt = Int64(Date().timeIntervalSince1970 * 1_000)
-        do { try await store.save(conversations) }
-        catch { presentedError = error.localizedDescription }
+        await saveHistory()
     }
 
     @discardableResult
     func startConversation(continuing conversation: Conversation? = nil, switchTo: String? = nil,
                            saveHistory: Bool = true) async -> Bool {
-        guard !isCallActive || switchTo != nil else { return false }
+        guard didLoad, !isCallActive || switchTo != nil else { return false }
+        if switchTo == nil && saveHistory && historyReadFailed {
+            presentedError = L("history.error")
+            return false
+        }
+        flushSettings()
         stopVoicePreview()
         let id = UUID()
         callID = id
@@ -1913,8 +2080,7 @@ final class AppModel: ObservableObject {
             conversations[index].updatedAt = Int64(Date().timeIntervalSince1970 * 1_000)
             let continued = conversations.remove(at: index)
             conversations.insert(continued, at: 0)
-            do { try await store.save(conversations) }
-            catch { log.record(.historyError); presentedError = error.localizedDescription }
+            await saveHistory()
             return
         }
         let candidateName = transcript.first.map {
@@ -1925,8 +2091,7 @@ final class AppModel: ObservableObject {
             transcript: transcript
         )
         conversations.insert(conversation, at: 0)
-        do { try await store.save(conversations) }
-        catch { log.record(.historyError); presentedError = error.localizedDescription }
+        await saveHistory()
     }
 
     private func startAudioCapture() async throws {

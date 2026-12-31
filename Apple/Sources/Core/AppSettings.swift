@@ -207,12 +207,13 @@ struct AppSettings: Codable, Equatable, Sendable {
         secondCallShortcutMessage = try values.decodeIfPresent(String.self, forKey: .secondCallShortcutMessage) ?? ""
         showTabsDuringCall = try values.decodeIfPresent(Bool.self, forKey: .showTabsDuringCall) ?? false
         callControlListsLinked = try values.decodeIfPresent(Bool.self, forKey: .callControlListsLinked) ?? true
-        callControlMenuCommands = Self.normalizedCommands(
-            try values.decodeIfPresent([CallControlCommand].self, forKey: .callControlMenuCommands)
-        )
-        callControlActionCommands = Self.normalizedCommands(
-            try values.decodeIfPresent([CallControlCommand].self, forKey: .callControlActionCommands)
-        )
+        // Nieznane polecenie z innej wersji nie unieważnia ustawień modeli.
+        func commands(_ key: CodingKeys) throws -> [CallControlCommand] {
+            let names = try values.decodeIfPresent([String].self, forKey: key)
+            return Self.normalizedCommands(names?.compactMap(CallControlCommand.init(rawValue:)))
+        }
+        callControlMenuCommands = try commands(.callControlMenuCommands)
+        callControlActionCommands = try commands(.callControlActionCommands)
         // W starszych ustawieniach transkrypcja miała własny przycisk. Po zapisaniu
         // układu z nowej wersji zachowujemy również świadome usunięcie polecenia.
         if try values.decodeIfPresent(Bool.self, forKey: .transcriptCommandMigrated) != true {
@@ -236,6 +237,15 @@ actor AppSettingsStore {
     private let fileURL: URL
 
     init(fileURL: URL? = nil) {
+#if DEBUG && targetEnvironment(simulator)
+        // Próba z zamknięciem procesu korzysta z osobnego pliku przez oba uruchomienia.
+        if fileURL == nil, let run = ProcessInfo.processInfo.environment["PROACTIVIEW_UI_SETTINGS"],
+           let id = UUID(uuidString: run) {
+            self.fileURL = FileManager.default.temporaryDirectory
+                .appendingPathComponent("settings-\(id.uuidString).json")
+            return
+        }
+#endif
         if let fileURL {
             self.fileURL = fileURL
         } else {
@@ -247,8 +257,12 @@ actor AppSettingsStore {
     }
 
     func load() throws -> AppSettings {
-        guard FileManager.default.fileExists(atPath: fileURL.path) else { return AppSettings() }
-        return try JSONDecoder().decode(AppSettings.self, from: Data(contentsOf: fileURL))
+        // fileExists może też zwrócić false przy braku dostępu do pliku.
+        do {
+            return try JSONDecoder().decode(AppSettings.self, from: Data(contentsOf: fileURL))
+        } catch CocoaError.fileReadNoSuchFile {
+            return AppSettings()
+        }
     }
 
     func save(_ settings: AppSettings) throws {

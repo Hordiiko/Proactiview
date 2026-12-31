@@ -1,5 +1,5 @@
-Show or hide the transcript from “More conversation controls” or the TalkBack actions on that button. Try both ways.
+If you turned off OpenAI web search, updating from an older version now keeps it off. Check the setting after reopening the app.
 
-Ask Gemini 4 Live and Gemini Live Duplex 1 to run two Google searches in one conversation. Change the voice, shake your phone and listen for the resume sound.
+We reduced shake sensitivity at every level. Do everyday movements cause fewer accidental pauses? Shake your phone deliberately, wait two seconds, then shake again to test pausing and resuming.
 
-With Meta glasses, check that setup instructions disappear after you connect and the camera permission button disappears after you grant access. Check the active camera during a call.
+Does TalkBack announce the name of each filled API key field just once? Please keep your keys private.

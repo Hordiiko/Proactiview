@@ -114,7 +114,6 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             "microphone", "camera", "lens", "transcript", "end");
     private static final String ALLOW_GOOGLE_SEARCH = "allow_google_search";
     private static final String SETTINGS_MIGRATED = "app_settings_migrated";
-    private static final String OPEN_AI_SEARCH_DEFAULT_MIGRATED = "open_ai_search_default_enabled_v1";
     private static final String WELCOME_COMPLETE = "welcome_complete";
     private static final String SHAKE_HINT_SHOWN = "shake_hint_shown";
     private static final String SHAKE_ENABLED = "shake_enabled";
@@ -373,12 +372,6 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 if (saved != null) editor.putString(key, String.join(",", parseCallCommands(saved, true)));
             }
             editor.putBoolean(TRANSCRIPT_COMMAND_MIGRATED, true).apply();
-        }
-        if (!preferences.getBoolean(OPEN_AI_SEARCH_DEFAULT_MIGRATED, false)) {
-            preferences.edit()
-                    .putBoolean(OPEN_AI_SEARCH, true)
-                    .putBoolean(OPEN_AI_SEARCH_DEFAULT_MIGRATED, true)
-                    .apply();
         }
         if (preferences.getBoolean(SETTINGS_MIGRATED, false)) return;
         SharedPreferences previous = getSharedPreferences("app_settings", MODE_PRIVATE);
@@ -665,26 +658,6 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
     private boolean validOptionalKey(String value) { return value.isEmpty() || KEY_FORMAT.matcher(value).matches(); }
 
-    private EditText addDuplexKey() {
-        EditText field = keyEditor();
-        field.setHint(getString(R.string.key_field) + " (Gemini Live Duplex 1)");
-        add(content, field, 4);
-        return field;
-    }
-
-    private EditText openAiKeyEditor() {
-        EditText key = keyEditor();
-        key.setHint(getString(R.string.api_settings) + " (OpenAI)");
-        return key;
-    }
-
-    private EditText addOpenAiEditor() {
-        EditText key = openAiKeyEditor();
-        add(content, key, 12);
-        addKeyActions(key, true);
-        return key;
-    }
-
     private void showInitialPage(int message) {
         if (releaseNotesPending && !pendingShortcut) showWhatsNew(true);
         else if (needsWelcome()) showWelcome(false, message);
@@ -699,17 +672,17 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         List<String> order = modelOrder();
         add(content, heading(R.string.model_order, 20), 12);
         addModelOrder(order, false);
-        EditText key = keyEditor();
-        add(content, key, 18);
+        EditText key = addKeyEditor(R.string.key_field, "Gemini", 18);
         addKeyActions(key, false);
-        EditText openAiKey = addOpenAiEditor();
+        EditText openAiKey = addKeyEditor(R.string.api_settings, "OpenAI", 12);
+        addKeyActions(openAiKey, true);
         Switch shared = settingsSwitch(R.string.duplex_shared, preferences.getBoolean(SHARED, true), 12);
         shared.setText(getString(R.string.model_option, DuplexLive.NAME, getString(R.string.duplex_shared)));
         LinearLayout outer = content;
         LinearLayout custom = column();
         add(outer, custom, 0);
         content = custom;
-        EditText duplex = addDuplexKey();
+        EditText duplex = addKeyEditor(R.string.key_field, DuplexLive.NAME, 4);
         addKeyActions(duplex, "duplex");
         content = outer;
         shared.setOnCheckedChangeListener((view, checked) -> custom.setVisibility(checked ? View.GONE : View.VISIBLE));
@@ -1238,8 +1211,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         }), 8);
 
         add(content, heading("Gemini", 20), 16);
-        EditText key = keyEditor();
-        add(content, key, 4);
+        EditText key = addKeyEditor(R.string.key_field, "Gemini", 4);
         Button paste = addKeyActions(key, false);
         Button remove = button(R.string.key_remove, ButtonStyle.SECONDARY, null);
         add(content, remove, 4);
@@ -1253,8 +1225,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         addSystemPrompt(false);
 
         add(content, heading("OpenAI", 20), 20);
-        EditText openAiKey = openAiKeyEditor();
-        add(content, openAiKey, 4);
+        EditText openAiKey = addKeyEditor(R.string.api_settings, "OpenAI", 4);
         Button openAiPaste = addKeyActions(openAiKey, true);
         Button removeOpenAi = button(R.string.key_remove, ButtonStyle.SECONDARY, null);
         add(content, removeOpenAi, 4);
@@ -1275,7 +1246,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         custom.setOrientation(LinearLayout.VERTICAL);
         add(outer, custom, 0);
         content = custom;
-        EditText duplex = addDuplexKey();
+        EditText duplex = addKeyEditor(R.string.key_field, DuplexLive.NAME, 4);
         Button duplexPaste = addKeyActions(duplex, "duplex");
         Button removeDuplex = button(R.string.key_remove, ButtonStyle.SECONDARY, null);
         add(content, removeDuplex, 4);
@@ -1553,7 +1524,13 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         });
     }
 
-    private EditText keyEditor() {
+    private EditText addKeyEditor(int labelResource, String provider, int topMargin) {
+        String title = getString(labelResource) + " (" + provider + ")";
+        TextView caption = label(0, 16);
+        caption.setText(title);
+        caption.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+        add(content, caption, topMargin);
+
         EditText key = new EditText(this);
         key.setId(View.generateViewId());
         key.setSingleLine(true);
@@ -1564,8 +1541,21 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         key.setImeOptions(EditorInfo.IME_ACTION_DONE | EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING);
         key.setMinHeight(dp(56));
         key.setTextColor(INK);
-        key.setHintTextColor(SECONDARY_INK);
-        key.setHint(getString(R.string.key_field) + " (Gemini)");
+        key.setAccessibilityDelegate(new View.AccessibilityDelegate() {
+            @Override
+            public void onInitializeAccessibilityNodeInfo(View host, AccessibilityNodeInfo info) {
+                super.onInitializeAccessibilityNodeInfo(host, info);
+                info.setHintText(title);
+                info.setShowingHintText(key.length() == 0);
+                // Podczas przeglądania TalkBack otrzymuje nazwę pola bez klucza.
+                // W edycji zachowujemy natywny tekst i pozycje zaznaczenia.
+                if (!key.isFocused() || key.length() == 0) {
+                    info.setText(title);
+                    if (!key.isFocused()) info.setTextSelection(-1, -1);
+                }
+            }
+        });
+        add(content, key, 0);
         return key;
     }
 

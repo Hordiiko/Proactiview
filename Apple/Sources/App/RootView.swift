@@ -11,6 +11,7 @@ import AppKit
 struct RootView: View {
     @EnvironmentObject private var model: AppModel
     @Environment(\.accessibilityVoiceOverEnabled) private var voiceOver
+    @Environment(\.scenePhase) private var scenePhase
     @State private var selectedTab = "home_tab"
     @State private var areMoreControlsExpanded = false
 #if os(iOS)
@@ -21,7 +22,17 @@ struct RootView: View {
 
     var body: some View {
         Group {
-            if model.didLoad && !model.hasCredentials && !model.settings.welcomeCompleted
+            if !model.didLoad {
+                if let error = model.startupError {
+                    VStack(spacing: 16) {
+                        Text(error)
+                        Button(L("common.retry")) { Task { await model.load() } }
+                    }
+                    .padding()
+                } else {
+                    ProgressView(L("app.name"))
+                }
+            } else if !model.historyReadFailed && !model.hasCredentials && !model.settings.welcomeCompleted
                 && model.conversations.isEmpty && !isCallActive {
                 NavigationStack { WelcomeView() }
             } else {
@@ -59,9 +70,19 @@ struct RootView: View {
             get: { model.presentedError != nil },
             set: { if !$0 { model.presentedError = nil } }
         )) {
+            if model.canRetryHistory {
+                Button(L("common.retry")) { Task { await model.retryHistory() } }
+            }
             Button("OK", role: .cancel) {}
         } message: {
             Text(model.presentedError ?? "")
+        }
+        .onChange(of: scenePhase) { _, phase in
+            if phase == .active {
+                Task { await model.resumeStorage() }
+            } else {
+                model.flushSettings()
+            }
         }
         .onChange(of: isCallActive, initial: true) { _, active in
             if active { selectTab("home_tab") }
@@ -74,6 +95,9 @@ struct RootView: View {
 #endif
         }
 #if os(iOS)
+        .onReceive(NotificationCenter.default.publisher(for: UIApplication.protectedDataDidBecomeAvailableNotification)) { _ in
+            Task { await model.resumeStorage() }
+        }
         .onChange(of: model.didLoad, initial: true) { _, _ in openShortcutCallIfReady() }
         .onChange(of: model.shouldOpenCallFromShortcut, initial: true) { _, _ in openShortcutCallIfReady() }
         .onChange(of: model.settings.shakeEnabled) { _, _ in configureShakeDetector() }
@@ -296,7 +320,7 @@ private struct WelcomeView: View {
                 let access = url.startAccessingSecurityScopedResource()
                 defer { if access { url.stopAccessingSecurityScopedResource() } }
                 let data = try Data(contentsOf: url)
-                Task { await model.importArchive(data) }
+                Task { _ = await model.importArchive(data) }
             } catch { model.presentedError = error.localizedDescription }
         }
     }
@@ -336,16 +360,26 @@ private struct ProviderKeyField: View {
     @FocusState private var keyFocused: Bool
 
     var body: some View {
-        TextField(title, text: $key)
-            .focused($keyFocused)
-            .onSubmit { didPaste?() }
-            .onChange(of: keyFocused) { wasFocused, isFocused in
-                if wasFocused && !isFocused { didPaste?() }
-            }
+        VStack(alignment: .leading, spacing: 4) {
+            Text(title)
+                .font(.subheadline)
+                .foregroundStyle(.secondary)
+                .accessibilityRepresentation { EmptyView() }
+            TextField("", text: $key)
+                .accessibilityLabel(Text(title))
+                .focused($keyFocused)
+                .onSubmit { didPaste?() }
+                .onChange(of: keyFocused) { wasFocused, isFocused in
+                    if wasFocused && !isFocused { didPaste?() }
+                }
 #if os(iOS)
-            .textInputAutocapitalization(.never)
-            .autocorrectionDisabled()
+                .textInputAutocapitalization(.never)
+                .autocorrectionDisabled()
+                .textFieldStyle(.roundedBorder)
+                .frame(minHeight: 44)
+                .contentShape([.interaction, .accessibility], Rectangle())
 #endif
+        }
         ProviderKeyActions(key: $key, openAi: openAi, duplex: duplex, didPaste: didPaste, removeKey: removeKey)
     }
 }
@@ -878,7 +912,13 @@ private struct HistoryView: View {
 
     var body: some View {
         Group {
-            if displayedConversations.isEmpty {
+            if model.historyReadFailed {
+                VStack(spacing: 16) {
+                    Text(L("history.error"))
+                    Button(L("common.retry")) { Task { await model.retryHistory() } }
+                }
+                .padding()
+            } else if displayedConversations.isEmpty {
                 ContentUnavailableView(
                     favoritesOnly
                         ? L("favorites.empty")
@@ -1293,7 +1333,7 @@ private struct SettingsView: View {
                 defer { if hasAccess { url.stopAccessingSecurityScopedResource() } }
                 let data = try Data(contentsOf: url)
                 Task {
-                    await model.importArchive(data)
+                    guard await model.importArchive(data) else { return }
                     draft = model.settings
                     confirmation = L("settings.imported")
                 }
@@ -1756,8 +1796,10 @@ private struct ModelOrderView: View {
     private func move(_ step: Int) {
         let target = selected + step
         guard draft.modelOrder.indices.contains(target) else { return }
-        draft.modelOrder.swapAt(selected, target)
-        draft.liveProvider = draft.modelOrder[0]
+        var reordered = draft
+        reordered.modelOrder.swapAt(selected, target)
+        reordered.liveProvider = reordered.modelOrder[0]
+        draft = reordered
     }
 }
 

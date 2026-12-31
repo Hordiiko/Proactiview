@@ -1,4 +1,22 @@
-## Proactiview 5.3.4 build 10
+## Proactiview 5.3.4 build 11
+
+### Changes since build 10
+
+- On iPhone, iPad and Mac, we fixed how Proactiview saves your model order and web search preferences. Your choices should persist when you reopen the app or start a conversation from a shortcut.
+- If your Apple device temporarily blocks access to your history, Proactiview protects saved conversations from being overwritten and retries when access returns. You can also choose “Try again”. The buttons are now called “Import history and settings” and “Export history and settings”, just like on Android.
+- On Android and Apple devices, API key fields keep their labels after you enter a key. TalkBack and VoiceOver announce the name on the field itself, including the separate key for Gemini Live Duplex 1.
+- We reduced shake sensitivity at all three levels on Android, iPhone and iPad. Walking or putting your device down should be less likely to pause a conversation. Your chosen sensitivity level stays the same.
+- On Android, updating from an older version no longer turns OpenAI web search back on if you turned it off. If you haven’t chosen a setting yet, search is still on by default.
+
+### Zmiany od kompilacji 10
+
+- Na iPhonie, iPadzie i Macu poprawiliśmy zapisywanie kolejności modeli i ustawień wyszukiwania w internecie. Po ponownym uruchomieniu aplikacji lub rozpoczęciu rozmowy ze skrótu powinny obowiązywać Twoje ostatnie wybory.
+- Gdy urządzenie Apple chwilowo nie pozwala odczytać historii, aplikacja chroni zapisane rozmowy przed nadpisaniem i ponawia próbę po odzyskaniu dostępu. Możesz też wybrać „Spróbuj ponownie”. Przyciski „Zaimportuj historię i ustawienia” i „Wyeksportuj historię i ustawienia” mają teraz takie same nazwy jak na Androidzie.
+- Na Androidzie i urządzeniach Apple pola kluczy API zachowują etykiety po wpisaniu klucza. TalkBack i VoiceOver podają nazwę bezpośrednio na polu, także przy osobnym kluczu Gemini Live Duplex 1.
+- Na Androidzie, iPhonie i iPadzie zmniejszyliśmy czułość potrząśnięcia na wszystkich trzech poziomach. Zwykłe ruchy podczas chodzenia lub odkładania urządzenia powinny rzadziej wstrzymywać rozmowę. Twój wybrany poziom czułości pozostaje bez zmian.
+- Na Androidzie aktualizacja ze starszej wersji nie włącza już ponownie wyszukiwania w OpenAI, jeśli zostało wyłączone. Gdy nie ma jeszcze zapisanego wyboru, wyszukiwanie pozostaje domyślnie włączone.
+
+### Build 10
 
 ### Changes since build 9
 
