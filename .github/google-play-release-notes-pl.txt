@@ -1,5 +1,5 @@
-Transkrypcję znajdziesz pod przyciskiem „Więcej opcji sterowania rozmową” i w działaniach TalkBacka. Pokaż ją i ukryj na oba sposoby.
+Na Androidzie aktualizacja ze starszej wersji zachowuje wyłączone wyszukiwanie OpenAI. Sprawdź ustawienie po ponownym uruchomieniu aplikacji.
 
-W Gemini 4 Live i Gemini Live Duplex 1 zadaj po dwa pytania wymagające wyszukania informacji w Google. Zmień głos, potrząśnij telefonem i sprawdź dźwięk wznowienia.
+Zmniejszyliśmy czułość potrząśnięcia na każdym poziomie. Czy zwykłe ruchy rzadziej przerywają rozmowę? Potrząśnij celowo, odczekaj dwie sekundy i potrząśnij ponownie, aby sprawdzić wstrzymanie i wznowienie.
 
-Jeśli masz okulary Meta, sprawdź, czy po połączeniu znika instrukcja, a po udzieleniu zgody także przycisk dostępu do kamery. Podczas rozmowy sprawdź źródło obrazu.
+Czy TalkBack podaje nazwę każdego wypełnionego pola klucza API tylko raz? Nie wysyłaj nam kluczy.

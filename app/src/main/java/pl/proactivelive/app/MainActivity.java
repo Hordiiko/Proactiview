@@ -114,7 +114,6 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             "microphone", "camera", "lens", "transcript", "end");
     private static final String ALLOW_GOOGLE_SEARCH = "allow_google_search";
     private static final String SETTINGS_MIGRATED = "app_settings_migrated";
-    private static final String OPEN_AI_SEARCH_DEFAULT_MIGRATED = "open_ai_search_default_enabled_v1";
     private static final String WELCOME_COMPLETE = "welcome_complete";
     private static final String SHAKE_HINT_SHOWN = "shake_hint_shown";
     private static final String SHAKE_ENABLED = "shake_enabled";
@@ -373,12 +372,6 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 if (saved != null) editor.putString(key, String.join(",", parseCallCommands(saved, true)));
             }
             editor.putBoolean(TRANSCRIPT_COMMAND_MIGRATED, true).apply();
-        }
-        if (!preferences.getBoolean(OPEN_AI_SEARCH_DEFAULT_MIGRATED, false)) {
-            preferences.edit()
-                    .putBoolean(OPEN_AI_SEARCH, true)
-                    .putBoolean(OPEN_AI_SEARCH_DEFAULT_MIGRATED, true)
-                    .apply();
         }
         if (preferences.getBoolean(SETTINGS_MIGRATED, false)) return;
         SharedPreferences previous = getSharedPreferences("app_settings", MODE_PRIVATE);

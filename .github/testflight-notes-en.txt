@@ -1,16 +1,17 @@
-Proactiview 5.3.4 (10)
+Proactiview 5.3.4 (11)
 
-Live transcript
-Start a conversation and say a few words. Open “More conversation controls” and choose “Show live transcript”. Collapse the controls. Can you still read the text? Use the VoiceOver actions on the same control to choose “Hide live transcript”. Then try the reverse. Show it with a VoiceOver action and hide it from the list. Does focus stay in place as new messages arrive?
+Model order and web search
+In Settings, change the model order and turn off web search for the models of your choice. Leave Settings, then close and reopen the app. Are the order and search switches still as you left them? If you use a shortcut or the Action button on iPhone, start a conversation that way and check which model answers.
 
-If you customized your controls, check that the command appears only once and keeps its position. If you hadn’t added it, look at the end of the list. In the editor, try removing the command, adding it back and moving it. Restart the app and check the order again.
+History and settings
+Check that your earlier conversations are still there after the update. On iPhone or iPad, lock and unlock the screen, then return to your history. If the app says it can’t access your history, give it a moment. If the message stays on screen, choose “Try again”. Tell us when it happened and whether the list came back.
 
-Search and resume
-Ask Gemini Live Duplex 1 to search Google for the opening hours of a museum. Then ask it to look up the ticket price. Ask for sources. Repeat with Gemini 4 Live if you use it too.
+Find “Import history and settings” and “Export history and settings” in Settings. The names now match Android. You only need to locate the buttons for this test.
 
-Turn on “Show tabs during a conversation”. On iPhone or iPad, also turn on “Shake gesture during a conversation”. During a call, go to Settings and change the voice. On iPhone or iPad, shake the device while still on the voice list. On Mac, return to Home. Do you hear a single resume sound? Does the assistant reply in the new voice?
+API key labels
+Use VoiceOver to move through the filled Gemini and OpenAI key fields. If you use a separate key for Gemini Live Duplex 1, check that field too. Is each name announced once, directly on the field, without a separate stop on the label? You don’t need to change your keys.
 
-Meta glasses on iPhone or iPad
-If you have access to the integration, connect the app to Meta. Check that the instructions disappear once connected and the camera permission button disappears after you grant access. Turn on the camera during a call. Does VoiceOver announce “Glasses available” first, then “Ray-Ban glasses camera” when video starts? Check that the phone’s camera switch returns if the video feed drops.
+Shake gesture on iPhone and iPad
+Turn on “Shake gesture during a conversation”. We reduced sensitivity at every level. During a conversation, walk a few steps and put your device down. Does the conversation keep going? Shake deliberately, wait two seconds, then shake again. Does the first shake pause the conversation and the second resume it?
 
-When reporting an issue, include your device, the AI model and the steps that led to the problem. Please leave out API keys.
+When reporting a problem, include your device, OS version and the steps that led to it. For shake issues, include your sensitivity level. Please keep API keys, conversations and backup files private.
